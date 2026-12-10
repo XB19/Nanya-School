@@ -174,7 +174,7 @@ export default function Layout() {
                 <button className="dropdown-item" onClick={() => { setOpenMenu(null); navigate('/profile'); }}>
                   <UserRound /> Mon profil
                 </button>
-                {user.role !== 'STUDENT' && user.role !== 'PARENT' && (
+                {(user.role === 'TEACHER' || user.role === 'ADMIN') && (
                   <button className="dropdown-item" onClick={() => { setOpenMenu(null); navigate('/teaching/courses'); }}>
                     <Settings2 /> Gérer mes cours
                   </button>

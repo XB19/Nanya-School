@@ -43,7 +43,7 @@ export default function Notifications() {
             <button className={`tab ${unreadOnly ? 'active' : ''}`} onClick={() => setUnreadOnly(true)}>Non lues</button>
           </div>
           <button className="btn btn-outline" onClick={readAll}><CheckCheck /> Tout marquer comme lu</button>
-          {user.role !== 'STUDENT' && user.role !== 'PARENT' && (
+          {(user.role === 'TEACHER' || user.role === 'ADMIN') && (
             <button className="btn btn-primary" onClick={() => setBroadcast(true)}><Megaphone /> Envoyer une annonce</button>
           )}
         </>} />
