@@ -15,28 +15,43 @@ public class StudentAccessService {
     private final UserRepository userRepository;
 
     /**
-     * Retourne l'élève si le lecteur peut consulter ses données :
+     * Données pédagogiques (notes, progression, absences, emploi du temps) :
      * admin/enseignant, l'élève lui-même, ou l'un de ses parents.
      */
     @Transactional(readOnly = true)
     public User checkCanView(User viewer, Long studentId) {
+        User student = loadStudent(studentId);
+        if (viewer.getRole() == Role.ADMIN || viewer.getRole() == Role.TEACHER) return student;
+        if (isSelfOrParent(viewer, student)) return student;
+        throw new ForbiddenException("Vous n'avez pas accès aux données de cet élève");
+    }
+
+    /**
+     * Données financières (frais, paiements) : admin/service financier, l'élève lui-même, ou l'un de ses parents.
+     * Les enseignants n'y ont pas accès.
+     */
+    @Transactional(readOnly = true)
+    public User checkCanViewFinance(User viewer, Long studentId) {
+        User student = loadStudent(studentId);
+        if (viewer.getRole() == Role.ADMIN || viewer.getRole() == Role.ACCOUNTANT) return student;
+        if (isSelfOrParent(viewer, student)) return student;
+        throw new ForbiddenException("Vous n'avez pas accès à la situation financière de cet élève");
+    }
+
+    private User loadStudent(Long studentId) {
         User student = userRepository.findById(studentId)
                 .orElseThrow(() -> new ResourceNotFoundException("Élève", studentId));
         if (student.getRole() != Role.STUDENT) {
             throw new BadRequestException("L'utilisateur " + studentId + " n'est pas un élève");
         }
-        switch (viewer.getRole()) {
-            case ADMIN, TEACHER -> {
-                return student;
-            }
-            case STUDENT -> {
-                if (viewer.getId().equals(studentId)) return student;
-            }
-            case PARENT -> {
-                boolean isChild = student.getParents().stream().anyMatch(p -> p.getId().equals(viewer.getId()));
-                if (isChild) return student;
-            }
-        }
-        throw new ForbiddenException("Vous n'avez pas accès aux données de cet élève");
+        return student;
+    }
+
+    private boolean isSelfOrParent(User viewer, User student) {
+        return switch (viewer.getRole()) {
+            case STUDENT -> viewer.getId().equals(student.getId());
+            case PARENT -> student.getParents().stream().anyMatch(p -> p.getId().equals(viewer.getId()));
+            default -> false;
+        };
     }
 }

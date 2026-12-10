@@ -4,5 +4,7 @@ public enum Role {
     ADMIN,
     TEACHER,
     STUDENT,
-    PARENT
+    PARENT,
+    /** Service financier : comptable, caissier. */
+    ACCOUNTANT
 }

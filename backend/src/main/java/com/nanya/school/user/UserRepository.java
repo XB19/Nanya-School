@@ -13,4 +13,8 @@ public interface UserRepository extends JpaRepository<User, Long> {
     List<User> findByRole(Role role);
 
     List<User> findByRoleAndLevelId(Role role, Long levelId);
+
+    List<User> findBySchoolClassIdOrderByLastNameAscFirstNameAsc(Long schoolClassId);
+
+    long countBySchoolClassId(Long schoolClassId);
 }

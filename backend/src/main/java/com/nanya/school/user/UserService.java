@@ -60,6 +60,16 @@ public class UserService {
         return userRepository.save(user);
     }
 
+    /** Changement de mot de passe par l'utilisateur (ex. mot de passe provisoire remis à l'inscription). */
+    @Transactional
+    public void changePassword(User user, String currentPassword, String newPassword) {
+        if (!passwordEncoder.matches(currentPassword, user.getPassword())) {
+            throw new BadRequestException("Le mot de passe actuel est incorrect");
+        }
+        user.setPassword(passwordEncoder.encode(newPassword));
+        userRepository.save(user);
+    }
+
     @Transactional
     public User setEnabled(Long id, boolean enabled) {
         User user = getById(id);

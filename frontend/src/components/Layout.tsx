@@ -1,6 +1,7 @@
 import {
-  Bell, BookOpen, Bot, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, GraduationCap, HelpCircle, Home,
-  LogOut, PanelLeftClose, PanelLeftOpen, Search, Settings2, Sparkles, TrendingUp, UserRound, Users,
+  Bell, BookOpen, Bot, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
+  GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Search, Settings2,
+  Sparkles, TrendingUp, UserRound, Users, Wallet,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
@@ -13,17 +14,23 @@ import { Avatar } from './ui';
 interface NavItem { to: string; label: string; icon: ReactNode; roles: Role[]; end?: boolean }
 
 const NAV: NavItem[] = [
-  { to: '/', label: 'Accueil', icon: <Home />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN'], end: true },
+  { to: '/', label: 'Accueil', icon: <Home />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'], end: true },
   { to: '/courses', label: 'Cours', icon: <BookOpen />, roles: ['STUDENT', 'TEACHER', 'ADMIN', 'PARENT'] },
   { to: '/assessments', label: 'Évaluations', icon: <ClipboardList />, roles: ['STUDENT', 'TEACHER', 'ADMIN'] },
   { to: '/progress', label: 'Ma progression', icon: <TrendingUp />, roles: ['STUDENT'] },
   { to: '/grades', label: 'Notes & bulletins', icon: <GraduationCap />, roles: ['STUDENT'] },
   { to: '/children', label: 'Mes enfants', icon: <Users />, roles: ['PARENT'] },
   { to: '/tutor', label: 'Tuteur IA', icon: <Bot />, roles: ['STUDENT'] },
+  { to: '/school-life', label: 'Vie scolaire', icon: <CalendarDays />, roles: ['STUDENT'] },
+  { to: '/school-life', label: 'Mes cours & appel', icon: <CalendarDays />, roles: ['TEACHER'] },
+  { to: '/fees', label: 'Scolarité', icon: <Wallet />, roles: ['STUDENT', 'PARENT'] },
   { to: '/teaching/corrections', label: 'Corrections', icon: <ClipboardCheck />, roles: ['TEACHER', 'ADMIN'] },
   { to: '/teaching/grades', label: 'Notes & bulletins', icon: <GraduationCap />, roles: ['TEACHER', 'ADMIN'] },
+  { to: '/admin/school', label: 'Vie scolaire', icon: <School />, roles: ['ADMIN'] },
+  { to: '/admissions', label: 'Inscriptions', icon: <FileSignature />, roles: ['ADMIN'] },
+  { to: '/finance', label: 'Finances', icon: <Landmark />, roles: ['ADMIN', 'ACCOUNTANT'] },
   { to: '/admin/users', label: 'Utilisateurs', icon: <Users />, roles: ['ADMIN'] },
-  { to: '/notifications', label: 'Notifications', icon: <Bell />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN'] },
+  { to: '/notifications', label: 'Notifications', icon: <Bell />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'] },
 ];
 
 export default function Layout() {
@@ -77,7 +84,7 @@ export default function Layout() {
   };
 
   const items = NAV.filter((n) => n.roles.includes(user.role));
-  const subtitle = user.role === 'STUDENT' ? (user.levelName ?? 'Élève') : roleLabel[user.role];
+  const subtitle = user.role === 'STUDENT' ? (user.schoolClassName ?? user.levelName ?? 'Élève') : roleLabel[user.role];
 
   return (
     <div className={`app-shell ${collapsed ? 'collapsed' : ''}`}>
@@ -105,11 +112,13 @@ export default function Layout() {
 
       <div className="main">
         <header className="topbar">
-          <form className="search" onSubmit={onSearch}>
-            <Search size={18} />
-            <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Rechercher un cours…" />
-            <kbd>Ctrl K</kbd>
-          </form>
+          {user.role !== 'ACCOUNTANT' && (
+            <form className="search" onSubmit={onSearch}>
+              <Search size={18} />
+              <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Rechercher un cours…" />
+              <kbd>Ctrl K</kbd>
+            </form>
+          )}
           <div className="topbar-spacer" />
           {user.role === 'STUDENT' && (
             <button className="btn btn-primary" onClick={() => navigate('/tutor')}>

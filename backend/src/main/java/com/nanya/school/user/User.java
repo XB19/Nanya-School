@@ -52,6 +52,11 @@ public class User extends BaseEntity implements UserDetails {
     @JoinColumn(name = "level_id")
     private Level level;
 
+    /** Élève uniquement : classe (ex. « 6e A ») de l'année en cours. */
+    @ManyToOne
+    @JoinColumn(name = "school_class_id")
+    private com.nanya.school.schoollife.SchoolClass schoolClass;
+
     /** Parent uniquement : enfants suivis. */
     @ManyToMany
     @JoinTable(name = "parent_children",

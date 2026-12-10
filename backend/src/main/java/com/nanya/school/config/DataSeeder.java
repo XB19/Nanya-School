@@ -1,9 +1,15 @@
 package com.nanya.school.config;
 
+import com.nanya.school.admission.AdmissionService;
+import com.nanya.school.admission.RequiredDocument;
+import com.nanya.school.admission.RequiredDocumentRepository;
+import com.nanya.school.admission.dto.AdmissionRequest;
 import com.nanya.school.catalog.*;
 import com.nanya.school.common.AcademicYear;
 import com.nanya.school.common.Term;
 import com.nanya.school.evaluation.*;
+import com.nanya.school.finance.*;
+import com.nanya.school.schoollife.*;
 import com.nanya.school.notification.NotificationService;
 import com.nanya.school.notification.NotificationType;
 import com.nanya.school.user.Role;
@@ -18,6 +24,11 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Component;
 import org.springframework.transaction.annotation.Transactional;
 
+import java.time.DayOfWeek;
+import java.time.Instant;
+import java.time.LocalDate;
+import java.time.LocalTime;
+import java.time.temporal.TemporalAdjusters;
 import java.util.List;
 
 /** Données de démonstration (profil dev). Mot de passe de tous les comptes : password123 */
@@ -34,6 +45,14 @@ public class DataSeeder implements ApplicationRunner {
     private final AssessmentRepository assessmentRepository;
     private final PasswordEncoder passwordEncoder;
     private final NotificationService notificationService;
+    private final SchoolClassRepository classRepository;
+    private final ScheduleSlotRepository slotRepository;
+    private final AttendanceRecordRepository attendanceRepository;
+    private final FeeScheduleRepository feeScheduleRepository;
+    private final PaymentRepository paymentRepository;
+    private final BankStatementLineRepository bankLineRepository;
+    private final RequiredDocumentRepository requiredDocumentRepository;
+    private final AdmissionService admissionService;
 
     @Override
     @Transactional
@@ -134,6 +153,8 @@ public class DataSeeder implements ApplicationRunner {
             courseRepository.save(c);
         }
 
+        seedSchoolLife(pwd, teacher, student, parent, sixieme);
+
         notificationService.notify(student, NotificationType.INFO, "Bienvenue sur NANYA SCHOOL",
                 "Découvre tes cours de 6e et commence par « Les fractions ».", "/courses");
         notificationService.notify(student, NotificationType.ASSESSMENT_AVAILABLE, "Nouvelle évaluation",
@@ -141,6 +162,143 @@ public class DataSeeder implements ApplicationRunner {
         notificationService.notify(parent, NotificationType.INFO, "Bienvenue dans l'espace parent",
                 "Suivez la progression, les notes et les bulletins de Kofi.", "/children");
 
-        log.info("Données de démo créées : admin@ / prof@ / eleve@ / parent@nanya.school (mot de passe : password123)");
+        log.info("Données de démo créées : admin@ / prof@ / eleve@ / parent@ / comptable@nanya.school (mot de passe : password123)");
+    }
+
+    /** Vie scolaire, finances et inscriptions. */
+    private void seedSchoolLife(String pwd, User awa, User kofi, User ama, Level sixieme) {
+        String year = AcademicYear.current();
+        int y = Integer.parseInt(year.substring(0, 4));
+
+        userRepository.save(User.builder().firstName("Edem").lastName("Kouassi").email("comptable@nanya.school")
+                .password(pwd).role(Role.ACCOUNTANT).phone("+228 90 00 00 04").build());
+        User komi = userRepository.save(User.builder().firstName("Komi").lastName("Agbeko")
+                .email("prof2@nanya.school").password(pwd).role(Role.TEACHER).build());
+        ama.setPhone("+228 90 11 22 33");
+
+        // Classes
+        SchoolClass sixA = classRepository.save(SchoolClass.builder().name("6e A").level(sixieme).academicYear(year)
+                .room("Salle 12").mainTeacher(awa).capacity(40).build());
+        classRepository.save(SchoolClass.builder().name("6e B").level(sixieme).academicYear(year)
+                .room("Salle 13").mainTeacher(komi).capacity(40).build());
+        User afi = userRepository.save(User.builder().firstName("Afi").lastName("Lawson").email("afi.lawson@eleve.nanya.school")
+                .password(pwd).role(Role.STUDENT).level(sixieme).schoolClass(sixA).build());
+        User mawuli = userRepository.save(User.builder().firstName("Mawuli").lastName("Dossou")
+                .email("mawuli.dossou@eleve.nanya.school").password(pwd).role(Role.STUDENT).level(sixieme)
+                .schoolClass(sixA).build());
+        kofi.setSchoolClass(sixA);
+
+        // Emploi du temps de la 6e A
+        Object[][] week = {
+                {DayOfWeek.MONDAY, "MATH", "FR", "SVT"}, {DayOfWeek.TUESDAY, "ANG", "MATH", "HG"},
+                {DayOfWeek.WEDNESDAY, "FR", "PC", null}, {DayOfWeek.THURSDAY, "MATH", "ANG", "FR"},
+                {DayOfWeek.FRIDAY, "HG", "SVT", "ECM"}};
+        LocalTime[][] hours = {{LocalTime.of(7, 30), LocalTime.of(9, 30)}, {LocalTime.of(9, 45), LocalTime.of(11, 45)},
+                {LocalTime.of(14, 0), LocalTime.of(16, 0)}};
+        List<String> awaSubjects = List.of("MATH", "PC", "SVT");
+        ScheduleSlot mondayMath = null, tuesdayEnglish = null, tuesdayHistory = null;
+        for (Object[] day : week) {
+            for (int i = 0; i < 3; i++) {
+                String code = (String) day[i + 1];
+                if (code == null) continue;
+                ScheduleSlot slot = slotRepository.save(ScheduleSlot.builder().schoolClass(sixA)
+                        .subject(subjectRepository.findByCode(code).orElseThrow())
+                        .teacher(awaSubjects.contains(code) ? awa : komi).dayOfWeek((DayOfWeek) day[0])
+                        .startTime(hours[i][0]).endTime(hours[i][1]).build());
+                if (day[0] == DayOfWeek.MONDAY && code.equals("MATH")) mondayMath = slot;
+                if (day[0] == DayOfWeek.TUESDAY && code.equals("ANG")) tuesdayEnglish = slot;
+                if (day[0] == DayOfWeek.TUESDAY && code.equals("HG")) tuesdayHistory = slot;
+            }
+        }
+        slotRepository.save(ScheduleSlot.builder().schoolClass(sixA).subject(subjectRepository.findByCode("MATH").orElseThrow())
+                .teacher(awa).dayOfWeek(DayOfWeek.SATURDAY).startTime(LocalTime.of(8, 0)).endTime(LocalTime.of(10, 0))
+                .room("Salle informatique").build());
+
+        // Quelques présences passées
+        LocalDate lastMonday = LocalDate.now().with(TemporalAdjusters.previous(DayOfWeek.MONDAY));
+        LocalDate lastTuesday = LocalDate.now().with(TemporalAdjusters.previous(DayOfWeek.TUESDAY));
+        for (User st : List.of(kofi, afi, mawuli)) {
+            attendanceRepository.save(AttendanceRecord.builder().slot(mondayMath).date(lastMonday).person(st)
+                    .status(st == kofi ? AttendanceStatus.ABSENT : AttendanceStatus.PRESENT).recordedBy(awa).build());
+            attendanceRepository.save(AttendanceRecord.builder().slot(tuesdayEnglish).date(lastTuesday).person(st)
+                    .status(st == afi ? AttendanceStatus.RETARD : AttendanceStatus.PRESENT)
+                    .comment(st == afi ? "Arrivée à 7h50" : null).recordedBy(komi).build());
+        }
+        attendanceRepository.save(AttendanceRecord.builder().slot(mondayMath).date(lastMonday).person(awa)
+                .status(AttendanceStatus.PRESENT).recordedBy(awa).build());
+        attendanceRepository.save(AttendanceRecord.builder().slot(tuesdayEnglish).date(lastTuesday).person(komi)
+                .status(AttendanceStatus.PRESENT).recordedBy(komi).build());
+        attendanceRepository.save(AttendanceRecord.builder().slot(tuesdayHistory).date(lastTuesday).person(komi)
+                .status(AttendanceStatus.ABSENT).comment("Absence non prévenue").build());
+
+        // Barèmes : 3 tranches (50 %, 33 %, 17 %) par cycle
+        for (Level level : levelRepository.findAllByOrderByPositionAsc()) {
+            long total = switch (level.getCycle()) {
+                case PRIMAIRE -> 150_000;
+                case COLLEGE -> 300_000;
+                case LYCEE -> 450_000;
+            };
+            FeeSchedule fs = FeeSchedule.builder().label("Frais de scolarité " + level.getName()).level(level)
+                    .academicYear(year).totalAmount(total).decisionReference("Décision n° " + y + "-014 du 01/07/" + y).build();
+            long t1 = total / 2, t2 = total / 3;
+            fs.getInstallments().addAll(List.of(
+                    FeeInstallment.builder().schedule(fs).position(1).label("1re tranche (inscription)").amount(t1)
+                            .dueDate(LocalDate.of(y, 10, 15)).build(),
+                    FeeInstallment.builder().schedule(fs).position(2).label("2e tranche").amount(t2)
+                            .dueDate(LocalDate.of(y + 1, 1, 15)).build(),
+                    FeeInstallment.builder().schedule(fs).position(3).label("3e tranche").amount(total - t1 - t2)
+                            .dueDate(LocalDate.of(y + 1, 3, 31)).build()));
+            feeScheduleRepository.save(fs);
+        }
+
+        // Paiements
+        payment(kofi, year, 100_000, PaymentMethod.BANQUE, "BRD-11025", LocalDate.of(y, 10, 2), "Ama Mensah",
+                PaymentStatus.VALIDE, PaymentSource.GUICHET, ama);
+        payment(kofi, year, 50_000, PaymentMethod.MOBILE_MONEY, "MM-78812345", LocalDate.now().minusDays(2),
+                "Ama Mensah", PaymentStatus.EN_ATTENTE, PaymentSource.EN_LIGNE, ama);
+        payment(afi, year, 150_000, PaymentMethod.CAISSE, null, LocalDate.of(y, 9, 20), "M. Lawson",
+                PaymentStatus.VALIDE, PaymentSource.GUICHET, null);
+        payment(afi, year, 100_000, PaymentMethod.VIREMENT, "VIR-55410", LocalDate.of(y, 11, 28), "M. Lawson",
+                PaymentStatus.VALIDE, PaymentSource.GUICHET, null);
+        payment(mawuli, year, 75_000, PaymentMethod.BANQUE, "BRD-40977", LocalDate.now().minusDays(12), "Dossou Kodjo",
+                PaymentStatus.EN_ATTENTE, PaymentSource.GUICHET, null);
+        bankLineRepository.save(BankStatementLine.builder().batch("Relevé de démonstration")
+                .operationDate(LocalDate.now().minusDays(5)).reference("BRD-99871").referenceKey("BRD99871")
+                .amount(60_000).label("VERSEMENT ESPECES AGENCE CENTRE").issue("Aucun paiement déclaré avec cette référence")
+                .build());
+
+        // Inscriptions
+        String[][] docs = {{"Acte de naissance", "true"}, {"Bulletins de l'année précédente", "true"},
+                {"Certificat de scolarité / exeat", "true"}, {"2 photos d'identité", "true"},
+                {"Carnet de vaccination", "false"}};
+        for (int i = 0; i < docs.length; i++) {
+            requiredDocumentRepository.save(RequiredDocument.builder().label(docs[i][0])
+                    .mandatory(Boolean.parseBoolean(docs[i][1])).position(i + 1).build());
+        }
+        List<Long> docIds = requiredDocumentRepository.findByActiveTrueOrderByPositionAscIdAsc().stream()
+                .map(RequiredDocument::getId).toList();
+        Long cm1 = levelRepository.findByCode("CM1").orElseThrow().getId();
+        Long second = levelRepository.findByCode("2ND").orElseThrow().getId();
+        var yao = admissionService.submit(new AdmissionRequest(cm1, "Yao", "Mensah", LocalDate.of(y - 9, 4, 12), "M",
+                "EPP Bè-Kpota", "Ama", "Mensah", "parent@nanya.school", "+228 90 11 22 33", "Mère", year), "GUICHET");
+        admissionService.updateDocuments(yao.id(), docIds.subList(0, 2));
+        var esi = admissionService.submit(new AdmissionRequest(sixieme.getId(), "Esi", "Amouzou",
+                LocalDate.of(y - 11, 2, 3), "F", "EPP Tokoin", "Koffi", "Amouzou", "koffi.amouzou@example.com",
+                "+228 91 23 45 67", "Père", year), "EN_LIGNE");
+        admissionService.updateDocuments(esi.id(), docIds.subList(0, 4));
+        admissionService.submit(new AdmissionRequest(second, "Kossi", "Ahadji", LocalDate.of(y - 15, 8, 30), "M",
+                "CEG Nyékonakpoè", "Akossiwa", "Ahadji", "akossiwa.ahadji@example.com", "+228 92 34 56 78", "Mère", year),
+                "EN_LIGNE");
+    }
+
+    private void payment(User student, String year, long amount, PaymentMethod method, String ref, LocalDate date,
+                         String payer, PaymentStatus status, PaymentSource source, User declaredBy) {
+        Payment p = paymentRepository.save(Payment.builder().student(student).academicYear(year).amount(amount)
+                .method(method).reference(ref).referenceKey(FinanceService.referenceKey(ref)).paymentDate(date)
+                .payerName(payer).status(status).source(source).declaredBy(declaredBy).build());
+        if (status == PaymentStatus.VALIDE) {
+            p.setValidatedAt(Instant.now());
+            p.setReceiptNumber(String.format("REC-%s-%06d", year.substring(0, 4), p.getId()));
+        }
     }
 }

@@ -33,9 +33,15 @@ public class NotificationService {
         User managed = userRepository.findById(student.getId()).orElse(student);
         notify(managed, type, title, message, link);
         for (User parent : managed.getParents()) {
-            notify(parent, type, title + " - " + student.getFirstName(), message,
-                    "/parent/children/" + student.getId());
+            notify(parent, type, title + " - " + student.getFirstName(), message, parentLink(link, student.getId()));
         }
+    }
+
+    /** Lien utilisable par un parent : la page cible si elle lui est accessible, sinon la fiche de l'enfant. */
+    private static String parentLink(String link, Long studentId) {
+        boolean shared = link != null && (link.equals("/fees") || link.startsWith("/receipts/")
+                || link.startsWith("/report-cards/") || link.startsWith("/submissions/"));
+        return shared ? link : "/children/" + studentId;
     }
 
     public int broadcast(BroadcastRequest req) {

@@ -10,6 +10,8 @@ const DEMO = [
   { label: 'Parent', email: 'parent@nanya.school' },
   { label: 'Enseignant', email: 'prof@nanya.school' },
   { label: 'Admin', email: 'admin@nanya.school' },
+  { label: 'Service financier', email: 'comptable@nanya.school' },
+  { label: 'Enseignant 2', email: 'prof2@nanya.school' },
 ];
 
 export default function Login() {
@@ -61,6 +63,10 @@ export default function Login() {
 
         <p className="small muted mt-3">
           Pas encore de compte ? <Link className="link" to="/register">Créer un compte élève ou parent</Link>
+        </p>
+        <p className="small muted mt-1">
+          Nouvel élève ? <Link className="link" to="/inscription">Inscrire mon enfant en ligne</Link>
+          {' · '}<Link className="link" to="/inscription/suivi">Suivre un dossier</Link>
         </p>
 
         {import.meta.env.DEV && (

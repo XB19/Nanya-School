@@ -1,4 +1,7 @@
-import { Award, Bell, BookOpen, ClipboardList, FileCheck2, GraduationCap, Megaphone, TriangleAlert } from 'lucide-react';
+import {
+  Award, Bell, BellRing, BookOpen, CalendarX, ClipboardList, FileCheck2, FileSignature, GraduationCap, Megaphone,
+  TriangleAlert, Wallet,
+} from 'lucide-react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api/client';
@@ -10,7 +13,8 @@ import { Card, Empty, Loader } from './ui';
 const ICONS: Record<NotificationType, ReactNode> = {
   INFO: <Megaphone />, NEW_CONTENT: <BookOpen />, ASSESSMENT_AVAILABLE: <ClipboardList />,
   ASSESSMENT_GRADED: <FileCheck2 />, GRADE_ADDED: <Award />, REPORT_CARD_PUBLISHED: <GraduationCap />,
-  PROGRESS_ALERT: <TriangleAlert />, REMINDER: <Bell />,
+  PROGRESS_ALERT: <TriangleAlert />, REMINDER: <Bell />, ABSENCE: <CalendarX />, PAYMENT: <Wallet />,
+  PAYMENT_REMINDER: <BellRing />, ADMISSION: <FileSignature />,
 };
 
 export const notificationIcon = (t: NotificationType) => ICONS[t];

@@ -32,14 +32,14 @@ export default function AdminUsers() {
           <button className="btn btn-primary" onClick={() => setCreating(true)}><PlusCircle /> Nouveau compte</button>
         </>} />
       <div className="tabs mb-3">
-        {(['', 'STUDENT', 'PARENT', 'TEACHER', 'ADMIN'] as const).map((r) => (
+        {(['', 'STUDENT', 'PARENT', 'TEACHER', 'ACCOUNTANT', 'ADMIN'] as const).map((r) => (
           <button key={r} className={`tab ${role === r ? 'active' : ''}`} onClick={() => setRole(r)}>{r ? roleLabel[r] : 'Tous'}</button>
         ))}
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? <Empty title="Aucun utilisateur" /> : (
           <table className="table">
-            <thead><tr><th>Utilisateur</th><th>Rôle</th><th>Niveau</th><th>Statut</th><th /></tr></thead>
+            <thead><tr><th>Utilisateur</th><th>Rôle</th><th>Niveau · classe</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {data.map((u) => (
                 <tr key={u.id}>
@@ -51,6 +51,7 @@ export default function AdminUsers() {
                         <option value="" disabled>—</option>{levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
                       </select>
                     ) : <span className="muted">—</span>}
+                    {u.schoolClassName && <div className="tiny muted mt-1">{u.schoolClassName}</div>}
                   </td>
                   <td>{u.enabled ? <Badge tone="success">Actif</Badge> : <Badge tone="danger">Désactivé</Badge>}</td>
                   <td className="num"><button className="btn btn-ghost btn-sm" onClick={() => toggle(u)}>{u.enabled ? <><UserX /> Désactiver</> : <><UserCheck /> Activer</>}</button></td>

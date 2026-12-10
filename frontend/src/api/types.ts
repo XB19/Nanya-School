@@ -1,4 +1,4 @@
-export type Role = 'ADMIN' | 'TEACHER' | 'STUDENT' | 'PARENT';
+export type Role = 'ADMIN' | 'TEACHER' | 'STUDENT' | 'PARENT' | 'ACCOUNTANT';
 export type Cycle = 'PRIMAIRE' | 'COLLEGE' | 'LYCEE';
 export type Term = 'TRIMESTRE_1' | 'TRIMESTRE_2' | 'TRIMESTRE_3';
 
@@ -13,6 +13,8 @@ export interface User {
   birthDate?: string;
   levelId?: number;
   levelName?: string;
+  schoolClassId?: number;
+  schoolClassName?: string;
 }
 
 export interface AuthResponse {
@@ -101,7 +103,8 @@ export interface StudentDashboard {
 
 export type NotificationType =
   | 'INFO' | 'NEW_CONTENT' | 'ASSESSMENT_AVAILABLE' | 'ASSESSMENT_GRADED' | 'GRADE_ADDED'
-  | 'REPORT_CARD_PUBLISHED' | 'PROGRESS_ALERT' | 'REMINDER';
+  | 'REPORT_CARD_PUBLISHED' | 'PROGRESS_ALERT' | 'REMINDER' | 'ABSENCE' | 'PAYMENT' | 'PAYMENT_REMINDER'
+  | 'ADMISSION';
 export interface AppNotification {
   id: number; type: NotificationType; title: string; message?: string; link?: string; read: boolean;
   createdAt: string; readAt?: string;
@@ -114,3 +117,99 @@ export interface Conversation {
 }
 
 export interface ApiError { status: number; message: string; fieldErrors?: Record<string, string> }
+
+// ---------------------------------------------------------------- Vie scolaire
+export type DayOfWeek = 'MONDAY' | 'TUESDAY' | 'WEDNESDAY' | 'THURSDAY' | 'FRIDAY' | 'SATURDAY' | 'SUNDAY';
+export type AttendanceStatus = 'PRESENT' | 'ABSENT' | 'RETARD' | 'EXCUSE';
+
+export interface SchoolClass {
+  id: number; name: string; levelId: number; levelName: string; academicYear: string; room?: string;
+  mainTeacherId?: number; mainTeacherName?: string; capacity?: number; studentCount: number; slotCount: number;
+}
+export interface ScheduleSlot {
+  id: number; schoolClassId: number; schoolClassName: string; subjectId: number; subjectName: string;
+  teacherId?: number; teacherName?: string; dayOfWeek: DayOfWeek; startTime: string; endTime: string; room?: string;
+}
+export interface AttendanceSheet {
+  slot: ScheduleSlot; date: string; taken: boolean; teacherStatus?: AttendanceStatus | null;
+  entries: { studentId: number; firstName: string; lastName: string; status?: AttendanceStatus | null; comment?: string }[];
+}
+export interface DayOverviewRow {
+  slot: ScheduleSlot; rollTaken: boolean; studentCount: number; absentCount: number; lateCount: number;
+  teacherStatus?: AttendanceStatus | null;
+}
+export interface AttendanceEntry {
+  id: number; date: string; startTime: string; endTime: string; subjectName: string; schoolClassName: string;
+  personId: number; personName: string; status: AttendanceStatus; comment?: string;
+}
+export interface StudentAttendance {
+  studentId: number; studentName: string; sessions: number; absences: number; excused: number; lates: number;
+  attendanceRate: number; incidents: AttendanceEntry[];
+}
+
+// ------------------------------------------------------------------ Inscriptions
+export type AdmissionStatus = 'SOUMIS' | 'INCOMPLET' | 'COMPLET' | 'ADMIS' | 'REFUSE';
+export interface RequiredDocument {
+  id: number; label: string; description?: string; mandatory: boolean; active: boolean; position: number;
+}
+export interface AdmissionDocument { documentId: number; label: string; mandatory: boolean; provided: boolean }
+export interface Admission {
+  id: number; reference: string; academicYear: string; levelId: number; levelName: string;
+  studentFirstName: string; studentLastName: string; birthDate?: string; gender?: string; previousSchool?: string;
+  guardianFirstName: string; guardianLastName: string; guardianEmail: string; guardianPhone?: string;
+  guardianRelation?: string; status: AdmissionStatus; channel: string; notes?: string; rejectionReason?: string;
+  documents: AdmissionDocument[]; providedCount: number; mandatoryMissing: number; studentId?: number;
+  processedByName?: string; processedAt?: string; createdAt: string;
+}
+export interface AdmissionTracking {
+  reference: string; studentName: string; levelName: string; academicYear: string; status: AdmissionStatus;
+  missingDocuments: string[]; rejectionReason?: string; createdAt: string;
+}
+export interface AdmitResult {
+  application: Admission; studentId: number; studentEmail: string; studentPassword: string;
+  parentId: number; parentEmail: string; parentPassword?: string; parentAlreadyExisted: boolean;
+}
+
+// ---------------------------------------------------------------------- Finances
+export type PaymentMethod = 'BANQUE' | 'VIREMENT' | 'MOBILE_MONEY' | 'CAISSE';
+export type PaymentStatus = 'EN_ATTENTE' | 'VALIDE' | 'REJETE';
+export type PaymentSource = 'GUICHET' | 'EN_LIGNE' | 'PASSERELLE';
+export type BankLineStatus = 'NON_RAPPROCHE' | 'RAPPROCHE' | 'IGNORE';
+export type AccountStatus = 'SANS_BAREME' | 'SOLDE' | 'A_JOUR' | 'EN_RETARD';
+export type InstallmentState = 'PAYEE' | 'PARTIELLE' | 'EN_RETARD' | 'A_VENIR';
+
+export interface FinanceSettings { currency: string; gatewayName: string; gatewayAvailable: boolean }
+export interface FeeSchedule {
+  id: number; label: string; levelId: number; levelName: string; academicYear: string; totalAmount: number;
+  decisionReference?: string; installments: { id: number; position: number; label: string; amount: number; dueDate: string }[];
+}
+export interface Payment {
+  id: number; studentId: number; studentName: string; levelName?: string; schoolClassName?: string;
+  academicYear: string; amount: number; method: PaymentMethod; reference?: string; paymentDate: string;
+  payerName?: string; status: PaymentStatus; source: PaymentSource; declaredByName?: string;
+  validatedByName?: string; validatedAt?: string; rejectionReason?: string; receiptNumber?: string; note?: string;
+  createdAt: string;
+}
+export interface StudentAccount {
+  studentId: number; studentName: string; levelName?: string; schoolClassName?: string; academicYear: string;
+  currency: string; schedule?: FeeSchedule | null; totalDue: number; paid: number; pending: number; balance: number;
+  dueToDate: number; overdue: number; status: AccountStatus;
+  installments: { position: number; label: string; amount: number; dueDate: string; covered: number; state: InstallmentState }[];
+  payments: Payment[];
+}
+export interface ArrearsRow {
+  studentId: number; studentName: string; levelName: string; schoolClassName?: string; totalDue: number; paid: number;
+  pending: number; overdue: number; balance: number; lastPaymentDate?: string; parentNames: string; parentPhones: string;
+}
+export interface FinanceReport {
+  from: string; to: string; academicYear: string; currency: string; collected: number; paymentCount: number;
+  byMethod: Record<PaymentMethod, number>; byLevel: { label: string; amount: number; count: number }[];
+  daily: { label: string; amount: number; count: number }[]; pendingCount: number; pendingAmount: number;
+  rejectedCount: number; yearExpected: number; yearCollected: number; recoveryRate: number; arrearsTotal: number;
+  studentsInArrears: number; unmatchedBankLines: number;
+}
+export interface BankLine {
+  id: number; batch: string; operationDate: string; reference?: string; amount: number; label?: string;
+  status: BankLineStatus; issue?: string; paymentId?: number; studentName?: string; receiptNumber?: string;
+}
+export interface ImportResult { batch: string; imported: number; duplicates: number; matched: number; unmatched: number; errors: string[] }

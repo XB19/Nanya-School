@@ -5,6 +5,17 @@ import { useAuth } from './auth/AuthContext';
 import Layout from './components/Layout';
 import { Loader } from './components/ui';
 import AdminUsers from './pages/admin/AdminUsers';
+import ClassDetail from './pages/admin/ClassDetail';
+import SchoolAdmin from './pages/admin/SchoolAdmin';
+import AdmissionDetail from './pages/admissions/AdmissionDetail';
+import Admissions from './pages/admissions/Admissions';
+import PublicAdmission, { AdmissionTrack } from './pages/admissions/PublicAdmission';
+import Fees from './pages/Fees';
+import Finance from './pages/finance/Finance';
+import StudentFinance from './pages/finance/StudentFinance';
+import Receipt from './pages/Receipt';
+import RollCall from './pages/schoollife/RollCall';
+import SchoolLife from './pages/schoollife/SchoolLife';
 import AssessmentTake from './pages/AssessmentTake';
 import Assessments from './pages/Assessments';
 import ChildDetail from './pages/parent/ChildDetail';
@@ -40,6 +51,7 @@ function Protected({ children, roles }: { children: ReactNode; roles?: Role[] })
 }
 
 const STAFF: Role[] = ['TEACHER', 'ADMIN'];
+const FINANCE: Role[] = ['ADMIN', 'ACCOUNTANT'];
 
 export default function App() {
   const { user, loading } = useAuth();
@@ -49,12 +61,24 @@ export default function App() {
     <Routes>
       <Route path="/login" element={user ? <Navigate to="/" replace /> : <Login />} />
       <Route path="/register" element={user ? <Navigate to="/" replace /> : <Register />} />
+      <Route path="/inscription" element={<PublicAdmission />} />
+      <Route path="/inscription/suivi" element={<AdmissionTrack />} />
 
       <Route element={<Protected><Layout /></Protected>}>
         <Route index element={<Home />} />
-        <Route path="courses" element={<Courses />} />
+        <Route path="courses" element={<Protected roles={['STUDENT', 'PARENT', ...STAFF]}><Courses /></Protected>} />
         <Route path="courses/:id" element={<CourseDetail />} />
         <Route path="lessons/:id" element={<LessonPage />} />
+        <Route path="school-life" element={<Protected roles={['STUDENT', 'TEACHER']}><SchoolLife /></Protected>} />
+        <Route path="attendance/:slotId" element={<Protected roles={STAFF}><RollCall /></Protected>} />
+        <Route path="fees" element={<Protected roles={['STUDENT', 'PARENT']}><Fees /></Protected>} />
+        <Route path="receipts/:id" element={<Receipt />} />
+        <Route path="finance" element={<Protected roles={FINANCE}><Finance /></Protected>} />
+        <Route path="finance/students/:id" element={<Protected roles={FINANCE}><StudentFinance /></Protected>} />
+        <Route path="admissions" element={<Protected roles={['ADMIN']}><Admissions /></Protected>} />
+        <Route path="admissions/:id" element={<Protected roles={['ADMIN']}><AdmissionDetail /></Protected>} />
+        <Route path="admin/school" element={<Protected roles={['ADMIN']}><SchoolAdmin /></Protected>} />
+        <Route path="admin/classes/:id" element={<Protected roles={['ADMIN']}><ClassDetail /></Protected>} />
         <Route path="assessments" element={<Protected roles={['STUDENT', ...STAFF]}><Assessments /></Protected>} />
         <Route path="assessments/:id" element={<AssessmentTake />} />
         <Route path="submissions/:id" element={<SubmissionPage />} />

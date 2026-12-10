@@ -53,6 +53,11 @@ public class SecurityConfig {
                         .requestMatchers("/h2-console/**", "/actuator/health", "/error").permitAll()
                         // Le catalogue est consultable sans compte
                         .requestMatchers(HttpMethod.GET, "/api/levels/**", "/api/subjects/**").permitAll()
+                        // Pré-inscription en ligne et suivi de dossier sans compte
+                        .requestMatchers(HttpMethod.POST, "/api/admissions").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/admissions/track", "/api/admissions/required-documents").permitAll()
+                        // Notifications des passerelles de paiement (signature vérifiée par PaymentGateway)
+                        .requestMatchers(HttpMethod.POST, "/api/payments/gateway/callback").permitAll()
                         .anyRequest().authenticated())
                 .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
         return http.build();

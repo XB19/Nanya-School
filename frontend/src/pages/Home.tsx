@@ -1,5 +1,6 @@
 import {
-  AlertTriangle, BookOpen, CheckCircle2, ClipboardCheck, ClipboardList, FilePen, GraduationCap, PlusCircle, Users,
+  AlertTriangle, BookOpen, CalendarClock, CheckCircle2, ClipboardCheck, ClipboardList, FilePen, FileSignature,
+  GraduationCap, Landmark, PlusCircle, Users,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { api, qs } from '../api/client';
@@ -12,6 +13,7 @@ import AverageCard from '../components/AverageCard';
 import CourseCard from '../components/CourseCard';
 import ProgressTracks from '../components/ProgressTracks';
 import { Avatar, Badge, Card, Empty, ErrorBox, Loader, ProgressBar, StatCard } from '../components/ui';
+import FinanceDashboard from './finance/FinanceDashboard';
 import { assessmentTypeLabel, fmtDateTime, fmtScore, mention } from '../utils/format';
 import { useFetch } from '../utils/useFetch';
 
@@ -19,6 +21,7 @@ export default function Home() {
   const user = useUser();
   if (user.role === 'STUDENT') return <StudentHome user={user} />;
   if (user.role === 'PARENT') return <ParentHome user={user} />;
+  if (user.role === 'ACCOUNTANT') return <AccountantHome user={user} />;
   return <StaffHome user={user} />;
 }
 
@@ -186,6 +189,16 @@ function ParentHome({ user }: { user: User }) {
   );
 }
 
+/* ====================== Service financier ====================== */
+function AccountantHome({ user }: { user: User }) {
+  return (
+    <>
+      <Welcome user={user} subtitle="Encaissements, vérifications bancaires et arriérés du mois." action={{ to: '/finance?tab=payments', label: 'Voir les paiements' }} />
+      <FinanceDashboard />
+    </>
+  );
+}
+
 /* ====================== Enseignant / Admin ====================== */
 function StaffHome({ user }: { user: User }) {
   const { data, loading, error, reload } = useFetch(async () => {
@@ -216,6 +229,14 @@ function StaffHome({ user }: { user: User }) {
           : <StatCard icon={<Users />} value={count('TEACHER')} label="enseignants" tone="warning" />}
         <StatCard icon={<Users />} value={count('PARENT')} label="parents" tone="green" />
       </div>
+
+      {user.role === 'ADMIN' && (
+        <div className="grid grid-3 mt-3">
+          <Link to="/admin/school" className="card flat shortcut"><div className="list-icon"><CalendarClock /></div><div><div className="list-title">Vie scolaire</div><div className="list-sub">Cours du jour, appels, absences, emplois du temps</div></div></Link>
+          <Link to="/admissions" className="card flat shortcut"><div className="list-icon cyan"><FileSignature /></div><div><div className="list-title">Inscriptions</div><div className="list-sub">Dossiers en ligne, pièces, admissions</div></div></Link>
+          <Link to="/finance" className="card flat shortcut"><div className="list-icon green"><Landmark /></div><div><div className="list-title">Finances</div><div className="list-sub">Paiements, rapprochement bancaire, arriérés</div></div></Link>
+        </div>
+      )}
 
       <div className="card-head mt-4">
         <h2 className="section-title">{user.role === 'ADMIN' ? 'Cours récents' : 'Mes cours'}</h2>

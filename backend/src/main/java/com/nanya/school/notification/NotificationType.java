@@ -8,5 +8,9 @@ public enum NotificationType {
     GRADE_ADDED,
     REPORT_CARD_PUBLISHED,
     PROGRESS_ALERT,
-    REMINDER
+    REMINDER,
+    ABSENCE,
+    PAYMENT,
+    PAYMENT_REMINDER,
+    ADMISSION
 }
