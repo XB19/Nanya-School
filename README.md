@@ -2,6 +2,8 @@
 
 Plateforme éducative du primaire au lycée, **multi-écoles** : une seule installation accueille plusieurs établissements, chacun avec ses propres données.
 
+**Hybride** : une école peut aussi avoir un **serveur dans l'établissement**, utilisable sans Internet, qui se synchronise automatiquement avec la plateforme en ligne (voir [backend/README.md](backend/README.md#architecture-hybride--plateforme-en-ligne--serveur-local-dans-lécole)).
+
 - [backend/](backend/) — API REST Spring Boot (Java 17)
 - [frontend/](frontend/) — Interface web React + TypeScript
 
@@ -22,6 +24,8 @@ Puis ouvrir http://localhost:5173. Comptes de démo (mot de passe `password123`)
 - **Équipe plateforme** : `superadmin@nanya.school` (crée et gère les écoles)
 
 ## Fonctionnalités
+
+- **En ligne et hors ligne** : plateforme en ligne pour toutes les écoles, et serveur local facultatif dans chaque école. Les modifications faites d'un côté sont envoyées de l'autre dès que la connexion le permet ; en cas de modification des deux côtés, la plus récente l'emporte. L'équipe plateforme crée les serveurs locaux (**Écoles › Serveurs**), l'administrateur de l'école suit la synchronisation (**Synchronisation**).
 
 - **Plusieurs écoles** : chaque école a ses comptes, classes, cours, notes, finances et inscriptions, invisibles des autres. L'équipe plateforme crée les écoles (avec leur premier administrateur), suit leurs effectifs et peut les désactiver. Chaque école a son lien d'inscription en ligne (`/inscription/<code>`), sa devise et ses réglages.
 - **Pédagogie** : catalogue CP1 → Terminale, cours, leçons, exercices, évaluations corrigées automatiquement, progression, notes et bulletins, tuteur IA (fournisseur au choix du client).

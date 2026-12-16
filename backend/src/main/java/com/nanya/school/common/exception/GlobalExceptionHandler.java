@@ -68,6 +68,17 @@ public class GlobalExceptionHandler {
         return build(HttpStatus.BAD_REQUEST, msg, req, null);
     }
 
+    /** Adresse inexistante ou méthode HTTP non prévue : erreur du client, pas du serveur. */
+    @ExceptionHandler(org.springframework.web.servlet.resource.NoResourceFoundException.class)
+    public ResponseEntity<ApiError> noRoute(Exception ex, HttpServletRequest req) {
+        return build(HttpStatus.NOT_FOUND, "Adresse introuvable", req, null);
+    }
+
+    @ExceptionHandler(org.springframework.web.HttpRequestMethodNotSupportedException.class)
+    public ResponseEntity<ApiError> badMethod(Exception ex, HttpServletRequest req) {
+        return build(HttpStatus.METHOD_NOT_ALLOWED, ex.getMessage(), req, null);
+    }
+
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ApiError> other(Exception ex, HttpServletRequest req) {
         log.error("Erreur inattendue sur {}", req.getRequestURI(), ex);

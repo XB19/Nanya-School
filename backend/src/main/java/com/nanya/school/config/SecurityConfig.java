@@ -1,6 +1,7 @@
 package com.nanya.school.config;
 
 import com.nanya.school.security.JwtAuthenticationFilter;
+import com.nanya.school.sync.SyncNodeAuthFilter;
 import com.nanya.school.school.SchoolService;
 import com.nanya.school.tenant.TenantContext;
 import com.nanya.school.user.Role;
@@ -40,6 +41,7 @@ import java.util.List;
 public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtFilter;
+    private final SyncNodeAuthFilter syncNodeFilter;
 
     @Value("${nanya.cors.allowed-origins}")
     private String allowedOrigins;
@@ -65,8 +67,11 @@ public class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/api/admissions/track", "/api/admissions/required-documents").permitAll()
                         // Notifications des passerelles de paiement (signature vérifiée par PaymentGateway)
                         .requestMatchers(HttpMethod.POST, "/api/payments/gateway/callback").permitAll()
+                        // Serveurs locaux des écoles (clé secrète vérifiée par SyncNodeAuthFilter)
+                        .requestMatchers("/api/sync/node/**").hasRole("SYNC_NODE")
                         .anyRequest().authenticated())
-                .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class);
+                .addFilterBefore(jwtFilter, UsernamePasswordAuthenticationFilter.class)
+                .addFilterBefore(syncNodeFilter, JwtAuthenticationFilter.class);
         return http.build();
     }
 

@@ -1,16 +1,18 @@
-import { Building2, Copy, GraduationCap, Pencil, Plus, Power, School as SchoolIcon, Users } from 'lucide-react';
+import { Building2, Copy, GraduationCap, Pencil, Plus, Power, School as SchoolIcon, Server, Users } from 'lucide-react';
 import { useState } from 'react';
 import { api, HttpError } from '../../api/client';
-import type { School, SchoolOverview } from '../../api/types';
+import type { NewSyncNode, School, SchoolOverview, SyncNode } from '../../api/types';
 import CurrencySelect from '../../components/CurrencySelect';
 import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, StatCard } from '../../components/ui';
 import { useFetch } from '../../utils/useFetch';
+import { NodeTable } from '../admin/SyncStatusPage';
 
 /** Accueil de l'équipe plateforme : toutes les écoles hébergées, leurs effectifs, création et désactivation. */
 export default function PlatformSchools() {
   const { data, loading, error, reload } = useFetch(() => api.get<SchoolOverview[]>('/api/platform/schools'));
   const [creating, setCreating] = useState(false);
   const [editing, setEditing] = useState<School | null>(null);
+  const [nodesOf, setNodesOf] = useState<School | null>(null);
   const [copied, setCopied] = useState<string | null>(null);
   const [actionError, setActionError] = useState<string | null>(null);
 
@@ -79,6 +81,7 @@ export default function PlatformSchools() {
                         <button className="btn btn-ghost btn-sm" title={`Copier le lien d'inscription : ${publicLink(s.code)}`} onClick={() => copy(s.code)}>
                           <Copy size={15} /> {copied === s.code ? 'Copié !' : 'Lien'}
                         </button>
+                        <button className="btn btn-ghost btn-sm" title="Serveurs installés dans l'établissement (fonctionnement sans Internet)" onClick={() => setNodesOf(s)}><Server size={15} /> Serveurs</button>
                         <button className="btn btn-ghost btn-sm" title="Modifier" onClick={() => setEditing(s)}><Pencil size={15} /> Modifier</button>
                         <button className={`btn btn-sm ${s.active ? 'btn-outline' : 'btn-primary'}`} onClick={() => toggle(s)}>
                           <Power size={15} /> {s.active ? 'Désactiver' : 'Activer'}
@@ -94,6 +97,7 @@ export default function PlatformSchools() {
       </Card>
 
       {creating && <CreateSchoolModal onClose={() => setCreating(false)} onCreated={() => { setCreating(false); reload(); }} />}
+      {nodesOf && <NodesModal school={nodesOf} onClose={() => setNodesOf(null)} />}
       {editing && <EditSchoolModal school={editing} onClose={() => setEditing(null)} onSaved={() => { setEditing(null); reload(); }} />}
     </>
   );
@@ -163,6 +167,77 @@ function CreateSchoolModal({ onClose, onCreated }: { onClose: () => void; onCrea
         <Field label="Mot de passe provisoire" error={fieldErrors.adminPassword}><input className="input" type="text" value={form.adminPassword} onChange={set('adminPassword')} /></Field>
       </div>
       <p className="tiny muted mt-2">L'administrateur crée ensuite les comptes, les classes, les barèmes et les cours de son école.</p>
+    </Modal>
+  );
+}
+
+/** Serveurs locaux d'une école : création (clé affichée une seule fois), activation, dernier contact. */
+function NodesModal({ school, onClose }: { school: School; onClose: () => void }) {
+  const { data, loading, error, reload } = useFetch(() => api.get<SyncNode[]>(`/api/platform/schools/${school.id}/nodes`), [school.id]);
+  const [name, setName] = useState('');
+  const [created, setCreated] = useState<NewSyncNode | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [actionError, setActionError] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
+
+  const create = async () => {
+    setBusy(true); setActionError(null);
+    try {
+      setCreated(await api.post<NewSyncNode>(`/api/platform/schools/${school.id}/nodes`, { name: name || undefined, platformUrl: window.location.origin }));
+      setName('');
+      reload();
+    } catch (e) { setActionError(e instanceof Error ? e.message : 'Erreur'); } finally { setBusy(false); }
+  };
+
+  const toggle = async (n: SyncNode) => {
+    if (n.active && !window.confirm(`Désactiver « ${n.name} » ? Il ne pourra plus se synchroniser (ses données restent sur place).`)) return;
+    setActionError(null);
+    try { await api.patch(`/api/platform/schools/nodes/${n.nodeNumber}/active?value=${!n.active}`); reload(); }
+    catch (e) { setActionError(e instanceof Error ? e.message : 'Erreur'); }
+  };
+
+  const copy = async (text: string) => {
+    try { await navigator.clipboard.writeText(text); setCopied(true); window.setTimeout(() => setCopied(false), 2000); } catch { /* indisponible */ }
+  };
+
+  return (
+    <Modal title={`Serveurs locaux · ${school.name}`} onClose={onClose}
+      footer={<button className="btn btn-outline" onClick={onClose}>Fermer</button>}>
+      <p className="small muted mb-2">
+        Un serveur local est un ordinateur installé dans l'établissement : l'école l'utilise même sans Internet,
+        et il échange automatiquement ses données avec la plateforme dès que la connexion revient.
+      </p>
+      {actionError && <div className="mb-2"><ErrorBox message={actionError} /></div>}
+
+      {created && (
+        <div className="alert success mb-2" style={{ display: 'block' }}>
+          <strong>Serveur n° {created.node.nodeNumber} créé.</strong> Copiez cette configuration sur le serveur de l'école
+          (fichier d'environnement ou variables système) : <strong>la clé ne sera plus affichée</strong>.
+          <pre className="sync-config mt-1">{created.configuration}</pre>
+          <button className="btn btn-outline btn-sm mt-1" onClick={() => copy(created.configuration)}><Copy size={15} /> {copied ? 'Copié !' : 'Copier la configuration'}</button>
+        </div>
+      )}
+
+      {loading ? <Loader /> : error || !data ? <ErrorBox message={error ?? 'Erreur'} onRetry={reload} /> : data.length === 0 ? (
+        <Empty title="Aucun serveur local" icon={<Server />}>Cette école utilise uniquement la plateforme en ligne.</Empty>
+      ) : (
+        <div style={{ overflowX: 'auto' }}>
+          <NodeTable nodes={data} actions={(n) => (
+            <button className={`btn btn-sm ${n.active ? 'btn-outline' : 'btn-primary'}`} onClick={() => toggle(n)}>
+              <Power size={15} /> {n.active ? 'Désactiver' : 'Activer'}
+            </button>
+          )} />
+        </div>
+      )}
+
+      <div className="row mt-3" style={{ gap: 8, alignItems: 'flex-end' }}>
+        <div style={{ flex: 1 }}>
+          <Field label="Nouveau serveur">
+            <input className="input" value={name} onChange={(e) => setName(e.target.value)} placeholder="ex. Serveur de la salle informatique" />
+          </Field>
+        </div>
+        <button className="btn btn-primary" disabled={busy} onClick={create}><Plus /> {busy ? 'Création…' : 'Créer'}</button>
+      </div>
     </Modal>
   );
 }

@@ -31,3 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Serveur local (architecture hybride) ###
+data/

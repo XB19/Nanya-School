@@ -5,6 +5,9 @@ import com.nanya.school.school.dto.CreateSchoolRequest;
 import com.nanya.school.school.dto.SchoolDto;
 import com.nanya.school.school.dto.SchoolOverviewDto;
 import com.nanya.school.school.dto.SchoolRequest;
+import com.nanya.school.sync.SyncNodeService;
+import com.nanya.school.sync.dto.NewSyncNodeDto;
+import com.nanya.school.sync.dto.SyncNodeDto;
 import com.nanya.school.tenant.TenantContext;
 import com.nanya.school.user.Role;
 import com.nanya.school.user.UserService;
@@ -30,6 +33,7 @@ public class PlatformController {
     private final SchoolService schoolService;
     private final UserService userService;
     private final AdmissionService admissionService;
+    private final SyncNodeService nodeService;
 
     @Operation(summary = "Écoles de la plateforme et leurs effectifs")
     @GetMapping
@@ -54,6 +58,32 @@ public class PlatformController {
     @PutMapping("/{id}")
     public SchoolDto update(@PathVariable Long id, @Valid @RequestBody SchoolRequest req) {
         return schoolService.update(id, req);
+    }
+
+    // ----- Serveurs locaux (architecture hybride) -----
+
+    @Operation(summary = "Serveurs locaux d'une école")
+    @GetMapping("/{id}/nodes")
+    public List<SyncNodeDto> nodes(@PathVariable Long id) {
+        return nodeService.list(id);
+    }
+
+    @Operation(summary = "Autoriser un serveur local pour une école (la clé n'est affichée qu'une fois)")
+    @PostMapping("/{id}/nodes")
+    @ResponseStatus(HttpStatus.CREATED)
+    public NewSyncNodeDto addNode(@PathVariable Long id, @RequestBody java.util.Map<String, String> body,
+                                  jakarta.servlet.http.HttpServletRequest request) {
+        String platformUrl = body.getOrDefault("platformUrl", "");
+        if (platformUrl.isBlank()) {
+            platformUrl = request.getScheme() + "://" + request.getServerName() + ":" + request.getServerPort();
+        }
+        return nodeService.create(id, body.get("name"), platformUrl);
+    }
+
+    @Operation(summary = "Activer / désactiver un serveur local")
+    @PatchMapping("/nodes/{number}/active")
+    public SyncNodeDto setNodeActive(@PathVariable int number, @RequestParam boolean value) {
+        return nodeService.setActive(number, value);
     }
 
     @Operation(summary = "Activer / désactiver une école")

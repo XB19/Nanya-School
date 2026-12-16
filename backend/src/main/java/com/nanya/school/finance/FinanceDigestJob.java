@@ -5,6 +5,7 @@ import com.nanya.school.notification.NotificationService;
 import com.nanya.school.notification.NotificationType;
 import com.nanya.school.school.School;
 import com.nanya.school.school.SchoolService;
+import com.nanya.school.sync.SyncSettings;
 import com.nanya.school.tenant.TenantContext;
 import com.nanya.school.user.Role;
 import com.nanya.school.user.UserRepository;
@@ -34,9 +35,12 @@ public class FinanceDigestJob {
     private final NotificationService notificationService;
     private final SchoolService schoolService;
     private final TransactionTemplate transactionTemplate;
+    private final SyncSettings syncSettings;
 
     @Scheduled(cron = "${nanya.finance.digest-cron:0 0 18 * * *}")
     public void sendDailyDigest() {
+        // Envoyé par la plateforme seulement (sinon il arriverait en double après synchronisation).
+        if (syncSettings.isLocal()) return;
         for (School school : schoolService.all()) {
             if (!school.isActive()) continue;
             try {

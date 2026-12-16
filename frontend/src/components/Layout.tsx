@@ -1,7 +1,7 @@
 import {
   Bell, BookOpen, Bot, Building2, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
   GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Search, Settings2,
-  Sparkles, TrendingUp, UserRound, Users, Wallet,
+  RefreshCw, Sparkles, TrendingUp, UserRound, Users, Wallet,
 } from 'lucide-react';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
@@ -10,6 +10,7 @@ import type { AppNotification, Role } from '../api/types';
 import { useUser, useAuth } from '../auth/AuthContext';
 import { currentAcademicYear, roleLabel, timeAgo } from '../utils/format';
 import { Avatar } from './ui';
+import { useNodeInfo } from '../utils/useNodeInfo';
 
 interface NavItem { to: string; label: string; icon: ReactNode; roles: Role[]; end?: boolean }
 
@@ -32,12 +33,14 @@ const NAV: NavItem[] = [
   { to: '/finance', label: 'Finances', icon: <Landmark />, roles: ['ADMIN', 'ACCOUNTANT'] },
   { to: '/admin/users', label: 'Utilisateurs', icon: <Users />, roles: ['ADMIN'] },
   { to: '/admin/settings', label: 'Établissement', icon: <Building2 />, roles: ['ADMIN'] },
+  { to: '/admin/sync', label: 'Synchronisation', icon: <RefreshCw />, roles: ['ADMIN'] },
   { to: '/notifications', label: 'Notifications', icon: <Bell />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'] },
 ];
 
 export default function Layout() {
   const user = useUser();
   const { logout, school } = useAuth();
+  const node = useNodeInfo();
   const navigate = useNavigate();
   const [collapsed, setCollapsed] = useState(false);
   const [unread, setUnread] = useState(0);
@@ -101,6 +104,11 @@ export default function Layout() {
             <div>
               <strong>{school ? school.name : 'Plateforme NANYA'}</strong>
               <span>{school ? (school.city ?? 'Établissement') : 'Toutes les écoles'}</span>
+              {node?.mode === 'LOCAL' && (
+                <span className="node-local" title="Ce site fonctionne sur le serveur de l'établissement, même sans Internet, et se synchronise avec la plateforme en ligne">
+                  Serveur local n° {node.nodeId}
+                </span>
+              )}
             </div>
           </div>
         )}

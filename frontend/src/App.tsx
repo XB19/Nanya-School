@@ -8,6 +8,7 @@ import AdminUsers from './pages/admin/AdminUsers';
 import ClassDetail from './pages/admin/ClassDetail';
 import SchoolAdmin from './pages/admin/SchoolAdmin';
 import SchoolSettings from './pages/admin/SchoolSettings';
+import SyncStatusPage from './pages/admin/SyncStatusPage';
 import AdmissionDetail from './pages/admissions/AdmissionDetail';
 import Admissions from './pages/admissions/Admissions';
 import PublicAdmission, { AdmissionTrack } from './pages/admissions/PublicAdmission';
@@ -103,6 +104,7 @@ export default function App() {
         <Route path="teaching/grades" element={<Protected roles={STAFF}><TeacherGrades /></Protected>} />
         <Route path="admin/users" element={<Protected roles={['ADMIN']}><AdminUsers /></Protected>} />
         <Route path="admin/settings" element={<Protected roles={['ADMIN']}><SchoolSettings /></Protected>} />
+        <Route path="admin/sync" element={<Protected roles={['ADMIN']}><SyncStatusPage /></Protected>} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

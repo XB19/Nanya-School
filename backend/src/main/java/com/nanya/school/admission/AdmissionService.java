@@ -9,6 +9,7 @@ import com.nanya.school.notification.NotificationService;
 import com.nanya.school.notification.NotificationType;
 import com.nanya.school.school.SchoolService;
 import com.nanya.school.schoollife.SchoolClassRepository;
+import com.nanya.school.sync.SyncSettings;
 import com.nanya.school.schoollife.SchoolLifeService;
 import com.nanya.school.user.Role;
 import com.nanya.school.user.User;
@@ -41,6 +42,7 @@ public class AdmissionService {
     private final PasswordEncoder passwordEncoder;
     private final NotificationService notificationService;
     private final SchoolService schoolService;
+    private final SyncSettings syncSettings;
 
     // ------------------------------------------------------------ Pièces demandées
 
@@ -234,9 +236,12 @@ public class AdmissionService {
 
     private String nextReference(String year) {
         long n = repository.countByAcademicYear(year) + 1;
+        // Serveur local : son numéro figure dans la référence (INS-2026-L1-0004), pour ne jamais réutiliser
+        // une référence attribuée en même temps sur la plateforme.
+        String prefix = "INS-" + year.substring(0, 4) + (syncSettings.isLocal() ? "-L" + syncSettings.nodeId() : "");
         String ref;
         do {
-            ref = String.format("INS-%s-%04d", year.substring(0, 4), n++);
+            ref = String.format("%s-%04d", prefix, n++);
         } while (repository.findByReferenceIgnoreCase(ref).isPresent());
         return ref;
     }

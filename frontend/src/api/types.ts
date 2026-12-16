@@ -222,3 +222,18 @@ export interface BankLine {
   status: BankLineStatus; issue?: string; paymentId?: number; studentName?: string; receiptNumber?: string;
 }
 export interface ImportResult { batch: string; imported: number; duplicates: number; matched: number; unmatched: number; errors: string[] }
+
+// ---------------------------------------------------------------- Synchronisation (architecture hybride)
+export type SyncMode = 'CLOUD' | 'LOCAL';
+export interface NodeInfo { mode: SyncMode; nodeId: number }
+export interface SyncNode {
+  nodeNumber: number; schoolId: number; name: string; active: boolean; createdAt: string;
+  lastSeenAt?: string; lastPushAt?: string; lastPullAt?: string;
+}
+export interface NewSyncNode { node: SyncNode; key: string; configuration: string }
+export interface SyncConflict { id: number; direction: string; message: string; occurredAt: string }
+export interface SyncStatus {
+  mode: SyncMode; nodeId: number; schoolName?: string; initialized: boolean;
+  lastAttemptAt?: string; lastSuccessAt?: string; lastError?: string; pendingChanges: number;
+  nodes: SyncNode[]; conflicts: SyncConflict[]; conflictCount: number;
+}

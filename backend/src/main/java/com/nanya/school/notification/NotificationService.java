@@ -80,7 +80,14 @@ public class NotificationService {
     }
 
     public int markAllRead(User user) {
-        return repository.markAllRead(user.getId(), Instant.now());
+        // Entité par entité (et non une requête de masse) : chaque changement est noté pour la synchronisation.
+        Instant now = Instant.now();
+        var unread = repository.findByRecipientIdAndReadFalse(user.getId());
+        unread.forEach(n -> {
+            n.setRead(true);
+            n.setReadAt(now);
+        });
+        return unread.size();
     }
 
     public void delete(User user, Long id) {

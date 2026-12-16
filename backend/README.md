@@ -56,6 +56,54 @@ sont communs à toutes les écoles et modifiables par la plateforme seulement.
 - Les traitements sans utilisateur (inscription publique, récapitulatif quotidien, passerelle de paiement,
   données de démo) fixent l'école explicitement avec `TenantContext.callAs(...)`, hors transaction.
 
+## Architecture hybride : plateforme en ligne + serveur local dans l'école
+
+Une école peut travailler **sur la plateforme en ligne**, **sur un serveur installé dans l'établissement**
+(utilisable sans Internet), ou les deux à la fois : les données se synchronisent automatiquement.
+
+```
+   Plateforme en ligne (mode cloud, serveur n° 0)  ◄──── Internet, quand il y en a ────►  Serveur local de l'école (mode local, n° 1, 2…)
+   toutes les écoles                                     envoi / réception toutes les 60 s     une seule école, fonctionne hors ligne
+```
+
+### Installer un serveur local
+
+1. Sur la plateforme, le super-administrateur ouvre **Écoles › Serveurs** pour l'école et crée un serveur.
+   La configuration est affichée **une seule fois** (la plateforme ne garde qu'une empreinte de la clé) :
+   ```
+   SPRING_PROFILES_ACTIVE=local
+   SYNC_CLOUD_URL=https://plateforme.exemple
+   SYNC_NODE_ID=1
+   SYNC_NODE_KEY=…
+   ```
+2. Sur l'ordinateur de l'école, lancer le backend avec ces variables (et `CORS_ORIGINS` = l'adresse où le
+   frontend est servi dans l'école, par ex. `http://192.168.1.10:5173`). Base H2 conservée dans `./data`
+   (ou PostgreSQL via `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`). Aucune donnée de démonstration n'est créée.
+3. Au premier démarrage, le serveur récupère une **copie complète** des données de l'école ; ensuite il envoie ses
+   modifications et reçoit celles de la plateforme toutes les `SYNC_INTERVAL_MS` (60 s par défaut).
+   L'administrateur de l'école suit l'état dans **Synchronisation** (dernier échange, modifications en attente,
+   conflits, bouton « Synchroniser maintenant »).
+
+### Fonctionnement
+
+- **Identifiants sans collision** : chaque identifiant se termine par le numéro du serveur qui l'a créé
+  (`identifiant = compteur × 1000 + n° du serveur`, voir `sync/NodeIdGenerator`). Une donnée créée hors ligne
+  garde le même identifiant partout.
+- **Journal des modifications** (`sync_journal`) : chaque création, modification ou suppression est notée
+  dans la même transaction (écouteurs Hibernate, `sync/SyncJournalListener`), avec le serveur d'origine, pour ne
+  pas renvoyer une donnée à celui qui l'a envoyée.
+- **Échanges** (`/api/sync/node/**`, authentifiés par les en-têtes `X-Nanya-Node` / `X-Nanya-Key`) :
+  `GET /snapshot` (copie initiale), `POST /changes` (envoi), `GET /changes?cursor=` (réception, par pages de 500).
+- **Conflits** : si la même donnée a été modifiée des deux côtés, **la modification la plus récente l'emporte**
+  (`updatedAt`). Une donnée impossible à enregistrer (ex. email déjà pris) est mise de côté dans
+  `sync_conflicts`, sans bloquer les autres. Les données arrivent dans n'importe quel ordre : celles qui
+  dépendent d'une autre attendent qu'elle soit enregistrée.
+- **Réservé à la plateforme** : niveaux, matières et fiche de l'école (refusés s'ils viennent d'un serveur local),
+  récapitulatif financier quotidien et passerelle de paiement en ligne.
+- Les références d'inscription créées sur un serveur local portent son numéro (`INS-2026-L1-0001`) pour rester uniques.
+- Désactiver un serveur (`PATCH /api/platform/schools/nodes/{n}/active?value=false`) coupe ses échanges ;
+  ses données restent sur place et repartent à sa réactivation.
+
 ## Authentification
 
 `POST /api/auth/login` → `{ token }`, puis en-tête `Authorization: Bearer <token>` sur chaque requête.
@@ -140,6 +188,11 @@ Le fournisseur appelle `POST /api/payments/gateway/callback` ; le paiement décl
 |---|---|---|
 | `nanya.finance.currency` (`FINANCE_CURRENCY`) | `FCFA` | Devise proposée à la création d'une école (chaque école règle ensuite la sienne) |
 | `nanya.finance.digest-cron` (`FINANCE_DIGEST_CRON`) | `0 0 18 * * *` | Heure du récapitulatif financier |
+| `nanya.sync.mode` (`SYNC_MODE`) | `cloud` | `cloud` = plateforme en ligne, `local` = serveur d'une école (profil `local`) |
+| `nanya.sync.node-id` (`SYNC_NODE_ID`) | `0` | Numéro du serveur (0 pour la plateforme, 1 à 999 pour un serveur local) |
+| `nanya.sync.cloud-url` (`SYNC_CLOUD_URL`) | — | Adresse de la plateforme (serveur local) |
+| `nanya.sync.node-key` (`SYNC_NODE_KEY`) | — | Clé du serveur local, donnée par la plateforme |
+| `nanya.sync.interval-ms` (`SYNC_INTERVAL_MS`) | `60000` | Fréquence de synchronisation |
 
 ## Structure
 
@@ -159,6 +212,7 @@ src/main/java/com/nanya/school
 ├── school/        écoles, réglages de l'établissement, administration de la plateforme
 ├── schoollife/    classes, emploi du temps, appel, présences
 ├── security/      JWT
+├── sync/          architecture hybride : identifiants, journal, synchronisation plateforme ⇄ serveur local
 ├── tenant/        école courante et filtrage automatique des données par école
 ├── tutor/         tuteur IA (conversations + point d'extension AiTutorClient)
 └── user/          utilisateurs, rôles, règles d'accès

@@ -1,11 +1,7 @@
 package com.nanya.school.notification;
 
 import org.springframework.data.jpa.repository.JpaRepository;
-import org.springframework.data.jpa.repository.Modifying;
-import org.springframework.data.jpa.repository.Query;
-import org.springframework.data.repository.query.Param;
 
-import java.time.Instant;
 import java.util.List;
 
 public interface NotificationRepository extends JpaRepository<Notification, Long> {
@@ -16,7 +12,5 @@ public interface NotificationRepository extends JpaRepository<Notification, Long
 
     long countByRecipientIdAndReadFalse(Long recipientId);
 
-    @Modifying
-    @Query("update Notification n set n.read = true, n.readAt = :now where n.recipient.id = :uid and n.read = false")
-    int markAllRead(@Param("uid") Long recipientId, @Param("now") Instant now);
+    List<Notification> findByRecipientIdAndReadFalse(Long recipientId);
 }
