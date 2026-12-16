@@ -1,6 +1,6 @@
 package com.nanya.school.catalog;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -15,7 +15,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Course extends BaseEntity {
+public class Course extends TenantEntity {
 
     @Column(nullable = false)
     private String title;

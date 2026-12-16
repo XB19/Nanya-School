@@ -1,6 +1,6 @@
 package com.nanya.school.tutor;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.tutor.ai.AiTutorClient;
 import jakarta.persistence.*;
 import lombok.*;
@@ -12,7 +12,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class TutorMessage extends BaseEntity {
+public class TutorMessage extends TenantEntity {
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "conversation_id")

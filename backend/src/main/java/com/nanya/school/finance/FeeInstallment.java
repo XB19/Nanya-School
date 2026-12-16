@@ -1,6 +1,6 @@
 package com.nanya.school.finance;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -14,7 +14,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class FeeInstallment extends BaseEntity {
+public class FeeInstallment extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "schedule_id")

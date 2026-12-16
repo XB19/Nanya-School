@@ -1,6 +1,6 @@
 package com.nanya.school.catalog;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -12,7 +12,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Resource extends BaseEntity {
+public class Resource extends TenantEntity {
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "course_id")

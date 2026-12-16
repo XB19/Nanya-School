@@ -12,6 +12,9 @@ const DEMO = [
   { label: 'Admin', email: 'admin@nanya.school' },
   { label: 'Service financier', email: 'comptable@nanya.school' },
   { label: 'Enseignant 2', email: 'prof2@nanya.school' },
+  { label: 'Admin · Lycée L\'Espoir', email: 'admin@espoir.school' },
+  { label: 'Élève · Lycée L\'Espoir', email: 'eleve@espoir.school' },
+  { label: 'Plateforme NANYA', email: 'superadmin@nanya.school' },
 ];
 
 export default function Login() {

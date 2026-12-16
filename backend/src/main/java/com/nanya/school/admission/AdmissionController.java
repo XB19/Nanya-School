@@ -1,6 +1,8 @@
 package com.nanya.school.admission;
 
 import com.nanya.school.admission.dto.*;
+import com.nanya.school.school.SchoolService;
+import com.nanya.school.tenant.TenantContext;
 import com.nanya.school.user.CurrentUserService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -21,27 +23,35 @@ public class AdmissionController {
 
     private final AdmissionService service;
     private final CurrentUserService currentUser;
+    private final SchoolService schoolService;
 
-    // ----- Public (sans compte) -----
+    // ----- Public (sans compte) : l'école est désignée par son code (paramètre « school ») -----
 
-    @Operation(summary = "[Public] Pièces à fournir pour une inscription")
+    @Operation(summary = "[Public] Pièces à fournir pour une inscription dans une école")
     @GetMapping("/required-documents")
-    public List<RequiredDocumentDto> requiredDocuments() {
-        return service.requiredDocuments(true);
+    public List<RequiredDocumentDto> requiredDocuments(@RequestParam String school) {
+        return TenantContext.callAs(schoolId(school), () -> service.requiredDocuments(true));
     }
 
-    @Operation(summary = "[Public] Déposer une demande d'inscription en ligne")
+    @Operation(summary = "[Public] Déposer une demande d'inscription en ligne dans une école")
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public AdmissionTrackingDto submit(@Valid @RequestBody AdmissionRequest req) {
-        AdmissionDto dto = service.submit(req, "EN_LIGNE");
-        return service.track(dto.reference(), dto.guardianEmail());
+    public AdmissionTrackingDto submit(@RequestParam String school, @Valid @RequestBody AdmissionRequest req) {
+        return TenantContext.callAs(schoolId(school), () -> {
+            AdmissionDto dto = service.submit(req, "EN_LIGNE");
+            return service.track(dto.reference(), dto.guardianEmail());
+        });
     }
 
-    @Operation(summary = "[Public] Suivre un dossier (référence + email du responsable)")
+    @Operation(summary = "[Public] Suivre un dossier (école + référence + email du responsable)")
     @GetMapping("/track")
-    public AdmissionTrackingDto track(@RequestParam String reference, @RequestParam String email) {
-        return service.track(reference, email);
+    public AdmissionTrackingDto track(@RequestParam String school, @RequestParam String reference,
+                                      @RequestParam String email) {
+        return TenantContext.callAs(schoolId(school), () -> service.track(reference, email));
+    }
+
+    private long schoolId(String code) {
+        return schoolService.activeByCode(code).getId();
     }
 
     // ----- Administration -----

@@ -1,6 +1,6 @@
 package com.nanya.school.finance;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -15,7 +15,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class BankStatementLine extends BaseEntity {
+public class BankStatementLine extends TenantEntity {
 
     @Column(nullable = false)
     private String batch;

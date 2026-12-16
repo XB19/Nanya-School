@@ -1,7 +1,7 @@
 package com.nanya.school.progress;
 
 import com.nanya.school.catalog.Lesson;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -15,7 +15,7 @@ import java.time.Instant;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class LessonProgress extends BaseEntity {
+public class LessonProgress extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "student_id")

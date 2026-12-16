@@ -1,6 +1,6 @@
 package com.nanya.school.evaluation;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -17,7 +17,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Submission extends BaseEntity {
+public class Submission extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "assessment_id")

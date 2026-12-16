@@ -14,6 +14,7 @@ import CourseCard from '../components/CourseCard';
 import ProgressTracks from '../components/ProgressTracks';
 import { Avatar, Badge, Card, Empty, ErrorBox, Loader, ProgressBar, StatCard } from '../components/ui';
 import FinanceDashboard from './finance/FinanceDashboard';
+import PlatformSchools from './platform/PlatformSchools';
 import { assessmentTypeLabel, fmtDateTime, fmtScore, mention } from '../utils/format';
 import { useFetch } from '../utils/useFetch';
 
@@ -22,6 +23,7 @@ export default function Home() {
   if (user.role === 'STUDENT') return <StudentHome user={user} />;
   if (user.role === 'PARENT') return <ParentHome user={user} />;
   if (user.role === 'ACCOUNTANT') return <AccountantHome user={user} />;
+  if (user.role === 'SUPER_ADMIN') return <PlatformSchools />;
   return <StaffHome user={user} />;
 }
 
@@ -218,7 +220,7 @@ function StaffHome({ user }: { user: User }) {
 
   return (
     <>
-      <Welcome user={user} subtitle={user.role === 'ADMIN' ? "Vue d'ensemble de la plateforme." : 'Vos cours, vos élèves et les copies à corriger.'}
+      <Welcome user={user} subtitle={user.role === 'ADMIN' ? "Vue d'ensemble de l'établissement." : 'Vos cours, vos élèves et les copies à corriger.'}
         action={{ to: '/teaching/courses', label: 'Gérer les cours' }} />
 
       <div className="grid grid-4">

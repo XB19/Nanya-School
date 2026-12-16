@@ -22,6 +22,9 @@ public class UserService {
 
     @Transactional
     public User create(CreateUserRequest req) {
+        if (req.role() == Role.SUPER_ADMIN) {
+            throw new BadRequestException("Un compte plateforme ne peut pas être créé depuis une école");
+        }
         if (userRepository.existsByEmailIgnoreCase(req.email())) {
             throw new BadRequestException("Un compte existe déjà avec cet email");
         }

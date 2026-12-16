@@ -5,6 +5,7 @@ import type {
 
 export const roleLabel: Record<Role, string> = {
   ADMIN: 'Administrateur', TEACHER: 'Enseignant', STUDENT: 'Élève', PARENT: 'Parent', ACCOUNTANT: 'Service financier',
+  SUPER_ADMIN: 'Plateforme NANYA',
 };
 
 export const termLabel: Record<Term, string> = {

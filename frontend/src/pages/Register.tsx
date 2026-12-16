@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { api, HttpError } from '../api/client';
 import type { Level } from '../api/types';
 import { useAuth } from '../auth/AuthContext';
+import SchoolSelect from '../components/SchoolSelect';
 import { ErrorBox, Field } from '../components/ui';
 import AuthHero from './AuthHero';
 
@@ -12,7 +13,7 @@ export default function Register() {
   const navigate = useNavigate();
   const [levels, setLevels] = useState<Level[]>([]);
   const [form, setForm] = useState({
-    firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT', levelId: '', birthDate: '',
+    firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT', levelId: '', birthDate: '', schoolCode: '',
   });
   const [error, setError] = useState<string | null>(null);
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
@@ -55,6 +56,9 @@ export default function Register() {
             <button type="button" className={`tab ${form.role === 'STUDENT' ? 'active' : ''}`} onClick={() => setForm({ ...form, role: 'STUDENT' })}>Je suis élève</button>
             <button type="button" className={`tab ${form.role === 'PARENT' ? 'active' : ''}`} onClick={() => setForm({ ...form, role: 'PARENT' })}>Je suis parent</button>
           </div>
+          <Field label="Établissement" error={fieldErrors.schoolCode}>
+            <SchoolSelect value={form.schoolCode} onChange={(schoolCode) => setForm((f) => ({ ...f, schoolCode }))} />
+          </Field>
           <div className="form-grid">
             <Field label="Prénom" error={fieldErrors.firstName}><input className="input" required value={form.firstName} onChange={set('firstName')} /></Field>
             <Field label="Nom" error={fieldErrors.lastName}><input className="input" required value={form.lastName} onChange={set('lastName')} /></Field>

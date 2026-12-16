@@ -1,4 +1,4 @@
-export type Role = 'ADMIN' | 'TEACHER' | 'STUDENT' | 'PARENT' | 'ACCOUNTANT';
+export type Role = 'ADMIN' | 'TEACHER' | 'STUDENT' | 'PARENT' | 'ACCOUNTANT' | 'SUPER_ADMIN';
 export type Cycle = 'PRIMAIRE' | 'COLLEGE' | 'LYCEE';
 export type Term = 'TRIMESTRE_1' | 'TRIMESTRE_2' | 'TRIMESTRE_3';
 
@@ -178,6 +178,15 @@ export type BankLineStatus = 'NON_RAPPROCHE' | 'RAPPROCHE' | 'IGNORE';
 export type AccountStatus = 'SANS_BAREME' | 'SOLDE' | 'A_JOUR' | 'EN_RETARD';
 export type InstallmentState = 'PAYEE' | 'PARTIELLE' | 'EN_RETARD' | 'A_VENIR';
 
+/** Établissement hébergé sur la plateforme. */
+export interface School {
+  id: number; name: string; code: string; city?: string; address?: string; phone?: string; email?: string;
+  currency: string; studentEmailDomain: string; active: boolean;
+  /** Barèmes ou paiements déjà saisis : changer de monnaie ne les convertit pas. */
+  hasFinancialData: boolean;
+}
+export interface PublicSchool { code: string; name: string; city?: string }
+export interface SchoolOverview { school: School; students: number; teachers: number; parents: number; staff: number }
 export interface FinanceSettings { currency: string; gatewayName: string; gatewayAvailable: boolean }
 export interface FeeSchedule {
   id: number; label: string; levelId: number; levelName: string; academicYear: string; totalAmount: number;

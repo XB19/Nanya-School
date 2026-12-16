@@ -1,7 +1,7 @@
 package com.nanya.school.schoollife;
 
 import com.nanya.school.catalog.Subject;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -17,7 +17,7 @@ import java.time.LocalTime;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class ScheduleSlot extends BaseEntity {
+public class ScheduleSlot extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "school_class_id")

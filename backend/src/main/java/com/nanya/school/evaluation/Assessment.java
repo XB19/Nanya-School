@@ -1,7 +1,7 @@
 package com.nanya.school.evaluation;
 
 import com.nanya.school.catalog.Course;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.common.Term;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
@@ -19,7 +19,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Assessment extends BaseEntity {
+public class Assessment extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "course_id")

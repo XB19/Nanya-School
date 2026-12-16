@@ -1,7 +1,7 @@
 package com.nanya.school.user;
 
 import com.nanya.school.catalog.Level;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 import org.springframework.security.core.GrantedAuthority;
@@ -21,7 +21,7 @@ import java.util.Set;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class User extends BaseEntity implements UserDetails {
+public class User extends TenantEntity implements UserDetails {
 
     @Column(nullable = false)
     private String firstName;

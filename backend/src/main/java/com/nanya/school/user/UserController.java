@@ -34,13 +34,14 @@ public class UserController {
         return UserResponse.from(userService.updateProfile(currentUser.get(), req));
     }
 
-    @Operation(summary = "Lister les utilisateurs (filtre optionnel par rôle)")
+    @Operation(summary = "Changer son mot de passe")
     @PatchMapping("/me/password")
     @ResponseStatus(HttpStatus.NO_CONTENT)
     public void changePassword(@Valid @RequestBody com.nanya.school.user.dto.ChangePasswordRequest req) {
         userService.changePassword(currentUser.get(), req.currentPassword(), req.newPassword());
     }
 
+    @Operation(summary = "Lister les utilisateurs (filtre optionnel par rôle)")
     @GetMapping
     @PreAuthorize("hasAnyRole('ADMIN','TEACHER')")
     public List<UserResponse> list(@RequestParam(required = false) Role role) {

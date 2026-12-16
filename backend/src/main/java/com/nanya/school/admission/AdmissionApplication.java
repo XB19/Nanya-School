@@ -1,7 +1,7 @@
 package com.nanya.school.admission;
 
 import com.nanya.school.catalog.Level;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -13,16 +13,17 @@ import java.util.List;
 
 /** Dossier d'inscription déposé en ligne ou au guichet. */
 @Entity
-@Table(name = "admission_applications")
+@Table(name = "admission_applications",
+        uniqueConstraints = @UniqueConstraint(columnNames = {"school_id", "reference"}))
 @Getter
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class AdmissionApplication extends BaseEntity {
+public class AdmissionApplication extends TenantEntity {
 
-    /** Numéro de dossier communiqué à la famille (ex. INS-2026-0007). */
-    @Column(nullable = false, unique = true)
+    /** Numéro de dossier communiqué à la famille (ex. INS-2026-0007), unique dans l'école. */
+    @Column(nullable = false)
     private String reference;
 
     @Column(name = "academic_year", nullable = false)

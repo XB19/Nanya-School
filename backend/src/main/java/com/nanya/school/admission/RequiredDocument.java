@@ -1,6 +1,6 @@
 package com.nanya.school.admission;
 
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -12,7 +12,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class RequiredDocument extends BaseEntity {
+public class RequiredDocument extends TenantEntity {
 
     @Column(nullable = false)
     private String label;

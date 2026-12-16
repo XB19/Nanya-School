@@ -3,7 +3,9 @@ package com.nanya.school.auth;
 import com.nanya.school.auth.dto.AuthResponse;
 import com.nanya.school.auth.dto.LoginRequest;
 import com.nanya.school.auth.dto.RegisterRequest;
+import com.nanya.school.school.SchoolService;
 import com.nanya.school.security.JwtService;
+import com.nanya.school.tenant.TenantContext;
 import com.nanya.school.user.Role;
 import com.nanya.school.user.User;
 import com.nanya.school.user.UserService;
@@ -27,13 +29,16 @@ public class AuthController {
     private final AuthenticationManager authenticationManager;
     private final JwtService jwtService;
     private final UserService userService;
+    private final SchoolService schoolService;
 
     @Operation(summary = "Créer un compte élève ou parent")
     @PostMapping("/register")
     @ResponseStatus(HttpStatus.CREATED)
     public AuthResponse register(@Valid @RequestBody RegisterRequest req) {
-        User user = userService.create(new CreateUserRequest(req.firstName(), req.lastName(), req.email(),
-                req.password(), req.phone(), Role.valueOf(req.role()), req.birthDate(), req.levelId()));
+        long schoolId = schoolService.activeByCode(req.schoolCode()).getId();
+        User user = TenantContext.callAs(schoolId, () -> userService.create(new CreateUserRequest(req.firstName(),
+                req.lastName(), req.email(), req.password(), req.phone(), Role.valueOf(req.role()), req.birthDate(),
+                req.levelId())));
         return toResponse(user);
     }
 

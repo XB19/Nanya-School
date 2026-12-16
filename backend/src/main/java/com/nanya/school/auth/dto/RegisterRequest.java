@@ -13,5 +13,7 @@ public record RegisterRequest(
         String phone,
         @NotNull @Pattern(regexp = "STUDENT|PARENT", message = "Le rôle doit être STUDENT ou PARENT") String role,
         LocalDate birthDate,
-        Long levelId) {
+        Long levelId,
+        /** Code de l'établissement choisi. */
+        @NotBlank(message = "Choisissez un établissement") String schoolCode) {
 }

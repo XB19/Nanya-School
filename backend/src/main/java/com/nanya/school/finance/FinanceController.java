@@ -186,7 +186,12 @@ public class FinanceController {
     @PostMapping("/payments/gateway/callback")
     public ResponseEntity<Map<String, Object>> gatewayCallback(@RequestHeader Map<String, String> headers,
                                                                @RequestBody(required = false) String body) {
-        return reconciliationService.gatewayCallback(headers, body == null ? "" : body)
+        // Requête sans utilisateur : on retrouve d'abord l'école du paiement, puis on le valide dans cette école.
+        var confirmation = reconciliationService.verifyGatewayCallback(headers, body == null ? "" : body);
+        var schoolId = confirmation.flatMap(c ->
+                com.nanya.school.tenant.TenantContext.callAsRoot(() -> reconciliationService.schoolOfGatewayPayment(c)));
+        return schoolId.flatMap(id -> com.nanya.school.tenant.TenantContext.callAs(id,
+                        () -> reconciliationService.confirmGatewayPayment(confirmation.get())))
                 .<ResponseEntity<Map<String, Object>>>map(p -> ResponseEntity.ok(Map.of("status", "VALIDE", "paymentId", p.id())))
                 .orElseGet(() -> ResponseEntity.accepted().body(Map.of("status", "IGNORE")));
     }

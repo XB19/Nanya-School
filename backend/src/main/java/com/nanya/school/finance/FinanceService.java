@@ -12,11 +12,11 @@ import com.nanya.school.finance.dto.StudentAccountDto.InstallmentState;
 import com.nanya.school.notification.NotificationService;
 import com.nanya.school.notification.NotificationType;
 import com.nanya.school.user.Role;
+import com.nanya.school.school.SchoolService;
 import com.nanya.school.user.StudentAccessService;
 import com.nanya.school.user.User;
 import com.nanya.school.user.UserRepository;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -42,11 +42,11 @@ public class FinanceService {
     private final StudentAccessService accessService;
     private final NotificationService notificationService;
 
-    @Value("${nanya.finance.currency:FCFA}")
-    private String currency;
+    private final SchoolService schoolService;
 
+    /** Devise de l'école courante. */
     public String currency() {
-        return currency;
+        return schoolService.currentCurrency();
     }
 
     // ------------------------------------------------------------------ Barèmes
@@ -61,8 +61,8 @@ public class FinanceService {
         String year = AcademicYear.orCurrent(req.academicYear());
         long sum = req.installments().stream().mapToLong(FeeScheduleRequest.Installment::amount).sum();
         if (sum != req.totalAmount()) {
-            throw new BadRequestException("La somme des tranches (" + Money.fmt(sum, currency)
-                    + ") doit être égale au total (" + Money.fmt(req.totalAmount(), currency) + ")");
+            throw new BadRequestException("La somme des tranches (" + Money.fmt(sum, currency())
+                    + ") doit être égale au total (" + Money.fmt(req.totalAmount(), currency()) + ")");
         }
         var dates = req.installments().stream().map(FeeScheduleRequest.Installment::dueDate).toList();
         for (int i = 1; i < dates.size(); i++) {
@@ -169,7 +169,7 @@ public class FinanceService {
         p.setValidatedBy(staff);
         p.setValidatedAt(Instant.now());
         notificationService.notifyStudentAndParents(p.getStudent(), NotificationType.PAYMENT, "Paiement non confirmé",
-                "Le paiement de " + Money.fmt(p.getAmount(), currency)
+                "Le paiement de " + Money.fmt(p.getAmount(), currency())
                         + (p.getReference() != null ? " (réf. " + p.getReference() + ")" : "")
                         + " n'a pas pu être confirmé : " + p.getRejectionReason()
                         + ". Rapprochez-vous du service financier.", "/fees");
@@ -189,8 +189,8 @@ public class FinanceService {
                 paymentRepository.findByStudentIdAndAcademicYearOrderByPaymentDateDescIdDesc(student.getId(),
                         p.getAcademicYear()), LocalDate.now()).balance();
         notificationService.notifyStudentAndParents(student, NotificationType.PAYMENT, "Paiement reçu",
-                "Paiement de " + Money.fmt(p.getAmount(), currency) + " confirmé (reçu " + p.getReceiptNumber() + "). "
-                        + (balance > 0 ? "Reste à payer : " + Money.fmt(balance, currency) + "." : "Scolarité soldée. Merci !"),
+                "Paiement de " + Money.fmt(p.getAmount(), currency()) + " confirmé (reçu " + p.getReceiptNumber() + "). "
+                        + (balance > 0 ? "Reste à payer : " + Money.fmt(balance, currency()) + "." : "Scolarité soldée. Merci !"),
                 "/receipts/" + p.getId());
     }
 
@@ -234,8 +234,8 @@ public class FinanceService {
             User s = loadStudent(r.studentId());
             notificationService.notifyStudentAndParents(s, NotificationType.PAYMENT_REMINDER,
                     "Rappel : frais de scolarité",
-                    "Un montant de " + Money.fmt(r.overdue(), currency) + " est échu et reste à régler. "
-                            + "Reste total de l'année : " + Money.fmt(r.balance(), currency) + ".", "/fees");
+                    "Un montant de " + Money.fmt(r.overdue(), currency()) + " est échu et reste à régler. "
+                            + "Reste total de l'année : " + Money.fmt(r.balance(), currency()) + ".", "/fees");
         }
         return rows.size();
     }
@@ -284,7 +284,7 @@ public class FinanceService {
         }
         double rate = expected == 0 ? 0 : Math.round(1000.0 * collectedYear / expected) / 10.0;
 
-        return new FinanceReportDto(from, to, year, currency, period.stream().mapToLong(Payment::getAmount).sum(),
+        return new FinanceReportDto(from, to, year, currency(), period.stream().mapToLong(Payment::getAmount).sum(),
                 period.size(), byMethod,
                 levels.entrySet().stream().map(e -> new FinanceReportDto.Amount(e.getKey(), e.getValue()[0], e.getValue()[1])).toList(),
                 days.entrySet().stream().map(e -> new FinanceReportDto.Amount(e.getKey().toString(), e.getValue()[0], e.getValue()[1])).toList(),
@@ -304,7 +304,7 @@ public class FinanceService {
         String levelName = s.getLevel() != null ? s.getLevel().getName() : null;
         String className = s.getSchoolClass() != null ? s.getSchoolClass().getName() : null;
         if (schedule == null) {
-            return new StudentAccountDto(s.getId(), s.getFullName(), levelName, className, year, currency, null, 0,
+            return new StudentAccountDto(s.getId(), s.getFullName(), levelName, className, year, currency(), null, 0,
                     paid, pending, 0, 0, 0, AccountStatus.SANS_BAREME, List.of(), paymentDtos);
         }
         long remaining = paid;
@@ -326,7 +326,7 @@ public class FinanceService {
         long overdue = Math.max(0, dueToDate - paid);
         AccountStatus status = balance == 0 ? AccountStatus.SOLDE
                 : overdue > 0 ? AccountStatus.EN_RETARD : AccountStatus.A_JOUR;
-        return new StudentAccountDto(s.getId(), s.getFullName(), levelName, className, year, currency,
+        return new StudentAccountDto(s.getId(), s.getFullName(), levelName, className, year, currency(),
                 FeeScheduleDto.from(schedule), total, paid, pending, balance, dueToDate, overdue, status, inst,
                 paymentDtos);
     }
@@ -352,7 +352,7 @@ public class FinanceService {
         if (req.amount() > left) {
             throw new BadRequestException(left <= 0
                     ? "La scolarité de " + student.getFullName() + " est déjà entièrement réglée (ou en cours de vérification)"
-                    : "Le montant dépasse le reste à payer (" + Money.fmt(left, currency) + ")");
+                    : "Le montant dépasse le reste à payer (" + Money.fmt(left, currency()) + ")");
         }
         return Payment.builder().student(student).academicYear(year).amount(req.amount()).method(req.method())
                 .reference(req.reference() != null && !req.reference().isBlank() ? req.reference().trim() : null)

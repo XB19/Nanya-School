@@ -7,13 +7,13 @@ import com.nanya.school.common.exception.BadRequestException;
 import com.nanya.school.common.exception.ResourceNotFoundException;
 import com.nanya.school.notification.NotificationService;
 import com.nanya.school.notification.NotificationType;
+import com.nanya.school.school.SchoolService;
 import com.nanya.school.schoollife.SchoolClassRepository;
 import com.nanya.school.schoollife.SchoolLifeService;
 import com.nanya.school.user.Role;
 import com.nanya.school.user.User;
 import com.nanya.school.user.UserRepository;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -40,9 +40,7 @@ public class AdmissionService {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final NotificationService notificationService;
-
-    @Value("${nanya.admission.student-email-domain:eleve.nanya.school}")
-    private String studentEmailDomain;
+    private final SchoolService schoolService;
 
     // ------------------------------------------------------------ Pièces demandées
 
@@ -51,6 +49,18 @@ public class AdmissionService {
         var list = activeOnly ? documentRepository.findByActiveTrueOrderByPositionAscIdAsc()
                 : documentRepository.findAllByOrderByPositionAscIdAsc();
         return list.stream().map(RequiredDocumentDto::from).toList();
+    }
+
+    /** Pièces habituelles, proposées à une école nouvellement créée (modifiables ensuite). */
+    public void createDefaultDocuments() {
+        if (documentRepository.count() > 0) return;
+        String[][] docs = {{"Acte de naissance", "true"}, {"Bulletins de l'année précédente", "true"},
+                {"Certificat de scolarité / exeat", "true"}, {"2 photos d'identité", "true"},
+                {"Carnet de vaccination", "false"}};
+        for (int i = 0; i < docs.length; i++) {
+            documentRepository.save(RequiredDocument.builder().label(docs[i][0])
+                    .mandatory(Boolean.parseBoolean(docs[i][1])).position(i + 1).build());
+        }
     }
 
     public RequiredDocumentDto saveDocument(Long id, RequiredDocumentDto dto) {
@@ -170,6 +180,10 @@ public class AdmissionService {
             throw new BadRequestException("L'email du responsable (" + a.getGuardianEmail()
                     + ") est déjà utilisé par un compte qui n'est pas un compte parent");
         }
+        if (parent == null && userRepository.existsByEmailIgnoreCase(a.getGuardianEmail())) {
+            throw new BadRequestException("L'email du responsable (" + a.getGuardianEmail()
+                    + ") est déjà utilisé dans un autre établissement : indiquez une autre adresse");
+        }
         if (parent == null) {
             parentPassword = randomPassword();
             parent = userRepository.save(User.builder()
@@ -228,6 +242,7 @@ public class AdmissionService {
     }
 
     private String generateStudentEmail(AdmissionApplication a) {
+        String studentEmailDomain = schoolService.current().getStudentEmailDomain();
         String base = slug(a.getStudentFirstName()) + "." + slug(a.getStudentLastName());
         String email = base + "@" + studentEmailDomain;
         for (int i = 2; userRepository.existsByEmailIgnoreCase(email); i++) {

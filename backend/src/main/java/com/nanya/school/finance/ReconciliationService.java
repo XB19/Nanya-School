@@ -119,13 +119,30 @@ public class ReconciliationService {
     }
 
     /** Notification d'une passerelle de paiement : valide le paiement déclaré portant la même référence. */
-    public Optional<PaymentDto> gatewayCallback(Map<String, String> headers, String body) {
-        var confirmation = gateway.verifyCallback(headers, body);
-        if (confirmation.isEmpty()) return Optional.empty();
-        String key = FinanceService.referenceKey(confirmation.get().reference());
-        if (key == null) return Optional.empty();
-        return paymentRepository.findByReferenceKeyAndStatusNot(key, PaymentStatus.REJETE).stream()
-                .filter(p -> p.getStatus() == PaymentStatus.EN_ATTENTE && p.getAmount() == confirmation.get().amount())
+    /** Vérifie la notification d'une passerelle (signature) : sans transaction ni école. */
+    @Transactional(propagation = org.springframework.transaction.annotation.Propagation.NOT_SUPPORTED)
+    public Optional<PaymentGateway.GatewayConfirmation> verifyGatewayCallback(Map<String, String> headers, String body) {
+        return gateway.verifyCallback(headers, body);
+    }
+
+    /**
+     * École du paiement en attente visé par la confirmation (à appeler avec l'école « plateforme », qui voit
+     * toutes les écoles). Vide si aucun paiement ne correspond, ou si plusieurs écoles ont un paiement
+     * correspondant (cas ambigu laissé au rapprochement manuel).
+     */
+    @Transactional(readOnly = true)
+    public Optional<Long> schoolOfGatewayPayment(PaymentGateway.GatewayConfirmation confirmation) {
+        List<Long> schools = gatewayCandidates(confirmation).stream().map(Payment::getSchoolId).distinct().toList();
+        if (schools.size() > 1) {
+            log.warn("Confirmation de passerelle {} ambiguë : paiements correspondants dans {} écoles",
+                    confirmation.reference(), schools.size());
+        }
+        return schools.size() == 1 ? Optional.of(schools.get(0)) : Optional.empty();
+    }
+
+    /** Valide le paiement visé par la confirmation, dans l'école courante. */
+    public Optional<PaymentDto> confirmGatewayPayment(PaymentGateway.GatewayConfirmation confirmation) {
+        return gatewayCandidates(confirmation).stream()
                 .findFirst()
                 .map(p -> {
                     p.setSource(PaymentSource.PASSERELLE);
@@ -136,6 +153,14 @@ public class ReconciliationService {
     }
 
     // ----------------------------------------------------------------- Interne
+
+    private List<Payment> gatewayCandidates(PaymentGateway.GatewayConfirmation confirmation) {
+        String key = FinanceService.referenceKey(confirmation.reference());
+        if (key == null) return List.of();
+        return paymentRepository.findByReferenceKeyAndStatusNot(key, PaymentStatus.REJETE).stream()
+                .filter(p -> p.getStatus() == PaymentStatus.EN_ATTENTE && p.getAmount() == confirmation.amount())
+                .toList();
+    }
 
     private boolean autoMatch(BankStatementLine line, User by) {
         if (line.getReferenceKey() == null) {

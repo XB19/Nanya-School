@@ -28,20 +28,20 @@ public class CatalogController {
 
     @PostMapping("/levels")
     @ResponseStatus(HttpStatus.CREATED)
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public LevelDto createLevel(@Valid @RequestBody LevelDto dto) {
         return catalog.saveLevel(null, dto);
     }
 
     @PutMapping("/levels/{id}")
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public LevelDto updateLevel(@PathVariable Long id, @Valid @RequestBody LevelDto dto) {
         return catalog.saveLevel(id, dto);
     }
 
     @DeleteMapping("/levels/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public void deleteLevel(@PathVariable Long id) {
         catalog.deleteLevel(id);
     }
@@ -54,20 +54,20 @@ public class CatalogController {
 
     @PostMapping("/subjects")
     @ResponseStatus(HttpStatus.CREATED)
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public SubjectDto createSubject(@Valid @RequestBody SubjectDto dto) {
         return catalog.saveSubject(null, dto);
     }
 
     @PutMapping("/subjects/{id}")
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public SubjectDto updateSubject(@PathVariable Long id, @Valid @RequestBody SubjectDto dto) {
         return catalog.saveSubject(id, dto);
     }
 
     @DeleteMapping("/subjects/{id}")
     @ResponseStatus(HttpStatus.NO_CONTENT)
-    @PreAuthorize("hasRole('ADMIN')")
+    @PreAuthorize("hasRole('SUPER_ADMIN')")
     public void deleteSubject(@PathVariable Long id) {
         catalog.deleteSubject(id);
     }

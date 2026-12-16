@@ -1,7 +1,7 @@
 package com.nanya.school.finance;
 
 import com.nanya.school.catalog.Level;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -10,13 +10,13 @@ import java.util.List;
 
 /** Barème des frais de scolarité d'un niveau pour une année, découpé en tranches. */
 @Entity
-@Table(name = "fee_schedules", uniqueConstraints = @UniqueConstraint(columnNames = {"level_id", "academic_year"}))
+@Table(name = "fee_schedules", uniqueConstraints = @UniqueConstraint(columnNames = {"school_id", "level_id", "academic_year"}))
 @Getter
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class FeeSchedule extends BaseEntity {
+public class FeeSchedule extends TenantEntity {
 
     @Column(nullable = false)
     private String label;

@@ -1,14 +1,21 @@
 import { CheckCircle2, FileCheck2, FileText, Search, Send } from 'lucide-react';
 import { useEffect, useState, type FormEvent } from 'react';
-import { Link, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { api, HttpError, qs } from '../../api/client';
 import type { AdmissionTracking, Level, RequiredDocument } from '../../api/types';
+import SchoolSelect from '../../components/SchoolSelect';
 import { Badge, ErrorBox, Field } from '../../components/ui';
 import { admissionLabel, admissionTone, currentAcademicYear, fmtDate } from '../../utils/format';
 import AuthHero from '../AuthHero';
 
-/** Pré-inscription en ligne (sans compte) : la famille dépose la demande puis apporte les pièces. */
+/**
+ * Pré-inscription en ligne (sans compte) : la famille choisit l'établissement, dépose la demande puis apporte
+ * les pièces. Chaque école peut diffuser son lien direct : /inscription/<code de l'école>.
+ */
 export default function PublicAdmission() {
+  const { code } = useParams();
+  const navigate = useNavigate();
+  const [school, setSchool] = useState(code ?? '');
   const [levels, setLevels] = useState<Level[]>([]);
   const [docs, setDocs] = useState<RequiredDocument[]>([]);
   const [form, setForm] = useState({
@@ -22,15 +29,22 @@ export default function PublicAdmission() {
 
   useEffect(() => {
     api.get<Level[]>('/api/levels').then(setLevels).catch(() => {});
-    api.get<RequiredDocument[]>('/api/admissions/required-documents').then(setDocs).catch(() => {});
   }, []);
+  useEffect(() => {
+    setDocs([]);
+    if (school) api.get<RequiredDocument[]>(`/api/admissions/required-documents${qs({ school })}`).then(setDocs).catch(() => {});
+  }, [school]);
+  const chooseSchool = (c: string) => {
+    setSchool(c);
+    if (code) navigate(c ? `/inscription/${c}` : '/inscription', { replace: true });
+  };
   const set = (k: keyof typeof form) => (e: { target: { value: string } }) => setForm({ ...form, [k]: e.target.value });
 
   const submit = async (e: FormEvent) => {
     e.preventDefault();
     setBusy(true); setError(null); setFieldErrors({});
     try {
-      setDone(await api.post<AdmissionTracking>('/api/admissions', {
+      setDone(await api.post<AdmissionTracking>(`/api/admissions${qs({ school })}`, {
         ...form, levelId: Number(form.levelId), birthDate: form.birthDate || undefined, gender: form.gender || undefined,
         previousSchool: form.previousSchool || undefined,
       }));
@@ -57,7 +71,7 @@ export default function PublicAdmission() {
               <ul className="doc-list">{done.missingDocuments.map((d) => <li key={d}><FileText size={15} /> {d}</li>)}</ul>
             </div>
             <p className="small muted">Les comptes élève et parent sont créés dès que le dossier est validé. Suivez son avancement avec votre numéro et votre email.</p>
-            <Link className="btn btn-primary" to={`/inscription/suivi${qs({ reference: done.reference, email: form.guardianEmail })}`}><Search /> Suivre mon dossier</Link>
+            <Link className="btn btn-primary" to={`/inscription/suivi${qs({ school, reference: done.reference, email: form.guardianEmail })}`}><Search /> Suivre mon dossier</Link>
           </div>
         ) : (
           <>
@@ -65,6 +79,9 @@ export default function PublicAdmission() {
             <p className="page-sub mb-3">Année scolaire {currentAcademicYear()} · déposez la demande, puis apportez les pièces au secrétariat.</p>
             <form onSubmit={submit} className="stack">
               {error && <ErrorBox message={error} />}
+              <Field label="Établissement">
+                <SchoolSelect value={school} onChange={chooseSchool} />
+              </Field>
               <div className="eyebrow">L'élève</div>
               <div className="form-grid">
                 <Field label="Prénom" error={fieldErrors.studentFirstName}><input className="input" required value={form.studentFirstName} onChange={set('studentFirstName')} /></Field>
@@ -102,7 +119,7 @@ export default function PublicAdmission() {
             </form>
           </>
         )}
-        <p className="small muted mt-3"><Link className="link" to="/inscription/suivi">Suivre un dossier</Link> · <Link className="link" to="/login">Se connecter</Link></p>
+        <p className="small muted mt-3"><Link className="link" to={`/inscription/suivi${qs({ school: school || undefined })}`}>Suivre un dossier</Link> · <Link className="link" to="/login">Se connecter</Link></p>
       </div>
     </div>
   );
@@ -111,6 +128,7 @@ export default function PublicAdmission() {
 /** Suivi public d'un dossier : numéro + email du responsable. */
 export function AdmissionTrack() {
   const [params] = useSearchParams();
+  const [school, setSchool] = useState(params.get('school') ?? '');
   const [reference, setReference] = useState(params.get('reference') ?? '');
   const [email, setEmail] = useState(params.get('email') ?? '');
   const [data, setData] = useState<AdmissionTracking | null>(null);
@@ -119,10 +137,10 @@ export function AdmissionTrack() {
   const search = async (e?: FormEvent) => {
     e?.preventDefault();
     setError(null); setData(null);
-    try { setData(await api.get<AdmissionTracking>(`/api/admissions/track${qs({ reference, email })}`)); } catch (err) { setError(err instanceof Error ? err.message : 'Erreur'); }
+    try { setData(await api.get<AdmissionTracking>(`/api/admissions/track${qs({ school, reference, email })}`)); } catch (err) { setError(err instanceof Error ? err.message : 'Erreur'); }
   };
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  useEffect(() => { if (reference && email) search(); }, []);
+  useEffect(() => { if (school && reference && email) search(); }, []);
 
   return (
     <div className="auth">
@@ -131,6 +149,7 @@ export function AdmissionTrack() {
         <h1 className="page-title" style={{ fontSize: 28 }}>Suivre un dossier</h1>
         <p className="page-sub mb-3">Saisissez le numéro reçu lors du dépôt et l'email du responsable.</p>
         <form onSubmit={search} className="stack">
+          <Field label="Établissement"><SchoolSelect value={school} onChange={setSchool} /></Field>
           <Field label="Numéro de dossier"><input className="input" required placeholder="INS-2026-0001" value={reference} onChange={(e) => setReference(e.target.value)} /></Field>
           <Field label="Email du responsable"><input className="input" type="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></Field>
           <button className="btn btn-primary btn-block"><Search /> Rechercher</button>
@@ -148,7 +167,7 @@ export function AdmissionTrack() {
             {data.status === 'COMPLET' && <div className="alert info">Dossier complet : en attente de validation par l'établissement.</div>}
           </div>
         )}
-        <p className="small muted mt-3"><Link className="link" to="/inscription">Nouvelle inscription</Link> · <Link className="link" to="/login">Se connecter</Link></p>
+        <p className="small muted mt-3"><Link className="link" to={school ? `/inscription/${school}` : '/inscription'}>Nouvelle inscription</Link> · <Link className="link" to="/login">Se connecter</Link></p>
       </div>
     </div>
   );

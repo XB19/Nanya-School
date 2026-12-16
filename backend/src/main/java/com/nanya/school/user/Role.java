@@ -6,5 +6,7 @@ public enum Role {
     STUDENT,
     PARENT,
     /** Service financier : comptable, caissier. */
-    ACCOUNTANT
+    ACCOUNTANT,
+    /** Équipe NANYA : crée et gère les écoles de la plateforme (n'appartient à aucune école). */
+    SUPER_ADMIN
 }

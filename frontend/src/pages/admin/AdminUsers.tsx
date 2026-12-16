@@ -92,7 +92,7 @@ function CreateUserModal({ levels, onClose, onCreated }: { levels: Level[]; onCl
         <Field label="Mot de passe" error={fieldErrors.password}><input className="input" type="password" value={form.password} onChange={(e) => setForm({ ...form, password: e.target.value })} /></Field>
         <Field label="Rôle">
           <select className="select" value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value as Role })}>
-            {(Object.keys(roleLabel) as Role[]).map((r) => <option key={r} value={r}>{roleLabel[r]}</option>)}
+            {(Object.keys(roleLabel) as Role[]).filter((r) => r !== 'SUPER_ADMIN').map((r) => <option key={r} value={r}>{roleLabel[r]}</option>)}
           </select>
         </Field>
         {form.role === 'STUDENT' ? (

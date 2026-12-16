@@ -1,7 +1,12 @@
 package com.nanya.school.config;
 
 import com.nanya.school.security.JwtAuthenticationFilter;
+import com.nanya.school.school.SchoolService;
+import com.nanya.school.tenant.TenantContext;
+import com.nanya.school.user.Role;
+import com.nanya.school.user.User;
 import com.nanya.school.user.UserRepository;
+import org.springframework.security.authentication.DisabledException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
@@ -53,6 +58,8 @@ public class SecurityConfig {
                         .requestMatchers("/h2-console/**", "/actuator/health", "/error").permitAll()
                         // Le catalogue est consultable sans compte
                         .requestMatchers(HttpMethod.GET, "/api/levels/**", "/api/subjects/**").permitAll()
+                        // Liste des écoles proposées à l'inscription en ligne
+                        .requestMatchers(HttpMethod.GET, "/api/public/**").permitAll()
                         // Pré-inscription en ligne et suivi de dossier sans compte
                         .requestMatchers(HttpMethod.POST, "/api/admissions").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/admissions/track", "/api/admissions/required-documents").permitAll()
@@ -65,7 +72,8 @@ public class SecurityConfig {
 
     @Bean
     public UserDetailsService userDetailsService(UserRepository userRepository) {
-        return email -> userRepository.findByEmailIgnoreCase(email)
+        // Connexion : l'école n'est pas encore connue, l'email (unique sur la plateforme) la détermine.
+        return email -> TenantContext.callAsRoot(() -> userRepository.findByEmailIgnoreCase(email))
                 .orElseThrow(() -> new UsernameNotFoundException("Utilisateur introuvable"));
     }
 
@@ -75,9 +83,18 @@ public class SecurityConfig {
     }
 
     @Bean
-    public AuthenticationManager authenticationManager(UserDetailsService uds, PasswordEncoder encoder) {
+    public AuthenticationManager authenticationManager(UserDetailsService uds, PasswordEncoder encoder,
+                                                       SchoolService schoolService) {
         DaoAuthenticationProvider provider = new DaoAuthenticationProvider(uds);
         provider.setPasswordEncoder(encoder);
+        // École désactivée par la plateforme : connexion refusée. Vérifié après le mot de passe, pour ne rien
+        // révéler à qui ne le connaît pas (le compte désactivé reste vérifié par les contrôles par défaut).
+        provider.setPostAuthenticationChecks(details -> {
+            if (details instanceof User user && user.getRole() != Role.SUPER_ADMIN
+                    && !schoolService.isActive(user.getSchoolId())) {
+                throw new DisabledException("Cet établissement est désactivé");
+            }
+        });
         return new ProviderManager(provider);
     }
 

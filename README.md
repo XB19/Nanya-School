@@ -1,6 +1,6 @@
 # NANYA SCHOOL
 
-Plateforme éducative du primaire au lycée.
+Plateforme éducative du primaire au lycée, **multi-écoles** : une seule installation accueille plusieurs établissements, chacun avec ses propres données.
 
 - [backend/](backend/) — API REST Spring Boot (Java 17)
 - [frontend/](frontend/) — Interface web React + TypeScript
@@ -15,10 +15,15 @@ cd backend && ./mvnw spring-boot:run
 cd frontend && npm install && npm run dev
 ```
 
-Puis ouvrir http://localhost:5173 (comptes de démo : `eleve@`, `parent@`, `prof@`, `prof2@`, `admin@`, `comptable@nanya.school`, mot de passe `password123`).
+Puis ouvrir http://localhost:5173. Comptes de démo (mot de passe `password123`) :
+
+- **Complexe scolaire NANYA** (Lomé) : `eleve@`, `parent@`, `prof@`, `prof2@`, `admin@`, `comptable@nanya.school`
+- **Lycée L'Espoir** (Kara) : `eleve@`, `parent@`, `prof@`, `admin@`, `comptable@espoir.school`
+- **Équipe plateforme** : `superadmin@nanya.school` (crée et gère les écoles)
 
 ## Fonctionnalités
 
+- **Plusieurs écoles** : chaque école a ses comptes, classes, cours, notes, finances et inscriptions, invisibles des autres. L'équipe plateforme crée les écoles (avec leur premier administrateur), suit leurs effectifs et peut les désactiver. Chaque école a son lien d'inscription en ligne (`/inscription/<code>`), sa devise et ses réglages.
 - **Pédagogie** : catalogue CP1 → Terminale, cours, leçons, exercices, évaluations corrigées automatiquement, progression, notes et bulletins, tuteur IA (fournisseur au choix du client).
 - **Vie scolaire** : classes, emplois du temps (contrôle des conflits), appel par l'enseignant, pointage des enseignants, suivi journalier, absences et retards notifiés aux parents.
 - **Inscriptions** : pré-inscription en ligne (`/inscription`) et suivi du dossier, vérification des pièces, admission avec création des comptes élève et parent.

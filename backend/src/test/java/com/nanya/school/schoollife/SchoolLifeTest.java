@@ -6,6 +6,10 @@ import com.nanya.school.schoollife.dto.AttendanceSheetRequest;
 import com.nanya.school.schoollife.dto.ScheduleSlotRequest;
 import com.nanya.school.user.User;
 import com.nanya.school.user.UserRepository;
+import com.nanya.school.school.SchoolRepository;
+import com.nanya.school.tenant.TenantContext;
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -28,6 +32,17 @@ class SchoolLifeTest {
     @Autowired ScheduleSlotRepository slots;
     @Autowired SchoolClassRepository classes;
     @Autowired UserRepository users;
+
+    /** Les tests s'exécutent dans l'école de démonstration NANYA. */
+    @BeforeAll
+    static void enterSchool(@Autowired SchoolRepository schools) {
+        TenantContext.set(schools.findByCodeIgnoreCase("nanya").orElseThrow().getId());
+    }
+
+    @AfterAll
+    static void leaveSchool() {
+        TenantContext.clear();
+    }
 
     private User user(String email) {
         return users.findByEmailIgnoreCase(email).orElseThrow();

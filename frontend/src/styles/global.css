@@ -85,6 +85,16 @@ p { margin: 0; }
 .brand img { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; background: #fff; }
 .brand-name { white-space: nowrap; font-weight: 800; font-size: 16.5px; color: var(--primary); line-height: 1.1; }
 .brand-name small { display: block; font-size: 10.5px; font-weight: 600; color: var(--green); letter-spacing: 0.06em; }
+.school-chip {
+  display: flex; align-items: center; gap: 10px; margin: -8px 0 16px; padding: 10px 12px;
+  border-radius: 12px; background: var(--soft); border: 1px solid var(--border-2); color: var(--primary);
+}
+.school-chip svg { flex: none; }
+.school-chip div { min-width: 0; line-height: 1.2; }
+.school-chip strong { display: block; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.school-chip span { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.collapsed .school-chip { justify-content: center; padding: 10px 0; }
+.collapsed .school-chip div { display: none; }
 .nav { display: flex; flex-direction: column; gap: 4px; }
 .nav-section { font-size: 11px; font-weight: 700; color: var(--muted-2); text-transform: uppercase; letter-spacing: 0.08em; padding: 14px 14px 4px; }
 .nav-link {
@@ -507,7 +517,7 @@ p { margin: 0; }
   .sidebar { height: auto; flex-direction: row; overflow-x: auto; padding: 10px 12px; border-right: 0; border-bottom: 1px solid var(--border); }
   .topbar { position: static; margin: 0 -12px 12px; padding: 12px; }
   .sidebar .nav { flex-direction: row; }
-  .sidebar .nav-section, .sidebar-footer, .brand-name { display: none; }
+  .sidebar .nav-section, .sidebar-footer, .brand-name, .school-chip { display: none; }
   .brand { padding: 0 8px 0 0; }
   .main { padding: 12px; }
   .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }

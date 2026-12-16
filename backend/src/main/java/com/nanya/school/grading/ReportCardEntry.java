@@ -1,7 +1,7 @@
 package com.nanya.school.grading;
 
 import com.nanya.school.catalog.Subject;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -13,7 +13,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class ReportCardEntry extends BaseEntity {
+public class ReportCardEntry extends TenantEntity {
 
     @ManyToOne(optional = false, fetch = FetchType.LAZY)
     @JoinColumn(name = "report_card_id")

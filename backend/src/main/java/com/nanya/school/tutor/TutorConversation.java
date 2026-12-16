@@ -3,7 +3,7 @@ package com.nanya.school.tutor;
 import com.nanya.school.catalog.Exercise;
 import com.nanya.school.catalog.Lesson;
 import com.nanya.school.catalog.Subject;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.user.User;
 import jakarta.persistence.*;
 import lombok.*;
@@ -18,7 +18,7 @@ import java.util.List;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class TutorConversation extends BaseEntity {
+public class TutorConversation extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "student_id")

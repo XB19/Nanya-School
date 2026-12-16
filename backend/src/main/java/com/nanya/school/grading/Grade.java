@@ -1,7 +1,7 @@
 package com.nanya.school.grading;
 
 import com.nanya.school.catalog.Subject;
-import com.nanya.school.common.BaseEntity;
+import com.nanya.school.common.TenantEntity;
 import com.nanya.school.common.Term;
 import com.nanya.school.evaluation.Submission;
 import com.nanya.school.user.User;
@@ -18,7 +18,7 @@ import java.time.LocalDate;
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
-public class Grade extends BaseEntity {
+public class Grade extends TenantEntity {
 
     @ManyToOne(optional = false)
     @JoinColumn(name = "student_id")

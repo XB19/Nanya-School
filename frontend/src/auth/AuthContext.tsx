@@ -1,9 +1,13 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import { api, setUnauthorizedHandler, tokenStore } from '../api/client';
-import type { AuthResponse, User } from '../api/types';
+import type { AuthResponse, School, User } from '../api/types';
+import { resetFinanceSettings } from '../utils/useCurrency';
 
 interface AuthState {
   user: User | null;
+  /** École de l'utilisateur connecté (null pour l'équipe plateforme). */
+  school: School | null;
+  setSchool: (s: School) => void;
   loading: boolean;
   login: (email: string, password: string) => Promise<User>;
   register: (data: Record<string, unknown>) => Promise<User>;
@@ -15,12 +19,22 @@ const AuthContext = createContext<AuthState | null>(null);
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
+  const [school, setSchool] = useState<School | null>(null);
   const [loading, setLoading] = useState(true);
 
   const logout = useCallback(() => {
     tokenStore.clear();
+    resetFinanceSettings();
     setUser(null);
   }, []);
+
+  const userId = user?.id;
+  const isPlatform = user?.role === 'SUPER_ADMIN';
+  useEffect(() => {
+    setSchool(null);
+    if (!userId || isPlatform) return;
+    api.get<School>('/api/school').then(setSchool).catch(() => {});
+  }, [userId, isPlatform]);
 
   const refresh = useCallback(async () => {
     if (!tokenStore.get()) { setUser(null); return; }
@@ -38,6 +52,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const handleAuth = (r: AuthResponse) => {
     tokenStore.set(r.token);
+    resetFinanceSettings();
     setUser(r.user);
     return r.user;
   };
@@ -49,7 +64,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     handleAuth(await api.post<AuthResponse>('/api/auth/register', data));
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, register, logout, refresh }}>
+    <AuthContext.Provider value={{ user, school, setSchool, loading, login, register, logout, refresh }}>
       {children}
     </AuthContext.Provider>
   );

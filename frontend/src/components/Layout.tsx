@@ -1,5 +1,5 @@
 import {
-  Bell, BookOpen, Bot, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
+  Bell, BookOpen, Bot, Building2, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
   GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Search, Settings2,
   Sparkles, TrendingUp, UserRound, Users, Wallet,
 } from 'lucide-react';
@@ -15,6 +15,7 @@ interface NavItem { to: string; label: string; icon: ReactNode; roles: Role[]; e
 
 const NAV: NavItem[] = [
   { to: '/', label: 'Accueil', icon: <Home />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'], end: true },
+  { to: '/', label: 'Écoles', icon: <Building2 />, roles: ['SUPER_ADMIN'], end: true },
   { to: '/courses', label: 'Cours', icon: <BookOpen />, roles: ['STUDENT', 'TEACHER', 'ADMIN', 'PARENT'] },
   { to: '/assessments', label: 'Évaluations', icon: <ClipboardList />, roles: ['STUDENT', 'TEACHER', 'ADMIN'] },
   { to: '/progress', label: 'Ma progression', icon: <TrendingUp />, roles: ['STUDENT'] },
@@ -30,12 +31,13 @@ const NAV: NavItem[] = [
   { to: '/admissions', label: 'Inscriptions', icon: <FileSignature />, roles: ['ADMIN'] },
   { to: '/finance', label: 'Finances', icon: <Landmark />, roles: ['ADMIN', 'ACCOUNTANT'] },
   { to: '/admin/users', label: 'Utilisateurs', icon: <Users />, roles: ['ADMIN'] },
+  { to: '/admin/settings', label: 'Établissement', icon: <Building2 />, roles: ['ADMIN'] },
   { to: '/notifications', label: 'Notifications', icon: <Bell />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'] },
 ];
 
 export default function Layout() {
   const user = useUser();
-  const { logout } = useAuth();
+  const { logout, school } = useAuth();
   const navigate = useNavigate();
   const [collapsed, setCollapsed] = useState(false);
   const [unread, setUnread] = useState(0);
@@ -93,6 +95,15 @@ export default function Layout() {
           <img src="/logo.jpeg" alt="NANYA" />
           <div className="brand-name">NANYA SCHOOL<small>NOUS ACCOMPAGNONS</small></div>
         </div>
+        {(school || user.role === 'SUPER_ADMIN') && (
+          <div className="school-chip" title={school ? `${school.name}${school.city ? ` · ${school.city}` : ''}` : 'Plateforme NANYA'}>
+            <Building2 size={18} />
+            <div>
+              <strong>{school ? school.name : 'Plateforme NANYA'}</strong>
+              <span>{school ? (school.city ?? 'Établissement') : 'Toutes les écoles'}</span>
+            </div>
+          </div>
+        )}
         <nav className="nav">
           {items.map((n) => (
             <NavLink key={n.to} to={n.to} end={n.end} className="nav-link" title={n.label}>
@@ -112,7 +123,7 @@ export default function Layout() {
 
       <div className="main">
         <header className="topbar">
-          {user.role !== 'ACCOUNTANT' && (
+          {user.role !== 'ACCOUNTANT' && user.role !== 'SUPER_ADMIN' && (
             <form className="search" onSubmit={onSearch}>
               <Search size={18} />
               <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Rechercher un cours…" />

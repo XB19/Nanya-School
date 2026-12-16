@@ -5,6 +5,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.security.access.AccessDeniedException;
+import org.springframework.security.authentication.AccountStatusException;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authorization.AuthorizationDeniedException;
 import org.springframework.http.converter.HttpMessageNotReadableException;
@@ -40,6 +41,15 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(BadCredentialsException.class)
     public ResponseEntity<ApiError> badCredentials(BadCredentialsException ex, HttpServletRequest req) {
         return build(HttpStatus.UNAUTHORIZED, "Email ou mot de passe incorrect", req, null);
+    }
+
+    /** Compte désactivé, ou école désactivée par la plateforme. */
+    @ExceptionHandler(AccountStatusException.class)
+    public ResponseEntity<ApiError> accountStatus(AccountStatusException ex, HttpServletRequest req) {
+        String msg = "Cet établissement est désactivé".equals(ex.getMessage())
+                ? "Cet établissement est désactivé : contactez l'équipe NANYA"
+                : "Ce compte est désactivé : contactez l'administration de l'établissement";
+        return build(HttpStatus.FORBIDDEN, msg, req, null);
     }
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
