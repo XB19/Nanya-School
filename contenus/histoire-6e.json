@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "Histoire 6e",
+    "subjectCode": "HG",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel d'histoire : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'Histoire : définition et objet",
+      "theme": "Introduction à la science historique",
+      "summary": "Ce que l'historien étudie, et pourquoi c'est utile.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nTa grand-mère te raconte « une histoire » de lièvre et de tortue. Ton professeur t'enseigne « l'Histoire ». Est-ce la même chose ?\n\n## 1. Qu'est-ce que l'Histoire ?\n\n- **Une histoire** est un récit, vrai ou inventé.\n- **L'Histoire** est la science qui étudie les faits **passés** des hommes et la vie des sociétés d'autrefois. Celui qui la pratique est l'**historien**.\n\n## 2. L'événement\n\nUn **événement historique** est un fait important du passé, qui a eu des conséquences.\n\n**Exemple.** L'indépendance du Togo, le 27 avril 1960.\n\n## 3. À quoi sert l'Histoire ?\n\n- À savoir d'où nous venons.\n- À comprendre le monde d'aujourd'hui.\n- À tirer des leçons du passé pour préparer l'avenir.\n- À mieux respecter les autres peuples et leurs cultures.\n\n## 4. L'esprit critique\n\nAvoir l'**esprit critique**, c'est ne pas croire tout de suite ce que l'on entend. On se demande : qui le dit ? Comment le sait-il ? Est-ce que d'autres le confirment ?\n\n## À retenir\n\n- L'Histoire étudie le passé des hommes.\n- L'historien vérifie toujours ses informations.",
+      "exercises": [
+        {
+          "title": "Histoire ou récit inventé ?",
+          "statement": "a) Le lièvre a trompé la tortue. b) Le Togo est devenu indépendant en 1960.",
+          "hint": "Peut-on le vérifier ?",
+          "solution": "a) Récit inventé. b) Fait historique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mon village",
+          "statement": "Cite deux questions que tu poserais à un ancien pour connaître le passé de ton village ou de ton quartier.",
+          "hint": "Pense aux origines, aux métiers, aux événements.",
+          "solution": "Exemples : « Qui a fondé le village et d'où venaient les premiers habitants ? » « Comment vivait-on quand vous étiez enfant ? »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Esprit critique",
+          "statement": "Un message sur un téléphone annonce : « Un roi mesurait 4 mètres ! » Que fais-tu avant de le croire ?",
+          "hint": "Pose les questions de l'historien.",
+          "solution": "Je cherche qui a écrit le message, sur quelle preuve il s'appuie, et si des livres sérieux le confirment. Sans preuve, je ne le crois pas et je ne le partage pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les sources de l'Histoire",
+      "theme": "Introduction à la science historique",
+      "summary": "Sources écrites, orales et muettes.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nL'historien n'a pas vécu dans le passé. Comment peut-il savoir ce qui s'est passé ? Il cherche des **sources**, c'est-à-dire des traces du passé.\n\n## 1. Les sources écrites\n\nLettres, journaux, livres, registres, documents d'archives, textes gravés sur la pierre.\n\n## 2. Les sources orales\n\nTraditions racontées par les anciens, chansons, contes, proverbes, rituels. Elles sont **très importantes en Afrique**, où beaucoup de savoirs se transmettent par la parole. Le **griot** est un gardien de cette mémoire en Afrique de l'Ouest.\n\n## 3. Les sources muettes\n\nCe sont les **vestiges** : outils, poteries, os, tombes, ruines, bijoux. L'**archéologue** les cherche dans le sol et les étudie.\n\n## 4. Croiser les sources\n\nUne source peut se tromper ou mentir. L'historien en **compare plusieurs**. Si une tradition orale, un texte et un vestige disent la même chose, l'information est plus sûre.\n\n## À retenir\n\n- Trois sortes de sources : écrites, orales, muettes.\n- On compare toujours les sources.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Écrite, orale ou muette ? a) une poterie ancienne ; b) un journal de 1960 ; c) le récit d'un chef traditionnel ; d) une lettre.",
+          "hint": "Parle-t-elle, se lit-elle, ou s'observe-t-elle ?",
+          "solution": "a) Muette ; b) écrite ; c) orale ; d) écrite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avantages et limites",
+          "statement": "Donne un avantage et une limite des sources orales.",
+          "hint": "Que se passe-t-il quand un récit passe par beaucoup de bouches ?",
+          "solution": "Avantage : elles gardent la mémoire de peuples qui n'ont pas laissé de textes. Limite : le récit peut changer avec le temps ou selon la personne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquêter",
+          "statement": "Tu veux connaître l'histoire de ton école. Cite une source de chaque sorte.",
+          "hint": "Cherche des papiers, des personnes, des objets.",
+          "solution": "Écrite : le registre des élèves. Orale : le témoignage d'un ancien enseignant. Muette : le plus vieux bâtiment, une ancienne cloche.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La chronologie",
+      "theme": "Introduction à la science historique",
+      "summary": "Mesurer le temps, trouver un siècle et lire une frise.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nEs-tu né avant ou après l'an 2000 ? Pour ranger les événements, il faut mesurer le temps.\n\n## 1. Les unités de temps\n\n- 1 **décennie** = 10 ans\n- 1 **siècle** = 100 ans\n- 1 **millénaire** = 1 000 ans\n\nPour des durées courtes, on utilise l'année, le mois, la semaine, le jour et l'heure.\n\n## 2. Trouver le siècle\n\nOn compte les années à partir de la naissance de Jésus-Christ. Avant, on écrit **av. J.-C.** Il n'y a pas d'année zéro.\n\n- Le Ier siècle va de l'an 1 à l'an 100.\n- Le XXe siècle va de 1901 à 2000.\n- Le XXIe siècle a commencé en 2001.\n\n**Méthode.** Si l'année ne finit pas par 00, on prend le nombre de centaines et on ajoute 1 : 1960 → 19 + 1 = **XXe siècle**. Si elle finit par 00, on garde le nombre de centaines : 1900 → **XIXe siècle**.\n\nLes siècles s'écrivent en **chiffres romains** : I = 1, V = 5, X = 10. XV = 15, XIX = 19, XXI = 21.\n\n## 3. La frise chronologique\n\nLa **chronologie** range les événements dans l'ordre où ils se sont passés. La **frise chronologique** est une ligne graduée où on les place.\n\n**Construire une frise :**\n\n1. Trace une ligne horizontale avec une flèche à droite.\n2. Choisis une échelle, par exemple 1 cm pour 10 ans.\n3. Écris les dates repères.\n4. Place les événements et donne un titre.\n\nAvant J.-C., on compte à l'envers : 3000 av. J.-C. est **plus ancien** que 1000 av. J.-C.\n\n## À retenir\n\n- 1 siècle = 100 ans ; 1 millénaire = 1 000 ans.\n- La frise montre l'ordre des événements et la durée entre eux.",
+      "exercises": [
+        {
+          "title": "Quel siècle ?",
+          "statement": "Donne le siècle : a) 1884 ; b) 1960 ; c) 2026 ; d) 1500.",
+          "hint": "Attention à l'année qui finit par 00.",
+          "solution": "a) XIXe ; b) XXe ; c) XXIe ; d) XVe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ranger",
+          "statement": "Du plus ancien au plus récent : 1960 ; 500 av. J.-C. ; 1884 ; 3000 av. J.-C. ; 1325.",
+          "hint": "Avant J.-C., le plus grand nombre est le plus ancien.",
+          "solution": "3000 av. J.-C., 500 av. J.-C., 1325, 1884, 1960.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Frise",
+          "statement": "Sur une frise, 1 cm représente 10 ans. Quelle distance sépare 1914 et 1960 ?",
+          "hint": "Calcule d'abord la durée.",
+          "solution": "1960 − 1914 = 46 ans. 46 ÷ 10 = 4,6 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les grandes divisions du temps",
+      "theme": "Introduction à la science historique",
+      "summary": "La Préhistoire, l'Histoire et leurs périodes.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nLe passé des hommes est très long : des millions d'années ! Pour s'y retrouver, les historiens l'ont découpé.\n\n## 1. Deux grandes divisions\n\n- **La Préhistoire** : de l'apparition de l'Homme à l'invention de l'écriture.\n- **L'Histoire** : de l'invention de l'écriture, vers 3300 av. J.-C., à nos jours.\n\nL'écriture n'est pas apparue partout en même temps. Un peuple sans écriture a lui aussi un passé riche, connu par les traditions orales et les vestiges.\n\n## 2. Les périodes de la Préhistoire\n\n- **Le Paléolithique**, ou âge de la pierre taillée : les hommes chassent, pêchent, cueillent et se déplacent. Ils apprennent à maîtriser le feu.\n- **Le Néolithique**, ou âge de la pierre polie : les hommes cultivent, élèvent des animaux et construisent des villages.\n\n## 3. Les périodes de l'Histoire\n\n- **L'Antiquité** : de l'invention de l'écriture à 476.\n- **Le Moyen Âge** : de 476 à 1492.\n- **Les Temps modernes** : de 1492 à 1789.\n- **L'époque contemporaine** : de 1789 à nos jours.\n\nCes dates viennent surtout de l'histoire de l'**Europe**. On les utilise comme repères, mais l'Afrique a ses propres grands moments.\n\n## À retenir\n\n- L'écriture sépare la Préhistoire et l'Histoire.\n- Antiquité, Moyen Âge, Temps modernes, époque contemporaine.",
+      "exercises": [
+        {
+          "title": "La bonne période",
+          "statement": "Dans quelle période se trouvent : a) 1960 ; b) 1000 ; c) 1600 ; d) 500 av. J.-C. ?",
+          "hint": "Compare avec 476, 1492 et 1789.",
+          "solution": "a) Époque contemporaine ; b) Moyen Âge ; c) Temps modernes ; d) Antiquité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux modes de vie",
+          "statement": "Donne deux différences entre la vie au Paléolithique et la vie au Néolithique.",
+          "hint": "Nourriture et habitat.",
+          "solution": "Au Paléolithique, on chasse, on cueille et on se déplace. Au Néolithique, on cultive, on élève des animaux et on vit dans des villages.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Durée",
+          "statement": "Combien d'années dure le Moyen Âge ? Est-ce plus long que les Temps modernes ?",
+          "hint": "Fais deux soustractions.",
+          "solution": "1492 − 476 = 1 016 ans. Temps modernes : 1789 − 1492 = 297 ans. Le Moyen Âge est beaucoup plus long.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'apparition de l'Homme en Afrique",
+      "theme": "La Préhistoire",
+      "summary": "L'Afrique, berceau de l'humanité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nOù sont apparus les premiers hommes ? Les plus anciennes traces connues se trouvent chez nous, en **Afrique**.\n\n## 1. Le berceau de l'humanité\n\nDes chercheurs ont trouvé en Afrique les plus anciens restes de nos lointains ancêtres.\n\n- **Toumaï**, au Tchad : environ 7 millions d'années.\n- **La vallée du Rift**, en Afrique de l'Est. On y a trouvé **Lucy**, en Éthiopie, vieille d'environ 3,2 millions d'années.\n- **Oldoway (Olduvai)**, en Tanzanie : de très anciens outils de pierre.\n- **Asselar**, au Mali : un squelette beaucoup plus récent, de quelques milliers d'années.\n\nL'homme actuel, l'***Homo sapiens***, est apparu en Afrique il y a environ 300 000 ans. Il a ensuite peuplé les autres continents. Les scientifiques pensent que ces premiers hommes avaient la peau foncée. **Tous les êtres humains ont donc une origine africaine.**\n\n## 2. La vie au Paléolithique\n\n- Les hommes sont **nomades** : ils se déplacent pour trouver à manger.\n- Ils vivent de chasse, de pêche et de cueillette.\n- Ils taillent la pierre, par exemple en **bifaces**.\n- Ils s'abritent dans des grottes ou des huttes et maîtrisent le feu.\n\n## 3. La vie au Néolithique\n\n- Les hommes deviennent **sédentaires** : ils vivent dans des villages.\n- Ils cultivent le mil, le sorgho, l'igname, et élèvent des animaux.\n- Ils polissent la pierre et fabriquent des poteries.\n\nÀ cette époque, le **Sahara** était plus humide qu'aujourd'hui. Les peintures du **Tassili**, en Algérie, montrent des troupeaux et des animaux sauvages.\n\n## À retenir\n\n- L'Afrique est le berceau de l'humanité.\n- Nomade au Paléolithique, de plus en plus sédentaire au Néolithique.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Dans quel pays actuel a-t-on trouvé : a) Toumaï ; b) Lucy ; c) les outils d'Oldoway ?",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Tchad ; b) Éthiopie ; c) Tanzanie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nomade ou sédentaire ?",
+          "statement": "Pourquoi l'agriculture pousse-t-elle les hommes à devenir sédentaires ?",
+          "hint": "Combien de temps faut-il pour récolter ?",
+          "solution": "Il faut attendre la récolte, surveiller les champs et garder les réserves. On reste donc au même endroit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lire un indice",
+          "statement": "Des peintures du Sahara montrent des troupeaux de bœufs. Que nous apprennent-elles sur le climat d'autrefois ?",
+          "hint": "De quoi un bœuf a-t-il besoin ?",
+          "solution": "Les bœufs ont besoin d'herbe et d'eau. Le Sahara était donc plus humide et plus vert qu'aujourd'hui.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Archéologie et Préhistoire du Togo",
+      "theme": "La Préhistoire",
+      "summary": "Les principaux sites et vestiges de notre pays.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn paysan trouve dans son champ une pierre bien taillée. Doit-il la jeter ? Surtout pas : c'est peut-être un outil très ancien !\n\n## 1. L'archéologie\n\nL'**archéologie** étudie les sociétés disparues à partir de leurs **vestiges**. L'archéologue fouille le sol couche par couche. En général, plus une couche est profonde, plus elle est ancienne.\n\n## 2. Quelques sites du Togo\n\n- **Au nord** : les **grottes de Nano**, les **dessins rupestres de Sogou** et l'**abri sous roche de Namoudjoga**.\n- **À Bassar** : des vestiges du travail du **fer**.\n- **À Tado** : des vestiges du fer, sur un site important pour l'histoire des peuples aja.\n- **À Notsé** : des **pavements**, c'est-à-dire des sols faits de morceaux de poterie ou de pierre, et une ancienne muraille.\n- **À Aného** : des amas de **coquillages** laissés par d'anciens habitants.\n\nTous ces vestiges ne datent pas de la Préhistoire. Les grottes de Nano, par exemple, ont servi de refuge et de greniers à une époque bien plus récente.\n\n## 3. La vie des premiers habitants\n\n- **Au Paléolithique** : ils chassaient, pêchaient, cueillaient et taillaient la pierre.\n- **Au Néolithique** : ils polissaient des haches, fabriquaient des poteries, cultivaient et élevaient des animaux.\n\n## 4. Protéger le patrimoine\n\nSi tu trouves un objet ancien : ne le casse pas, ne le vends pas, note l'endroit et préviens un enseignant ou les autorités. Un objet déplacé perd une partie de son histoire.\n\n## À retenir\n\n- L'archéologue étudie les vestiges.\n- Le Togo a des sites du nord au sud. Il faut les protéger.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie chaque lieu à son vestige : Aného, Bassar, Sogou ; dessins rupestres, coquillages, fer.",
+          "hint": "Relis la partie 2.",
+          "solution": "Aného : coquillages. Bassar : fer. Sogou : dessins rupestres.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les couches",
+          "statement": "Dans une fouille, on trouve une boîte de conserve à 10 cm, une poterie à 80 cm et une pierre taillée à 2 m. Quel objet est sans doute le plus ancien ? Pourquoi ?",
+          "hint": "Quelle couche s'est déposée en premier ?",
+          "solution": "La pierre taillée : elle est dans la couche la plus profonde, donc en général la plus ancienne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Que faire ?",
+          "statement": "Des voisins veulent vendre une vieille poterie trouvée en creusant un puits. Que leur conseilles-tu ?",
+          "hint": "À qui appartient le passé d'un pays ?",
+          "solution": "Ne pas la vendre ni la casser, noter le lieu et la profondeur, et prévenir les autorités ou un musée. Elle fait partie du patrimoine de tous.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'Égypte ancienne : le pays et les hommes",
+      "theme": "Les civilisations de l'Afrique",
+      "summary": "Le Nil, la société égyptienne, les grandes périodes et les monuments.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nIl y a près de 5 000 ans, une grande civilisation africaine s'est développée au bord d'un fleuve. Elle a duré environ 3 000 ans.\n\n## 1. Le pays\n\nL'Égypte se trouve au **nord-est de l'Afrique**. Elle est traversée par le **Nil** et entourée de déserts. Autrefois, les crues du fleuve déposaient chaque année un limon noir et fertile.\n\n## 2. La société\n\n- **Le pharaon** : le roi. Il commande l'armée, fait la loi et est vu comme un dieu.\n- **Les prêtres** : ils s'occupent des temples.\n- **Les scribes** : ils savent lire et écrire. Ils comptent les récoltes et les impôts.\n- **Les soldats et les artisans**.\n- **Les paysans** : les plus nombreux. Ils cultivent la terre et travaillent sur les grands chantiers.\n- **Les esclaves** : souvent des prisonniers de guerre.\n\n## 3. Les grandes périodes\n\nVers 3100 av. J.-C., **Narmer (ou Ménès)** réunit la Haute et la Basse-Égypte.\n\n- **L'Ancien Empire** : le temps des grandes pyramides, avec **Khéops**, **Khéphren** et **Mykérinos**.\n- **Le Moyen Empire** : le pays est de nouveau uni, avec **Mentouhotep II**.\n- **Le Nouvel Empire** : l'Égypte est très puissante, avec **Hatchepsout**, **Akhenaton**, **Toutânkhamon** et **Ramsès II**.\n\nPlus tard, des rois venus de **Nubie**, au sud, ont aussi gouverné l'Égypte : ce sont les pharaons noirs de la XXVe dynastie, comme **Taharqa**. En 30 av. J.-C., les Romains prennent le pays.\n\n## 4. Les monuments\n\n- **Les pyramides** sont des **tombeaux** de pharaons. Les plus célèbres sont à **Gizeh**.\n- **Les temples**, comme **Karnak** et **Louxor**, sont les maisons des dieux.\n\n## À retenir\n\n- Le pharaon dirige, le scribe écrit, le paysan nourrit le pays.\n- Pyramide = tombeau ; temple = maison d'un dieu.",
+      "exercises": [
+        {
+          "title": "Qui suis-je ?",
+          "statement": "a) Je sais écrire et je compte les récoltes. b) Je suis le roi. c) Je m'occupe du temple.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Le scribe ; b) le pharaon ; c) le prêtre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Associer",
+          "statement": "Dans quelle période placer : a) Khéops ; b) Ramsès II ; c) Mentouhotep II ?",
+          "hint": "Ancien, Moyen ou Nouvel Empire ?",
+          "solution": "a) Ancien Empire ; b) Nouvel Empire ; c) Moyen Empire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi les scribes étaient-ils si importants pour le pharaon ?",
+          "hint": "Pense aux impôts et aux ordres.",
+          "solution": "Ils notaient les récoltes, calculaient les impôts et écrivaient les ordres. Sans eux, le pharaon ne pouvait pas administrer un aussi grand pays.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "L'héritage de la civilisation égyptienne",
+      "theme": "Les civilisations de l'Afrique",
+      "summary": "L'art, l'économie, la religion et ce qu'il nous en reste.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nL'historien grec Hérodote a écrit que l'Égypte est « un don du Nil ». Que voulait-il dire ?\n\n## 1. Le Nil et l'économie\n\n- Le fleuve apporte l'eau, le limon et les poissons. Il sert aussi de route pour les bateaux.\n- Les Égyptiens pratiquent la **culture irriguée** : ils creusent des canaux et des bassins.\n- Ils cultivent le blé, l'orge et le lin. Ils élèvent des animaux.\n- Les artisans travaillent la pierre, le bois, l'or et le verre. Le commerce se fait surtout par **échange**.\n\n## 2. L'art\n\n- **Architecture** : pyramides, temples aux grandes colonnes, obélisques.\n- **Sculpture** : statues de dieux et de pharaons, sphinx.\n- **Peinture** : murs des tombeaux. La tête et les jambes sont de profil, l'œil et les épaules de face.\n\n## 3. La religion\n\nLes Égyptiens sont **polythéistes** : ils croient en plusieurs dieux.\n\n- **Rê (ou Râ)** : le Soleil.\n- **Osiris** : le dieu des morts.\n- **Isis** : l'épouse d'Osiris, protectrice.\n- **Anubis** : le dieu à tête de chacal, lié à la momification.\n\nIls croient à la **vie après la mort**. Pour conserver le corps, ils le transforment en **momie** et placent des objets dans la tombe.\n\n## 4. Ce qu'ils nous ont laissé\n\n- Une des plus anciennes **écritures** : les **hiéroglyphes**, et le **papyrus**, ancêtre du papier.\n- La **géométrie**, utile pour mesurer les champs après la crue.\n- Un **calendrier** de 365 jours.\n- Des connaissances en **médecine**.\n- Des techniques d'**irrigation**.\n\n## À retenir\n\n- « Un don du Nil » : sans le fleuve, l'Égypte serait un désert.\n- Écriture, géométrie, calendrier et irrigation font partie de son héritage.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Les Égyptiens écrivaient avec des … sur du … . Ils transformaient les morts en … .",
+          "hint": "Trois mots de la leçon.",
+          "solution": "Hiéroglyphes ; papyrus ; momies.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le don du Nil",
+          "statement": "Explique la phrase « L'Égypte est un don du Nil » avec deux raisons.",
+          "hint": "Que deviendrait le pays sans le fleuve ?",
+          "solution": "Le Nil donne l'eau et le limon qui permettent de cultiver. Il sert aussi à se déplacer et à pêcher. Sans lui, le pays serait un désert.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Géométrie",
+          "statement": "Chaque année, la crue effaçait les limites des champs. Quel savoir les Égyptiens ont-ils alors développé ? Pourquoi ?",
+          "hint": "Comment rendre à chacun son terrain ?",
+          "solution": "La géométrie : il fallait mesurer et retracer les champs pour rendre à chacun sa part et calculer les impôts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La métallurgie du fer au Togo",
+      "theme": "Les civilisations de l'Afrique",
+      "summary": "Les sites, les étapes du travail du fer et ses conséquences.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLa houe, le coupe-coupe, le couteau : beaucoup d'outils sont en fer. Bien avant l'arrivée des Européens, nos ancêtres savaient déjà le produire.\n\n## 1. Définition et sites\n\nLa **métallurgie** est l'ensemble des techniques qui permettent d'extraire un métal de son **minerai** et de le travailler.\n\nLe grand centre du Togo est le **pays bassar**, avec **Bandjéli**, riche en minerai. On a aussi trouvé des traces du travail du fer à **Tado**. À Bassar, les archéologues font remonter cette activité à plus de 2 000 ans.\n\n## 2. Les étapes\n\n1. **Extraire** le minerai de fer du sol.\n2. **Préparer** : on casse le minerai, on le trie et on fabrique du charbon de bois.\n3. **Réduire** : on chauffe très fort le minerai avec le charbon dans un **fourneau** en argile. L'air entre par des trous à la base. Le fer se sépare des déchets, appelés **scories**.\n4. **Forger** : le forgeron chauffe et martèle le fer pour faire des outils et des armes.\n\nÀ Bassar, le fourneau est haut, en argile, avec des ouvertures en bas. L'air y circule naturellement.\n\n## 3. Les conséquences\n\n- **Techniques** : des outils plus solides, comme la houe et la hache.\n- **Économiques** : de meilleures récoltes et un commerce du fer avec les peuples voisins.\n- **Sociales** : des métiers spécialisés. Le forgeron est respecté et parfois craint. La population augmente.\n- **Politiques** : des armes plus efficaces, qui renforcent certains chefs et royaumes.\n\nIl y a eu aussi un effet sur la nature : le charbon de bois demandait de couper beaucoup d'arbres.\n\n## À retenir\n\n- Bassar était un grand centre du fer en Afrique de l'Ouest.\n- Extraire, préparer, réduire, forger.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Remets dans l'ordre : forger, extraire, réduire, préparer.",
+          "hint": "On commence dans le sol.",
+          "solution": "Extraire, préparer, réduire, forger.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer les conséquences",
+          "statement": "Technique, économique, sociale ou politique ? a) Le forgeron est respecté. b) On vend des houes aux voisins. c) La hache est plus solide. d) Le chef a une armée mieux équipée.",
+          "hint": "Une conséquence peut toucher plusieurs domaines, choisis le principal.",
+          "solution": "a) Sociale ; b) économique ; c) technique ; d) politique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un indice",
+          "statement": "Près d'un village, on trouve de gros tas de scories et des morceaux d'argile cuite. Qu'en conclus-tu ?",
+          "hint": "Que reste-t-il après la réduction du fer ?",
+          "solution": "Les scories sont les déchets de la réduction et l'argile cuite vient sans doute des fourneaux. On a donc produit du fer à cet endroit autrefois.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

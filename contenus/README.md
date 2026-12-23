@@ -1,19 +1,31 @@
 # Contenus pédagogiques
 
-Cours prêts à importer dans NANYA SCHOOL.
+Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'après les programmes officiels du Togo.
+**Chaque cours doit être relu par un enseignant de la matière avant publication.**
 
-- `maths-6e.json` : Mathématiques 6e (16 leçons, 64 exercices), d'après le programme officiel. **À faire relire par un enseignant.**
-- `importer-cours.mjs` : importe un cours par l'API, en brouillon.
-- Les figures sont dans `frontend/public/cours/maths-6e/` et doivent être déployées avec le frontend.
+| Fichier | Cours | Leçons | Exercices |
+|---|---|---|---|
+| `anglais-6e.json` | Anglais 6e | 19 | 57 |
+| `geographie-6e.json` | Géographie 6e | 8 | 24 |
+| `histoire-6e.json` | Histoire 6e | 9 | 27 |
+| `maths-6e.json` | Mathématiques 6e | 16 | 64 |
+| `physique-chimie-6e.json` | Physique-Chimie 6e | 10 | 30 |
+| `svt-6e.json` | SVT 6e | 12 | 36 |
+| `technologie-6e.json` | Technologie 6e | 9 | 27 |
+
+`importer-cours.mjs` importe les cours par l'API, en **brouillon**. Un cours qui existe déjà est ignoré.
+Les figures sont dans `frontend/public/cours/` et doivent être déployées avec le frontend.
 
 ```bash
-NANYA_EMAIL=prof@nanya.school NANYA_PASSWORD=password123 node contenus/importer-cours.mjs contenus/maths-6e.json
+NANYA_EMAIL=prof@nanya.school NANYA_PASSWORD=password123 node contenus/importer-cours.mjs contenus/*.json
 ```
 
 Sous Windows (PowerShell) :
 
 ```powershell
-$env:NANYA_EMAIL="prof@nanya.school"; $env:NANYA_PASSWORD="password123"; node contenus/importer-cours.mjs contenus/maths-6e.json
+$env:NANYA_EMAIL="prof@nanya.school"; $env:NANYA_PASSWORD="password123"
+node contenus/importer-cours.mjs (Get-ChildItem contenus/*.json).FullName
 ```
 
-`NANYA_API` indique l'adresse du backend (par défaut `http://localhost:8080`). Le cours est ajouté à l'école du compte utilisé.
+`NANYA_API` indique l'adresse du backend (par défaut `http://localhost:8080`). Les cours sont ajoutés à l'école du compte utilisé
+et rattachés à ce compte. Histoire et Géographie vont dans la matière « Histoire-Géographie », Technologie dans « Physique-Chimie ».

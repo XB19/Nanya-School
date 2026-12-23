@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "Technologie 6e",
+    "subjectCode": "PC",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel de technologie : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'objet naturel et l'objet technique",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "Distinguer les objets et trouver leur fonction d'usage.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn caillou et un marteau peuvent tous deux enfoncer un piquet. Sont-ils des objets de même sorte ?\n\n## 1. Deux sortes d'objets\n\n- **Objet naturel** : il existe dans la nature, sans être fabriqué par l'Homme. Exemples : caillou, feuille, coquillage.\n- **Objet technique** : il est **fabriqué ou transformé par l'Homme** pour répondre à un **besoin**. Exemples : houe, chaise, téléphone.\n\nUne branche est un objet naturel. Taillée pour devenir un manche de houe, elle devient un objet technique.\n\n## 2. Le besoin et la fonction d'usage\n\n- **Le besoin** : ce qui manque ou ce que l'on veut faire. Exemple : se déplacer.\n- **La fonction d'usage** : elle répond à la question « **À quoi sert l'objet ?** » Exemple : un vélo sert à transporter une personne.\n\nOn l'écrit avec un verbe : la houe sert à **travailler** la terre.\n\nBien définir le besoin permet de fabriquer un objet utile et de ne pas gaspiller.\n\n## 3. Les familles d'objets\n\nLes objets qui répondent au même besoin forment une **famille**. Pour se déplacer : vélo, moto, voiture, pirogue. Pour s'éclairer : bougie, lampe torche, lampe solaire.\n\n## À retenir\n\n- Objet technique = fabriqué par l'Homme pour un besoin.\n- Fonction d'usage : « à quoi ça sert ? »",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Naturel ou technique ? a) mangue ; b) marmite ; c) sable ; d) natte.",
+          "hint": "L'Homme l'a-t-il fabriqué ?",
+          "solution": "a) Naturel ; b) technique ; c) naturel ; d) technique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fonction d'usage",
+          "statement": "Écris la fonction d'usage : a) d'un parapluie ; b) d'un réfrigérateur ; c) d'un stylo.",
+          "hint": "Commence par « sert à » et un verbe.",
+          "solution": "a) Sert à protéger de la pluie. b) Sert à conserver les aliments au froid. c) Sert à écrire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une famille",
+          "statement": "Trouve quatre objets qui servent à conserver ou à transporter l'eau. Lequel choisir pour aller à l'école ? Pourquoi ?",
+          "hint": "Pense à la taille et au poids.",
+          "solution": "Jarre, seau, bidon, gourde. La gourde : elle est légère, fermée et réutilisable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Réaliser une éprouvette graduée",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "Fabriquer un prototype avec une bouteille en plastique.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nL'école n'a pas assez d'éprouvettes. Et si nous en fabriquions une avec une bouteille usagée ?\n\n## 1. Le matériel\n\n- Une bouteille en plastique transparent, aux parois **droites**, d'au moins 300 mL\n- Une bande de papier, du ruban adhésif transparent, une règle, un stylo\n- Une balance, de l'eau, un cutter utilisé **par un adulte**\n\n## 2. Repérer 100 mL et 200 mL\n\nOn utilise une propriété de l'eau : **1 mL d'eau a une masse d'environ 1 g**. Donc 100 g d'eau occupent 100 mL.\n\n1. Un adulte coupe le haut de la bouteille.\n2. Colle la bande de papier verticalement sur la bouteille.\n3. Verse un peu d'eau pour remplir le fond arrondi, puis marque ce niveau **0**.\n4. Pèse l'ensemble et note la masse.\n5. Ajoute de l'eau jusqu'à avoir **100 g de plus**. Marque **100 mL**.\n6. Ajoute encore **100 g**. Marque **200 mL**.\n\n## 3. Graduer\n\nMesure la distance entre 0 et 100, puis partage-la en 10 parties égales. Chaque petite graduation vaut **10 mL**.\n\n**Exemple.** Si la distance est de 5 cm, il y a une graduation tous les 0,5 cm.\n\nProtège la bande avec du ruban adhésif transparent.\n\n## 4. Un prototype\n\nUn **prototype** est le **premier exemplaire** d'un objet. Il sert à faire des essais et à trouver les défauts, avant d'en fabriquer d'autres.\n\n## À retenir\n\n- 100 g d'eau occupent environ 100 mL.\n- Un prototype sert à tester et à améliorer.",
+      "exercises": [
+        {
+          "title": "Masse et volume",
+          "statement": "Quelle masse d'eau faut-il verser pour avoir : a) 50 mL ; b) 250 mL ?",
+          "hint": "1 mL correspond à 1 g.",
+          "solution": "a) 50 g ; b) 250 g.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Graduer",
+          "statement": "La distance entre 0 et 100 mL est de 6 cm. Tu veux une graduation tous les 10 mL. Quelle est la distance entre deux graduations ?",
+          "hint": "Il y a 10 intervalles.",
+          "solution": "6 ÷ 10 = 0,6 cm, soit 6 mm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Améliorer",
+          "statement": "On utilise une bouteille dont les parois ne sont pas droites. Pourquoi les graduations régulières sont-elles fausses ?",
+          "hint": "Compare la place de 10 mL dans une partie étroite et dans une partie large.",
+          "solution": "Dans une partie étroite, 10 mL montent plus haut que dans une partie large. Les graduations ne devraient donc pas être régulières. Il faut une bouteille aux parois droites.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'éprouvette graduée, objet technique",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "Décrire les caractères de l'objet et l'utiliser.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nNotre éprouvette est finie. Est-elle vraiment utile ? Étudions-la comme un technicien.\n\n## 1. Sa fiche technique\n\n- **Besoin** : connaître le volume d'un liquide.\n- **Fonction d'usage** : mesurer un volume.\n- **Principe de fonctionnement** : le niveau du liquide monte avec le volume versé. On lit sur les graduations.\n- **Schéma technique** : récipient transparent, bande graduée, pied stable.\n- **Esthétique** : aspect propre, chiffres lisibles.\n- **Coût** : très faible, car on réutilise une bouteille.\n\n## 2. L'utiliser\n\n**Mesurer un volume d'eau.** Pose l'éprouvette à plat, verse, place l'œil au niveau de la surface et lis.\n\n**Mesurer le volume d'un solide.** Lis V1, plonge doucement le solide, lis V2 et calcule V2 − V1.\n\n## 3. Vérifier sa qualité\n\nMesure 100 mL avec une vraie éprouvette, puis avec la tienne. Si les deux résultats sont proches, ton objet est **opérationnel**. Sinon, corrige les graduations.\n\n## 4. Le compte rendu\n\nBut, matériel, étapes, mesures, conclusion et améliorations possibles.\n\n## À retenir\n\n- On décrit un objet technique par son besoin, sa fonction, son principe, son schéma, son esthétique et son coût.\n- On vérifie toujours un objet avant de s'en servir.",
+      "exercises": [
+        {
+          "title": "Le bon caractère",
+          "statement": "Besoin, esthétique ou coût ? a) « Elle a une jolie forme. » b) « Elle revient à 100 FCFA. » c) « On doit connaître un volume. »",
+          "hint": "Relis la fiche technique.",
+          "solution": "a) Esthétique ; b) coût ; c) besoin.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mesurer un solide",
+          "statement": "Avec l'éprouvette fabriquée, on lit 120 mL, puis 170 mL après avoir plongé un cadenas. Quel est son volume ?",
+          "hint": "V2 − V1.",
+          "solution": "170 − 120 = 50 mL, soit 50 cm³.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une autre fiche",
+          "statement": "Fais la fiche technique d'une lampe torche : besoin, fonction d'usage et principe de fonctionnement.",
+          "hint": "Sers-toi de la leçon sur le circuit électrique.",
+          "solution": "Besoin : voir dans le noir. Fonction : éclairer. Principe : quand on ferme l'interrupteur, le courant de la pile traverse la lampe, qui brille.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les familles de matériaux",
+      "theme": "Les matériaux",
+      "summary": "Minéral ou organique, naturel ou synthétique, et les cinq familles.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nRegarde ta table : elle a peut-être du bois, du fer et du plastique. Ce sont des **matériaux**.\n\n## 1. Définition\n\nUn **matériau** est une matière que l'on utilise pour fabriquer un objet. À ne pas confondre avec le **matériel**, qui désigne des outils et des équipements.\n\n## 2. Leur origine\n\n- **Minéral** : vient des roches. Exemples : fer, verre, argile.\n- **Organique** : vient des êtres vivants, ou contient surtout du carbone. Exemples : bois, coton, cuir, plastique.\n- **Naturel** : on le trouve dans la nature. Exemples : bois, pierre, coton.\n- **Synthétique** : fabriqué par une transformation chimique. Exemples : plastique, nylon.\n\n## 3. Les cinq familles\n\n- **Les métaux et les alliages** : fer, cuivre, aluminium ; un **alliage** est un mélange, comme l'acier ou le bronze.\n- **Les céramiques** : terre cuite, porcelaine. On range souvent le verre avec elles.\n- **Les plastiques** : sachets, bouteilles, seaux.\n- **Les organiques** : bois, coton, cuir, papier.\n- **Les composites** : plusieurs matériaux associés. Exemples : béton armé (béton et acier), contreplaqué.\n\n## À retenir\n\n- Matériau = matière pour fabriquer.\n- Cinq familles : métaux et alliages, céramiques, plastiques, organiques, composites.",
+      "exercises": [
+        {
+          "title": "La bonne famille",
+          "statement": "a) canari en terre cuite ; b) seau ; c) pagne en coton ; d) clou ; e) pilier en béton armé.",
+          "hint": "De quelle matière est-il fait ?",
+          "solution": "a) Céramiques ; b) plastiques ; c) organiques ; d) métaux et alliages ; e) composites.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Matériau ou objet ?",
+          "statement": "Verre, bouteille, bois, table, cuivre : lesquels sont des matériaux ?",
+          "hint": "Avec quoi fabrique-t-on les autres ?",
+          "solution": "Le verre, le bois et le cuivre. La bouteille et la table sont des objets.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le béton armé",
+          "statement": "Pourquoi met-on de l'acier dans le béton ?",
+          "hint": "Le béton résiste bien quand on l'écrase, mais quand on le tire ?",
+          "solution": "Le béton résiste à l'écrasement, mais casse quand on le tire ou le plie. L'acier résiste à la traction. Ensemble, ils sont solides dans les deux cas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Propriétés des matériaux",
+      "theme": "Les matériaux",
+      "summary": "Choisir un matériau selon ses propriétés.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPourquoi une marmite est-elle en aluminium et son manche en bois ou en plastique ?\n\n## 1. Les principales propriétés\n\n- **La masse volumique** : la masse d'un certain volume. Pour 1 cm³ : fer environ 7,9 g, aluminium environ 2,7 g, eau 1 g. L'aluminium est donc bien plus léger que le fer.\n- **L'oxydabilité** : la façon dont le matériau s'abîme avec l'air et l'humidité. Le fer **rouille**. L'aluminium se couvre d'une fine couche qui le protège.\n- **L'élasticité** : le matériau reprend sa forme après avoir été étiré. Exemple : le caoutchouc.\n- **La conductibilité thermique** : il laisse passer la chaleur. Les métaux conduisent bien, le bois et le plastique mal.\n- **La conductibilité électrique** : il laisse passer le courant. Les métaux conduisent, le plastique et le verre non.\n\n## 2. Bien choisir\n\nOn part de la fonction de l'objet.\n\n- **Fil électrique** : cuivre, bon conducteur, avec une gaine en plastique isolante.\n- **Tôle du toit** : acier recouvert de zinc, pour éviter la rouille.\n- **Manche de marmite** : bois ou plastique résistant, pour ne pas se brûler.\n- **Avion** : alliages d'aluminium, légers et solides.\n\n## 3. Protéger le fer\n\nOn le peint, on le graisse ou on le recouvre de zinc (**galvanisation**).\n\n## À retenir\n\n- On choisit un matériau pour ses propriétés, son coût et son effet sur l'environnement.\n- Le fer rouille : il faut le protéger.",
+      "exercises": [
+        {
+          "title": "La propriété",
+          "statement": "Quelle propriété explique : a) le caoutchouc des élastiques ; b) le cuivre des fils ; c) le portail en fer qui devient rouge-brun ?",
+          "hint": "Relis la partie 1.",
+          "solution": "a) L'élasticité ; b) la conductibilité électrique ; c) l'oxydabilité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La masse",
+          "statement": "Un cube de fer et un cube d'aluminium ont chacun un volume de 10 cm³. Calcule leur masse.",
+          "hint": "Fer : 7,9 g pour 1 cm³. Aluminium : 2,7 g pour 1 cm³.",
+          "solution": "Fer : 10 × 7,9 = 79 g. Aluminium : 10 × 2,7 = 27 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir",
+          "statement": "Tu dois fabriquer une cuillère pour remuer une sauce très chaude. Bois ou métal ? Justifie.",
+          "hint": "Que se passe-t-il pour ta main ?",
+          "solution": "Le bois : il conduit mal la chaleur, donc on ne se brûle pas. Une cuillère en métal chaufferait jusqu'au manche.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le recyclage des matériaux",
+      "theme": "Les matériaux",
+      "summary": "L'impact des déchets, leur valorisation et le recyclage au Togo.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQue devient un sachet d'eau jeté dans le caniveau ? Il bouche l'eau, provoque des inondations et reste là pendant des années.\n\n## 1. L'impact des déchets\n\n- Ils **polluent** l'eau, le sol et l'air.\n- Ils bouchent les caniveaux et attirent les moustiques.\n- Des animaux avalent du plastique et en meurent.\n\nUn matériau **biodégradable** est décomposé par des êtres vivants du sol en un temps assez court : épluchures, papier, bois. Le plastique ne l'est pas, ou très peu : il peut rester des centaines d'années.\n\n## 2. Trier\n\nOn sépare les restes de cuisine, le plastique, le verre, le métal, le papier et les **déchets dangereux** comme les piles.\n\n## 3. Valoriser\n\n**Valoriser** un déchet, c'est lui redonner une utilité.\n\n- **Réemploi** : même usage. Une bouteille en verre lavée et remplie à nouveau.\n- **Réutilisation** : autre usage. Un pneu devient un pot de fleurs.\n- **Régénération** : on remet la matière à neuf. Une huile usée est nettoyée.\n- **Recyclage** : la matière sert à fabriquer un nouvel objet.\n- **Incinération avec récupération d'énergie** : on brûle dans une usine **spéciale**, jamais dans la cour.\n\n## 4. La chaîne du recyclage\n\n1. Collecter\n2. Trier\n3. Laver et broyer\n4. Fondre ou transformer\n5. Fabriquer un nouvel objet\n\nLe symbole du recyclage est un triangle fait de **trois flèches**. Il indique que le matériau peut être recyclé, pas qu'il le sera forcément.\n\n**Au Togo**, des artisans fondent l'aluminium des canettes pour en faire des marmites. Des entreprises et des associations collectent aussi les sachets plastiques.\n\n## 5. Les avantages\n\nMoins de pollution, moins de matières premières et d'énergie, des emplois et des revenus.\n\n## À retenir\n\n- Le meilleur déchet est celui qu'on ne produit pas.\n- Réemploi : même usage. Réutilisation : autre usage. Recyclage : nouvelle matière.",
+      "exercises": [
+        {
+          "title": "Biodégradable ?",
+          "statement": "a) peau de banane ; b) sachet plastique ; c) feuille de papier ; d) canette.",
+          "hint": "Les êtres vivants du sol peuvent-ils la décomposer ?",
+          "solution": "a) Oui ; b) non ; c) oui ; d) non.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bon terme",
+          "statement": "Réemploi, réutilisation ou recyclage ? a) Des canettes fondues deviennent une marmite. b) Un bidon devient un arrosoir. c) Une bouteille de boisson est lavée et remplie à nouveau.",
+          "hint": "Même usage, autre usage ou nouvelle matière ?",
+          "solution": "a) Recyclage ; b) réutilisation ; c) réemploi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projet de classe",
+          "statement": "Propose un plan en quatre étapes pour réduire les sachets dans ton école.",
+          "hint": "Éviter, collecter, trier, valoriser.",
+          "solution": "Exemple : 1. Encourager les gourdes. 2. Installer des bacs séparés. 3. Nommer une équipe chargée du tri. 4. Donner les sachets propres à une association de recyclage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "De la balance romaine à la balance électronique",
+      "theme": "Évolution d'un objet technique",
+      "summary": "Quatre balances et l'histoire des unités de masse.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPeser est un besoin très ancien. Comment faisait-on avant les balances électroniques ?\n\n## 1. Quatre balances\n\n- **La balance romaine** (dès l'Antiquité) : une tige suspendue avec deux bras de longueurs différentes. On accroche l'objet au bras court et on déplace un poids sur le bras long, qui est gradué.\n- **La balance Roberval** (inventée en 1669) : deux plateaux placés au-dessus d'un fléau. On met l'objet d'un côté et des **masses marquées** de l'autre jusqu'à l'équilibre.\n- **La balance commerciale** : un plateau et une aiguille devant un cadran. La lecture est directe.\n- **La balance électronique** : un **capteur** mesure et un écran affiche la masse. Elle est rapide et précise, mais il lui faut de l'énergie.\n\n## 2. Ce qui change, ce qui reste\n\nLa **fonction d'usage** reste la même : mesurer une masse. Ce qui évolue, ce sont le principe, les matériaux, la précision et la rapidité.\n\n## 3. Les unités de masse\n\nAutrefois, chaque région avait ses unités : la livre, l'once, le grain. Le commerce était difficile et les tricheries faciles.\n\nOn a donc choisi un **étalon**, une masse de référence commune à tous. Le **kilogramme** a été créé en France à la fin du XVIIIe siècle. Pendant longtemps, sa référence était un cylindre de métal gardé près de Paris. Depuis **2019**, il est défini à partir d'une constante de la physique.\n\nEn Afrique de l'Ouest, les Akan pesaient la poudre d'or avec de beaux **poids en laiton**.\n\n## À retenir\n\n- Un objet évolue, mais sa fonction d'usage peut rester la même.\n- L'étalon permet à tout le monde de mesurer de la même façon.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range de la plus ancienne à la plus récente : électronique, romaine, Roberval.",
+          "hint": "Laquelle a un écran ?",
+          "solution": "Romaine, Roberval, électronique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibre",
+          "statement": "Sur une balance Roberval, l'équilibre est obtenu avec des masses de 500 g, 200 g, 50 g et 20 g. Quelle est la masse de l'objet ?",
+          "hint": "Fais la somme.",
+          "solution": "500 + 200 + 50 + 20 = 770 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir",
+          "statement": "Un vendeur travaille dans un marché sans électricité. Quelle balance lui conseilles-tu ? Donne un avantage et un inconvénient.",
+          "hint": "De quoi chaque balance a-t-elle besoin ?",
+          "solution": "La balance commerciale à cadran : elle marche sans électricité et la lecture est directe. Elle est cependant moins précise qu'une balance électronique et doit être réglée régulièrement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "L'interrupteur simple",
+      "theme": "Étude d'un composant électrique simple",
+      "summary": "Les pièces, les matériaux et le fonctionnement.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** On étudie un interrupteur **neuf ou débranché**, avec une **pile**. On n'ouvre jamais un interrupteur fixé au mur.\n\n## Pour commencer\n\n« Clic ! » et la lampe s'allume. Que se passe-t-il à l'intérieur ?\n\n## 1. Les pièces\n\n- **Le boîtier et le bouton**, en plastique : **isolants**, ils protègent l'utilisateur.\n- **Les bornes et leurs vis**, en laiton : **conductrices**, elles reçoivent les fils.\n- **La lame de contact**, en métal : elle ferme ou ouvre le circuit.\n- **Le ressort** : il maintient la position.\n\n## 2. Le fonctionnement\n\n- **Position fermée** : la lame touche les deux contacts, le courant passe et la lampe brille.\n- **Position ouverte** : la lame est écartée. L'air est isolant : le courant ne passe pas.\n\n## 3. Pourquoi ces matériaux ?\n\n- **Laiton ou cuivre** : bons conducteurs, et ils résistent à la corrosion.\n- **Plastique** : isolant, léger et facile à mouler.\n- **Acier du ressort** : élastique.\n\n## 4. Démonter, remonter, vérifier\n\n1. Dévisse le boîtier et pose les pièces **dans l'ordre**.\n2. Dessine et nomme chaque pièce.\n3. Remonte dans l'ordre inverse.\n4. Fixe un fil dénudé sous chaque borne.\n5. Place l'interrupteur dans un circuit avec une **pile** et une lampe adaptée.\n6. Actionne le bouton : la lampe doit s'allumer et s'éteindre.\n\n## À retenir\n\n- Interrupteur fermé : le courant passe. Ouvert : il ne passe pas.\n- Conducteurs à l'intérieur, isolants à l'extérieur.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Conducteur ou isolant ? a) boîtier ; b) borne ; c) lame ; d) bouton.",
+          "hint": "Qu'est-ce que l'utilisateur touche ?",
+          "solution": "a) Isolant ; b) conducteur ; c) conducteur ; d) isolant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un mauvais choix",
+          "statement": "Que se passerait-il si le bouton était en métal et touchait la lame ?",
+          "hint": "Le métal conduit le courant.",
+          "solution": "Le courant pourrait arriver jusqu'au doigt. Avec l'électricité de la maison, l'utilisateur risquerait une électrocution.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La panne",
+          "statement": "Après le remontage, la lampe reste toujours éteinte. Donne trois vérifications à faire.",
+          "hint": "Suis le circuit.",
+          "solution": "Vérifier que la pile et la lampe marchent sans l'interrupteur, que les fils sont bien dénudés et serrés sous les bornes, et que la lame touche les contacts en position fermée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'ordinateur et ses périphériques",
+      "theme": "Outil informatique",
+      "summary": "Entrées, sorties, unité centrale et stockage.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn téléphone, une caisse de supermarché, un distributeur de billets : tous contiennent un ordinateur.\n\n## 1. À quoi sert un ordinateur ?\n\nUn **ordinateur** est une machine qui **reçoit** des informations, les **traite** et **donne** un résultat. Il sert à écrire, calculer, dessiner, communiquer, apprendre et jouer.\n\n- **Matériel** : ce que l'on peut toucher.\n- **Logiciel** : les programmes, comme un traitement de texte.\n\n## 2. Les périphériques\n\nUn **périphérique** est un appareil relié à l'unité centrale.\n\n- **D'entrée** (ils envoient des informations à l'ordinateur) : clavier, souris, webcam, scanner, microphone.\n- **De sortie** (ils donnent un résultat) : écran, imprimante, haut-parleur.\n- **D'entrée et de sortie** : l'**écran tactile** et le **modem**, qui relie l'ordinateur à Internet. Le programme les classe avec les entrées, mais ils font les deux.\n- **De stockage** : clé USB, disque dur externe, carte mémoire.\n\n## 3. L'unité centrale\n\n- **La carte mère** : elle relie tous les composants.\n- **Le microprocesseur** : le « cerveau » qui fait les calculs.\n- **La mémoire de travail (RAM)** : elle garde les informations pendant l'utilisation. Elle s'efface quand on éteint.\n- **La mémoire de stockage (disque dur ou SSD)** : elle garde les fichiers même éteinte.\n\nLes capacités se mesurent en **octets** : 1 Go vaut un milliard d'octets, soit 1 000 Mo.\n\n## 4. L'ordinateur portable\n\nÉcran, clavier, pavé tactile, unité centrale et **batterie** sont réunis dans un seul appareil.\n\n## 5. Bien l'utiliser\n\n- Enregistrer souvent son travail.\n- L'éteindre correctement et le protéger de l'eau et de la poussière.\n- Ne jamais donner son mot de passe ni son adresse à un inconnu sur Internet. En cas de message gênant, en parler à un adulte.\n\n## À retenir\n\n- Entrée : vers l'ordinateur. Sortie : vers l'utilisateur.\n- La RAM s'efface, le disque garde.",
+      "exercises": [
+        {
+          "title": "Entrée ou sortie ?",
+          "statement": "a) clavier ; b) imprimante ; c) souris ; d) haut-parleur ; e) scanner.",
+          "hint": "Dans quel sens va l'information ?",
+          "solution": "a) Entrée ; b) sortie ; c) entrée ; d) sortie ; e) entrée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coupure de courant",
+          "statement": "Adjo écrit un texte sans l'enregistrer. Le courant est coupé et l'ordinateur de bureau s'éteint. Que devient son texte ? Pourquoi ?",
+          "hint": "Où se trouvait le texte ?",
+          "solution": "Il est perdu, au moins en partie : il était dans la mémoire de travail, qui s'efface quand l'ordinateur s'éteint. Il fallait l'enregistrer sur le disque.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La clé USB",
+          "statement": "Une clé USB a une capacité de 8 Go. Combien de vidéos de 400 Mo peut-elle contenir au maximum ? (1 Go = 1 000 Mo)",
+          "hint": "Convertis d'abord en Mo.",
+          "solution": "8 Go = 8 000 Mo et 8 000 ÷ 400 = 20 vidéos au maximum. En réalité, il y en aura un peu moins, car la clé garde de la place pour son organisation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

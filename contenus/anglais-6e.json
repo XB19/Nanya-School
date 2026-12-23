@@ -1,0 +1,599 @@
+{
+  "course": {
+    "title": "Anglais 6e",
+    "subjectCode": "ANG",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel d'anglais : 19 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Greetings (Les salutations)",
+      "theme": "At school",
+      "summary": "Saluer, se présenter et dire d'où l'on vient.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **Good morning** : bonjour (le matin)\n- **Good afternoon** : bonjour (l'après-midi)\n- **Good evening** : bonsoir (en arrivant le soir)\n- **Good night** : bonne nuit (en partant se coucher)\n- **Hello / Hi** : salut\n- **Goodbye / Bye** : au revoir\n- **morning, noon, afternoon, evening, night** : matin, midi, après-midi, soir, nuit\n\n## Dialogue\n\n- **Kofi:** Good morning! I am Kofi. What is your name?\n- **Afi:** Hello, Kofi. My name is Afi. How are you?\n- **Kofi:** I am fine, thanks. Where are you from?\n- **Afi:** I am from Kpalimé. And you?\n- **Kofi:** I come from Lomé. This is my friend, Essowè.\n\n## Grammar: the verb \"to be\"\n\n- I **am** (I'm) : je suis\n- You **are** (you're) : tu es, vous êtes\n- He / She / It **is** : il est, elle est\n- We **are** : nous sommes\n- They **are** : ils sont, elles sont\n\n**It** s'emploie pour une chose ou un animal.\n\n**This** montre ce qui est proche, **that** ce qui est loin : *This is my teacher. That is my school.*\n\n## Polite words\n\n**Please** (s'il te plaît), **Excuse me** (excusez-moi), **Thank you** (merci).\n\n*Excuse me, are you Mr Mensah? — Yes, I am.*\n\n## Remember\n\n- *Where are you from? — I am from Togo.*\n- *Where do you come from? — I come from Togo.*",
+      "exercises": [
+        {
+          "title": "Choose the greeting",
+          "statement": "What do you say? a) at 8 a.m.; b) at 3 p.m.; c) before going to bed.",
+          "hint": "Regarde le moment de la journée.",
+          "solution": "a) Good morning; b) Good afternoon; c) Good night.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Am, is or are?",
+          "statement": "a) I … Ama. b) She … my sister. c) We … pupils. d) They … from Kara.",
+          "hint": "Regarde le pronom.",
+          "solution": "a) am; b) is; c) are; d) are.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Introduce yourself",
+          "statement": "Présente-toi en trois phrases : ton nom, ta ville, ta classe.",
+          "hint": "My name is… I am from… I am in…",
+          "solution": "Exemple : My name is Yawa. I am from Sokodé. I am in 6e.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "In the classroom (En classe)",
+      "theme": "At school",
+      "summary": "Nommer les objets, dire où ils sont, donner un ordre.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **blackboard** : tableau ; **chalk** : craie ; **duster** : chiffon\n- **desk** : table-banc, bureau ; **table** : table ; **chair** : chaise\n- **book** : livre ; **exercise book** : cahier ; **schoolbag** : cartable\n- **pen** : stylo ; **pencil** : crayon ; **ruler** : règle ; **eraser** : gomme ; **compass** : compas\n- **teacher** : enseignant ; **pupil / student** : élève\n\n## Where is it?\n\n- **on** : sur ; **under** : sous ; **in** : dans\n- **in front of** : devant ; **behind** : derrière ; **between** : entre ; **below** : au-dessous de\n\n*Where is the chalk? — It is under the table.*\n\n*The teacher is in front of the blackboard.*\n\n## Grammar: the imperative\n\nPour donner un ordre, on utilise le verbe seul. Pour interdire, on met **don't** devant.\n\n- **Sit down, please.** Asseyez-vous.\n- **Stand up!** Levez-vous !\n- **Listen. Read. Show me your book.**\n- **Don't talk!** Ne parlez pas !\n\n## Questions with \"to be\"\n\n*Are you a boy? — Yes, I am. / No, I am not.*\n\n*Is this a pen? — No, it is not (it isn't). It is a pencil.*\n\n## Numbers 0 to 20\n\nzero, one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty.\n\n## Remember\n\n- **a** devant une consonne : a book. **an** devant un son voyelle : an eraser.",
+      "exercises": [
+        {
+          "title": "Translate",
+          "statement": "En anglais : a) un livre ; b) une gomme ; c) un crayon ; d) le tableau.",
+          "hint": "Attention à « an ».",
+          "solution": "a) a book; b) an eraser; c) a pencil; d) the blackboard.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Numbers",
+          "statement": "Écris en lettres : 7, 12, 15, 20.",
+          "hint": "12 et 15 sont irréguliers.",
+          "solution": "seven, twelve, fifteen, twenty.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Give orders",
+          "statement": "Dis en anglais : a) Lève-toi ! b) Ne parle pas ! c) Montre-moi ton cahier, s'il te plaît.",
+          "hint": "Verbe seul, ou don't + verbe.",
+          "solution": "a) Stand up! b) Don't talk! c) Show me your exercise book, please.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "The date (La date)",
+      "theme": "The date and the time",
+      "summary": "Les jours, les mois et les nombres ordinaux.",
+      "durationMinutes": 180,
+      "content": "## Days of the week\n\nMonday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.\n\n## Months of the year\n\nJanuary, February, March, April, May, June, July, August, September, October, November, December.\n\nLes jours et les mois prennent **toujours une majuscule**.\n\n## Numbers 21 to 50\n\ntwenty-one, twenty-two … thirty, thirty-one … **forty** … fifty. Attention : *forty* s'écrit sans u.\n\n## Ordinal numbers\n\n- 1st **first**, 2nd **second**, 3rd **third**\n- 4th fourth, 5th **fifth**, 8th **eighth**, 9th **ninth**, 10th tenth, 12th **twelfth**\n- 20th twentieth, 21st twenty-first, 22nd twenty-second, 23rd twenty-third\n- 30th thirtieth, 31st thirty-first\n\nEn général, on ajoute **th**.\n\n## Say the date\n\n*What is today's date?* ou *What is the date today?*\n\n- On écrit : **Monday, 1st June 2026**\n- On dit : *Monday, **the** first **of** June, twenty twenty-six*\n\n*What day is it today? — It is Friday.*\n\n## Remember\n\n- 27th April is Independence Day in Togo.",
+      "exercises": [
+        {
+          "title": "Complete",
+          "statement": "a) Monday, …, Wednesday; b) April, …, June; c) Friday, Saturday, ….",
+          "hint": "Récite la liste.",
+          "solution": "a) Tuesday; b) May; c) Sunday.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ordinal numbers",
+          "statement": "Écris l'abréviation : a) third; b) twelfth; c) twenty-first; d) second.",
+          "hint": "st, nd, rd ou th ?",
+          "solution": "a) 3rd; b) 12th; c) 21st; d) 2nd.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write the date",
+          "statement": "Écris en anglais : a) lundi 13 janvier ; b) vendredi 22 mai.",
+          "hint": "N'oublie pas les majuscules.",
+          "solution": "a) Monday, 13th January; b) Friday, 22nd May.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "The time (L'heure)",
+      "theme": "The date and the time",
+      "summary": "Demander et donner l'heure.",
+      "durationMinutes": 180,
+      "content": "## Ask the time\n\n*What time is it, please?* ou *What is the time, please?*\n\n## Tell the time\n\n- 7:00 : It is seven **o'clock**.\n- 7:10 : It is ten **past** seven.\n- 7:15 : It is **a quarter past** seven.\n- 7:30 : It is **half past** seven.\n- 7:45 : It is **a quarter to** eight.\n- 7:50 : It is ten **to** eight.\n\n**past** : on compte après l'heure, jusqu'à 30. **to** : on compte avant l'heure **suivante**.\n\n**o'clock** s'emploie seulement pour une heure juste.\n\n## a.m. and p.m.\n\n- **a.m.** : de minuit à midi. 8 a.m. = 8 h\n- **p.m.** : de midi à minuit. 3 p.m. = 15 h\n- **noon** : midi ; **midnight** : minuit\n\n## At + time\n\n*School starts **at** seven o'clock. I go to bed **at** nine.*\n\n## Dialogue\n\n- **Ama:** Excuse me, what time is it, please?\n- **Mr Lawson:** It is half past two.\n- **Ama:** Thank you, sir.\n\n## Remember\n\n- **half past two** = 2 h 30, et non 1 h 30.",
+      "exercises": [
+        {
+          "title": "Read the time",
+          "statement": "Écris en chiffres : a) It is nine o'clock. b) It is half past four. c) It is a quarter to six.",
+          "hint": "« to » : avant l'heure qui suit.",
+          "solution": "a) 9:00; b) 4:30; c) 5:45.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Say the time",
+          "statement": "Écris en lettres : a) 10:15 ; b) 3:20 ; c) 11:55 ; d) 6:30.",
+          "hint": "Avant ou après la demie ?",
+          "solution": "a) It is a quarter past ten. b) It is twenty past three. c) It is five to twelve. d) It is half past six.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "My day",
+          "statement": "Complète avec tes heures : I get up at …. I go to school at …. I have lunch at …. I go to bed at ….",
+          "hint": "at + heure.",
+          "solution": "Exemple : I get up at half past five. I go to school at a quarter to seven. I have lunch at half past twelve. I go to bed at nine o'clock.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "The timetable (L'emploi du temps)",
+      "theme": "The date and the time",
+      "summary": "Parler de ses matières avec \"to have\".",
+      "durationMinutes": 180,
+      "content": "## School subjects\n\nEnglish, French, mathematics (maths), physics and chemistry, biology, history, geography, physical education (P.E.).\n\nEn anglais, les langues prennent une majuscule : **E**nglish, **F**rench.\n\n## Grammar: the verb \"to have\"\n\n- I / You / We / They **have**\n- He / She / It **has**\n\n*I have English today. Kossi **has** maths.*\n\n## How often?\n\n**always** (toujours), **often** (souvent), **sometimes** (parfois), **never** (jamais), **every day** (chaque jour).\n\n- L'adverbe se met **avant** le verbe : *We **often** have maths in the morning.*\n- **every day** se met à la fin : *We have French **every day**.*\n\n## Prepositions of time\n\n- **on** + jour : on Mondays (le lundi)\n- **at** + heure : at eight o'clock\n- **in** + moment : in the morning, in the afternoon ; mais **at night**\n\n*We have English on Mondays, in the first period.* (**period** : heure de cours)\n\n## Read\n\n*This is Afi's timetable. On Mondays, she has maths at seven o'clock and French at nine. She has P.E. on Wednesdays. She never has biology on Fridays. She likes English very much.*\n\n## Remember\n\n- He / She **has**. I / You / We / They **have**.",
+      "exercises": [
+        {
+          "title": "Have or has?",
+          "statement": "a) I … history today. b) Yao … geography on Tuesdays. c) They … English every day. d) She … maths now.",
+          "hint": "He / She : has.",
+          "solution": "a) have; b) has; c) have; d) has.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "On, at or in?",
+          "statement": "a) … Mondays; b) … ten o'clock; c) … the morning.",
+          "hint": "Jour, heure ou moment ?",
+          "solution": "a) on; b) at; c) in.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "Relis le texte. a) When does Afi have P.E.? b) What does she have at nine on Mondays? c) Does she have biology on Fridays?",
+          "hint": "Cherche les mots de la question dans le texte.",
+          "solution": "a) On Wednesdays. b) She has French. c) No, she never has biology on Fridays.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "The family (La famille)",
+      "theme": "The house",
+      "summary": "Présenter sa famille, dire l'âge et compter jusqu'à 100.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **father / dad** : père ; **mother / mum** : mère ; **parents** : parents\n- **brother** : frère ; **sister** : sœur\n- **son** : fils ; **daughter** : fille\n- **grandfather, grandmother** : grand-père, grand-mère\n- **uncle** : oncle ; **aunt** : tante ; **cousin** : cousin, cousine\n- **nephew** : neveu ; **niece** : nièce\n\n## Plural\n\nOn ajoute **s** : a brother, two brother**s**. Attention : a **family**, two **families** ; a **child**, two **children** ; a **man**, two **men** ; a **woman**, two **women**.\n\n## How old are you?\n\nEn anglais, on utilise **to be** pour l'âge.\n\n- *How old are you? — I **am** twelve years old.*\n- *How old is your father? — He **is** forty-five.*\n\nOn ne dit jamais « I have twelve years ».\n\n## How many…?\n\n- *How many brothers **have you got**? — I have got two brothers.*\n- *How many people **are there** in your family? — There are six.*\n\n## Numbers 51 to 100\n\nfifty-one, sixty, seventy, eighty, ninety, one hundred (a hundred). 76 : seventy-six. 99 : ninety-nine.\n\n## Read\n\n*My name is Komi. There are five people in my family. My father is a driver and my mother is a trader. I have got one brother and one sister. My sister, Akouvi, is fifteen years old. My brother is a baby.*\n\n## Remember\n\n- L'âge : *I **am** twelve.*",
+      "exercises": [
+        {
+          "title": "Who is it?",
+          "statement": "Complète : a) My mother's brother is my …. b) My father's mother is my …. c) My aunt's son is my ….",
+          "hint": "Traduis chaque phrase.",
+          "solution": "a) uncle; b) grandmother; c) cousin.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Numbers",
+          "statement": "Écris en lettres : 54, 68, 80, 95.",
+          "hint": "Un trait d'union entre la dizaine et l'unité.",
+          "solution": "fifty-four, sixty-eight, eighty, ninety-five.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Komi's family",
+          "statement": "a) How many people are there in Komi's family? b) How old is Akouvi? c) What is his father?",
+          "hint": "Relis le texte.",
+          "solution": "a) There are five people. b) She is fifteen years old. c) He is a driver.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "In the house (Dans la maison)",
+      "theme": "The house",
+      "summary": "Les pièces, les objets et \"there is / there are\".",
+      "durationMinutes": 180,
+      "content": "## Rooms\n\n- **sitting room** : salon ; **dining room** : salle à manger\n- **kitchen** : cuisine ; **bedroom** : chambre\n- **bathroom** : salle de bains ; **toilet** : toilettes ; **yard** : cour\n\n## Things\n\ntable, chair, **armchair** (fauteuil), **bed** (lit), **mat** (natte), **stove** (réchaud), **cupboard** (placard), **door** (porte), **window** (fenêtre), **lamp** (lampe), television.\n\n## Grammar: there is / there are\n\n- **There is** + singulier : *There is a bed in the bedroom.*\n- **There are** + pluriel : *There are four chairs in the dining room.*\n- Question : *Is there a stove in the kitchen? — Yes, there is. / No, there isn't.*\n\n## Have got\n\n- *How many uncles have you got? — I have got three uncles.*\n- *I **haven't got any** uncles.* : je n'ai pas d'oncle.\n- *Have you got a sister? — Yes, I have. / No, I haven't.*\n\n## What do we do there?\n\n- We **cook** in the kitchen.\n- We **eat** in the dining room.\n- We **sleep** in the bedroom.\n- We **sit and talk** in the sitting room.\n- We **wash** in the bathroom.\n\n## Remember\n\n- *There is one… There are two…*",
+      "exercises": [
+        {
+          "title": "Where?",
+          "statement": "Où fait-on cela ? a) We sleep in the …. b) We cook in the …. c) We eat in the ….",
+          "hint": "Relis la dernière partie.",
+          "solution": "a) bedroom; b) kitchen; c) dining room.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Is or are?",
+          "statement": "a) There … a lamp on the table. b) There … two windows. c) There … five rooms in the house.",
+          "hint": "Singulier ou pluriel ?",
+          "solution": "a) is; b) are; c) are.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Describe",
+          "statement": "Décris ta maison ou ta chambre en trois phrases avec there is / there are.",
+          "hint": "Commence par le nombre de pièces ou d'objets.",
+          "solution": "Exemple : There are three rooms in my house. There is a big yard. There are two beds in my bedroom.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "In the kitchen (Dans la cuisine)",
+      "theme": "The house",
+      "summary": "Les ustensiles, les actions et le présent continu.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **saucepan** : casserole ; **frying pan** : poêle ; **basin** : bassine\n- **fork** : fourchette ; **knife** : couteau ; **spoon** : cuillère ; **plate** : assiette\n- **cup** : tasse ; **spatula** : spatule\n- **cooker** : cuisinière ; **gas stove** : réchaud à gaz ; **fridge** : réfrigérateur\n- **mortar and pestle** : mortier et pilon\n\n## Cooking verbs\n\nto **boil** (bouillir), to **fry** (frire), to **roast** (rôtir), to **bake** (cuire au four), to **peel** (éplucher), to **slice** (couper en tranches), to **chop** (hacher), to **stir** (remuer), to **mix** (mélanger), to **grind** (moudre, écraser), to **pound** (piler).\n\n## Grammar: the present continuous\n\nPour dire ce qui se passe **maintenant** : **am / is / are + verbe en -ing**.\n\n- *I **am cooking** rice.*\n- *Yawa **is grinding** pepper.*\n- *They **are eating** fufu.*\n\n**Orthographe** : bake → bak**ing** (on enlève le e) ; chop → cho**pp**ing (on double le p).\n\n**Question** : *What are you doing? — I am peeling yams.*\n\n## Compare\n\n- *I **cook** every day.* : habitude\n- *I **am cooking** now.* : en ce moment\n\n## Read\n\n*It is six o'clock in the evening. Mum is in the kitchen. She is preparing a soup. Koffi is cleaning the plates and Afi is slicing tomatoes. Dad is boiling water. Everybody is helping!*\n\n## Remember\n\n- **now** → be + -ing",
+      "exercises": [
+        {
+          "title": "Put in -ing",
+          "statement": "a) eat; b) bake; c) chop; d) fry.",
+          "hint": "Attention à b) et c).",
+          "solution": "a) eating; b) baking; c) chopping; d) frying.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Present continuous",
+          "statement": "Conjugue : a) Mensa (eat) fufu now. b) I (clean) the spoons. c) They (peel) cassava.",
+          "hint": "am, is ou are + -ing.",
+          "solution": "a) Mensa is eating fufu now. b) I am cleaning the spoons. c) They are peeling cassava.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Where is Mum? b) What is Afi doing? c) Who is cleaning the plates?",
+          "hint": "Réponds avec le présent continu.",
+          "solution": "a) She is in the kitchen. b) She is slicing tomatoes. c) Koffi is cleaning the plates.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "The meals (Les repas)",
+      "theme": "The house",
+      "summary": "Les repas, les goûts et les préférences.",
+      "durationMinutes": 180,
+      "content": "## The meals of the day\n\n- **breakfast** : petit déjeuner\n- **lunch** : déjeuner\n- **dinner / supper** : dîner\n\n## Food and drinks\n\n**rice** (riz), **beans** (haricots), **stew** (ragoût, sauce), **soup** (soupe), **pounded yam** (igname pilée), **porridge** (bouillie), **bread** (pain), **chips** (frites), **fish** (poisson), **meat** (viande), **egg** (œuf), **jam** (confiture), **water** (eau), **tea** (thé), **dessert**.\n\n## Likes and dislikes\n\n- *I **like** fufu. I **don't like** porridge.*\n- *Koffi **likes** pounded yam. Ama **doesn't like** beans.*\n- *I **prefer** rice **to** bread.* : je préfère le riz au pain.\n- *Do you like fish? — Yes, I do. / No, I don't.*\n\nAvec **he / she**, on ajoute **s** : like**s**. À la forme négative : **doesn't like**, sans s.\n\n## Describe the taste\n\n**delicious** (délicieux), **hot** (chaud), **cold** (froid), **salty** (salé), **sweet** (sucré), **peppery** (pimenté).\n\n*This soup is delicious, but it is too peppery!*\n\nL'adjectif se place **avant** le nom : *I like **hot** porridge.*\n\n## At table\n\n*Enjoy your meal!* : bon appétit !\n\n## Remember\n\n- I **like** / He **likes** ; I **don't** / He **doesn't**.",
+      "exercises": [
+        {
+          "title": "Which meal?",
+          "statement": "a) I have it in the morning. b) I have it at noon. c) I have it in the evening.",
+          "hint": "Trois repas.",
+          "solution": "a) breakfast; b) lunch; c) dinner (supper).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Like or likes?",
+          "statement": "a) I … rice. b) My sister … beans. c) We … fish. d) Kodjo … hot tea.",
+          "hint": "He / She : -s.",
+          "solution": "a) like; b) likes; c) like; d) likes.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Say it in English",
+          "statement": "a) Je n'aime pas le thé froid. b) Elle n'aime pas la soupe. c) Je préfère le poisson à la viande.",
+          "hint": "don't, doesn't, prefer … to.",
+          "solution": "a) I don't like cold tea. b) She doesn't like soup. c) I prefer fish to meat.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "The human body (Le corps humain)",
+      "theme": "The human body and body hygiene",
+      "summary": "Nommer les parties du corps et dire où l'on a mal.",
+      "durationMinutes": 180,
+      "content": "## The head\n\nhead (tête), **hair** (cheveux), **face** (visage), **forehead** (front), **eye** (œil), **ear** (oreille), **nose** (nez), **mouth** (bouche), **lips** (lèvres), **tongue** (langue), **tooth** (dent), **chin** (menton), **neck** (cou).\n\n## The trunk\n\n**chest** (poitrine), **back** (dos), **belly** (ventre), **shoulder** (épaule).\n\n## The limbs\n\n**arm** (bras), **hand** (main), **finger** (doigt), **nail** (ongle), **leg** (jambe), **knee** (genou), **foot** (pied), **toe** (orteil).\n\n## Irregular plurals\n\n- one tooth, two **teeth**\n- one foot, two **feet**\n\n**Hair** est singulier : *My hair **is** black.*\n\n## What do we do with them?\n\n- We **see** with our eyes.\n- We **hear** with our ears.\n- We **smell** with our nose.\n- We **taste** with our tongue.\n- We **touch** with our hands.\n\n## I am not well\n\n- *What is the matter? — I have a headache.* (mal à la tête)\n- *I have a stomach ache.* (mal au ventre)\n- *I have a toothache.* (mal aux dents)\n- *My leg hurts.* (ma jambe me fait mal)\n\n## Remember\n\n- En anglais, on dit **my** hand, **his** leg, **her** eyes.",
+      "exercises": [
+        {
+          "title": "Numbers and body",
+          "statement": "Complète : I have two …, two …, ten … and one ….",
+          "hint": "Plusieurs réponses sont possibles.",
+          "solution": "Exemple : I have two eyes, two ears, ten fingers and one nose.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Plural",
+          "statement": "Mets au pluriel : a) a hand; b) a foot; c) a tooth; d) an eye.",
+          "hint": "Deux mots sont irréguliers.",
+          "solution": "a) hands; b) feet; c) teeth; d) eyes.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "At the health centre",
+          "statement": "Traduis : a) J'ai mal à la tête. b) Mon genou me fait mal. c) Nous voyons avec nos yeux.",
+          "hint": "I have a… / My … hurts.",
+          "solution": "a) I have a headache. b) My knee hurts. c) We see with our eyes.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Body hygiene (L'hygiène corporelle)",
+      "theme": "The human body and body hygiene",
+      "summary": "Dire ce que l'on doit faire avec \"must\" et \"have to\".",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **soap** : savon ; **towel** : serviette ; **sponge** : éponge\n- **toothbrush** : brosse à dents ; **toothpaste** : dentifrice ; **comb** : peigne\n- to **wash** (laver), to **brush** (brosser), to **comb** (peigner), to **cut** (couper), to **take a bath** (se laver)\n- **clean** (propre), **dirty** (sale), **healthy** (en bonne santé)\n\n## Grammar: must and have to\n\nPour exprimer l'**obligation** :\n\n- *You **must** wash your hands.*\n- *I **have to** brush my teeth. She **has to** cut her nails.*\n\nAprès **must**, le verbe ne change pas : *She must **wash**.* (sans to et sans s)\n\nPour **interdire** : *You **mustn't** eat with dirty hands.*\n\n**Attention** : *You **don't have to*** veut dire « tu n'es pas obligé ».\n\n## Read\n\n*Every morning, Ablavi gets up at half past five. She takes a bath with water and soap. She brushes her teeth and combs her hair. She puts on clean clothes. Before breakfast, she washes her hands. On Sundays, she cuts her nails. Ablavi is always clean and healthy.*\n\n## Useful words\n\n**before** (avant), **after** (après) : *Wash your hands **before** eating and **after** using the toilet.*\n\n## Remember\n\n- must + verbe simple. mustn't = interdit.",
+      "exercises": [
+        {
+          "title": "Match",
+          "statement": "Avec quoi ? a) I wash my body with …. b) I brush my teeth with a … and …. c) I dry my body with a ….",
+          "hint": "Relis le vocabulaire.",
+          "solution": "a) soap; b) a toothbrush and toothpaste; c) a towel.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Must or mustn't?",
+          "statement": "a) You … wash fruit before eating it. b) You … drink dirty water. c) You … cut your nails.",
+          "hint": "Obligation ou interdiction ?",
+          "solution": "a) must; b) mustn't; c) must.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What time does Ablavi get up? b) What does she do before breakfast? c) When does she cut her nails?",
+          "hint": "Cherche les mots before et Sundays.",
+          "solution": "a) At half past five. b) She washes her hands. c) On Sundays.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "At the market (Au marché)",
+      "theme": "Shopping",
+      "summary": "Demander un prix, marchander et compter jusqu'à 1 000.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **market** : marché ; **seller** : vendeur ; **buyer** : acheteur ; **butcher** : boucher\n- to **buy** : acheter ; to **sell** : vendre ; to **choose** : choisir\n- **price** : prix ; **money** : argent ; **banknote** : billet ; **coin** : pièce ; **change** : monnaie rendue\n- **cheap** : bon marché ; **expensive** : cher ; **crowd** : foule ; **noise** : bruit\n- **yam** (igname), **cassava** (manioc), **cocoyam** (taro), **okra** (gombo), **pepper** (piment), **salt** (sel), **palm oil** (huile de palme), **flour** (farine), **goat** (chèvre), **sheep** (mouton), **hen** (poule), **cock** (coq)\n\n## Dialogue\n\n- **Seller:** Good morning, madam. Can I help you?\n- **Buyer:** Good morning. I want to buy a basket of tomatoes. How much is it?\n- **Seller:** It is 1,500 francs.\n- **Buyer:** Oh, it is too expensive! 1,000 francs, please.\n- **Seller:** 1,200 francs. It is my last price.\n- **Buyer:** All right. Here is a 2,000-franc note.\n- **Seller:** Thank you. Here is your change: 800 francs.\n\n## Ask the price\n\n- *How much **is** the goat?* (un seul)\n- *How much **are** the yams?* (plusieurs)\n- *It **costs** 2,000 francs.*\n\n## Numbers 101 to 1,000\n\n- 101 : one hundred **and** one\n- 250 : two hundred **and** fifty\n- 999 : nine hundred **and** ninety-nine\n- 1,000 : one thousand\n\n**hundred** ne prend pas de s : *three hundred*.\n\n## Remember\n\n- How much is…? / How much are…?",
+      "exercises": [
+        {
+          "title": "Is or are?",
+          "statement": "a) How much … the hen? b) How much … the tomatoes? c) How much … this basket?",
+          "hint": "Un ou plusieurs ?",
+          "solution": "a) is; b) are; c) is.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Numbers",
+          "statement": "Écris en lettres : 105, 340, 875.",
+          "hint": "N'oublie pas « and ».",
+          "solution": "one hundred and five; three hundred and forty; eight hundred and seventy-five.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Your dialogue",
+          "statement": "Tu veux acheter une poule. Écris un dialogue de quatre répliques avec le vendeur.",
+          "hint": "Saluer, demander le prix, marchander, accepter.",
+          "solution": "Exemple : — Good morning. How much is this hen? — It is 3,500 francs. — It is too expensive. 3,000 francs, please. — All right, take it.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "At the shop (À la boutique)",
+      "theme": "Shopping",
+      "summary": "Les articles, les quantités avec \"much\" et \"many\".",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **shop** : boutique ; **shopkeeper** : boutiquier ; **cashier** : caissier ; **counter** : comptoir ; **customer** : client\n- **soap** (savon), **milk** (lait), **sugar** (sucre), **candles** (bougies), **biscuits**, **sweets** (bonbons), **sardines**\n- **tin / can** : boîte de conserve ; **a tin of tomatoes** : une boîte de tomates\n- **shoes** (chaussures), **sandals** (sandales), **iron** (fer à repasser), **fan** (ventilateur), **carpet** (tapis)\n\n## Grammar: much or many?\n\n- **many** + ce que l'on peut **compter** : *How **many** candles do you want? — Six.*\n- **much** + ce que l'on ne compte **pas** : *How **much** milk do you want? — Two tins.*\n\nOn ne compte pas milk, sugar, rice, water, money. On compte les paquets, les boîtes, les kilos.\n\n**Attention** : *How much is it?* demande toujours le **prix**.\n\n## Dialogue\n\n- **Shopkeeper:** Hello! What do you want?\n- **Edem:** Hello. I want some sugar, please.\n- **Shopkeeper:** How much sugar do you want?\n- **Edem:** One kilo. And I want biscuits too.\n- **Shopkeeper:** How many packets?\n- **Edem:** Three packets. How much is it?\n- **Shopkeeper:** It is 1,350 francs.\n- **Edem:** Here you are. Goodbye!\n\n## Say what you like\n\n*I like these sandals. I don't like that carpet. I prefer the blue one.*\n\n**this / these** : proche ; **that / those** : loin.\n\n## Remember\n\n- many candles, much milk.",
+      "exercises": [
+        {
+          "title": "Much or many?",
+          "statement": "a) How … biscuits? b) How … water? c) How … shoes? d) How … money?",
+          "hint": "Peut-on compter ?",
+          "solution": "a) many; b) much; c) many; d) much.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) How much sugar does Edem want? b) How many packets of biscuits does he want? c) How much is it?",
+          "hint": "Relis le dialogue.",
+          "solution": "a) He wants one kilo. b) He wants three packets. c) It is 1,350 francs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "This, that, these, those",
+          "statement": "Complète : a) … shoes here are nice. b) … shop over there is big. c) … tin here is cheap.",
+          "hint": "here : proche. over there : loin.",
+          "solution": "a) These; b) That; c) This.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Clothes (Les vêtements)",
+      "theme": "Shopping",
+      "summary": "Couleurs, tailles, qualité et grands nombres.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **shirt** (chemise), **T-shirt**, **trousers** (pantalon), **skirt** (jupe), **dress** (robe), **shorts** (short), **hat** (chapeau), **shoes** (chaussures), **uniform** (uniforme), **batakali** (tunique traditionnelle)\n- **long-sleeve shirt** : chemise à manches longues\n- **a pair of trousers** : un pantalon. *Trousers* est toujours au pluriel.\n\n## Colours\n\nred (rouge), blue (bleu), green (vert), yellow (jaune), black (noir), white (blanc), brown (marron), orange, pink (rose), grey (gris).\n\nL'adjectif ne prend **jamais** de s et se place avant le nom : *three **green** shirts*.\n\n## Size and quality\n\n- *Which size do you want? — I want size M.* (S, M, L, XL)\n- *What size are your shoes? — Size 38.*\n- *Which colour do you want? — Blue, please.*\n- *The batakali is made of **cotton**. It is of **good quality**.*\n- *This dress is of **poor quality**.*\n\n## Numbers from 1,001\n\n- 1,001 : one thousand **and** one\n- 2,500 : two thousand five hundred\n- 15,000 : fifteen thousand\n- 100,000 : one hundred thousand\n\nEn anglais, on met une **virgule** pour séparer les milliers.\n\n## Dialogue\n\n- **Kossi:** I want to buy a shirt.\n- **Seller:** Which colour do you want?\n- **Kossi:** White, please. Size L.\n- **Seller:** Here it is. It is cotton, very good quality.\n- **Kossi:** How much is it?\n- **Seller:** 4,500 francs.\n\n## Remember\n\n- two **red** dresses (pas de s à red).",
+      "exercises": [
+        {
+          "title": "Say it in English",
+          "statement": "a) une robe rouge ; b) deux chemises blanches ; c) un pantalon noir.",
+          "hint": "Couleur avant le nom, sans s.",
+          "solution": "a) a red dress; b) two white shirts; c) a pair of black trousers.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Numbers",
+          "statement": "Écris en lettres : a) 3,000; b) 1,200; c) 25,000.",
+          "hint": "thousand ne prend pas de s.",
+          "solution": "a) three thousand; b) one thousand two hundred; c) twenty-five thousand.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Describe",
+          "statement": "Décris les vêtements que tu portes en deux ou trois phrases.",
+          "hint": "I am wearing… (je porte)",
+          "solution": "Exemple : I am wearing a white shirt and a pair of brown trousers. My shoes are black. My shirt is made of cotton.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "The emblems (Les emblèmes)",
+      "theme": "Citizenship",
+      "summary": "Les symboles du Togo et le respect qu'on leur doit.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **emblem** : emblème ; **flag** : drapeau\n- **national anthem** : hymne national\n- **motto** : devise ; **coat of arms** : armoiries (blason)\n- **country** : pays ; **nation** ; **citizen** : citoyen\n- to **respect**, to **sing** (chanter), to **raise the flag** (hisser le drapeau), to **stand still** (se tenir immobile)\n\nPour « blason », le mot anglais courant est **coat of arms**.\n\n## The emblems of Togo\n\n- **The flag** has five stripes: three green and two yellow. There is a white star in a red square.\n- **The motto** is \"Work, Liberty, Homeland\" (Travail, Liberté, Patrie).\n- **The national anthem** is \"Terre de nos aïeux\" (Land of our forefathers).\n- **The coat of arms** shows two lions.\n\n**stripe** : bande ; **star** : étoile ; **square** : carré.\n\n## Grammar: must, because\n\n- *We **must** respect the flag **because** it is the symbol of our country.*\n- *You **mustn't** talk when they sing the national anthem.*\n\n## Dialogue\n\n- **Teacher:** What do you do when they sing the national anthem?\n- **Pupils:** We stand still.\n- **Teacher:** Why?\n- **Pupils:** Because we love and respect our country.\n\n## Remember\n\n- why? → because…",
+      "exercises": [
+        {
+          "title": "Colours of the flag",
+          "statement": "a) How many stripes are there? b) What colour is the star? c) What colour is the square?",
+          "hint": "Relis la description.",
+          "solution": "a) There are five stripes. b) It is white. c) It is red.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Because",
+          "statement": "Réponds : Why must we respect the flag?",
+          "hint": "Commence par Because.",
+          "solution": "Because it is the symbol of our country.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rules",
+          "statement": "Écris deux règles pour la montée du drapeau, une avec must et une avec mustn't.",
+          "hint": "must + verbe simple.",
+          "solution": "Exemple : You must stand still. You mustn't talk.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Life at school (La vie à l'école)",
+      "theme": "Violence at school",
+      "summary": "Parler des violences, les refuser, et \"to be going to\".",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **Physical violence** : to **beat** (battre), to **fight** (se battre), to **push** (pousser), to **pull** (tirer), to **slap** (gifler), to **kick** (donner un coup de pied), to **hurt** (blesser), to **cane** (frapper avec un bâton)\n- **Verbal violence** : to **insult** (insulter), to **mock** (se moquer), to **shout at** (crier sur)\n- to **bully** : harceler ; **a bully** : un harceleur\n- to **snatch** (arracher), to **hate** (détester), to **scorn** (mépriser)\n- **latecomer** (retardataire), **supervisor** (surveillant)\n- to **help** (aider), to **tell** (dire), to **apologise** (s'excuser)\n\n## Grammar: to be going to\n\nPour parler de ce qui **va se passer** : **am / is / are + going to + verbe**.\n\n- *I **am going to** tell the teacher.*\n- *They **are going to** fight!*\n- *He **is going to** apologise.*\n\n## Read\n\n*Adjo and Essowè are bullies. They push small pupils and snatch their food. Today, they are going to insult Ama. But Ama's friends stand beside her. \"Stop it! We are going to tell the teacher,\" they say. The teacher talks with Adjo and Essowè. Now they are going to apologise to Ama.*\n\n## Say no to violence\n\n- *Stop it! I don't like it.*\n- *Don't fight. Talk.*\n- *Tell an adult you trust.* (un adulte de confiance)\n\nNobody has the right to hurt you: not a pupil, not an adult. If someone hurts you, it is **not your fault**. Ask for help.\n\n## Remember\n\n- be + going to + verbe : futur proche.",
+      "exercises": [
+        {
+          "title": "Physical or verbal?",
+          "statement": "a) to slap; b) to insult; c) to kick; d) to mock.",
+          "hint": "Avec le corps ou avec des mots ?",
+          "solution": "a) physical; b) verbal; c) physical; d) verbal.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Going to",
+          "statement": "Conjugue : a) I (help) my friend. b) She (talk) to the teacher. c) We (play) together.",
+          "hint": "am / is / are + going to.",
+          "solution": "a) I am going to help my friend. b) She is going to talk to the teacher. c) We are going to play together.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What do Adjo and Essowè do to small pupils? b) Who helps Ama? c) What are the bullies going to do at the end?",
+          "hint": "Relis le texte.",
+          "solution": "a) They push them and snatch their food. b) Her friends help her. c) They are going to apologise to Ama.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "The importance of sports (L'importance du sport)",
+      "theme": "Sports and games",
+      "summary": "Les sports, la santé et \"a lot of, some, any\".",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **athletics** (athlétisme), **race** (course), **runner** (coureur), **high jump** (saut en hauteur), **long jump** (saut en longueur)\n- **cycling** (cyclisme), **horse racing** (course de chevaux), **gymnastics**, **football**\n- **field** (terrain), **gymnasium**, **team** (équipe), **equipment** (matériel)\n- to **train** (s'entraîner), to **run**, to **jump**, to **throw** (lancer), to **play**\n\n## Why is sport important?\n\n- It makes us **strong** and **healthy**.\n- It helps us **relax**.\n- We make **friends**.\n- We learn to **respect** rules and other people.\n\n## Grammar: a lot of, some, any\n\n- **a lot of** : beaucoup de. *There are **a lot of** players in the school.*\n- **some** : du, de la, des (phrase affirmative). *I drink **some** water after the race.*\n- **any** : dans les questions et les négations. *Is there **any** water? — No, there isn't **any** water.*\n\nPour offrir ou demander poliment, on garde **some** : *Would you like **some** water?*\n\n## Read\n\n*Kodjo is a good runner. He trains three times a week on the school field. He runs, jumps and throws. He drinks a lot of water and eats some fruit. He doesn't smoke and he sleeps well. \"Sport is my life,\" he says.*\n\n## Remember\n\n- some : affirmation. any : question et négation.",
+      "exercises": [
+        {
+          "title": "Some or any?",
+          "statement": "a) I have … oranges. b) There isn't … milk. c) Have you got … friends in the team?",
+          "hint": "Affirmation, négation ou question ?",
+          "solution": "a) some; b) any; c) any.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How often does Kodjo train? b) Where does he train? c) What does he drink?",
+          "hint": "three times a week = trois fois par semaine.",
+          "solution": "a) Three times a week. b) On the school field. c) He drinks a lot of water.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Your opinion",
+          "statement": "Donne deux raisons de faire du sport : Sport is important because….",
+          "hint": "Utilise la deuxième partie.",
+          "solution": "Exemple : Sport is important because it makes us healthy. It is also important because we make friends.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "School competitions (Les compétitions scolaires)",
+      "theme": "Sports and games",
+      "summary": "Raconter un match au passé.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **competition, tournament** (tournoi), **match**\n- **winner** (gagnant), **loser** (perdant), **supporter**\n- **cup / trophy** (coupe), **medal** (médaille), **prize** (prix)\n- to **win** (gagner), to **lose** (perdre), to **score** (marquer)\n- **yellow card, red card** ; **javelin** (javelot), **swimming** (natation)\n- football, handball, basketball, volleyball, tennis, table tennis\n\n## Grammar: the past simple\n\nPour une action **terminée**, avec yesterday (hier), last week, last year.\n\n- **Verbes réguliers** : on ajoute **-ed**. play → play**ed** ; score → score**d** ; train → train**ed**\n- **Verbes irréguliers**, à apprendre : win → **won** ; lose → **lost** ; run → **ran** ; come → **came** ; go → **went** ; have → **had**\n- **To be** : I / he / she / it **was** ; you / we / they **were**\n\n*We **won** the cup last year. The match **was** exciting.*\n\n## Because and to\n\n- **because** + phrase, la cause : *I was late **because** my mother was sick.*\n- **to** + verbe, le but : *Koffi came **to play** football.*\n\n## Read\n\n*Last Friday, our school played a football match against Lycée de Tokoin. There were a lot of supporters. Yao scored the first goal. The other team scored too. At the end, Essi's brother scored again and we won 2-1! The winners had a trophy and the captain was very happy.*\n\n## Remember\n\n- played, scored, mais **won, lost, went, came, had, was**.",
+      "exercises": [
+        {
+          "title": "Past simple",
+          "statement": "Mets au passé : a) play; b) win; c) go; d) score; e) have.",
+          "hint": "Deux verbes seulement sont réguliers.",
+          "solution": "a) played; b) won; c) went; d) scored; e) had.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Because or to?",
+          "statement": "a) She came … watch the match. b) He was happy … his team won. c) They trained every day … win.",
+          "hint": "Phrase complète ou verbe seul ?",
+          "solution": "a) to; b) because; c) to.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When was the match? b) Who scored the first goal? c) What was the score?",
+          "hint": "Réponds au passé.",
+          "solution": "a) It was last Friday. b) Yao scored the first goal. c) It was 2-1.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Fruits and vegetables market (Fruits et légumes)",
+      "theme": "Fruits and vegetables",
+      "summary": "Les fruits, les légumes et la comparaison.",
+      "durationMinutes": 180,
+      "content": "## Fruits\n\n**mango** (mangue), **orange**, **banana**, **pineapple** (ananas), **pawpaw** (papaye), **coconut** (noix de coco), **lemon** (citron), **avocado** (avocat), **grapefruit** (pamplemousse), **apple** (pomme), **raisin** (raisin sec).\n\n## Vegetables and other crops\n\n**tomato**, **onion**, **cabbage** (chou), **lettuce** (laitue), **carrot**, **okra** (gombo), **pepper** (piment, poivron), **garlic** (ail), **spinach** (épinards), **green beans** (haricots verts), **green peas** (petits pois), **soya beans** (soja), **groundnut / peanut** (arachide).\n\n**Wheat** (blé) est une céréale.\n\nPluriels : a mango, two **mangoes** ; a tomato, two **tomatoes**.\n\n## Grammar: comparing\n\nAvec un adjectif **court** : **adjectif + er + than**.\n\n- small → *A lemon is small**er than** a pineapple.*\n- short → *Afi is short**er than** Yawa.*\n- cheap → *Oranges are cheap**er than** apples.*\n\n**Orthographe** : big → bi**gg**er ; heavy → heav**ier** ; large → larg**er**.\n\n**Irrégulier** : good → **better** : *Fresh fruit is better than sweets.*\n\n## Dialogue\n\n- **Afi:** Good morning. How much are the pineapples?\n- **Seller:** This one is 300 francs. That one is 500 francs.\n- **Afi:** Why?\n- **Seller:** Because it is bigger and sweeter than the first one.\n- **Afi:** OK. I want the big one and six oranges, please.\n\n## Remember\n\n- small**er than**, big**ger than**, **better than**.",
+      "exercises": [
+        {
+          "title": "Fruit or vegetable?",
+          "statement": "Au marché, où ranges-tu : a) cabbage; b) pawpaw; c) onion; d) banana?",
+          "hint": "Relis les listes.",
+          "solution": "a) vegetable; b) fruit; c) vegetable; d) fruit.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "Fais des phrases : a) a coconut / heavy / a lemon; b) a mango / small / a pawpaw; c) this market / big / that market.",
+          "hint": "-er than ; attention à heavy et big.",
+          "solution": "a) A coconut is heavier than a lemon. b) A mango is smaller than a pawpaw. c) This market is bigger than that market.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) How much is the big pineapple? b) Why is it more expensive? c) How many oranges does Afi want?",
+          "hint": "Relis la réponse du vendeur.",
+          "solution": "a) It is 500 francs. b) Because it is bigger and sweeter. c) She wants six oranges.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    }
+  ]
+}

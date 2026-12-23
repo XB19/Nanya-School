@@ -1,0 +1,320 @@
+{
+  "course": {
+    "title": "Physique-Chimie 6e",
+    "subjectCode": "PC",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel de physique-chimie : 10 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les états de la matière",
+      "theme": "États et propriétés de la matière",
+      "summary": "Solides, liquides et gaz : comment les reconnaître.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne pierre, l'eau d'un verre, l'air d'un ballon : tout cela est de la **matière**. Mais on ne peut pas les saisir de la même façon.\n\n## 1. Les trois états\n\nLa matière existe sous trois états : **solide**, **liquide** et **gazeux**.\n\n## 2. Les solides\n\n- **Solide compact** : une pierre, un cahier, une clé. Il a une **forme propre** et un **volume propre**. On peut le saisir avec les doigts.\n- **Solide divisé** : le sable, le riz, la farine, le sel. Il est fait de petits grains. Chaque grain est un solide compact. L'ensemble peut couler et prend la forme du récipient, mais sa surface n'est pas toujours plane et horizontale : on peut faire un tas.\n\n## 3. Les liquides\n\nL'eau, l'huile, le pétrole :\n\n- ils n'ont **pas de forme propre** : ils prennent la forme du récipient ;\n- ils ont un **volume propre** ;\n- au repos, leur surface libre est **plane et horizontale**.\n\n## 4. Les gaz\n\nL'air, la vapeur d'eau, le gaz de cuisine :\n\n- ils n'ont **ni forme propre ni volume propre** ;\n- ils occupent **tout l'espace** disponible : ils sont **expansibles** ;\n- on peut réduire leur volume : ils sont **compressibles**.\n\n**Expérience.** Bouche une seringue pleine d'air avec le doigt et pousse le piston : il avance. Recommence avec de l'eau : il ne bouge presque pas.\n\n## À retenir\n\n- Solide compact : forme et volume propres.\n- Liquide : volume propre, pas de forme propre.\n- Gaz : ni forme propre ni volume propre.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Solide compact, solide divisé, liquide ou gaz ? a) gari ; b) huile ; c) craie ; d) air ; e) sable.",
+          "hint": "Le gari est fait de grains.",
+          "solution": "a) Solide divisé ; b) liquide ; c) solide compact ; d) gaz ; e) solide divisé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le verre incliné",
+          "statement": "On incline un verre à moitié rempli d'eau. Comment reste la surface de l'eau au repos ? Fais un schéma.",
+          "hint": "Compare avec la table.",
+          "solution": "Elle reste plane et horizontale, parallèle à une table horizontale, même si le verre est penché.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le sucre en poudre",
+          "statement": "Koffi dit : « Le sucre en poudre coule, donc c'est un liquide. » A-t-il raison ? Donne deux arguments.",
+          "hint": "Observe un grain, puis un tas.",
+          "solution": "Non. Chaque grain a une forme propre. De plus, le sucre peut former un tas, alors que la surface d'un liquide au repos est plane et horizontale. C'est un solide divisé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les changements d'état de l'eau",
+      "theme": "États et propriétés de la matière",
+      "summary": "Fusion, solidification, vaporisation, liquéfaction et cycle de l'eau.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn sachet d'eau glacée fond au soleil. Des gouttes se forment à l'extérieur d'une bouteille froide. D'où viennent-elles ?\n\n## 1. Les changements d'état\n\n![Les changements d'état de l'eau](/cours/physique-chimie-6e/changements-etat.svg)\n\n- **Fusion** : du solide au liquide. La glace fond.\n- **Solidification** : du liquide au solide. L'eau gèle.\n- **Vaporisation** : du liquide au gaz. L'eau devient de la vapeur.\n- **Liquéfaction (ou condensation)** : du gaz au liquide. La vapeur devient de l'eau.\n\nDans les conditions habituelles, au niveau de la mer, l'eau pure gèle et la glace fond à **0 °C**, et l'eau bout à **100 °C**. Pendant ces changements d'état, la température reste constante.\n\n## 2. Évaporation et ébullition\n\nCe sont deux façons de se vaporiser.\n\n- **L'évaporation** est lente. Elle se fait à la surface, à toute température. Elle est plus rapide s'il fait chaud, s'il y a du vent et si la surface est grande. Exemple : le linge qui sèche.\n- **L'ébullition** est rapide. Elle se fait dans tout le liquide, avec de grosses bulles, à 100 °C pour l'eau pure.\n\n**Attention.** La vapeur d'eau est **invisible**. La « fumée » blanche au-dessus de la marmite est faite de fines gouttes d'eau liquide.\n\n## 3. Le cycle de l'eau\n\n1. Le Soleil chauffe la mer, les lacs et le sol : l'eau **s'évapore**.\n2. En altitude, il fait froid : la vapeur **se liquéfie** et forme les nuages.\n3. L'eau retombe : ce sont les **précipitations**, comme la pluie.\n4. Elle **ruisselle** vers les rivières et la mer, ou **s'infiltre** dans le sol.\n\nPuis tout recommence.\n\n## 4. Le compte rendu d'expérience\n\nTitre, but, matériel, schéma, observations, conclusion.\n\n## À retenir\n\n- Fusion et vaporisation : il faut chauffer. Solidification et liquéfaction : il faut refroidir.\n- L'eau de la Terre circule sans cesse.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "Quel changement d'état ? a) Le beurre fond dans la poêle. b) Le linge sèche. c) De la buée se forme sur une vitre froide. d) L'eau devient glace.",
+          "hint": "Cherche l'état de départ et l'état d'arrivée.",
+          "solution": "a) Fusion ; b) vaporisation, par évaporation ; c) liquéfaction ; d) solidification.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La bouteille froide",
+          "statement": "Des gouttes d'eau apparaissent à l'extérieur d'une bouteille sortie du réfrigérateur. La bouteille fuit-elle ? Explique.",
+          "hint": "Que contient l'air ?",
+          "solution": "Non. L'air contient de la vapeur d'eau invisible. Au contact de la bouteille froide, elle se liquéfie et forme des gouttes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sécher plus vite",
+          "statement": "Afi veut faire sécher son uniforme rapidement. Donne-lui trois conseils et explique.",
+          "hint": "De quoi dépend l'évaporation ?",
+          "solution": "L'étendre bien à plat : la surface est plus grande. Le mettre au soleil : il fait plus chaud. Choisir un endroit où il y a du vent : la vapeur est emportée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La combustion d'une bougie",
+      "theme": "La combustion",
+      "summary": "Combustible, comburant, réactifs, produits et transformation chimique.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** Les expériences avec une flamme se font **avec le professeur**. Attache tes cheveux, éloigne les tissus et le papier.\n\n## Pour commencer\n\nOn couvre une bougie allumée avec un bocal. Quelques secondes plus tard, elle s'éteint. Pourquoi ?\n\n## 1. L'expérience\n\n- À l'air libre, la bougie brûle longtemps.\n- Sous un bocal, elle s'éteint vite. Sous un bocal plus grand, elle brûle plus longtemps.\n\n**Conclusion.** Pour brûler, la bougie a besoin d'un gaz de l'air : le **dioxygène**. L'air en contient environ un cinquième (1/5).\n\n## 2. Les produits formés\n\n- De la **buée** se forme sur un verre froid placé au-dessus de la flamme : la combustion produit de l'**eau**.\n- On verse de l'**eau de chaux** dans le bocal après la combustion : elle se trouble. La combustion produit du **dioxyde de carbone**.\n- Une soucoupe placée dans la flamme jaune se couvre de noir : c'est du **carbone** (la suie).\n\n## 3. Le vocabulaire\n\n- **Combustion** : réaction entre un combustible et un comburant, qui dégage de la chaleur.\n- **Combustible** : ce qui brûle. Ici, la cire, sous forme de vapeur.\n- **Comburant** : ce qui permet de brûler. Ici, le dioxygène.\n- **Réactifs** : ce qui disparaît. **Produits** : ce qui apparaît.\n\n**Bilan :** cire + dioxygène → dioxyde de carbone + eau\n\n## 4. Transformation chimique ou physique ?\n\n- **Transformation chimique** : de nouvelles substances apparaissent. Exemple : la cire brûle.\n- **Transformation physique** : la substance reste la même, seul son état ou sa forme change. Exemple : la cire fond.\n\n## À retenir\n\n- Combustible + comburant → produits, avec dégagement de chaleur.\n- L'eau de chaux se trouble en présence de dioxyde de carbone.",
+      "exercises": [
+        {
+          "title": "Le bon mot",
+          "statement": "Dans la combustion de la bougie, nomme : a) le combustible ; b) le comburant ; c) deux produits.",
+          "hint": "Relis le bilan.",
+          "solution": "a) La cire ; b) le dioxygène ; c) le dioxyde de carbone et l'eau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Chimique ou physique ?",
+          "statement": "a) Le bois brûle. b) La glace fond. c) On déchire une feuille. d) Le fer rouille.",
+          "hint": "Une nouvelle substance apparaît-elle ?",
+          "solution": "a) Chimique ; b) physique ; c) physique ; d) chimique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux bocaux",
+          "statement": "On couvre deux bougies identiques, l'une avec un bocal de 1 L, l'autre avec un bocal de 2 L. Laquelle s'éteint en premier ? Pourquoi ?",
+          "hint": "Quel bocal contient le plus d'air ?",
+          "solution": "Celle du bocal de 1 L : il contient moins d'air, donc moins de dioxygène, et celui-ci devient plus vite insuffisant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Volume, masse et température",
+      "theme": "États et propriétés de la matière",
+      "summary": "Mesurer avec l'éprouvette graduée, la balance et le thermomètre.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nAu marché, l'huile se vend au litre et le riz au kilogramme. Pourquoi deux unités différentes ?\n\n## 1. Le volume\n\nLe **volume** est la place occupée par un corps. L'unité légale est le **mètre cube (m³)**. On utilise aussi le litre.\n\n- 1 L = 1 dm³ = 1 000 mL\n- 1 mL = 1 cm³\n- 1 m³ = 1 000 L\n\n**Mesurer un liquide avec une éprouvette graduée :**\n\n1. Pose l'éprouvette sur une table horizontale.\n2. Cherche la valeur d'une graduation.\n3. Place ton œil **au niveau de la surface** du liquide.\n4. Lis au **bas du ménisque**, la petite courbe de la surface.\n\n![Mesure du volume d'un solide par déplacement d'eau](/cours/physique-chimie-6e/deplacement-eau.svg)\n\n**Mesurer un solide par déplacement d'eau.** On lit le volume d'eau V1, on plonge le solide, puis on lit V2. Le volume du solide est **V2 − V1**. Exemple : 75 − 50 = 25 mL, soit 25 cm³. Le solide doit être entièrement dans l'eau et ne pas s'y dissoudre.\n\n**Calculer.** Pour un pavé droit : V = L × l × h.\n\n## 2. La masse\n\nLa **masse** mesure la quantité de matière d'un corps. L'unité légale est le **kilogramme (kg)**. On la mesure avec une **balance**.\n\n- 1 kg = 1 000 g\n- 1 tonne = 1 000 kg\n\n**Masse d'un liquide.** On pèse le récipient vide, puis plein, et on fait la différence. Exemple : 350 g − 150 g = 200 g.\n\nUn litre d'eau a une masse d'environ **1 kg**.\n\n## 3. La température\n\nLa **température** dit si un corps est plus ou moins chaud. On la mesure avec un **thermomètre**, en **degrés Celsius (°C)**.\n\nPour lire : place le réservoir dans le liquide sans toucher le fond, attends que le niveau se stabilise et lis avec l'œil en face.\n\n**Température et chaleur.** Ce n'est pas la même chose. La **chaleur** passe d'un corps chaud à un corps froid. Une étincelle est très chaude, mais elle chauffe moins l'eau d'un seau qu'une grosse pierre tiède.\n\n## À retenir\n\n- Volume : m³ ou L. Masse : kg. Température : °C.\n- Volume d'un solide plongé dans l'eau : V2 − V1.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 2,5 L en mL ; b) 750 g en kg ; c) 30 cm³ en mL ; d) 3 kg en g.",
+          "hint": "1 L = 1 000 mL et 1 kg = 1 000 g.",
+          "solution": "a) 2 500 mL ; b) 0,75 kg ; c) 30 mL ; d) 3 000 g.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le caillou",
+          "statement": "Une éprouvette contient 60 mL d'eau. On y plonge un caillou et le niveau monte à 84 mL. Quel est le volume du caillou en cm³ ?",
+          "hint": "V2 − V1.",
+          "solution": "84 − 60 = 24 mL, soit 24 cm³.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'huile",
+          "statement": "Une bouteille vide a une masse de 50 g. Avec 1 L d'huile, elle a une masse de 970 g. a) Quelle est la masse d'un litre d'huile ? b) Compare avec l'eau.",
+          "hint": "Retire la masse de la bouteille.",
+          "solution": "a) 970 − 50 = 920 g. b) Un litre d'eau a une masse d'environ 1 000 g. L'huile est donc plus légère que l'eau à volume égal, et elle flotte dessus.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Le circuit électrique",
+      "theme": "Électricité",
+      "summary": "Les éléments d'un circuit, le courant et les schémas.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** On travaille **uniquement avec des piles**. Les prises de la maison sont **mortelles** : on n'y touche jamais pour une expérience.\n\n## Pour commencer\n\nComment une lampe torche s'allume-t-elle quand tu pousses le bouton ?\n\n## 1. Les éléments\n\n- **La pile** est un **générateur** : elle fournit le courant. Elle a une borne **+** et une borne **−**.\n- **La lampe** reçoit le courant et éclaire. C'est un **récepteur**.\n- **L'interrupteur** ouvre ou ferme le circuit.\n- **Les fils** relient les éléments.\n\n## 2. Le circuit simple\n\nPour que la lampe brille, il faut une **boucle fermée** qui contient un générateur.\n\n- **Circuit fermé** : le courant passe, la lampe brille.\n- **Circuit ouvert** : le courant ne passe pas, la lampe est éteinte.\n\nAttention au vocabulaire : interrupteur **fermé** = la lampe est **allumée**.\n\nHors de la pile, le **courant électrique** va de la borne + vers la borne −.\n\n## 3. Le schéma\n\n![Schéma d'un circuit simple](/cours/physique-chimie-6e/circuit-simple.svg)\n\nOn dessine chaque élément avec un **symbole**. Les fils sont des traits droits tracés à la règle.\n\n## 4. Adapter la lampe et la pile\n\nLa **tension** se mesure en **volts (V)**. Elle est écrite sur la pile et sur la lampe.\n\n- Tensions voisines : la lampe brille normalement.\n- Pile trop faible : la lampe brille peu.\n- Pile trop forte : la lampe brille trop et peut griller.\n\n**Piles en série.** On relie le + d'une pile au − de la suivante : les tensions **s'ajoutent**. Trois piles de 1,5 V donnent 4,5 V.\n\n## À retenir\n\n- Le courant ne passe que dans un circuit fermé.\n- On choisit une pile adaptée à la lampe.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) La pile est un générateur. b) Quand l'interrupteur est ouvert, la lampe brille. c) Hors de la pile, le courant va du + vers le −.",
+          "hint": "Ouvert veut dire que la boucle est coupée.",
+          "solution": "a) Vrai ; b) faux ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Des piles en série",
+          "statement": "Une lampe porte l'indication 6 V. Tu as des piles de 1,5 V. Combien en faut-il en série ?",
+          "hint": "Les tensions s'ajoutent.",
+          "solution": "6 ÷ 1,5 = 4. Il faut 4 piles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La panne",
+          "statement": "Une lampe torche ne s'allume pas. Donne quatre causes possibles et une façon de vérifier l'une d'elles.",
+          "hint": "Suis la boucle élément par élément.",
+          "solution": "Pile usée, pile mal placée, lampe grillée, mauvais contact ou interrupteur abîmé. Pour vérifier la pile, on la remplace par une pile neuve.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Conducteurs et isolants électriques",
+      "theme": "Électricité",
+      "summary": "Quels matériaux laissent passer le courant ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPourquoi un fil électrique est-il en métal à l'intérieur et en plastique à l'extérieur ?\n\n## 1. L'expérience\n\nOn prend un circuit avec une pile et une lampe et on laisse un espace vide. On y place différents objets.\n\n- Clou en fer, fil de cuivre, papier d'aluminium, mine de crayon (graphite) : la lampe **brille**, parfois faiblement avec la mine.\n- Règle en plastique, bois sec, verre, tissu, caoutchouc : la lampe reste **éteinte**.\n\n## 2. Définitions\n\n- Un **conducteur** laisse passer le courant. Tous les **métaux** sont conducteurs.\n- Un **isolant** ne laisse pas passer le courant. Le plastique, le verre, le bois sec et le caoutchouc sont isolants. L'air l'est aussi dans les conditions habituelles.\n\n## 3. Attention à l'eau et au corps humain\n\nL'eau du robinet conduit assez le courant pour être dangereuse. Le **corps humain** conduit aussi, surtout s'il est mouillé.\n\n- Ne touche jamais un appareil avec les mains mouillées.\n- Ne touche jamais un fil dénudé ou tombé au sol.\n- Si quelqu'un est électrisé, **ne le touche pas**. Coupe le courant au disjoncteur si tu peux le faire sans danger, et appelle un adulte et les secours.\n\n## 4. Applications\n\nLe fil : cuivre pour conduire, plastique pour protéger. Les outils d'électricien ont des manches isolants.\n\n## À retenir\n\n- Métal = conducteur. Plastique, verre, bois sec = isolants.\n- Eau + électricité = danger.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Conducteur ou isolant ? a) cuillère en acier ; b) gomme ; c) pièce de monnaie ; d) bouteille en verre.",
+          "hint": "Est-ce un métal ?",
+          "solution": "a) Conducteur ; b) isolant ; c) conducteur ; d) isolant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi les tournevis d'électricien ont-ils un manche en plastique ?",
+          "hint": "Où met-on la main ?",
+          "solution": "Le métal conduit le courant. Le manche en plastique est isolant : il protège la main.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un stylo mystère",
+          "statement": "Comment savoir, avec une pile et une lampe, si le corps d'un stylo est conducteur ? Décris l'expérience et les deux résultats possibles.",
+          "hint": "Laisse un espace dans le circuit.",
+          "solution": "On place le stylo dans l'espace vide du circuit, en contact avec les deux fils. Si la lampe brille, il est conducteur. Si elle reste éteinte, il est isolant, à condition que la lampe brille bien quand on relie directement les fils.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La combustion des combustibles usuels",
+      "theme": "La combustion",
+      "summary": "Bois, charbon, gaz, pétrole : utilité, dangers et triangle du feu.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nÀ la maison, on cuisine au bois, au charbon ou au gaz. Que se passe-t-il quand ils brûlent ?\n\n## 1. Les combustibles usuels\n\n- **Solides** : bois, charbon de bois, papier.\n- **Liquides** : pétrole, essence, gasoil, alcool.\n- **Gazeux** : gaz butane.\n\n## 2. Bien ou mal brûler\n\n- **Assez d'air : combustion complète.** La flamme du gaz est bleue. Il se forme du **dioxyde de carbone** et de l'**eau**. Le charbon de bois, fait surtout de carbone, donne principalement du dioxyde de carbone.\n- **Pas assez d'air : combustion incomplète.** La flamme est jaune et noircit les casseroles. Il se forme aussi du carbone et du **monoxyde de carbone**.\n\n**Danger mortel.** Le **monoxyde de carbone** est un gaz sans odeur et sans couleur qui peut tuer. On n'allume **jamais** un foyer à charbon ou un groupe électrogène dans une pièce fermée.\n\n## 3. Le triangle du feu\n\n![Le triangle du feu](/cours/physique-chimie-6e/triangle-feu.svg)\n\nPour qu'il y ait un feu, il faut **trois** choses : un **combustible**, un **comburant** et une **source de chaleur**. Pour éteindre, on en supprime une.\n\n- Fermer le gaz : on enlève le combustible.\n- Couvrir avec un couvercle : on enlève le comburant.\n- Arroser un feu de bois : on enlève la chaleur.\n\n**Jamais d'eau sur de l'huile en feu ni sur un appareil électrique.** Pour une casserole d'huile, on coupe le feu et on pose un couvercle sans déplacer la casserole. Si le feu est grand, on sort et on appelle les pompiers : le **118** au Togo.\n\n## 4. Utilités et dangers\n\n- **Utilités** : cuisiner, s'éclairer, faire rouler les véhicules, produire de l'électricité.\n- **Dangers** : brûlures, incendies, explosions, asphyxie, pollution.\n\n## À retenir\n\n- Le monoxyde de carbone tue sans prévenir : il faut toujours aérer.\n- Triangle du feu : combustible, comburant, chaleur.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Solide, liquide ou gazeux ? a) butane ; b) charbon de bois ; c) essence ; d) papier.",
+          "hint": "Dans quel état brûle-t-on ce combustible à la maison ?",
+          "solution": "a) Gazeux ; b) solide ; c) liquide ; d) solide.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Éteindre",
+          "statement": "Quel côté du triangle supprime-t-on ? a) Mettre un couvercle sur une casserole. b) Fermer la bouteille de gaz. c) Verser de l'eau sur un feu de bois.",
+          "hint": "Combustible, comburant ou chaleur ?",
+          "solution": "a) Comburant ; b) combustible ; c) chaleur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une nuit froide",
+          "statement": "Une famille veut dormir avec un foyer à charbon allumé dans la chambre fermée. Que lui dis-tu ?",
+          "hint": "Que se passe-t-il quand l'air manque ?",
+          "solution": "C'est un danger de mort. L'air manque vite, la combustion devient incomplète et produit du monoxyde de carbone, un gaz invisible et sans odeur. Il faut mettre le foyer dehors et aérer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Circuits en série et en dérivation",
+      "theme": "Électricité",
+      "summary": "Deux façons de brancher des lampes, et le court-circuit.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nÀ la maison, si la lampe de la cuisine grille, celle du salon reste allumée. Comment est-ce possible ?\n\n## 1. Le circuit en série\n\n![Circuit en série et circuit en dérivation](/cours/physique-chimie-6e/serie-derivation.svg)\n\nTous les éléments forment **une seule boucle**.\n\n- Si une lampe grille ou est dévissée, **toutes** s'éteignent.\n- Plus on ajoute de lampes, moins elles brillent.\n\n## 2. Le circuit avec dérivation\n\nIl y a **plusieurs boucles**. Chaque lampe est reliée directement aux bornes de la pile.\n\n- Si une lampe grille, **les autres continuent** de briller.\n- Des lampes identiques brillent autant que si elles étaient seules.\n\nDans une maison, les appareils sont branchés en **dérivation**.\n\n## 3. Le court-circuit\n\nUne lampe est **court-circuitée** quand un fil relie directement ses deux bornes. Presque tout le courant passe par le fil : la lampe s'éteint.\n\nSi un fil relie les deux bornes de la **pile**, elle s'use très vite et chauffe. On ne le fait pas. Avec l'électricité de la maison, un court-circuit peut provoquer un **incendie**.\n\n## 4. Le fusible\n\nLe **fusible** contient un fil fin qui **fond** quand le courant est trop fort. Le circuit s'ouvre et l'installation est protégée. Le **disjoncteur** joue le même rôle, mais on peut le réenclencher. On ne remplace jamais un fusible par un bout de fil ordinaire.\n\n## À retenir\n\n- Série : une boucle. Dérivation : plusieurs boucles.\n- Court-circuit = danger d'incendie. Le fusible protège.",
+      "exercises": [
+        {
+          "title": "Série ou dérivation ?",
+          "statement": "a) Une lampe grille et toutes s'éteignent. b) Une lampe grille et les autres brillent. c) L'installation d'une maison.",
+          "hint": "Compte les boucles.",
+          "solution": "a) Série ; b) dérivation ; c) dérivation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ajouter une lampe",
+          "statement": "Dans un circuit en série, on ajoute une troisième lampe identique. Que se passe-t-il pour les deux premières ?",
+          "hint": "Elles se partagent la même pile.",
+          "solution": "Elles brillent moins fort.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le mauvais bricolage",
+          "statement": "Un voisin a remplacé un fusible grillé par un gros fil de cuivre. Pourquoi est-ce dangereux ?",
+          "hint": "Que doit faire le fusible si le courant est trop fort ?",
+          "solution": "Le gros fil ne fond pas. En cas de court-circuit, le courant n'est plus coupé, les fils chauffent et un incendie peut se déclarer. Il faut un fusible du bon modèle, posé par un adulte compétent.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La combustion du soufre",
+      "theme": "La combustion",
+      "summary": "Un autre exemple de combustion et son bilan.",
+      "durationMinutes": 60,
+      "content": "**Sécurité.** Cette expérience produit un **gaz toxique**. Elle est faite **par le professeur seulement**, dans un endroit très aéré. On ne la fait jamais à la maison.\n\n## Pour commencer\n\nLe soufre est un solide **jaune**. Il ne contient pas de carbone. Que donne sa combustion ?\n\n## 1. Les observations\n\n- Dans l'air, le soufre chauffé brûle avec une petite flamme **bleue**.\n- Dans un flacon de dioxygène pur, la flamme est **plus vive**.\n- Il se forme un gaz à l'odeur **piquante**, qui fait tousser.\n\n## 2. Le produit formé\n\nCe gaz est le **dioxyde de soufre**. On le reconnaît parce qu'il **décolore** une solution violette de permanganate de potassium.\n\n## 3. Le bilan\n\n- **Combustible** : le soufre.\n- **Comburant** : le dioxygène.\n- **Produit** : le dioxyde de soufre.\n\nOn écrit le bilan avec des mots :\n\n**soufre + dioxygène → dioxyde de soufre**\n\nLa flèche se lit « donne ». Les réactifs sont à gauche, les produits à droite.\n\n## 4. Comparer avec la bougie\n\nLes deux combustions utilisent du dioxygène et dégagent de la chaleur. Mais celle du soufre ne donne ni eau ni dioxyde de carbone.\n\n## À retenir\n\n- Les produits d'une combustion dépendent du combustible.\n- Le dioxyde de soufre est toxique.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "soufre + … → … Donne aussi la couleur du soufre.",
+          "hint": "Quel est le comburant ?",
+          "solution": "soufre + dioxygène → dioxyde de soufre. Le soufre est jaune.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réactifs et produit",
+          "statement": "Dans la combustion du soufre, quels sont les réactifs ? Quel est le produit ?",
+          "hint": "Regarde de chaque côté de la flèche.",
+          "solution": "Réactifs : le soufre et le dioxygène. Produit : le dioxyde de soufre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi plus vive ?",
+          "statement": "Pourquoi la flamme est-elle plus vive dans le dioxygène pur que dans l'air ?",
+          "hint": "Quelle part de l'air est du dioxygène ?",
+          "solution": "L'air ne contient qu'environ 1/5 de dioxygène. Dans le dioxygène pur, le comburant est bien plus abondant : la combustion est plus vive.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La combustion et l'environnement",
+      "theme": "La combustion",
+      "summary": "Les polluants de l'air, leurs effets et les gestes utiles.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAux heures de pointe à Lomé, les fumées des motos et des voitures font tousser. Que contiennent-elles ?\n\n## 1. Les principaux polluants\n\n- **Le dioxyde de carbone** : produit par presque tous les combustibles usuels.\n- **Le monoxyde de carbone** : produit quand l'air manque. Mortel.\n- **Le dioxyde de soufre** : produit quand le combustible contient du soufre.\n- **Les oxydes d'azote** : produits par les moteurs.\n- **Les suies et les poussières fines** : la partie visible des fumées.\n- **Les fumées de plastique** : très toxiques.\n\n## 2. Le dioxyde de carbone\n\n- **Santé** : dans l'air normal, il n'est pas dangereux. En grande quantité dans un lieu fermé, il peut asphyxier.\n- **Environnement** : il renforce l'**effet de serre**. La Terre se réchauffe, ce qui perturbe les pluies et fait monter le niveau de la mer.\n\n## 3. Le dioxyde de soufre\n\n- **Santé** : il irrite les yeux et les poumons, et aggrave l'asthme.\n- **Environnement** : avec l'eau des nuages, il forme des **pluies acides** qui abîment les plantes, les sols et les bâtiments.\n\n## 4. Protéger l'air\n\n- Entretenir les moteurs et utiliser des carburants pauvres en soufre.\n- Marcher, faire du vélo, partager les transports.\n- Utiliser des foyers améliorés ou le gaz, et cuisiner dans un lieu aéré.\n- Ne pas brûler les plastiques ni les pneus.\n- Utiliser l'énergie **solaire**.\n- Planter des arbres.\n\n## À retenir\n\n- Dioxyde de carbone : effet de serre. Dioxyde de soufre : pluies acides.\n- Moins de combustions inutiles, c'est un air plus sain.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Quel gaz est lié : a) à l'effet de serre ; b) aux pluies acides ; c) aux asphyxies dans une pièce fermée avec un foyer ?",
+          "hint": "Trois gaz différents.",
+          "solution": "a) Le dioxyde de carbone ; b) le dioxyde de soufre ; c) le monoxyde de carbone.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les sachets brûlés",
+          "statement": "Pourquoi ne faut-il pas brûler les sachets en plastique dans la cour ? Que faire à la place ?",
+          "hint": "Pense à la fumée, puis aux solutions.",
+          "solution": "La fumée est toxique pour les voisins et pollue l'air. Il vaut mieux utiliser moins de sachets, les réutiliser et les confier au ramassage ou au recyclage.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argumenter",
+          "statement": "Écris un court texte pour convaincre le maire de planter des arbres et d'améliorer les transports en commun.",
+          "hint": "Un problème, deux solutions, un résultat.",
+          "solution": "Exemple : « Les fumées des véhicules rendent les habitants malades. Avec de bons bus, il y aurait moins de motos et de voitures. Les arbres absorberaient du dioxyde de carbone et donneraient de l'ombre. Notre ville serait plus saine. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

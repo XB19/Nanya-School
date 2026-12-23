@@ -1,0 +1,258 @@
+{
+  "course": {
+    "title": "Géographie 6e",
+    "subjectCode": "HG",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel de géographie : 8 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "À la découverte de la géographie",
+      "theme": "Maîtriser son espace de vie",
+      "summary": "Définition, domaines, démarche et outils du géographe.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPourquoi y a-t-il un port à Lomé et pas à Dapaong ? Pourquoi pleut-il plus à Kpalimé qu'à Lomé ? La géographie répond à ces questions.\n\n## 1. Qu'est-ce que la géographie ?\n\nLa **géographie** est la science qui étudie la **surface de la Terre** et les relations entre les hommes et leur milieu.\n\n## 2. Les trois domaines\n\n- **Géographie physique** : relief, climat, eaux, sols, végétation.\n- **Géographie humaine** : population, villes, villages, déplacements.\n- **Géographie économique** : agriculture, industrie, commerce, transports.\n\n## 3. La démarche du géographe\n\nOn la retient avec le mot **OBLODEXCO** :\n\n1. **OB**server : regarder attentivement.\n2. **LO**caliser : dire où cela se trouve.\n3. **D**écrire : dire comment c'est.\n4. **EX**pliquer : dire pourquoi.\n5. **CO**mparer : chercher les ressemblances et les différences.\n\n## 4. Les outils\n\nCartes, plans, globe, boussole, photographies, images satellites, GPS, statistiques, enquêtes, livres.\n\n## 5. L'utilité\n\n- **Pour le citoyen** : se repérer, voyager, protéger son milieu.\n- **Pour l'État** : choisir où construire une route, une école ou un hôpital.\n\n## À retenir\n\n- Trois domaines : physique, humain, économique.\n- OBLODEXCO : observer, localiser, décrire, expliquer, comparer.",
+      "exercises": [
+        {
+          "title": "Le bon domaine",
+          "statement": "Physique, humaine ou économique ? a) le mont Agou ; b) le port de Lomé ; c) le nombre d'habitants de Sokodé ; d) les pluies.",
+          "hint": "Nature, population ou activités ?",
+          "solution": "a) Physique ; b) économique ; c) humaine ; d) physique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La démarche",
+          "statement": "À quelle étape correspond chaque phrase ? a) « Ce marché se trouve à Assigamé, à Lomé. » b) « Il est plus grand que celui de mon quartier. » c) « Il y a du monde parce que beaucoup de routes y arrivent. »",
+          "hint": "Où ? Pourquoi ? Par rapport à quoi ?",
+          "solution": "a) Localiser ; b) comparer ; c) expliquer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une décision",
+          "statement": "La commune veut construire une école. Quelles informations géographiques faut-il réunir ?",
+          "hint": "Pense aux trois domaines.",
+          "solution": "Le nombre d'enfants et les lieux d'habitation, l'état du terrain (relief, risque d'inondation), les routes et la distance à parcourir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Se repérer dans son espace de vie",
+      "theme": "Maîtriser son espace de vie",
+      "summary": "Points cardinaux, coordonnées géographiques et repères fixes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn ami te demande le chemin de ta maison. Comment l'aider sans l'accompagner ?\n\n## 1. Les points cardinaux\n\nIl y en a quatre : le **nord (N)**, le **sud (S)**, l'**est (E)** et l'**ouest (O)**. Entre eux se trouvent le nord-est, le nord-ouest, le sud-est et le sud-ouest. La figure qui les montre est la **rose des vents**.\n\n**S'orienter avec le Soleil.** Il se lève vers l'**est** et se couche vers l'**ouest**. Le matin, tends le bras droit vers le Soleil levant : le nord est devant toi, le sud derrière et l'ouest à ta gauche.\n\n**S'orienter avec une boussole.** L'aiguille aimantée indique le nord.\n\n## 2. Les coordonnées géographiques\n\nOn imagine des lignes sur le globe.\n\n- Les **parallèles** font le tour de la Terre. Le plus grand est l'**équateur** (0°). La **latitude** est la distance à l'équateur, vers le nord ou vers le sud.\n- Les **méridiens** vont d'un pôle à l'autre. Le premier est celui de **Greenwich** (0°). La **longitude** est la distance à ce méridien, vers l'est ou vers l'ouest.\n\nCes distances se mesurent en **degrés**. Lomé est à environ **6° de latitude nord** et **1° de longitude est**.\n\n## 3. Situer par rapport à un repère\n\n- **Localiser** : dire où est un lieu, avec un nom ou des coordonnées.\n- **Situer** : dire où est un lieu par rapport à d'autres.\n\n**Exemple.** Le Togo est situé entre le Ghana à l'ouest, le Bénin à l'est et le Burkina Faso au nord. Au sud, il touche l'océan Atlantique, dans le golfe de Guinée.\n\nOn peut aussi utiliser un **repère fixe** : une église, une mosquée, un carrefour, le mât du drapeau.\n\n## À retenir\n\n- Soleil levant : est. Soleil couchant : ouest.\n- Latitude : nord ou sud. Longitude : est ou ouest.",
+      "exercises": [
+        {
+          "title": "Les voisins du Togo",
+          "statement": "Quel pays se trouve : a) à l'est ; b) à l'ouest ; c) au nord du Togo ?",
+          "hint": "Regarde une carte d'Afrique de l'Ouest.",
+          "solution": "a) Le Bénin ; b) le Ghana ; c) le Burkina Faso.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "S'orienter",
+          "statement": "Le soir, tu regardes le Soleil se coucher. Quel point cardinal est devant toi ? Derrière toi ? À ta droite ?",
+          "hint": "Le Soleil se couche vers l'ouest.",
+          "solution": "Devant : l'ouest. Derrière : l'est. À droite : le nord.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lire des coordonnées",
+          "statement": "Une ville est à 9° nord et 1° est. Est-elle au nord ou au sud de Lomé (6° nord, 1° est) ? Est-elle plus près ou plus loin de l'équateur ?",
+          "hint": "Compare les latitudes.",
+          "solution": "Elle est au nord de Lomé, car sa latitude nord est plus grande. Elle est donc plus loin de l'équateur. C'est le cas de Sokodé, à peu près.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "De l'espace réel à l'espace schématisé",
+      "theme": "Maîtriser son espace de vie",
+      "summary": "Lire une carte, utiliser l'échelle, faire un plan et un croquis.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLe Togo mesure environ 600 km du nord au sud. Comment le faire tenir sur une feuille ? En le réduisant : c'est une **carte**.\n\n## 1. La carte\n\nUne **carte géographique** est une représentation réduite, plane et simplifiée de la Terre ou d'une partie de la Terre. Un **plan** montre un petit espace avec plus de détails : une classe, un quartier.\n\n## 2. Les éléments d'une carte\n\n- **Le titre** : le sujet de la carte.\n- **La légende** : elle explique les couleurs et les signes.\n- **L'orientation** : une flèche indique le nord, le plus souvent en haut.\n- **L'échelle** : elle dit de combien l'espace a été réduit.\n- **Les figurés** : points pour les villes, lignes pour les routes et les cours d'eau, couleurs pour les surfaces.\n\n## 3. L'échelle\n\n- **Échelle numérique** : 1/100 000 veut dire que 1 cm sur la carte représente 100 000 cm, soit 1 km.\n- **Échelle graphique** : une petite barre graduée montre la distance réelle.\n\n**Distance réelle = distance sur la carte × dénominateur de l'échelle.**\n\n**Exemple.** À l'échelle 1/1 000 000, deux villes séparées de 8 cm sont en réalité à 8 000 000 cm = **80 km** à vol d'oiseau.\n\n## 4. Lire une carte\n\n1. Lis le **titre**.\n2. Étudie la **légende**.\n3. Regarde l'**orientation** et l'**échelle**.\n4. **Observe**, puis **décris** ce que tu vois.\n5. **Explique** avec tes connaissances.\n\n## 5. Faire un plan et un croquis\n\n**Le plan de la classe.** Mesure la salle : 8 m sur 6 m. À l'échelle 1/100, 1 m devient 1 cm. Trace un rectangle de 8 cm sur 6 cm. Place la porte, le tableau et ta table. Ajoute titre, légende, orientation et échelle.\n\n**Le croquis du Togo.** Trace une forme allongée du nord au sud, étroite au bord de la mer. Écris le nom des pays voisins et de l'océan, puis place Lomé, Atakpamé, Sokodé, Kara et Dapaong du sud au nord.\n\n## À retenir\n\n- Une bonne carte a un titre, une légende, une orientation et une échelle.\n- Un croquis est un dessin simplifié ; un plan respecte une échelle.",
+      "exercises": [
+        {
+          "title": "Le bon élément",
+          "statement": "Quel élément de la carte me dit : a) ce que représente la couleur verte ; b) où est le nord ; c) de quoi parle la carte ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) La légende ; b) l'orientation ; c) le titre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer une distance",
+          "statement": "Sur une carte au 1/500 000, deux villages sont à 6 cm. Quelle est la distance réelle en kilomètres ?",
+          "hint": "1 km = 100 000 cm.",
+          "solution": "6 × 500 000 = 3 000 000 cm = 30 km.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver l'échelle",
+          "statement": "Une cour de 50 m de long mesure 10 cm sur un plan. Quelle est l'échelle ?",
+          "hint": "Mets les deux longueurs en centimètres.",
+          "solution": "50 m = 5 000 cm. 5 000 ÷ 10 = 500. L'échelle est 1/500.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Ménager l'atmosphère",
+      "theme": "L'homme et son environnement",
+      "summary": "Les couches de l'atmosphère, son rôle et sa protection.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPeux-tu arrêter de respirer pendant cinq minutes ? Non ! Nous avons besoin d'air à chaque instant.\n\n## 1. L'atmosphère et ses couches\n\nL'**atmosphère** est la couche de gaz qui entoure la Terre. Elle contient surtout de l'**azote** (environ 78 %) et de l'**oxygène** (environ 21 %).\n\nDu sol vers l'espace :\n\n1. **La troposphère**, jusqu'à 12 km environ en moyenne. C'est là que nous vivons et que se forment les nuages et la pluie.\n2. **La stratosphère**, jusqu'à 50 km environ. Elle contient la **couche d'ozone**.\n3. **La mésosphère**, jusqu'à 85 km environ.\n4. **La thermosphère**, au-dessus.\n\n## 2. Son rôle\n\n- Elle contient l'air que nous respirons.\n- L'ozone arrête une grande partie des rayons dangereux du Soleil.\n- Elle garde la chaleur : sans l'**effet de serre** naturel, la Terre serait glacée.\n- Elle permet la pluie et le vent.\n\n## 3. Les menaces\n\n- Les fumées des voitures, des motos et des usines.\n- La combustion des ordures, surtout des plastiques.\n- Les feux de brousse et le déboisement.\n\nCes activités polluent l'air et causent des maladies respiratoires. Elles ajoutent aussi des gaz à effet de serre : la Terre se réchauffe et le climat change. Certains gaz ont abîmé la couche d'ozone ; ils sont aujourd'hui interdits dans la plupart des usages.\n\n## 4. Nos gestes\n\n- Marcher, aller à vélo ou partager les transports.\n- Ne pas brûler les plastiques.\n- Éviter les feux de brousse.\n- Planter des arbres.\n- Économiser l'électricité et le charbon.\n\n## À retenir\n\n- Nous vivons dans la troposphère. L'ozone est dans la stratosphère.\n- Moins de fumée et plus d'arbres : l'air est meilleur.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range du sol vers l'espace : stratosphère, thermosphère, troposphère, mésosphère.",
+          "hint": "Nous vivons dans la première.",
+          "solution": "Troposphère, stratosphère, mésosphère, thermosphère.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bon ou mauvais ?",
+          "statement": "Pour l'atmosphère, dis si le geste est bon ou mauvais : a) brûler des sachets ; b) planter des arbres ; c) aller à l'école à pied ; d) allumer un feu de brousse.",
+          "hint": "Y a-t-il de la fumée ?",
+          "solution": "a) Mauvais ; b) bon ; c) bon ; d) mauvais.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Effet de serre",
+          "statement": "L'effet de serre est-il toujours mauvais ? Explique.",
+          "hint": "Distingue l'effet naturel et l'effet augmenté par les hommes.",
+          "solution": "Non. L'effet de serre naturel garde la Terre assez chaude pour vivre. Le problème vient des gaz ajoutés par les activités humaines, qui réchauffent trop la planète.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'eau, une ressource indispensable",
+      "theme": "L'homme et son environnement",
+      "summary": "Répartition, importance, menaces et bonne gestion de l'eau.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nVue de l'espace, la Terre est bleue. Pourtant, beaucoup de personnes manquent d'eau potable. Pourquoi ?\n\n## 1. La répartition des eaux\n\nL'eau couvre environ **70 %** de la surface de la Terre. Mais environ **97 %** de cette eau est **salée**. L'eau douce représente environ 3 %, et la plus grande partie est gelée ou sous terre.\n\n- **Eaux de surface** : océans, mers, fleuves, rivières, lacs, lagunes. Au Togo : le Mono, l'Oti, le lac Togo.\n- **Eaux souterraines** : les **nappes**. On les atteint avec des puits et des forages.\n\n## 2. L'importance de l'eau\n\n- **Vivre** : boire, cuisiner, se laver.\n- **Produire** : arroser les champs, abreuver les animaux, faire tourner des usines.\n- **Fournir de l'électricité** : le barrage de Nangbéto, sur le Mono.\n- **Se déplacer et pêcher**.\n\n## 3. Les menaces\n\n- **La pollution** : ordures, eaux usées, produits chimiques.\n- **La rareté** : sécheresse, population qui augmente.\n- **Le gaspillage** : robinets ouverts, fuites.\n\nL'eau sale transmet des maladies comme le **choléra** et la fièvre typhoïde.\n\n## 4. Nos gestes\n\n- Fermer le robinet et réparer les fuites.\n- Récupérer l'eau de pluie pour le ménage et le jardin.\n- Couvrir les réservoirs et les puits.\n- Ne rien jeter dans les cours d'eau.\n- Construire les toilettes loin des puits.\n\n## À retenir\n\n- Presque toute l'eau de la Terre est salée.\n- L'eau potable est rare : on l'économise et on la protège.",
+      "exercises": [
+        {
+          "title": "Surface ou sous-sol ?",
+          "statement": "Classe : le Mono, une nappe, le lac Togo, l'eau d'un forage.",
+          "hint": "Voit-on cette eau à la surface ?",
+          "solution": "Surface : le Mono, le lac Togo. Souterraines : une nappe, l'eau d'un forage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer le gaspillage",
+          "statement": "Un robinet qui fuit perd 2 litres par heure. Combien d'eau perd-il en un jour ? Et en 30 jours ?",
+          "hint": "Un jour a 24 heures.",
+          "solution": "2 × 24 = 48 litres par jour. 48 × 30 = 1 440 litres en 30 jours.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Code de bonne conduite",
+          "statement": "Écris trois règles pour bien utiliser l'eau à l'école.",
+          "hint": "Pense au robinet, au lavage des mains et aux déchets.",
+          "solution": "Exemple : 1. Je ferme bien le robinet. 2. Je signale les fuites. 3. Je ne jette rien dans le puits ni autour.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Découvrir le relief",
+      "theme": "L'homme et son environnement",
+      "summary": "Les formes du relief, les risques et la protection.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDe Lomé à Kpalimé, la route est plate, puis elle monte et tourne. Le **relief** a changé.\n\n## 1. Définition\n\nLe **relief** est l'ensemble des formes de la surface de la Terre : creux et bosses. Il y a deux types :\n\n- le **relief continental**, sur les terres ;\n- le **relief océanique**, au fond des mers.\n\nL'**altitude** est la hauteur d'un lieu par rapport au niveau de la mer.\n\n## 2. Le relief continental\n\n- **La montagne** : terrain élevé, aux fortes pentes.\n- **Le plateau** : terrain assez plat, plus haut que les régions voisines, entaillé par des vallées.\n- **La plaine** : terrain plat ou peu ondulé. Les cours d'eau y coulent presque au niveau du sol.\n- **La colline** : petite hauteur aux pentes douces.\n- **La vallée** : creux allongé où passe un cours d'eau.\n\n**Au Togo** : la plaine côtière au sud, les **monts du Togo** du sud-ouest au nord-est, la plaine de l'Oti au nord. Le point le plus haut est le **mont Agou**, à 986 m.\n\n## 3. Le relief océanique\n\nEn partant de la côte :\n\n1. **Le plateau continental** : peu profond, riche en poissons.\n2. **Le talus continental** : forte pente.\n3. **Les plaines abyssales** : grands fonds plats, très profonds.\n4. **Les dorsales** : montagnes sous-marines.\n5. **Les fosses** : creux très profonds.\n\n## 4. Les risques et la protection\n\n**Risques** : érosion, coulées de boue, éboulements, chutes de blocs, inondations dans les zones basses.\n\n**Protection** :\n\n- ne pas construire sur une pente raide ni au fond d'une vallée ;\n- garder ou planter des arbres sur les pentes ;\n- faire des murets et des caniveaux ;\n- écouter les alertes.\n\n## À retenir\n\n- Montagne, plateau, plaine, colline et vallée.\n- Le mont Agou, 986 m, est le sommet du Togo.",
+      "exercises": [
+        {
+          "title": "Qui suis-je ?",
+          "statement": "a) Je suis plate et basse. b) Je suis très haute, avec de fortes pentes. c) Un cours d'eau passe au fond de moi.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) La plaine ; b) la montagne ; c) la vallée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Plaine ou plateau ?",
+          "statement": "Les deux sont plutôt plats. Comment les distinguer ?",
+          "hint": "Regarde l'altitude et les vallées.",
+          "solution": "Le plateau est plus élevé que les régions voisines et les vallées y sont creusées. Dans la plaine, les cours d'eau coulent presque au niveau du sol.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir un terrain",
+          "statement": "Une famille veut construire. Terrain A : au pied d'une pente raide sans arbres. Terrain B : légèrement en hauteur, sur un sol presque plat. Lequel choisir ? Pourquoi ?",
+          "hint": "Cherche les risques de chaque terrain.",
+          "solution": "Le terrain B. Au terrain A, il y a un risque de coulée de boue et de chute de blocs, car rien ne retient le sol. Le terrain B est plus stable et moins inondable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Protéger le sol de son milieu",
+      "theme": "L'homme et son environnement",
+      "summary": "Le sol, les causes et les effets de l'érosion, les protections.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAprès une grosse pluie, l'eau des rigoles est rouge ou brune. Elle emporte la terre des champs : c'est l'**érosion**.\n\n## 1. Définitions\n\n- **Le sol** est la couche superficielle de la Terre, meuble, où poussent les plantes. Il contient des grains minéraux, de l'**humus**, de l'eau, de l'air et des êtres vivants.\n- **L'érosion du sol** est l'usure et le transport de cette couche.\n\nIl faut des centaines d'années pour former quelques centimètres de sol. Une seule saison de fortes pluies peut les emporter.\n\n## 2. Les causes\n\n- **L'eau** : pluies violentes, ruissellement, vagues sur la côte.\n- **Le vent** : il emporte les grains quand le sol est nu et sec.\n- **L'homme** : déboisement, feux de brousse, trop d'animaux au même endroit, cultures dans le sens de la pente, prélèvement de sable.\n\n## 3. Les conséquences\n\n- Le sol devient pauvre et les récoltes baissent.\n- Des ravins se creusent, des routes et des maisons sont abîmées.\n- Les cours d'eau se remplissent de terre.\n- Sur la côte, la mer avance : à **Aného** et à **Agbodrafo**, des maisons ont été détruites.\n\n## 4. Les protections\n\n- Planter des arbres et des haies.\n- Cultiver **perpendiculairement à la pente**.\n- Construire des **cordons de pierres** et des terrasses.\n- Couvrir le sol avec de la paille.\n- Alterner les cultures et éviter les feux.\n- Ne pas prendre de sable sur la plage.\n\n## À retenir\n\n- Le sol se forme lentement et se perd vite.\n- Les plantes sont sa meilleure protection : leurs racines le retiennent.",
+      "exercises": [
+        {
+          "title": "La cause",
+          "statement": "Eau, vent ou homme ? a) Une tempête de poussière. b) Des arbres coupés sur une colline. c) Des rigoles après l'orage.",
+          "hint": "Cherche qui agit en premier.",
+          "solution": "a) Vent ; b) homme ; c) eau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi un sol couvert d'herbe résiste-t-il mieux à la pluie qu'un sol nu ?",
+          "hint": "Pense aux feuilles et aux racines.",
+          "solution": "Les feuilles freinent les gouttes et les racines retiennent la terre. L'eau s'infiltre mieux et ruisselle moins.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller un paysan",
+          "statement": "Le champ de Komla est en pente. Il fait ses sillons du haut vers le bas et sa terre part à chaque pluie. Donne-lui deux conseils et explique.",
+          "hint": "Comment freiner l'eau ?",
+          "solution": "Faire les sillons en travers de la pente : chaque sillon arrête l'eau. Poser des cordons de pierres ou planter des haies : ils ralentissent l'eau et retiennent la terre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Préserver la végétation",
+      "theme": "L'homme et son environnement",
+      "summary": "Les types de végétation, leur rôle et leur protection.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQuelles plantes vois-tu près de chez toi ? Sont-elles les mêmes à Kpalimé et à Dapaong ?\n\n## 1. Les types de végétation\n\nLa **végétation** est l'ensemble des plantes qui poussent dans un lieu.\n\n- **La forêt dense** : grands arbres serrés, là où il pleut beaucoup.\n- **La forêt claire** : arbres plus espacés.\n- **La savane** : hautes herbes avec quelques arbres et arbustes, comme le baobab, le karité et le néré.\n- **La steppe** : herbes basses et espacées, buissons épineux, là où il pleut peu.\n- **La mangrove** : arbres aux racines dans l'eau salée ou saumâtre, près des côtes.\n\nAu Togo, la **savane** domine. On trouve des forêts surtout dans les montagnes du sud-ouest, et un peu de mangrove près de la côte.\n\n## 2. Son rôle\n\n- **Pour l'air** : elle absorbe du dioxyde de carbone et produit de l'oxygène.\n- **Pour le sol** : elle le protège de l'érosion et l'enrichit.\n- **Pour les animaux** : elle les nourrit et les abrite.\n- **Pour l'homme** : fruits, bois, plantes médicinales, ombre.\n\n## 3. Les menaces\n\nDéboisement pour les champs et la construction, production de bois de chauffe et de charbon, feux de brousse, surpâturage, sécheresse.\n\n## 4. Agir\n\n- **Reboiser** : au Togo, le **1er juin** est la Journée de l'arbre.\n- Remplacer chaque arbre coupé.\n- Utiliser des foyers améliorés qui consomment moins de bois.\n- Éviter les feux de brousse.\n- Respecter les forêts classées et les parcs.\n\n## À retenir\n\n- La savane est la végétation la plus répandue au Togo.\n- Planter un arbre ne suffit pas : il faut aussi l'arroser et le protéger.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "De quelle végétation s'agit-il ? a) De hautes herbes et quelques baobabs. b) De grands arbres très serrés. c) Des arbres aux racines dans l'eau salée.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Savane ; b) forêt dense ; c) mangrove.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Relier",
+          "statement": "Quel lien y a-t-il entre la végétation et la pluie ?",
+          "hint": "Compare la forêt dense et la steppe.",
+          "solution": "Plus il pleut, plus la végétation est dense : forêt dense là où il pleut beaucoup, savane là où il pleut moins, steppe là où il pleut peu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un projet",
+          "statement": "Ta classe veut planter 20 arbres. Quelles étapes prévois-tu pour qu'ils soient encore vivants dans un an ?",
+          "hint": "Le plus difficile vient après la plantation.",
+          "solution": "Choisir des espèces adaptées, planter au début de la saison des pluies, protéger chaque plant des animaux, faire un tour d'arrosage en saison sèche, puis compter et remplacer les plants morts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

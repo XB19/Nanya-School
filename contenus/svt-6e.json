@@ -1,0 +1,382 @@
+{
+  "course": {
+    "title": "SVT 6e",
+    "subjectCode": "SVT",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel de SVT : 12 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Préparer une sortie de terrain",
+      "theme": "L'homme, les êtres vivants et leur environnement",
+      "summary": "Le matériel, les fiches et le compte rendu d'une sortie.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nTa classe va observer les êtres vivants au bord d'une mare. Que faut-il emporter ? Que faut-il noter ? Une bonne sortie se prépare.\n\n## 1. Le matériel\n\n- **Pour noter :** carnet, crayon, gomme, fiches.\n- **Pour observer :** loupe, appareil photo si possible.\n- **Pour mesurer :** thermomètre, mètre ruban.\n- **Pour récolter :** sachets, boîtes, étiquettes, petit couteau tenu par un adulte.\n- **Pour se protéger :** chaussures fermées, chapeau, eau à boire, trousse de secours.\n\n## 2. Les fiches\n\n- **La fiche des êtres vivants** : nom de l'animal ou de la plante, lieu, nombre, ce qu'il fait.\n- **La fiche du milieu** : température, humidité, vent, lumière, type de sol, eau douce ou salée.\n\n## 3. Bien se conduire\n\nOn reste en groupe, on ne touche pas un animal inconnu, on ne casse pas les plantes et on ramène ses déchets.\n\n## 4. Le compte rendu\n\n1. **Titre, date et lieu**\n2. **But** de la sortie\n3. **Matériel** utilisé\n4. **Observations** : textes, dessins, mesures\n5. **Conclusion** : ce que l'on a appris\n\n## À retenir\n\n- On prépare le matériel et les fiches **avant** de partir.\n- Le compte rendu dit ce que l'on a vraiment observé.",
+      "exercises": [
+        {
+          "title": "Le bon outil",
+          "statement": "Quel matériel utilises-tu pour : a) observer une fourmi de près ; b) connaître la température de l'air ; c) noter tes observations ?",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Une loupe ; b) un thermomètre ; c) un carnet et un crayon.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "Remets dans l'ordre les parties du compte rendu : conclusion, but, observations, titre avec date et lieu, matériel.",
+          "hint": "On finit par ce que l'on a appris.",
+          "solution": "Titre avec date et lieu, but, matériel, observations, conclusion.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ma fiche",
+          "statement": "Prépare une fiche pour noter les êtres vivants de la cour de l'école. Quelles colonnes vas-tu prévoir ?",
+          "hint": "Pense à ce qu'il faut savoir pour retrouver et décrire l'être vivant.",
+          "solution": "Par exemple : nom, animal ou végétal, lieu précis, nombre, remarques sur ce qu'il fait ou sur son aspect.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La connaissance du milieu",
+      "theme": "L'homme, les êtres vivants et leur environnement",
+      "summary": "Les composantes d'un milieu et les relations entre les êtres vivants.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUne mare, un champ, une forêt, la plage de Lomé : ce sont des **milieux**. De quoi un milieu est-il fait ?\n\n## 1. Les composantes d'un milieu\n\n- **Les êtres vivants** : les animaux, les végétaux, les champignons et les microbes. Ils naissent, se nourrissent, grandissent, se reproduisent et meurent.\n- **Les éléments non vivants** : l'eau, l'air, le sol, les roches, la lumière.\n\n## 2. Les caractéristiques du milieu\n\n- **Physiques** : éclairement, température, humidité, vent.\n- **Chimiques** : sol calcaire ou non, eau douce ou eau salée.\n\n**Exemple.** Dans une mare, l'eau est douce. À la plage, l'eau est salée. On n'y trouve pas les mêmes êtres vivants.\n\n## 3. Les relations entre les êtres vivants\n\n- **Se nourrir** : la chèvre mange l'herbe, le margouillat mange des insectes.\n- **S'abriter** : l'oiseau fait son nid dans l'arbre.\n- **S'entraider** : l'abeille prend le nectar de la fleur et transporte son pollen.\n\n## 4. Les relations avec le milieu\n\nLes êtres vivants dépendent du milieu. Le poisson a besoin d'eau et la plante a besoin de lumière. Ils le modifient aussi : le ver de terre creuse et aère le sol.\n\n## À retenir\n\n- Milieu = êtres vivants + éléments non vivants.\n- Si un élément du milieu change, tous les êtres vivants peuvent être touchés.",
+      "exercises": [
+        {
+          "title": "Trier",
+          "statement": "Classe en « vivant » et « non vivant » : manguier, caillou, eau, lézard, vent, champignon.",
+          "hint": "Un être vivant se nourrit et se reproduit.",
+          "solution": "Vivant : manguier, lézard, champignon. Non vivant : caillou, eau, vent.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver la relation",
+          "statement": "Quelle relation y a-t-il entre : a) le mouton et l'herbe ; b) l'oiseau et l'arbre qui porte son nid ; c) l'abeille et la fleur ?",
+          "hint": "Se nourrir, s'abriter ou s'entraider ?",
+          "solution": "a) Le mouton se nourrit de l'herbe. b) L'arbre abrite l'oiseau. c) Elles s'entraident : nectar pour l'abeille, transport du pollen pour la fleur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La mare sèche",
+          "statement": "En saison sèche, une mare disparaît. Que deviennent les poissons, les grenouilles et les oiseaux qui y venaient boire ?",
+          "hint": "Qui peut partir ? Qui ne le peut pas ?",
+          "solution": "La plupart des poissons meurent, car ils respirent dans l'eau. Les grenouilles cherchent un endroit humide ou s'enfouissent. Les oiseaux vont boire ailleurs. Un seul changement touche tout le milieu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le déplacement des animaux",
+      "theme": "L'homme, les êtres vivants et leur environnement",
+      "summary": "Marche, vol, nage, saut et reptation : à chaque mode ses organes.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe serpent n'a pas de pattes et pourtant il avance vite. Comment font les animaux pour se déplacer ?\n\n## 1. Les modes de déplacement\n\n- **La marche et la course** : le chien, la chèvre, l'Homme.\n- **Le vol** : l'épervier, la chauve-souris, le papillon.\n- **La nage** : le poisson, le canard.\n- **Le saut** : le criquet, la grenouille, le lapin.\n- **La reptation** : le serpent, l'escargot, le ver de terre. L'animal avance sur le ventre.\n\nUn même animal peut en avoir plusieurs. Le canard marche, nage et vole.\n\n## 2. Des organes adaptés\n\n- **Marcher** : des pattes solides.\n- **Voler** : des ailes. L'oiseau a aussi des plumes et un corps léger.\n- **Nager** : des nageoires et un corps allongé, ou des pattes palmées comme le canard.\n- **Sauter** : de longues pattes arrière repliées et musclées.\n- **Ramper** : un corps allongé et des muscles puissants. Les écailles du ventre aident le serpent à s'accrocher au sol.\n\n## 3. Pourquoi se déplacer ?\n\n- Pour chercher sa **nourriture** et de l'eau.\n- Pour trouver un **abri**.\n- Pour rencontrer un **partenaire** et se reproduire.\n- Pour **fuir** un danger.\n\n## À retenir\n\n- Il y a cinq grands modes : marche, vol, nage, saut, reptation.\n- Les organes sont adaptés au mode de déplacement.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Donne le principal mode de déplacement : a) serpent ; b) poisson ; c) criquet ; d) épervier.",
+          "hint": "Pense à leurs organes.",
+          "solution": "a) Reptation ; b) nage ; c) saut ; d) vol.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Observer un animal",
+          "statement": "Le canard a des pattes palmées et des ailes. Que peux-tu en déduire ?",
+          "hint": "À quoi sert chaque organe ?",
+          "solution": "Les pattes palmées servent à nager et à marcher. Les ailes servent à voler. Il a donc plusieurs modes de déplacement.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un animal inconnu",
+          "statement": "Un animal a de longues pattes arrière repliées en Z, de petites pattes avant et pas d'ailes. Comment se déplace-t-il sans doute ? Justifie.",
+          "hint": "Compare avec la grenouille.",
+          "solution": "Il se déplace sans doute par sauts : ses longues pattes arrière repliées se détendent comme un ressort et le poussent vers l'avant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'hygiène",
+      "theme": "L'Homme et sa santé",
+      "summary": "Les règles d'hygiène du corps, des aliments et du milieu.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAprès la récréation, Kossi mange un beignet sans se laver les mains. Le soir, il a mal au ventre. Pourquoi ?\n\n## 1. Des microbes partout\n\nLes **microbes** sont des êtres vivants trop petits pour être vus à l'œil nu. Certains sont utiles, d'autres donnent des maladies. L'**hygiène** est l'ensemble des gestes qui protègent notre santé.\n\n## 2. L'hygiène du corps\n\n- Se laver tout le corps chaque jour, avec de l'eau et du savon.\n- Se brosser les dents au moins deux fois par jour.\n- Couper ses ongles et porter des habits propres.\n- **Se laver les mains au savon** avant de manger, après les toilettes, après avoir joué ou touché un animal.\n\n## 3. L'hygiène des aliments\n\n- Boire de l'eau potable.\n- Laver les fruits et les légumes.\n- Bien cuire la viande et le poisson.\n- Couvrir les aliments pour les protéger des mouches et de la poussière.\n- Conserver au frais ce qui s'abîme vite.\n\n## 4. L'hygiène du milieu\n\n- Balayer la maison et la cour.\n- Mettre les ordures dans une poubelle fermée.\n- Utiliser des toilettes et les garder propres.\n- Vider les eaux qui stagnent.\n\n## À retenir\n\n- Se laver les mains est un geste simple qui évite beaucoup de maladies.\n- L'hygiène concerne le corps, les aliments et le milieu.",
+      "exercises": [
+        {
+          "title": "Bon ou mauvais geste ?",
+          "statement": "a) Couvrir le plat de riz. b) Boire l'eau du marigot. c) Laver une mangue avant de la manger. d) Jeter les ordures près du puits.",
+          "hint": "Demande-toi si des microbes peuvent passer.",
+          "solution": "a) Bon ; b) mauvais ; c) bon ; d) mauvais.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi faut-il se laver les mains avec du savon, et pas seulement avec de l'eau ?",
+          "hint": "Que fait le savon avec la graisse et la saleté ?",
+          "solution": "Le savon décolle la saleté, la graisse et les microbes. L'eau les emporte ensuite. L'eau seule en laisse beaucoup plus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une affiche",
+          "statement": "Prépare une affiche pour la cantine : un titre et trois règles courtes.",
+          "hint": "Une bonne affiche se lit en quelques secondes.",
+          "solution": "Exemple. Titre : « Des mains propres, un ventre en paix ! » Règles : 1. Je me lave les mains au savon. 2. Je couvre mon plat. 3. Je jette mes restes dans la poubelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La vaccination",
+      "theme": "L'Homme et sa santé",
+      "summary": "À quoi servent les vaccins et comment lire un carnet de vaccination.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nRegarde ton carnet de santé. Il contient des dates et des noms de vaccins. À quoi servent-ils ?\n\n## 1. Qu'est-ce qu'un vaccin ?\n\nUn **vaccin** prépare le corps à se défendre contre une maladie **avant** de l'attraper. Il contient un microbe tué ou affaibli, ou une petite partie du microbe. Le corps apprend ainsi à le reconnaître.\n\nUn vaccin **protège** ; un médicament **soigne**.\n\n## 2. Des maladies évitées\n\n- **BCG** : contre les formes graves de la tuberculose.\n- **DTCoq** : contre la diphtérie, le tétanos et la coqueluche.\n- **Polio** : contre la poliomyélite.\n- **Anti-rougeoleux** : contre la rougeole.\n- **Anti-amaril** : contre la fièvre jaune.\n\nGrâce à la vaccination, la **variole** a disparu du monde.\n\n## 3. Le calendrier et le carnet\n\nChaque vaccin se fait à un âge précis. Certains demandent plusieurs doses, et parfois un **rappel** plus tard. L'agent de santé note chaque dose dans le **carnet**. Il faut le garder avec soin.\n\n## 4. Les animaux aussi\n\nUn chien peut transmettre la **rage**. Vacciner les animaux domestiques protège aussi les personnes. En cas de morsure, on lave tout de suite la plaie à l'eau et au savon et on va **vite** au centre de santé.\n\n## À retenir\n\n- Le vaccin prévient la maladie.\n- On respecte le calendrier et on garde son carnet.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Contre quelle maladie protège : a) le BCG ; b) le vaccin anti-amaril ; c) le vaccin anti-rougeoleux ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) La tuberculose ; b) la fièvre jaune ; c) la rougeole.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vaccin ou médicament ?",
+          "statement": "Afi est déjà malade de la rougeole. Le vaccin peut-il la guérir ? Explique.",
+          "hint": "Le vaccin agit-il avant ou après ?",
+          "solution": "Non. Le vaccin prépare le corps avant la maladie. Afi doit être soignée au centre de santé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Convaincre",
+          "statement": "Un voisin dit : « Mon enfant n'est pas malade, il n'a pas besoin de vaccin. » Que lui réponds-tu ?",
+          "hint": "Quand faut-il vacciner ?",
+          "solution": "C'est justement quand l'enfant va bien qu'il faut le vacciner. Le vaccin le protège avant qu'il rencontre le microbe. L'agent de santé peut lui donner le calendrier.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les méfaits de l'usage des drogues",
+      "theme": "L'Homme et sa santé",
+      "summary": "Reconnaître les drogues, leurs dangers, et savoir dire non.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nUn grand du quartier propose une cigarette à Yao : « Essaie, ça ne fait rien ! » Est-ce vrai ?\n\n## 1. Qu'est-ce qu'une drogue ?\n\nUne **drogue** est une substance qui change le fonctionnement du cerveau. On peut en devenir **dépendant**, c'est-à-dire ne plus réussir à s'en passer.\n\n- Certaines se vendent légalement aux adultes, comme l'**alcool** et le **tabac**. Elles restent dangereuses.\n- D'autres sont interdites, comme le **cannabis**, la **cocaïne** et beaucoup de drogues de synthèse.\n- Un **médicament** pris sans l'avis d'un agent de santé peut aussi devenir une drogue.\n\n## 2. Les dangers pour la personne\n\n- **Tout de suite :** perte de contrôle, mauvais jugement, accidents, parfois hallucinations.\n- **Avec le temps :** dépendance, cancers, maladies du foie comme la cirrhose, maladies du cœur, troubles mentaux, échec scolaire.\n\n## 3. Les dangers pour la société\n\nDisputes, violence, vols, familles séparées, pauvreté, accidents de la route.\n\n## 4. Savoir dire non\n\n- Dire clairement : « Non, ça ne m'intéresse pas. »\n- S'éloigner et rejoindre des amis de confiance.\n- En parler à un parent, à un enseignant ou à un agent de santé.\n\nUne personne dépendante a besoin d'**aide** et de **soins**, pas de moqueries.\n\n## À retenir\n\n- Alcool et tabac sont aussi des drogues.\n- La dépendance peut s'installer vite. Le plus sûr est de ne pas commencer.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) L'alcool est une drogue. b) On peut toujours arrêter quand on veut. c) Le tabac peut causer des cancers.",
+          "hint": "Pense à la dépendance.",
+          "solution": "a) Vrai. b) Faux : la dépendance rend l'arrêt difficile. c) Vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer",
+          "statement": "Classe ces conséquences (personne ou société) : cirrhose, vols, dépendance, accidents de la route.",
+          "hint": "Qui est touché ?",
+          "solution": "Personne : cirrhose, dépendance. Société : vols, accidents de la route. Un accident touche aussi la personne elle-même.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Répondre à Yao",
+          "statement": "Yao hésite. Écris deux phrases pour l'aider à refuser.",
+          "hint": "Donne une raison et une solution.",
+          "solution": "Exemple : « Tu peux dire non, un vrai ami ne te forcera pas. Viens plutôt jouer avec nous, et parles-en à un adulte si on insiste. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les infections sexuellement transmissibles et le VIH/SIDA",
+      "theme": "L'Homme et sa santé",
+      "summary": "Connaître les modes de transmission, les idées fausses et la prévention.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nÀ la radio, on parle de « dépistage du VIH ». Que veut dire ce mot ? Comment se protéger ?\n\n## 1. Définitions\n\n- **IST** : Infection Sexuellement Transmissible. Exemples : gonococcie, chancre mou, syphilis, infection par le VIH.\n- **VIH** : Virus de l'Immunodéficience Humaine. Il attaque les défenses du corps.\n- **SIDA** : Syndrome d'Immunodéficience Acquise. C'est le stade grave de l'infection par le VIH, quand elle n'est pas soignée.\n\nUne personne peut porter le VIH pendant des années **sans signe visible**. Seul un **test** permet de le savoir.\n\n## 2. Comment se transmet le VIH ?\n\n- Par un **rapport sexuel non protégé**.\n- Par le **sang** : aiguille, seringue, lame ou couteau déjà utilisés.\n- **De la mère à l'enfant** : pendant la grossesse, l'accouchement ou l'allaitement. Un traitement réduit beaucoup ce risque.\n\n## 3. Ce qui ne transmet pas le VIH\n\nSerrer la main, manger ensemble, utiliser les mêmes toilettes, jouer avec quelqu'un, une piqûre de moustique. **Il n'y a donc aucune raison de rejeter une personne qui vit avec le VIH.**\n\n## 4. Se protéger\n\n- L'abstinence, surtout à ton âge.\n- Pour les adultes : la fidélité entre partenaires testés et l'usage du préservatif.\n- Ne jamais partager une lame ou une aiguille, et ne pas toucher le sang d'un blessé sans gants.\n- Faire un test et se faire soigner tôt.\n\nIl n'existe pas encore de traitement courant qui guérisse le VIH, mais les médicaments permettent de vivre longtemps et en bonne santé. Beaucoup d'autres IST se guérissent si l'on consulte vite.\n\n**Important.** Personne n'a le droit de toucher ton corps contre ta volonté. Si cela arrive, ce n'est pas ta faute : parles-en à un adulte de confiance ou à un agent de santé.\n\n## À retenir\n\n- Le VIH se transmet par voie sexuelle, par le sang et de la mère à l'enfant.\n- Il ne se transmet pas dans la vie de tous les jours.",
+      "exercises": [
+        {
+          "title": "Risque ou pas ?",
+          "statement": "a) Manger dans le même plat. b) Utiliser une lame déjà utilisée. c) Serrer la main. d) Être piqué par un moustique.",
+          "hint": "Y a-t-il un contact avec du sang ?",
+          "solution": "a) Pas de risque ; b) risque ; c) pas de risque ; d) pas de risque.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "VIH et SIDA",
+          "statement": "Quelle différence y a-t-il entre le VIH et le SIDA ?",
+          "hint": "L'un est un virus, l'autre est un stade de la maladie.",
+          "solution": "Le VIH est le virus. Le SIDA est le stade grave de l'infection quand les défenses du corps sont très affaiblies. Avec un traitement, on peut éviter d'en arriver là.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Réagir",
+          "statement": "Des élèves refusent de s'asseoir près d'une camarade dont le frère vit avec le VIH. Que leur dis-tu ?",
+          "hint": "Comment le VIH se transmet-il vraiment ?",
+          "solution": "S'asseoir ensemble, parler ou jouer ne transmet pas le VIH. Leur camarade ne présente aucun danger. Elle a besoin de respect et d'amitié.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le paludisme",
+      "theme": "L'Homme et sa santé",
+      "summary": "Les signes, la transmission par le moustique et la prévention.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn saison des pluies, beaucoup d'élèves sont absents avec de la fièvre. Souvent, c'est le **paludisme**.\n\n## 1. Les signes\n\nFièvre, frissons, maux de tête, fatigue, manque d'appétit, parfois vomissements.\n\n**Fièvre = centre de santé sans attendre.** Le paludisme peut devenir grave très vite, surtout chez les petits enfants et les femmes enceintes. Un test rapide permet de savoir si c'est bien le paludisme.\n\n## 2. La transmission\n\n- L'**agent pathogène** est le **plasmodium**, un parasite microscopique.\n- L'**agent vecteur** est l'**anophèle femelle**, un moustique qui pique surtout la nuit.\n\n1. Le moustique pique une personne infectée et avale le parasite.\n2. Le parasite se développe dans le moustique.\n3. Le moustique pique une autre personne et lui transmet le parasite.\n\nLe paludisme ne s'attrape ni par le soleil, ni par la fatigue, ni en mangeant trop d'huile.\n\n## 3. Le traitement\n\nL'agent de santé prescrit un médicament antipaludéen. On prend **tout** le traitement, même si l'on se sent mieux. On évite l'**automédication**.\n\n## 4. La prévention\n\n- Dormir **chaque nuit** sous une moustiquaire imprégnée d'insecticide.\n- Vider les eaux stagnantes : vieux pneus, boîtes, flaques. Les larves y vivent.\n- Mettre des grillages aux portes et aux fenêtres.\n- Porter des habits longs le soir.\n\n## À retenir\n\n- Pathogène : plasmodium. Vecteur : anophèle femelle.\n- Moustiquaire, pas d'eau stagnante, et consultation rapide en cas de fièvre.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le paludisme est causé par le … et transmis par la piqûre de l'… femelle.",
+          "hint": "L'un est un parasite, l'autre un moustique.",
+          "solution": "Le plasmodium ; l'anophèle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Agir à la maison",
+          "statement": "Il y a de vieux pneus et des boîtes vides dans la cour de Mawuli. Pourquoi est-ce dangereux ? Que doit-il faire ?",
+          "hint": "Où vivent les larves de moustiques ?",
+          "solution": "L'eau de pluie y reste et les moustiques y pondent. Il doit les vider et les enlever, ou les garder à l'abri de la pluie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un mauvais conseil",
+          "statement": "Ami a de la fièvre. Sa voisine lui donne deux comprimés qui restaient d'un ancien traitement. Pourquoi est-ce une mauvaise idée ?",
+          "hint": "Donne plusieurs raisons.",
+          "solution": "On ne sait pas si c'est le paludisme, la dose n'est pas la bonne, le médicament peut être périmé et le vrai soin est retardé. Ami doit aller au centre de santé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'alimentation chez les animaux",
+      "theme": "Nutrition et alimentation des êtres vivants",
+      "summary": "Les régimes alimentaires, les appareils digestifs et le rôle des aliments.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe mouton mange de l'herbe, le lion de la viande, la poule du maïs. Pourquoi ne mangent-ils pas la même chose ?\n\n## 1. Les régimes alimentaires\n\n- **Herbivore** : mange des végétaux. Mouton, bœuf.\n- **Carnivore** : mange de la viande. Lion.\n- **Insectivore** : mange des insectes. Margouillat.\n- **Frugivore** : mange des fruits. Certaines chauves-souris.\n- **Granivore** : mange surtout des graines. Poule, tourterelle.\n- **Omnivore** : mange des végétaux et des animaux. Homme, porc.\n\nDans la nature, la poule mange aussi des insectes et des vers.\n\n## 2. Un appareil digestif adapté\n\n- **L'Homme** : bouche avec trois sortes de dents, œsophage, estomac, intestin grêle, gros intestin, anus.\n- **Le mouton (ruminant)** : l'estomac a quatre poches, la panse, le bonnet, le feuillet et la caillette. Il avale l'herbe, puis la fait remonter pour la mâcher à nouveau : il **rumine**. Son intestin est très long.\n- **La poule (granivore)** : pas de dents. Les graines sont gardées dans le **jabot**, puis broyées dans le **gésier** avec de petits cailloux.\n\n## 3. À quoi servent les aliments ?\n\n- À produire de l'**énergie** pour bouger.\n- À **grandir** et à réparer le corps.\n- À rester en vie et en bonne santé.\n- À se **reproduire**.\n\n## À retenir\n\n- L'appareil digestif est adapté au régime alimentaire.\n- Sans aliments, un animal ne peut ni grandir ni survivre.",
+      "exercises": [
+        {
+          "title": "Le bon régime",
+          "statement": "Donne le régime alimentaire : a) lion ; b) bœuf ; c) margouillat ; d) porc.",
+          "hint": "Que mange chaque animal ?",
+          "solution": "a) Carnivore ; b) herbivore ; c) insectivore ; d) omnivore.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La poule sans dents",
+          "statement": "La poule n'a pas de dents. Comment broie-t-elle les graines ? Pourquoi avale-t-elle de petits cailloux ?",
+          "hint": "Quel organe est très musclé ?",
+          "solution": "Les graines sont broyées dans le gésier, un organe musclé. Les petits cailloux aident à les écraser.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "L'intestin du mouton est environ 25 fois plus long que son corps. Celui d'un carnivore est environ 4 à 5 fois plus long que son corps. Propose une explication.",
+          "hint": "L'herbe se digère-t-elle aussi facilement que la viande ?",
+          "solution": "L'herbe est difficile à digérer et demande plus de temps. Un long intestin permet une digestion plus longue. La viande se digère plus facilement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "L'élevage des animaux",
+      "theme": "Nutrition et alimentation des êtres vivants",
+      "summary": "Les types d'élevage, leur importance et le choix d'un élevage avantageux.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTante Akouvi veut élever des animaux pour gagner un peu d'argent. Lesquels lui conseilles-tu ?\n\n## 1. Les types d'élevage\n\n- **Volailles** : poules, pintades, canards.\n- **Caprins** : chèvres. **Ovins** : moutons.\n- **Bovins** : bœufs.\n- **Porcins** : porcs.\n- **Apiculture** : abeilles.\n\nL'élevage peut être **domestique**, avec quelques animaux à la maison, ou se faire dans une **ferme**, avec beaucoup d'animaux.\n\n## 2. L'importance de l'élevage\n\n- Il donne de la viande, du lait, des œufs, du miel et des peaux.\n- Il crée des emplois et des revenus.\n- Il **recycle** la matière : les animaux mangent des restes et leurs excréments servent d'engrais.\n\n## 3. Choisir un élevage avantageux\n\nOn regarde la nourriture nécessaire, la vitesse de croissance, le nombre de petits et la place.\n\n- **La poule** : graines et restes, croissance rapide, beaucoup d'œufs, peu de place.\n- **Le porc** : omnivore, croissance rapide, portées nombreuses.\n- **La chèvre** : mange des plantes variées et résiste bien.\n- **L'abeille** : trouve sa nourriture seule, mais il faut se protéger des piqûres.\n\n## 4. Les soins\n\nUn abri propre et aéré, de l'eau propre, une nourriture suffisante, des vaccins et l'avis du vétérinaire.\n\n## À retenir\n\n- Un élevage avantageux demande peu de nourriture chère et donne vite des petits.\n- Des animaux propres et vaccinés produisent mieux.",
+      "exercises": [
+        {
+          "title": "Le bon mot",
+          "statement": "Comment appelle-t-on l'élevage : a) des chèvres ; b) des moutons ; c) des bœufs ; d) des abeilles ?",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Élevage caprin ; b) élevage ovin ; c) élevage bovin ; d) apiculture.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Recycler",
+          "statement": "Explique comment un élevage de poules peut aider un jardin de légumes, et comment le jardin peut aider les poules.",
+          "hint": "Que deviennent les fientes et les restes ?",
+          "solution": "Les fientes, une fois compostées, servent d'engrais. Les restes de légumes sains nourrissent les poules.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller tante Akouvi",
+          "statement": "Elle a une petite cour, peu d'argent et des restes de nourriture. Quel élevage lui conseilles-tu ? Donne trois raisons.",
+          "hint": "Compare la place, la nourriture et la croissance.",
+          "solution": "L'élevage de poules : il demande peu de place, les poules mangent des graines et des restes sains, elles grandissent vite et donnent des œufs à vendre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "L'oviparité chez la poule",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Du comportement du coq et de la poule jusqu'à l'éclosion du poussin.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTous les œufs de poule peuvent-ils donner un poussin ? Pas du tout ! Voyons pourquoi.\n\n## 1. Le coq et la poule\n\nLe mâle et la femelle sont différents : c'est le **dimorphisme sexuel**. Le coq a une plus grande crête, des plumes plus colorées et des ergots. Il chante.\n\n- **Le coq** : il fait la parade, court après la poule, chante et se bat contre les autres coqs.\n- **La poule** : elle pond, couve, protège ses poussins et cherche leur nourriture.\n\n## 2. De l'œuf au poussin\n\n1. **Accouplement** : le coq dépose ses spermatozoïdes dans le corps de la poule.\n2. **Fécondation** : un spermatozoïde s'unit à l'ovule, dans le corps de la poule.\n3. **Ponte** : la poule pond l'œuf.\n4. **Couvaison** : la poule garde les œufs au chaud pendant environ **21 jours**.\n5. **Éclosion** : le poussin casse la coquille et sort.\n\nUn animal qui se reproduit en pondant des œufs est **ovipare**. Les oiseaux, la plupart des reptiles et beaucoup de poissons sont ovipares.\n\nUne poule peut pondre sans coq, mais ces œufs ne donnent jamais de poussin.\n\n## 3. L'intérieur de l'œuf\n\nDe l'extérieur vers l'intérieur : la **coquille**, les membranes avec la **chambre à air**, le **blanc**, puis le **jaune**. À la surface du jaune se trouve le **germe**. Si l'œuf est fécondé, le germe devient un poussin. Le blanc et le jaune le nourrissent.\n\n## 4. Élever des poules\n\nIl faut un poulailler propre et aéré, un bon coq et de bonnes poules, du maïs, des restes sains, de l'eau propre et des vaccins.\n\n## À retenir\n\n- Ovipare : qui pond des œufs.\n- Il faut un œuf **fécondé** et couvé environ 21 jours pour avoir un poussin.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Remets dans l'ordre : éclosion, ponte, accouplement, couvaison, fécondation.",
+          "hint": "La fécondation a lieu avant la ponte.",
+          "solution": "Accouplement, fécondation, ponte, couvaison, éclosion.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Prévoir une date",
+          "statement": "Une poule commence à couver le 3 mars. Vers quelle date les poussins vont-ils sortir ?",
+          "hint": "La couvaison dure environ 21 jours.",
+          "solution": "3 + 21 = 24 : vers le 24 mars.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pas de poussins",
+          "statement": "Dédé a trois poules, mais pas de coq. Elle fait couver dix œufs et rien n'éclot. Explique, puis propose une solution.",
+          "hint": "Que manque-t-il à ces œufs ?",
+          "solution": "Les œufs ne sont pas fécondés, car il n'y a pas de coq. Elle doit ajouter un coq, ou faire couver des œufs fécondés venant d'un autre élevage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La viviparité chez l'Homme",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "La puberté, la fécondation, la grossesse et la naissance.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLa poule pond des œufs. Chez l'Homme et chez la plupart des mammifères, le petit se développe **dans le ventre de sa mère** : on dit qu'ils sont **vivipares**.\n\n## 1. De l'enfance à l'adolescence\n\nLes **caractères sexuels primaires**, c'est-à-dire les organes génitaux, sont présents dès la naissance. Les **caractères sexuels secondaires** apparaissent à la **puberté**.\n\n- **Chez le garçon** : la voix devient grave, des poils poussent, les muscles se développent.\n- **Chez la fille** : les seins se développent, des poils poussent, les hanches s'élargissent et les **règles** apparaissent.\n\nChacun change à son rythme. Les règles sont naturelles et il n'y a pas à en avoir honte.\n\n## 2. La fécondation\n\nLa **fécondation** est l'union d'un **spermatozoïde** du père et d'un **ovule** de la mère. Elle donne une cellule-œuf. Elle peut avoir lieu après un rapport sexuel non protégé, pendant la période fertile de la femme. Des médecins peuvent aussi la réaliser en laboratoire : c'est la fécondation in vitro.\n\n## 3. La grossesse et la naissance\n\n1. L'œuf se fixe dans l'**utérus**.\n2. L'embryon, puis le **fœtus**, grandit pendant environ **neuf mois**. Il reçoit nourriture et oxygène par le **placenta** et le **cordon ombilical**.\n3. L'**accouchement** : le bébé naît.\n4. L'**allaitement** : le lait maternel le nourrit et le protège.\n\nLes **consultations prénatales** protègent la mère et l'enfant.\n\n## 4. Éviter les grossesses précoces\n\nUne grossesse chez une adolescente est dangereuse pour sa santé et peut interrompre ses études. L'abstinence l'évite à coup sûr. En dehors de l'abstinence, il ne faut pas avoir de rapport sexuel non protégé. Un agent de santé peut répondre aux questions.\n\n**Important.** Personne ne peut t'obliger. En cas de pression ou de violence, parles-en à un adulte de confiance.\n\n## À retenir\n\n- Vivipare : le petit se développe dans le ventre de la mère.\n- Fécondation, grossesse d'environ neuf mois, accouchement, allaitement.",
+      "exercises": [
+        {
+          "title": "Ovipare ou vivipare ?",
+          "statement": "Classe : chèvre, poule, vache, margouillat, Homme, canard.",
+          "hint": "Pond-il des œufs ?",
+          "solution": "Vivipares : chèvre, vache, Homme. Ovipares : poule, margouillat, canard.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Donne deux différences entre le développement du poussin et celui du bébé.",
+          "hint": "Où se passe-t-il ? D'où vient la nourriture ?",
+          "solution": "Le poussin se développe dans l'œuf, hors du corps de la mère, et se nourrit des réserves de l'œuf. Le bébé se développe dans l'utérus et reçoit sa nourriture de la mère par le placenta.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Informer",
+          "statement": "Une femme enceinte de ton quartier dit : « Je me sens bien, je n'ai pas besoin d'aller aux consultations. » Que lui réponds-tu ?",
+          "hint": "À quoi servent les consultations prénatales ?",
+          "solution": "Certains problèmes ne se sentent pas au début. Les consultations permettent de surveiller la mère et le bébé, de prévenir le paludisme et le tétanos, et de préparer l'accouchement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
