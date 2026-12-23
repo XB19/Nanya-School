@@ -1,14 +1,15 @@
 import {
   Bell, BookOpen, Bot, Building2, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
-  GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Search, Settings2,
+  GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Settings2,
   RefreshCw, Sparkles, TrendingUp, UserRound, Users, Wallet,
 } from 'lucide-react';
-import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { api } from '../api/client';
 import type { AppNotification, Role } from '../api/types';
 import { useUser, useAuth } from '../auth/AuthContext';
 import { currentAcademicYear, roleLabel, timeAgo } from '../utils/format';
+import CourseSearch from './CourseSearch';
 import { Avatar } from './ui';
 import { useNodeInfo } from '../utils/useNodeInfo';
 
@@ -46,8 +47,6 @@ export default function Layout() {
   const [unread, setUnread] = useState(0);
   const [notifs, setNotifs] = useState<AppNotification[]>([]);
   const [openMenu, setOpenMenu] = useState<'notifs' | 'user' | null>(null);
-  const [q, setQ] = useState('');
-  const searchRef = useRef<HTMLInputElement>(null);
 
   const loadNotifs = () => {
     api.get<{ count: number }>('/api/notifications/unread-count').then((r) => setUnread(r.count)).catch(() => {});
@@ -56,15 +55,10 @@ export default function Layout() {
   useEffect(() => {
     loadNotifs();
     const id = window.setInterval(loadNotifs, 60_000);
-    const onKey = (e: KeyboardEvent) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); searchRef.current?.focus(); }
-    };
     const onRefresh = () => loadNotifs();
-    window.addEventListener('keydown', onKey);
     window.addEventListener('nanya:notifications', onRefresh);
     return () => {
       window.clearInterval(id);
-      window.removeEventListener('keydown', onKey);
       window.removeEventListener('nanya:notifications', onRefresh);
     };
   }, []);
@@ -76,11 +70,6 @@ export default function Layout() {
     const t = window.setTimeout(() => window.addEventListener('click', close), 0);
     return () => { window.clearTimeout(t); window.removeEventListener('click', close); };
   }, [openMenu]);
-
-  const onSearch = (e: FormEvent) => {
-    e.preventDefault();
-    navigate(`/courses${q.trim() ? `?q=${encodeURIComponent(q.trim())}` : ''}`);
-  };
 
   const markAll = async () => {
     await api.patch('/api/notifications/read-all');
@@ -132,11 +121,7 @@ export default function Layout() {
       <div className="main">
         <header className="topbar">
           {user.role !== 'ACCOUNTANT' && user.role !== 'SUPER_ADMIN' && (
-            <form className="search" onSubmit={onSearch}>
-              <Search size={18} />
-              <input ref={searchRef} value={q} onChange={(e) => setQ(e.target.value)} placeholder="Rechercher un cours…" />
-              <kbd>Ctrl K</kbd>
-            </form>
+            <CourseSearch />
           )}
           <div className="topbar-spacer" />
           {user.role === 'STUDENT' && (

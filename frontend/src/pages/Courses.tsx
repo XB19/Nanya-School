@@ -1,11 +1,12 @@
 import { BookOpen, PlusCircle, Search } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { api, qs } from '../api/client';
 import type { CourseSummary, Level, StudentDashboard, Subject } from '../api/types';
 import { useUser } from '../auth/AuthContext';
 import CourseCard from '../components/CourseCard';
 import { Card, Empty, ErrorBox, Loader, PageHeader } from '../components/ui';
+import { searchCourses } from '../utils/search';
 import { useFetch } from '../utils/useFetch';
 
 export default function Courses() {
@@ -18,6 +19,7 @@ export default function Courses() {
   const levelId = params.get('levelId') ?? (user.role === 'STUDENT' && !params.has('levelId') ? String(user.levelId ?? '') : '');
   const subjectId = params.get('subjectId') ?? '';
   const [search, setSearch] = useState(q);
+  const written = useRef(q);
 
   useEffect(() => {
     api.get<Level[]>('/api/levels').then(setLevels).catch(() => {});
@@ -27,10 +29,23 @@ export default function Courses() {
         .then((d) => setProgress(new Map(d.courses.map((c) => [c.courseId, c.percent])))).catch(() => {});
     }
   }, [user.role]);
-  useEffect(() => setSearch(q), [q]);
+
+  // La liste se trie à chaque lettre ; l'adresse suit juste après, pour garder la recherche au retour sur la page.
+  useEffect(() => {
+    if (q !== written.current) { written.current = q; setSearch(q); }
+  }, [q]);
+  useEffect(() => {
+    if (search === written.current) return;
+    const t = window.setTimeout(() => {
+      written.current = search;
+      setParams((prev) => { const next = new URLSearchParams(prev); next.set('q', search); return next; }, { replace: true });
+    }, 300);
+    return () => window.clearTimeout(t);
+  }, [search, setParams]);
 
   const { data, loading, error, reload } = useFetch(
-    () => api.get<CourseSummary[]>(`/api/courses${qs({ levelId, subjectId, q })}`), [levelId, subjectId, q]);
+    () => api.get<CourseSummary[]>(`/api/courses${qs({ levelId, subjectId })}`), [levelId, subjectId]);
+  const list = searchCourses(data ?? [], search);
 
   const update = (k: string, v: string) => {
     const next = new URLSearchParams(params);
@@ -46,9 +61,9 @@ export default function Courses() {
         actions={staff && <Link to="/teaching/courses/new" className="btn btn-primary"><PlusCircle /> Nouveau cours</Link>} />
 
       <div className="filters mb-3">
-        <form className="search" style={{ flex: '1 1 260px' }} onSubmit={(e) => { e.preventDefault(); update('q', search); }}>
+        <form className="search" style={{ flex: '1 1 260px' }} role="search" onSubmit={(e) => e.preventDefault()}>
           <Search size={18} />
-          <input value={search} onChange={(e) => setSearch(e.target.value)} placeholder="Titre du cours…" />
+          <input value={search} onChange={(e) => setSearch(e.target.value)} aria-label="Rechercher dans les cours" placeholder="Titre, matière ou niveau…" />
         </form>
         <select className="select" value={levelId} onChange={(e) => update('levelId', e.target.value)}>
           <option value="">Tous les niveaux</option>
@@ -64,11 +79,11 @@ export default function Courses() {
         </select>
       </div>
 
-      {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? (
-        <Card><Empty title="Aucun cours trouvé" icon={<BookOpen />}>Essayez un autre niveau ou une autre matière.</Empty></Card>
+      {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? (
+        <Card><Empty title="Aucun cours trouvé" icon={<BookOpen />}>Essayez un autre mot, un autre niveau ou une autre matière.</Empty></Card>
       ) : (
         <div className="grid grid-4">
-          {data.map((c) => <CourseCard key={c.id} course={c} percent={progress.get(c.id)} showStatus={staff} />)}
+          {list.map((c) => <CourseCard key={c.id} course={c} percent={progress.get(c.id)} showStatus={staff} />)}
         </div>
       )}
     </>

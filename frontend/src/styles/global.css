@@ -143,6 +143,11 @@ p { margin: 0; }
 }
 .search input { border: 0; outline: 0; background: transparent; flex: 1; min-width: 0; color: var(--text); }
 .search kbd { font-family: var(--font); font-size: 11px; color: var(--muted-2); border: 1px solid var(--border); border-radius: 6px; padding: 0 6px; }
+.course-search { position: relative; flex: 0 1 380px; min-width: 0; }
+.course-search .dropdown { left: 0; max-height: 70vh; overflow-y: auto; }
+.course-search .dropdown-item > span { display: grid; min-width: 0; }
+.course-search .dropdown-item svg { flex-shrink: 0; }
+.course-search .dropdown p { padding: 12px; }
 .topbar-spacer { flex: 1; }
 .icon-btn {
   position: relative; width: 42px; height: 42px; border-radius: 12px;
