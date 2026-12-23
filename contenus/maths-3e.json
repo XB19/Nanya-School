@@ -1,0 +1,568 @@
+{
+  "course": {
+    "title": "Mathématiques 3e",
+    "subjectCode": "MATH",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de mathématiques : 18 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Propriété de Thalès",
+      "theme": "Configurations du plan",
+      "summary": "Calculer des longueurs et prouver que des droites sont parallèles.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nOn raconte que Thalès mesura la hauteur d'une pyramide sans y monter, avec un bâton et deux ombres. Comment ?\n\n## 1. Dans un triangle\n\n![Configuration de Thalès](/cours/maths-3e/thales.svg)\n\n**Si** M est sur (AB), N est sur (AC) et (MN) // (BC), **alors** :\n\n**AM/AB = AN/AC = MN/BC**\n\nLe petit triangle est en haut, le grand en bas, toujours dans le même ordre. La propriété reste vraie quand M et N sont de l'autre côté de A (figure « en papillon »).\n\n**Exemple.** AM = 3, AB = 7,5, AC = 10 et BC = 5. Alors 3/7,5 = AN/10, donc AN = 4. De même MN = 5 × 0,4 = 2.\n\n## 2. Cas général\n\nTrois droites parallèles coupent deux droites en A, B, C et A', B', C'. Alors **AB/A'B' = BC/B'C' = AC/A'C'**. Les longueurs sont proportionnelles.\n\n## 3. La réciproque\n\n**Si** les points A, M, B et A, N, C sont alignés **dans le même ordre** et **si** AM/AB = AN/AC, **alors** (MN) // (BC).\n\n**Exemple.** AM = 4, AB = 6, AN = 6, AC = 9. 4/6 = 2/3 et 6/9 = 2/3. Donc (MN) // (BC).\n\nSi les quotients sont différents, les droites ne sont **pas** parallèles.\n\n## 4. Partager un segment\n\nPour placer M sur [AB] tel que AM = 3/5 AB : trace une demi-droite [Ax), reporte 5 longueurs égales, joins la 5e graduation à B, puis trace la parallèle passant par la 3e.\n\n## 5. Retour à la pyramide\n\nAu même moment, un bâton de 1 m a une ombre de 1,5 m, et un arbre une ombre de 12 m. h/1 = 12/1,5, donc h = 8 m.\n\n## À retenir\n\n- Parallèles : quotients égaux.\n- Quotients égaux et même ordre : parallèles.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Dans ABC, M est sur [AB], N sur [AC] et (MN) // (BC). AM = 2, AB = 5, AC = 7,5, BC = 6. Calcule AN et MN.",
+          "hint": "Le rapport est 2/5.",
+          "solution": "AN = 7,5 × 2/5 = 3. MN = 6 × 2/5 = 2,4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parallèles ?",
+          "statement": "A, M, B sont alignés dans cet ordre, ainsi que A, N, C. AM = 4,5, AB = 6, AN = 6, AC = 8,2. (MN) et (BC) sont-elles parallèles ?",
+          "hint": "Compare les deux quotients.",
+          "solution": "4,5/6 = 0,75 et 6/8,2 ≈ 0,73. Les quotients sont différents : elles ne sont pas parallèles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La rivière",
+          "statement": "Pour mesurer la largeur d'une rivière, on place A, B, C, D, E tels que (AB) // (DE), C étant l'intersection de (AD) et (BE). [AB] traverse la rivière. CD = 5 m, CA = 20 m, DE = 7 m. Calcule AB.",
+          "hint": "Figure en papillon de centre C.",
+          "solution": "CD/CA = DE/AB, donc 5/20 = 7/AB et AB = 28 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Monômes, polynômes et fractions rationnelles",
+      "theme": "Calcul littéral",
+      "summary": "Développer, factoriser et simplifier.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nL'aire d'un champ carré de côté x + 5 est (x + 5)². Peut-on l'écrire autrement ?\n\n## 1. Vocabulaire\n\n- **Monôme** : 5x³. Son **coefficient** est 5, son **degré** est 3.\n- **Polynôme** : somme de monômes. 2x³ − 4x + 7 est de degré 3.\n\nOn range un polynôme selon les puissances décroissantes. Deux polynômes réduits sont **égaux** s'ils ont les mêmes coefficients pour les mêmes degrés.\n\n## 2. Développer\n\n(2x + 3)² − (x − 1)(x + 4) = 4x² + 12x + 9 − (x² + 3x − 4) = 3x² + 9x + 13.\n\nMets toujours entre **parenthèses** ce qui suit un signe −.\n\n## 3. Factoriser\n\n- **Facteur commun** : (x − 2)(3x + 1) − (x − 2)(x − 5) = (x − 2)(2x + 6) = 2(x − 2)(x + 3)\n- **Différence de carrés** : (x + 1)² − 9 = (x + 1 − 3)(x + 1 + 3) = (x − 2)(x + 4)\n- **Carré parfait** : 9x² − 12x + 4 = (3x − 2)²\n- **Facteur caché** : x² − 4 + (x + 2)(3x) = (x + 2)(x − 2 + 3x) = (x + 2)(4x − 2) = 2(x + 2)(2x − 1)\n\n## 4. Fractions rationnelles\n\nC'est un quotient de deux polynômes : F(x) = (x² − 4)/(x² + 2x).\n\n**Condition d'existence.** Le dénominateur doit être **non nul** : x(x + 2) ≠ 0, donc x ≠ 0 et x ≠ −2.\n\n**Simplifier.** On factorise, puis on divise par le facteur commun :\n\nF(x) = (x − 2)(x + 2)/[x(x + 2)] = (x − 2)/x, pour x ≠ 0 et x ≠ −2.\n\n**Valeur numérique.** F(4) = 2/4 = 1/2. F(0) n'existe pas.\n\n**Attention.** On ne simplifie que des **facteurs**, jamais des termes : dans (x + 3)/3, on ne peut pas barrer les 3.\n\n## À retenir\n\n- Condition d'existence **avant** de simplifier.\n- Factoriser d'abord, simplifier ensuite.",
+      "exercises": [
+        {
+          "title": "Développer",
+          "statement": "a) (3x − 2)² ; b) (x + 5)(x − 5) ; c) (2x + 1)(x − 3).",
+          "hint": "Produits remarquables et double distributivité.",
+          "solution": "a) 9x² − 12x + 4 ; b) x² − 25 ; c) 2x² − 5x − 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Factoriser",
+          "statement": "a) x² − 16 ; b) 4x² + 20x + 25 ; c) (x + 3)² − (x + 3)(2x − 1).",
+          "hint": "Cherche un carré ou un facteur commun.",
+          "solution": "a) (x − 4)(x + 4) ; b) (2x + 5)² ; c) (x + 3)(4 − x).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Type BEPC",
+          "statement": "F(x) = [(x − 1)² − 4]/[(x − 3)(2x + 5)]. a) Trouve la condition d'existence. b) Factorise le numérateur et simplifie F(x). c) Calcule F(0).",
+          "hint": "4 = 2².",
+          "solution": "a) x ≠ 3 et x ≠ −5/2. b) (x − 3)(x + 1), donc F(x) = (x + 1)/(2x + 5). c) 1/5.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Trigonométrie dans le triangle rectangle",
+      "theme": "Configurations du plan",
+      "summary": "Cosinus, sinus et tangente d'un angle aigu.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nUn géomètre se place à 20 m d'un baobab et vise le sommet avec un angle de 40°. Il trouve la hauteur sans grimper.\n\n## 1. Définitions\n\nABC est rectangle en A. Pour l'angle B : [BC] est l'**hypoténuse**, [AB] le côté **adjacent**, [AC] le côté **opposé**.\n\n- **cos B = adjacent/hypoténuse = AB/BC**\n- **sin B = opposé/hypoténuse = AC/BC**\n- **tan B = opposé/adjacent = AC/AB**\n\nAstuce : **SOH-CAH-TOA**.\n\nPour un angle aigu, cosinus et sinus sont compris entre 0 et 1.\n\n## 2. Propriétés\n\n- **cos²α + sin²α = 1**\n- **tan α = sin α/cos α**\n- Si deux angles sont **complémentaires** (somme 90°), le sinus de l'un est le cosinus de l'autre : sin 30° = cos 60°.\n\n## 3. Angles particuliers\n\n- **30°** : cos = √3/2 ; sin = 1/2 ; tan = √3/3\n- **45°** : cos = √2/2 ; sin = √2/2 ; tan = 1\n- **60°** : cos = 1/2 ; sin = √3/2 ; tan = √3\n\n## 4. Calculer une longueur\n\n**Le baobab.** tan 40° = h/20, donc h = 20 × tan 40° ≈ 20 × 0,839 ≈ 16,8 m. On ajoute la hauteur des yeux du géomètre.\n\n## 5. Calculer un angle\n\nAB = 5 et BC = 8. cos B = 0,625. Avec la touche cos⁻¹ : B ≈ 51,3°.\n\nAvec une table : cos 52° ≈ 0,616 et cos 51° ≈ 0,629, donc 51° < B < 52°. Quand l'angle augmente, le cosinus **diminue**.\n\n## 6. Relations métriques\n\nABC est rectangle en A, H est le pied de la hauteur :\n\n- AB² = BH × BC et AC² = CH × CB\n- AH² = HB × HC\n- AB × AC = AH × BC\n\n## À retenir\n\n- Repère d'abord l'hypoténuse, puis opposé et adjacent.\n- Vérifie que la calculatrice est en **degrés**.",
+      "exercises": [
+        {
+          "title": "Les rapports",
+          "statement": "EFG est rectangle en E avec EF = 6, EG = 8 et FG = 10. Calcule cos F, sin F et tan F.",
+          "hint": "Pour F : adjacent EF, opposé EG.",
+          "solution": "cos F = 0,6 ; sin F = 0,8 ; tan F = 8/6 = 4/3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'échelle",
+          "statement": "Une échelle de 6 m fait un angle de 70° avec le sol. À quelle hauteur arrive-t-elle ? (sin 70° ≈ 0,940)",
+          "hint": "La hauteur est le côté opposé.",
+          "solution": "h = 6 × sin 70° ≈ 5,64 m.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sans calculatrice",
+          "statement": "α est un angle aigu tel que sin α = 3/5. Calcule cos α et tan α.",
+          "hint": "cos²α = 1 − sin²α.",
+          "solution": "cos²α = 1 − 9/25 = 16/25, donc cos α = 4/5. tan α = (3/5)/(4/5) = 3/4.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Racines carrées",
+      "theme": "Calcul numérique",
+      "summary": "Calculer avec des radicaux et rendre rationnel un dénominateur.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn carré a une aire de 2 m². Son côté n'est ni entier, ni décimal, ni même une fraction : c'est **√2** ≈ 1,414…\n\n## 1. Définition\n\nPour a ≥ 0, **√a** est le nombre **positif** dont le carré est a. (√a)² = a.\n\n√9 = 3 ; √0 = 0 ; √(−4) n'existe pas dans ℝ.\n\nL'ensemble **ℝ** des nombres **réels** contient les rationnels et les **irrationnels** comme √2 et π. On a ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\n**Pour tout réel a, √(a²) = |a|.** Exemple : √((−5)²) = 5.\n\n## 2. Propriétés\n\nPour a ≥ 0 et b ≥ 0 :\n\n- √(a × b) = √a × √b\n- √(a/b) = √a/√b, avec b ≠ 0\n\n**Attention.** √(a + b) n'est pas √a + √b. √(9 + 16) = 5, mais 3 + 4 = 7.\n\n## 3. Simplifier\n\nOn cherche le plus grand carré parfait. √72 = √(36 × 2) = 6√2.\n\n**Réduire.** 3√8 − √50 + √2 = 6√2 − 5√2 + √2 = 2√2.\n\n**Développer.** (√5 + 2)² = 5 + 4√5 + 4 = 9 + 4√5.\n\n## 4. Dénominateur sans radical\n\n- 6/√3 = 6√3/3 = 2√3\n- Avec une somme, on multiplie par l'**expression conjuguée** : 1/(√3 − 1) = (√3 + 1)/[(√3 − 1)(√3 + 1)] = (√3 + 1)/2\n\n## 5. Écrire √(a + b√c) plus simplement\n\nMontrons que √(7 + 4√3) = 2 + √3 : (2 + √3)² = 4 + 4√3 + 3 = 7 + 4√3, et 2 + √3 est positif.\n\n## À retenir\n\n- Racine d'un produit : oui. Racine d'une somme : non.\n- Conjuguée de a + √b : a − √b.",
+      "exercises": [
+        {
+          "title": "Simplifier",
+          "statement": "a) √48 ; b) √75 ; c) √(25/49) ; d) √((−7)²).",
+          "hint": "48 = 16 × 3.",
+          "solution": "a) 4√3 ; b) 5√3 ; c) 5/7 ; d) 7.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) 2√12 + √27 − √3 ; b) (√7 − 3)(√7 + 3) ; c) (2√3 − 1)².",
+          "hint": "b) est un produit remarquable.",
+          "solution": "a) 4√3 + 3√3 − √3 = 6√3 ; b) 7 − 9 = −2 ; c) 12 − 4√3 + 1 = 13 − 4√3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Type BEPC",
+          "statement": "a = 3 − 2√2. a) Montre que a = (√2 − 1)². b) Écris 1/(3 + 2√2) sans radical au dénominateur. Que remarques-tu ? c) Calcule √a.",
+          "hint": "√2 − 1 est-il positif ?",
+          "solution": "a) (√2 − 1)² = 2 − 2√2 + 1 = 3 − 2√2. b) (3 − 2√2)/(9 − 8) = 3 − 2√2 = a. c) √a = √2 − 1, car √2 > 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Vecteurs",
+      "theme": "Outil vectoriel et géométrie analytique",
+      "summary": "Produit par un réel, vecteurs colinéaires et démonstrations.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nTrois points sont-ils bien alignés ? Avec les vecteurs, un simple calcul suffit.\n\n*On écrit « vecteur AB ». Dans ton cahier, mets la flèche.*\n\n## 1. Rappels\n\n- **Chasles** : vecteur AB + vecteur BC = vecteur AC.\n- **Opposé** : vecteur BA = −vecteur AB.\n- vecteur AB = vecteur CD équivaut à : ABDC est un parallélogramme.\n\n## 2. Produit par un réel k\n\nLe vecteur k·u a la **même direction** que u, le même sens si k > 0, le sens **contraire** si k < 0, et sa longueur est |k| fois celle de u.\n\n**Propriétés.** k(u + v) = ku + kv ; (k + k')u = ku + k'u ; k(k'u) = (kk')u.\n\n## 3. Vecteurs colinéaires\n\nu et v non nuls sont **colinéaires** s'il existe un réel k tel que **v = k·u**. Ils ont la même direction.\n\n- **Parallélisme** : (AB) // (CD) équivaut à : vecteur AB et vecteur CD sont colinéaires.\n- **Alignement** : A, B, C sont alignés équivaut à : vecteur AB et vecteur AC sont colinéaires.\n\nUn **vecteur directeur** d'une droite est un vecteur non nul qui a sa direction.\n\n## 4. Vecteurs orthogonaux\n\nIls ont des directions **perpendiculaires**.\n\n## 5. Démontrer\n\n**Exemple.** I est le milieu de [AB] et J celui de [AC].\n\nvecteur IJ = vecteur IA + vecteur AJ = ½ vecteur BA + ½ vecteur AC = ½ (vecteur BA + vecteur AC) = ½ vecteur BC.\n\nDonc (IJ) // (BC) et IJ = ½ BC. On retrouve la droite des milieux !\n\n## À retenir\n\n- Pour décomposer un vecteur, insère un point avec Chasles.\n- Colinéaires : même direction.",
+      "exercises": [
+        {
+          "title": "Réduire",
+          "statement": "a) 3u − 5u + 4u ; b) 2(u + v) − 3u + v ; c) vecteur AB + vecteur CA.",
+          "hint": "c) : change l'ordre.",
+          "solution": "a) 2u ; b) −u + 3v ; c) vecteur CB.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Position",
+          "statement": "Place M tel que vecteur AM = 3/4 vecteur AB. Exprime vecteur MB en fonction de vecteur AB, puis de vecteur AM.",
+          "hint": "vecteur MB = vecteur MA + vecteur AB.",
+          "solution": "vecteur MB = ¼ vecteur AB, et vecteur MB = 1/3 vecteur AM.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Alignement",
+          "statement": "ABC est un triangle. vecteur AD = 2 vecteur AB + vecteur AC et vecteur AE = 3 vecteur AB. a) Exprime vecteur BC et vecteur DE en fonction de vecteur AB et vecteur AC. b) Conclus.",
+          "hint": "vecteur DE = vecteur AE − vecteur AD.",
+          "solution": "a) vecteur BC = vecteur AC − vecteur AB. vecteur DE = 3AB − 2AB − AC = vecteur AB − vecteur AC. b) vecteur DE = −vecteur BC : ils sont colinéaires, donc (DE) // (BC).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Valeur absolue, intervalles et calculs approchés",
+      "theme": "Calcul numérique",
+      "summary": "Situer et encadrer des nombres réels.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Température conseillée : entre 2 °C et 8 °C. » Sur un flacon de vaccin, ces mots décrivent un **intervalle**.\n\n## 1. Valeur absolue\n\n**|a|** est la distance de a à 0. |a| = a si a ≥ 0 ; |a| = −a si a ≤ 0.\n\n- |−3| = 3 ; |√2 − 2| = 2 − √2, car √2 < 2.\n- La distance entre a et b est **|a − b|**.\n\n## 2. Comparer\n\n- a − b > 0 équivaut à a > b.\n- Deux nombres **positifs** sont rangés dans le même ordre que leurs carrés. 3√2 et 2√5 : 18 < 20, donc 3√2 < 2√5.\n- Deux nombres **négatifs** sont rangés dans l'ordre contraire de leurs carrés.\n- Deux positifs non nuls sont rangés dans l'ordre contraire de leurs inverses.\n\n## 3. Intervalles\n\n- [2 ; 8] : 2 ≤ x ≤ 8\n- ]2 ; 8[ : 2 < x < 8\n- [2 ; 8[ : 2 ≤ x < 8\n- [2 ; +∞[ : x ≥ 2\n- ]−∞ ; 8[ : x < 8\n\nDu côté de l'infini, le crochet est toujours **ouvert**.\n\n**Intersection (∩)** : ce qui est dans les deux. **Réunion (∪)** : ce qui est dans l'un au moins.\n\n[−1 ; 5] ∩ [2 ; 8] = [2 ; 5] et [−1 ; 5] ∪ [2 ; 8] = [−1 ; 8].\n\n## 4. Encadrer\n\nSi 1,4 < a < 1,5 et 2,2 < b < 2,3 :\n\n- **Somme** : 3,6 < a + b < 3,8\n- **Différence** : on encadre d'abord −b : −2,3 < −b < −2,2, donc −0,9 < a − b < −0,7\n- **Produit** (positifs) : 3,08 < ab < 3,45\n- **Quotient** (positifs) : on encadre l'inverse, 1/2,3 < 1/b < 1/2,2, puis on multiplie.\n\n**Ne soustrais jamais** deux encadrements membre à membre.\n\n## 5. Valeur approchée\n\nSi 2,23 < x < 2,24, alors 2,23 est une valeur approchée de x par défaut à 0,01 près.\n\n## À retenir\n\n- Pour a − b, on encadre −b puis on additionne.\n- √(a²) = |a|.",
+      "exercises": [
+        {
+          "title": "Intervalles",
+          "statement": "Écris sous forme d'intervalle : a) −3 ≤ x < 4 ; b) x > 5 ; c) x ≤ −1.",
+          "hint": "Crochet fermé si l'égalité est permise.",
+          "solution": "a) [−3 ; 4[ ; b) ]5 ; +∞[ ; c) ]−∞ ; −1].",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Intersection et réunion",
+          "statement": "I = ]−2 ; 3] et J = [0 ; 6[. Donne I ∩ J et I ∪ J.",
+          "hint": "Dessine-les sur une droite graduée.",
+          "solution": "I ∩ J = [0 ; 3] ; I ∪ J = ]−2 ; 6[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Type BEPC",
+          "statement": "On donne 2,236 < √5 < 2,237 et A = 7 − 3√5. a) Quel est le signe de A ? b) Encadre A à 0,01 près. c) Calcule |A| + 7.",
+          "hint": "Compare 7² et (3√5)².",
+          "solution": "a) 49 > 45, donc 7 > 3√5 et A > 0. b) −6,711 < −3√5 < −6,708, donc 0,289 < A < 0,292, soit 0,28 < A < 0,30, ou mieux A ≈ 0,29. c) A est positif : |A| + 7 = 14 − 3√5.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Coordonnées et calculs dans un repère",
+      "theme": "Outil vectoriel et géométrie analytique",
+      "summary": "Coordonnées d'un vecteur, milieu et distance.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn drone reçoit l'ordre : « avance de 3 vers l'est, de 4 vers le nord ». Ce sont les **coordonnées d'un vecteur**. À quelle distance arrive-t-il ?\n\n## 1. Coordonnées d'un vecteur\n\nDans un repère (O, I, J), pour A(xA ; yA) et B(xB ; yB) :\n\n**vecteur AB (xB − xA ; yB − yA)** : « extrémité moins origine ».\n\n**Exemple.** A(1 ; −2) et B(4 ; 2) : vecteur AB (3 ; 4).\n\n## 2. Opérations\n\nu(x ; y), v(x' ; y') et k un réel :\n\n- u + v (x + x' ; y + y')\n- k·u (kx ; ky)\n- u = v équivaut à x = x' et y = y'\n\n## 3. Milieu\n\nI milieu de [AB] : **I((xA + xB)/2 ; (yA + yB)/2)**.\n\n## 4. Distance (repère orthonormé)\n\n**AB = √[(xB − xA)² + (yB − yA)²]**\n\nDans l'exemple : AB = √(9 + 16) = 5. Le drone arrive à 5 unités.\n\nLa **norme** de u(x ; y) est √(x² + y²).\n\n## 5. Deux critères\n\n- **Colinéaires** : **xy' − yx' = 0**\n- **Orthogonaux** (repère orthonormé) : **xx' + yy' = 0**\n\n**Exemple.** u(2 ; 3) et v(−6 ; 4) : 2 × (−6) + 3 × 4 = 0. Ils sont orthogonaux.\n\n## 6. Nature d'un quadrilatère\n\n- vecteur AB = vecteur DC : parallélogramme.\n- En plus, vecteur AB et vecteur AD orthogonaux : rectangle.\n- En plus, AB = AD : carré.\n\n## À retenir\n\n- Extrémité moins origine.\n- Colinéaires : produits en croix égaux. Orthogonaux : somme des produits nulle.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "A(−1 ; 3), B(5 ; −5). Calcule les coordonnées du vecteur AB, du milieu I de [AB] et la distance AB.",
+          "hint": "Attention aux signes.",
+          "solution": "vecteur AB (6 ; −8) ; I(2 ; −1) ; AB = √(36 + 64) = 10.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Alignés ?",
+          "statement": "A(1 ; 2), B(3 ; 5), C(7 ; 11). Ces points sont-ils alignés ?",
+          "hint": "vecteurs AB et AC.",
+          "solution": "vecteur AB (2 ; 3), vecteur AC (6 ; 9). 2 × 9 − 3 × 6 = 0 : ils sont colinéaires, donc A, B, C sont alignés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Type BEPC",
+          "statement": "Repère orthonormé : A(1 ; 1), B(4 ; 2), C(3 ; 5). a) Montre que ABC est rectangle et isocèle en B. b) Trouve D pour que ABCD soit un carré.",
+          "hint": "vecteurs BA et BC.",
+          "solution": "a) BA (−3 ; −1), BC (−1 ; 3). 3 − 3 = 0 : angle droit en B. BA² = 10 et BC² = 10 : isocèle. b) vecteur AD = vecteur BC, donc D(0 ; 4).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Équations et inéquations dans ℝ",
+      "theme": "Calcul littéral",
+      "summary": "Équations produits, x² = a et systèmes d'inéquations.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Un nombre multiplié par lui-même donne 49. » Une seule réponse ? Non : 7 **et** −7.\n\n## 1. Équation du premier degré\n\n5x − 3 = 2x + 9 donne 3x = 12, donc x = 4. S = {4}.\n\n## 2. Équation produit\n\n**Un produit est nul si et seulement si l'un des facteurs est nul.**\n\n(2x − 6)(x + 5) = 0 : 2x − 6 = 0 ou x + 5 = 0. S = {3 ; −5}.\n\n**Méthode.** Si l'équation n'a pas cette forme, on met tout d'un côté et on **factorise** : x² = 5x donne x² − 5x = 0, puis x(x − 5) = 0. S = {0 ; 5}. Ne divise pas par x : tu perdrais la solution 0.\n\n## 3. L'équation x² = a\n\n- a > 0 : deux solutions, **√a et −√a**\n- a = 0 : une solution, 0\n- a < 0 : **aucune** solution\n\n## 4. Équation avec valeur absolue\n\n|x| = 3 donne x = 3 ou x = −3. |x − 1| = 4 donne x = 5 ou x = −3.\n\n## 5. Inéquations\n\n−2x + 5 ≤ 11 donne −2x ≤ 6, donc x ≥ −3 (on divise par un négatif). S = [−3 ; +∞[.\n\n## 6. Système de deux inéquations\n\nOn cherche les nombres solutions des **deux** : on prend l'**intersection**.\n\n- 2x − 1 > 3 donne x > 2.\n- x + 4 ≤ 10 donne x ≤ 6.\n\nS = ]2 ; 6].\n\n## À retenir\n\n- Produit nul : un facteur est nul.\n- Système : intersection des solutions.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) (x − 4)(3x + 9) = 0 ; b) x² = 36 ; c) x² = −1 ; d) 4x − 7 = x + 5.",
+          "hint": "Une équation n'a pas de solution.",
+          "solution": "a) {4 ; −3} ; b) {6 ; −6} ; c) aucune ; d) {4}.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Factoriser puis résoudre",
+          "statement": "a) x² − 25 = 0 ; b) (x + 2)² − (x + 2)(3x − 1) = 0.",
+          "hint": "Facteur commun x + 2.",
+          "solution": "a) {5 ; −5}. b) (x + 2)(−2x + 3) = 0 : {−2 ; 3/2}.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le périmètre",
+          "statement": "Un rectangle a pour longueur x + 3 et pour largeur 5 − x (en mètres). Pour quelles valeurs de x les deux dimensions existent-elles et la longueur est-elle supérieure à la largeur ?",
+          "hint": "Trois conditions.",
+          "solution": "x + 3 > 0 : x > −3. 5 − x > 0 : x < 5. x + 3 > 5 − x : x > 1. S = ]1 ; 5[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La pyramide",
+      "theme": "Configurations de l'espace",
+      "summary": "Décrire, dessiner, calculer aire et volume.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLa pyramide de Khéops avait une base carrée d'environ 230 m de côté et 146 m de haut. Combien de pierre contient-elle ?\n\n## 1. Description\n\n![Pyramide et cône de révolution](/cours/maths-3e/pyramide-cone.svg)\n\nUne **pyramide** a :\n\n- une **base** polygonale ;\n- un **sommet** S ;\n- des **faces latérales** triangulaires ;\n- une **hauteur** : la perpendiculaire à la base passant par S.\n\nUne pyramide dont la base a n côtés a n + 1 faces, n + 1 sommets et 2n arêtes.\n\n**Pyramide régulière** : la base est un polygone régulier et la hauteur passe par son centre. Les faces latérales sont des triangles **isocèles** superposables. La hauteur d'une face s'appelle l'**apothème**.\n\n**Tétraèdre** : pyramide à base triangulaire.\n\n## 2. Patron\n\nLa base, entourée des triangles latéraux.\n\n## 3. Aires et volume\n\n- **Aire latérale** (pyramide régulière) = périmètre de base × apothème ÷ 2\n- **Aire totale** = aire latérale + aire de base\n- **Volume = aire de base × hauteur ÷ 3**\n\n**Khéops.** V ≈ 230² × 146 ÷ 3 ≈ 2 574 000 m³.\n\n## 4. Exemple complet\n\nPyramide régulière à base carrée ABCD de côté 6 cm et de hauteur SO = 4 cm.\n\n- I est le milieu de [AB] : OI = 3 cm. SOI est rectangle en O : SI² = 16 + 9 = 25, donc l'apothème est SI = 5 cm.\n- Aire latérale : 24 × 5 ÷ 2 = 60 cm². Aire totale : 60 + 36 = 96 cm².\n- Volume : 36 × 4 ÷ 3 = 48 cm³.\n\n## 5. Section parallèle à la base\n\nUn plan parallèle à la base coupe la pyramide selon une **réduction** de la base. Si le coefficient est k, les aires sont multipliées par **k²** et les volumes par **k³**.\n\n## À retenir\n\n- N'oublie pas de diviser par **3**.\n- Cherche les triangles rectangles cachés.",
+      "exercises": [
+        {
+          "title": "Volume",
+          "statement": "Une pyramide a une base rectangulaire de 5 cm sur 6 cm et une hauteur de 7 cm. Calcule son volume.",
+          "hint": "Aire de base : 30 cm².",
+          "solution": "30 × 7 ÷ 3 = 70 cm³.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'arête",
+          "statement": "Pyramide régulière à base carrée de côté 8 cm et de hauteur 7 cm. Calcule l'arête latérale SA.",
+          "hint": "OA est la moitié de la diagonale.",
+          "solution": "AC = 8√2, donc OA = 4√2 et OA² = 32. SA² = 49 + 32 = 81. SA = 9 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La petite pyramide",
+          "statement": "On coupe la pyramide de 48 cm³ (hauteur 4 cm, base de 36 cm²) par un plan parallèle à la base, à 3 cm du sommet. Calcule l'aire de la section et le volume du tronc restant.",
+          "hint": "k = 3/4.",
+          "solution": "Aire : 36 × 9/16 = 20,25 cm². Petite pyramide : 48 × 27/64 = 20,25 cm³. Tronc : 48 − 20,25 = 27,75 cm³.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le cône de révolution",
+      "theme": "Configurations de l'espace",
+      "summary": "Génératrice, patron, aire et volume.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn chapeau pointu, un entonnoir, un tas de sable : ce sont des cônes.\n\n## 1. Description\n\nUn **cône de révolution** s'obtient en faisant tourner un triangle rectangle SOA autour du côté [SO] de l'angle droit.\n\n- **Base** : disque de centre O et de rayon r = OA.\n- **Hauteur** : h = SO.\n- **Génératrice** : g = SA.\n\nSOA est rectangle en O, donc **g² = h² + r²**.\n\n## 2. Patron\n\nIl est formé du disque de base et d'un **secteur circulaire** de rayon g. L'arc du secteur a la même longueur que le cercle de base. L'angle du secteur vaut :\n\n**angle = 360° × r ÷ g**\n\n## 3. Formules\n\n- **Aire latérale = π × r × g**\n- **Aire totale = π × r × g + π × r²**\n- **Volume = π × r² × h ÷ 3**\n\n## 4. Exemple\n\nr = 3 cm et h = 4 cm. g² = 16 + 9 = 25, donc g = 5 cm.\n\n- Aire latérale : 15π ≈ 47,1 cm²\n- Volume : π × 9 × 4 ÷ 3 = 12π ≈ 37,7 cm³\n- Angle du patron : 360 × 3 ÷ 5 = 216°\n\n## 5. Réduction\n\nSi l'on coupe un cône par un plan parallèle à la base, on obtient un cône réduit de coefficient k = petite hauteur ÷ grande hauteur. Volumes : × k³.\n\n**Exemple.** Un verre conique est rempli à mi-hauteur. k = ½, donc il contient (½)³ = 1/8 du volume !\n\n## À retenir\n\n- g² = h² + r².\n- Volume : le tiers de celui du cylindre de mêmes base et hauteur.",
+      "exercises": [
+        {
+          "title": "Volume",
+          "statement": "Calcule le volume d'un cône de rayon 6 cm et de hauteur 10 cm (π ≈ 3,14).",
+          "hint": "π r² h ÷ 3.",
+          "solution": "3,14 × 36 × 10 ÷ 3 = 376,8 cm³.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le chapeau",
+          "statement": "Un chapeau conique a un rayon de 9 cm et une hauteur de 12 cm. Quelle aire de papier faut-il, sans la base (π ≈ 3,14) ?",
+          "hint": "Calcule d'abord g.",
+          "solution": "g² = 144 + 81 = 225, g = 15 cm. Aire : 3,14 × 9 × 15 = 423,9 cm².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Du patron au cône",
+          "statement": "Un secteur de rayon 10 cm et d'angle 216° sert à fabriquer un cône. Trouve r, h et le volume exact.",
+          "hint": "216 = 360 × r ÷ 10.",
+          "solution": "r = 6 cm. h² = 100 − 36 = 64, h = 8 cm. V = π × 36 × 8 ÷ 3 = 96π cm³.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Systèmes de deux équations dans ℝ × ℝ",
+      "theme": "Calcul littéral",
+      "summary": "Substitution, combinaison et résolution graphique.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTrois beignets et deux jus coûtent 700 FCFA. Un beignet et deux jus coûtent 500 FCFA. Quel est le prix de chacun ?\n\n## 1. Équation à deux inconnues\n\n2x + y = 7 a une infinité de solutions, qui sont des **couples** (x ; y) : (0 ; 7), (1 ; 5), (3 ; 1)… Les points correspondants sont sur une **droite**.\n\n## 2. Substitution\n\nUtile quand une inconnue a pour coefficient 1 ou −1.\n\n- (1) x + 2y = 8 ; (2) 3x − y = 3\n- (1) donne x = 8 − 2y. Dans (2) : 24 − 6y − y = 3, donc y = 3, puis x = 2.\n\nS = {(2 ; 3)}\n\n## 3. Combinaison\n\nOn multiplie les équations pour éliminer une inconnue.\n\n- (1) 3x + 2y = 16 ; (2) 5x − 3y = −5\n- (1) × 3 : 9x + 6y = 48 ; (2) × 2 : 10x − 6y = −10\n- On additionne : 19x = 38, donc x = 2, puis y = 5.\n\nS = {(2 ; 5)}. **Vérifie** dans les deux équations.\n\n## 4. Graphiquement\n\nOn trace les deux droites.\n\n- **Sécantes** : une solution, le point d'intersection.\n- **Strictement parallèles** : aucune solution.\n- **Confondues** : une infinité.\n\nLe graphique donne une valeur approchée ; le calcul, la valeur exacte.\n\n## 5. Le problème\n\nb : prix d'un beignet, j : prix d'un jus. 3b + 2j = 700 et b + 2j = 500. On soustrait : 2b = 200, b = 100, puis j = 200. Un beignet coûte 100 FCFA et un jus 200 FCFA.\n\n## À retenir\n\n- Une solution est un couple, dans l'ordre (x ; y).\n- Choisis la méthode la plus simple.",
+      "exercises": [
+        {
+          "title": "Tester",
+          "statement": "Le couple (3 ; −1) est-il solution du système x + 2y = 1 et 2x − y = 7 ?",
+          "hint": "Remplace dans les deux équations.",
+          "solution": "3 − 2 = 1 : oui. 6 + 1 = 7 : oui. C'est la solution.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "a) x + y = 10 et x − y = 4 ; b) 2x + 3y = 12 et 4x − y = 10.",
+          "hint": "a) additionne ; b) substitution.",
+          "solution": "a) (7 ; 3). b) y = 4x − 10 : 2x + 12x − 30 = 12, x = 3, y = 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le spectacle",
+          "statement": "120 places ont été vendues : 1 000 FCFA pour les adultes, 500 FCFA pour les élèves. La recette est de 85 000 FCFA. Combien d'adultes et d'élèves ?",
+          "hint": "Deux inconnues, deux équations.",
+          "solution": "a + e = 120 et 1 000a + 500e = 85 000, soit 2a + e = 170. On soustrait : a = 50, e = 70.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Inéquations à deux inconnues",
+      "theme": "Calcul littéral",
+      "summary": "Résoudre graphiquement en partageant le plan.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Avec 2 000 FCFA, combien de cahiers à 200 FCFA et de stylos à 100 FCFA puis-je acheter ? » Il y a beaucoup de réponses. Un dessin les montre toutes.\n\n## 1. Une droite partage le plan\n\nLa droite (D) d'équation ax + by + c = 0 partage le plan en deux **demi-plans**. Dans l'un, ax + by + c > 0. Dans l'autre, ax + by + c < 0.\n\n## 2. Méthode\n\n**Résoudre x + 2y − 4 < 0.**\n\n1. Trace la droite x + 2y − 4 = 0, par exemple avec les points (0 ; 2) et (4 ; 0).\n2. Choisis un **point test** qui n'est pas sur la droite : O(0 ; 0).\n3. 0 + 0 − 4 = −4 < 0 : **vrai**. Les solutions sont dans le demi-plan qui contient O.\n4. **Hachure** l'autre demi-plan.\n5. Avec < ou >, la droite n'est pas comprise. Avec ≤ ou ≥, elle l'est.\n\n## 3. Système d'inéquations\n\nOn fait la même chose pour chaque inéquation. Les solutions sont les points de la région **non hachurée**.\n\n**Exemple.** x ≥ 0 ; y ≥ 0 ; x + y ≤ 5. On obtient un triangle de sommets (0 ; 0), (5 ; 0) et (0 ; 5), côtés compris.\n\n## 4. Le problème\n\nx cahiers et y stylos : 200x + 100y ≤ 2 000, soit 2x + y ≤ 20, avec x et y entiers naturels. (6 ; 8) convient : 12 + 8 = 20. (8 ; 5) ne convient pas : 16 + 5 = 21.\n\n## À retenir\n\n- Tracer, tester un point, hachurer ce qui ne convient pas.",
+      "exercises": [
+        {
+          "title": "Tester",
+          "statement": "Parmi (0 ; 0), (3 ; 1) et (1 ; 4), lesquels sont solutions de 2x − y > 1 ?",
+          "hint": "Calcule 2x − y.",
+          "solution": "0 : non. 5 : oui. −2 : non. Seul (3 ; 1) convient.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir le demi-plan",
+          "statement": "On résout 3x − 2y + 6 ≥ 0. Donne deux points de la droite, puis dis si O est dans la région solution.",
+          "hint": "x = 0, puis y = 0.",
+          "solution": "(0 ; 3) et (−2 ; 0). Pour O : 6 ≥ 0, vrai : O est dans la région solution, droite comprise.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'atelier",
+          "statement": "Un artisan fabrique x chaises (2 h, 3 planches) et y tables (4 h, 6 planches). Il dispose de 40 h et de 48 planches. a) Écris le système. b) (4 ; 6) est-il possible ? Et (8 ; 5) ?",
+          "hint": "Une inéquation par ressource.",
+          "solution": "a) x ≥ 0 ; y ≥ 0 ; 2x + 4y ≤ 40 ; 3x + 6y ≤ 48. b) (4 ; 6) : 32 h et 48 planches, possible. (8 ; 5) : 36 h, mais 54 planches, impossible.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Équations de droites",
+      "theme": "Outil vectoriel et géométrie analytique",
+      "summary": "Équations cartésienne et réduite, parallèles et perpendiculaires.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn point est-il sur une droite ? Inutile de dessiner : il suffit de remplacer x et y dans son **équation**.\n\n## 1. Deux formes\n\n- **Équation cartésienne** : ax + by + c = 0, avec (a ; b) ≠ (0 ; 0).\n- **Équation réduite** : **y = px + q**. p est le **coefficient directeur**, q l'**ordonnée à l'origine**.\n\nUne droite parallèle à l'axe des ordonnées a une équation **x = k** : elle n'a pas de coefficient directeur.\n\n2x − y + 3 = 0 équivaut à y = 2x + 3.\n\n**Vecteur directeur** : (−b ; a) pour ax + by + c = 0, et (1 ; p) pour y = px + q.\n\n## 2. Trouver une équation\n\n**Par deux points** A(1 ; 2) et B(3 ; 8).\n\np = (yB − yA)/(xB − xA) = 6/2 = 3. A est sur la droite : 2 = 3 × 1 + q, donc q = −1. **y = 3x − 1**.\n\n**Par un point et un vecteur directeur** A(1 ; 2) et u(3 ; 5). M(x ; y) est sur la droite si vecteur AM (x − 1 ; y − 2) est colinéaire à u : 5(x − 1) − 3(y − 2) = 0, soit **5x − 3y + 1 = 0**.\n\n## 3. Parallèles et perpendiculaires\n\n(D) : y = px + q et (D') : y = p'x + q'.\n\n- **(D) // (D')** équivaut à **p = p'**.\n- **(D) ⊥ (D')** équivaut à **p × p' = −1** (repère orthonormé).\n\n**Exemple.** La perpendiculaire à y = 2x + 3 passant par C(4 ; 1) : p' = −1/2. 1 = −2 + q, donc q = 3. **y = −½x + 3**.\n\n## 4. Tracer\n\nPour y = 2x − 1, on calcule deux points : (0 ; −1) et (2 ; 3).\n\n## À retenir\n\n- p = différence des y ÷ différence des x.\n- Parallèles : même p. Perpendiculaires : produit −1.",
+      "exercises": [
+        {
+          "title": "Lire",
+          "statement": "Donne le coefficient directeur et l'ordonnée à l'origine : a) y = −4x + 7 ; b) 3x + y − 5 = 0. Le point (1 ; 3) est-il sur a) ?",
+          "hint": "Isole y.",
+          "solution": "a) −4 et 7 ; b) y = −3x + 5 : −3 et 5. −4 + 7 = 3 : oui.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux points",
+          "statement": "Trouve l'équation réduite de la droite passant par A(−1 ; 5) et B(2 ; −1).",
+          "hint": "p = −6/3.",
+          "solution": "p = −2 ; 5 = 2 + q, q = 3. y = −2x + 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Type BEPC",
+          "statement": "Repère orthonormé : A(2 ; 4), B(6 ; 2). Trouve une équation de la médiatrice de [AB].",
+          "hint": "Elle passe par le milieu et est perpendiculaire à (AB).",
+          "solution": "Milieu I(4 ; 3). Coefficient de (AB) : −2/4 = −½, donc p' = 2. 3 = 8 + q, q = −5. y = 2x − 5.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Applications linéaires et applications affines",
+      "theme": "Organisation des données et fonctions",
+      "summary": "Modéliser une situation avec ax + b.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn taxi demande 200 FCFA par km. Un autre demande 500 FCFA, puis 150 FCFA par km. Lequel choisir ?\n\n## 1. Application linéaire\n\nf(x) = **ax**. Elle traduit la **proportionnalité**. a est le **coefficient**.\n\n- f(x + y) = f(x) + f(y) et f(kx) = k f(x).\n- Représentation : une droite qui passe par l'**origine**.\n\n**Pourcentages.** Augmenter de 5 % : f(x) = 1,05x. Diminuer de 20 % : f(x) = 0,80x.\n\n## 2. Application affine\n\nf(x) = **ax + b**. Elle est linéaire si b = 0, **constante** si a = 0. Représentation : la droite d'équation y = ax + b.\n\n## 3. Image et antécédent\n\nf(x) = 3x − 2.\n\n- **Image** de 4 : f(4) = 10.\n- **Antécédent** de 7 : 3x − 2 = 7, donc x = 3.\n\n## 4. Sens de variation\n\n- a > 0 : f est **croissante**.\n- a < 0 : f est **décroissante**.\n- a = 0 : f est constante.\n\nCela permet de comparer : avec f(x) = −2x + 5, comme 1 < 3, on a f(1) > f(3).\n\n## 5. Trouver f\n\nf affine avec f(1) = 5 et f(3) = 11. a = (11 − 5)/(3 − 1) = 3 ; b = 5 − 3 = 2. f(x) = 3x + 2.\n\n## 6. Les taxis\n\n![Prix de deux taxis selon la distance](/cours/maths-3e/affines.svg)\n\nf(x) = 200x et g(x) = 150x + 500. f(x) = g(x) donne 50x = 500, x = 10. Avant 10 km, le premier est moins cher. Après, c'est le second.\n\n## À retenir\n\n- Linéaire : proportionnel, par l'origine.\n- Affine : une part fixe b et une part variable ax.",
+      "exercises": [
+        {
+          "title": "Linéaire, affine, constante ?",
+          "statement": "a) f(x) = −3x ; b) f(x) = 2x + 1 ; c) f(x) = 6 ; d) f(x) = x².",
+          "hint": "Une n'est pas affine.",
+          "solution": "a) Linéaire (donc affine) ; b) affine ; c) constante (affine) ; d) non affine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Déterminer",
+          "statement": "f est affine, f(0) = 4 et f(2) = −2. Trouve f(x), son sens de variation et l'antécédent de 1.",
+          "hint": "b = f(0).",
+          "solution": "b = 4, a = −3 : f(x) = −3x + 4, décroissante. −3x + 4 = 1 donne x = 1.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Soldes",
+          "statement": "Un prix subit une hausse de 10 %, puis une baisse de 10 %. Écris l'application linéaire correspondante. Le prix revient-il à sa valeur ?",
+          "hint": "Multiplie les coefficients.",
+          "solution": "1,10 × 0,90 = 0,99 : f(x) = 0,99x. Non, il a baissé de 1 %.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Angles inscrits dans un cercle",
+      "theme": "Configurations du plan",
+      "summary": "Relation entre angle inscrit et angle au centre.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAu football, plusieurs joueurs placés sur un même cercle passant par les deux poteaux voient le but sous le **même angle**.\n\n## 1. Vocabulaire\n\n![Angle inscrit et angle au centre](/cours/maths-3e/angle-inscrit.svg)\n\n- **Angle inscrit** : son sommet est **sur le cercle** et ses côtés coupent le cercle.\n- **Angle au centre** : son sommet est le centre O.\n- **Arc intercepté** : l'arc situé à l'intérieur de l'angle.\n- **Angles associés** : ils interceptent le même arc.\n\n## 2. Propriété 1\n\n**La mesure d'un angle inscrit est la moitié de celle de l'angle au centre associé.**\n\nSi AOB = 100°, alors AMB = 50°, quand ils interceptent le même arc.\n\n## 3. Propriété 2\n\n**Deux angles inscrits qui interceptent le même arc, ou des arcs de même longueur, ont la même mesure.**\n\n## 4. Cas particulier\n\nSi [AB] est un **diamètre**, l'angle au centre est plat (180°), donc l'angle inscrit AMB mesure **90°**.\n\n## 5. Quadrilatère inscrit\n\nSi ABCD est inscrit dans un cercle (non croisé), ses angles opposés sont **supplémentaires** : A + C = 180°. En effet, ils interceptent deux arcs qui forment tout le cercle : 360° ÷ 2 = 180°.\n\n## 6. Exemple\n\nA, B, C sont sur un cercle de centre O. BAC = 40° est aigu. L'angle au centre BOC mesure 80°. Le triangle BOC est isocèle en O, donc OBC = (180 − 80) ÷ 2 = 50°.\n\n## À retenir\n\n- Inscrit = moitié du centre.\n- Même arc : même angle.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Un angle au centre mesure 136°. Combien mesure un angle inscrit qui intercepte le même arc ?",
+          "hint": "Divise par 2.",
+          "solution": "68°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Même arc",
+          "statement": "A, B, C, D sont sur un cercle dans cet ordre. BAC = 35° et ACB = 65°. Calcule BDC et ADB.",
+          "hint": "Cherche les arcs interceptés.",
+          "solution": "BDC intercepte l'arc BC comme BAC : 35°. ADB intercepte l'arc AB comme ACB : 65°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Triangle",
+          "statement": "ABC est un triangle équilatéral inscrit dans un cercle de centre O. M est un point du petit arc BC. Calcule BOC et BMC.",
+          "hint": "L'angle BMC intercepte le grand arc BC.",
+          "solution": "BAC = 60°, donc BOC = 120°. BMC intercepte le grand arc, qui correspond à 240° : BMC = 120°. On vérifie : BAC + BMC = 180°.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Statistiques",
+      "theme": "Organisation des données et fonctions",
+      "summary": "Classes, effectifs cumulés, moyenne et diagrammes.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn mesure 40 élèves. Presque toutes les tailles sont différentes ! Pour y voir clair, on les regroupe en **classes**.\n\n## 1. Vocabulaire\n\nPopulation, individu, caractère qualitatif ou quantitatif, effectif, fréquence.\n\n## 2. Regrouper en classes\n\n**Tailles en cm** (classes d'**amplitude** 10) :\n\n- [140 ; 150[ : 6 élèves\n- [150 ; 160[ : 14\n- [160 ; 170[ : 12\n- [170 ; 180[ : 8\n\nLe **centre** de [140 ; 150[ est 145.\n\n## 3. Effectifs cumulés croissants\n\nOn ajoute au fur et à mesure : 6 ; 20 ; 32 ; 40.\n\nLecture : **32 élèves mesurent moins de 170 cm**.\n\n**Fréquences cumulées croissantes** : 15 % ; 50 % ; 80 % ; 100 %.\n\n## 4. Moyenne\n\nAvec des classes, on utilise les **centres** :\n\n(145 × 6 + 155 × 14 + 165 × 12 + 175 × 8) ÷ 40 = (870 + 2 170 + 1 980 + 1 400) ÷ 40 = 6 420 ÷ 40 = **160,5 cm**\n\nC'est une valeur approchée, car on a remplacé chaque taille par le centre de sa classe.\n\n**Classe modale** : celle qui a le plus grand effectif. Ici [150 ; 160[.\n\n## 5. Diagrammes\n\n- **Histogramme** : des rectangles **collés**, pour des classes. Avec des classes de même amplitude, la hauteur est proportionnelle à l'effectif.\n- **Bâtons** : pour des valeurs isolées.\n- **Circulaire** : angle = fréquence × 360°.\n\n## À retenir\n\n- Classes : on calcule avec les centres.\n- Cumulés croissants : « moins de ».",
+      "exercises": [
+        {
+          "title": "Lire",
+          "statement": "Avec les données du cours : a) combien d'élèves mesurent au moins 160 cm ? b) quel est le pourcentage de la classe [170 ; 180[ ?",
+          "hint": "12 + 8.",
+          "solution": "a) 20 ; b) 8 ÷ 40 = 20 %.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter",
+          "statement": "Notes : [0 ; 5[ : 5 ; [5 ; 10[ : 15 ; [10 ; 15[ : 20 ; [15 ; 20[ : 10. Calcule les effectifs cumulés croissants et la moyenne.",
+          "hint": "Centres : 2,5 ; 7,5 ; 12,5 ; 17,5.",
+          "solution": "5 ; 20 ; 40 ; 50. Moyenne : (12,5 + 112,5 + 250 + 175) ÷ 50 = 550 ÷ 50 = 11.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux classes",
+          "statement": "La 3e A (30 élèves) a 11 de moyenne et la 3e B (50 élèves) a 9. Quelle est la moyenne de l'ensemble ? Est-ce 10 ?",
+          "hint": "Calcule le total des points.",
+          "solution": "(330 + 450) ÷ 80 = 9,75. Ce n'est pas 10, car les classes n'ont pas le même effectif.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Composer des symétries et des translations",
+      "theme": "Applications du plan",
+      "summary": "Enchaîner deux transformations.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPlie une feuille deux fois, découpe un motif et ouvre : le dessin se répète. Tu viens de composer deux symétries.\n\n## 1. Composée\n\n« Faire f, **puis** g » s'appelle la composée de f suivie de g. On la note **g ∘ f**. M → M' par f, puis M' → M'' par g.\n\nPour construire l'image d'une figure, on construit d'abord l'image par f, puis l'image du résultat par g.\n\n## 2. Deux symétries d'axes parallèles\n\n(d1) // (d2). La symétrie d'axe (d1), suivie de celle d'axe (d2), produit le même effet qu'une **translation** :\n\n- direction perpendiculaire aux axes ;\n- sens de (d1) vers (d2) ;\n- longueur : **deux fois** la distance des axes.\n\n**Exemple.** Axes distants de 3 cm : chaque point avance de 6 cm.\n\n## 3. Deux symétries d'axes perpendiculaires\n\n(d1) ⊥ (d2) en O. La composée produit le même effet que la **symétrie centrale de centre O**.\n\nC'est pourquoi un rectangle, qui a deux axes perpendiculaires, a aussi un centre de symétrie.\n\n## 4. Deux translations\n\nLa translation de vecteur u suivie de celle de vecteur v est la translation de vecteur **u + v**.\n\n**Exemple.** De A vers B, puis de B vers C : de A vers C. On retrouve Chasles.\n\n## 5. Démontrer\n\nToutes ces applications conservent distances, angles, alignement, parallélisme et aires. Leur composée aussi.\n\n## À retenir\n\n- Axes parallèles : translation. Axes perpendiculaires : symétrie centrale.",
+      "exercises": [
+        {
+          "title": "L'effet",
+          "statement": "Quel est l'effet de deux symétries : a) d'axes perpendiculaires en I ; b) d'axes parallèles distants de 4 cm ; c) de même axe ?",
+          "hint": "c) : que fait-on en pliant deux fois ?",
+          "solution": "a) Symétrie de centre I ; b) translation de 8 cm ; c) chaque point revient à sa place.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coordonnées",
+          "statement": "M(2 ; 3) dans un repère orthonormé. On applique la symétrie d'axe des abscisses, puis celle d'axe des ordonnées. Donne M''. Conclus.",
+          "hint": "Change un signe à chaque fois.",
+          "solution": "M'(2 ; −3), puis M''(−2 ; −3). C'est le symétrique de M par rapport à O.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Parallélogramme",
+          "statement": "ABCD est un parallélogramme. On applique la translation qui transforme A en B, puis celle qui transforme A en D. Quelle est l'image de A ? Quelle translation unique fait la même chose ?",
+          "hint": "vecteur AB + vecteur AD.",
+          "solution": "A → B, puis B → C, car vecteur BC = vecteur AD. L'image est C. C'est la translation qui transforme A en C.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Homothéties",
+      "theme": "Applications du plan",
+      "summary": "Agrandir ou réduire une figure.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn projecteur agrandit une image sans la déformer. Les angles restent les mêmes, les longueurs sont multipliées.\n\n## 1. Définition\n\nL'**homothétie** de centre O et de rapport k (k > 0) associe à M le point M' tel que **vecteur OM' = k vecteur OM**.\n\n![Homothétie de centre O et de rapport 2](/cours/maths-3e/homothetie.svg)\n\n- O, M et M' sont **alignés**, M et M' du même côté de O, et OM' = k × OM.\n- k > 1 : **agrandissement**. 0 < k < 1 : **réduction**. k = 1 : rien ne change.\n- O est sa propre image.\n\n## 2. Propriétés\n\n- L'image d'une droite est une droite **parallèle**.\n- L'image d'un segment AB est un segment de longueur **k × AB**.\n- L'image d'un cercle de rayon r est un cercle de rayon k × r.\n- Les **angles**, l'alignement, le parallélisme et les milieux sont conservés.\n- Les **aires** sont multipliées par **k²**.\n\n## 3. Construire\n\nImage du triangle ABC par l'homothétie de centre O et de rapport 2 :\n\n1. Trace les demi-droites [OA), [OB), [OC).\n2. Place A', B', C' avec OA' = 2 OA, OB' = 2 OB, OC' = 2 OC.\n3. Joins les points. Vérifie que les côtés sont parallèles deux à deux.\n\n## 4. Trouver le rapport\n\nk = OA'/OA = A'B'/AB.\n\n**Lien avec Thalès.** Si (MN) // (BC), M sur [AB] et N sur [AC], le triangle ABC est l'image de AMN par l'homothétie de centre A et de rapport AB/AM.\n\n## À retenir\n\n- Longueurs × k, aires × k², angles inchangés.",
+      "exercises": [
+        {
+          "title": "Appliquer",
+          "statement": "Une homothétie a pour rapport 3. AB = 4 cm, l'angle ABC mesure 50° et l'aire de ABC est 5 cm². Donne A'B', l'angle A'B'C' et l'aire de A'B'C'.",
+          "hint": "k, rien, k².",
+          "solution": "12 cm ; 50° ; 45 cm².",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le rapport",
+          "statement": "OA = 6 cm et OA' = 4,5 cm. Trouve k. Un cercle de rayon 8 cm a pour image un cercle de quel rayon ?",
+          "hint": "k = OA'/OA.",
+          "solution": "k = 0,75. Rayon : 6 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le plan",
+          "statement": "Un champ triangulaire est dessiné à l'échelle 1/500. Sur le plan, son aire est 18 cm². Quelle est l'aire réelle en m² ?",
+          "hint": "Aires multipliées par 500².",
+          "solution": "18 × 250 000 = 4 500 000 cm² = 450 m².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "course": {
+    "title": "Anglais 3e",
+    "subjectCode": "ANG",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel d'anglais : 16 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "The dowry (La dot)",
+      "theme": "Marriage and life in the family",
+      "summary": "Raconter avec ago et exprimer obligation et conseil.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **dowry / bride price** (dot), **bride** (mariée), **bridegroom** (marié), **engagement** (fiançailles), **wedding** (noces)\n- **in-laws** (belle-famille), **relatives** (parents, famille élargie), **elders** (anciens), **spokesperson** (porte-parole)\n- **pagnes / cloth, drinks, jewels, symbolic** (symbolique), **custom** (coutume)\n- to **marry**, to **get engaged**, to **bless** (bénir), to **refund** (rembourser), to **pay a fine** (payer une amende)\n\n*En anglais, « dowry » désigne souvent les biens apportés par la famille de la mariée ; « bride price » ceux offerts par la famille du marié. Dans ce programme, on emploie « dowry » pour la dot.*\n\n## Grammar: ago + past simple\n\n*They got married two years **ago**.* : il y a deux ans. **ago** se place **après** la durée.\n\n*How long ago did they meet? — Five years ago.*\n\n## Grammar: must, should, ought to\n\n- **must** : obligation forte. *He **must** pay a fine. I **must** be ready at four.*\n- **should / ought to** : conseil, devoir moral. *You **should** be more careful. = You **ought to** be more careful.*\n\n## Read\n\n*My sister Ama got engaged three months ago. Our future in-laws came with cloth, drinks and a Bible. Their spokesperson told jokes, and ours answered with proverbs. \"The dowry must stay symbolic,\" my grandfather said. \"A woman is not for sale.\" He told Ama that she should finish her training first. Everybody agreed. Then the elders blessed the couple and we danced until night.*\n\n## Remember\n\n- durée + ago + passé simple.",
+      "exercises": [
+        {
+          "title": "Ago",
+          "statement": "Écris avec ago : a) They / marry / ten years. b) I / meet him / a week.",
+          "hint": "Passé simple.",
+          "solution": "a) They married (got married) ten years ago. b) I met him a week ago.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Must or should?",
+          "statement": "a) It's the law: you … register the marriage. b) I think you … talk to your parents first. c) We … be there at 9 sharp.",
+          "hint": "Obligation ou conseil ?",
+          "solution": "a) must; b) should / ought to; c) must.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When did Ama get engaged? b) What did the in-laws bring? c) What was the grandfather's advice to Ama?",
+          "hint": "Relis le texte.",
+          "solution": "a) Three months ago. b) Cloth, drinks and a Bible. c) That she should finish her training first.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Arranged marriages (Les mariages arrangés)",
+      "theme": "Marriage and life in the family",
+      "summary": "Accepter ou refuser avec either…or et neither…nor.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **arranged marriage** (arrangé), **forced marriage** (forcé), **early marriage** (précoce)\n- **consent** (consentement), **choice** (choix), **right** (droit), **law** (loi), **suitor** (prétendant)\n- to **accept**, to **refuse / to reject**, to **allow** (permettre), to **force**, to **run away** (s'enfuir), to **respect**\n\n**Arranged** ne veut pas dire **forced** : dans un mariage arrangé, chacun doit pouvoir dire non.\n\n## Grammar: either … or, neither … nor\n\n- **either … or** : soit… soit. *You can **either** accept **or** refuse.*\n- **neither … nor** : ni… ni. *She wants **neither** money **nor** gifts.* Le verbe reste **positif**.\n\nAvec deux sujets, le verbe s'accorde souvent avec le plus proche : *Neither Afi nor her sisters **agree**.*\n\n## Grammar: review\n\n- *I don't accept it. — **Neither do I**. / I don't, **either**.*\n- *I agree. — **So do I**. / I do, **too**.*\n\n## Read\n\n*Abla was fifteen when a rich man asked her father for her hand. \"You will have a big house,\" her aunt said. \"I want neither his house nor his money. I want to finish school,\" Abla answered. Her teacher explained the law to the family: in Togo, a person must be eighteen to marry, and nobody can be forced. Her father thought for a long time. \"Either she chooses, or there is no wedding,\" he finally said. Today Abla is a midwife.*\n\n## If you need help\n\n*Talk to a trusted adult, a teacher, a social worker or the police.*\n\n## Remember\n\n- neither … nor + verbe positif.",
+      "exercises": [
+        {
+          "title": "Complete",
+          "statement": "a) She can … study … work: she must choose. b) He speaks … English … German; he only speaks French.",
+          "hint": "Soit…soit, ni…ni.",
+          "solution": "a) either, or; b) neither, nor.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Join",
+          "statement": "a) Kofi doesn't drink. He doesn't smoke. b) We can walk. We can take a bus.",
+          "hint": "Avec neither/nor puis either/or.",
+          "solution": "a) Kofi neither drinks nor smokes. b) We can either walk or take a bus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Give your opinion",
+          "statement": "Écris quatre phrases pour dire pourquoi un mariage forcé est injuste.",
+          "hint": "right, choice, school, health.",
+          "solution": "Exemple : Everybody has the right to choose. A forced marriage often stops a girl's education. Early pregnancies are dangerous. A happy family needs neither fear nor violence.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Life in the family (La vie en famille)",
+      "theme": "Marriage and life in the family",
+      "summary": "Droits, devoirs et lettre familière.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **parents, siblings** (frères et sœurs), **cousin, nephew** (neveu), **niece, orphan** (orphelin), **relative**\n- **right** (droit), **duty** (devoir), **chore** (tâche ménagère), **budget, quarrel** (dispute), **trust** (confiance)\n- to **bring up** (élever), to **look after** (s'occuper de), to **support** (soutenir), to **share, to obey, to get on well with** (bien s'entendre)\n\n## Grammar: as and like\n\n- **as** + nom : en tant que, rôle **réel**. *She works **as** a nurse.*\n- **like** + nom ou pronom : comme, **comparaison**. *He works **like** his father.*\n- **as** + phrase : comme. *Do **as** I say.*\n\nCompare : *He speaks **as** a chief.* (il est chef) *He speaks **like** a chief.* (il ne l'est pas)\n\n## Rights and duties\n\n*As a child, I **have the right to** go to school, to be fed, to be protected and to be heard. I **have the duty to** respect others and to help at home.* Boys and girls share the chores.\n\n## Writing: an informal letter\n\n1. Adresse et date, en haut à droite.\n2. *Dear Uncle Yao,*\n3. Introduction : *I hope you are fine.*\n4. Corps : un paragraphe par idée.\n5. Fin : *Write soon. / Love, / Your nephew,*\n6. Signature.\n\n*Kpalimé, 4th May*\n\n*Dear Uncle,*\n\n*Thank you for your letter. Everybody is fine here. As the eldest child, I look after my little brother. He eats like a lion! Dad cooks on Sundays now, and Mum laughs at his sauce. We sometimes quarrel, but we always make peace before bedtime. When will you visit us?*\n\n*Your nephew, Kodzo*\n\n## Remember\n\n- as : rôle réel. like : ressemblance.",
+      "exercises": [
+        {
+          "title": "As or like?",
+          "statement": "a) He swims … a fish. b) My mother works … a teacher. c) You look … your father. d) … a pupil, I must study.",
+          "hint": "Rôle réel ou comparaison ?",
+          "solution": "a) like; b) as; c) like; d) As.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Right or duty?",
+          "statement": "a) going to school; b) helping at home; c) being protected; d) respecting others.",
+          "hint": "Ce que je reçois, ce que je donne.",
+          "solution": "Rights: a), c). Duties: b), d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write a letter",
+          "statement": "Écris une lettre de 60 à 80 mots à ton oncle pour décrire la vie dans ta famille.",
+          "hint": "Suis le plan en six points.",
+          "solution": "Vérifie : date, « Dear Uncle », deux ou trois idées, une phrase avec as ou like, une question, une formule de fin et ta signature.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "The youth (Les jeunes)",
+      "theme": "Youth: problems and perspectives",
+      "summary": "Conseiller avec le conditionnel de type 1 et unless.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **youth, teenager, unemployment** (chômage), **poverty, drug abuse, peer pressure** (pression du groupe), **violence**\n- **training** (formation), **goal** (but), **dream** (rêve), **skill** (compétence), **scholarship** (bourse), **trade** (métier manuel)\n- to **drop out of school** (abandonner), to **succeed** (réussir), to **fail** (échouer), to **set up a business** (créer une entreprise)\n\n## Grammar: conditional type 1\n\n**If + présent, … will + verbe** : condition possible\n\n- *If you **work** hard, you **will succeed**.*\n- *If you **don't sleep**, you **will be** tired.*\n- Avec un conseil : *If you **need** help, **talk** to a teacher.*\n\n## Grammar: unless\n\n**unless = if … not** : à moins que. Le verbe est **positif**.\n\n*You will fail **unless** you **work**. = You will fail if you **don't** work.*\n\n## Read\n\n*Kossi, 16, dropped out of school last year. His friends smoked and told him to try. \"If you follow them, you will lose your future,\" his coach warned. Kossi loved repairing phones, so the coach took him to a training centre. \"You won't succeed unless you learn maths and English,\" the instructor said. Kossi went back to evening classes. If everything goes well, he will open his own repair shop next year.*\n\n## Remember\n\n- If + présent → will. unless + verbe positif.",
+      "exercises": [
+        {
+          "title": "Complete",
+          "statement": "a) If it (rain), we (stay) at home. b) She (pass) if she (study).",
+          "hint": "Pas de will après if.",
+          "solution": "a) rains, will stay; b) will pass, studies.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Unless",
+          "statement": "Réécris avec unless : a) If you don't hurry, you will miss the bus. b) He won't come if you don't invite him.",
+          "hint": "Enlève la négation.",
+          "solution": "a) Unless you hurry, you will miss the bus. b) He won't come unless you invite him.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Give advice",
+          "statement": "Un ami veut quitter l'école pour gagner de l'argent tout de suite. Donne trois conseils avec if ou unless.",
+          "hint": "Avenir, compétences, solutions.",
+          "solution": "Exemple : If you leave now, you will have fewer choices. You won't get a good job unless you have a skill. If you need money, look for a small job during the holidays.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Youth employment (L'emploi des jeunes)",
+      "theme": "Youth: problems and perspectives",
+      "summary": "Demander un emploi par une lettre officielle.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **job, employer, employee, vacancy** (poste vacant), **application** (candidature), **applicant** (candidat), **CV / résumé, interview** (entretien), **salary, experience, qualification, internship** (stage)\n- to **apply for** (postuler à), to **hire** (embaucher), to **earn** (gagner), to **be self-employed**\n- **Jobs** : mechanic, tailor, electrician, nurse, web designer, driver, farmer, accountant\n\n## Grammar: look forward to + -ing\n\n*I **look forward to hearing** from you.* : dans l'attente de votre réponse. Ici, **to** est une préposition, donc **-ing**.\n\n## Grammar: wish + would / could\n\n- **wish + could** : regret de ne pas pouvoir. *I wish I **could** drive.*\n- **wish + would** : souhait que **quelqu'un d'autre** change. *I wish they **would** answer my letter.*\n\n## Writing: a formal letter\n\n1. Ton adresse et la date, à droite. 2. L'adresse de l'employeur, à gauche. 3. *Dear Sir or Madam,* 4. Objet et raison. 5. Compétences. 6. Fin. 7. *Yours faithfully,* (si tu ne connais pas le nom) ou *Yours sincerely,* (si tu le connais). 8. Signature.\n\n*Dear Sir or Madam,*\n\n*I am writing to apply for the job of assistant electrician that you advertised on 2nd June. I am 19 years old and I have a certificate in electricity. Last year, I did a three-month internship at a workshop in Sokodé. I am punctual and I enjoy working in a team. I enclose my CV.*\n\n*I look forward to hearing from you.*\n\n*Yours faithfully,*\n*Tchaa Bawa*\n\n## Be careful\n\n*An employer who asks you for money before hiring you is probably dishonest.*\n\n## Remember\n\n- Lettre officielle : pas de formes contractées (I am, pas I'm).",
+      "exercises": [
+        {
+          "title": "Vocabulary",
+          "statement": "a) A person who applies for a job. b) To give somebody a job. c) A conversation to choose the best applicant.",
+          "hint": "Trois mots.",
+          "solution": "a) an applicant; b) to hire; c) an interview.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Correct the form",
+          "statement": "a) I look forward to (meet) you. b) I wish I (can) speak German. c) I wish he (will) stop shouting.",
+          "hint": "-ing, could, would.",
+          "solution": "a) meeting; b) could; c) would.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Apply",
+          "statement": "Écris une lettre de 80 mots pour un poste de vendeur ou vendeuse pendant les vacances.",
+          "hint": "Objet, âge, qualités, fin.",
+          "solution": "Vérifie : Dear Sir or Madam, I am writing to apply for…, âge et compétences, deux qualités, I look forward to hearing from you, Yours faithfully, signature.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Youth immigration (L'immigration des jeunes)",
+      "theme": "Youth: problems and perspectives",
+      "summary": "Rapporter des paroles et imaginer.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **immigration, emigration, migrant, border** (frontière), **visa, smuggler** (passeur), **refugee** (réfugié)\n- **desert, boat, danger, shipwreck** (naufrage), **homesick** (nostalgique), **brain drain** (fuite des cerveaux)\n- to **leave, to risk one's life, to send money, to return, to be deported** (être expulsé)\n\n## Grammar: reported speech\n\nVerbe introducteur au passé : on recule d'un temps.\n\n- *\"I **want** to leave,\" he said.* → *He said that he **wanted** to leave.*\n- *\"I **will** come back.\"* → *She said that she **would** come back.*\n- *\"**Do** you **have** a visa?\"* → *He asked me **if** I **had** a visa.*\n- *\"**Where do** you **live**?\"* → *She asked me **where** I **lived**.* (ordre normal : sujet + verbe)\n- *\"Don't go!\"* → *She told him **not to go**.*\n\n## Grammar: conditional type 2\n\n**If + passé, would + verbe** : situation imaginaire\n\n*If I **had** a job here, I **wouldn't leave**.*\n\n## Read: a dialogue\n\n***Sena:** I want to go to Europe. Everybody is rich there.*\n***Edoh:** My cousin went through the desert. He said that he had seen people die.*\n***Sena:** But if I stayed here, what would I do?*\n***Edoh:** If I were you, I would learn a trade first. You can also apply for a legal scholarship.*\n***Sena:** Is your cousin still there?*\n***Edoh:** No, he came back. He told me that he had lost two years and all his money. Now he raises chickens and earns a living.*\n\n## For and against\n\n**+** study, new skills, money for the family. **−** danger, exploitation, loneliness, brain drain.\n\n## Remember\n\n- Question rapportée : if ou mot interrogatif + sujet + verbe.",
+      "exercises": [
+        {
+          "title": "Type 2",
+          "statement": "a) If I (be) rich, I (help) my village. b) He (travel) if he (have) a visa.",
+          "hint": "Passé, would.",
+          "solution": "a) were, would help; b) would travel, had.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Reported speech",
+          "statement": "a) \"I miss my family,\" she said. b) \"Are you tired?\" he asked me. c) \"What is your name?\" the officer asked him.",
+          "hint": "Temps, puis ordre des mots.",
+          "solution": "a) She said that she missed her family. b) He asked me if I was tired. c) The officer asked him what his name was.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A dialogue",
+          "statement": "Écris un dialogue de six répliques entre deux amis, l'un pour le départ, l'autre contre.",
+          "hint": "Deux avantages, deux dangers, une solution.",
+          "solution": "Vérifie : six répliques, une phrase avec If I were you, deux arguments de chaque côté et une fin claire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "The computer (L'ordinateur)",
+      "theme": "ICT",
+      "summary": "Parties, fonctions et mots de contraste.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **screen, keyboard, mouse, printer** (imprimante), **speaker, hard disk, processor, memory** (mémoire), **USB stick, webcam, software** (logiciel), **file** (fichier), **folder** (dossier), **password**\n- to **switch on, to click, to type, to save** (enregistrer), to **print, to delete, to copy and paste, to download, to crash** (planter)\n\n**software** est indénombrable : *a piece of software*.\n\n## What is it for?\n\n*The keyboard is used **for typing**. The hard disk is used **to store** files.*\n\n## Grammar: contrast\n\n- **although / though** + phrase : *Although the computer **is old**, it works.*\n- **despite / in spite of** + nom ou -ing : *Despite **its age**, it works. In spite of **being** old, it works.*\n\nN'écris jamais « despite of », et n'ajoute pas but après although.\n\n## Grammar: no more, any more\n\n- *There is **no more** paper.* : il n'y a plus de papier.\n- *There **isn't any more** paper.*\n- *I **don't** use that computer **any more**.* : je ne l'utilise plus.\n\n## Read\n\n*Our school received ten second-hand computers. Although they are not new, they have changed our lessons. We type our reports, make charts and use a digital encyclopedia without the Internet. Despite power cuts, we can work because a solar panel charges the batteries. Before, the school secretary wrote everything by hand. She doesn't do that any more. \"But remember,\" our teacher says, \"a computer is fast, not wise. The brain is still yours.\"*\n\n## Remember\n\n- although + phrase ; despite + nom.",
+      "exercises": [
+        {
+          "title": "Which part?",
+          "statement": "You use it: a) to type; b) to see the text; c) to put a document on paper; d) to click.",
+          "hint": "Quatre parties.",
+          "solution": "a) the keyboard; b) the screen; c) the printer; d) the mouse.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Although or despite?",
+          "statement": "a) … it was raining, we went out. b) … the rain, we went out. c) … being tired, she finished her work.",
+          "hint": "Phrase ou nom/-ing ?",
+          "solution": "a) Although; b) Despite; c) Despite / In spite of.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write",
+          "statement": "Écris cinq phrases sur l'utilité de l'ordinateur, avec although, despite et any more.",
+          "hint": "Avantages et limites.",
+          "solution": "Exemple : A computer helps me learn. Although it is expensive, many families share one. Despite its speed, it can make mistakes if I type wrong data. We don't write long reports by hand any more. But it must not replace our friends.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "The Internet (L'Internet)",
+      "theme": "ICT",
+      "summary": "Parler de ses habitudes avec be used to et get used to.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **website, browser** (navigateur), **search engine** (moteur de recherche), **link, account** (compte), **profile, post** (publication), **network**\n- **scam** (arnaque), **hacker** (pirate), **cyberbullying** (cyberharcèlement), **privacy** (vie privée), **addiction**\n- to **surf, to log in, to upload, to download, to share, to block, to report** (signaler)\n\n## Grammar: be used to, get used to\n\n- **be used to + -ing / nom** : avoir l'habitude. *I **am used to studying** at night.*\n- **get used to + -ing / nom** : s'habituer. *She is **getting used to** her new phone.*\n\n**Ne confonds pas** avec **used to + verbe** : habitude passée, terminée. *I **used to play** there.*\n\n## Read\n\n*Ten years ago, my mother was afraid of the Internet. Little by little, she got used to it. Now she is used to selling her cloth online and she has customers in Cotonou. She has rules: she never gives her password, she checks every payment, and she never meets a stranger alone. One day, a message said, \"You have won 5 million!\" She laughed and deleted it. \"If it is too good to be true, it isn't true,\" she says.*\n\n## Stay safe\n\n*Use strong passwords. Think before you post: a picture can stay online for years. If somebody bullies you, keep the messages, block the person and tell an adult.*\n\n## Remember\n\n- be / get used to + -ing.",
+      "exercises": [
+        {
+          "title": "Choose",
+          "statement": "a) I'm used to (get / getting) up early. b) He used to (live / living) in Kara. c) We got used to (work / working) together.",
+          "hint": "Habitude présente ou passée ?",
+          "solution": "a) getting; b) live; c) working.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What does the mother sell online? b) What are two of her rules? c) Why did she delete the message?",
+          "hint": "Relis le texte.",
+          "solution": "a) Cloth. b) She never gives her password and she checks every payment (or she never meets a stranger alone). c) Because it was a scam.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Debate",
+          "statement": "« The Internet is good for pupils. » Donne deux arguments pour, deux contre et ta conclusion.",
+          "hint": "On the one hand, on the other hand.",
+          "solution": "Exemple : On the one hand, we can find lessons and learn languages. On the other hand, we can waste time and find false information. In conclusion, it is useful if we control our time and check our sources.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "At the stadium (Au stade)",
+      "theme": "Sports and games",
+      "summary": "Décrire un match et comparer deux équipes.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **stadium, pitch** (terrain), **stand** (tribune), **team, player, goalkeeper** (gardien), **striker** (attaquant), **defender, captain, coach** (entraîneur), **referee** (arbitre), **supporter / fan**\n- **match, first half** (mi-temps), **score, goal, draw** (match nul), **penalty, whistle** (sifflet), **trophy**\n- to **kick, to pass, to score a goal, to save** (arrêter), to **win** (won), to **lose** (lost), to **draw, to cheer** (encourager)\n\n## Grammar: comparatives\n\n- court : *Our team is **faster than** theirs.*\n- long : *Their goalkeeper is **more experienced than** ours.*\n- égalité : *They are **as strong as** us.*\n- infériorité : *This match is **less exciting than** the last one. / **not as** exciting **as***\n- irréguliers : *good → **better** ; bad → **worse** ; far → **further***\n- **much** pour renforcer : *much better*\n\n## Read\n\n*On Saturday, 3e A played against 3e B at the municipal stadium. The stands were full. 3e A was faster, but 3e B was better organised. At half-time, the score was 1-1. In the second half, the referee gave a penalty. Mawuli kicked, but Akou, the 3e B goalkeeper, saved it! Two minutes before the end, she threw the ball to Yao, who scored. 3e B won 2-1. \"They were not stronger than us,\" the losing captain said, \"but they were a better team today.\" And he shook hands with every player.*\n\n## Fair play\n\n*Respect the referee, the other team and the supporters. No violence: it's only a game.*\n\n## Remember\n\n- good, better, the best.",
+      "exercises": [
+        {
+          "title": "Who is it?",
+          "statement": "a) He or she stops the ball with the hands. b) He or she blows the whistle. c) He or she trains the team.",
+          "hint": "Trois personnes.",
+          "solution": "a) the goalkeeper; b) the referee; c) the coach.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "a) Our stadium / big / theirs. b) This player / skilful / that one. c) Today's score / good / last week's.",
+          "hint": "Un court, un long, un irrégulier.",
+          "solution": "a) Our stadium is bigger than theirs. b) This player is more skilful than that one. c) Today's score is better than last week's.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Describe",
+          "statement": "Décris un match en cinq phrases, au passé, avec deux comparatifs.",
+          "hint": "Équipes, action, score, ambiance.",
+          "solution": "Vérifie : lieu et équipes, deux actions au passé, deux comparatifs, le score et la réaction du public.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "School competitions (Les compétitions scolaires)",
+      "theme": "Sports and games",
+      "summary": "Parler d'athlétisme et exprimer la réciprocité.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **athletics** (athlétisme), **race** (course), **100-metre race, relay race** (relais), **high jump** (saut en hauteur), **long jump, shot put** (lancer du poids), **javelin, discus**\n- **handball, basketball, volleyball, wrestling** (lutte), **chess** (échecs), **quiz, spelling bee** (concours d'orthographe)\n- **athlete, runner, medal** (gold, silver, bronze), **lane** (couloir), **baton** (témoin), **record, prize**\n- to **train, to warm up** (s'échauffer), to **run, to jump, to throw, to beat, to break a record**\n\n## Grammar: each other, one another\n\nIls expriment la **réciprocité** : l'un l'autre, les uns les autres.\n\n- **each other** : souvent pour deux. *Kofi and Ama help **each other**.*\n- **one another** : souvent pour plus de deux. *The runners encourage **one another**.*\n\nLes deux sont souvent interchangeables.\n\n**Ne confonds pas** avec **themselves** : *They looked at **themselves** in the mirror.* (chacun soi-même) ≠ *They looked at **each other**.* (l'un l'autre)\n\n**each other's** : *They know each other's names.*\n\n## Read\n\n*Every March, four schools compete against one another. This year, I ran in the relay race. Before the start, we held each other's hands and breathed slowly. Our first runner was brilliant, but the second dropped the baton. We didn't shout at one another. We ran as fast as we could and finished third. The winners came to congratulate us. \"You never gave up,\" they said. We exchanged phone numbers and now we train together on Saturdays.*\n\n## Remember\n\n- each other : l'un l'autre. themselves : eux-mêmes.",
+      "exercises": [
+        {
+          "title": "Which event?",
+          "statement": "a) You run with three teammates and a baton. b) You jump over a bar. c) You throw a heavy metal ball.",
+          "hint": "Trois épreuves.",
+          "solution": "a) the relay race; b) the high jump; c) the shot put.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Each other or themselves?",
+          "statement": "a) The two friends phone … every day. b) The children washed … before dinner. c) The players respect ….",
+          "hint": "Réciproque ou réfléchi ?",
+          "solution": "a) each other; b) themselves; c) one another / each other.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write",
+          "statement": "Écris un court texte sur une compétition de ton école : préparation, épreuve, résultat, leçon.",
+          "hint": "Six phrases au passé.",
+          "solution": "Vérifie : temps au passé, deux mots du vocabulaire, une phrase avec each other ou one another, et une conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Traditions and celebrations (Traditions et célébrations)",
+      "theme": "Traditions, beliefs and religions",
+      "summary": "Le conditionnel de type 3 et l'inversion.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **tradition, celebration, festival, ceremony, ritual, initiation, wrestling** (lutte), **harvest festival, sacred stone** (pierre sacrée), **drum, dance, mask, costume, ancestor, priest** (prêtre), **chief, heritage** (patrimoine)\n- to **celebrate, to take place** (avoir lieu), to **gather** (se rassembler), to **wear, to pour libations** (faire des libations), to **hand down** (transmettre)\n\n## Festivals of Togo\n\n- **Evala** : Kabyè wrestling, July\n- **Agbogbo-Za** : Ewe, Notsé, September\n- **Epe-Ekpe** : Guin, Glidji, sacred stone, September\n- **Adossa / Gadao** : Tem, Sokodé, knife dance\n\n## Grammar: conditional type 3\n\nPour imaginer un **passé** qui n'a **pas** eu lieu (regret, reproche) :\n\n**If + had + participe passé, … would have + participe passé**\n\n- *If I **had known**, I **would have come**.* : si j'avais su, je serais venu.\n- *If it **hadn't rained**, we **would have danced** all night.*\n\n## Grammar: inversion\n\nOn peut supprimer **if** et inverser **had** et le sujet :\n\n- ***Had I known**, I would have come.*\n- ***Had it not rained**, we would have danced.* (pas de contraction)\n\n## Read\n\n*Last July, my friend Lucy from London visited us during Evala. Thousands of people gathered to watch the young wrestlers. The drums were so loud that the ground trembled! Lucy asked my grandfather a hundred questions. \"Wrestling is not only about winning,\" he explained. \"It teaches courage and respect.\" On the last day, my cousin lost, but he smiled and hugged his opponent. \"Had I stayed in London, I would have missed the best week of my life,\" Lucy wrote later.*\n\n## Remember\n\n- If + had + p.p. → would have + p.p.",
+      "exercises": [
+        {
+          "title": "Which festival?",
+          "statement": "a) Wrestling in the Kabyè region. b) A sacred stone in Glidji. c) The Ewe exodus from Notsé.",
+          "hint": "Relis la liste.",
+          "solution": "a) Evala; b) Epe-Ekpe; c) Agbogbo-Za.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Type 3",
+          "statement": "a) If you (call) me, I (help) you. b) They (win) if they (train).",
+          "hint": "had + p.p., would have + p.p.",
+          "solution": "a) had called, would have helped; b) would have won, had trained.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inversion",
+          "statement": "Réécris sans if : a) If she had studied, she would have passed. b) If we had not missed the bus, we would have seen the dance.",
+          "hint": "Had + sujet.",
+          "solution": "a) Had she studied, she would have passed. b) Had we not missed the bus, we would have seen the dance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Religious practices (Les différentes pratiques religieuses)",
+      "theme": "Traditions, beliefs and religions",
+      "summary": "Décrire avec respect et raconter des habitudes passées.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **religion, belief** (croyance), **God, prayer** (prière), **faith** (foi), **believer** (croyant)\n- **Christian, church, priest, pastor, Bible, Christmas, Easter** (Pâques)\n- **Muslim, mosque, imam, Koran, Ramadan, to fast** (jeûner), **Eid / Tabaski**\n- **traditional religion, shrine** (sanctuaire), **ancestors, spirits, offering** (offrande)\n- to **pray, to worship** (adorer), to **respect, tolerance, freedom of religion**\n\n## Grammar: used to and would\n\nPour une **habitude du passé** :\n\n- **used to + verbe** : actions **et états** passés. *My grandmother **used to walk** to church. There **used to be** a shrine here.*\n- **would + verbe** : actions répétées **seulement**. *Every Friday, he **would go** to the mosque.*\n\nOn ne dit pas « He would be a teacher » pour un état passé : *He **used to be** a teacher.*\n\n**Négation et question** : *I **didn't use to** pray. **Did** you **use to** fast?*\n\n## Read\n\n*In our compound, there are three religions. My father is a Muslim, my mother is a Christian and my grandfather follows the traditional religion. When I was a child, my grandfather would pour water on the ground and speak to our ancestors every morning. My mother used to sing in the church choir. During Ramadan, she would cook for my father before sunrise. At Christmas, he would buy the rice. People used to ask them, \"How do you manage?\" \"With respect,\" they always answered.*\n\n## Respect\n\n*Everybody is free to believe, to change religion or not to believe. We can ask questions politely, but we never laugh at someone's faith, and no religion allows violence against others for their beliefs.*\n\n## Remember\n\n- used to : actions et états. would : actions répétées.",
+      "exercises": [
+        {
+          "title": "Associate",
+          "statement": "church, mosque, shrine — a) Muslims; b) Christians; c) traditional believers.",
+          "hint": "Un lieu chacun.",
+          "solution": "a) mosque; b) church; c) shrine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Used to or would?",
+          "statement": "a) There … be a big tree here. b) Every Sunday, we … visit our aunt. c) She … have long hair.",
+          "hint": "État ou action répétée ?",
+          "solution": "a) used to; b) would / used to; c) used to.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Living together",
+          "statement": "Écris cinq phrases sur la façon dont les religions vivent ensemble dans ton quartier.",
+          "hint": "Fêtes, voisins, respect.",
+          "solution": "Exemple : In my street, there are a church and a mosque. We visit our neighbours at Christmas and at Tabaski. When I was little, my neighbour would bring us meat. People used to help each other build houses. Respect keeps peace.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Gender equity (L'équité-genre)",
+      "theme": "Gender equity",
+      "summary": "Voix active, voix passive et opinion.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **gender** (genre), **equity** (équité), **equality** (égalité), **discrimination, stereotype, opportunity** (chance), **right, role, chores, violence**\n- to **treat** (traiter), to **share, to encourage, to deprive** (priver), to **earn, to deserve** (mériter)\n- **equal, fair / unfair** (juste, injuste)\n\n**Equality** : mêmes droits. **Equity** : donner à chacun ce dont il a besoin pour avoir les mêmes chances.\n\n## Grammar: active and passive\n\n**be + participe passé**\n\n- Présent : *People **respect** her.* → *She **is respected**.*\n- Passé : *They **chose** Ama.* → *Ama **was chosen**.*\n- Present perfect : *They **have changed** the law.* → *The law **has been changed**.*\n- Futur : *They **will hire** two girls.* → *Two girls **will be hired**.*\n- Modal : *We **must share** chores.* → *Chores **must be shared**.*\n\n**by** + agent, si c'est important : *The prize was won **by** a girl.*\n\n## Read\n\n*In our family, chores used to be done by the girls. My brothers played while my sister washed the dishes. Her marks were getting worse. One evening, my mother drew a table on the wall. \"From now on, the work will be shared by everybody,\" she said. My brothers complained, then they learned to cook. Three months later, my sister was congratulated by her teacher. And now the best sauce in the house is made by my brother!*\n\n## Give your opinion\n\n*In my opinion, … I think that … I agree / disagree because … For example, …*\n\n## Remember\n\n- Passif : le temps se voit dans be.",
+      "exercises": [
+        {
+          "title": "Active or passive?",
+          "statement": "a) Girls play football. b) The match was won by the girls. c) Chores must be shared.",
+          "hint": "Le sujet fait-il l'action ?",
+          "solution": "a) active; b) passive; c) passive.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Make it passive",
+          "statement": "a) The school gives books to all pupils. (Books …) b) They elected a woman. c) We must stop violence.",
+          "hint": "Garde le temps.",
+          "solution": "a) Books are given to all pupils (by the school). b) A woman was elected. c) Violence must be stopped.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Your opinion",
+          "statement": "« Some jobs are only for men. » Donne ton opinion en cinq phrases.",
+          "hint": "Exemple, raison, conclusion.",
+          "solution": "Exemple : I disagree with this idea. Skills depend on training, not on gender. For example, there are women mechanics and men nurses. If girls are encouraged, they can do any job. A good worker must be judged by the work.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Female leadership (Le leadership féminin)",
+      "theme": "Gender equity",
+      "summary": "Présenter des femmes d'action.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **leader, leadership, minister, president, director, entrepreneur, founder** (fondatrice), **activist** (militante), **scientist, MP / member of parliament** (députée)\n- **courage, vision, confidence** (confiance), **decision, role model** (modèle)\n- to **lead** (led), to **manage** (gérer), to **found, to fight for, to inspire, to achieve** (accomplir)\n\n## Grammar: no longer, any longer\n\n- *Girls **no longer** stay at home.* : ne… plus. **no longer** se place avant le verbe, après be : *She **is no longer** shy.*\n- *Girls **don't** stay at home **any longer**.* : en fin de phrase, avec une négation.\n\n## Grammar: -ever words\n\n- **whoever** : quiconque. ***Whoever** works hard can lead.*\n- **whatever** : quoi que. ***Whatever** you do, be honest.*\n- **wherever** : où que. *She helps people **wherever** she goes.*\n- **whenever** : chaque fois que. *Call me **whenever** you need me.*\n\n## Women who led\n\n- **Yaa Asantewaa** led the Ashanti resistance in 1900.\n- **Wangari Maathai**, from Kenya, founded the Green Belt Movement and received the Nobel Peace Prize in 2004.\n- **Ellen Johnson Sirleaf**, from Liberia, was the first elected woman president in Africa, in 2005.\n- **The market women of Lomé** protested against new taxes in 1933.\n\n## Read\n\n*Mrs Ablavi was a widow with four children and no money. She started selling soap on a small table. Whenever she earned a little, she saved half. She then taught ten women to make soap. Today, their cooperative has sixty members. \"We no longer ask for help, we give jobs,\" she says. The men of the village, who used to laugh at them, now ask for their advice. \"Whatever people say, finish what you started,\" she tells young girls.*\n\n## Remember\n\n- no longer + verbe ; not … any longer.",
+      "exercises": [
+        {
+          "title": "Who?",
+          "statement": "a) Nobel Peace Prize 2004. b) Led the Ashanti in 1900. c) First elected woman president in Africa.",
+          "hint": "Relis la liste.",
+          "solution": "a) Wangari Maathai; b) Yaa Asantewaa; c) Ellen Johnson Sirleaf.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Complete",
+          "statement": "Complète avec whoever, whatever, wherever, whenever : a) … I hear this song, I smile. b) … wants to join is welcome. c) I will follow you … you go. d) … happens, stay calm.",
+          "hint": "Temps, personne, lieu, chose.",
+          "solution": "a) Whenever; b) Whoever; c) wherever; d) Whatever.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A role model",
+          "statement": "Écris un paragraphe de cinq phrases sur une femme que tu admires.",
+          "hint": "Qui, quoi, pourquoi.",
+          "solution": "Vérifie : nom et métier, une difficulté surmontée, une réussite, une phrase avec no longer ou un mot en -ever, et la raison de ton admiration.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Democracy: strengths and weaknesses (La démocratie)",
+      "theme": "Democratic system",
+      "summary": "Argumenter avec moreover et however.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **democracy, citizen** (citoyen), **government, parliament, constitution, law, justice, political party, opposition, power** (pouvoir)\n- **freedom** (liberté) of speech, of the press, of religion ; **human rights, tolerance, majority, minority**\n- **corruption, fraud, promise, dictatorship**\n- to **govern, to vote, to express, to respect, to protest peacefully**\n\n**Democracy** vient du grec : *demos* (le peuple) et *kratos* (le pouvoir).\n\n## Strengths and weaknesses\n\n**Strengths** : people choose their leaders; freedom of speech; laws protect everybody; leaders can be changed without violence.\n\n**Weaknesses** : decisions can be slow; elections cost money; some leaders don't keep their promises; fake news can influence voters; minorities can be forgotten.\n\n## Grammar: moreover, however\n\n- **moreover** : de plus. On **ajoute** un argument. *Democracy protects rights. **Moreover**, it encourages debate.*\n- **however** : cependant. On **oppose**. *It is a good system. **However**, it is not perfect.*\n\nOn les place souvent en début de phrase, suivis d'une **virgule**.\n\n## Grammar: verbs + -ing\n\n**enjoy, avoid, finish, stop, keep, mind, suggest, can't help, be interested in, succeed in**\n\n- *We **enjoy debating**.*\n- *They **succeeded in changing** the rule.*\n\nMais **want, decide, hope, refuse, agree + to** : *They decided **to vote**.*\n\n## Read: a dialogue\n\n***Akuvi:** Our class made a decision by voting. I enjoyed discussing it.*\n***Bilal:** Yes, but it took an hour! A single chief would decide in one minute.*\n***Akuvi:** True. However, that chief might forget half of the class. Moreover, people respect a rule when they helped to write it.*\n***Bilal:** And the pupils who lost the vote?*\n***Akuvi:** The majority decides, but it must avoid ignoring the minority.*\n\n## Remember\n\n- moreover : + ; however : ≠.",
+      "exercises": [
+        {
+          "title": "Strength or weakness?",
+          "statement": "a) Freedom of speech. b) Slow decisions. c) Peaceful change of leaders. d) Expensive elections.",
+          "hint": "Deux et deux.",
+          "solution": "Strengths: a), c). Weaknesses: b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Complete",
+          "statement": "a) She is honest. …, she works hard. b) He made promises. …, he forgot them. c) I avoid (shout). d) They decided (wait).",
+          "hint": "moreover / however ; -ing / to.",
+          "solution": "a) Moreover; b) However; c) shouting; d) to wait.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A dialogue",
+          "statement": "Écris un dialogue de six répliques sur une force et une faiblesse de la démocratie.",
+          "hint": "Exemple de la vie de classe.",
+          "solution": "Vérifie : six répliques, une force et une faiblesse avec un exemple, moreover et however, et un ton respectueux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Elections (Les élections)",
+      "theme": "Democratic system",
+      "summary": "Le processus électoral et les possessifs.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **election, candidate, voter, ballot paper** (bulletin), **ballot box** (urne), **polling station** (bureau de vote), **polling booth** (isoloir), **voter's card, campaign, result, turnout** (participation), **observer**\n- to **register** (s'inscrire), to **campaign, to vote, to count, to announce, to win, to accept the results**\n- **secret, free and fair** (libre et équitable), **transparent**\n\n## The process\n\n1. Voters **register**.\n2. Candidates **submit** their names.\n3. They **campaign** peacefully.\n4. On election day, voters show their card, go into the **booth** and put the paper in the **box**.\n5. Votes are **counted** in public.\n6. Results are **announced**.\n\n## Grammar: possessives\n\n- **Adjectifs** (+ nom) : my, your, his, her, its, our, their\n- **Pronoms** (sans nom) : mine, yours, his, hers, ours, theirs\n\n*This is **my** card. That one is **yours**.* Attention : **its** (possessif) ≠ **it's** (it is).\n\n## Grammar: not only … but also\n\n*She is **not only** honest **but also** hard-working.*\n\nEn tête de phrase, on inverse : ***Not only did** he lose, **but** he **also** congratulated the winner.*\n\n## Read: electing the class prefect\n\n*Last Monday, we elected our class prefect. Three candidates registered: Afi, Issa and Paul. Each had three minutes to present ideas. Afi promised not only a clean classroom but also a small library. On Friday, every pupil received a ballot paper and voted secretly behind the blackboard. Two pupils counted the votes aloud. Afi got 21 votes, Issa 17 and Paul 9. \"The victory is ours, not mine,\" Afi said. Issa shook her hand and offered his help.*\n\n## Good citizens\n\n*A vote is secret and free: nobody may buy it or force it.*\n\n## Remember\n\n- my book → mine. its ≠ it's.",
+      "exercises": [
+        {
+          "title": "In order",
+          "statement": "count the votes, register, announce the results, campaign, vote.",
+          "hint": "Relis le processus.",
+          "solution": "register, campaign, vote, count the votes, announce the results.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Possessives",
+          "statement": "a) This is Ama's pen. It is …. b) We have our ideas and they have …. c) Is this bag …? — Yes, it's my bag. d) The dog wagged … tail.",
+          "hint": "Pronom ou adjectif ?",
+          "solution": "a) hers; b) theirs; c) yours; d) its.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Describe the process",
+          "statement": "Calcule le nombre de votants dans le texte et le pourcentage d'Afi, puis décris l'élection en cinq phrases avec first, then, after that, finally.",
+          "hint": "21 + 17 + 9.",
+          "solution": "47 votes ; 21 ÷ 47 ≈ 45 %. Exemple : First, three candidates registered. Then, they presented their ideas. After that, every pupil voted secretly. Two pupils counted the votes aloud. Finally, Afi was elected.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "course": {
+    "title": "Technologie 3e",
+    "subjectCode": "PC",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de technologie : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Élaborer un détecteur avec un transistor",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "Capteur, transistor et dipôle commandé.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** Piles seulement. Le fer à souder brûle : support, lunettes, local aéré.\n\n## Pour commencer\n\nLe lampadaire s'allume seul au coucher du soleil. Personne n'appuie sur un bouton. Qui décide ?\n\n## 1. La chaîne électronique\n\n**Capteur → circuit de commande (transistor) → dipôle commandé**\n\n- **Circuit de commande** : très faible courant.\n- **Circuit commandé** : courant plus fort, qui alimente la lampe ou la sonnerie.\n\n## 2. Le transistor\n\n![Montage d'un détecteur d'humidité avec un transistor NPN](/cours/technologie-3e/transistor.svg)\n\nIl a trois bornes : **base (B)**, **collecteur (C)**, **émetteur (E)**. Il existe deux types : **NPN** (le plus courant à l'école) et **PNP**.\n\nIl se comporte comme un **interrupteur commandé** :\n\n- pas de courant dans la base : transistor **bloqué**, la lampe est éteinte ;\n- un petit courant dans la base : transistor **passant**, la lampe s'allume.\n\n**Gain** : β = I_C ÷ I_B. Avec β = 100, un courant de base de 0,2 mA permet 20 mA dans le collecteur.\n\nUne **résistance** protège toujours la base.\n\n## 3. Les capteurs\n\n- **Humidité ou niveau d'eau** : deux fils proches ; l'eau laisse passer un petit courant.\n- **Lumière** : **photorésistance (LDR)**. Sa résistance diminue à la lumière.\n- **Température** : **thermistance**.\n- **Son** : microphone. **Présence** : capteur infrarouge.\n\n## 4. Les dipôles commandés\n\nDEL avec sa résistance, buzzer, petit moteur, relais.\n\n## 5. Réaliser un détecteur d'eau\n\n**Matériel** : pile 9 V, transistor NPN (BC547), résistances 10 kΩ et 470 Ω, DEL, deux fils dénudés, plaque d'essai.\n\n1. Repère E, B, C sur la **fiche** du composant : l'ordre change d'un modèle à l'autre.\n2. Monte DEL et 470 Ω entre le + et C ; E au −.\n3. Relie le + à un fil du capteur ; l'autre fil à la base par 10 kΩ.\n4. Vérifie, puis branche la pile.\n5. Plonge les fils dans l'eau : la DEL s'allume.\n\n**Usage** : prévenir qu'un bidon est plein.\n\n## À retenir\n\n- Petit courant de base, grand courant de collecteur.\n- Capteur, commande, action.",
+      "exercises": [
+        {
+          "title": "Le bon capteur",
+          "statement": "Quel capteur pour : a) un lampadaire ; b) une alarme de citerne pleine ; c) une couveuse ; d) une porte automatique ?",
+          "hint": "Lumière, eau, température, présence.",
+          "solution": "a) Photorésistance ; b) capteur de niveau d'eau ; c) thermistance ; d) capteur de présence.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le gain",
+          "statement": "Un transistor a un gain de 150. Le courant de base est de 0,1 mA. Quel courant peut passer dans le collecteur ? Suffit-il pour une DEL de 15 mA ?",
+          "hint": "Multiplie.",
+          "solution": "15 mA. Oui, tout juste.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rien ne s'allume",
+          "statement": "Les fils sont dans l'eau et la DEL reste éteinte. Donne quatre vérifications dans un ordre logique.",
+          "hint": "De l'énergie vers l'action.",
+          "solution": "Pile et contacts ; sens de la DEL et sa résistance ; position de E, B et C ; capteur : relie ses deux fils entre eux, si la DEL s'allume, le problème vient du capteur ou d'une eau trop peu conductrice.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Le dessin technique d'un objet à produire",
+      "theme": "Dessin technique",
+      "summary": "Constituer le dossier complet pour l'artisan.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTu veux faire fabriquer dix étagères par un menuisier. Si le dessin est incomplet, tu recevras dix surprises !\n\n## 1. Le dossier de fabrication\n\n1. **Dessin d'ensemble** : l'objet monté, avec les pièces numérotées.\n2. **Dessins de définition** : une planche par pièce, avec toutes les cotes.\n3. **Nomenclature** : numéro, nom, quantité, matériau.\n4. **Consignes** : couleur, finition, assemblage.\n5. **Devis** et **date de réception**.\n\n## 2. Préparer la planche\n\n- **Format** : A4 pour une petite pièce, A3 pour un ensemble.\n- **Échelle** normalisée : 1:1 ; 1:2 ; 1:5 ; 1:10 ; 2:1.\n- **Choisir la vue de face** : la plus parlante.\n- **Nombre de vues** : le minimum qui dit tout, souvent deux ou trois.\n- **Mise en page** : calcule la place avant de tracer.\n\n**Exemple.** Étagère 800 × 200 × 300 mm à 1:5 : la vue de face mesure 160 × 60 mm.\n\n## 3. Tracer\n\n1. Cadre et cartouche. 2. Axes. 3. Vues au crayon léger, **alignées**. 4. Traits forts pour les contours, interrompus pour les arêtes cachées. 5. **Cotes** en millimètres. 6. Cartouche : titre, échelle, auteur, date.\n\n**Règles de cotation** : chaque cote **une seule fois**, hors du dessin, sans croisement ; Ø pour un diamètre, R pour un rayon.\n\n## 4. Choisir les matériaux\n\nRésistance, poids, prix, humidité, aspect, facilité de travail, provenance durable.\n\n## 5. Le devis\n\n**Devis = matériaux + main-d'œuvre + frais + marge.** Compare plusieurs artisans et garde un écrit signé.\n\n## 6. Avec l'ordinateur\n\nLa **CAO-DAO** (FreeCAD, LibreCAD, Tinkercad) permet de corriger vite et de voir en 3D.\n\n## À retenir\n\n- Dessin, nomenclature, matériaux, devis, date.\n- Chaque cote une fois, et une seule.",
+      "exercises": [
+        {
+          "title": "Le document",
+          "statement": "Quel document donne : a) la liste des pièces ; b) le prix prévu ; c) les dimensions d'une pièce ?",
+          "hint": "Trois documents.",
+          "solution": "a) Nomenclature ; b) devis ; c) dessin de définition.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mise en page",
+          "statement": "Une table de 1 200 × 600 × 750 mm est dessinée à 1:10 sur A4 paysage (297 × 210). Quelles sont les dimensions des vues de face et de dessus ? Tiennent-elles l'une sous l'autre ?",
+          "hint": "Additionne les hauteurs.",
+          "solution": "Face : 120 × 75 mm. Dessus : 120 × 60 mm. Total en hauteur : 135 mm, plus les espaces : oui.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le devis",
+          "statement": "Pour dix étagères : planches 45 000 FCFA, vis et vernis 9 000 FCFA, 20 heures de travail à 1 200 FCFA, transport 4 000 FCFA, marge 10 % du total. Calcule le devis et le prix d'une étagère.",
+          "hint": "Additionne, puis ajoute 10 %.",
+          "solution": "45 000 + 9 000 + 24 000 + 4 000 = 82 000. Marge : 8 200. Total : 90 200 FCFA, soit 9 020 FCFA l'unité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "De la lampe à incandescence à la LED",
+      "theme": "Évolution d'un objet technique",
+      "summary": "Comparer cinq façons de produire de la lumière.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nDeux lampes éclairent autant. L'une est brûlante, l'autre à peine tiède. Laquelle est la plus économique ?\n\n## 1. Cinq technologies\n\n- **Incandescence** (fin du XIXe siècle, Swan et Edison) : un filament de **tungstène** chauffé à environ 2 500 °C.\n- **Halogène** : filament dans un gaz qui le protège. Lumière vive, mais très chaude.\n- **Décharge** : un courant traverse un gaz ou une vapeur. Lampadaires orange au sodium.\n- **Fluorescente** (tube, ampoule « économique ») : décharge dans un gaz, puis une poudre transforme les UV en lumière. Contient un peu de **mercure**.\n- **LED (DEL)** : un **semi-conducteur** émet de la lumière quand le courant le traverse.\n\nLa LED bleue, mise au point au Japon dans les années 1990, a permis la LED blanche. Ses inventeurs ont reçu le prix Nobel de physique en **2014**.\n\n## 2. Lire un emballage\n\n- **Puissance (W)** : ce qu'elle **consomme**.\n- **Flux lumineux (lumens, lm)** : la lumière qu'elle **produit**.\n- **Efficacité (lm/W)** : flux ÷ puissance.\n- **Durée de vie** et nombre d'allumages.\n- **Température de couleur (K)** : 2 700 K, blanc chaud ; 4 000 K, neutre ; 6 500 K, froid.\n- **Rendu des couleurs (IRC)** : plus proche de 100, plus fidèle.\n\n**Pour environ 800 lm** : incandescence 60 W, 1 000 h ; halogène 45 W, 2 000 h ; fluorescente 14 W, 8 000 h ; LED 9 W, 15 000 h ou plus.\n\n## 3. Le bilan\n\nLa LED consomme peu, dure longtemps, s'allume tout de suite et résiste aux chocs. Mais elle contient des composants à recycler, et les produits de mauvaise qualité tombent vite en panne.\n\n**Une lampe fluorescente cassée** : aère, ne touche pas les débris à main nue, ne balaie pas la poudre dans l'air.\n\n## À retenir\n\n- On compare les **lumens**, pas les watts.\n- LED : meilleure efficacité.",
+      "exercises": [
+        {
+          "title": "Quelle technologie ?",
+          "statement": "a) Filament de tungstène. b) Semi-conducteur. c) Poudre et un peu de mercure.",
+          "hint": "Trois lampes.",
+          "solution": "a) Incandescence (ou halogène) ; b) LED ; c) fluorescente.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Efficacité",
+          "statement": "Lampe A : 9 W et 810 lm. Lampe B : 60 W et 720 lm. Calcule l'efficacité de chacune.",
+          "hint": "lm ÷ W.",
+          "solution": "A : 90 lm/W. B : 12 lm/W. A est 7,5 fois plus efficace.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le vrai coût",
+          "statement": "Sur 15 000 h, à 100 FCFA le kWh : une LED de 9 W à 2 000 FCFA, ou des lampes de 60 W à 300 FCFA qui durent 1 000 h. Calcule le coût total de chaque choix.",
+          "hint": "Achat + énergie.",
+          "solution": "LED : 135 kWh = 13 500, plus 2 000 = 15 500 FCFA. Filament : 900 kWh = 90 000, plus 15 × 300 = 4 500, soit 94 500 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La sécurité électrique des personnes et des matériels",
+      "theme": "Installation électrique",
+      "summary": "Comprendre les dangers et les protections.",
+      "durationMinutes": 180,
+      "content": "**Danger.** On observe de l'extérieur. On n'ouvre jamais un tableau, une prise ou un compteur.\n\n## Pour commencer\n\nUne personne pieds nus touche une machine à laver défectueuse. Dans une maison, elle est électrocutée ; dans une autre, le courant se coupe en un éclair. Quelle est la différence ?\n\n## 1. L'installation\n\nCompteur, **disjoncteur de branchement**, disjoncteurs de chaque circuit, **disjoncteur différentiel**, **prise de terre**, prises à trois contacts : phase, neutre, terre.\n\n## 2. Les dangers pour le corps\n\nLe corps humain **conduit** le courant, surtout **mouillé**.\n\n**Effets du courant alternatif** (ordres de grandeur) :\n\n- 0,5 mA : picotement\n- 10 mA : muscles contractés, on ne peut plus **lâcher**\n- 30 mA : respiration bloquée si cela dure\n- plus de 50 à 75 mA : cœur qui s'arrête de battre normalement\n\n**Exemple.** Peau humide, R = 2 000 Ω, U = 220 V : I = 0,11 A = **110 mA**. C'est mortel.\n\n**Causes** : fil dénudé, réparation sans couper, appareil sans terre, cerf-volant ou perche près d'une ligne, branchement clandestin.\n\n## 3. Les dangers pour le matériel\n\n**Court-circuit** et **surintensité** : les fils chauffent, l'isolant fond, le **feu** prend. La foudre provoque des **surtensions**.\n\n## 4. Les protections\n\n- **Cache-prise** ou prise à éclipses pour les enfants.\n- **Prise avec interrupteur**.\n- **Fusible, disjoncteur** : contre les surintensités. Ils protègent les **fils**, pas les personnes.\n- **Disjoncteur différentiel 30 mA** : il compare le courant qui entre et celui qui revient. S'il en manque plus de 30 mA, il coupe en une fraction de seconde. Il protège les **personnes**.\n- **Terre** : elle évacue le courant de la carcasse et aide le différentiel à couper. Les deux vont **ensemble**.\n\n## 5. Secourir\n\n1. **Couper** le courant. 2. Ne pas toucher avant. 3. Appeler le **118**. 4. Si la victime ne respire pas : massage cardiaque, au centre de la poitrine, 100 à 120 fois par minute, jusqu'aux secours.\n\n**Feu électrique** : jamais d'eau tant que le courant n'est pas coupé.\n\n## À retenir\n\n- Le différentiel et la terre sauvent des vies.\n- Couper, vérifier, puis intervenir.",
+      "exercises": [
+        {
+          "title": "Qui protège quoi ?",
+          "statement": "a) Trop d'appareils sur une ligne. b) Une fuite de courant à travers une personne. c) Un enfant qui introduit un fil dans une prise.",
+          "hint": "Trois protections.",
+          "solution": "a) Disjoncteur ou fusible ; b) disjoncteur différentiel ; c) cache-prise (et différentiel).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Peau sèche",
+          "statement": "Avec la peau sèche, la résistance du corps est d'environ 5 000 Ω. Calcule l'intensité sous 220 V. Est-ce sans danger ?",
+          "hint": "I = U ÷ R.",
+          "solution": "0,044 A = 44 mA. Non, c'est encore très dangereux : la respiration peut se bloquer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le différentiel",
+          "statement": "Il entre 8,000 A par la phase et il revient 7,960 A par le neutre. Où passe la différence ? Le différentiel de 30 mA coupe-t-il ?",
+          "hint": "Soustrais.",
+          "solution": "0,040 A = 40 mA partent vers la terre, par une carcasse ou une personne. 40 > 30 : il coupe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Étudier et fabriquer un petit transformateur",
+      "theme": "Étude d'un objet technique",
+      "summary": "De l'observation à la vérification.",
+      "durationMinutes": 180,
+      "content": "**Sécurité.** Notre transformateur ne se branche **jamais** sur une prise. On l'alimente avec un générateur de 6 V alternatif ou une génératrice de vélo.\n\n## Pour commencer\n\nUn gros transformateur ronfle au coin de la rue, un tout petit se cache dans la radio. Même principe, tailles différentes.\n\n## 1. Observer\n\n- **Circuit primaire** : entrée, N_p spires, tension efficace U_e.\n- **Circuit secondaire** : sortie, N_s spires, tension efficace U_s.\n- **Noyau** en **fer doux**, formé de fines **tôles** isolées pour limiter l'échauffement.\n\nLes deux bobines ne se touchent pas : l'énergie passe par le **champ magnétique**.\n\n## 2. La plaque signalétique\n\n« 220 V / 12 V ∼ 50 Hz 24 VA » : entrée 220 V, sortie 12 V, puissance 24 VA. L'intensité maximale à la sortie est 24 ÷ 12 = **2 A**.\n\n**Rapport** : k = U_s ÷ U_e = N_s ÷ N_p = 12 ÷ 220 ≈ 0,055 : abaisseur.\n\n**Côté basse tension**, le fil est plus **gros**, car l'intensité y est plus grande.\n\n## 3. Fabriquer\n\n**Matériel** : tige ou boulons de fer doux, fil de cuivre **verni**, ruban isolant, papier de verre.\n\n1. Entoure la tige de ruban isolant.\n2. Enroule **200 spires** bien serrées, toujours dans le même sens : primaire.\n3. Isole, puis enroule **100 spires** : secondaire.\n4. Gratte le vernis aux quatre extrémités.\n5. Fixe et étiquette.\n\n## 4. Vérifier\n\nApplique 6 V alternatif au primaire et mesure le secondaire en position **AC (∼)**. Théorie : 3 V. On trouve souvent moins, car le noyau n'est pas fermé et il y a des pertes. Avec une pile : 0 V.\n\n## 5. Synthèse\n\n- **Besoin** : adapter une tension.\n- **Fonction d'usage** : élever ou abaisser une tension **alternative**.\n- **Symbole** : deux enroulements séparés par des traits.\n- **Usages** : chargeurs, soudage, réseau électrique, isolement.\n\n## À retenir\n\n- N_s ÷ N_p = U_s ÷ U_e.\n- Fil fin côté haute tension, gros côté basse tension.",
+      "exercises": [
+        {
+          "title": "La plaque",
+          "statement": "Un transformateur indique « 220 V / 9 V, 18 VA ». Est-il élévateur ? Quelle intensité maximale fournit-il ?",
+          "hint": "18 ÷ 9.",
+          "solution": "Non, il est abaisseur. 2 A.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les spires",
+          "statement": "On a enroulé 250 spires au primaire et l'on veut passer de 6 V à 1,5 V. Combien de spires au secondaire ?",
+          "hint": "k = 0,25.",
+          "solution": "62,5, donc 62 ou 63 spires.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rendement",
+          "statement": "Au primaire : 6 V et 0,5 A. Au secondaire : 2,5 V et 0,9 A. Calcule les puissances et le rendement. Où part le reste ?",
+          "hint": "P = U × I.",
+          "solution": "3 W et 2,25 W. Rendement : 75 %. Le reste chauffe les fils et le noyau.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "L'énergie dans les objets techniques",
+      "theme": "L'objet technique et l'énergie",
+      "summary": "Suivre l'énergie de l'entrée à la sortie.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nSuis l'énergie de ton téléphone : prise, batterie, écran, main tiède. Combien de fois a-t-elle changé de forme ?\n\n## 1. La chaîne d'énergie\n\n**Alimenter → distribuer → convertir → transmettre → agir**\n\nOn dessine l'énergie **reçue**, l'énergie **utile** et l'énergie **perdue**, presque toujours de la chaleur.\n\n## 2. Des objets analysés\n\n- **Lampe de poche** : chimique → électrique → lumineuse (+ thermique).\n- **Lampe solaire** : lumineuse → électrique → chimique (batterie) → électrique → lumineuse.\n- **Bicyclette** : musculaire → mécanique. Très bon rendement : la chaîne transmet plus de 90 %.\n- **Voiture à essence** : chimique → thermique → mécanique. Plus des **deux tiers** de l'énergie partent en chaleur.\n- **Ventilateur** : électrique → mécanique. Il ne refroidit pas l'air : il aide la sueur à s'évaporer.\n- **Fer à repasser** : électrique → thermique.\n- **Téléphone** : électrique ↔ chimique, puis lumineuse, sonore, ondes, thermique.\n- **Centrale hydroélectrique** : potentielle → cinétique → mécanique (turbine) → électrique (alternateur).\n- **Centrale thermique** : chimique → thermique → mécanique → électrique.\n\n## 3. Pourquoi l'électricité est-elle si importante ?\n\n- Facile à **transporter** et à **transformer** en toute autre forme.\n- Propre **là où on l'utilise**.\n- Indispensable aux hôpitaux, usines, écoles et communications.\n\n**Limites** : elle se stocke mal, elle peut être dangereuse, et sa production pollue parfois.\n\n## 4. Choisir et utiliser mieux\n\nComparer les **puissances** et les **étiquettes énergie**, éteindre les veilles, entretenir, réparer avant de jeter, développer le solaire.\n\n## À retenir\n\n- L'énergie n'est jamais détruite : elle se transforme.\n- La « perte » est de la chaleur inutile.",
+      "exercises": [
+        {
+          "title": "La chaîne",
+          "statement": "Écris la transformation d'énergie : a) d'un haut-parleur ; b) d'un réchaud à gaz ; c) d'une éolienne.",
+          "hint": "Reçue → utile.",
+          "solution": "a) Électrique → sonore (mécanique) ; b) chimique → thermique ; c) mécanique du vent → électrique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Solaire",
+          "statement": "Un petit panneau fournit 6 W pendant 5 h. La batterie rend 80 % de l'énergie. Combien d'heures une lampe de 3 W peut-elle fonctionner ?",
+          "hint": "Calcule en Wh.",
+          "solution": "30 Wh × 0,80 = 24 Wh. 24 ÷ 3 = 8 heures.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer deux voitures",
+          "statement": "Pour 100 km, une voiture à essence consomme 6 L (1 L ≈ 9 kWh) et une électrique 16 kWh. Compare l'énergie utilisée. L'électrique est-elle toujours plus propre ?",
+          "hint": "6 × 9.",
+          "solution": "54 kWh contre 16 kWh : l'électrique en utilise plus de trois fois moins. Son bilan dépend aussi de la façon de produire l'électricité et de fabriquer et recycler la batterie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'ordinateur au service de la science",
+      "theme": "Outil informatique",
+      "summary": "Logiciels, capteurs, interfaces et tableur.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn astronome, un médecin et un architecte ont le même outil sur leur bureau. Ce qui change, c'est le **logiciel**.\n\n## 1. Les logiciels scientifiques\n\nUn **logiciel scientifique** aide à calculer, mesurer, dessiner ou simuler.\n\n- **Dessin** : FreeCAD, LibreCAD. **Géométrie** : GeoGebra.\n- **Chimie** : Avogadro, simulations PhET. **Astronomie** : Stellarium.\n- **Médecine** : scanner, dossiers. **Climat** : modèles de prévision.\n- **Calcul** : tableurs, Python.\n\nAvantages : rapidité, précision, sécurité (on simule une explosion sans danger). Limite : si les données sont fausses, le résultat l'est aussi.\n\n## 2. Capteurs et interfaces\n\n**Capteur → interface → ordinateur**\n\n- **Capteur** : transforme une grandeur (température, lumière, tension) en **signal électrique**.\n- **Interface** : transforme ce signal en **nombres** que l'ordinateur comprend. Exemple : carte Arduino.\n\n## 3. Vérifier la loi d'Ohm avec un tableur\n\n1. En **A1** écris « I (A) », en **B1** « U (V) », en **C1** « U/I ».\n2. Saisis les mesures dans A2:B6.\n3. En **C2**, écris **=B2/A2**, puis recopie vers le bas.\n4. Calcule la moyenne : **=MOYENNE(C2:C6)**.\n5. Sélectionne A et B, puis insère un graphique **nuage de points**.\n6. Ajoute une **courbe de tendance** linéaire et affiche son équation.\n\n**Mesures d'exemple** : (0,02 ; 2,0), (0,04 ; 3,9), (0,06 ; 6,1), (0,08 ; 8,0), (0,10 ; 10,1).\n\nU/I vaut environ 100 : **R ≈ 100 Ω**. Les points sont presque alignés avec l'origine : la loi d'Ohm est vérifiée. Les petits écarts viennent des **mesures**.\n\n## 4. Avec une interface\n\nUn capteur de tension et un capteur d'intensité envoient des centaines de mesures au logiciel, qui trace la courbe seul. L'élève doit toujours **interpréter**.\n\n## 5. L'intelligence artificielle\n\nElle peut aider à expliquer ou à traduire, mais elle se trompe parfois avec assurance. On **vérifie**, on cite, et on ne lui confie pas d'informations privées.\n\n## À retenir\n\n- Capteur : mesure. Interface : traduit. Logiciel : traite.\n- Une formule de tableur commence par **=**.",
+      "exercises": [
+        {
+          "title": "Capteur, interface ou logiciel ?",
+          "statement": "a) Arduino. b) Thermistance. c) GeoGebra.",
+          "hint": "Mesurer, traduire, traiter.",
+          "solution": "a) Interface ; b) capteur ; c) logiciel.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Formules",
+          "statement": "Les notes d'un élève sont en B2, C2 et D2, avec les coefficients 1, 2 et 3. Écris la formule de sa moyenne.",
+          "hint": "Somme des coefficients : 6.",
+          "solution": "=(B2+2*C2+3*D2)/6",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une mesure bizarre",
+          "statement": "Dans un tableau, U/I vaut 100, 98, 101, 45 et 99. Que penser de 45 ? Que faire ?",
+          "hint": "Faut-il la supprimer sans rien dire ?",
+          "solution": "C'est une valeur aberrante, sans doute une erreur de lecture ou de saisie. Il faut vérifier et refaire la mesure. Si on l'écarte, on doit le signaler.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

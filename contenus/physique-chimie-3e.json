@@ -1,0 +1,475 @@
+{
+  "course": {
+    "title": "Physique-Chimie 3e",
+    "subjectCode": "PC",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de physique-chimie : 15 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les forces",
+      "theme": "Mécanique",
+      "summary": "Reconnaître, caractériser et représenter une force.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOn ne voit pas une force. On voit seulement ses **effets** : un ballon part, une branche plie, une porte s'ouvre.\n\n## 1. Définition\n\nUne **force** est une action capable de **mettre en mouvement** un corps, de **modifier** son mouvement ou de le **déformer**.\n\n## 2. Quatre caractéristiques\n\n- **Point d'application**\n- **Direction** : la droite suivant laquelle elle agit\n- **Sens**\n- **Intensité**, en **newtons (N)**, mesurée avec un **dynamomètre**\n\nOn la représente par un **vecteur** : une flèche qui part du point d'application, dont la longueur est proportionnelle à l'intensité.\n\n**Échelle.** 1 cm pour 10 N : une force de 35 N se dessine avec 3,5 cm.\n\n## 3. Le poids\n\n- Point d'application : **centre de gravité G**\n- Direction : verticale ; sens : vers le bas\n- Intensité : **P = m × g**\n\n## 4. La poussée d'Archimède\n\n- Point d'application : **centre de poussée C**, centre de gravité du liquide déplacé\n- Direction : verticale ; sens : vers le haut\n- Intensité : poids du fluide déplacé, **ρ × V × g**\n\n## 5. D'autres forces\n\n- **Réaction d'un support** : exercée par le sol ou une table. Sans frottement, elle est perpendiculaire au support.\n- **Tension d'un fil** : le long du fil, du corps vers le fil.\n- **Force magnétique** : aimant et fer.\n\n## 6. Classer\n\n- **À distance** : poids, force magnétique. **De contact** : réaction, tension, poussée d'Archimède.\n- **Répartie** : poids, réaction, poussée. **Localisée** : tension d'un fil, poussée d'un doigt.\n\n## À retenir\n\n- Point d'application, direction, sens, intensité.\n- L'unité est le newton.",
+      "exercises": [
+        {
+          "title": "Distance ou contact ?",
+          "statement": "a) poids ; b) tension d'une corde ; c) aimant sur un clou ; d) réaction d'une table.",
+          "hint": "Faut-il se toucher ?",
+          "solution": "À distance : a), c). De contact : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Représenter",
+          "statement": "Une caisse de 5 kg est posée sur le sol (g = 10 N/kg). Donne les quatre caractéristiques de son poids et la longueur du vecteur à l'échelle 1 cm pour 20 N.",
+          "hint": "P = 50 N.",
+          "solution": "Point d'application G, verticale, vers le bas, 50 N. Longueur : 2,5 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le bloc immergé",
+          "statement": "Un bloc de 600 cm³ et de masse 1,5 kg est plongé dans l'eau (g = 10 N/kg). Calcule son poids, la poussée et son poids apparent.",
+          "hint": "V = 0,000 6 m³.",
+          "solution": "P = 15 N. P_A = 1 000 × 0,000 6 × 10 = 6 N. Poids apparent : 9 N.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Électrolyse et synthèse de l'eau",
+      "theme": "Les réactions chimiques",
+      "summary": "Décomposer l'eau, puis la fabriquer.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Le dihydrogène est explosif au contact d'une flamme. La synthèse est réalisée par le professeur.\n\n## Pour commencer\n\nL'eau éteint le feu. Pourtant, elle est faite de deux gaz : l'un brûle, l'autre fait brûler !\n\n## 1. L'électrolyse\n\n![Électrolyse de l'eau](/cours/physique-chimie-3e/electrolyse.svg)\n\nDans un **électrolyseur**, on verse de l'eau avec un peu de soude ou d'acide, pour qu'elle conduise. On branche un générateur **continu**.\n\n- À la **cathode (−)** : du **dihydrogène H₂**. Il **détone** (« pop ») près d'une flamme.\n- À l'**anode (+)** : du **dioxygène O₂**. Il **rallume** une bûchette incandescente.\n- Le volume de H₂ est le **double** de celui de O₂.\n\n**Équation-bilan : 2 H₂O → 2 H₂ + O₂**\n\nLa quantité de soude ne change pas : c'est l'eau qui est décomposée.\n\n## 2. La synthèse\n\nOn mélange 2 volumes de H₂ et 1 volume de O₂. Une étincelle provoque une **détonation** et de la buée apparaît.\n\n**Équation-bilan : 2 H₂ + O₂ → 2 H₂O**\n\nLa réaction dégage de la chaleur : elle est **exothermique**.\n\n## 3. Calculs\n\n**Volumes** (gaz dans les mêmes conditions) : V(H₂) = 2 × V(O₂).\n\n**Exemple.** On recueille 40 cm³ de H₂, donc 20 cm³ de O₂.\n\n**Avec un réactif en excès.** On mélange 50 cm³ de H₂ et 30 cm³ de O₂. 50 cm³ de H₂ demandent 25 cm³ de O₂. Il reste **5 cm³ de O₂**.\n\n**Masses.** 18 g d'eau donnent 2 g de H₂ et 16 g de O₂. La masse se conserve.\n\n## 4. Applications\n\nProduction de dihydrogène, moteurs de fusée, piles à combustible.\n\n## À retenir\n\n- Deux volumes de H₂ pour un volume de O₂.\n- H₂ détone, O₂ ranime la flamme.",
+      "exercises": [
+        {
+          "title": "Identifier",
+          "statement": "a) Quel gaz se forme à la cathode ? b) Comment identifier l'autre ? c) Pourquoi ajoute-t-on de la soude ?",
+          "hint": "Pop, bûchette, conduction.",
+          "solution": "a) Le dihydrogène. b) Le dioxygène rallume une bûchette incandescente. c) Pour que l'eau conduise le courant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Volumes",
+          "statement": "a) On obtient 15 cm³ de O₂ par électrolyse. Quel est le volume de H₂ ? b) On enflamme 60 cm³ de H₂ et 40 cm³ de O₂. Que reste-t-il ?",
+          "hint": "Rapport 2 pour 1.",
+          "solution": "a) 30 cm³. b) 60 cm³ de H₂ demandent 30 cm³ de O₂ : il reste 10 cm³ de O₂.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Masses",
+          "statement": "Quelle masse de dihydrogène et de dioxygène obtient-on en décomposant 45 g d'eau ?",
+          "hint": "18 g donnent 2 g et 16 g.",
+          "solution": "45 ÷ 18 = 2,5. H₂ : 5 g ; O₂ : 40 g. Total : 45 g.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les alcanes et leur combustion",
+      "theme": "Les réactions chimiques",
+      "summary": "Hydrocarbures, isomères et dangers du gaz.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe gaz de la cuisine contient surtout du **butane**. Il peut cuire un repas ou faire exploser une maison.\n\n## 1. Hydrocarbures et alcanes\n\n- **Hydrocarbure** : corps formé uniquement de **carbone** et d'**hydrogène**.\n- **Alcane** : hydrocarbure de formule générale **CₙH₂ₙ₊₂**, où chaque carbone est lié à **quatre** atomes.\n\n**Les quatre premiers :**\n\n- **Méthane** CH₄ : biogaz, gaz naturel\n- **Éthane** C₂H₆\n- **Propane** C₃H₈\n- **Butane** C₄H₁₀\n\n**Formules semi-développées** : éthane CH₃–CH₃ ; propane CH₃–CH₂–CH₃.\n\n## 2. L'isomérie\n\nDes **isomères** ont la même formule brute, mais des formules développées différentes. C₄H₁₀ en a deux :\n\n- **butane** : CH₃–CH₂–CH₂–CH₃ ;\n- **isobutane** (méthylpropane) : CH₃–CH(CH₃)–CH₃.\n\n## 3. La combustion complète\n\nAvec assez de dioxygène : flamme **bleue**, produits CO₂ et H₂O.\n\n- CH₄ + 2 O₂ → CO₂ + 2 H₂O\n- C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O\n- 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O\n\n**Équilibrer** : d'abord C, puis H, puis O.\n\n## 4. La combustion incomplète\n\nAir insuffisant : flamme **jaune** et fumeuse. Il se forme du **carbone** (suie) et du **monoxyde de carbone CO**, inodore et **mortel**.\n\n## 5. Intérêts et inconvénients\n\nBeaucoup d'énergie et moins de bois coupé. Mais CO₂, qui renforce l'effet de serre, et risques d'explosion.\n\n**Odeur de gaz ?** Ferme la bouteille, ouvre portes et fenêtres, **ne touche à aucun interrupteur** ni flamme, sors et appelle le **118**.\n\n## À retenir\n\n- CₙH₂ₙ₊₂ : alcane.\n- Bleue : complète. Jaune : incomplète et dangereuse.",
+      "exercises": [
+        {
+          "title": "Alcane ou non ?",
+          "statement": "a) C₅H₁₂ ; b) C₂H₄ ; c) C₃H₈ ; d) CO₂.",
+          "hint": "2n + 2.",
+          "solution": "a) Oui ; b) non, mais hydrocarbure ; c) oui ; d) non.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "Écris l'équation de la combustion complète de l'éthane C₂H₆.",
+          "hint": "Double la molécule pour éviter une fraction.",
+          "solution": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Volume d'air",
+          "statement": "On brûle complètement 10 L de propane. Quel volume de dioxygène faut-il ? Quel volume d'air (1/5 de dioxygène) ? Quel volume de CO₂ se forme ?",
+          "hint": "1, 5 et 3.",
+          "solution": "50 L de O₂, soit 250 L d'air. 30 L de CO₂. Il faut donc toujours bien aérer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Équilibre d'un corps soumis à des forces",
+      "theme": "Mécanique",
+      "summary": "Deux forces, trois forces et plan incliné.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAu tir à la corde, si personne ne bouge, ce n'est pas qu'il n'y a pas de force : elles se **compensent**.\n\n## 1. Équilibre avec deux forces\n\nUn corps soumis à deux forces est en équilibre si elles ont :\n\n- la **même droite d'action** ;\n- des **sens contraires** ;\n- la **même intensité**.\n\nEn vecteurs : F₁ + F₂ = vecteur nul.\n\n**Exemples**\n\n- Livre sur une table : **poids** et **réaction** R = P.\n- Lampe suspendue : **poids** et **tension** T = P.\n- Pirogue qui flotte : **poids** et **poussée d'Archimède**.\n\n## 2. Équilibre avec trois forces non parallèles\n\nTrois conditions :\n\n- elles sont **coplanaires** (dans un même plan) ;\n- elles sont **concourantes** (leurs droites d'action se coupent en un point) ;\n- leur somme vectorielle est nulle : **F₁ + F₂ + F₃ = vecteur nul**.\n\nMises bout à bout, les trois flèches forment un **triangle fermé**.\n\n## 3. Le plan incliné\n\n![Forces sur un solide retenu sur un plan incliné](/cours/physique-chimie-3e/plan-incline.svg)\n\nUn solide est retenu par un fil parallèle à une pente **sans frottement**. Trois forces :\n\n- le **poids P**, vertical ;\n- la **réaction R**, perpendiculaire au plan ;\n- la **tension T**, le long du fil.\n\nPour un angle α avec l'horizontale : **T = P × sin α** et **R = P × cos α**.\n\n**Exemple.** P = 100 N et α = 30° : T = 50 N et R ≈ 87 N. La rampe divise l'effort par deux.\n\n## 4. Méthode\n\n1. Choisir le corps étudié. 2. Faire la liste des forces. 3. Faire un schéma. 4. Écrire la condition d'équilibre. 5. Construire le triangle ou calculer.\n\n## À retenir\n\n- Deux forces : même droite, sens contraires, même intensité.\n- Trois forces : triangle fermé.",
+      "exercises": [
+        {
+          "title": "La lampe",
+          "statement": "Une lampe de 0,8 kg pend au bout d'un fil (g = 10 N/kg). Quelle est la tension du fil ?",
+          "hint": "T = P.",
+          "solution": "P = 8 N, donc T = 8 N, vers le haut.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La rampe",
+          "statement": "Une caisse de 400 N est retenue sur un plan incliné à 20° sans frottement. Calcule T et R (sin 20° ≈ 0,34 ; cos 20° ≈ 0,94).",
+          "hint": "Utilise les deux formules.",
+          "solution": "T ≈ 136 N ; R ≈ 376 N.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux cordes",
+          "statement": "Un sac de 60 N est suspendu à un anneau tenu par deux cordes perpendiculaires. L'une exerce 36 N. Quelle est la tension de l'autre ?",
+          "hint": "Triangle des forces rectangle.",
+          "solution": "Les deux tensions sont perpendiculaires et leur somme équilibre le poids : T² = 60² − 36² = 3 600 − 1 296 = 2 304, donc T = 48 N.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Réactions entre corps solides : obtenir des métaux",
+      "theme": "Les réactions chimiques",
+      "summary": "Réduire un oxyde par le carbone ou l'aluminium.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** La réaction avec l'aluminium projette du métal fondu à plus de 2 000 °C. On ne la reproduit **jamais** : elle s'étudie en vidéo.\n\n## Pour commencer\n\nÀ Bandjéli, les anciens tiraient déjà du fer d'une roche rouge avec du charbon de bois. Ils faisaient de la chimie !\n\n## 1. Oxyde de cuivre et carbone\n\nOn chauffe fortement un mélange **noir** d'oxyde de cuivre et de charbon.\n\n- Un métal **rouge** apparaît : du **cuivre**.\n- Un gaz trouble l'**eau de chaux** : du **dioxyde de carbone**.\n\n**2 CuO + C → 2 Cu + CO₂**\n\n## 2. Oxydation et réduction\n\n- **Réduction** : un corps **perd** de l'oxygène. CuO est réduit en Cu.\n- **Oxydation** : un corps **gagne** de l'oxygène. C est oxydé en CO₂.\n- Le carbone est le **réducteur**, l'oxyde de cuivre est l'**oxydant**.\n\nLes deux se produisent ensemble : c'est une **oxydoréduction**.\n\n## 3. Oxyde ferrique et aluminium\n\n**Fe₂O₃ + 2 Al → 2 Fe + Al₂O₃**\n\nC'est l'**aluminothermie**, très exothermique. Elle sert à **souder les rails**. Ici, l'aluminium est le réducteur.\n\n## 4. Le haut-fourneau\n\nL'industrie obtient le fer à partir de ses oxydes. Le coke (carbone) donne du monoxyde de carbone, qui réduit le minerai :\n\n**Fe₂O₃ + 3 CO → 2 Fe + 3 CO₂**\n\nOn obtient la **fonte**, puis l'**acier**.\n\n## 5. Calculs de masse\n\nMasses pour 2 CuO + C → 2 Cu + CO₂ (Cu = 64 ; O = 16 ; C = 12) :\n\n160 g + 12 g → 128 g + 44 g. Total : 172 g de chaque côté.\n\n**Exemple.** Avec 40 g de CuO : 40 ÷ 160 = 0,25. On obtient 0,25 × 128 = **32 g de cuivre**, avec 3 g de carbone.\n\n## À retenir\n\n- Le réducteur prend l'oxygène.\n- Minerai (oxyde) + réducteur = métal.",
+      "exercises": [
+        {
+          "title": "Qui est réduit ?",
+          "statement": "Dans Fe₂O₃ + 2 Al → 2 Fe + Al₂O₃ : a) quel corps est réduit ? b) quel est le réducteur ?",
+          "hint": "Qui perd l'oxygène ?",
+          "solution": "a) Fe₂O₃ ; b) l'aluminium.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "a) ZnO + C → Zn + CO₂ ; b) Fe₃O₄ + CO → Fe + CO₂.",
+          "hint": "Compte l'oxygène.",
+          "solution": "a) 2 ZnO + C → 2 Zn + CO₂ ; b) Fe₃O₄ + 4 CO → 3 Fe + 4 CO₂.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le minerai",
+          "statement": "On traite 800 kg d'oxyde ferrique pur Fe₂O₃ (Fe = 56 ; O = 16). Quelle masse de fer obtient-on ?",
+          "hint": "Masse de Fe₂O₃ : 160, dont 112 de fer.",
+          "solution": "800 × 112 ÷ 160 = 560 kg.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Travail et puissance mécaniques",
+      "theme": "Mécanique",
+      "summary": "Quand une force déplace un corps.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTu portes un seau immobile pendant dix minutes : tu es fatigué. Pourtant, en physique, tu n'as fourni **aucun travail** !\n\n## 1. Le travail\n\nUne force **travaille** si son point d'application se **déplace** et si elle n'est pas perpendiculaire au déplacement.\n\nQuand la force a la même direction que le déplacement :\n\n**W = F × d** — W en **joules (J)**, F en newtons, d en mètres.\n\n**Exemple.** On pousse avec 200 N sur 15 m : W = 3 000 J = 3 kJ.\n\n## 2. Moteur, résistant ou nul\n\n- **Moteur** : la force aide le mouvement. W > 0.\n- **Résistant** : elle s'y oppose (frottements). W < 0.\n- **Nul** : force perpendiculaire ou pas de déplacement.\n\n## 3. Le travail du poids\n\n**W = m × g × h**, avec h la **différence de hauteur**. Il ne dépend pas du chemin suivi.\n\n- Le corps **descend** : travail moteur.\n- Il **monte** : travail résistant.\n\n**Exemple.** Un sac de 50 kg descend de 2 m : W = 50 × 10 × 2 = 1 000 J.\n\n## 4. La puissance\n\nLa **puissance** est le travail fourni en une seconde :\n\n**P = W ÷ t** — P en **watts (W)**, t en secondes.\n\n**Exemple.** 6 000 J en 30 s : P = 200 W.\n\n**Autre formule.** À vitesse constante : **P = F × v**, avec v en m/s.\n\n**Autres unités.** 1 kW = 1 000 W ; 1 cheval-vapeur (ch) ≈ 736 W.\n\n## 5. Deux ouvriers\n\nIls montent la même charge à la même hauteur : même **travail**. Celui qui va deux fois plus vite a une **puissance** double.\n\n## À retenir\n\n- W = F × d ; P = W ÷ t.\n- Pas de déplacement, pas de travail.",
+      "exercises": [
+        {
+          "title": "Moteur, résistant ou nul ?",
+          "statement": "a) Le poids d'un ballon qui tombe. b) Les frottements sur une caisse que l'on pousse. c) Le poids d'une voiture sur une route horizontale.",
+          "hint": "Aide, gêne ou perpendiculaire.",
+          "solution": "a) Moteur ; b) résistant ; c) nul.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La pompe",
+          "statement": "Une pompe élève 600 L d'eau à 12 m en 4 minutes (g = 10 N/kg). Calcule le travail utile et la puissance.",
+          "hint": "1 L d'eau a une masse de 1 kg.",
+          "solution": "W = 600 × 10 × 12 = 72 000 J. P = 72 000 ÷ 240 = 300 W.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La moto",
+          "statement": "Une moto roule à 54 km/h sur route plate. Les frottements valent 160 N. Quelle est la puissance du moteur, en watts et en chevaux ?",
+          "hint": "54 km/h = 15 m/s et la force motrice égale les frottements.",
+          "solution": "P = 160 × 15 = 2 400 W ≈ 3,3 ch.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'énergie mécanique",
+      "theme": "Mécanique",
+      "summary": "Énergie cinétique, énergie potentielle et conservation.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne mangue tombe d'une branche : plus la branche est haute, plus le choc est fort. D'où vient cette énergie ?\n\n## 1. L'énergie\n\nUn corps possède de l'**énergie** s'il peut fournir un travail. Unité : le **joule (J)**. 1 kWh = 3 600 000 J.\n\n## 2. L'énergie cinétique\n\nUn corps en **mouvement** de translation possède :\n\n**Ec = ½ × m × v²** — m en kg, v en **m/s**.\n\n**Exemple.** Une voiture de 1 000 kg à 72 km/h (20 m/s) : Ec = 0,5 × 1 000 × 400 = 200 000 J.\n\n**Attention.** Si la vitesse **double**, l'énergie est multipliée par **4**, et la distance de freinage aussi.\n\n## 3. L'énergie potentielle de pesanteur\n\nUn corps placé en **hauteur** possède :\n\n**Ep = m × g × h**\n\n**Exemple.** Une mangue de 0,4 kg à 5 m : Ep = 0,4 × 10 × 5 = 20 J.\n\n## 4. L'énergie mécanique\n\n**Em = Ec + Ep**\n\n**Sans frottement, Em est constante.** Quand la mangue tombe, Ep diminue et Ec augmente d'autant.\n\nEn bas : ½ m v² = m g h, donc **v² = 2gh**. Avec h = 5 m : v² = 100, v = 10 m/s, soit 36 km/h.\n\nAutres exemples : pendule, balançoire, montagnes russes, eau d'un barrage.\n\n## 5. Avec frottements\n\nUne partie de l'énergie mécanique devient de la **chaleur**. Elle n'a pas disparu : elle a changé de forme.\n\n## 6. Sécurité routière\n\nÀ 50 km/h, un choc équivaut à une chute d'environ 10 m, soit trois étages. **Casque**, ceinture et vitesse modérée sauvent des vies.\n\n## À retenir\n\n- Ec dépend du **carré** de la vitesse.\n- Sans frottement, ce que perd Ep, Ec le gagne.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "a) Ec d'un cycliste de 80 kg (avec le vélo) à 5 m/s. b) Ep d'un pot de 2 kg à 6 m (g = 10 N/kg).",
+          "hint": "Pense au carré.",
+          "solution": "a) 0,5 × 80 × 25 = 1 000 J. b) 120 J.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chute",
+          "statement": "Une pierre tombe de 20 m, sans frottement (g = 10 N/kg). Quelle est sa vitesse en arrivant au sol ?",
+          "hint": "v² = 2gh.",
+          "solution": "v² = 400, v = 20 m/s = 72 km/h.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "À mi-hauteur",
+          "statement": "Un objet de 3 kg est lâché de 8 m (g = 10 N/kg). a) Calcule Em. b) Calcule Ep et Ec à 2 m du sol. c) Calcule la vitesse à cet instant.",
+          "hint": "Em reste constante.",
+          "solution": "a) 240 J. b) Ep = 60 J, Ec = 180 J. c) 180 = 1,5 v², v² = 120, v ≈ 11 m/s.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Identifier les ions en solution",
+      "theme": "Les solutions aqueuses ioniques",
+      "summary": "L'eau comme solvant et les tests d'ions.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Soude, acides et nitrate d'argent sont corrosifs. Gants, lunettes, petites quantités.\n\n## Pour commencer\n\nUn laboratoire doit savoir si l'eau d'un forage contient du fer. Quelques gouttes suffisent.\n\n## 1. Vocabulaire\n\n- **Solvant** : liquide qui dissout. L'eau.\n- **Soluté** : corps dissous. Le sel.\n- **Solution aqueuse** : le solvant est l'eau.\n\nL'eau **sépare** les ions d'un solide ionique : NaCl → Na⁺ + Cl⁻.\n\nUne solution est toujours **électriquement neutre** : dans CuSO₄, autant de Cu²⁺ que de SO₄²⁻ ; dans FeCl₃, **trois** Cl⁻ pour un Fe³⁺.\n\n## 2. Les cations : test à la soude\n\n- **Cu²⁺** (bleu) → précipité **bleu** : Cu²⁺ + 2 OH⁻ → Cu(OH)₂\n- **Fe²⁺** (vert pâle) → précipité **vert** : Fe²⁺ + 2 OH⁻ → Fe(OH)₂\n- **Fe³⁺** (jaune-rouille) → précipité **rouille** : Fe³⁺ + 3 OH⁻ → Fe(OH)₃\n\n## 3. Les anions\n\n- **Cl⁻** + **nitrate d'argent** → précipité **blanc** qui **noircit à la lumière** : Ag⁺ + Cl⁻ → AgCl\n- **SO₄²⁻** + **chlorure de baryum** → précipité **blanc** qui ne noircit pas : Ba²⁺ + SO₄²⁻ → BaSO₄\n- **CO₃²⁻** + **acide** → **effervescence**, le gaz trouble l'eau de chaux : CO₃²⁻ + 2 H₃O⁺ → CO₂ + 3 H₂O\n\n## 4. Méthode\n\nOn sépare la solution en **plusieurs tubes** et l'on fait un test par tube.\n\n**Exemple.** Une solution donne un précipité vert avec la soude et un précipité blanc avec le chlorure de baryum. Elle contient Fe²⁺ et SO₄²⁻ : c'est du **sulfate de fer II**, FeSO₄.\n\n## À retenir\n\n- Bleu : Cu²⁺. Vert : Fe²⁺. Rouille : Fe³⁺.\n- AgCl noircit, BaSO₄ non.",
+      "exercises": [
+        {
+          "title": "Quel ion ?",
+          "statement": "a) Précipité rouille avec la soude. b) Précipité blanc qui noircit avec le nitrate d'argent. c) Effervescence avec un acide.",
+          "hint": "Un cation et deux anions.",
+          "solution": "a) Fe³⁺ ; b) Cl⁻ ; c) CO₃²⁻.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nommer la solution",
+          "statement": "Une solution bleue donne un précipité bleu avec la soude et un précipité blanc qui noircit avec le nitrate d'argent. Donne son nom et sa formule.",
+          "hint": "Cu²⁺ et Cl⁻ : équilibre les charges.",
+          "solution": "Chlorure de cuivre II, CuCl₂.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux flacons",
+          "statement": "Les étiquettes de FeSO₄ et FeCl₃ sont tombées. Propose deux tests différents pour les retrouver.",
+          "hint": "Un test sur le cation, un sur l'anion.",
+          "solution": "Soude : vert pour FeSO₄, rouille pour FeCl₃. Ou chlorure de baryum : précipité blanc seulement avec FeSO₄ ; ou nitrate d'argent : précipité blanc qui noircit avec FeCl₃.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les conducteurs ohmiques",
+      "theme": "Électricité",
+      "summary": "Loi d'Ohm, associations et utilisations.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDans une radio cassée, on voit de petits cylindres à anneaux colorés. À quoi servent-ils ? À **limiter le courant**.\n\n## 1. La loi d'Ohm\n\nOn mesure U et I pour un même conducteur :\n\n- U = 0 V : I = 0 A\n- U = 2 V : I = 0,04 A\n- U = 4 V : I = 0,08 A\n- U = 6 V : I = 0,12 A\n\nU ÷ I est constant : 50. La **caractéristique** U = f(I) est une droite qui passe par l'**origine**.\n\n**U = R × I** — U en volts, **R en ohms (Ω)**, I en ampères.\n\nR est la **résistance**. Plus elle est grande, plus le courant est faible. On la mesure aussi à l'**ohmmètre**, conducteur débranché.\n\n**Attention.** 1 kΩ = 1 000 Ω et 1 mA = 0,001 A.\n\n## 2. En série\n\n![Associations en série et en parallèle](/cours/physique-chimie-3e/resistances.svg)\n\n**Req = R₁ + R₂** — même intensité, les tensions s'ajoutent.\n\n## 3. En parallèle (dérivation)\n\n**1/Req = 1/R₁ + 1/R₂**, soit **Req = R₁ × R₂ ÷ (R₁ + R₂)** — même tension, les intensités s'ajoutent. Req est plus **petite** que la plus petite des deux.\n\n**Exemple.** 60 Ω et 30 Ω. Série : 90 Ω. Parallèle : 1 800 ÷ 90 = 20 Ω.\n\n## 4. Utilisations\n\n- **Protéger** un composant. Une DEL de 2 V et 0,02 A sur une pile de 9 V : la résistance doit prendre 7 V, donc R = 7 ÷ 0,02 = 350 Ω.\n- **Diviseur de tension** : U₂ = U × R₂ ÷ (R₁ + R₂).\n- **Chauffer** : fer, bouilloire. C'est l'**effet Joule**.\n\n## À retenir\n\n- U = R × I.\n- Série : on additionne. Parallèle : produit ÷ somme.",
+      "exercises": [
+        {
+          "title": "Loi d'Ohm",
+          "statement": "a) R = 100 Ω et I = 0,06 A : U ? b) U = 12 V et R = 480 Ω : I ? c) U = 4,5 V et I = 30 mA : R ?",
+          "hint": "Convertis les mA.",
+          "solution": "a) 6 V ; b) 0,025 A ; c) 150 Ω.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Associer",
+          "statement": "R₁ = 40 Ω et R₂ = 120 Ω. a) Req en série ? b) Req en parallèle ? c) Sous 12 V en série, calcule I et U₂.",
+          "hint": "c) I = U ÷ Req.",
+          "solution": "a) 160 Ω. b) 4 800 ÷ 160 = 30 Ω. c) I = 0,075 A ; U₂ = 9 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Circuit mixte",
+          "statement": "R₁ = 10 Ω est en série avec l'ensemble de R₂ = 60 Ω et R₃ = 30 Ω en parallèle. Le tout est sous 6 V. Calcule Req, I et l'intensité dans R₂.",
+          "hint": "Commence par le parallèle.",
+          "solution": "R₂ // R₃ = 20 Ω. Req = 30 Ω. I = 0,2 A. Tension du groupe : 20 × 0,2 = 4 V. I₂ = 4 ÷ 60 ≈ 0,067 A.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Puissance et énergie électriques",
+      "theme": "Électricité",
+      "summary": "Calculer une consommation et comprendre sa facture.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nSur une bouilloire : « 220 V – 2 000 W ». Sur une LED : « 220 V – 9 W ». Laquelle fait le plus tourner le compteur ?\n\n## 1. La puissance\n\n**P = U × I** — P en **watts (W)**. Vrai en continu, et en alternatif pour les appareils qui chauffent ou éclairent par filament.\n\nPour un conducteur ohmique : **P = R × I² = U² ÷ R**.\n\n**Exemple.** 12 V et 0,5 A : P = 6 W.\n\n## 2. Valeurs nominales\n\n- **Tension nominale** : celle qui convient à l'appareil.\n- **Puissance nominale** : celle qu'il consomme sous cette tension.\n\nTrop faible tension : il fonctionne mal. Trop forte : il peut griller.\n\n**Intensité et protection.** Bouilloire : I = 2 000 ÷ 220 ≈ 9,1 A. On choisit un fusible de 10 A.\n\n## 3. L'énergie\n\n**E = P × t**\n\n- P en watts et t en secondes : E en **joules**.\n- P en **kilowatts** et t en **heures** : E en **kWh**.\n\nPour un conducteur ohmique : E = R × I² × t. C'est la **loi de Joule**.\n\n**Exemple.** Un ventilateur de 50 W pendant 8 h : 0,05 × 8 = 0,4 kWh.\n\n## 4. Le compteur et la facture\n\nConsommation = **nouvel index − ancien index**.\n\n**Exemple.** 5 480 − 5 360 = 120 kWh. À 100 FCFA le kWh (prix d'exemple), on paie 12 000 FCFA, plus les taxes et l'abonnement. Le vrai tarif dépend de la **tranche** et change parfois.\n\n## 5. Économiser\n\nLED, appareils éteints et non en veille, réfrigérateur bien fermé, repassage groupé, solaire.\n\n## À retenir\n\n- P = U × I ; E = P × t.\n- Les appareils qui chauffent consomment le plus.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "a) Puissance d'une lampe sous 6 V et 0,3 A. b) Énergie en kWh d'un fer de 1 200 W pendant 30 minutes.",
+          "hint": "30 min = 0,5 h.",
+          "solution": "a) 1,8 W. b) 1,2 × 0,5 = 0,6 kWh.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La facture",
+          "statement": "Ancien index : 12 340. Nouvel index : 12 495. Prix : 110 FCFA le kWh, plus 1 500 FCFA fixes. Calcule le montant.",
+          "hint": "Différence des index.",
+          "solution": "155 kWh × 110 = 17 050. Total : 18 550 FCFA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le chauffe-eau",
+          "statement": "Une résistance de 22 Ω est branchée sous 220 V. a) Calcule I et P. b) Quelle énergie, en joules, fournit-elle en 10 minutes ? c) Le fusible de 6 A convient-il ?",
+          "hint": "U = RI.",
+          "solution": "a) I = 10 A ; P = 2 200 W. b) 2 200 × 600 = 1 320 000 J. c) Non, il fondrait : il faut plus de 10 A, par exemple 16 A.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Solutions acides et basiques",
+      "theme": "Les solutions aqueuses ioniques",
+      "summary": "pH, dilution et neutralisation.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** Un acide ou une base concentrés brûlent. On verse toujours **l'acide dans l'eau**, jamais l'inverse. En cas de contact : rincer 15 minutes à l'eau.\n\n## Pour commencer\n\nLe jus de citron pique, l'eau savonneuse glisse. L'un est **acide**, l'autre **basique**.\n\n## 1. Les ions responsables\n\nL'eau contient toujours quelques ions **H₃O⁺** (hydronium) et **OH⁻** (hydroxyde).\n\n- **Neutre** : autant de H₃O⁺ que de OH⁻.\n- **Acide** : plus de H₃O⁺.\n- **Basique** : plus de OH⁻.\n\n## 2. Le pH\n\n![Échelle de pH](/cours/physique-chimie-3e/ph.svg)\n\nLe **pH** va en général de **0 à 14**.\n\n- pH < 7 : acide. Citron ≈ 2,5 ; vinaigre ≈ 3.\n- pH = 7 : neutre. Eau pure à 25 °C.\n- pH > 7 : basique. Savon ≈ 9 ; eau de Javel ≈ 12 ; soude ≈ 13.\n\n**Mesurer** : **papier pH** (couleur à comparer) ou **pH-mètre**.\n\n**Indicateur coloré** : le **bleu de bromothymol (BBT)** est **jaune** en milieu acide, **vert** neutre, **bleu** basique.\n\n## 3. Diluer\n\nDiluer, c'est ajouter de l'eau. Le pH se **rapproche de 7**.\n\n- Acide fort dilué 10 fois : pH **augmente** de 1.\n- Base forte diluée 10 fois : pH **diminue** de 1.\n- Dilué 10ⁿ fois : le pH varie de **n**, sans jamais dépasser 7.\n\n**Exemple.** Acide chlorhydrique de pH 2 dilué 100 fois : pH = 4.\n\n## 4. La neutralisation\n\nOn verse peu à peu de l'acide chlorhydrique dans de la soude avec du BBT : bleu → vert → jaune. La température monte.\n\n**H₃O⁺ + OH⁻ → 2 H₂O**\n\nIl reste Na⁺ et Cl⁻ : de l'eau salée.\n\n## 5. Dans la vie\n\nMédicament contre l'acidité de l'estomac, chaux sur un sol trop acide, détartrage au vinaigre.\n\n**Ne mélange jamais** eau de Javel et acide (détartrant, vinaigre) : il se dégage du **dichlore**, gaz très toxique.\n\n## À retenir\n\n- Moins de 7 : acide. Plus de 7 : basique.\n- Diluer rapproche de 7.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "pH : a) 3,5 ; b) 7 ; c) 11 ; d) 6. Acide, basique ou neutre ? Laquelle est la plus acide ?",
+          "hint": "Compare à 7.",
+          "solution": "a) Acide ; b) neutre ; c) basique ; d) acide. La plus acide : a).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Diluer",
+          "statement": "a) Acide fort de pH 1 dilué 1 000 fois. b) Soude de pH 12 diluée 100 fois. c) Acide de pH 5 dilué 10 000 fois.",
+          "hint": "c) attention à la limite.",
+          "solution": "a) 4 ; b) 10 ; c) proche de 7, mais pas 9 : un acide dilué ne devient pas basique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Volumes",
+          "statement": "Pour neutraliser 20 mL d'une solution de soude, il faut 25 mL d'une solution d'acide. Quel volume d'acide faut-il pour 50 mL de soude ? De quelle couleur est le BBT si l'on en verse 70 mL ?",
+          "hint": "Proportionnalité.",
+          "solution": "62,5 mL. Avec 70 mL, l'acide est en excès : jaune.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Les lentilles",
+      "theme": "Optique",
+      "summary": "Foyer, vergence et construction d'une image.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAvec une loupe, on peut enflammer une feuille au soleil. La loupe **rassemble** la lumière en un point.\n\n## 1. Deux types\n\n- **Convergente** : bords **minces**, elle grossit un texte proche. Elle rapproche les rayons.\n- **Divergente** : bords **épais**, elle réduit. Elle écarte les rayons.\n\n## 2. Vocabulaire\n\n- **Axe optique** : droite perpendiculaire à la lentille en son centre.\n- **Centre optique O**.\n- **Foyer image F'** : point où convergent les rayons venus parallèles à l'axe.\n- **Foyer objet F** : symétrique de F' par rapport à O.\n- **Distance focale f = OF'**, en mètres.\n- **Vergence C = 1 ÷ f**, en **dioptries (δ)**. Positive si convergente, négative si divergente.\n\n**Exemple.** f = 20 cm = 0,20 m : C = 5 δ.\n\n**Mesurer f** : on forme l'image nette du Soleil ou d'un objet lointain sur un papier ; f est la distance lentille-papier.\n\n## 3. Construire une image\n\n![Image réelle donnée par une lentille convergente](/cours/physique-chimie-3e/lentille.svg)\n\nDeux rayons suffisent, à partir de B, le haut de l'objet :\n\n1. le rayon qui passe par **O** n'est **pas dévié** ;\n2. le rayon **parallèle à l'axe** sort en passant par **F'**.\n\nIls se coupent en B'. L'image A'B' est perpendiculaire à l'axe.\n\n## 4. Caractéristiques\n\nL'objet est plus loin que F : l'image est **réelle** (on la voit sur un écran) et **renversée**.\n\n- Objet à plus de 2f : image plus petite. Appareil photo, œil.\n- À 2f : même taille.\n- Entre f et 2f : plus grande. Projecteur.\n- À moins de f : pas d'image sur l'écran. C'est la **loupe**.\n\n**Grandissement** = A'B' ÷ AB = OA' ÷ OA.\n\n## À retenir\n\n- C = 1 ÷ f, avec f en mètres.\n- Rayon par O : tout droit. Rayon parallèle : par F'.",
+      "exercises": [
+        {
+          "title": "Vergence",
+          "statement": "a) f = 25 cm : C ? b) C = 10 δ : f ? c) C = −2 δ : quel type de lentille ?",
+          "hint": "f en mètres.",
+          "solution": "a) 4 δ ; b) 0,10 m = 10 cm ; c) divergente.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Un objet AB de 2 cm est à 6 cm d'une lentille de distance focale 2 cm. Construis l'image en vraie grandeur. Mesure OA' et A'B'.",
+          "hint": "Deux rayons depuis B.",
+          "solution": "OA' = 3 cm et A'B' = 1 cm. L'image est réelle, renversée et deux fois plus petite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le projecteur",
+          "statement": "Une diapositive de 3 cm de haut est à 5 cm de la lentille. L'image est nette sur un mur à 4 m. Quelle est la hauteur de l'image ? Dans quel sens place-t-on la diapositive ?",
+          "hint": "OA' ÷ OA.",
+          "solution": "400 ÷ 5 = 80, donc 240 cm = 2,4 m. On la place à l'envers, car l'image est renversée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "L'œil et ses défauts : le rôle des lentilles",
+      "theme": "Optique",
+      "summary": "Modéliser l'œil et corriger la vue.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLes lunettes d'un camarade myope rapetissent ses yeux, celles de sa grand-mère les agrandissent. Pourquoi ?\n\n## 1. Un modèle de l'œil\n\n- **Cristallin** et cornée : **lentille convergente**\n- **Pupille** : **diaphragme**\n- **Rétine** : **écran**, à environ 17 mm du cristallin dans le modèle\n\nL'image sur la rétine est **réelle, renversée et plus petite**. Le cerveau la « redresse ».\n\n## 2. L'accommodation\n\nLa distance cristallin-rétine est **fixe**. Pour voir net à différentes distances, l'œil change la **vergence** du cristallin.\n\n- Objet lointain : cristallin peu bombé, œil au repos.\n- Objet proche : cristallin plus bombé, vergence plus grande.\n\nPour un œil normal jeune, le point le plus proche vu net est à environ **25 cm** ou moins.\n\n## 3. Les défauts et leur correction\n\n![Myopie et hypermétropie avec leurs corrections](/cours/physique-chimie-3e/oeil-defauts.svg)\n\n- **Myopie** : œil **trop convergent** ou trop long. L'image d'un objet lointain se forme **en avant** de la rétine. Correction : lentille **divergente**, vergence **négative**.\n- **Hypermétropie** : œil **pas assez convergent** ou trop court. Image **en arrière**. Correction : lentille **convergente**, vergence **positive**.\n- **Presbytie** : avec l'âge, le cristallin perd sa souplesse. Lentille convergente pour lire.\n\n## 4. Associer des lentilles\n\nPour deux lentilles minces **accolées**, les vergences **s'ajoutent** : C = C₁ + C₂.\n\n**Exemple.** Un œil myope a une vergence de 62 δ au repos, alors qu'il en faudrait 59. Il lui faut une lentille de **−3 δ**.\n\n## 5. Lire une ordonnance\n\n« Œil droit : −1,50 ; œil gauche : −2,00 » : la personne est **myope**. Seul un professionnel peut mesurer la vue : n'emprunte pas les lunettes d'un autre.\n\n## À retenir\n\n- Myope : divergente (−). Hypermétrope : convergente (+).\n- Accommoder, c'est changer de vergence.",
+      "exercises": [
+        {
+          "title": "Modéliser",
+          "statement": "À quoi correspondent, dans un appareil photo : a) le cristallin ; b) la pupille ; c) la rétine ?",
+          "hint": "Trois pièces.",
+          "solution": "a) L'objectif ; b) le diaphragme ; c) le capteur ou la pellicule.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'ordonnance",
+          "statement": "Une ordonnance indique +2,25 δ. Quel type de lentille ? Quelle est sa distance focale ? Quel défaut possible ?",
+          "hint": "f = 1 ÷ C.",
+          "solution": "Convergente ; f ≈ 0,44 m = 44 cm ; hypermétropie, ou presbytie si c'est pour lire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Allumer un feu",
+          "statement": "Un naufragé myope et un naufragé hypermétrope ont leurs lunettes. Lequel peut allumer un feu avec le Soleil ?",
+          "hint": "Quelle lentille rassemble les rayons ?",
+          "solution": "L'hypermétrope : ses verres sont convergents. Ceux du myope écartent les rayons.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Analyse de la lumière blanche",
+      "theme": "Optique",
+      "summary": "Spectre, infrarouge et ultraviolet.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAprès la pluie, un arc de couleurs traverse le ciel. Le Soleil envoie pourtant une lumière blanche.\n\n## 1. La décomposition\n\nUn **prisme** de verre sépare la lumière blanche en une bande colorée : le **spectre**.\n\n**Violet, indigo, bleu, vert, jaune, orange, rouge.**\n\nLe passage d'une couleur à l'autre est progressif : le spectre est **continu**. Le violet est le plus dévié, le rouge le moins.\n\nLa lumière blanche est donc un **mélange**. Le **disque de Newton**, coloré et tourné très vite, paraît blanchâtre : c'est la **recomposition**.\n\n## 2. Dans la nature\n\n- **Arc-en-ciel** : les gouttes d'eau dispersent la lumière. On le voit le Soleil **dans le dos**.\n- **Irisations** : bulle de savon, tache d'huile, CD.\n\n## 3. La couleur des objets\n\nUn objet absorbe certaines couleurs et renvoie les autres.\n\n- Une feuille verte renvoie surtout le vert.\n- Un objet blanc renvoie tout, un objet noir absorbe presque tout : il chauffe plus au soleil.\n- Un objet rouge éclairé en lumière verte paraît **noir**.\n\n## 4. Les rayons invisibles\n\n- **Infrarouge (IR)**, après le rouge : il **chauffe**. Télécommande, caméra thermique, thermomètre frontal.\n- **Ultraviolet (UV)**, avant le violet : il produit la vitamine D, fait briller les billets et désinfecte.\n\n## 5. Énergie et dangers\n\nLa lumière transporte de l'**énergie** : panneau solaire, photosynthèse, coup de soleil.\n\n- **UV** : brûlures, cataracte, cancers de la peau. Chapeau, vêtements, ombre entre 10 h et 16 h. Les personnes albinos doivent se protéger **toujours**.\n- **Laser** et **arc de soudure** : lésions graves de l'œil. Masque de soudeur.\n\nLa couche d'**ozone** arrête une grande partie des UV.\n\n## À retenir\n\n- La lumière blanche est un mélange de couleurs.\n- IR : chaleur. UV : énergie plus grande, dangers.",
+      "exercises": [
+        {
+          "title": "IR ou UV ?",
+          "statement": "a) Bronzage. b) Télécommande. c) Vérifier un billet. d) Chaleur d'un feu.",
+          "hint": "Avant le violet ou après le rouge.",
+          "solution": "UV : a), c). IR : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le tissu vert",
+          "statement": "De quelle couleur paraît un tissu vert éclairé : a) en lumière blanche ; b) en lumière verte ; c) en lumière rouge ?",
+          "hint": "Que peut-il renvoyer ?",
+          "solution": "a) Vert ; b) vert ; c) noir ou très sombre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prévoir l'arc-en-ciel",
+          "statement": "Il est 17 h, il pleut à l'est et le Soleil brille à l'ouest. De quel côté regarder ? Pourquoi n'en voit-on presque jamais à midi au Togo ?",
+          "hint": "Soleil dans le dos, hauteur du Soleil.",
+          "solution": "Vers l'est, dos au Soleil. À midi, le Soleil est très haut : l'arc se trouverait sous l'horizon.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Les formes d'énergie et leurs transformations",
+      "theme": "Énergie",
+      "summary": "Sources, stockage et rendement.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Rien ne se perd » : l'énergie d'un barrage devient lumière dans ta chambre, puis chaleur dans l'air.\n\n## 1. Les sources\n\n- **Fossiles** : charbon, pétrole, gaz naturel. Formées en millions d'années, **épuisables**, elles rejettent du CO₂.\n- **Renouvelables** : solaire, éolien, hydraulique, géothermie, biomasse.\n- **Nucléaire** : fission de l'**uranium 235**. Non renouvelable, très peu de CO₂, mais **déchets radioactifs** et risque d'accident.\n\n**Énergie propre** : produit peu de polluants. **Renouvelable ne veut pas toujours dire propre** : le bois fume, et couper sans replanter détruit la forêt.\n\nLe **biogaz** (surtout du méthane) vient de déchets fermentés sans air.\n\n## 2. Les formes\n\nMécanique, thermique, lumineuse, électrique, chimique, nucléaire, musculaire.\n\n## 3. Les transformations\n\n- **Pile** : chimique → électrique\n- **Lampe** : électrique → lumineuse + thermique\n- **Moteur électrique** : électrique → mécanique + thermique\n- **Barrage** : potentielle → cinétique → électrique\n- **Centrale thermique** : chimique → thermique → mécanique → électrique\n- **Panneau photovoltaïque** : lumineuse → électrique\n- **Plante** : lumineuse → chimique\n\n## 4. Le rendement\n\n**Rendement = énergie utile ÷ énergie reçue.** Toujours inférieur à 1 (100 %), car une partie devient de la chaleur perdue.\n\n**Exemple.** Un moteur reçoit 5 000 J et fournit 4 000 J : 0,80 = 80 %.\n\nPour plusieurs transformations à la suite, on **multiplie** les rendements.\n\n## 5. Le stockage\n\n- **Se stockent bien** : chimique (carburant, batterie, aliments), potentielle (eau d'un barrage).\n- **Se stockent mal** : lumière, électricité en grande quantité, vent. On les convertit d'abord.\n\n## 6. Au Togo\n\nBarrage de **Nangbéto**, centrales thermiques à Lomé, centrale solaire de **Blitta**, bois et charbon encore très utilisés pour la cuisine. Le Togo importe une part de son électricité.\n\n## À retenir\n\n- L'énergie se transforme et se conserve.\n- Rendement = utile ÷ reçue.",
+      "exercises": [
+        {
+          "title": "La transformation",
+          "statement": "a) ventilateur ; b) panneau solaire ; c) bougie ; d) dynamo de vélo.",
+          "hint": "Énergie reçue → énergie fournie.",
+          "solution": "a) Électrique → mécanique ; b) lumineuse → électrique ; c) chimique → lumineuse et thermique ; d) mécanique → électrique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rendement",
+          "statement": "Une lampe LED de 10 W produit 4 W de lumière. Une lampe à filament de 60 W en produit 3 W. Compare les rendements.",
+          "hint": "Utile ÷ reçue.",
+          "solution": "LED : 40 %. Filament : 5 %. La LED est 8 fois plus efficace.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La chaîne",
+          "statement": "Une centrale a un rendement de 40 %, le réseau de 85 % et le moteur d'une pompe de 75 %. Quelle part de l'énergie du combustible sert à pomper l'eau ?",
+          "hint": "Multiplie.",
+          "solution": "0,40 × 0,85 × 0,75 = 0,255, soit 25,5 %.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

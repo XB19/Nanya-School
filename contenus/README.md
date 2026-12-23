@@ -5,24 +5,31 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 
 | Fichier | Cours | Leçons | Exercices |
 |---|---|---|---|
+| `anglais-3e.json` | Anglais 3e | 16 | 48 |
 | `anglais-4e.json` | Anglais 4e | 19 | 57 |
 | `anglais-5e.json` | Anglais 5e | 18 | 54 |
 | `anglais-6e.json` | Anglais 6e | 19 | 57 |
+| `geographie-3e.json` | Géographie 3e | 12 | 36 |
 | `geographie-4e.json` | Géographie 4e | 7 | 21 |
 | `geographie-5e.json` | Géographie 5e | 10 | 30 |
 | `geographie-6e.json` | Géographie 6e | 8 | 24 |
+| `histoire-3e.json` | Histoire 3e | 11 | 33 |
 | `histoire-4e.json` | Histoire 4e | 11 | 33 |
 | `histoire-5e.json` | Histoire 5e | 8 | 24 |
 | `histoire-6e.json` | Histoire 6e | 9 | 27 |
+| `maths-3e.json` | Mathématiques 3e | 18 | 54 |
 | `maths-4e.json` | Mathématiques 4e | 21 | 63 |
 | `maths-5e.json` | Mathématiques 5e | 17 | 51 |
 | `maths-6e.json` | Mathématiques 6e | 16 | 64 |
+| `physique-chimie-3e.json` | Physique-Chimie 3e | 15 | 45 |
 | `physique-chimie-4e.json` | Physique-Chimie 4e | 16 | 48 |
 | `physique-chimie-5e.json` | Physique-Chimie 5e | 11 | 33 |
 | `physique-chimie-6e.json` | Physique-Chimie 6e | 10 | 30 |
+| `svt-3e.json` | SVT 3e | 20 | 60 |
 | `svt-4e.json` | SVT 4e | 19 | 57 |
 | `svt-5e.json` | SVT 5e | 14 | 42 |
 | `svt-6e.json` | SVT 6e | 12 | 36 |
+| `technologie-3e.json` | Technologie 3e | 7 | 21 |
 | `technologie-4e.json` | Technologie 4e | 7 | 21 |
 | `technologie-5e.json` | Technologie 5e | 7 | 21 |
 | `technologie-6e.json` | Technologie 6e | 9 | 27 |

@@ -1,0 +1,382 @@
+{
+  "course": {
+    "title": "Géographie 3e",
+    "subjectCode": "HG",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de géographie : 12 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Togo : présentation et cartographie",
+      "theme": "Milieu physique et problèmes environnementaux",
+      "summary": "Situer le pays et en faire le croquis.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSur la carte de l'Afrique, le Togo ressemble à une mince bande verticale. Il traverse pourtant presque tous les paysages de l'Afrique de l'Ouest.\n\n## 1. Localisation\n\n- Afrique de l'Ouest, au bord du **golfe de Guinée**.\n- Latitude : entre **6° et 11° nord** environ.\n- Longitude : entre **0° et 2° est** environ. Le méridien de Greenwich touche presque le pays.\n\n## 2. Limites\n\n- **Nord** : Burkina Faso\n- **Sud** : océan Atlantique\n- **Est** : Bénin\n- **Ouest** : Ghana\n\n## 3. Carte d'identité\n\n- **Superficie** : environ **56 800 km²** (on lit aussi 56 600 km²)\n- **Longueur** : environ **600 km** du nord au sud ; **largeur** : 50 à 150 km ; **côte** : environ 50 km\n- **Population** : **8 095 498 habitants** au recensement de 2022, soit environ 143 hab./km²\n- **Capitale** : Lomé\n- **Monnaie** : franc CFA (UEMOA)\n- **Langue officielle** : français ; langues nationales : éwé et kabyè\n- **Régions** : Maritime, Plateaux, Centrale, Kara, Savanes, et le district autonome du **Grand Lomé**\n- **Niveau de développement** : pays à faible revenu, en développement\n\n## 4. Réaliser le croquis\n\n1. Trace un quadrillage, plus haut que large (par exemple 12 cases sur 4).\n2. Reporte les points où la frontière coupe les lignes.\n3. Joins les points, puis efface le quadrillage.\n4. Place Lomé, Tsévié, Atakpamé, Sokodé, Kara et Dapaong.\n5. Écris les pays voisins et l'océan.\n6. Ajoute **T-O-L-E** : titre, orientation, légende, échelle.\n\n## À retenir\n\n- 56 800 km², 600 km de long, trois voisins et l'océan.\n- Sa position en fait un couloir entre la côte et le Sahel.",
+      "exercises": [
+        {
+          "title": "Les voisins",
+          "statement": "Donne la limite du Togo : a) à l'est ; b) au nord ; c) à l'ouest.",
+          "hint": "Trois pays.",
+          "solution": "a) Bénin ; b) Burkina Faso ; c) Ghana.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'échelle",
+          "statement": "Sur une carte à l'échelle 1/3 000 000, quelle longueur occupe le Togo du nord au sud (600 km) ?",
+          "hint": "1 cm représente 30 km.",
+          "solution": "600 ÷ 30 = 20 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une position utile",
+          "statement": "Pourquoi la forme et la position du Togo sont-elles un avantage pour le commerce de la région ?",
+          "hint": "Pense aux pays sans accès à la mer.",
+          "solution": "Le port de Lomé et la route nord-sud relient la mer au Burkina Faso, au Niger et au Mali, qui n'ont pas de côte. Le pays sert de couloir de transit.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Togo : relief et hydrographie",
+      "theme": "Milieu physique et problèmes environnementaux",
+      "summary": "Plaines, montagnes, fleuves et risques.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUne chaîne de montagnes traverse le Togo en écharpe. Elle décide du chemin de l'eau, des routes et des pluies.\n\n## 1. Les grands ensembles de relief\n\nDu sud au nord :\n\n- le **littoral** : cordon de sable, bas et plat, avec des lagunes ;\n- le **plateau de terre de barre** : terres rouges, 20 à 200 m d'altitude ;\n- la **grande plaine du Mono**, à l'est ;\n- les **monts du Togo** (chaîne de l'Atacora), du sud-ouest au nord-est. Point culminant : le **mont Agou, 986 m** ;\n- la **plaine de l'Oti** ;\n- les **plateaux de grès** de Dapaong et Bombouaka.\n\n## 2. L'hydrographie\n\n- **Bassin de l'Oti**, au nord : l'Oti et ses affluents (Kara, Mô, Koumongou) coulent vers la **Volta**, au Ghana.\n- **Bassin du Mono** : long d'environ 400 km. Il porte le barrage de **Nangbéto** et forme la frontière avec le Bénin dans son cours inférieur.\n- **Bassin côtier** : **Zio** et **Haho**, qui se jettent dans le **lac Togo**.\n\nLe débit suit les pluies : hautes eaux en saison pluvieuse, **étiage** en saison sèche.\n\n## 3. Leur importance\n\n- **Relief** : climat plus frais, café et cacao, carrières, tourisme, refuge historique. Mais les montagnes compliquent les transports.\n- **Eaux** : boisson, pêche, irrigation, électricité, sable.\n\n## 4. Les risques\n\n- **Inondations** : vallées de l'Oti, du Mono, du Zio, bas quartiers de Lomé.\n- **Glissements de terrain et éboulements** : versants déboisés.\n- **Érosion des sols et de la côte**.\n- **Noyades**.\n\n**Agir** : ne pas construire dans les lits des rivières, reboiser les pentes, curer les caniveaux, écouter les alertes, organiser un projet de classe (carte des zones à risque du quartier).\n\n## À retenir\n\n- Monts du Togo : l'épine dorsale du pays.\n- Trois bassins : Oti, Mono, côtier.",
+      "exercises": [
+        {
+          "title": "Le bon bassin",
+          "statement": "Dans quel bassin se trouvent : a) la rivière Kara ; b) le barrage de Nangbéto ; c) le Zio ?",
+          "hint": "Trois bassins.",
+          "solution": "a) Oti ; b) Mono ; c) bassin côtier.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Débits",
+          "statement": "Un cours d'eau a un débit de 300 m³/s en septembre et de 3 m³/s en février. Explique et donne une conséquence.",
+          "hint": "Quand pleut-il ?",
+          "solution": "Le débit dépend de la saison des pluies. En février, l'étiage réduit l'eau disponible pour les cultures, les animaux et l'électricité. En septembre, il y a un risque d'inondation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un projet de classe",
+          "statement": "Ton collège est au pied d'une colline déboisée. Propose un projet en trois étapes pour réduire le risque.",
+          "hint": "Observer, agir, suivre.",
+          "solution": "Exemple : repérer sur un croquis les zones de ruissellement ; planter des arbres et du vétiver en lignes horizontales avec la mairie ; désigner des équipes pour arroser et curer les rigoles, puis mesurer les résultats chaque trimestre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Togo : le climat et son anomalie",
+      "theme": "Milieu physique et problèmes environnementaux",
+      "summary": "Deux climats et une côte étonnamment sèche.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLomé est au bord de la mer, dans la zone des pluies équatoriales. Pourtant, il y pleut **moins** qu'à Sokodé ou à Kpalimé !\n\n## 1. Deux climats\n\n- **Au sud : climat subéquatorial (guinéen)**. Quatre saisons : grande saison des pluies (mars-juillet), petite saison sèche (août-septembre), petite saison des pluies (septembre-novembre), grande saison sèche (novembre-mars).\n- **Au nord : climat tropical (soudanien)**. Deux saisons : pluies (mai-octobre), sèche (novembre-avril). Fortes différences de température entre jour et nuit en saison sèche.\n\n**Deux vents** : la **mousson**, humide, du sud-ouest ; l'**harmattan**, sec et poussiéreux, du nord-est.\n\nTempératures moyennes : 25 à 28 °C. Pluies : 800 à 1 700 mm par an. Les monts du Togo sont les plus arrosés.\n\n## 2. L'anomalie du Bas-Togo\n\n**Le fait** : sur la côte, il ne tombe qu'environ **800 à 900 mm** par an, alors que d'autres côtes du golfe de Guinée reçoivent plus de 1 500 mm.\n\n**Les causes proposées**\n\n- L'**orientation** de la côte, presque **parallèle** à la mousson : l'air humide glisse au lieu de pénétrer.\n- La remontée d'**eaux froides** en été : l'air se refroidit et s'évapore moins d'eau.\n- L'**absence de relief** pour faire monter l'air.\n- Le recul de la végétation.\n\n**Les conséquences** : savane au lieu de forêt, petite production de cacao dans le sud, récoltes fragiles, mais climat agréable et bon pour le sel et le tourisme.\n\n## 3. Le diagramme ombrothermique\n\n![Diagramme ombrothermique d'une station du nord](/cours/geographie-3e/ombro.svg)\n\n- **Barres** : pluies (P, en mm). **Courbe** : températures (T, en °C).\n- Échelle : **P = 2T**. 20 °C est en face de 40 mm.\n- Un mois est **sec** si la barre est **sous** la courbe.\n\n**Lire** : titre, station ; total des pluies ; mois le plus chaud et le plus froid, amplitude ; mois secs ; conclusion sur le climat.\n\n## À retenir\n\n- Sud : quatre saisons. Nord : deux.\n- Mois sec : P < 2T.",
+      "exercises": [
+        {
+          "title": "Sec ou humide ?",
+          "statement": "a) P = 30 mm et T = 27 °C ; b) P = 180 mm et T = 26 °C ; c) P = 50 mm et T = 25 °C.",
+          "hint": "Compare P et 2T.",
+          "solution": "a) 30 < 54 : sec ; b) 180 > 52 : humide ; c) 50 = 50 : à la limite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire le diagramme",
+          "statement": "Sur le diagramme de la leçon : a) combien de mois sont secs ? b) quel est le mois le plus arrosé ? c) quel est ce climat ?",
+          "hint": "Compare les barres et la courbe.",
+          "solution": "a) Six mois, de novembre à avril ; b) août ; c) tropical (soudanien), à deux saisons.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi pleut-il plus à Kpalimé qu'à Lomé, pourtant plus près de la mer ?",
+          "hint": "Que fait l'air humide devant une montagne ?",
+          "solution": "À Kpalimé, les monts obligent l'air de la mousson à monter. Il se refroidit, la vapeur se condense et il pleut. À Lomé, la côte est plate, presque parallèle au vent, et la mer se refroidit en été.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Togo : sols et végétation",
+      "theme": "Milieu physique et problèmes environnementaux",
+      "summary": "Qualités des sols, forêts et menaces.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLa terre rouge de Vogan, la terre noire des bas-fonds, le sable d'Aného : chaque sol a ses cultures.\n\n## 1. Les sols\n\n- **Ferrugineux tropicaux** : les plus répandus. Rouges ou jaunes, peu épais, moyennement fertiles, parfois durcis en **cuirasse**. Mil, sorgho, coton, arachide.\n- **Ferralitiques** : profonds, rouges, au sud (terre de barre) et dans les Plateaux humides. Faciles à travailler, mais vite épuisés. Maïs, manioc, café, cacao, palmier.\n- **Hydromorphes** : gorgés d'eau, dans les vallées et bas-fonds. **Riz**, maraîchage.\n- **Vertisols** : argileux, noirs, collants. Fertiles, difficiles à labourer. Coton, canne à sucre.\n- **Sols peu évolués** : sables du littoral (cocotiers), pentes rocheuses.\n\n## 2. La végétation\n\n- **Forêt semi-décidue** : ouest des Plateaux.\n- **Savane guinéenne** : arbres et hautes herbes, au centre et au sud.\n- **Savane soudanienne** : arbres dispersés (karité, néré, baobab), au nord.\n- **Forêts-galeries** : le long des rivières.\n- **Mangrove** : dans le sud-est, près du Mono.\n- **Parcs** : Fazao-Malfakassa, Kéran.\n\nLa forêt dense a beaucoup reculé : bois et charbon, cultures, feux.\n\n## 3. Les risques\n\n- **Sols** : érosion, appauvrissement, glissements, pollution.\n- **Végétation** : feux de brousse, déforestation, disparition d'espèces, menace de désertification au nord.\n\n## 4. Des comportements civiques\n\n- Couvrir et enrichir le sol : compost, légumineuses, cordons pierreux.\n- Planter et **entretenir** : la **journée de l'arbre** a lieu le **1er juin**.\n- Utiliser des foyers améliorés ou le gaz.\n- Respecter les parcs et les forêts sacrées.\n- Prévenir les feux, signaler les coupes illégales.\n\n## À retenir\n\n- Ferrugineux, ferralitiques, hydromorphes.\n- Un sol se perd en quelques années et se refait en siècles.",
+      "exercises": [
+        {
+          "title": "Quel sol ?",
+          "statement": "Quel sol pour : a) le riz ; b) le café des Plateaux ; c) le mil du nord ?",
+          "hint": "Hydromorphe, ferralitique, ferrugineux.",
+          "solution": "a) Hydromorphe ; b) ferralitique ; c) ferrugineux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La terre épuisée",
+          "statement": "Un paysan cultive du maïs chaque année sur la terre de barre. Le rendement passe de 1,5 à 0,6 t/ha. Donne deux causes et deux solutions.",
+          "hint": "Que prend la plante ? Que rend-on au sol ?",
+          "solution": "Causes : la même culture prélève toujours les mêmes éléments, et l'humus disparaît sans apport. Solutions : alterner avec du niébé ou du soja, apporter du compost et laisser les résidus sur le sol.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le bilan forestier",
+          "statement": "Une commune possède 5 000 ha de forêt et en perd 4 % par an. Combien en reste-t-il après deux ans ? Pourquoi n'est-ce pas 400 ha de moins exactement ?",
+          "hint": "La deuxième perte se calcule sur ce qui reste.",
+          "solution": "5 000 × 0,96 = 4 800, puis 4 800 × 0,96 = 4 608 ha. La perte est de 392 ha, car la deuxième année on prend 4 % de 4 800 et non de 5 000.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Togo : mouvements et répartition de la population",
+      "theme": "Dynamique de la population et ses enjeux",
+      "summary": "Croissance naturelle, migrations et inégalités de peuplement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo comptait environ 1,5 million d'habitants à l'indépendance. En 2022, il en avait plus de **8 millions**. Comment expliquer cette hausse ?\n\n## 1. Les mouvements naturels\n\n- **Taux de natalité** = naissances ÷ population × 1 000\n- **Taux de mortalité** = décès ÷ population × 1 000\n- **Accroissement naturel** = natalité − mortalité\n\nAvec une natalité d'environ 32 ‰ et une mortalité d'environ 8 ‰ : 24 ‰, soit **2,4 % par an**. À ce rythme, la population double en environ 30 ans.\n\nLa mortalité a baissé grâce aux vaccins, aux soins et à l'eau potable.\n\n## 2. Les migrations internes\n\n- **Exode rural** : vers Lomé surtout.\n- **Migrations agricoles** : du nord (Kara) vers les Plateaux et la Centrale.\n- **Saisonnières** : pour les récoltes ou le commerce.\n- **Déplacements forcés** : insécurité dans les Savanes.\n\n## 3. Les migrations internationales\n\n- **Émigration** : Ghana, Bénin, Nigeria, Gabon, Europe, Amérique du Nord. La **diaspora** envoie de l'argent.\n- **Immigration** : commerçants et travailleurs de la région, réfugiés.\n\n## 4. Une répartition inégale\n\n- **Zones denses** : le sud, surtout le **Grand Lomé** (environ **2 188 000** habitants en 2022), et le pays kabyè.\n- **Zones peu peuplées** : le **Centre**, l'est des Plateaux, la plaine du Mô, les parcs.\n\n**Causes**\n\n- **Naturelles** : sols, eau, relief, maladies (la mouche noire, qui transmet l'onchocercose, a longtemps vidé des vallées).\n- **Historiques** : refuges de montagne, razzias, colonisation, commerce côtier.\n- **Économiques** : port, emplois, routes, services à Lomé.\n\n## À retenir\n\n- Accroissement = natalité − mortalité.\n- Un Togolais sur quatre environ vit dans le Grand Lomé.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Une commune de 50 000 habitants enregistre 1 500 naissances et 400 décès. Calcule les deux taux et l'accroissement naturel.",
+          "hint": "÷ 50 000 × 1 000.",
+          "solution": "Natalité : 30 ‰. Mortalité : 8 ‰. Accroissement : 22 ‰, soit 2,2 %.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le poids de Lomé",
+          "statement": "Le Grand Lomé a 2 188 000 habitants sur 8 095 000. Calcule son pourcentage. Donne un avantage et un problème de cette concentration.",
+          "hint": "Division.",
+          "solution": "Environ 27 %. Avantage : services et entreprises regroupés. Problème : embouteillages, logements chers, déchets, retard des autres régions.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rééquilibrer",
+          "statement": "Propose trois actions pour que les jeunes restent ou s'installent dans d'autres régions.",
+          "hint": "Emploi, études, services.",
+          "solution": "Universités et centres de formation dans les régions, usines de transformation près des zones agricoles, électricité, Internet, hôpitaux et bonnes routes dans les villes moyennes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Togo : composition et structure de la population",
+      "theme": "Dynamique de la population et ses enjeux",
+      "summary": "Diversité, pyramide des âges et jeunesse.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans une classe de Lomé, on entend éwé, mina, kabyè, tem, moba… et tout le monde rit ensemble. C'est le Togo en petit.\n\n## 1. La diversité socioculturelle\n\nUne **quarantaine d'ethnies**, souvent regroupées ainsi :\n\n- **Groupe ajatado (adja-éwé)**, au sud : Ewé, Guin-Mina, Ouatchi, Aja, Fon.\n- **Groupe kabyè-tem**, au centre et au nord : Kabyè, Tem (Kotokoli), Nawdeba, Lamba.\n- **Groupe para-gourma**, au nord : Moba, Gourma, Konkomba, Bassar, Ngam-Ngam.\n- **Groupe ana-ifè (yoruba)** : Atakpamé, Kambolé.\n- **Autres** : Akposso, Akébou, Anoufom, Peuls, Haoussa.\n\n**Religions** : christianisme, religions traditionnelles, islam.\n\n**Avantages** : richesse des langues, arts, cuisines, techniques ; tourisme ; ouverture vers les pays voisins.\n\n**Défis** : éviter tribalisme et favoritisme, comprendre plusieurs langues, partager équitablement les moyens.\n\n## 2. La structure par sexe\n\nUn peu plus de **femmes** que d'hommes : environ 51 %. Causes possibles : les femmes vivent plus longtemps et les hommes émigrent davantage.\n\n## 3. La structure par âge\n\n![Pyramide des âges d'une population jeune](/cours/geographie-3e/pyramide.svg)\n\n- **Moins de 15 ans** : environ **40 %**\n- **15-64 ans** : un peu plus de la moitié\n- **65 ans et plus** : environ 3 à 4 %\n\nLa **pyramide des âges** a une base **large** (natalité forte) et un sommet **étroit** (espérance de vie encore limitée).\n\n**Lire une pyramide** : hommes à gauche, femmes à droite, âges au milieu, effectifs en bas.\n\n## 4. Les enjeux de la jeunesse\n\n- **Défis** : écoles, hôpitaux, logements, et surtout **emplois**.\n- **Atouts** : dynamisme, innovation, main-d'œuvre. Si les jeunes sont formés et trouvent du travail, le pays peut s'enrichir rapidement : c'est le **dividende démographique**.\n\n## À retenir\n\n- Base large : population jeune.\n- La diversité est un atout si elle s'accompagne de justice.",
+      "exercises": [
+        {
+          "title": "Lire la forme",
+          "statement": "Une pyramide a une base étroite et un sommet large. Que peux-tu dire de cette population ? Est-ce le cas du Togo ?",
+          "hint": "Peu de jeunes ?",
+          "solution": "Elle est âgée, avec peu de naissances. Non, celle du Togo a une base large.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Charges",
+          "statement": "Dans un pays : 40 % de moins de 15 ans, 4 % de plus de 64 ans, 56 % entre les deux. Combien de personnes dépendantes y a-t-il pour 100 adultes en âge de travailler ?",
+          "hint": "44 ÷ 56.",
+          "solution": "Environ 79. Les adultes ont donc de lourdes charges.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Planifier",
+          "statement": "Une commune a 12 000 enfants de 6 à 11 ans et ce nombre augmente de 3 % par an. Combien faut-il de nouvelles classes de 50 élèves dès l'an prochain ?",
+          "hint": "Calcule d'abord l'augmentation.",
+          "solution": "360 enfants de plus, soit 360 ÷ 50 = 7,2 : il faut 8 classes supplémentaires.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Togo : l'agriculture",
+      "theme": "Une économie en expansion",
+      "summary": "Caractéristiques, importance et enjeux.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nRegarde ton assiette : maïs, haricot, tomate, poisson. Combien de mains togolaises l'ont remplie ?\n\n## 1. Les caractéristiques\n\n- **Familiale** : les exploitations familiales assurent plus de **90 %** de la production. Souvent moins de 3 hectares.\n- **Peu mécanisée** : houe surtout.\n- **Dépendante de la pluie**.\n- **Vivrière** d'abord : maïs, manioc, igname, sorgho, mil, riz, niébé.\n- **De rente** : **coton** (Plateaux, Centrale, Kara, Savanes), **café** et **cacao** (Plateaux ouest), **soja**, anacarde, palmier à huile, ananas.\n- **Élevage** : volaille, chèvres, moutons, porcs, bœufs.\n- **Pêche** : mer, lagune, rivières.\n\n## 2. Son importance\n\n- Environ **20 % du PIB** (richesse produite en un an).\n- Environ **40 % des emplois**.\n- Nourriture, exportations, matières premières pour les usines.\n- Le Togo est l'un des grands exportateurs africains de **soja biologique**.\n\n## 3. La modernisation\n\n- **ZAAP** : zones d'aménagement agricole planifiées, avec pistes et eau.\n- **Agropole de Kara** : production, transformation et vente au même endroit.\n- Aménagement de vallées pour le riz : Zio, Oti, Mono.\n- Crédit, engrais, semences, paiement par téléphone.\n- Coopératives et **agriculture biologique**.\n\n## 4. Les défis\n\n- Sols appauvris, climat irrégulier.\n- **Pertes après récolte**.\n- Prix instables, routes rurales difficiles.\n- Accès à la **terre**, au crédit et à la formation, surtout pour les **femmes**.\n- Conflits entre agriculteurs et éleveurs.\n- Vieillissement des plantations de café et de cacao.\n\n## À retenir\n\n- 20 % du PIB, 40 % des emplois.\n- Transformer et stocker vaut autant que produire.",
+      "exercises": [
+        {
+          "title": "Vivrière ou de rente ?",
+          "statement": "a) coton ; b) igname ; c) cacao ; d) manioc.",
+          "hint": "Vendre ou manger ?",
+          "solution": "De rente : a), c). Vivrières : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "L'agriculture emploie 40 % des travailleurs, mais ne produit que 20 % du PIB. Que peut-on en conclure ?",
+          "hint": "Compare la richesse par travailleur.",
+          "solution": "Un travailleur agricole produit en moyenne moins de richesse que les autres : outils simples, petits champs et produits peu transformés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pertes",
+          "statement": "Un paysan récolte 2 000 kg de maïs et en perd 25 %. Un silo à 60 000 FCFA réduit la perte à 5 %. Le kilo vaut 200 FCFA. Le silo est-il rentable dès la première année ?",
+          "hint": "Calcule le maïs sauvé.",
+          "solution": "20 % de 2 000 = 400 kg sauvés, soit 80 000 FCFA. Oui : il gagne 20 000 FCFA dès la première année.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Togo : l'industrialisation",
+      "theme": "Une économie en expansion",
+      "summary": "Potentialités, caractéristiques et défis.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nÀ **Adétikopé**, au nord de Lomé, on coud des vêtements avec du coton de la région. Hier, on l'exportait brut. Que change cette usine ?\n\n## 1. Les potentialités\n\n- **Mines** : phosphate (Hahotoé-Kpogamé), calcaire (Tabligbo), fer (Bandjéli), marbre, manganèse (**Nayéga**, dans les Savanes), sable.\n- **Énergie** : barrage de **Nangbéto** (avec le Bénin), centrales thermiques de Lomé, centrale solaire de **Blitta**, importations du Ghana et du Nigeria.\n- **Agriculture** : coton, soja, cacao, anacarde, fruits.\n- **Port** en eau profonde, main-d'œuvre jeune.\n\n## 2. Les caractéristiques\n\n- Secteur secondaire : environ **un cinquième du PIB**, avec la construction.\n- Concentrée à **Lomé** et dans la région Maritime.\n- **Extractive** : phosphate, clinker.\n- **Agroalimentaire** : huile, farine, boissons.\n- **Matériaux** : ciment.\n- **Petites entreprises** et artisanat très nombreux.\n\n## 3. Son importance\n\nEmplois, exportations, impôts, valeur ajoutée, moins d'importations.\n\n## 4. Les efforts\n\n- **Zone franche** créée en **1989**, avantages fiscaux.\n- **Plateforme industrielle d'Adétikopé (PIA)**, ouverte en **2021**.\n- Routes, électrification.\n- Projets d'engrais à partir du phosphate.\n\n## 5. Les défis\n\n- **Électricité** : coût et coupures, dépendance.\n- Marché intérieur petit, concurrence des importations.\n- Techniciens à former, crédit rare.\n- **Conditions de travail** et salaires décents.\n- **Pollution** : poussières de ciment, boues de phosphate en mer.\n\n## À retenir\n\n- Le Togo passe peu à peu de l'extraction à la transformation.\n- Énergie, formation et marché sont les clés.",
+      "exercises": [
+        {
+          "title": "Le lieu",
+          "statement": "Qu'exploite-t-on à : a) Tabligbo ; b) Hahotoé ; c) Nayéga ?",
+          "hint": "Trois ressources.",
+          "solution": "a) Calcaire ; b) phosphate ; c) manganèse.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir un site",
+          "statement": "Une usine de jus d'ananas hésite entre Lomé et une petite ville proche des plantations. Donne un avantage pour chaque lieu.",
+          "hint": "Matière première, clients, port.",
+          "solution": "Lomé : clients, électricité, port. Petite ville : fruits frais, moins de pertes et de transport, emplois locaux, terrain moins cher.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argumenter",
+          "statement": "Une usine promet 500 emplois, mais rejettera des eaux sales dans une rivière. Quelles conditions poserais-tu ?",
+          "hint": "Santé, contrôle, partage.",
+          "solution": "Étude d'impact publique, station de traitement avant l'ouverture, contrôles réguliers avec amendes, suivi de la santé des riverains, priorité d'embauche et formation pour les habitants.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Togo : les échanges commerciaux",
+      "theme": "Une économie en expansion",
+      "summary": "Commerce intérieur, extérieur et rôle du port.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn conteneur arrivé à Lomé peut se retrouver trois jours plus tard à Ouagadougou. Le Togo vit du **passage**.\n\n## 1. Les caractéristiques\n\n**Commerce intérieur**\n\n- Marchés hebdomadaires, grands marchés, boutiques.\n- Secteur **informel** très important, tenu en grande partie par des **femmes**. Les **Nana Benz**, grandes vendeuses de pagnes, en sont le symbole.\n- Paiement par téléphone en plein essor.\n\n**Commerce extérieur**\n\n- **Exportations** : phosphate, coton, soja, café, cacao, clinker, produits réexportés.\n- **Importations** : carburants, véhicules, machines, médicaments, riz, blé.\n- **Balance commerciale** : **déficitaire**.\n- **Partenaires** : pays de l'UEMOA et de la CEDEAO, Chine, Inde, Union européenne.\n\n## 2. Le port de Lomé\n\nC'est un port en **eau profonde**. Il est le **quatrième port à conteneurs d'Afrique** et le premier d'Afrique de l'Ouest. Une grande partie de son activité est le **transbordement** : on décharge un grand navire pour charger de plus petits. Il dessert aussi le Burkina Faso, le Niger et le Mali.\n\n## 3. L'importance\n\nEmplois, **droits de douane** pour l'État, approvisionnement, ouverture sur le monde.\n\n## 4. Les problèmes\n\n- **Intérieur** : routes rurales, stockage, prix variables, contrefaçons, crédit rare.\n- **Extérieur** : peu de produits transformés, prix fixés ailleurs, tracasseries aux frontières, contrebande, insécurité au Sahel, dépendance au transit.\n\n**Solutions** : transformer, développer la **ZLECAf**, guichets uniques, qualité et emballage, pistes rurales.\n\n## À retenir\n\n- Balance déficitaire, port puissant.\n- Le transit est une force et une fragilité.",
+      "exercises": [
+        {
+          "title": "Exporté ou importé ?",
+          "statement": "a) phosphate ; b) carburant ; c) coton ; d) médicaments.",
+          "hint": "Brut ou transformé ?",
+          "solution": "Exportés : a), c). Importés : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Balance",
+          "statement": "Exportations : 700 milliards de FCFA. Importations : 1 500 milliards. Calcule la balance et le taux de couverture (exportations ÷ importations).",
+          "hint": "Différence, puis quotient.",
+          "solution": "−800 milliards. 700 ÷ 1 500 ≈ 47 % : les ventes paient moins de la moitié des achats.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trop dépendre du transit",
+          "statement": "Quel risque court le Togo si un pays voisin choisit un autre port ? Comment s'en protéger ?",
+          "hint": "Diversifier.",
+          "solution": "Moins de camions, de droits et d'emplois. Il faut garder un port rapide et honnête, de bonnes routes, et développer ses propres productions à exporter.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Togo : l'économie bleue",
+      "theme": "Une économie en expansion",
+      "summary": "La mer, la lagune et les rivières au service du développement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo n'a qu'une cinquantaine de kilomètres de côte. Mais ces 50 km font vivre des centaines de milliers de personnes.\n\n## 1. Définition\n\nL'**économie bleue** regroupe les activités liées aux **mers, lacs et cours d'eau**, menées de façon **durable**, sans détruire les ressources.\n\n## 2. Les atouts\n\n- Façade sur le golfe de Guinée et zone maritime.\n- **Port** en eau profonde.\n- **Lac Togo**, lagunes, Mono, Oti.\n- Plages, patrimoine d'Aného, d'Agbodrafo et de Togoville.\n- Jeunes et savoir-faire des pêcheurs.\n\n## 3. Les activités\n\n- **Pêche** maritime, lagunaire, fluviale. Un **port de pêche** moderne fonctionne à Lomé depuis 2019.\n- **Aquaculture** : tilapia, silure.\n- **Fumage et vente** du poisson, surtout par des femmes.\n- **Transport maritime** et services du port.\n- **Tourisme** balnéaire.\n- **Énergie** : barrage ; vagues et vent dans l'avenir.\n- **Extraction** : sel, sable (réglementée).\n\n## 4. L'importance\n\nProtéines bon marché, emplois, recettes de l'État, échanges.\n\n## 5. Les menaces\n\n- **Surpêche**, filets à petites mailles, bateaux étrangers illégaux.\n- **Pollution** : plastiques, eaux usées, boues minières.\n- **Érosion côtière** : jusqu'à plusieurs mètres par an par endroits.\n- **Piraterie** dans le golfe de Guinée.\n\n**Actions** : repos biologique, mailles réglementaires, épis et rechargement en sable, nettoyage des plages, surveillance, aquaculture, protection des mangroves.\n\n## À retenir\n\n- Bleue veut dire **durable**.\n- Le port, la pêche et le tourisme en sont les piliers.",
+      "exercises": [
+        {
+          "title": "Économie bleue ?",
+          "statement": "a) élever du tilapia ; b) cultiver du coton ; c) décharger un navire ; d) hôtel de plage.",
+          "hint": "Y a-t-il un lien avec l'eau ?",
+          "solution": "a), c) et d) en font partie. b) non.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le repos biologique",
+          "statement": "Pourquoi demander aux pêcheurs d'arrêter un mois par an ? Quelle aide leur proposer ?",
+          "hint": "Que font les poissons pendant ce temps ?",
+          "solution": "Les poissons se reproduisent et grandissent, donc les prises suivantes sont meilleures. On peut proposer une aide financière, un travail de nettoyage payé ou une formation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'étang",
+          "statement": "Un étang reçoit 1 000 alevins à 50 FCFA. 80 % survivent et pèsent 400 g. Aliments et entretien : 250 000 FCFA. Le kilo se vend 1 800 FCFA. Calcule le bénéfice.",
+          "hint": "Calcule la masse vendue.",
+          "solution": "800 × 0,4 = 320 kg, soit 576 000 FCFA. Dépenses : 50 000 + 250 000 = 300 000. Bénéfice : 276 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Togo : transports et télécommunications",
+      "theme": "Une économie en expansion",
+      "summary": "Relier les régions, la sous-région et le monde.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nSi la **RN1** était coupée une semaine, que se passerait-il à Dapaong, à Ouagadougou et au port de Lomé ?\n\n## 1. Les transports\n\n- **Routier** : il domine. La **RN1** (Lomé-Cinkassé, plus de 600 km) est la colonne vertébrale. La **RN2** longe la côte vers le Bénin. Beaucoup de pistes rurales. **Taxis-motos** très nombreux.\n- **Maritime** : port de Lomé.\n- **Aérien** : aéroport international **Gnassingbé Eyadéma** à Lomé ; **ASKY** y a sa base. Aéroport de **Niamtougou** au nord.\n- **Ferroviaire** : lignes anciennes, presque sans voyageurs ; elles servent aux minerais et au clinker.\n\n## 2. Les télécommunications\n\n- **Mobile** : deux grands opérateurs, Yas (ex-Togocom) et Moov Africa.\n- **Paiement mobile** très utilisé.\n- **Internet** : fibre dans les villes, 4G et début de la **5G** ; câbles sous-marins, dont *Equiano*, arrivé en 2022.\n- Radio et télévision.\n\n## 3. Leur importance\n\nVendre et acheter, se soigner, étudier, s'informer, créer des emplois, unir le pays, percevoir des recettes de transit.\n\n## 4. Les efforts\n\n- Élargissement et réhabilitation de la RN1 et de routes régionales.\n- Projet de corridor **Abidjan-Lagos**.\n- Modernisation du port et de l'aéroport.\n- Services publics en ligne, extension du réseau.\n\n## 5. Les défis\n\n- **Accidents** : casque et ceinture insuffisants, surcharge, vitesse.\n- Entretien des routes, embouteillages, pollution.\n- **Fracture numérique** : campagnes mal couvertes, prix élevés.\n- Arnaques en ligne et protection des données.\n\n## À retenir\n\n- RN1 et port : l'axe vital.\n- Le mobile a rapproché les Togolais, mais pas encore tous.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : RN1, ASKY, Equiano, Niamtougou ; câble sous-marin, aéroport du nord, route nord-sud, compagnie aérienne.",
+          "hint": "Quatre paires.",
+          "solution": "RN1 : route nord-sud. ASKY : compagnie aérienne. Equiano : câble. Niamtougou : aéroport du nord.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vitesse",
+          "statement": "Un camion met 14 heures pour parcourir les 640 km de Lomé à Cinkassé. Quelle est sa vitesse moyenne ? Pourquoi est-elle si faible ?",
+          "hint": "Distance ÷ temps.",
+          "solution": "Environ 46 km/h. Causes : relief à Alédjo, traversée des villes, état de la route, contrôles, charge.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rail ou route ?",
+          "statement": "Donne deux arguments pour reconstruire une ligne de chemin de fer Lomé-nord et deux difficultés.",
+          "hint": "Charge, accidents, coût.",
+          "solution": "Pour : transport de grandes quantités avec moins de carburant, moins d'accidents et d'usure des routes. Difficultés : coût énorme, terrains à libérer, montagnes à traverser, trafic suffisant à garantir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Togo : le tourisme",
+      "theme": "Une économie en expansion",
+      "summary": "Potentialités, importance et défis.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn site classé à l'UNESCO, des cascades, des plages, des fêtes uniques : pourquoi si peu de touristes connaissent-ils le Togo ?\n\n## 1. Définition\n\nLe **tourisme** est l'ensemble des activités des personnes qui voyagent hors de leur lieu habituel, pour au moins une nuit et moins d'un an : loisirs, affaires, famille, religion. Il peut être **international** ou **intérieur**.\n\n## 2. Les potentialités\n\n- **Littoral** : plages de Lomé et d'Aného, lac Togo, Togoville, Agbodrafo (Maison des Esclaves), Glidji.\n- **Plateaux** : mont Agou, cascades de Womé et d'Aklowa, forêts, papillons de Kpalimé.\n- **Centre** : parc de Fazao-Malfakassa, faille d'Alédjo.\n- **Kara** : **Koutammakou**, inscrit au patrimoine mondial en **2004** ; Evala ; forges de Tcharé.\n- **Savanes** : grottes de Nok et de Mamproug, parc de la Kéran. La situation de sécurité limite actuellement les visites : on suit les consignes officielles.\n- **Culture** : Epe-Ekpe, Agbogbo-Za, musées, cuisine, artisanat.\n\n## 3. Les caractéristiques\n\n- Tourisme d'**affaires et de conférences** important à Lomé.\n- Visiteurs surtout africains, puis européens.\n- Séjours courts, hôtels concentrés à Lomé.\n\n## 4. Son importance\n\nDevises, emplois (guides, hôtels, artisans, transport), protection du patrimoine, fierté.\n\n## 5. Les enjeux\n\n**Efforts** : palais des congrès, aéroport moderne, visas en ligne, restauration du **palais de Lomé**, rénovation de sites, promotion.\n\n**Défis**\n\n- Accès, eau et propreté des sites.\n- Formation à l'accueil et aux langues.\n- Promotion en ligne.\n- Sécurité.\n- **Tourisme durable** : respecter les habitants, la nature et les enfants. L'**exploitation sexuelle** d'un mineur par un voyageur est un crime à signaler.\n\n## À retenir\n\n- Koutammakou : patrimoine mondial depuis 2004.\n- Un tourisme réussi profite d'abord aux habitants.",
+      "exercises": [
+        {
+          "title": "La région",
+          "statement": "Dans quelle région se trouvent : a) Koutammakou ; b) la cascade de Womé ; c) la Maison des Esclaves d'Agbodrafo ?",
+          "hint": "Nord, ouest, sud.",
+          "solution": "a) Kara ; b) Plateaux ; c) Maritime.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Recettes",
+          "statement": "Un village reçoit 1 200 visiteurs par an. Chacun dépense 6 000 FCFA, dont 40 % restent au village. Combien gagne le village ? Comment augmenter cette part ?",
+          "hint": "40 % du total.",
+          "solution": "7 200 000 × 0,40 = 2 880 000 FCFA. Former des guides locaux, vendre l'artisanat et les repas du village, proposer un hébergement chez l'habitant.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un circuit",
+          "statement": "Propose un circuit de trois jours à partir de Lomé, avec une activité par jour et une règle de respect pour chaque lieu.",
+          "hint": "Côte, montagne, culture.",
+          "solution": "Exemple. Jour 1 : Agbodrafo et Togoville ; demander avant de photographier. Jour 2 : cascade près de Kpalimé ; rapporter ses déchets. Jour 3 : marché et musée de Notsé avec les vestiges de l'Agbogbo ; ne rien prélever sur le site.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

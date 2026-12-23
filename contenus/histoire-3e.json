@@ -1,0 +1,351 @@
+{
+  "course": {
+    "title": "Histoire 3e",
+    "subjectCode": "HG",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel d'histoire : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'impérialisme : définition, causes et moyens d'action",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Comprendre pourquoi et comment l'Europe a conquis l'Afrique.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1880, les Européens contrôlaient à peine un dixième de l'Afrique. En 1914, ils en dominaient environ neuf dixièmes. Que s'est-il passé ?\n\n## 1. Définition\n\nL'**impérialisme** est la politique d'un État qui cherche à dominer d'autres peuples et territoires, par la force, l'économie ou la culture. La **colonisation** en est la forme la plus directe : occupation et administration du pays dominé.\n\n## 2. Un phénomène universel\n\n- Empires antiques : Rome, Perse.\n- Empires **ottoman**, mongol, chinois.\n- Empires africains, comme le Songhaï, qui ont aussi soumis des voisins.\n- **Japon** en Corée (1910).\n- **États-Unis** aux Philippines (1898).\n\nÀ la fin du XIXe siècle, l'impérialisme européen se distingue par son étendue et par les moyens de l'industrie.\n\n## 3. Les causes\n\n- **Économiques** : matières premières pour les usines, débouchés, placement des capitaux.\n- **Démographiques** : population européenne en forte hausse.\n- **Politiques et stratégiques** : prestige, rivalités, ports et routes maritimes.\n- **Idéologiques** : prétendue « mission civilisatrice ». Elle reposait sur une idée **raciste** et fausse, la supériorité des Européens.\n\n## 4. Les acteurs et leurs moyens\n\n- **Explorateurs** : ils dressent des cartes et signent des traités.\n- **Missionnaires** : ils évangélisent, ouvrent écoles et dispensaires, et préparent parfois l'influence de leur pays.\n- **Commerçants et banques** : comptoirs, crédits.\n- **Militaires** : armes modernes, comme la mitrailleuse.\n- **Diplomates** : traités souvent mal traduits.\n\nLa **conférence de Berlin** (novembre 1884 - février 1885) fixe des règles entre Européens pour occuper les côtes et commercer. **Aucun Africain** n'y est représenté.\n\n## À retenir\n\n- Causes : économie, population, puissance, idéologie.\n- Berlin organise la course aux colonies.",
+      "exercises": [
+        {
+          "title": "Quelle cause ?",
+          "statement": "a) Trouver du coton pour les usines. b) Occuper un port avant un rival. c) « Nous devons les civiliser. »",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Économique ; b) stratégique ; c) idéologique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un traité",
+          "statement": "Un chef africain signe un traité rédigé en allemand. L'interprète lui parle d'« amitié ». Le texte dit « protectorat ». Quel problème cela pose-t-il ?",
+          "hint": "Que croit-il avoir signé ?",
+          "solution": "Le chef n'a pas donné un vrai accord, car il ignorait le sens du texte. Le traité a servi à justifier une domination qu'il n'avait pas acceptée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer un succès",
+          "statement": "Donne trois raisons de la conquête rapide de l'Afrique entre 1880 et 1914.",
+          "hint": "Armes, divisions, médecine.",
+          "solution": "La supériorité des armes, les rivalités entre États africains que les Européens ont exploitées, les progrès comme la quinine contre le paludisme, le bateau à vapeur et le télégraphe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les résistances des peuples au Togo",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Causes, formes et foyers de résistance.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe traité du **5 juillet 1884** concernait un petit territoire au bord de la lagune. Pour occuper l'intérieur, les Allemands ont dû combattre pendant des années.\n\n## 1. Les causes des résistances\n\n- Perte de la **liberté** et du pouvoir des chefs.\n- Perte de **terres**.\n- **Impôts** et **travail forcé**.\n- Mépris des coutumes et des lieux sacrés.\n- Violences des soldats.\n\n## 2. Les formes\n\n- **Résistance armée** : embuscades, batailles. Elle peut être celle d'un **peuple** sans roi ou celle d'un **souverain**.\n- **Résistance passive** : refuser l'impôt, fuir vers un autre territoire, travailler lentement, cacher les récoltes.\n- **Résistance culturelle et politique** : garder sa langue et ses rites, écrire des **pétitions**.\n\n## 3. Les foyers au Togo\n\n- **Sud et Plateaux** : combats de **Tové**, près de Kpalimé, en **1895** ; soulèvements en pays akposso.\n- **Nord-ouest** : les **Dagomba** affrontent les Allemands à **Adibo** en décembre **1896** (aujourd'hui au Ghana).\n- **Pays konkomba** : longue résistance à la fin des années 1890.\n- **Pays kabyè** : la montagne sert de refuge ; plusieurs expéditions sont nécessaires.\n\n## 4. Pourquoi ces résistances ont-elles échoué ?\n\n- Armes inégales : arcs et vieux fusils contre fusils modernes.\n- Peuples **divisés** : certains, comme le Tchaoudjo, étaient alliés aux Allemands.\n- Représailles : villages brûlés, chefs emprisonnés ou déportés.\n\nElles n'ont pas été inutiles : elles ont retardé la conquête, montré la dignité des peuples et inspiré les luttes suivantes.\n\n## À retenir\n\n- Résister ne veut pas toujours dire combattre avec des armes.\n- Tové, Adibo, pays konkomba et kabyè : des foyers importants.",
+      "exercises": [
+        {
+          "title": "Armée ou passive ?",
+          "statement": "a) Une embuscade. b) Fuir l'impôt en traversant la frontière. c) Cacher sa récolte. d) Une bataille.",
+          "hint": "Y a-t-il combat ?",
+          "solution": "Armées : a), d). Passives : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Se mettre à la place",
+          "statement": "Tu es un paysan en 1900. Un soldat exige que tu travailles 12 jours sur une route. Quelles sont tes possibilités et leurs risques ?",
+          "hint": "Obéir, fuir, refuser, se plaindre.",
+          "solution": "Obéir : perdre du temps pour son champ. Fuir : abandonner sa famille ou sa terre. Refuser : prison ou coups. Se plaindre ensemble : espérer un changement, avec un risque de sanction.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "« Ceux qui se sont alliés aux colonisateurs étaient tous des traîtres. » Nuance cette phrase.",
+          "hint": "Que savaient-ils à l'époque ?",
+          "solution": "Certains cherchaient des armes contre un ennemi, la paix ou un avantage commercial, sans imaginer la perte totale d'indépendance. « Togolais » n'existait pas encore comme identité commune. On peut critiquer leur choix tout en le comprenant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La résistance des souverains : Na Biema Asabiè et Aja Kpoyizoun",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Deux rois face aux puissances coloniales.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nL'un fut fusillé au nord, l'autre mourut loin des siens, au Gabon. Tous deux refusèrent de perdre leur souveraineté.\n\n## 1. Na Biema Asabiè, roi de Mango\n\n**Qui ?** Le *fémè* (roi) des **Anoufom**, à Sansanné-Mango. *Asabiè* signifie « gaucher ». Il règne à la fin du XIXe siècle, au moment où Allemands, Français et Britanniques convoitent la région.\n\n**Les faits**\n\n- En **1895**, il signe un traité avec la France, puis un traité d'« amitié » avec les Allemands. Pour lui, il s'agit d'accords avec des étrangers de passage, pas d'une soumission.\n- En **1897**, la France reconnaît la ville aux Allemands. Le lieutenant **Thierry** dirige le poste.\n- Thierry l'accuse d'avoir caché le traité signé avec les Français.\n- Le roi est **fusillé** à la fin de 1897. La date donnée est souvent le **2 novembre**, mais une étude récente propose décembre.\n\nSes biens furent emportés en Allemagne. Des musées étudient aujourd'hui leur histoire.\n\n## 2. Aja Kpoyizoun, roi de Tado\n\n**Qui ?** L'**Anyigbafio** (« roi de la terre »), chef religieux et politique des **Aja**. Son pays est coupé en deux par la rivalité entre **Français** (Dahomey) et **Allemands** (Togo).\n\n**Les faits**\n\n- Il entre en contact avec les Français vers 1889.\n- Il refuse de se soumettre. Selon le récit transmis, il jette à terre la canne du représentant de la France.\n- Il est arrêté par un détachement **français** le **9 octobre 1900**, interné à Porto-Novo, puis **déporté au Gabon**, à Ndjolé.\n- Il y meurt en **février 1913**. La version officielle parle de noyade ; des historiens en doutent.\n\n## 3. Points communs\n\n- Deux chefs respectés, pris entre des puissances rivales.\n- Des traités compris de façon différente.\n- Une punition destinée à **faire peur** aux autres.\n\n## À retenir\n\n- Asabiè : fusillé par les Allemands en 1897. Kpoyizoun : déporté par les Français en 1900.\n- Les historiens comparent leurs sources, car elles ne disent pas toujours la même chose.",
+      "exercises": [
+        {
+          "title": "Qui ?",
+          "statement": "a) Roi de Tado. b) Son nom signifie « gaucher ». c) Mort au Gabon. d) Fusillé en 1897.",
+          "hint": "Deux rois.",
+          "solution": "Kpoyizoun : a), c). Asabiè : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un même traité, deux sens",
+          "statement": "Comment un traité pouvait-il être compris autrement par un roi africain et par un officier européen ?",
+          "hint": "Amitié ou souveraineté.",
+          "solution": "Le roi y voyait un accord d'amitié ou de commerce entre égaux, qu'il pouvait signer avec plusieurs partenaires. L'officier y voyait la cession du pays.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Travailler comme un historien",
+          "statement": "Un site affirme que Na Biema Asabiè est mort en 1910 au Gabon. Comment vérifier ?",
+          "hint": "Croiser les sources.",
+          "solution": "Chercher qui a écrit et d'après quelles sources, comparer avec des travaux d'historiens et des archives de l'époque. Ici, plusieurs études s'accordent sur une exécution à Mango en 1897 ; le site a sans doute confondu avec Kpoyizoun.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'exploitation économique des colonies",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Économie de traite, pacte colonial et bilan.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn paysan vend son coton 10 francs. Il rachète 100 francs le tissu fait avec ce coton. Voilà l'économie coloniale.\n\n## 1. Les moyens de mise en valeur\n\n- **Impôt de capitation** : chaque adulte doit payer en argent. Pour en trouver, il cultive des produits à vendre ou travaille pour les Européens.\n- **Travail forcé** : routes, voies ferrées, portage.\n- **Expropriation** : de bonnes terres vont à des compagnies.\n- **Sociétés de commerce**, banques, nouvelles monnaies.\n\n## 2. Le pacte colonial et l'économie de traite\n\n**Pacte colonial** : la colonie fournit des **matières premières** à la métropole et achète ses **produits manufacturés**. Elle ne doit pas lui faire concurrence.\n\n**Économie de traite** : les sociétés européennes achètent les récoltes à bas prix et vendent des marchandises chères dans leurs boutiques.\n\n## 3. Les domaines\n\n- **Agriculture** : cacao, café, coton, arachide, palmier à huile. Les vivres passent au second plan.\n- **Mines** : or, cuivre, diamants.\n- **Industrie** : très faible, limitée à la première transformation.\n- **Commerce** : dominé par de grandes compagnies.\n- **Transports** : chemins de fer **de l'intérieur vers les ports**.\n\n## 4. Le bilan\n\n**Ce qui a été construit** : routes, voies ferrées, ports, hôpitaux, écoles. Mais ces équipements servaient d'abord les intérêts des colonisateurs et ont coûté des vies africaines.\n\n**Ce qui a été détruit ou abîmé** : liberté, terres, artisanat local, équilibre alimentaire, familles séparées, mépris des cultures, frontières qui coupent des peuples.\n\n**Conséquence durable** : des économies tournées vers l'exportation de matières premières.\n\n## À retenir\n\n- Matières premières contre produits manufacturés.\n- Un bilan s'établit pour **tous**, pas seulement pour les constructeurs.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Dans le pacte colonial, la colonie fournit des … et achète des … .",
+          "hint": "Brut et fini.",
+          "solution": "Matières premières ; produits manufacturés.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'impôt",
+          "statement": "Pourquoi l'impôt en argent obligeait-il les paysans à changer leurs cultures ?",
+          "hint": "Où trouver des pièces ?",
+          "solution": "Avant, on échangeait ou l'on produisait pour manger. Pour payer en argent, il fallait vendre du cacao ou du coton, ou travailler pour les Européens, donc cultiver moins de vivres.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aujourd'hui",
+          "statement": "Cite un exemple qui montre que cette économie a laissé des traces, et une action pour en sortir.",
+          "hint": "Cacao, coton, phosphate.",
+          "solution": "Exemple : l'exportation de coton brut et l'importation de vêtements. Action : filer et coudre le coton sur place, comme dans une zone industrielle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Le Togo sous domination allemande (1884-1914)",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Administration, économie et action sociale.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLes Allemands appelaient le Togo leur « **colonie modèle** ». Modèle pour qui ?\n\n## 1. Les débuts\n\nLe **5 juillet 1884**, **Gustav Nachtigal** signe un traité avec les représentants du roi **Mlapa III** de **Togo** (Togoville). Le nom du village devient celui du pays. Les frontières sont fixées avec la France et le Royaume-Uni, surtout en **1897** et **1899**.\n\nLe Togo allemand couvrait environ **87 000 km²**, soit plus que le Togo actuel. Sa partie ouest est aujourd'hui au Ghana.\n\n## 2. L'administration\n\n- **Centrale** : un **gouverneur**, qui dépend de Berlin. Capitales : Baguida, puis **Zébé** (Aného), puis **Lomé** à partir de **1897**.\n- **Régionale** : des **cercles** (Lomé, Aného, Misahöhe, Atakpamé, Kété-Kratchi, Sokodé, Mango), dirigés par des administrateurs, avec des postes et une police.\n- **Locale** : des chefs nommés ou contrôlés.\n\n## 3. L'économie\n\n- **Agriculture** : plantations de cocotiers, palmiers, coton, cacao, teck. Une école d'agriculture à **Notsé**.\n- **Transports** : **wharf** de Lomé (1904) ; chemins de fer Lomé-**Aného** (1905), Lomé-**Kpalimé** (1907), Lomé-**Atakpamé** (vers 1911) ; routes.\n- **Communication** : grande station de radio de **Kamina**, près d'Atakpamé.\n- **Commerce** : maisons allemandes, douanes.\n\nLe budget était souvent équilibré, d'où l'expression « colonie modèle ». Il reposait sur l'**impôt** et le **travail forcé**.\n\n## 4. L'action sociale\n\n- **Santé** : hôpitaux à Aného et Lomé, lutte contre la variole et la maladie du sommeil.\n- **Enseignement** : surtout assuré par les **missions** protestantes et catholiques, souvent en **éwé** dans le sud.\n- **Répression** : prison, chaînes et **coups de fouet** étaient courants.\n\n## À retenir\n\n- 5 juillet 1884 : traité. 1897 : Lomé capitale.\n- Des équipements réels, bâtis au prix de la contrainte.",
+      "exercises": [
+        {
+          "title": "Les dates",
+          "statement": "Associe : 1884, 1897, 1904, 1914 ; wharf de Lomé, fin du Togo allemand, traité de Togoville, Lomé capitale.",
+          "hint": "Dans l'ordre du temps.",
+          "solution": "1884 : traité. 1897 : Lomé capitale. 1904 : wharf. 1914 : fin.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire un réseau",
+          "statement": "Les trois lignes de chemin de fer partent toutes de Lomé. Que transportaient-elles surtout ? Que montre ce tracé ?",
+          "hint": "Dans quel sens allait la richesse ?",
+          "solution": "Cocotiers et coprah vers Aného, cacao de Kpalimé, coton d'Atakpamé, vers le wharf. Le réseau servait l'exportation, pas les échanges entre régions.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "« Colonie modèle »",
+          "statement": "Rédige un paragraphe qui discute cette expression avec deux points de vue.",
+          "hint": "Administrateur et habitant.",
+          "solution": "Exemple : pour l'administration, le budget équilibré, le wharf et les voies ferrées justifiaient ce nom. Pour les habitants soumis à l'impôt, au travail forcé et au fouet, ce n'était pas un modèle. L'expression dit donc surtout le point de vue du colonisateur.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le Togo sous domination française (1914-1960)",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Un territoire sous mandat puis sous tutelle.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nOfficiellement, le Togo n'était pas une colonie française, mais un territoire **confié** à la France. Dans la vie quotidienne, la différence était-elle grande ?\n\n## 1. Le statut\n\n- **1914-1919** : occupation par les Français et les Britanniques.\n- **1919** : partage définitif. L'est (environ les deux tiers) à la France, l'ouest au Royaume-Uni.\n- **1922** : **mandat** de la **Société des Nations (SDN)**.\n- **1946** : **tutelle** de l'**ONU**. La France doit rendre des comptes et préparer le pays à se gouverner. Les habitants peuvent envoyer des **pétitions**.\n\n## 2. L'administration\n\n- **Centrale** : un **commissaire de la République**, à Lomé.\n- **Régionale** : des **cercles** et subdivisions.\n- **Locale** : chefs de canton et de village, chargés de l'impôt et du recrutement.\n- Des **conseils de notables**, à partir de 1922, donnent seulement un avis.\n- L'**indigénat** permettait de punir sans procès. Il est supprimé en **1946**, comme le travail forcé.\n\n## 3. L'économie\n\n- **Agriculture** : café, cacao, coton, palmier.\n- **Transports** : chemin de fer prolongé jusqu'à **Blitta** dans les années 1930, routes vers le nord. Des populations **kabyè et nawdeba** sont installées dans les Plateaux et le Centre pour les travaux et les cultures, parfois de force.\n- **Mines** : préparation de l'exploitation du **phosphate** dans les années 1950.\n- **Commerce** : lié à la France.\n\n## 4. L'action sociale\n\n- **Santé** : hôpital de Lomé, dispensaires, lutte contre la maladie du sommeil avec le docteur **Jamot** et ses équipes en Afrique.\n- **Enseignement** : en **français**. École **Bonnecarrère** à Lomé. Peu d'élèves, encore moins de filles.\n\n## 5. Un refus célèbre\n\nEn **janvier 1933**, les **femmes de Lomé** manifestent contre de nouvelles taxes. Les autorités finissent par reculer, mais la répression fait des victimes.\n\n## À retenir\n\n- Mandat (SDN, 1922), tutelle (ONU, 1946).\n- La tutelle de l'ONU a donné aux Togolais un lieu pour se plaindre.",
+      "exercises": [
+        {
+          "title": "SDN ou ONU ?",
+          "statement": "a) Mandat. b) Tutelle. c) 1922. d) 1946.",
+          "hint": "L'une remplace l'autre.",
+          "solution": "SDN : a), c). ONU : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mandat ou colonie",
+          "statement": "Quelle différence y a-t-il entre une colonie et un territoire sous tutelle ?",
+          "hint": "À qui rend-on des comptes ?",
+          "solution": "La colonie appartient à la métropole. Le territoire sous tutelle est confié à un pays, qui doit rendre des comptes à l'ONU et conduire la population vers l'autonomie ou l'indépendance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Janvier 1933",
+          "statement": "Pourquoi les commerçantes de Lomé ont-elles joué un rôle si important ? Que nous apprend cet événement ?",
+          "hint": "Poids économique, organisation.",
+          "solution": "Elles tenaient le marché et leurs revenus étaient visés par les taxes. Bien organisées, elles pouvaient bloquer la ville. Cela montre que les femmes ont été des actrices de la lutte politique bien avant l'indépendance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les causes de la décolonisation en Afrique",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Facteurs internes et externes.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn **1945**, l'Afrique ne compte que quatre États indépendants. En **1960**, dix-sept pays le deviennent en une seule année !\n\n## 1. Définition\n\nLa **décolonisation** est le processus par lequel un peuple colonisé retrouve son **indépendance**. Elle peut être **négociée** (Ghana, Togo) ou **violente** (Algérie, Kenya, Angola).\n\n## 2. Les facteurs internes\n\n- **Souffrances** : impôts, travail forcé, humiliations, terres prises.\n- **Élites** formées à l'école : enseignants, juristes, médecins, écrivains. **Senghor** et **Césaire** défendent la **négritude**.\n- **Partis politiques** : RDA en 1946, CPP de **Nkrumah**.\n- **Syndicats** : grande grève des cheminots de 1947-1948 en Afrique de l'Ouest.\n- **Églises, journaux**, mouvements d'étudiants, associations de femmes.\n\n## 3. Les facteurs externes\n\n- **La Seconde Guerre mondiale** : des centaines de milliers d'Africains ont combattu pour la liberté des autres. Ils ont vu des Européens vaincus. Au retour, beaucoup sont mal traités : à **Thiaroye** (Sénégal), le 1er décembre **1944**, des tirailleurs qui réclament leur solde sont tués.\n- **La Charte de l'Atlantique** (1941) affirme le droit des peuples à choisir leur gouvernement.\n- **L'ONU** offre une tribune.\n- **États-Unis et URSS**, pour des raisons différentes, critiquent les vieux empires coloniaux.\n- **L'exemple de l'Asie** : l'Inde est indépendante en **1947**. La conférence de **Bandung** (1955) réunit des pays d'Asie et d'Afrique.\n- **Le panafricanisme** : Du Bois, Garvey, Nkrumah. Congrès de Manchester en 1945.\n\n## 4. Des étapes\n\n- 1951 : Libye. 1956 : Maroc, Tunisie, Soudan.\n- **1957 : Ghana**, avec Kwame Nkrumah.\n- 1958 : Guinée, avec Sékou Touré.\n- **1960 : « année de l'Afrique »**, dont le Togo.\n- 1962 : Algérie. 1975 : Angola, Mozambique, Cap-Vert.\n\n## À retenir\n\n- Internes : souffrances, élites, partis, syndicats.\n- Externes : guerre, ONU, grandes puissances, Asie.",
+      "exercises": [
+        {
+          "title": "Interne ou externe ?",
+          "statement": "a) Création de partis africains. b) Indépendance de l'Inde. c) Grève des cheminots. d) Charte de l'Atlantique.",
+          "hint": "En Afrique ou ailleurs ?",
+          "solution": "Internes : a), c). Externes : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les anciens combattants",
+          "statement": "Explique en trois phrases pourquoi la guerre a changé le regard des soldats africains.",
+          "hint": "Ce qu'ils ont vu, fait, reçu.",
+          "solution": "Ils ont combattu à égalité et vu des Européens vaincus et effrayés. On leur a parlé de liberté. À leur retour, ils n'ont pas reçu les mêmes droits ni la même solde, ce qui leur a paru injuste.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Classer les causes",
+          "statement": "Selon toi, les facteurs internes ou externes ont-ils été les plus importants ? Défends ta réponse, puis donne un argument contraire.",
+          "hint": "Il n'y a pas une seule bonne réponse.",
+          "solution": "Exemple : internes, car sans partis, grèves et sacrifices, rien n'aurait bougé. Argument contraire : ces luttes existaient déjà avant 1939, mais c'est l'affaiblissement de l'Europe après la guerre qui les a rendues victorieuses. Les deux se renforcent.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La marche du Togo vers l'indépendance",
+      "theme": "L'impérialisme et ses conséquences en Afrique",
+      "summary": "Partis, élections et rôle de l'ONU.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« Ablodé ! » : liberté, indépendance, en éwé. Le cri a retenti dans tout le pays le **27 avril 1960**.\n\n## 1. Les débuts de la vie politique\n\nAprès **1945**, les Togolais élisent des représentants. Des partis se forment :\n\n- **CUT** (Comité de l'unité togolaise), avec **Sylvanus Olympio** : pour la réunification des Ewé, puis pour l'indépendance.\n- **Juvento** (1951), mouvement de jeunes nationalistes.\n- **PTP** (Parti togolais du progrès, 1946), avec **Nicolas Grunitzky** : pour une évolution progressive avec la France.\n- **UCPN** (Union des chefs et des populations du Nord, 1951) : proche de l'administration, avec des élus du nord.\n\n## 2. Les événements\n\n- **1951-1955** : l'administration favorise les partis progressistes (PTP, UCPN), qui gagnent les élections. Les nationalistes dénoncent des fraudes et des pressions, et boycottent en 1955.\n- **9 mai 1956** : dans le **Togo britannique**, un référendum organisé sous contrôle de l'ONU choisit l'union avec la Côte-de-l'Or, futur **Ghana**.\n- **Août 1956** : le Togo français devient une **république autonome**. Grunitzky est Premier ministre. L'ONU refuse d'y voir la fin de la tutelle.\n- **21 juin 1957** : à **Pya-Hodo**, des manifestants sont tués. Le 21 juin est depuis la **journée des martyrs**.\n- **27 avril 1958** : élections **supervisées par l'ONU**. Les nationalistes gagnent. Olympio devient Premier ministre.\n- **27 avril 1960** : **indépendance**.\n\n## 3. Le rôle de l'ONU\n\n- Elle reçoit des **pétitions** et entend Olympio à New York.\n- Elle envoie des **missions de visite**.\n- Elle exige des élections **contrôlées** en 1958.\n- Elle vote la fin de la tutelle.\n\n## 4. D'autres acteurs\n\n**Augustino de Souza**, **Anani Santos**, des commerçantes, des enseignants, des paysans… L'indépendance fut une œuvre collective.\n\n## À retenir\n\n- 27 avril 1958 : victoire électorale. 27 avril 1960 : indépendance.\n- Le vote surveillé par l'ONU a été décisif.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Indépendance, référendum au Togo britannique, élections supervisées par l'ONU, événements de Pya-Hodo.",
+          "hint": "1956, 1957, 1958, 1960.",
+          "solution": "Référendum (1956), Pya-Hodo (1957), élections (1958), indépendance (1960).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux projets",
+          "statement": "Compare les projets du CUT et du PTP. Quel était leur désaccord ?",
+          "hint": "Vitesse et lien avec la France.",
+          "solution": "Le CUT voulait l'indépendance rapidement. Le PTP voulait une évolution progressive, en gardant un lien étroit avec la France. Ils étaient en désaccord sur le rythme et la forme.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi contrôler ?",
+          "statement": "Pourquoi le contrôle de l'ONU en 1958 a-t-il pu changer le résultat des élections ?",
+          "hint": "Compare avec 1955.",
+          "solution": "Avant, l'administration organisait seule le vote et favorisait certains partis. Avec des observateurs, les listes, la campagne et le dépouillement étaient surveillés, donc les électeurs étaient plus libres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La Première Guerre mondiale au Togo",
+      "theme": "Les deux guerres mondiales et leurs conséquences",
+      "summary": "Une campagne de trois semaines aux longues conséquences.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLa Première Guerre mondiale commence à peine en Europe que l'on se bat déjà… au Togo. C'est l'une des premières victoires des Alliés.\n\n## 1. Les causes au Togo\n\n- Le Togo est **allemand**. Ses voisins, la **Gold Coast** britannique et le **Dahomey** français, deviennent ennemis.\n- La station de radio de **Kamina** relie Berlin à ses colonies et aux navires. Les Alliés veulent la faire taire.\n- Rivalités coloniales : chacun veut agrandir son territoire.\n\nLe gouverneur par intérim, von Doering, propose la **neutralité**. Les Alliés refusent.\n\n## 2. Les étapes (août 1914)\n\n- **6-8 août** : les Français entrent par **Aného** ; les Britanniques occupent **Lomé**, que les Allemands ont quittée sans combattre.\n- **15-16 août** : combat d'**Agbélouvé**.\n- **22 août** : bataille du **Chra**, à Wahala. Les Allemands arrêtent les Alliés, avec de lourdes pertes.\n- **Nuit du 24 au 25 août** : les Allemands détruisent **Kamina**.\n- **26 août** : **capitulation**.\n\nLa plupart des soldats des deux camps étaient des **Africains**, comme les tirailleurs sénégalais. À Wahala, un cimetière rappelle leur mémoire.\n\n## 3. Les conséquences\n\n- Morts, blessés, porteurs recrutés de force, ponts et voies détruits.\n- **Partage** du Togo : provisoire en 1914 et 1916, définitif en **1919**.\n- Peuple **ewé** et d'autres séparés par la nouvelle frontière.\n- Fin de l'empire colonial allemand, puis **mandat** de la SDN.\n\n## 4. Choisir la paix\n\nLa guerre détruit, même pour ceux qui n'ont rien décidé. La **paix** se construit chaque jour :\n\n- **politesse et civilité** : saluer, écouter, s'excuser ;\n- **civisme** : respecter la loi et le bien commun ;\n- **tolérance** : accepter l'autre religion, l'autre ethnie, l'autre avis ;\n- **non-violence** : parler, chercher un médiateur ;\n- **vigilance** : refuser les discours de haine et prévenir un adulte si quelqu'un veut recruter pour la violence.\n\n## À retenir\n\n- Kamina : la cible. 26 août 1914 : la capitulation.\n- Le partage du Togo est la conséquence la plus durable.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) La guerre au Togo a duré quatre ans. b) Kamina était une station de radio. c) La bataille du Chra eut lieu à Lomé.",
+          "hint": "Relis les étapes.",
+          "solution": "a) Faux, moins d'un mois ; b) vrai ; c) faux, à Wahala.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une guerre des autres",
+          "statement": "Pourquoi peut-on dire que des Africains ont combattu dans une guerre qui n'était pas la leur ?",
+          "hint": "Qui a décidé de la guerre ?",
+          "solution": "La guerre est née de rivalités entre États européens. Les soldats et porteurs africains, souvent recrutés sous la contrainte, n'avaient pas choisi d'y participer et n'y ont presque rien gagné.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Résoudre un conflit",
+          "statement": "Deux élèves se battent pour une moquerie sur l'ethnie. Propose une solution en quatre étapes.",
+          "hint": "Séparer, écouter, réparer, prévenir.",
+          "solution": "Séparer et calmer ; écouter chacun sans interrompre ; amener l'auteur de la moquerie à s'excuser et à réparer ; décider ensemble d'une règle de classe, avec l'aide d'un adulte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La Seconde Guerre mondiale, l'ONU et la culture de la paix",
+      "theme": "Les deux guerres mondiales et leurs conséquences",
+      "summary": "Une organisation née d'une catastrophe.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLa Seconde Guerre mondiale (**1939-1945**) a fait environ **60 millions** de morts, dont six millions de Juifs assassinés par les nazis. « Plus jamais ça ! » a dit le monde.\n\n## 1. Pourquoi l'ONU ?\n\nLa **SDN** (1919-1920) n'avait pas su empêcher la guerre : pas d'armée, États-Unis absents, décisions difficiles.\n\nL'**Organisation des Nations unies** naît à **San Francisco** en juin **1945**. Sa Charte entre en vigueur le **24 octobre 1945**. Siège : **New York**. Elle compte **193** États membres. Le Togo y entre le **20 septembre 1960**.\n\n**Buts** : maintenir la paix, développer l'amitié et la coopération, défendre les droits de l'homme.\n\n## 2. Les organes principaux\n\n- **Assemblée générale** : un État, une voix.\n- **Conseil de sécurité** : 15 membres, dont **5 permanents** (États-Unis, Russie, Chine, France, Royaume-Uni) avec droit de **veto**.\n- **Secrétariat**, dirigé par le secrétaire général.\n- **Conseil économique et social**.\n- **Cour internationale de justice**, à La Haye.\n- **Conseil de tutelle**, sans activité depuis 1994.\n\n## 3. Les institutions\n\n- **UNESCO** : éducation, culture. **UNICEF** : enfance. **OMS** : santé.\n- **FAO** : agriculture. **HCR** : réfugiés. **PNUD** : développement.\n- **FMI** et **Banque mondiale** : finances.\n\nLes **Casques bleus** surveillent des cessez-le-feu. Des soldats togolais y ont participé.\n\n## 4. Forces et faiblesses\n\n- **Forces** : lieu de dialogue universel, aide humanitaire, fin de la variole, décolonisation.\n- **Faiblesses** : veto, manque d'argent et de troupes, guerres non empêchées. Aucun pays africain n'est membre permanent du Conseil.\n\n## 5. La paix commence ici\n\n- **Types de conflits** : en soi-même, entre deux personnes, dans un groupe, entre groupes.\n- **Résoudre** : écouter, dire ce que l'on ressent sans accuser, chercher une solution où chacun gagne, faire appel à un médiateur.\n- **Société inclusive** : place égale pour filles et garçons, personnes handicapées, étrangers, minorités.\n\n## À retenir\n\n- ONU : 1945, 193 États, paix et coopération.\n- Cinq membres permanents ont un droit de veto.",
+      "exercises": [
+        {
+          "title": "Quelle institution ?",
+          "statement": "a) Un camp de réfugiés. b) La vaccination mondiale. c) Un site du patrimoine. d) Les droits des enfants.",
+          "hint": "HCR, OMS, UNESCO, UNICEF.",
+          "solution": "a) HCR ; b) OMS ; c) UNESCO ; d) UNICEF.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le veto",
+          "statement": "14 membres du Conseil votent pour une résolution, un membre permanent vote contre. Est-elle adoptée ? Donne un avantage et un inconvénient de cette règle.",
+          "hint": "Que signifie veto ?",
+          "solution": "Non. Avantage : elle évite que l'ONU s'oppose à une grande puissance et provoque une guerre mondiale. Inconvénient : un seul pays peut bloquer la protection d'une population.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Réformer",
+          "statement": "Beaucoup demandent un siège permanent pour l'Afrique. Donne deux arguments pour et une difficulté.",
+          "hint": "Nombre d'États, choix du pays.",
+          "solution": "Pour : l'Afrique réunit plus d'un quart des États membres et beaucoup de décisions la concernent. Difficulté : il faut choisir quel pays la représenterait et obtenir l'accord des cinq permanents actuels.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le Togo, une nation en devenir",
+      "theme": "Le Togo depuis 1960",
+      "summary": "Peuple, nation et vivre ensemble.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo compte une quarantaine d'ethnies, plusieurs religions, un hymne et un drapeau. Qu'est-ce qui en fait **un** peuple ?\n\n## 1. Définitions\n\n- **Ethnie** : groupe qui partage langue, coutumes et souvenirs.\n- **Peuple** : ensemble des personnes qui vivent sous les mêmes lois dans un pays.\n- **Nation** : communauté qui partage une histoire et surtout la **volonté de vivre ensemble**.\n- **État** : territoire, population et institutions reconnus.\n\n## 2. La naissance du peuple togolais\n\nAvant 1884, il y avait des royaumes et des peuples voisins. Le programme retient **1884** comme point de départ : un même territoire commence à se former. Les frontières actuelles datent de 1919. Les épreuves communes et la lutte pour l'indépendance ont ensuite créé un sentiment **national**.\n\nUne nation n'est jamais « finie » : elle se construit chaque jour.\n\n## 3. Repères depuis 1960\n\n- **1960** : indépendance. Sylvanus Olympio dirige le pays ; il est élu président en 1961.\n- **13 janvier 1963** : coup d'État, Olympio est assassiné. Nicolas Grunitzky lui succède.\n- **1967** : prise du pouvoir par l'armée ; le général **Gnassingbé Eyadéma** devient président et le reste jusqu'à sa mort, en **2005**.\n- **1990-1992** : manifestations, conférence nationale (1991), Constitution de la IVe République et retour du multipartisme.\n- **2005** : Faure Gnassingbé lui succède, dans un contexte de crise et de violences.\n- **2009** : création de la Commission vérité, justice et réconciliation, qui rend son rapport en 2012.\n- **2024-2025** : nouvelle Constitution et **Ve République**, à régime parlementaire. Ce changement est défendu par le pouvoir et contesté par l'opposition.\n\n## 4. Vivre ensemble\n\n**Atouts** : mariages mixtes, langues partagées, **parenté à plaisanterie**, fêtes, équipe nationale.\n\n**Dangers** : tribalisme, injustice, rumeurs, discours de haine.\n\n## 5. Prévenir l'extrémisme violent\n\nDes groupes armés menacent le nord du pays depuis 2021-2022. Ils recrutent parfois des jeunes en promettant argent, vengeance ou paradis.\n\n**Alternatives** : éducation, emploi, dialogue entre religions, justice, sport, écoute. **Signes d'alerte** : un proche s'isole, justifie la violence, coupe les liens. On en parle **vite** à un adulte de confiance, sans l'humilier.\n\n## À retenir\n\n- Une nation repose sur la volonté de vivre ensemble.\n- La diversité est une richesse si la justice est la même pour tous.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "Ethnie, nation ou État ? a) Volonté de vivre ensemble. b) Langue et coutumes communes. c) Institutions et territoire.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Nation ; b) ethnie ; c) État.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lutter contre le tribalisme",
+          "statement": "Un camarade ne veut travailler qu'avec des élèves de son ethnie. Que lui dis-tu ?",
+          "hint": "Richesse et justice.",
+          "solution": "Exemple : « Tu te prives d'idées et d'amis. À l'examen comme au travail, tu devras vivre avec tout le monde. Essaie une fois, on verra ce qu'on apprend ensemble. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Qu'est-ce qui unit ?",
+          "statement": "Choisis trois éléments qui unissent les Togolais et classe-les du plus fort au plus faible selon toi. Justifie.",
+          "hint": "Il n'y a pas une seule réponse.",
+          "solution": "Exemple : l'histoire commune (épreuves partagées), les lois et l'école (mêmes droits et mêmes savoirs), le football (émotion forte mais passagère). Une autre réponse bien justifiée convient.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

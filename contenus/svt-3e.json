@@ -1,0 +1,630 @@
+{
+  "course": {
+    "title": "SVT 3e",
+    "subjectCode": "SVT",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de SVT : 20 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les formations géologiques du Togo",
+      "theme": "Géodynamique et géologie du Togo",
+      "summary": "Socle, chaîne de montagnes et bassins.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDe Lomé à Dapaong, le sol passe du sable aux montagnes, puis aux grès plats. Chaque paysage repose sur des roches d'âge différent.\n\n## 1. Vue d'ensemble\n\n![Coupe simplifiée des formations géologiques du Togo](/cours/svt-3e/geologie.svg)\n\nDu nord-ouest au sud-est, on trouve :\n\n- le **craton ouest-africain** (socle éburnéen, ou birimien) : à l'extrême nord-ouest, vers Dapaong. C'est la partie la plus ancienne, environ **2 milliards d'années**. Granites, gneiss, migmatites.\n- le **bassin des Volta** : roches sédimentaires peu déformées, dans la plaine de l'Oti. Grès, argilites, calcaires, phosphates.\n- la **chaîne des Dahoméyides** : ancienne chaîne de montagnes, formée il y a environ **600 millions d'années**.\n- le **bassin sédimentaire côtier** : au sud, le plus jeune, moins de **100 millions d'années** environ. Sables, argiles, calcaires, phosphates.\n\n## 2. La chaîne des Dahoméyides\n\nD'ouest en est :\n\n- l'unité du **Buem** : schistes, grès, roches volcaniques, minerai de fer de Bandjéli ;\n- l'unité de l'**Atacora** : quartzites et micaschistes. Elle forme les montagnes du Togo ;\n- le complexe de **Kabyè, Sotouboua, Anié et Agou** : roches sombres et denses, venues de la profondeur (gabbros, serpentinites) ;\n- la **plaine bénino-togolaise** : gneiss, migmatites, granites.\n\n## 3. Comment s'est-elle formée ?\n\nDeux blocs se sont rapprochés. Un ancien océan s'est refermé, puis les blocs sont entrés en **collision**. Les roches ont été plissées et métamorphisées. L'érosion a ensuite usé la montagne : le mont **Agou** n'atteint plus que **986 m**.\n\n## 4. Lire une carte géologique\n\nChaque **couleur** représente un type de roche ou un âge. On lit d'abord le titre, la légende et l'échelle.\n\n## À retenir\n\n- Du nord-ouest au sud-est : craton, bassin des Volta, chaîne, plaine, bassin côtier.\n- Les roches les plus jeunes sont au sud.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Où trouve-t-on : a) des quartzites en montagne ; b) des sables et phosphates près de la mer ; c) le socle le plus ancien ?",
+          "hint": "Trois ensembles.",
+          "solution": "a) Unité de l'Atacora ; b) bassin sédimentaire côtier ; c) craton, à l'extrême nord-ouest.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'ordre des âges",
+          "statement": "Range du plus ancien au plus récent : bassin côtier, chaîne des Dahoméyides, craton.",
+          "hint": "2 milliards, 600 millions, moins de 100 millions.",
+          "solution": "Craton, chaîne des Dahoméyides, bassin côtier.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une montagne usée",
+          "statement": "La chaîne togolaise fut peut-être aussi haute que l'Himalaya. Pourquoi est-elle si basse aujourd'hui ? Quel indice prouve qu'elle fut une grande chaîne ?",
+          "hint": "Érosion, roches de profondeur.",
+          "solution": "L'érosion l'a usée pendant des centaines de millions d'années. On trouve en surface des roches plissées et métamorphiques, qui se sont formées en profondeur sous une chaîne de collision.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "L'intérêt économique des formations géologiques",
+      "theme": "Géodynamique et géologie du Togo",
+      "summary": "Utiliser les roches sans détruire.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLe ciment d'une maison, l'engrais d'un champ, la bague d'un mariage : tout vient du sous-sol.\n\n## 1. Les ressources du Togo\n\n- **Phosphates** : Hahotoé-Kpogamé (bassin côtier), exploités ; réserves à Bassar.\n- **Calcaire** : Tabligbo, pour le ciment.\n- **Fer** : Bandjéli.\n- **Marbre** : Gnaoulou, Pagala.\n- **Manganèse** : Nayéga, dans les Savanes.\n- **Or** : petites quantités, extraites souvent de façon artisanale.\n- **Sable, gravier, argile, granite, gneiss, quartzite** : partout.\n\n## 2. Leurs utilisations\n\n- **Génie civil** : routes, ponts, maisons, chaux, peintures.\n- **Industrie** : ciment (calcaire et argile), **engrais** et **acide phosphorique** (phosphates).\n- **Médecine** : plâtre (gypse), poudres et pansements digestifs à base d'argile.\n- **Bijouterie** : or, pierres.\n\n## 3. Les conséquences néfastes\n\n- **Milieu** : forêts détruites, sols stériles, érosion, eaux et mer polluées par les boues.\n- **Santé** : poussières et maladies des poumons ; excès de **fluor** dans l'eau près de certaines mines, qui tache et abîme les dents ; accidents.\n- **Société** : perte de terres, conflits fonciers, départ des habitants.\n\n## 4. Gérer durablement\n\nCes ressources sont **non renouvelables**. On doit :\n\n- étudier l'impact avant d'exploiter ;\n- transformer sur place pour créer des emplois ;\n- traiter les rejets, arroser les pistes, équiper les ouvriers ;\n- indemniser et associer les habitants ;\n- **remettre en état** : reboucher, remettre la terre, reboiser.\n\n## À retenir\n\n- Phosphate et calcaire sont les deux grandes ressources exploitées.\n- Exploiter oblige à réparer.",
+      "exercises": [
+        {
+          "title": "La ressource",
+          "statement": "Quelle roche ou minerai sert à fabriquer : a) l'acide phosphorique ; b) le ciment ; c) le plâtre ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Phosphate ; b) calcaire et argile ; c) gypse.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Une mine a 60 millions de tonnes de réserves et extrait 1,5 million de tonnes par an. Combien de temps durera-t-elle ? Et si l'on double l'extraction ?",
+          "hint": "Division.",
+          "solution": "40 ans. En doublant : 20 ans.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une affiche",
+          "statement": "Prépare le texte d'une affiche de sensibilisation sur l'exploitation du sable : un titre, deux dangers, deux solutions.",
+          "hint": "Court et frappant.",
+          "solution": "Exemple : « Le sable part, la côte aussi ! » Dangers : érosion des plages, trous où l'on se noie. Solutions : respecter les zones autorisées, remplacer une partie du sable par du concassé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La pollution de l'eau",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Origines, conséquences et solutions.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne eau **claire** n'est pas toujours une eau **potable**. Un verre peut contenir des milliers de microbes invisibles.\n\n## 1. Les polluants de l'eau\n\n- **Solides** : sachets, bouteilles, piles, ordures.\n- **Liquides** : eaux usées, vidanges de fosses et d'huiles, détergents, engrais, pesticides.\n- **Gazeux** : oxydes de soufre et d'azote, qui se dissolvent dans la pluie et donnent des **pluies acides**.\n\n## 2. Leurs origines\n\n- **Humaine** : ménages, agriculture, industrie, mines, hôpitaux, transports.\n- **Naturelle** : volcans, incendies dus à la foudre, minéraux du sous-sol (fluor, arsenic).\n\n## 3. Les conséquences pour la santé\n\n- **Maladies du péril fécal** (eau souillée par des excréments) : choléra, typhoïde, dysenterie, diarrhées, vers.\n- **Maladies liées à un vecteur qui vit dans l'eau** : paludisme (moustique), **bilharziose** (petit escargot).\n- **Intoxications** par les pesticides et les métaux lourds, concentrés dans la chaîne alimentaire.\n\nL'excès d'engrais provoque aussi l'**eutrophisation** : les algues pullulent, consomment l'oxygène en se décomposant et les poissons meurent.\n\n## 4. Les solutions\n\n- **Potabiliser** : faire **bouillir** à gros bouillons au moins une minute, ou filtrer puis ajouter la dose de chlore indiquée, ou exposer l'eau claire en bouteille transparente au soleil pendant six heures.\n- Construire latrines et points d'eau protégés, éloignés l'un de l'autre.\n- Gérer les dépotoirs, traiter les eaux usées.\n- Contrôler les produits agricoles et interdire la pêche au poison.\n\n## À retenir\n\n- Claire ne veut pas dire potable.\n- Latrines, lavage des mains, eau traitée : trois barrières.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Péril fécal, vecteur ou intoxication ? a) choléra ; b) bilharziose ; c) pesticide dans le poisson ; d) typhoïde.",
+          "hint": "Microbe, animal ou produit ?",
+          "solution": "a) Péril fécal ; b) vecteur ; c) intoxication ; d) péril fécal.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le puits",
+          "statement": "Un puits est à 5 m d'une latrine, en contrebas. Pourquoi est-ce dangereux ? Propose deux solutions.",
+          "hint": "Où va l'eau d'infiltration ?",
+          "solution": "Les microbes descendent avec l'eau vers le puits. Il faut éloigner la latrine (15 à 30 m au moins et en aval), protéger le puits par une margelle et un couvercle, et traiter l'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquêter",
+          "statement": "Vingt cas de diarrhée apparaissent en une semaine. 18 malades boivent au marigot A, 2 au forage B. 100 personnes utilisent A et 200 utilisent B. Calcule la fréquence dans chaque groupe et conclus.",
+          "hint": "Malades ÷ utilisateurs.",
+          "solution": "A : 18 % ; B : 1 %. Le marigot A est très suspect. Il faut en interdire l'usage, analyser l'eau et traiter les malades.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La commande nerveuse du mouvement",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Système nerveux, réflexes et drogues.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTu touches une marmite brûlante : ta main se retire **avant** que tu sentes la douleur. Qui a donné l'ordre ?\n\n## 1. Le système nerveux\n\n- **Central** : l'**encéphale** (cerveau, cervelet, bulbe rachidien) et la **moelle épinière**.\n- **Périphérique** : les **nerfs** crâniens et rachidiens.\n\n**Protections** : les os (crâne, vertèbres), les **méninges** et le **liquide céphalo-rachidien**.\n\n## 2. Actes volontaires et involontaires\n\n- **Volontaire** : écrire, parler. Centre : le **cerveau**.\n- **Involontaire (réflexe)** : retirer sa main, cligner des yeux. Centres : **moelle épinière**, bulbe. Le **cervelet** règle l'équilibre.\n\n**Deux sortes de réflexes :**\n\n- **innés** : présents dès la naissance (téter, cligner) ;\n- **conditionnels** : acquis par apprentissage. Le chien de **Pavlov** salivait au son d'une cloche. Conduire un vélo en fait partie.\n\n## 3. L'arc réflexe\n\n![Trajet de l'influx nerveux dans un réflexe](/cours/svt-3e/arc-reflexe.svg)\n\n**Récepteur** (peau) → **nerf sensitif** → **centre nerveux** (moelle) → **nerf moteur** → **effecteur** (muscle).\n\nLe message s'appelle l'**influx nerveux**. Il circule dans un seul sens.\n\n## 4. Les drogues\n\nElles agissent sur le cerveau.\n\n- **Licites** : alcool, tabac, café. Autorisées ne veut pas dire sans danger.\n- **Illicites** : chanvre indien (cannabis), cocaïne, et **tramadol** détourné de son usage médical.\n\n**Effets** : réflexes ralentis, perte d'équilibre, hallucinations, insomnie, **dépendance**. **Conséquences** : accidents, échec scolaire, violence, maladies.\n\nUne personne dépendante est **malade** : elle a besoin de soins et de soutien, pas de mépris. Si quelqu'un a pris une substance et ne se réveille pas ou respire mal, appelle les secours et ne le laisse pas seul.\n\n## À retenir\n\n- Récepteur, nerf sensitif, centre, nerf moteur, effecteur.\n- Cerveau : volontaire. Moelle : réflexe.",
+      "exercises": [
+        {
+          "title": "Volontaire ou réflexe ?",
+          "statement": "a) Lever la main pour répondre. b) Éternuer. c) Cligner devant une poussière. d) Dessiner.",
+          "hint": "Est-ce que tu décides ?",
+          "solution": "Volontaires : a), d). Réflexes : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une blessure",
+          "statement": "Après un accident, la moelle épinière d'un homme est coupée au milieu du dos. Il ne peut plus bouger les jambes, mais bouge les bras. Explique.",
+          "hint": "Par où passe l'ordre du cerveau ?",
+          "solution": "Les ordres du cerveau descendent par la moelle. Ils n'arrivent plus sous la coupure, donc aux jambes. Les nerfs des bras partent plus haut.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Alcool au volant",
+          "statement": "Un conducteur sobre réagit en 1 s, un conducteur ivre en 1,8 s. À 72 km/h, quelle distance parcourt chacun avant de freiner ? Conclus.",
+          "hint": "72 km/h = 20 m/s.",
+          "solution": "20 m et 36 m : 16 m de plus. Cela suffit pour renverser un enfant. On ne conduit pas après avoir bu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'œil et la vision",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Structure, fonctionnement et défauts de l'œil.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTa voisine plisse les yeux pour lire au tableau. Elle n'est pas moins intelligente : elle a peut-être besoin de lunettes.\n\n## 1. La structure\n\n![Coupe simplifiée de l'œil](/cours/svt-3e/oeil.svg)\n\n- **Protection** : paupières, cils, sourcils, glandes lacrymales.\n- **Muscles** : ils orientent l'œil.\n- **Trois enveloppes** : **sclérotique** (blanche, protège), **choroïde** (nourrit), **rétine** (sensible à la lumière).\n- **Milieux transparents** : cornée, humeur aqueuse, **cristallin**, humeur vitrée.\n- **Iris** coloré, percé de la **pupille**.\n- **Nerf optique** : il conduit le message au cerveau.\n\n## 2. Le fonctionnement\n\n1. La lumière traverse les milieux transparents, qui la font **converger**.\n2. L'image se forme sur la **rétine**, **renversée**.\n3. Le nerf optique transmet, et le **cerveau** interprète.\n\n- **Accommodation** : le cristallin se bombe pour voir de près.\n- **Adaptation** : la pupille se ferme en pleine lumière et s'ouvre dans l'ombre.\n\n**Œil et appareil photo** : cristallin = objectif ; iris = diaphragme ; rétine = capteur.\n\n## 3. Les défauts\n\n- **Myopie** : voit mal de **loin** ; image en avant de la rétine. Verres **divergents**.\n- **Hypermétropie** : image en arrière ; fatigue de près. Verres **convergents**.\n- **Presbytie** : avec l'âge, on voit mal de près. Verres convergents ou progressifs.\n- **Astigmatisme** : image déformée. Verres **cylindriques**.\n- **Daltonisme** : confusion de couleurs, héréditaire. Pas de guérison.\n\n## 4. Hygiène\n\n- Lire avec une bonne lumière, faire des pauses devant les écrans.\n- Porter des lunettes de protection pour souder ou meuler.\n- Ne jamais regarder le Soleil.\n- Pas de goutte dans l'œil sans avis médical. Une vision qui baisse d'un coup est une **urgence**.\n\n## À retenir\n\n- La rétine capte, le cerveau voit.\n- Myope : divergent. Hypermétrope : convergent.",
+      "exercises": [
+        {
+          "title": "Le rôle",
+          "statement": "a) cristallin ; b) rétine ; c) iris ; d) nerf optique.",
+          "hint": "Converger, capter, régler, transmettre.",
+          "solution": "a) Fait converger ; b) reçoit l'image ; c) règle la lumière ; d) transmet au cerveau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel défaut ?",
+          "statement": "a) Afi lit bien son livre, mais pas le tableau. b) Son grand-père éloigne son journal pour lire. Donne le défaut et le verre.",
+          "hint": "Loin ou près ?",
+          "solution": "a) Myopie, verres divergents. b) Presbytie, verres convergents.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Entrer au cinéma",
+          "statement": "En entrant dans une salle sombre, on ne voit rien, puis on distingue les sièges. Explique.",
+          "hint": "Que fait la pupille ? La rétine ?",
+          "solution": "La pupille s'agrandit et laisse entrer plus de lumière. Puis la rétine devient peu à peu plus sensible, ce qui prend plusieurs minutes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La peau",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Structure, fonctions, maladies et hygiène.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nC'est le plus grand organe du corps : près de 2 m² chez l'adulte. Et sa couleur naturelle est une **protection**.\n\n## 1. La structure\n\n- **Épiderme** : couche superficielle. Il se renouvelle sans cesse et contient la **mélanine**, pigment qui protège du soleil.\n- **Derme** : vaisseaux, nerfs, glandes **sudoripares** (sueur) et **sébacées** (sébum), racines des poils.\n- **Hypoderme** : graisse.\n\n## 2. Les fonctions\n\n- **Protéger** : barrière contre microbes, chocs et UV.\n- **Sentir** : contact, chaleur, froid, douleur.\n- **Régler la température** : la sueur refroidit en s'évaporant.\n- **Excréter** : eau, sels, un peu d'urée.\n- **Fabriquer la vitamine D** au soleil.\n- **Mettre en réserve** des graisses.\n\n## 3. Les maladies\n\n- **Gale** : un acarien, le sarcopte. Démangeaisons, surtout la nuit. Très contagieuse : on traite toute la famille.\n- **Teigne** : des champignons, au cuir chevelu.\n- **Allergies** : boutons, rougeurs. Un gonflement du visage avec difficulté à respirer est une **urgence**.\n- **Cancers** : dus notamment à l'excès d'UV. Les personnes **albinos** sont très exposées.\n\n## 4. La dépigmentation\n\nCertains produits éclaircissants contiennent du **mercure**, de l'**hydroquinone** ou des **corticoïdes**. Ils détruisent la mélanine.\n\n**Conséquences** : brûlures, taches, vergetures, peau qui cicatrise mal, infections, maladies des reins, risque de cancer.\n\nAucune peau n'est « meilleure » qu'une autre. Une peau saine est une belle peau.\n\n## 5. Hygiène\n\nSe laver avec de l'eau propre et un savon doux, sécher les plis, ne pas partager serviettes et rasoirs, se protéger du soleil fort.\n\n## À retenir\n\n- Épiderme, derme, hypoderme.\n- La mélanine protège : ne la détruis pas.",
+      "exercises": [
+        {
+          "title": "La fonction",
+          "statement": "Quelle fonction de la peau : a) la sueur coule quand on court ; b) on sent une épine ; c) les microbes n'entrent pas ?",
+          "hint": "Trois fonctions.",
+          "solution": "a) Régulation de la température ; b) sensibilité ; c) protection.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La gale",
+          "statement": "Un élève a la gale. Pourquoi faut-il traiter toute la famille et laver les draps ?",
+          "hint": "Comment se transmet l'acarien ?",
+          "solution": "L'acarien passe par contact de peau et par le linge. Si un seul est traité, les autres le contaminent de nouveau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Répondre à une publicité",
+          "statement": "« Cette crème te rendra plus claire et plus belle en 7 jours. » Donne deux arguments scientifiques et un argument personnel contre.",
+          "hint": "Mélanine, composition.",
+          "solution": "Elle détruit la mélanine qui protège des UV, et peut contenir des produits toxiques qui passent dans le sang. Argument personnel : la beauté ne dépend pas de la clarté de la peau.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les microbes pathogènes et les microbes utiles",
+      "theme": "L'Homme et sa santé",
+      "summary": "Classer, comprendre l'infection et la prévenir.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nSans microbes, pas de pain, de bière, de yaourt ni de sols fertiles. Tous ne sont pas nos ennemis !\n\n## 1. Quatre groupes\n\n- **Protozoaires** : une seule cellule avec noyau. Paramécie, plasmodium.\n- **Bactéries** : une cellule sans vrai noyau. Vibrion du choléra, bacille de Koch.\n- **Champignons microscopiques** : levure, moisissures.\n- **Virus** : beaucoup plus petits. Ils ne se multiplient que **dans une cellule vivante**. VIH, coronavirus.\n\n## 2. Microbes pathogènes\n\nPlasmodium (paludisme), bacille de Koch (tuberculose), gonocoque (gonococcie), vibrion (choléra), VIH (SIDA), SARS-CoV-2 (COVID-19).\n\n## 3. Microbes utiles\n\n- **Levure** : fermentation **alcoolique**. Pain, tchoukoutou.\n- **Bacilles lactiques** : fermentation **lactique**. Yaourt, pâte de maïs fermentée.\n- **Azotobacter, nitrobacter** : ils enrichissent le sol en azote utilisable.\n- ***Penicillium*** : il produit la **pénicilline**, premier antibiotique, découvert par Fleming en 1928.\n\n## 4. Les étapes d'une infection\n\n1. **Contamination** : le microbe entre par une plaie, la bouche, le nez, les organes génitaux.\n2. **Incubation** : il se multiplie, sans signes.\n3. **Maladie** : les signes apparaissent.\n\nIl agit par sa **virulence** (il se multiplie : généralisée dans le sang, c'est la **septicémie**) ou par son **pouvoir toxique** (il produit une **toxine**, comme dans le tétanos).\n\n## 5. Prévenir\n\n- **Asepsie** : **empêcher** l'arrivée des microbes (matériel stérile).\n- **Antisepsie** : **détruire** ceux qui sont présents (alcool, eau de Javel diluée, Bétadine).\n- **Conserver les aliments** : séchage, salaison, fumage, froid, stérilisation.\n- **Hygiène** et vaccination.\n\n**Antibiotique** : contre les bactéries, **jamais** contre les virus, et seulement sur ordonnance.\n\n## À retenir\n\n- Asepsie : prévenir. Antisepsie : détruire.\n- Un virus a besoin d'une cellule pour se multiplier.",
+      "exercises": [
+        {
+          "title": "Le groupe",
+          "statement": "a) VIH ; b) levure ; c) plasmodium ; d) bacille de Koch.",
+          "hint": "Un de chaque groupe.",
+          "solution": "a) Virus ; b) champignon ; c) protozoaire ; d) bactérie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Asepsie ou antisepsie ?",
+          "statement": "a) Stériliser une pince. b) Désinfecter une plaie. c) Porter des gants stériles.",
+          "hint": "Avant ou après l'arrivée des microbes ?",
+          "solution": "a) Asepsie ; b) antisepsie ; c) asepsie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Multiplication",
+          "statement": "Une bactérie se divise toutes les 20 minutes. Combien y en a-t-il après 4 heures, en partant d'une seule ? Quelle leçon en tirer pour un plat laissé au chaud ?",
+          "hint": "4 h = 12 divisions.",
+          "solution": "2¹² = 4 096. Un plat contaminé devient vite dangereux : il faut le garder au frais ou bien le réchauffer et le manger rapidement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le paludisme : cycles et lutte",
+      "theme": "L'Homme et sa santé",
+      "summary": "Cycle du moustique, cycle du plasmodium et prévention.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPour vaincre un ennemi, il faut connaître sa vie. Le paludisme en a deux : celle du moustique et celle du parasite.\n\n## 1. Signes\n\nFièvre, frissons, sueurs, maux de tête, fatigue, perte d'appétit, courbatures.\n\n**Neuropaludisme** : le cerveau est atteint. Convulsions, délire, perte de conscience. C'est une **urgence** : hôpital immédiatement. Ce n'est ni de la sorcellerie, ni de la folie.\n\n## 2. Cycle du moustique\n\n**Œuf → larve → nymphe → adulte**, en une à deux semaines. Les trois premiers stades vivent dans l'**eau stagnante**. Seule la **femelle** pique.\n\n## 3. Cycle du plasmodium\n\n![Cycle du plasmodium entre l'Homme et l'anophèle](/cours/svt-3e/plasmodium.svg)\n\n**Chez l'Homme :**\n\n1. L'anophèle injecte le parasite avec sa salive.\n2. Il se multiplie dans le **foie**.\n3. Il envahit les **globules rouges**, s'y multiplie et les fait éclater. Chaque éclatement provoque la fièvre.\n4. Certains parasites deviennent des formes **sexuées**.\n\n**Chez l'anophèle :**\n\n5. Il les avale en piquant un malade.\n6. La fécondation a lieu dans son estomac.\n7. Les nouveaux parasites gagnent les **glandes salivaires**.\n\nL'anophèle est donc plus qu'un transporteur : le parasite s'y reproduit.\n\n## 4. Lutter à chaque étape\n\n- **Larves** : vider ou couvrir l'eau, curer les caniveaux, élever des poissons mangeurs de larves.\n- **Adultes** : moustiquaire imprégnée, grillages, insecticide.\n- **Parasite** : test rapide, puis **traitement complet** prescrit, à base d'artémisinine. Pas d'automédication.\n- **Prévention** : médicaments pour femmes enceintes et jeunes enfants, vaccins pour les enfants.\n\n## À retenir\n\n- Foie, globules rouges, anophèle.\n- Casser un seul maillon suffit à arrêter le cycle.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Remets dans l'ordre : nymphe, adulte, œuf, larve. Quels stades vivent dans l'eau ?",
+          "hint": "Le dernier vole.",
+          "solution": "Œuf, larve, nymphe, adulte. Les trois premiers vivent dans l'eau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi l'anémie ?",
+          "statement": "Pourquoi le paludisme rend-il pâle et fatigué ?",
+          "hint": "Quelles cellules sont détruites ?",
+          "solution": "Il détruit des globules rouges, qui transportent le dioxygène. Le corps en manque : c'est l'anémie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Agir en sept jours",
+          "statement": "Pourquoi conseille-t-on de vider les récipients d'eau au moins une fois par semaine ?",
+          "hint": "Durée du cycle du moustique.",
+          "solution": "Il faut une à deux semaines pour passer de l'œuf à l'adulte. En vidant chaque semaine, on détruit œufs, larves et nymphes avant qu'ils ne volent.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'immunité",
+      "theme": "L'Homme et sa santé",
+      "summary": "Défenses naturelles, vaccins et sérums.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nCelui qui a eu la rougeole ne l'attrape en général plus. Son corps se **souvient**.\n\n## 1. L'immunité naturelle\n\nElle existe dès la naissance et agit contre tous les microbes.\n\n- **Barrières** : peau, muqueuses, larmes, salive.\n- **Phagocytose** : certains globules blancs avalent et digèrent les microbes. La rougeur, la chaleur et le gonflement d'une plaie en sont le signe.\n\n## 2. L'immunité spécifique\n\n- **Antigène** : tout élément reconnu comme étranger.\n- **Anticorps** : substance fabriquée par des globules blancs, les **lymphocytes B**. Chaque anticorps est **spécifique** d'un antigène.\n- **Lymphocytes T** : ils détruisent les cellules infectées ou dirigent la défense.\n- **Mémoire** : au deuxième contact, la réponse est plus rapide et plus forte.\n\nLe **VIH** détruit des lymphocytes T : l'organisme ne se défend plus.\n\n## 3. Vaccin et sérum\n\n- **Vaccin** : contient un antigène rendu inoffensif (microbe atténué ou tué, fragment, ou instructions pour en fabriquer un). Le corps fabrique **lui-même** ses anticorps. **Préventif**, lent à agir, **durable**.\n- **Sérum** : contient des **anticorps** tout prêts. **Curatif**, agit **vite**, mais protection **courte**. Exemple : sérum antitétanique après une plaie sale, sérum contre le venin de serpent.\n\n## 4. Le calendrier vaccinal\n\nDès la naissance : BCG et polio. Puis, dans les premiers mois : diphtérie, tétanos, coqueluche, hépatite B, pneumocoque… Vers 9 mois : rougeole et fièvre jaune. Certains vaccins demandent des **rappels**. Le centre de santé donne le calendrier à jour : garde le carnet.\n\nLa vaccination a permis de faire disparaître la **variole** dans le monde (1980).\n\n## À retenir\n\n- Vaccin : antigène, préventif, durable. Sérum : anticorps, curatif, court.",
+      "exercises": [
+        {
+          "title": "Vaccin ou sérum ?",
+          "statement": "a) Agit tout de suite. b) Protège pendant des années. c) Contient des anticorps. d) Se fait avant la maladie.",
+          "hint": "Deux et deux.",
+          "solution": "Sérum : a), c). Vaccin : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une plaie sale",
+          "statement": "Kossi se blesse avec un clou rouillé. Il n'a jamais été vacciné. L'infirmier lui donne un sérum **et** un vaccin. Pourquoi les deux ?",
+          "hint": "Rapide et durable.",
+          "solution": "Le sérum le protège immédiatement avec des anticorps. Le vaccin prépare une protection longue, qui met du temps à s'installer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Protéger les autres",
+          "statement": "Un nouveau-né trop jeune pour être vacciné contre la rougeole est mieux protégé si tout le monde autour de lui l'est. Explique.",
+          "hint": "Le microbe a-t-il encore un chemin ?",
+          "solution": "Si presque tous sont vaccinés, le virus ne trouve plus de personnes à infecter et n'arrive pas jusqu'au bébé. C'est la protection collective.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La digestion",
+      "theme": "Nutrition et alimentation",
+      "summary": "Du repas au sang.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nMâche longtemps un morceau de pain : il devient sucré. La digestion a déjà commencé.\n\n## 1. L'appareil digestif\n\n- **Tube digestif** : bouche, pharynx, œsophage, estomac, intestin grêle, gros intestin, rectum, anus.\n- **Glandes** : salivaires, foie, pancréas, glandes de l'estomac et de l'intestin.\n\n## 2. Deux actions\n\n- **Mécanique** : mastication, déglutition, brassage, progression.\n- **Chimique** : des **enzymes** coupent les grosses molécules en petites. Une enzyme est **spécifique** et agit à environ 37 °C.\n\n## 3. Les transformations\n\n- **Bouche** : l'**amylase salivaire** transforme l'**amidon** en **maltose**.\n- **Estomac** : la **pepsine**, en milieu acide, commence à couper les **protéines**.\n- **Intestin grêle** :\n  - amylase et maltase : amidon et maltose → **glucose** ;\n  - **lipases** : lipides → **acides gras et glycérol**. La **bile** du foie les disperse d'abord en gouttelettes ; elle ne contient pas d'enzyme ;\n  - protéases : protéines → **acides aminés**.\n\nL'eau, les sels minéraux et les vitamines n'ont pas besoin d'être digérés. Les **fibres** ne le sont pas, mais elles facilitent le transit.\n\n## 4. L'absorption\n\nElle a lieu dans l'**intestin grêle**, grâce à des millions de **villosités** : paroi fine, grande surface, nombreux vaisseaux.\n\n- **Voie sanguine** : eau, sels, glucose, acides aminés, vitamines B et C. Ils passent par le **foie**.\n- **Voie lymphatique** : la plus grande partie des graisses et des vitamines A, D, E, K.\n\n**Assimilation** : les cellules utilisent les nutriments pour l'énergie, la construction ou les **réserves** (glycogène, graisses).\n\n## 5. Hygiène\n\nMâcher, se brosser les dents deux fois par jour, manger varié, boire, bouger, éviter l'alcool.\n\n## À retenir\n\n- Glucose, acides aminés, acides gras et glycérol.\n- Absorption : intestin grêle.",
+      "exercises": [
+        {
+          "title": "Le résultat",
+          "statement": "En quoi sont transformés : a) l'amidon ; b) les protéines ; c) les lipides ?",
+          "hint": "Trois nutriments.",
+          "solution": "a) Glucose ; b) acides aminés ; c) acides gras et glycérol.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'expérience",
+          "statement": "Deux tubes contiennent de l'amidon à 37 °C. Tube 1 : eau. Tube 2 : salive. Après 20 minutes, l'eau iodée bleuit le tube 1, pas le tube 2. Conclus.",
+          "hint": "Qu'est devenu l'amidon ?",
+          "solution": "Dans le tube 2, l'amidon a disparu : la salive l'a transformé. Le tube 1 est le témoin : il montre que l'eau seule ne le transforme pas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Température",
+          "statement": "On refait l'expérience avec de la salive bouillie : l'eau iodée bleuit. Et avec de la salive à 0 °C : elle bleuit aussi, mais plus après réchauffement à 37 °C. Explique.",
+          "hint": "Détruite ou endormie ?",
+          "solution": "L'ébullition détruit l'enzyme définitivement. Le froid ne fait que la bloquer : elle reprend son action quand on la réchauffe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La circulation sanguine",
+      "theme": "Nutrition et alimentation",
+      "summary": "Sang, cœur, vaisseaux et groupes sanguins.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTon cœur bat environ 100 000 fois par jour sans jamais se reposer longtemps.\n\n## 1. Le sang\n\n- **Plasma** : liquide qui transporte nutriments et déchets.\n- **Globules rouges** : ils transportent le **dioxygène** grâce à l'**hémoglobine**.\n- **Globules blancs** : défense.\n- **Plaquettes** : coagulation.\n\n## 2. Cœur et vaisseaux\n\nLe **cœur** est un muscle creux à quatre cavités : deux **oreillettes**, deux **ventricules**. Une cloison sépare la partie droite (sang pauvre en O₂) de la gauche (sang riche). Des **valvules** imposent un sens unique.\n\n- **Artères** : du cœur vers les organes, paroi épaisse.\n- **Veines** : des organes vers le cœur.\n- **Capillaires** : très fins, lieu des **échanges**.\n\n## 3. La double circulation\n\n![Double circulation du sang](/cours/svt-3e/circulation.svg)\n\n- **Pulmonaire** : ventricule droit → poumons → oreillette gauche.\n- **Générale** : ventricule gauche → organes → oreillette droite.\n\n## 4. Groupes sanguins\n\n- **A, B, AB, O** selon les antigènes des globules rouges, et **Rhésus** + ou −.\n- **O−** : donneur universel de globules rouges. **AB+** : receveur universel.\n- Qui donne à qui ? O → tous ; A → A et AB ; B → B et AB ; AB → AB. Un Rh− ne doit pas recevoir de sang Rh+.\n- Une transfusion **incompatible** détruit les globules rouges : danger de mort.\n\nDonner son sang sauve des vies et ne transmet aucune maladie : le matériel est neuf.\n\n## 5. Maladies\n\n- **Sang** : drépanocytose, leucémie, anémie.\n- **Vaisseaux et cœur** : **hypertension**, artériosclérose, varices, insuffisance cardiaque.\n\n**Prévenir** : moins de sel et de graisses, pas de tabac, activité physique, contrôle de la tension.\n\n**AVC.** Bouche déformée, bras faible, parole difficile : c'est une urgence.\n\n## À retenir\n\n- Artère : quitte le cœur. Veine : y revient.\n- O− donne à tous, AB+ reçoit de tous.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "a) Les … transportent le dioxygène. b) Les échanges se font dans les … . c) Le ventricule gauche envoie le sang vers les … .",
+          "hint": "Trois mots.",
+          "solution": "a) Globules rouges ; b) capillaires ; c) organes.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transfusion",
+          "statement": "Koffi est du groupe A+. De quels groupes peut-il recevoir des globules rouges ?",
+          "hint": "ABO, puis Rhésus.",
+          "solution": "A+, A−, O+ et O−.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Paroi du cœur",
+          "statement": "Pourquoi la paroi du ventricule gauche est-elle plus épaisse que celle du droit ?",
+          "hint": "Compare les distances.",
+          "solution": "Le gauche envoie le sang dans tout le corps et doit exercer une forte pression. Le droit ne l'envoie qu'aux poumons, tout proches.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La respiration",
+      "theme": "Nutrition et alimentation",
+      "summary": "Mouvements, échanges gazeux et hygiène.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn peut vivre des semaines sans manger, des jours sans boire, mais seulement quelques minutes sans respirer.\n\n## 1. La composition de l'air\n\nAir **inspiré** : environ 21 % de dioxygène, 78 % de diazote, 0,04 % de dioxyde de carbone.\n\nAir **expiré** : environ 16 % de dioxygène, 78 % de diazote, **4 à 5 %** de dioxyde de carbone, plus chaud et plus humide.\n\n**Preuve.** L'air expiré trouble l'**eau de chaux**.\n\n## 2. L'appareil respiratoire\n\nFosses nasales → pharynx → larynx → **trachée** → **bronches** → bronchioles → **alvéoles**.\n\n## 3. Les mouvements\n\n- **Inspiration** : le **diaphragme** s'abaisse, les côtes se soulèvent, la cage s'agrandit, l'air **entre**.\n- **Expiration** : les muscles se relâchent, la cage rétrécit, l'air **sort**.\n\nAu repos, un adulte respire 12 à 20 fois par minute et déplace environ 0,5 L à chaque fois.\n\n## 4. Les échanges gazeux\n\n- **Dans les poumons** : le dioxygène passe des alvéoles au sang, le dioxyde de carbone passe du sang aux alvéoles.\n- **Dans les organes** : l'inverse.\n\nLes alvéoles sont très efficaces : paroi très fine, nombreux capillaires et surface totale d'environ **100 m²**.\n\n**Respiration des cellules** : glucose + dioxygène → dioxyde de carbone + eau + **énergie**.\n\n## 5. Hygiène\n\nAérer, faire du sport, ne pas fumer (même la chicha), porter un masque dans la poussière, ne jamais allumer un foyer à charbon dans une pièce fermée : le **monoxyde de carbone**, sans odeur, prend la place du dioxygène et tue.\n\n## À retenir\n\n- O₂ entre dans le sang, CO₂ en sort.\n- Les échanges se font dans les alvéoles.",
+      "exercises": [
+        {
+          "title": "Le trajet",
+          "statement": "Remets dans l'ordre : alvéoles, trachée, nez, bronches, larynx.",
+          "hint": "De l'extérieur vers l'intérieur.",
+          "solution": "Nez, larynx, trachée, bronches, alvéoles.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un élève respire 15 fois par minute, 0,5 L à chaque fois. Quel volume d'air inspire-t-il en une heure ? Combien de dioxygène contient-il (21 %) ?",
+          "hint": "15 × 0,5 × 60.",
+          "solution": "450 L d'air, soit 94,5 L de dioxygène.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le fumeur",
+          "statement": "Le goudron du tabac tapisse les alvéoles et détruit certaines d'entre elles. Pourquoi le fumeur s'essouffle-t-il vite ?",
+          "hint": "Surface et épaisseur.",
+          "solution": "La surface d'échange diminue et la paroi est encrassée. Moins de dioxygène passe dans le sang, donc les muscles en manquent pendant l'effort.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "L'excrétion",
+      "theme": "Nutrition et alimentation",
+      "summary": "Le rein, l'urine et la santé.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTes reins filtrent chaque jour environ **180 litres** de liquide, mais tu n'urines qu'environ 1,5 litre. Où va le reste ?\n\n## 1. L'appareil urinaire\n\nDeux **reins**, deux **uretères**, une **vessie**, un **urètre**. Chaque rein contient environ un million de **néphrons**, petites unités qui fabriquent l'urine.\n\n## 2. L'urine\n\n- **Constituants normaux** : eau (95 %), sels minéraux, **urée**, acide urique, ammoniaque.\n- **Anormaux** : glucose, protéines, lipides, sang.\n- **Accidentels** : traces de médicaments.\n\n## 3. Plasma et urine\n\n- **Eau et sels** : dans les deux.\n- **Glucose, protéines, lipides** : dans le plasma, **absents** de l'urine normale.\n- **Urée** : 0,3 g/L dans le plasma, environ **20 g/L** dans l'urine. Le rein la **concentre**.\n- **Ammoniaque** : fabriquée par le rein.\n\n## 4. Trois étapes\n\n1. **Filtration** dans le glomérule : tout passe, sauf cellules et grosses protéines.\n2. **Réabsorption** dans le tubule : le glucose, presque toute l'eau et une partie des sels retournent au sang.\n3. **Sécrétion** : le rein ajoute quelques substances.\n\nLe rein élimine les déchets et règle la quantité d'eau et de sels.\n\n## 5. Maladies\n\n- **Calculs** : petites pierres, très douloureuses.\n- **Néphrite** : inflammation du rein.\n- **Insuffisance rénale** et **urémie** : trop d'urée dans le sang. Le malade a besoin de **dialyse** ou d'une greffe.\n- **Diabète** : du glucose dans l'urine doit faire consulter.\n\n## 6. Hygiène\n\nBoire environ 1,5 L par jour, plus s'il fait chaud ; manger moins salé ; ne pas se retenir ; éviter les médicaments et décoctions sans avis, car certains abîment les reins ; contrôler sa tension.\n\n## À retenir\n\n- Filtration, réabsorption, sécrétion.\n- Pas de glucose ni de protéines dans une urine normale.",
+      "exercises": [
+        {
+          "title": "Normal ou anormal ?",
+          "statement": "Dans l'urine : a) urée ; b) glucose ; c) sels minéraux ; d) protéines.",
+          "hint": "Qu'est-ce qui reste dans le sang ?",
+          "solution": "Normaux : a), c). Anormaux : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Les reins filtrent 180 L par jour et produisent 1,5 L d'urine. Quel pourcentage de l'eau est réabsorbé ?",
+          "hint": "178,5 ÷ 180.",
+          "solution": "Environ 99,2 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter une analyse",
+          "statement": "L'urine d'un patient bleuit une bandelette de glucose. Sa glycémie est élevée. Pourquoi le glucose apparaît-il dans l'urine ? Quelle maladie faut-il rechercher ?",
+          "hint": "La réabsorption a-t-elle une limite ?",
+          "solution": "Le rein ne peut pas réabsorber tout le glucose quand il y en a trop. Le surplus passe dans l'urine. Il faut rechercher un diabète, que seul un médecin peut confirmer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Organes génitaux et hormones",
+      "theme": "Reproduction et hérédité",
+      "summary": "Double rôle des gonades et lutte contre l'excision.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLes testicules et les ovaires font deux métiers à la fois : fabriquer des cellules et fabriquer des messagers.\n\n## 1. Les organes\n\n- **Homme** : **testicules** (gonades), épididymes, canaux déférents, vésicules séminales, prostate, pénis.\n- **Femme** : **ovaires** (gonades), trompes (oviductes), utérus, vagin, vulve.\n\n## 2. Un double rôle\n\n**Produire des gamètes**\n\n- Testicules : des millions de **spermatozoïdes** par jour, de la puberté à la vieillesse.\n- Ovaires : en général **un ovule par cycle**, de la puberté à la ménopause (vers 50 ans).\n\n**Produire des hormones**\n\n- Testicules : **testostérone**.\n- Ovaires : **œstrogènes** et **progestérone**.\n\nUne **hormone** est une substance fabriquée par une glande, transportée par le **sang**, qui agit sur un organe cible. Le cerveau, avec l'**hypophyse**, commande les gonades.\n\n## 3. Les gamètes\n\n- **Spermatozoïde** : tête (noyau), pièce intermédiaire (énergie), flagelle (mouvement).\n- **Ovule** : grosse cellule ronde, noyau, réserves, enveloppe protectrice.\n\n## 4. Les mutilations génitales féminines\n\nL'**excision** est l'ablation d'une partie des organes génitaux externes de la fille. Elle n'a **aucun bénéfice** pour la santé et aucune religion ne l'impose.\n\n**Conséquences** : douleur extrême, hémorragie, infections, tétanos, risque de VIH, accouchements dangereux, souffrance morale, parfois décès.\n\n**Au Togo, elle est interdite et punie par la loi depuis 1998.** Si une fille est menacée, on alerte un adulte de confiance, l'action sociale ou la police.\n\n## À retenir\n\n- Gonades : gamètes **et** hormones.\n- L'excision est une violence et un délit.",
+      "exercises": [
+        {
+          "title": "Le produit",
+          "statement": "Que produisent : a) les testicules ; b) les ovaires ? (gamète et hormones)",
+          "hint": "Deux réponses pour chacun.",
+          "solution": "a) Spermatozoïdes et testostérone ; b) ovules, œstrogènes et progestérone.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une expérience",
+          "statement": "On retire les testicules d'un jeune coq : sa crête ne pousse pas. On lui injecte de la testostérone : elle pousse. Que conclure ?",
+          "hint": "Par quel chemin l'hormone agit-elle ?",
+          "solution": "Les testicules agissent sur la crête à distance, par une substance transportée par le sang : la testostérone.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Convaincre",
+          "statement": "« C'est notre tradition », dit une grand-mère à propos de l'excision. Réponds avec respect et trois arguments.",
+          "hint": "Santé, loi, évolution des coutumes.",
+          "solution": "Exemple : « Je respecte nos ancêtres. Mais on sait aujourd'hui que cela tue et rend les accouchements dangereux. La loi l'interdit. Nous pouvons garder la fête et les conseils aux filles, sans les blesser. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Cycles sexuels, fécondation et grossesse",
+      "theme": "Reproduction et hérédité",
+      "summary": "Ovulation, règles et développement du bébé.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLes règles ne sont ni une maladie, ni une saleté. Elles montrent que le corps fonctionne.\n\n## 1. Les cycles\n\nUn cycle commence le **premier jour des règles**. Il dure **28 jours en moyenne**, mais souvent entre 21 et 35 jours.\n\n- **Cycle de l'ovaire** : un follicule mûrit et produit des œstrogènes. **Ovulation**. Le follicule devient le **corps jaune**, qui produit la progestérone.\n- **Cycle de l'utérus** : la muqueuse s'épaissit. Sans fécondation, elle se détache : ce sont les **règles**.\n\nL'ovulation a lieu environ **14 jours avant** les règles suivantes. Cycle de 28 jours : 14e jour. Cycle de 32 jours : 18e jour.\n\nUn ovule vit environ 24 heures, les spermatozoïdes jusqu'à **5 jours**. Une grossesse est donc possible plusieurs jours avant l'ovulation.\n\n## 2. De la fécondation à la nidation\n\n1. Des spermatozoïdes atteignent la **trompe**. Un seul entre dans l'ovule.\n2. Les noyaux fusionnent : **cellule-œuf**.\n3. Elle se divise en avançant vers l'utérus.\n4. Vers le 7e jour, elle s'implante : **nidation**.\n\nLes règles s'arrêtent. Un **test** détecte une hormone de grossesse.\n\n## 3. La grossesse\n\n- **Embryon** jusqu'à la fin du 2e mois, puis **fœtus**.\n- Il baigne dans le **liquide amniotique**.\n- Le **placenta** et le **cordon** apportent dioxygène et nutriments, et éliminent les déchets. Les deux sangs ne se mélangent pas. Mais l'alcool, le tabac, certains médicaments, virus et microbes passent.\n\n## 4. Les consultations prénatales\n\nL'OMS recommande **huit contacts** au cours de la grossesse, le premier avant 12 semaines. On y contrôle la tension, le poids, le sang, le VIH ; on donne du fer, le vaccin antitétanique et la prévention du paludisme. L'**échographie** montre la position et la croissance du bébé.\n\n**Signes de danger** : saignement, forte fièvre, maux de tête violents, visage gonflé, bébé qui ne bouge plus. Hôpital tout de suite.\n\n## À retenir\n\n- Ovulation : environ 14 jours avant les règles suivantes.\n- Placenta : lieu d'échange, pas de mélange.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Nidation, ovulation, fécondation, accouchement.",
+          "hint": "Neuf mois séparent les deux dernières.",
+          "solution": "Ovulation, fécondation, nidation, accouchement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Une femme a des cycles réguliers de 30 jours. Ses règles commencent le 3 mars. Quand aura probablement lieu l'ovulation ? Et les règles suivantes ?",
+          "hint": "Règles suivantes − 14 jours.",
+          "solution": "Règles suivantes : 2 avril. Ovulation : vers le 19 mars.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une méthode peu sûre",
+          "statement": "Pourquoi le calcul des jours est-il une contraception peu fiable, surtout chez l'adolescente ?",
+          "hint": "Les cycles sont-ils réguliers ?",
+          "solution": "Les cycles varient, surtout à l'adolescence, et l'ovulation peut être avancée ou retardée par le stress ou une maladie. Les spermatozoïdes survivent plusieurs jours. On ne peut donc pas prévoir avec certitude.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Accouchement et allaitement",
+      "theme": "Reproduction et hérédité",
+      "summary": "Étapes de la naissance et premiers soins.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn accouchement se prépare : lieu, transport, argent, personne de confiance. Chaque minute peut compter.\n\n## 1. Les étapes\n\n1. **Le travail** : contractions de l'utérus, de plus en plus fortes et rapprochées. Le col s'ouvre jusqu'à environ **10 cm**. La **poche des eaux** se rompt.\n2. **L'expulsion** : le bébé sort, le plus souvent la tête en premier. Le cordon est coupé avec un instrument **stérile**.\n3. **La délivrance** : le **placenta** est expulsé. On surveille les saignements.\n\n## 2. Les difficultés\n\nBébé mal placé, bassin trop étroit (fréquent chez l'adolescente), hémorragie, tension trop élevée, travail trop long.\n\nLa **césarienne** est une opération qui sort le bébé par le ventre. Elle sauve des vies. Une femme césarisée n'est pas « moins mère ».\n\nUn travail trop long sans aide peut causer une **fistule**. Elle s'opère.\n\n**Accoucher dans un centre de santé** réduit fortement le risque de décès.\n\n## 3. Les premiers soins\n\nSécher et réchauffer le bébé contre la peau de sa mère, mettre au sein **dans l'heure**, garder le cordon propre et sec, vacciner, surveiller la mère. Ne mettre ni terre ni bouse sur le cordon : risque de **tétanos**.\n\n## 4. L'allaitement\n\n**Exclusif jusqu'à 6 mois** : ni eau, ni tisane. Ensuite, on ajoute d'autres aliments et on continue jusqu'à **2 ans ou plus**.\n\nLe premier lait, le **colostrum**, jaune et épais, est très riche en anticorps. On ne le jette pas.\n\n**Bénéfices**\n\n- Bébé : croissance, anticorps, moins de diarrhées.\n- Mère : lien affectif, risque réduit de cancer du sein, retour des règles souvent retardé.\n- Famille : gratuit et toujours propre.\n\nUne mère qui vit avec le VIH et suit son traitement est conseillée par l'agent de santé.\n\n**Sevrage** : progressif.\n\n## À retenir\n\n- Travail, expulsion, délivrance.\n- Lait maternel seul pendant six mois.",
+      "exercises": [
+        {
+          "title": "L'étape",
+          "statement": "a) Sortie du placenta. b) Contractions et ouverture du col. c) Sortie du bébé.",
+          "hint": "Trois noms.",
+          "solution": "a) Délivrance ; b) travail ; c) expulsion.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'eau du bébé",
+          "statement": "« Il fait chaud, donnons de l'eau au bébé de 2 mois. » Que réponds-tu ?",
+          "hint": "De quoi est fait le lait ?",
+          "solution": "Le lait maternel contient assez d'eau, même par forte chaleur. L'eau peut contenir des microbes et remplace le lait nourrissant. Il suffit de l'allaiter plus souvent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Se préparer",
+          "statement": "Rédige la liste de cinq choses qu'une famille doit prévoir avant l'accouchement.",
+          "hint": "Lieu, transport, argent, matériel, personnes.",
+          "solution": "Exemple : centre de santé choisi, moyen de transport de jour et de nuit, argent ou assurance, linge propre et carnet, personne qui accompagne et donneurs de sang possibles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "La maîtrise de la reproduction",
+      "theme": "Reproduction et hérédité",
+      "summary": "Méthodes de contraception et choix responsables.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAvoir un enfant **quand** on le souhaite et **quand** on peut s'en occuper protège la mère, l'enfant et le couple.\n\n## 1. Les méthodes naturelles\n\n- **Abstinence** : efficace à 100 % quand elle est respectée.\n- **Température** : elle monte d'environ 0,3 à 0,5 °C **après** l'ovulation.\n- **Glaire cervicale** : claire et filante autour de l'ovulation.\n\nLes deux dernières demandent une grande rigueur et sont peu fiables en cas de cycles irréguliers.\n\n## 2. Les méthodes modernes\n\n- **Préservatif** masculin ou féminin : barrière. **Seul à protéger aussi des IST et du VIH.**\n- **Pilule** : hormones, chaque jour. Elle bloque l'ovulation.\n- **Injection** : environ tous les 2 à 3 mois.\n- **Implant** : petit bâtonnet sous la peau du bras, plusieurs années.\n- **DIU (stérilet)** : dans l'utérus, plusieurs années.\n- **Ligature des trompes, vasectomie** : opérations en principe **définitives**.\n- **Contraception d'urgence** : au plus tôt après un rapport non protégé, dans les 3 à 5 jours. Ce n'est pas une méthode habituelle.\n\nUn agent de santé aide à choisir et explique les effets possibles.\n\n## 3. Les avantages\n\n- **Mère** : grossesses espacées d'au moins deux ans, moins d'anémie, moins d'avortements dangereux.\n- **Enfant** : mieux nourri et mieux suivi.\n- **Famille et pays** : études, travail, dépenses mieux gérées.\n\n## 4. Idées fausses\n\n- « La contraception rend stérile. » **Faux**, sauf les opérations définitives. Après une injection, le retour de la fertilité peut prendre quelques mois.\n- « C'est l'affaire des femmes. » **Faux** : c'est une décision du couple.\n\n## À retenir\n\n- Préservatif : double protection.\n- S'informer auprès d'un professionnel, pas des rumeurs.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Naturelle, hormonale, barrière ou définitive ? a) pilule ; b) préservatif ; c) abstinence ; d) vasectomie.",
+          "hint": "Une de chaque.",
+          "solution": "a) Hormonale ; b) barrière ; c) naturelle ; d) définitive.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Double protection",
+          "statement": "Une femme prend la pilule. Est-elle protégée du VIH ? Que lui conseiller ?",
+          "hint": "Quel est le rôle de la pilule ?",
+          "solution": "Non, la pilule évite seulement la grossesse. Il faut aussi utiliser un préservatif, ou faire le test avec son partenaire et rester fidèles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer des chiffres",
+          "statement": "Sur 100 femmes, en un an, environ 85 deviennent enceintes sans contraception, 13 avec le préservatif masculin en usage courant et moins de 1 avec l'implant. Commente. Pourquoi le préservatif reste-t-il indispensable ?",
+          "hint": "Usage courant ou parfait, IST.",
+          "solution": "Toutes les méthodes réduisent fortement le risque, et l'implant est très efficace car on ne peut pas l'oublier. Le préservatif échoue surtout quand il est mal ou pas toujours utilisé, mais lui seul protège des IST.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Ressemblances et différences entre les êtres vivants",
+      "theme": "Reproduction et hérédité",
+      "summary": "Biodiversité, chromosomes, gènes et allèles.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDans une même famille, l'un a les yeux de sa mère, l'autre le nez de son grand-père. Pourtant, aucun frère n'est identique, sauf les vrais jumeaux.\n\n## 1. La biodiversité\n\nElle existe à trois niveaux :\n\n- diversité des **écosystèmes** : forêt, mangrove, savane ;\n- diversité des **espèces** ;\n- diversité des **individus** d'une même espèce.\n\nUne **espèce** réunit des individus qui se ressemblent et peuvent avoir des petits **fertiles**.\n\n## 2. Les caractères\n\n- **Héréditaires** : transmis par les parents. Groupe sanguin, couleur des yeux.\n- **Non héréditaires** : dus au milieu ou à l'apprentissage. Cicatrice, langue parlée.\n\nBeaucoup dépendent des **deux** : la taille dépend des gènes **et** de l'alimentation.\n\n## 3. Les chromosomes\n\nDans le noyau de chaque cellule se trouvent les **chromosomes**. L'espèce humaine en a **46**, soit **23 paires**. Dans chaque paire, l'un vient du père, l'autre de la mère.\n\nLa 23e paire détermine le sexe : **XX** chez la femme, **XY** chez l'homme.\n\n## 4. Gènes et allèles\n\n- **Gène** : portion de chromosome responsable d'un caractère.\n- **Allèle** : version d'un gène. Le gène du groupe sanguin a trois allèles : A, B et O.\n\nChacun a **deux** allèles pour chaque gène.\n\n- **Dominant** : il s'exprime même en un seul exemplaire. A et B dominent O.\n- **Récessif** : il ne s'exprime qu'en double exemplaire. O.\n\nUne personne (A//O) est du groupe A. Une personne (O//O) est du groupe O.\n\n## 5. Transmettre\n\nChaque gamète ne contient que **23** chromosomes, un de chaque paire, au **hasard**. C'est pourquoi les frères et sœurs diffèrent.\n\n**Le sexe de l'enfant** dépend du spermatozoïde (X ou Y). Reprocher à une femme de n'avoir que des filles n'a aucun sens.\n\n## À retenir\n\n- 46 chromosomes, 23 paires ; 23 dans un gamète.\n- Allèle dominant, allèle récessif.",
+      "exercises": [
+        {
+          "title": "Héréditaire ?",
+          "statement": "a) Groupe sanguin. b) Oreille percée. c) Parler ewé. d) Couleur naturelle des yeux.",
+          "hint": "Transmis à la naissance ou acquis ?",
+          "solution": "Héréditaires : a), d). Non héréditaires : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fille ou garçon ?",
+          "statement": "La mère est XX, le père XY. Écris les quatre associations possibles. Quelle est la probabilité d'avoir une fille ?",
+          "hint": "Gamètes de la mère : X. Du père : X ou Y.",
+          "solution": "XX, XX, XY, XY. Une chance sur deux, à chaque grossesse.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Groupe sanguin",
+          "statement": "Un père (A//O) et une mère (B//O) ont des enfants. Quels groupes sont possibles ? Un enfant O prouve-t-il que le père n'est pas le vrai père ?",
+          "hint": "Fais un tableau 2 × 2.",
+          "solution": "(A//B) : AB ; (A//O) : A ; (B//O) : B ; (O//O) : O. Les quatre groupes sont possibles. Non : un enfant O est tout à fait normal ici.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "L'ADN, support de l'hérédité",
+      "theme": "Reproduction et hérédité",
+      "summary": "Localisation, copie et mutations.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn cheveu avec sa racine suffit à identifier une personne. L'information est écrite dans chaque cellule.\n\n## 1. Qu'est-ce que l'ADN ?\n\n**ADN** : **acide désoxyribonucléique**. C'est une longue molécule en forme de **double hélice**, comme une échelle torsadée. Les barreaux utilisent quatre « lettres » : A, T, G, C. A est toujours face à T, et G face à C.\n\n**Emboîtement** : cellule → noyau → chromosome → ADN → gène (portion d'ADN).\n\nL'**ordre des lettres** forme l'information. Un allèle est une version légèrement différente du même texte.\n\n## 2. Conserver l'information\n\nAvant de se diviser, une cellule **copie** tout son ADN. Les deux cellules filles reçoivent la **même** information : 46 chromosomes chacune. C'est la **reproduction conforme** (mitose). Elle permet de grandir et de cicatriser.\n\n## 3. Transmettre l'information\n\n- **Formation des gamètes** (méiose) : de 46 à **23** chromosomes.\n- **Fécondation** : 23 + 23 = **46**.\n\nLe nombre reste ainsi constant de génération en génération.\n\n## 4. Les mutations\n\nUne **mutation** est une modification de l'ADN. Elle arrive par hasard ou sous l'effet des UV, du tabac, de certains produits ou de la radioactivité.\n\n- Souvent **sans effet**.\n- Parfois **nuisible** : drépanocytose, certains cancers.\n- Parfois **utile** dans un milieu donné : elle participe à l'**évolution** des espèces.\n\nSeules les mutations des **gamètes** sont transmises aux enfants.\n\n## 5. Applications\n\nTests de paternité, enquêtes, diagnostic de maladies, plantes améliorées.\n\n## À retenir\n\n- Un gène est une portion d'ADN.\n- 46 → 23 → 46.",
+      "exercises": [
+        {
+          "title": "Du plus grand au plus petit",
+          "statement": "Range : gène, cellule, chromosome, noyau.",
+          "hint": "Emboîtement.",
+          "solution": "Cellule, noyau, chromosome, gène.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter le brin",
+          "statement": "Un brin d'ADN porte : A T T G C A. Écris l'autre brin.",
+          "hint": "A-T et G-C.",
+          "solution": "T A A C G T.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Compter",
+          "statement": "Le chien a 78 chromosomes. Combien y en a-t-il dans une cellule de peau, un spermatozoïde, un ovule et une cellule-œuf de chien ?",
+          "hint": "Les gamètes en ont la moitié.",
+          "solution": "78 ; 39 ; 39 ; 78.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Les maladies héréditaires",
+      "theme": "Reproduction et hérédité",
+      "summary": "Drépanocytose, albinisme et hémophilie.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn enfant a souvent mal aux os et fait de fréquents séjours à l'hôpital. Ce n'est pas un mauvais sort : c'est peut-être la **drépanocytose**.\n\n## 1. Trois maladies\n\n- **Albinisme** : le corps ne fabrique pas, ou peu, de mélanine. Peau et cheveux clairs, vue fragile. Il faut protéger du soleil. Une personne albinos est aussi intelligente et digne que toute autre. Les croyances qui lui attribuent des pouvoirs sont fausses et dangereuses.\n- **Hémophilie** : le sang coagule mal. Elle touche surtout les garçons.\n- **Drépanocytose** : l'hémoglobine est anormale. Les globules rouges prennent la forme d'une **faucille** et bouchent les petits vaisseaux.\n\n## 2. La drépanocytose\n\n**Types d'hémoglobine** : A (normale), S et C (anormales). L'**électrophorèse** les distingue.\n\n- **AA** : non atteint.\n- **AS** ou **AC** : **porteur sain** en général. Il peut transmettre.\n- **SS**, **SC** : **malade**.\n- CC : forme le plus souvent peu grave.\n\n**Signes** : douleurs aux os et aux articulations, fatigue, yeux jaunes, anémie, infections. Chez le petit enfant : mains et pieds gonflés.\n\n**Drépanocytose et paludisme.** Le paludisme donne surtout de la fièvre et des frissons, et se voit au test rapide. Les deux peuvent exister ensemble : seule une analyse tranche.\n\n## 3. La transmission\n\nDeux parents **AS** :\n\n- AA : 1 chance sur 4 ;\n- AS : 2 chances sur 4 ;\n- **SS : 1 chance sur 4**, à **chaque** grossesse.\n\nLes deux parents transmettent : ce n'est la faute de personne.\n\n## 4. Vivre avec\n\nBoire beaucoup, éviter le froid, l'altitude et l'effort trop intense, traiter vite la fièvre, vaccins à jour, suivi médical régulier. Des traitements réduisent les crises.\n\n**Avant le mariage**, faire l'électrophorèse permet de décider en connaissance de cause.\n\n## À retenir\n\n- AS × AS : 1 risque sur 4 d'enfant SS.\n- Le test avant la grossesse informe, il n'interdit pas d'aimer.",
+      "exercises": [
+        {
+          "title": "Malade ou non ?",
+          "statement": "a) AA ; b) AS ; c) SS ; d) SC.",
+          "hint": "Combien d'allèles anormaux ?",
+          "solution": "a) Non atteint ; b) porteur, en général sans maladie ; c) malade ; d) malade.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un autre couple",
+          "statement": "Le père est AS, la mère AA. Quels enfants sont possibles ? Y a-t-il un risque d'enfant SS ?",
+          "hint": "Quatre associations.",
+          "solution": "AA (1 sur 2) ou AS (1 sur 2). Aucun risque SS, mais un enfant AS pourra transmettre l'allèle S.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "« Nous sommes tranquilles »",
+          "statement": "Un couple AS × AS a déjà un enfant SS. Il pense que les trois suivants seront sains. Explique son erreur.",
+          "hint": "Le hasard a-t-il une mémoire ?",
+          "solution": "Le risque est de 1 sur 4 à chaque grossesse, quels que soient les enfants précédents. Un conseil génétique peut les aider à décider.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
