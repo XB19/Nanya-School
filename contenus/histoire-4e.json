@@ -1,0 +1,351 @@
+{
+  "course": {
+    "title": "Histoire 4e",
+    "subjectCode": "HG",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel d'histoire : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Esclavage et traite des humains dans l'histoire",
+      "theme": "Les traites négrières",
+      "summary": "Deux notions à distinguer, une même injustice.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Nul ne sera tenu en esclavage. » Cette phrase de la Déclaration universelle des droits de l'homme date de 1948. Pourquoi a-t-il fallu l'écrire ?\n\n## 1. Définitions\n\n- **L'esclavage** : état d'une personne **privée de liberté**, traitée comme la propriété d'une autre et forcée de travailler sans salaire.\n- **La traite** : le **commerce** des êtres humains. Capture, transport, vente.\n\n## 2. Les causes\n\n- Guerres : les prisonniers étaient réduits en esclavage.\n- **Dettes** ou punition d'un crime.\n- Naissance : enfant d'esclave.\n- Besoin de main-d'œuvre et recherche du profit.\n\n## 3. Le rôle des esclaves\n\nTravaux des champs, mines, construction, travaux domestiques, armée. Certains ont occupé des postes importants, mais sans être libres pour autant.\n\n## 4. Un phénomène universel\n\n- **Antiquité** : Égypte, Grèce, Rome.\n- **Moyen Âge** : Europe, monde musulman, Asie, Afrique, Amérique. Le mot « esclave » vient de *Slave*, peuple d'Europe souvent asservi.\n- **Époque moderne** : l'esclavage colonial en Amérique touche surtout des Africains. Il s'appuie sur le **racisme**, inventé pour le justifier.\n\n## 5. Aujourd'hui\n\nL'esclavage est interdit partout, mais il existe des **formes modernes** : travail forcé, trafic d'enfants, exploitation domestique, mariage forcé, exploitation sexuelle. Au Togo, la loi punit la **traite des personnes**.\n\n**Attention.** Une promesse de travail facile à l'étranger, sans contrat, avec confiscation du passeport, est un signe de danger.\n\n## À retenir\n\n- Esclavage : un état. Traite : un commerce.\n- Aucune raison ne peut les justifier.",
+      "exercises": [
+        {
+          "title": "Esclavage ou traite ?",
+          "statement": "a) Un marchand vend des captifs. b) Un homme travaille de force dans une plantation. c) Un navire transporte des captifs.",
+          "hint": "État ou commerce ?",
+          "solution": "a) Traite ; b) esclavage ; c) traite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Universel",
+          "statement": "Montre avec trois exemples que l'esclavage a existé sur plusieurs continents.",
+          "hint": "Trois lieux, trois époques.",
+          "solution": "Rome dans l'Antiquité (Europe), le monde musulman au Moyen Âge (Asie et Afrique du Nord), les plantations d'Amérique à l'époque moderne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aujourd'hui",
+          "statement": "Une fillette de 11 ans est placée chez une « tante » en ville. Elle travaille du matin au soir, ne va pas à l'école et n'est pas payée. Est-ce normal ? Que faire ?",
+          "hint": "Compare avec les formes modernes.",
+          "solution": "Non, c'est une exploitation. Il faut en parler à un adulte de confiance, au chef de quartier, à l'action sociale ou à la police. Elle a droit à l'école et à la protection.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La traite négrière atlantique",
+      "theme": "Les traites négrières",
+      "summary": "Le commerce triangulaire et ses conséquences.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ **Agbodrafo**, une maison du XIXe siècle cache une cave très basse. Des captifs y attendaient les navires, **après** l'interdiction de la traite.\n\n## 1. Plusieurs traites en Afrique\n\n- **Traite intérieure**, entre régions d'Afrique.\n- **Traite transsaharienne**, vers l'Afrique du Nord.\n- **Traite orientale**, vers l'Arabie et l'océan Indien.\n- **Traite atlantique**, vers l'Amérique, du **XVIe au XIXe siècle**.\n\n## 2. Le commerce triangulaire\n\n1. **Europe → Afrique** : tissus, fusils, poudre, alcool, barres de fer, perles, cauris.\n2. **Afrique → Amérique** : les **captifs**. C'est le « passage du milieu ».\n3. **Amérique → Europe** : sucre, café, coton, tabac.\n\n## 3. Sur nos côtes\n\nLa côte entre la Volta et le Nigeria a été appelée **Côte des Esclaves**. Points de traite : Kéta, **Aného (Petit-Popo)**, **Agbodrafo (Porto Seguro)**, Ouidah. Des chefs et des marchands africains ont participé à ce commerce ; d'autres y ont résisté.\n\n## 4. L'horreur du voyage\n\nLes captifs étaient enchaînés, entassés pendant des semaines, mal nourris, battus. Les historiens estiment qu'environ **12,5 millions** de personnes ont été embarquées et que près de **2 millions** sont mortes en mer.\n\n## 5. En Amérique\n\nPlantations, mines, travail domestique. Mais aussi **résistances** : fuites (les marrons), révoltes. En **Haïti**, la révolte de 1791 conduit à l'indépendance en **1804**. Les captifs ont gardé et transmis des cultures : musique, vodou, cuisine.\n\n## 6. Les conséquences\n\n- **Afrique** : perte de millions de jeunes, insécurité, guerres, économie bouleversée.\n- **Amériques** : richesse pour les colons, sociétés marquées par le racisme, cultures métissées.\n- **Europe** : enrichissement de ports et de commerçants.\n\n## 7. L'abolition\n\nLa traite est interdite par le Royaume-Uni en **1807**. L'esclavage est aboli dans les colonies françaises en **1848**, aux États-Unis en 1865 et au Brésil en 1888. La traite clandestine continue longtemps.\n\n## À retenir\n\n- Trois côtés : produits, captifs, denrées.\n- Un crime contre l'humanité.",
+      "exercises": [
+        {
+          "title": "Le triangle",
+          "statement": "Qu'est-ce qui était transporté : a) de l'Europe à l'Afrique ; b) de l'Afrique à l'Amérique ; c) de l'Amérique à l'Europe ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Produits manufacturés ; b) captifs ; c) sucre, café, coton, tabac.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conséquences pour l'Afrique",
+          "statement": "Pourquoi le départ de jeunes adultes a-t-il été si grave ?",
+          "hint": "Que font les jeunes dans une société ?",
+          "solution": "Ce sont eux qui travaillent, défendent le groupe et ont des enfants. Leur perte a affaibli la population, l'agriculture et la sécurité pendant plusieurs siècles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Sur 12,5 millions de personnes embarquées, environ 10,7 millions sont arrivées. Quel pourcentage est mort en mer ? Ce nombre suffit-il à mesurer les victimes ?",
+          "hint": "Pense à ce qui se passait avant l'embarquement.",
+          "solution": "1,8 ÷ 12,5 ≈ 14 %. Non : beaucoup sont mortes lors des captures, des marches vers la côte et de l'attente, et d'autres dans les plantations.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les routes caravanières",
+      "theme": "Les traites négrières",
+      "summary": "De l'Ashanti au pays haoussa, à travers le Togo.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nBien avant les camions, des files d'ânes et de porteurs traversaient le Nord-Togo, chargées de noix de **cola**.\n\n## 1. Définitions\n\n- **Caravane** : groupe de marchands qui voyagent ensemble avec leurs marchandises, pour se protéger et s'entraider.\n- **Route caravanière** : itinéraire régulier, avec des étapes.\n\n## 2. L'itinéraire\n\nLa grande route de la **cola** relie le pays **ashanti** (Ghana) au pays **haoussa**, autour de **Kano** (Nigeria). Elle passe par **Salaga**, puis traverse l'actuel Nord-Togo. Selon l'époque et la sécurité, on passe par **Sansanné-Mango**, **Bassar**, **Sokodé** et Bafilo ou Alédjo, avant le nord du Bénin.\n\n## 3. Hommes et moyens\n\n- Marchands **haoussa**, mandé (wangara), dendi, yoruba, et des Tem.\n- Porteurs, guides, gardes, cuisinières.\n- **Ânes**, bœufs porteurs, chevaux. Les **chameaux** servaient plus au nord, au Sahara : la mouche tsé-tsé et l'humidité les gênent plus au sud.\n\n## 4. Les produits\n\n- **Du sud vers le nord** : cola, or.\n- **Du nord vers le sud** : bétail, natron, sel, cuir, tissus.\n- **Sur place** : fer de Bassar, vivres. Des **esclaves** étaient aussi vendus.\n\nOn payait en **cauris** ou par échange.\n\n## 5. Les conséquences au Nord-Togo\n\n- Des villes-étapes, les **zongos**, grandissent.\n- L'**islam** se diffuse par les marchands et les lettrés.\n- Des chefs s'enrichissent grâce aux **taxes**.\n- Les langues, techniques et habits circulent.\n- Mais aussi : razzias, insécurité, vente de captifs.\n\n## À retenir\n\n- Route de la cola : Ashanti, Salaga, Nord-Togo, Kano.\n- Le commerce a fait grandir villes et islam.",
+      "exercises": [
+        {
+          "title": "Le sens",
+          "statement": "Sud vers nord ou nord vers sud ? a) cola ; b) bétail ; c) natron ; d) or.",
+          "hint": "D'où vient chaque produit ?",
+          "solution": "Sud vers nord : a), d). Nord vers sud : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Voyager ensemble",
+          "statement": "Donne trois raisons de voyager en caravane plutôt que seul.",
+          "hint": "Danger, distance, charge.",
+          "solution": "Se protéger des brigands, s'entraider en cas de maladie ou de panne, partager guides, vivres et connaissances de la route.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le quartier zongo",
+          "statement": "Beaucoup de villes du Togo ont un quartier appelé « zongo ». Que nous apprend ce nom ?",
+          "hint": "Mot haoussa, étape des marchands.",
+          "solution": "C'était le lieu où s'arrêtaient les marchands étrangers, surtout haoussa. Son existence montre que la ville était liée au commerce à longue distance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le royaume ashanti",
+      "theme": "L'Afrique du XVIIe au XIXe siècle",
+      "summary": "Le Siège d'or et la puissance de Kumasi.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nSelon la tradition, un siège en or descendit du ciel et se posa sur les genoux du roi. Il contient l'**âme** du peuple ashanti.\n\n## 1. Situer\n\nAu centre de l'actuel **Ghana**, dans la forêt. Capitale : **Kumasi**. Les Ashanti font partie du monde **akan**.\n\n## 2. L'histoire\n\n- **Naissance** : à la fin du XVIIe siècle, **Osei Tutu**, aidé du prêtre **Okomfo Anokye**, unit plusieurs chefferies. En **1701**, il bat le Denkyira.\n- **Apogée** : XVIIIe et début du XIXe siècle, avec **Opoku Ware** et **Osei Bonsu**.\n- **Déclin** : guerres contre les Britanniques. Kumasi est prise en **1874**. Le roi **Prempeh Ier** est exilé en 1896. En **1900**, la reine mère **Yaa Asantewaa** dirige la dernière révolte. Le royaume est annexé en 1901-1902.\n\n## 3. L'organisation\n\n- Le roi est l'**Asantehene**. Des chefs dirigent les États associés.\n- La **reine mère** participe au choix du roi.\n- La parenté est **matrilinéaire** : on hérite par la mère.\n- L'armée est puissante et bien organisée.\n- **Religion** : dieu suprême Nyame, divinités, culte des **ancêtres**. Grande fête : l'*Odwira*.\n\n## 4. L'économie\n\n**Or**, cola, agriculture, tissage du **kente**, et vente de captifs contre des fusils.\n\nL'Asantehene existe toujours. Il a un rôle culturel important au Ghana.\n\n## À retenir\n\n- Osei Tutu fonde, Yaa Asantewaa résiste.\n- Le Siège d'or symbolise l'unité.",
+      "exercises": [
+        {
+          "title": "Qui suis-je ?",
+          "statement": "a) Fondateur du royaume. b) Reine mère qui dirigea la révolte de 1900. c) Titre du roi.",
+          "hint": "Trois noms de la leçon.",
+          "solution": "a) Osei Tutu ; b) Yaa Asantewaa ; c) Asantehene.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le Siège d'or",
+          "statement": "Pourquoi les Ashanti se sont-ils révoltés quand le gouverneur britannique réclama le Siège d'or ?",
+          "hint": "Que représente-t-il ?",
+          "solution": "Ce n'est pas un simple siège : il porte l'âme du peuple. Le réclamer pour s'y asseoir était une insulte à toute la nation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Donne un point commun et une différence entre le royaume ashanti et l'empire du Ghana ancien.",
+          "hint": "Or et époque, ou succession.",
+          "solution": "Point commun : la richesse en or et une succession par la mère. Différence : l'Ashanti est en forêt, au XVIIIe siècle, alors que le Ghana ancien était au sud du Sahara, avant le XIIe siècle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'art africain",
+      "theme": "L'Afrique du XVIIe au XIXe siècle",
+      "summary": "Des objets beaux, utiles et chargés de sens.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nUn masque dans une vitrine de musée est silencieux. Au village, il danse, chante et parle au nom des ancêtres.\n\n## 1. Définition\n\nL'**art** est l'ensemble des créations humaines qui expriment des idées, des sentiments et la beauté.\n\n## 2. Les caractéristiques\n\n- **Des supports variés** : bois, terre cuite, bronze, ivoire, tissu, cuir, corps humain (scarifications, coiffures), murs des maisons.\n- **Une représentation symbolique** : l'artiste ne copie pas la réalité. Une grosse tête peut montrer la sagesse.\n- **Une utilité** : religieuse (masques, statues), politique (sièges, bâtons de chef), quotidienne (portes, poids, tabourets).\n- L'auteur est souvent **anonyme** pour nous, mais il était connu des siens.\n\nLa **musique**, la **danse** et la **parole** sont aussi des arts.\n\n## 3. De grands foyers\n\n- **Nok** (Nigeria) : terres cuites, dès le Ier millénaire av. J.-C.\n- **Ifè** et **Bénin** (Nigeria) : têtes et plaques en alliage de cuivre.\n- **Pays dogon et bambara** (Mali) : masques, antilopes *tyi wara*.\n- **Ashanti** (Ghana) : poids à peser l'or, kente.\n- **Baoulé, Sénoufo, Dan** (Côte d'Ivoire) : masques et statues.\n- **Kongo, Kuba, Fang** (Afrique centrale).\n- **Au Togo** : *takienta* des Batammariba, statues et *venavi* (poupées de jumeaux) ewé, tissage et poterie.\n\n## 4. Un héritage à protéger\n\nBeaucoup d'œuvres ont été **pillées** ou emportées à l'époque coloniale. Certaines sont rendues : en 2021, la France a restitué **26 œuvres** au Bénin. L'art africain a aussi inspiré des artistes européens comme **Picasso**.\n\n## À retenir\n\n- Support, représentation, utilité.\n- L'art africain est vivant : il continue de se créer.",
+      "exercises": [
+        {
+          "title": "L'utilité",
+          "statement": "Religieuse, politique ou quotidienne ? a) bâton de chef ; b) masque de cérémonie ; c) tabouret de cuisine.",
+          "hint": "À quoi sert-il ?",
+          "solution": "a) Politique ; b) religieuse ; c) quotidienne.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Observer",
+          "statement": "Choisis un objet d'art de ta région. Décris son support, ce qu'il représente et son utilité.",
+          "hint": "Trois phrases.",
+          "solution": "Exemple : un venavi ewé. Support : bois. Il représente un jumeau décédé. Il est soigné par la famille pour honorer son esprit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rendre les œuvres",
+          "statement": "Donne deux arguments en faveur du retour des œuvres africaines et une condition pour bien les accueillir.",
+          "hint": "Histoire, éducation, musées.",
+          "solution": "Elles ont souvent été prises par la force, et les jeunes Africains doivent pouvoir connaître leur patrimoine sans voyager loin. Condition : des musées sûrs, avec du personnel formé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les peuples de l'Oti et le royaume anoufom",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "Sansanné-Mango, du camp militaire à la capitale.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Sansanné » veut dire **camp militaire** en haoussa. Ce nom raconte la naissance de la ville de Mango.\n\n## 1. Les peuples du bassin de l'Oti\n\n**Moba**, **Gourma**, **Konkomba**, Ngam-Ngam, Bissa, Mossi, **Anoufom (Tchokossi)** et Peuls. La plupart vivaient sans roi, en villages et lignages dirigés par les anciens et les chefs de terre.\n\n## 2. La naissance du royaume\n\nLes Anoufom viennent d'**Ano**, dans l'actuelle **Côte d'Ivoire**. Au **XVIIIe siècle**, un groupe de guerriers, de marchands et de lettrés musulmans se met au service de rois de la région. Il s'installe près de l'Oti et fonde **Sansanné-Mango**. La tradition donne **Na Biema Bonsafo** comme premier roi.\n\n## 3. Apogée et déclin\n\n- **Apogée** : fin du XVIIIe et XIXe siècle. La cavalerie et les fusils imposent des **tributs** aux voisins. La ville est une étape de la route de la cola.\n- **Déclin** : querelles entre clans royaux, puis arrivée des **Allemands** à la fin du XIXe siècle.\n\n## 4. L'organisation\n\n- **Politique** : un roi (*féhémè*), choisi à tour de rôle dans des clans princiers, entouré de notables.\n- **Sociale** : trois groupes. Les **Donzom** (nobles guerriers), les **Karamom** (musulmans lettrés, dirigés par un imam) et les **Ngyem** (gens du commun).\n- **Religieuse** : islam et religion traditionnelle cohabitent.\n\n## 5. La vie quotidienne\n\nAgriculture (mil, sorgho, igname), élevage, pêche dans l'Oti, commerce, tissage et teinture.\n\n## À retenir\n\n- Venus de Côte d'Ivoire, fondateurs de Sansanné-Mango.\n- Guerriers, lettrés et gens du commun.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : Donzom, Karamom, Ngyem ; lettrés musulmans, gens du commun, nobles guerriers.",
+          "hint": "Relis la partie 4.",
+          "solution": "Donzom : nobles guerriers. Karamom : lettrés musulmans. Ngyem : gens du commun.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer un succès",
+          "statement": "Comment un petit groupe a-t-il pu dominer une région peuplée ?",
+          "hint": "Armes, organisation, commerce.",
+          "solution": "Il avait une cavalerie, des fusils et une organisation militaire, alors que les voisins vivaient en villages indépendants. Il contrôlait aussi une étape commerciale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux points de vue",
+          "statement": "Raconte en deux phrases l'arrivée des Anoufom vue par eux, puis vue par un village soumis.",
+          "hint": "L'un gagne un pays, l'autre paie un tribut.",
+          "solution": "Anoufom : « Nous avons trouvé une terre et bâti une ville puissante. » Village : « Des cavaliers armés sont venus ; nous devons donner des vivres et parfois des personnes pour avoir la paix. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'aire lama",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "Les Kabyè, les Nawdeba et leurs voisins.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSans roi ni palais, les Kabyè ont organisé pendant des siècles une société solide. Leur secret : les **clans** et les **classes d'âge**.\n\n## 1. Présentation\n\nL'**aire lama** réunit des peuples de langues et de cultures proches, dans les montagnes et plaines de la Kara : **Kabyè**, **Lamba**, **Nawdeba (Losso)**, Logba, et des peuples voisins comme les **Tem**.\n\n## 2. L'organisation politique\n\nUne société **sans État centralisé** :\n\n- la **famille**, puis le **lignage** et le **clan** ;\n- le **conseil des anciens** ;\n- le **tchodjo** (prêtre), gardien des lieux sacrés et du calendrier.\n\nLes chefs de canton, avec un pouvoir administratif, se développent surtout à l'époque coloniale.\n\n## 3. Les classes d'âge\n\nChaque garçon franchit des étapes : **Evala** (lutte), puis Sankariyaa et **Kondona** quelques années plus tard. Les filles célèbrent l'**Akpéma**. Ces rites enseignent courage, solidarité et respect.\n\n## 4. La religion\n\nUn dieu suprême, **Eso**, des esprits de la nature, le culte des **ancêtres**, des bosquets sacrés.\n\n## 5. L'économie\n\nAgriculture intensive en **terrasses**, fumier, élevage, poterie des femmes, **forge** à Tcharé et Pya. La montagne protégeait aussi des razzias esclavagistes.\n\n## 6. Kabyè et Tem\n\n- Langues **parentes** (groupe gur).\n- Traditions d'origine et de voisinage communes, **parenté à plaisanterie**.\n- Différences : les Tem ont créé un **royaume** et se sont tournés vers l'**islam** et le commerce.\n\n## À retenir\n\n- Une société sans roi n'est pas une société sans ordre.\n- Clans, anciens, prêtres et classes d'âge.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le dieu suprême des Kabyè est … . La lutte d'initiation s'appelle … . Le prêtre traditionnel est le … .",
+          "hint": "Trois mots en langue kabyè.",
+          "solution": "Eso ; Evala ; tchodjo.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La montagne",
+          "statement": "Donne un avantage et un inconvénient de la vie en montagne pour les Kabyè d'autrefois.",
+          "hint": "Défense et agriculture.",
+          "solution": "Avantage : elle protège des attaques et des razzias. Inconvénient : peu de terres plates, d'où les terrasses et un travail très dur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Idée fausse",
+          "statement": "« Un peuple sans roi est un peuple sans organisation. » Réponds avec l'exemple kabyè.",
+          "hint": "Qui décide ? Qui juge ? Qui éduque ?",
+          "solution": "C'est faux. Les anciens décident et règlent les conflits, le tchodjo organise la vie religieuse et le calendrier, les classes d'âge éduquent les jeunes et assurent la défense.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le royaume de Tchaoudjo",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "La puissance des Tem au XIXe siècle.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nLes cavaliers du Tchaoudjo ont marqué les mémoires. Encore aujourd'hui, les chevaux défilent lors des grandes fêtes à Sokodé.\n\n## 1. Présentation\n\nLe **Tchaoudjo** se trouve autour de l'actuelle **Sokodé**. C'est le royaume des **Tem (Kotokoli)**.\n\n## 2. L'histoire\n\n- **Naissance** : le clan des **Mola**, d'origine gourma selon la tradition, s'installe parmi les premiers habitants et fonde plusieurs villages, dont **Tchavadi**, Kparatao, Birini et Komah.\n- **Apogée** : à la fin du XIXe siècle, avec le roi **Ouro-Djobo Boukari**, de **Kparatao**. Il s'appuie sur des cavaliers venus du pays zarma (Niger), les **Sémassi**, et étend son influence.\n- **Déclin** : le royaume s'allie aux **Allemands**, puis perd son indépendance sous la colonisation.\n\n## 3. L'organisation\n\n- Le roi porte le titre d'**ouro-esso** (« chef supérieur »).\n- Il est choisi **à tour de rôle** dans les villages du clan mola.\n- Des notables et des chefs de village l'entourent. L'**imam** a une place importante.\n- Des clans plus anciens gardent des fonctions liées à la **terre**.\n\n## 4. La vie des populations\n\nAgriculture (igname, sorgho), élevage, **tissage**, et surtout **commerce** sur la route de la cola. L'**islam** se diffuse au XIXe siècle, surtout sous l'influence des marchands.\n\nLes captifs étaient aussi vendus : cette histoire comporte des pages douloureuses.\n\n## À retenir\n\n- Clan mola, ouro-esso, Kparatao.\n- Cavalerie, commerce et islam.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Le roi du Tchaoudjo s'appelle l'ouro-esso. b) Le pouvoir restait toujours dans le même village. c) Le royaume vivait en partie du commerce.",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Vrai ; b) faux, il tournait ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La rotation",
+          "statement": "Quel avantage et quel risque y a-t-il à choisir le roi à tour de rôle dans plusieurs villages ?",
+          "hint": "Équilibre et rivalité.",
+          "solution": "Avantage : chaque village participe au pouvoir, ce qui maintient l'union. Risque : des rivalités si l'un d'eux veut garder le trône.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une alliance",
+          "statement": "Pourquoi un roi puissant a-t-il pu choisir de s'allier aux Allemands ? Quelle en fut la conséquence ?",
+          "hint": "Ennemis, armes, commerce.",
+          "solution": "Il pouvait espérer des armes, un appui contre ses rivaux et le contrôle des routes. Mais les Allemands ont ensuite pris le pouvoir et le royaume a perdu son indépendance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le royaume de Tado et la dispersion des Aja",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "Le berceau de l'aire ajatado.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAbomey, Allada, Porto-Novo : ces grands royaumes du Bénin rattachent tous leur origine à une petite ville du Togo, **Tado**.\n\n## 1. L'aire ajatado\n\nElle s'étend entre le fleuve **Volta** (Ghana) et le sud-est du **Bénin**. Elle réunit des peuples aux langues proches : Aja, Ewé, Fon, Guin, Ouatchi, Gun.\n\n**Tado** se trouve dans la préfecture du Moyen-Mono, près du fleuve **Mono**.\n\n## 2. L'histoire\n\n- **Origines** : les **Alou** vivent sur place. Arrivent des forgerons, les **Azanou**, puis un groupe venu de l'est, du côté de **Kétou**. Leur rencontre donne le peuple **aja**, vers les XIe-XIIIe siècles selon les historiens.\n- **Apogée** : vers les XVe et XVIe siècles. Tado est un centre religieux, politique et **métallurgique**.\n- **Déclin** : départs successifs et montée du royaume d'**Abomey**.\n\n## 3. L'organisation\n\n- Le roi, l'**Anyigbafio** (« roi de la terre »), est un personnage **sacré**. Il vit retiré et se montre peu.\n- Il est entouré de dignitaires et de prêtres.\n- La société compte des clans, avec un grand respect pour les **forgerons**.\n\n## 4. Le mode de vie\n\nAgriculture, chasse, forge, poterie, commerce. Religion : dieu suprême **Mawu**, divinités **vodou**, ancêtres.\n\n## 5. La dispersion\n\n**Causes** : querelles de succession, manque de terres, recherche de commerce.\n\n**Conséquences** :\n\n- un groupe va à **Notsé** : les futurs Ewé ;\n- un autre, lié à la légende d'**Agassou**, fonde **Allada**, puis viennent **Abomey** et **Porto-Novo** ;\n- une vaste aire culturelle commune se forme.\n\n## À retenir\n\n- Tado : berceau commun de peuples du Togo et du Bénin.\n- Anyigbafio : roi sacré.",
+      "exercises": [
+        {
+          "title": "Situer",
+          "statement": "Tado est près de quel fleuve ? Dans quelle région du Togo actuel ?",
+          "hint": "Préfecture du Moyen-Mono.",
+          "solution": "Le Mono ; la région des Plateaux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le forgeron",
+          "statement": "Pourquoi les forgerons étaient-ils si respectés à Tado ?",
+          "hint": "Que fabriquent-ils ?",
+          "solution": "Ils faisaient les outils qui nourrissent et les armes qui protègent. Leur maîtrise du feu et du métal semblait aussi liée au sacré.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Des frontières",
+          "statement": "Des familles aja vivent des deux côtés de la frontière entre le Togo et le Bénin. Explique avec l'histoire.",
+          "hint": "Qui est le plus ancien : le peuple ou la frontière ?",
+          "solution": "Le peuple aja s'est formé bien avant la frontière, tracée par les colonisateurs européens à la fin du XIXe siècle. Elle a coupé en deux une même aire culturelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Notsé et la dispersion des Ewé",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "La cité d'Agokoli et son exode.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nSelon la tradition, les Ewé quittèrent Notsé **à reculons**, pour que leurs traces trompent les soldats du roi. Que faut-il croire ?\n\n## 1. Présentation\n\n**Notsé**, dans la préfecture du **Haho**, a été fondée par des groupes venus de **Tado**, vers le XVe siècle ou avant. C'était une **cité-État** entourée d'un grand rempart de terre, l'**Agbogbo**.\n\n## 2. L'évolution\n\n- **Essor** : la ville grandit, avec agriculture, poterie, tissage et commerce.\n- **Le règne d'Agokoli**, au **XVIIe siècle** environ. La tradition le décrit comme un roi très dur, qui imposait des travaux pénibles : pétrir de l'argile mêlée d'épines, fabriquer une corde d'argile.\n- **L'exode** : une partie de la population s'enfuit de nuit, après avoir ramolli le mur avec de l'eau.\n\nLes historiens ajoutent d'autres causes : manque de terres, disputes et départs **successifs**, pas un seul.\n\n## 3. L'organisation\n\n- Un roi **sacré**, à la fois chef et prêtre.\n- Un conseil d'**anciens** et des chefs de quartier. La tradition raconte qu'Agokoli n'écoutait plus ces anciens.\n- Des quartiers organisés par lignage.\n\n## 4. Les conséquences\n\nLes groupes s'installent dans le sud du **Togo** et du **Ghana** : Kpalimé, Ho, Tsévié, Lomé, Anlo-Kéta. Ils forment de **petites chefferies** indépendantes, méfiantes envers un pouvoir trop fort.\n\nChaque année en septembre, **Agbogbo-Za** réunit les Ewé à Notsé. Des vestiges du rempart sont encore visibles.\n\n## À retenir\n\n- Agbogbo : le rempart. Agokoli : le roi de l'exode.\n- La tradition et l'archéologie se complètent.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le rempart de Notsé s'appelle … . Le roi de l'exode est … . La fête annuelle est … .",
+          "hint": "Trois noms propres.",
+          "solution": "Agbogbo ; Agokoli ; Agbogbo-Za.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Tradition et histoire",
+          "statement": "Cite une cause donnée par la tradition et une cause proposée par les historiens.",
+          "hint": "Le roi, la terre.",
+          "solution": "Tradition : la cruauté d'Agokoli. Historiens : le manque de terres pour une population nombreuse et les disputes internes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une leçon politique",
+          "statement": "Pourquoi les Ewé ont-ils ensuite préféré de petites chefferies ?",
+          "hint": "Quel souvenir gardaient-ils ?",
+          "solution": "Le souvenir d'un roi trop puissant les a rendus méfiants. Dans une petite chefferie, le conseil des anciens peut contrôler le chef.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le royaume de Glidji",
+      "theme": "Peuples et civilisations du Togo",
+      "summary": "Les Guin et le commerce de la côte.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nChaque année en septembre, à **Glidji**, la foule attend la couleur d'une **pierre sacrée**. Elle annonce l'année à venir.\n\n## 1. Présentation\n\n**Glidji** se trouve près d'**Aného**, au bord de la lagune. C'est la capitale du royaume **guin** (ou gen).\n\n## 2. L'histoire\n\n- **Naissance** : à la **fin du XVIIe siècle**, des **Ga** fuient la région d'**Accra**, attaquée par les Akwamu. La tradition place leur arrivée vers 1663 ; plusieurs historiens penchent pour les années **1680**. Ils ont pour chefs Ofori et **Foli Bébé**.\n- Des **Mina (Anè)**, piroguiers venus d'**Elmina**, s'installent à Aného avec **Quam Dessou**.\n- **Apogée** : première moitié du **XVIIIe siècle**, avec **Assiongbon Dandjin**, qui résiste au royaume d'Abomey.\n- **Déclin** : fin du XVIIIe et XIXe siècle. Rivalités, montée d'Aného et des grandes familles commerçantes, puis colonisation allemande en 1884.\n\n## 3. L'organisation\n\n- Un roi, choisi dans la famille royale, et des dignitaires.\n- Des chefs de guerre et des chefs de quartier.\n- Une société organisée en **clans**, chacun avec ses divinités **vodou**.\n\n## 4. La vie\n\nPêche en mer et en lagune, sel, agriculture, artisanat, **commerce** avec les Européens. Une partie de cette richesse venait de la **traite** des captifs, puis de l'**huile de palme** au XIXe siècle.\n\nLa langue **mina (gengbe)** devient une langue de commerce, parlée aujourd'hui dans tout le sud.\n\n## À retenir\n\n- Guin : venus de la région d'Accra.\n- Epe-Ekpe et la pierre sacrée font vivre cette histoire.",
+      "exercises": [
+        {
+          "title": "Origines",
+          "statement": "D'où viennent : a) les Guin ; b) les Mina d'Aného ?",
+          "hint": "Deux villes du Ghana actuel.",
+          "solution": "a) De la région d'Accra ; b) d'Elmina.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux dates",
+          "statement": "La tradition dit 1663, des historiens disent 1680 environ. Comment expliquer cette différence ?",
+          "hint": "Comment se transmet une tradition orale ?",
+          "solution": "La mémoire orale garde les événements, mais fixe mal les dates. Les historiens les comparent avec des lettres et des registres européens de l'époque.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bilan",
+          "statement": "Trouve un point commun et une différence entre les origines des Anoufom, des Ewé et des Guin.",
+          "hint": "Migrations.",
+          "solution": "Point commun : ils racontent tous une migration avant de s'installer sur leur terre actuelle. Différence : les Anoufom viennent de l'ouest, de Côte d'Ivoire, comme guerriers et marchands ; les Ewé fuient Notsé ; les Guin fuient une guerre à Accra.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

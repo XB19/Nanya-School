@@ -1,0 +1,227 @@
+{
+  "course": {
+    "title": "Technologie 4e",
+    "subjectCode": "PC",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel de technologie : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les machines simples à travers les âges",
+      "theme": "Évolution d'un objet technique",
+      "summary": "Levier, plan incliné, poulie, palan et treuil.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nComment les Égyptiens ont-ils monté des blocs de plusieurs tonnes sans moteur ? Avec des **machines simples**.\n\n## 1. Leur fonction\n\nUne **machine simple** sert à déplacer ou soulever une charge avec **moins de force**, ou dans une direction plus pratique.\n\n- **Levier** : barre rigide qui pivote autour d'un **point d'appui**. Pied-de-biche, brouette, ciseaux.\n- **Plan incliné** : pente. Rampe, vis, hache.\n- **Poulie simple** : roue à gorge avec une corde. Elle change la **direction** de l'effort, mais ne le réduit pas. Puits.\n- **Palan** : plusieurs poulies. Il **divise** l'effort.\n- **Treuil** : cylindre avec manivelle sur lequel s'enroule une corde.\n\n## 2. La règle du levier\n\nÀ l'équilibre : **force × son bras = charge × son bras**.\n\n**Exemple.** Une charge de 600 N est à 0,2 m de l'appui. On appuie à 1,2 m : F = 600 × 0,2 ÷ 1,2 = 100 N.\n\n## 3. On ne gagne pas sur tout\n\nCe que l'on gagne en force, on le perd en **distance**. Avec un palan à 4 brins, on tire 4 fois moins fort, mais 4 fois plus de corde.\n\n## 4. L'évolution\n\n- **Préhistoire** : leviers et rondins.\n- **Antiquité** : rampes, poulies, treuils. **Archimède** étudie le levier.\n- **Moyen Âge** : grues à roue.\n- **Aujourd'hui** : grues électriques, ascenseurs, chariots élévateurs. Le **principe** reste le même, l'**énergie** a changé.\n\n## À retenir\n\n- Une machine simple réduit l'effort, pas le travail à fournir.\n- Poulie simple : direction. Palan : force divisée.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "a) brouette ; b) rampe pour fauteuil roulant ; c) corde d'un puits sur une roue ; d) vis.",
+          "hint": "Quatre objets, trois machines.",
+          "solution": "a) Levier (et roue) ; b) plan incliné ; c) poulie ; d) plan incliné enroulé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le palan",
+          "statement": "Avec un palan à 4 brins, quelle force faut-il pour soulever 800 N ? Quelle longueur de corde tire-t-on pour monter la charge de 2 m ?",
+          "hint": "Divise la force, multiplie la distance.",
+          "solution": "800 ÷ 4 = 200 N, sans compter les frottements. Corde : 2 × 4 = 8 m.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Déplacer une pierre",
+          "statement": "Une pierre pèse 1 500 N. Koffi peut appuyer avec 300 N. L'appui est à 0,3 m de la pierre. Quelle longueur minimale de l'autre côté lui faut-il ?",
+          "hint": "Utilise la règle du levier.",
+          "solution": "1 500 × 0,3 = 300 × L, donc L = 1,5 m. Il lui faut une barre d'au moins 1,8 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les outils du travail de la terre",
+      "theme": "Évolution d'un objet technique",
+      "summary": "De la houe au motoculteur.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAvec une houe, on prépare un champ en plusieurs jours ; avec un tracteur, en une heure. Le tracteur est-il toujours le meilleur choix ?\n\n## 1. Les familles d'outils\n\nUne **famille d'outils** réunit ceux qui ont la même **fonction d'usage**.\n\n- **Nettoyer** : coupe-coupe, hache, pioche, faux ; débroussailleuse, faucheuse.\n- **Labourer** : houe, fourche-bêche ; charrue tirée par des bœufs ; motoculteur, tracteur avec charrue à disques.\n- **Aplanir** : râteau ; herse.\n- **Désherber** : sarcloir, binette ; tondeuse, sarcleuse à moteur.\n- **Semer, planter, multiplier** : plantoir, greffoir, sécateur, arrosoir ; semoir.\n- **Récolter** : couteau, panier, gaule, brouette ; moissonneuse, batteuse, décortiqueuse.\n\n## 2. L'évolution de l'énergie\n\n1. **Énergie humaine** : bâton à fouir, puis houe en pierre et en **fer**.\n2. **Énergie animale** : culture attelée.\n3. **Énergie mécanique** : moteur thermique, puis électrique et solaire.\n\n## 3. Choisir\n\n- **Outil manuel** : peu cher, facile à réparer, adapté aux petites parcelles, mais lent et fatigant.\n- **Culture attelée** : plus rapide, donne du fumier, mais il faut nourrir et soigner les animaux.\n- **Moteur** : très rapide, mais cher. Il consomme du carburant, pollue et peut tasser le sol.\n\nSe regrouper en **coopérative** permet de partager une machine.\n\n## 4. Sécurité\n\nChaussures fermées, gants, lunettes pour débroussailler, moteur **arrêté** avant tout nettoyage, enfants éloignés, outils rangés lame vers le bas.\n\n## À retenir\n\n- Même fonction, énergies différentes.\n- Le bon outil dépend de la surface, du sol et du budget.",
+      "exercises": [
+        {
+          "title": "La fonction",
+          "statement": "a) herse ; b) sarcloir ; c) décortiqueuse ; d) charrue.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Aplanir ; b) désherber ; c) traiter la récolte ; d) labourer.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer par énergie",
+          "statement": "Range du plus ancien au plus récent : tracteur, bâton à fouir, charrue à bœufs, houe en fer.",
+          "hint": "Humaine, animale, mécanique.",
+          "solution": "Bâton à fouir, houe en fer, charrue à bœufs, tracteur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Louer ou acheter ?",
+          "statement": "Un motoculteur coûte 900 000 FCFA. Le louer coûte 15 000 FCFA par jour. Un paysan en a besoin 6 jours par an. Au bout de combien d'années l'achat devient-il intéressant, sans compter l'entretien ? Que lui conseilles-tu ?",
+          "hint": "Calcule le coût annuel de la location.",
+          "solution": "6 × 15 000 = 90 000 FCFA par an. 900 000 ÷ 90 000 = 10 ans. Mieux vaut louer, ou acheter à plusieurs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le dessin technique",
+      "theme": "Dessin technique",
+      "summary": "Vues, traits, échelle, cartouche et formats.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTu connais déjà l'utilité du dessin technique. Apprenons à en lire et à en faire un vrai.\n\n## 1. Les représentations\n\n- **Perspective cavalière** : elle donne une idée du volume.\n- **Projection orthogonale** : des **vues** à plat, avec les vraies formes. C'est elle qui sert à fabriquer.\n- **Plan** : vue de dessus d'un bâtiment.\n\n**Position des vues** (système européen) : la vue de **dessus** est placée **sous** la vue de face ; la vue de **gauche**, **à droite**. Les vues sont **alignées**.\n\n## 2. Les traits\n\n- **Continu fort** : arêtes et contours visibles.\n- **Continu fin** : lignes de cote, hachures.\n- **Interrompu fin** : arêtes cachées.\n- **Mixte fin** : axes.\n\n## 3. L'échelle\n\n**Échelle = dimension dessinée ÷ dimension réelle.** 1:5 réduit, 1:1 est la taille réelle, 2:1 agrandit. Les **cotes** donnent toujours les dimensions **réelles**, en millimètres.\n\n## 4. Le cartouche\n\nEn bas de la feuille : nom de l'objet, auteur, date, échelle, école, numéro, symbole de la méthode de projection.\n\n## 5. Les formats\n\n- **A0** : 841 × 1 189 mm, soit 1 m². Chaque format s'obtient en pliant le précédent en deux.\n- **A3** : 297 × 420 mm. **A4** : 210 × 297 mm.\n- Orientation **portrait** (en hauteur) ou **paysage** (en largeur).\n\n## À retenir\n\n- Dessus dessous, gauche à droite.\n- Une cote ne change pas avec l'échelle.",
+      "exercises": [
+        {
+          "title": "Les traits",
+          "statement": "Quel trait pour : a) l'axe d'un trou ; b) un contour ; c) une arête cachée ; d) une ligne de cote ?",
+          "hint": "Quatre traits.",
+          "solution": "a) Mixte fin ; b) continu fort ; c) interrompu fin ; d) continu fin.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel format ?",
+          "statement": "Une table de 1 600 mm sur 800 mm est dessinée vue de dessus à l'échelle 1:10. Tient-elle sur une feuille A4 paysage ?",
+          "hint": "A4 paysage : 297 × 210 mm.",
+          "solution": "Le dessin mesure 160 × 80 mm. Oui, avec de la place pour les cotes et le cartouche.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Compter les feuilles",
+          "statement": "Combien de feuilles A4 obtient-on en découpant une feuille A0 ?",
+          "hint": "On plie en deux à chaque format.",
+          "solution": "A0 → A1 → A2 → A3 → A4 : quatre plis, donc 2⁴ = 16 feuilles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'installation électrique domestique",
+      "theme": "Installation électrique",
+      "summary": "Du compteur à la prise de terre.",
+      "durationMinutes": 180,
+      "content": "**Danger.** On **dessine** l'installation, on n'y touche pas. Le 220 V peut tuer. Les travaux sont réservés à un électricien.\n\n## Pour commencer\n\nQuand la lampe du salon grille, le réfrigérateur continue de marcher. Comment est organisée l'installation ?\n\n## 1. Tout en dérivation\n\nLes appareils sont branchés en **dérivation** entre la **phase** et le **neutre**. Chacun reçoit 220 V et fonctionne seul.\n\n## 2. Les éléments\n\n- **Compteur** : il mesure l'énergie consommée, en **kWh**.\n- **Disjoncteur principal** : il coupe toute l'installation en cas de problème.\n- **Coupe-circuits** (fusibles ou petits disjoncteurs) : un par circuit.\n- **Terre** : un fil relie les carcasses métalliques au sol.\n\n**Couleurs des fils** (norme courante) : **bleu** pour le neutre, **vert et jaune** pour la terre, **rouge, noir ou marron** pour la phase. Une vieille installation peut ne pas les respecter.\n\n## 3. Bien choisir\n\n- **Section des fils** : lampes 1,5 mm² ; prises 2,5 mm² ; cuisinière 6 mm². Un fil trop fin **chauffe**.\n- **Calibre** : intensité = puissance ÷ tension. Un appareil de 2 200 W consomme 2 200 ÷ 220 = 10 A.\n- L'**interrupteur** coupe toujours la **phase**.\n\n## 4. Le schéma\n\n![Schéma d'une installation domestique simple](/cours/technologie-4e/installation.svg)\n\nOn y trouve le compteur, le disjoncteur, une lampe extérieure avec interrupteur simple, une lampe intérieure en va-et-vient et une prise avec terre.\n\n## 5. Lire sa consommation\n\nÉnergie (kWh) = puissance (kW) × durée (h). Un ventilateur de 60 W pendant 10 h : 0,06 × 10 = 0,6 kWh.\n\n## À retenir\n\n- Dérivation, phase coupée par l'interrupteur, carcasses à la terre.\n- Fil trop fin = risque d'incendie.",
+      "exercises": [
+        {
+          "title": "Le rôle",
+          "statement": "Quel élément : a) mesure l'énergie ; b) coupe tout en cas de problème ; c) protège si une carcasse touche la phase ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Compteur ; b) disjoncteur principal ; c) prise de terre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trop d'appareils ?",
+          "statement": "Une prise est protégée à 16 A. On y branche une bouilloire de 2 000 W et un fer de 1 800 W. Que se passe-t-il ?",
+          "hint": "I = P ÷ U avec U = 220 V.",
+          "solution": "3 800 ÷ 220 ≈ 17,3 A > 16 A. Le disjoncteur coupe. C'est normal : il protège les fils.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La facture",
+          "statement": "Une famille utilise chaque jour : réfrigérateur 1,2 kWh, télévision de 80 W pendant 5 h, quatre lampes de 10 W pendant 6 h. Calcule sa consommation en 30 jours.",
+          "hint": "Convertis les watts en kilowatts.",
+          "solution": "Télévision : 0,4 kWh. Lampes : 0,24 kWh. Total : 1,84 kWh par jour, soit 55,2 kWh en 30 jours.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La génératrice de bicyclette",
+      "theme": "Étude d'un objet technique",
+      "summary": "Produire de l'électricité en pédalant.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nOn l'appelle souvent « dynamo ». En réalité, c'est un petit **alternateur** : elle fournit une tension **alternative**.\n\n## 1. Fiche technique\n\n- **Besoin** : voir et être vu la nuit, sans pile.\n- **Fonction d'usage** : transformer le mouvement de la roue en électricité.\n- **Principe** : un aimant tourne près d'une bobine.\n\n## 2. Les pièces\n\n- **Galet** en métal strié ou en plastique : il frotte sur le pneu.\n- **Axe** en acier : il transmet la rotation.\n- **Aimant** permanent : le **rotor**.\n- **Bobine** de fil de cuivre verni, avec noyau de fer doux : le **stator**.\n- **Boîtier** en métal ou en plastique : il protège.\n- **Borne** : elle est reliée au fil de la lampe. Souvent, le **cadre** du vélo sert de fil de retour.\n\n## 3. Le fonctionnement\n\n1. La roue entraîne le galet.\n2. L'aimant tourne devant la bobine.\n3. Une tension alternative apparaît.\n4. La lampe brille.\n\nPlus on roule vite, plus la tension est grande. À l'arrêt, plus de lumière.\n\n**Chaîne d'énergie :** muscles → mouvement → électricité → lumière et chaleur.\n\n## 4. Démonter, remonter\n\nPose les pièces dans l'ordre, dessine-les, note leur matériau et leur rôle. Remonte en sens inverse. Vérifie : axe qui tourne librement, fil bien fixé, lampe adaptée (souvent 6 V).\n\n## 5. Avantages et limites\n\nPas de pile à acheter, mais elle **freine** un peu et s'éteint à l'arrêt. Certains modèles ajoutent une petite réserve d'énergie.\n\n## À retenir\n\n- Rotor : aimant. Stator : bobine.\n- Mouvement → électricité.",
+      "exercises": [
+        {
+          "title": "Pièce et rôle",
+          "statement": "Quelle pièce : a) frotte sur le pneu ; b) crée la tension en tournant ; c) recueille la tension ; d) protège ?",
+          "hint": "Quatre pièces.",
+          "solution": "a) Galet ; b) aimant ; c) bobine ; d) boîtier.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La panne",
+          "statement": "La lampe ne s'allume pas quand on roule. Donne quatre causes possibles.",
+          "hint": "Suis l'énergie de la roue à la lampe.",
+          "solution": "Galet qui ne touche pas le pneu ou qui glisse, fil coupé ou mal fixé, mauvais contact avec le cadre, lampe grillée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Vitesse de l'aimant",
+          "statement": "La roue fait 2,1 m de tour et le galet 6 cm de tour. Combien de tours fait l'aimant quand la roue en fait un ? Et par seconde à 18 km/h ?",
+          "hint": "18 km/h = 5 m/s.",
+          "solution": "210 ÷ 6 = 35 tours. En une seconde, le vélo avance de 5 m = 500 cm, donc 500 ÷ 6 ≈ 83 tours.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Réaliser un redresseur de courant",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "De l'alternatif au continu.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** On travaille en **très basse tension** (12 V au maximum), à la sortie d'un transformateur fermé et certifié. Le fer à souder atteint plus de 300 °C : support, lunettes, lieu aéré, mains lavées après.\n\n## Pour commencer\n\nLa prise fournit de l'alternatif, mais le téléphone a besoin de **continu**. Le chargeur fait la conversion.\n\n## 1. La diode\n\nElle ne laisse passer le courant que dans **un sens**. Placée dans un circuit alternatif, elle supprime une moitié du signal : c'est le redressement **simple alternance**.\n\n## 2. Le pont de diodes\n\nLe **pont de Graetz** utilise **quatre diodes**. Il remet les deux moitiés du signal dans le même sens : redressement **double alternance**. La tension garde le même sens, mais elle varie encore.\n\n## 3. Lisser\n\nUn **condensateur** se charge quand la tension monte et se décharge quand elle baisse. Il « remplit les creux ». La tension est presque continue. Plus sa capacité est grande, meilleur est le lissage.\n\nAttention : beaucoup de condensateurs ont un **+ et un −**. Branché à l'envers, un condensateur peut éclater.\n\n## 4. Stabiliser\n\nUn **régulateur** (ou une diode Zener) donne une tension fixe, par exemple 5 V, même si l'entrée varie un peu.\n\n## 5. La chaîne\n\n**Transformateur → pont de diodes → condensateur → régulateur → appareil**\n\n## 6. Réaliser\n\n1. Place les composants selon le schéma et vérifie les sens.\n2. Soude à l'étain : chauffe la patte **et** la piste, puis apporte l'étain. Une bonne soudure est brillante, en forme de petit cône.\n3. Coupe les pattes qui dépassent.\n4. Contrôle, puis teste la sortie au voltmètre en **continu**.\n\n## À retenir\n\n- Redresser, lisser, stabiliser.\n- Diode : un seul sens.",
+      "exercises": [
+        {
+          "title": "Le composant",
+          "statement": "Lequel : a) lisse ; b) redresse ; c) abaisse la tension ; d) stabilise ?",
+          "hint": "Relis la chaîne.",
+          "solution": "a) Condensateur ; b) pont de diodes ; c) transformateur ; d) régulateur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Quel avantage a le pont de quatre diodes sur une seule diode ?",
+          "hint": "Que devient la moitié négative ?",
+          "solution": "Avec une diode, une moitié du signal est perdue. Le pont utilise les deux moitiés : la tension a moins de creux et se lisse mieux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le test",
+          "statement": "À la sortie, le voltmètre en continu indique 0 V. Propose trois vérifications, dans l'ordre.",
+          "hint": "De l'entrée vers la sortie.",
+          "solution": "Vérifier la tension alternative à la sortie du transformateur, puis le sens et les soudures des diodes, puis le condensateur et le régulateur (sens, mauvais contact, court-circuit). On coupe l'alimentation avant de toucher le montage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La communication sur Internet",
+      "theme": "Outil informatique",
+      "summary": "Réseau, adresses et bonnes règles.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn une seconde, un message part de Lomé et arrive à Tokyo. Par où passe-t-il ?\n\n## 1. Internet et le Web\n\n- **Internet** : réseau mondial qui relie des milliards d'appareils par câbles, fibre, ondes et satellites.\n- **Le Web** : l'ensemble des pages consultées avec un navigateur. C'est **un** des services d'Internet, comme la messagerie.\n\n## 2. Se connecter\n\nIl faut un appareil, un **modem** ou un réseau mobile, et un **fournisseur d'accès**. Le **débit** se mesure en mégabits par seconde (Mb/s) : plus il est grand, plus c'est rapide.\n\nAttention : 1 octet = 8 bits. Un fichier de 100 Mo (800 Mb) demande 80 s à 10 Mb/s.\n\n## 3. Les adresses\n\n- **URL** : adresse d'une page. *https://www.exemple.tg/cours* : protocole, nom de domaine, page. **https** signifie que l'échange est chiffré, mais ne garantit pas que le site est honnête.\n- **Adresse de messagerie** : *nom@domaine*. Exemple : afi@exemple.tg.\n- **Navigateur** (Firefox, Chrome) : affiche les pages. **Moteur de recherche** : trouve des pages.\n\n## 4. Les règles\n\n- **Propriété intellectuelle** : un texte, une photo ou une musique appartient à son auteur. On demande l'autorisation et on **cite la source**.\n- **Copyright ©** : droits réservés. **Copyleft** et licences libres : réutilisation permise, sous conditions.\n- **Nétiquette** : saluer, rester poli, ne pas écrire tout en majuscules, relire avant d'envoyer.\n\n## 5. Se protéger\n\n- Mots de passe longs et différents, jamais partagés.\n- Ne pas cliquer sur un lien douteux. « Vous avez gagné ! » est presque toujours une **arnaque**.\n- Vérifier une information avant de la partager.\n- Harcèlement : garder les preuves, bloquer, prévenir un adulte.\n\n## À retenir\n\n- Internet : le réseau. Web : les pages.\n- Ce que l'on publie peut rester très longtemps.",
+      "exercises": [
+        {
+          "title": "Distinguer",
+          "statement": "a) https://www.exemple.tg ; b) kofi@exemple.tg ; c) Firefox.",
+          "hint": "Trois notions.",
+          "solution": "a) URL ; b) adresse de messagerie ; c) navigateur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Débit",
+          "statement": "Une vidéo de 300 Mo est téléchargée à 20 Mb/s. Combien de temps faut-il ?",
+          "hint": "1 octet = 8 bits.",
+          "solution": "300 × 8 = 2 400 Mb. 2 400 ÷ 20 = 120 s = 2 minutes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'exposé",
+          "statement": "Yawa copie une page entière dans son exposé et prend une photo trouvée en ligne. Quels problèmes ? Que doit-elle faire ?",
+          "hint": "Auteur, source, reformulation.",
+          "solution": "Copier sans citer est du plagiat, et la photo peut être protégée. Elle doit reformuler avec ses mots, comparer plusieurs sources, les citer, et choisir une photo libre de droits en indiquant l'auteur.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

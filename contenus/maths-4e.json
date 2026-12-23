@@ -1,0 +1,661 @@
+{
+  "course": {
+    "title": "Mathématiques 4e",
+    "subjectCode": "MATH",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel de mathématiques : 21 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Symétrie orthogonale et symétrie centrale",
+      "theme": "Applications du plan",
+      "summary": "Deux applications du plan pour construire, calculer et démontrer.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTu connais les figures symétriques. En 4e, on voit la symétrie comme une **application** : elle associe à **chaque** point du plan un seul point, son **image**.\n\n## 1. Définitions\n\n- La **symétrie orthogonale** d'axe (d), notée S(d), associe à M le point M' tel que (d) soit la médiatrice de [MM']. Si M est sur (d), M' = M.\n- La **symétrie centrale** de centre O, notée S(O), associe à M le point M' tel que O soit le milieu de [MM']. O est sa propre image.\n\nOn dit que M' est l'image de M et que M est un **antécédent** de M'.\n\n## 2. Tableau de correspondance\n\nOn écrit les points sur une ligne et leurs images en dessous. Par S(O) : A → A', B → B'. On lit alors : [AB] → [A'B'], (AB) → (A'B').\n\n## 3. Propriétés\n\nLes deux symétries conservent les distances, l'alignement, les mesures d'angles, le milieu, le parallélisme, la perpendicularité et les **aires**.\n\nL'image d'une droite par une **symétrie centrale** est une droite **parallèle**.\n\n## 4. Démontrer avec une symétrie\n\n**Méthode.**\n\n1. Choisir la symétrie adaptée à la figure.\n2. Dresser le tableau de correspondance.\n3. Citer la propriété de conservation.\n4. Conclure.\n\n**Exemple.** ABCD est un parallélogramme de centre O. Par S(O) : A → C et B → D. Donc [AB] → [CD]. La symétrie conserve les distances : AB = CD.\n\n## 5. Calculer une aire\n\nSi le triangle A'B'C' est l'image de ABC par une symétrie et si l'aire de ABC est 12 cm², alors celle de A'B'C' est aussi 12 cm².\n\n## À retenir\n\n- Une symétrie associe à chaque point une image unique.\n- Tableau, propriété, conclusion.",
+      "exercises": [
+        {
+          "title": "Images",
+          "statement": "ABCD est un carré de centre O. Donne l'image par S(O) : a) de A ; b) du segment [BC] ; c) de O.",
+          "hint": "O est le milieu des diagonales.",
+          "solution": "a) C ; b) [DA] ; c) O.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Axe d'un losange",
+          "statement": "ABCD est un losange. Donne l'image de B, de A et de l'angle ABC par la symétrie orthogonale d'axe (AC). Que peut-on en déduire pour les angles ABC et ADC ?",
+          "hint": "(AC) est la médiatrice de [BD].",
+          "solution": "B → D, A → A, C → C. L'angle ABC a pour image l'angle ADC. La symétrie conserve les mesures d'angles : ABC = ADC.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer un parallélisme",
+          "statement": "O est le milieu de [AB]. (d) est une droite qui passe par A, mais pas par O. (d') est l'image de (d) par S(O). Montre que B est sur (d') et que (d) // (d').",
+          "hint": "Quelle est l'image de A ?",
+          "solution": "O est le milieu de [AB], donc A → B. Comme A est sur (d), B est sur l'image de (d), c'est-à-dire (d'). L'image d'une droite par une symétrie centrale est une droite parallèle, donc (d) // (d').",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Calcul sur les expressions algébriques",
+      "theme": "Calcul littéral",
+      "summary": "Développer, réduire, factoriser et utiliser les produits remarquables.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nCalcule 101² de tête : (100 + 1)² = 10 000 + 200 + 1 = 10 201. Ce tour s'explique avec un **produit remarquable**.\n\n## 1. Expression algébrique\n\nC'est une expression qui contient des nombres, des lettres et des opérations : 3x + 5 ; 2x² − x + 1.\n\n**Valeur numérique.** On remplace la lettre par un nombre. Pour x = −2 : 2 × (−2)² − (−2) + 1 = 8 + 2 + 1 = 11.\n\n## 2. Réduire\n\nOn regroupe les termes de même nature : 5x + 3 − 2x + 4 = 3x + 7. On ne peut pas réduire 3x + 7.\n\n**Parenthèses.**\n\n- Précédées de + : on les enlève. 4 + (x − 3) = x + 1\n- Précédées de − : on change **tous** les signes. 4 − (x − 3) = 4 − x + 3 = 7 − x\n\n## 3. Développer\n\n- k(a + b) = ka + kb. Exemple : 3(x − 4) = 3x − 12\n- (a + b)(c + d) = ac + ad + bc + bd. Exemple : (x + 2)(x + 5) = x² + 5x + 2x + 10 = x² + 7x + 10\n\n## 4. Les produits remarquables\n\n- **(a + b)² = a² + 2ab + b²**\n- **(a − b)² = a² − 2ab + b²**\n- **(a + b)(a − b) = a² − b²**\n\nExemples : (x + 3)² = x² + 6x + 9 ; (2x − 5)² = 4x² − 20x + 25 ; (x + 4)(x − 4) = x² − 16.\n\n**Attention.** (a + b)² n'est **pas** égal à a² + b².\n\n## 5. Factoriser\n\nC'est transformer une somme en **produit**.\n\n- **Facteur commun** : 6x + 9 = 3(2x + 3) ; x² − 5x = x(x − 5)\n- **Produit remarquable** : x² + 10x + 25 = (x + 5)² ; 4x² − 9 = (2x + 3)(2x − 3)\n\n## 6. Calcul rapide\n\n98 × 102 = (100 − 2)(100 + 2) = 10 000 − 4 = 9 996.\n\n## À retenir\n\n- Développer : du produit vers la somme. Factoriser : de la somme vers le produit.\n- N'oublie pas le double produit 2ab.",
+      "exercises": [
+        {
+          "title": "Développer et réduire",
+          "statement": "a) 5(2x − 3) ; b) (x + 6)² ; c) (3x − 1)(3x + 1) ; d) 7 − (2x − 4).",
+          "hint": "Deux sont des produits remarquables.",
+          "solution": "a) 10x − 15 ; b) x² + 12x + 36 ; c) 9x² − 1 ; d) 11 − 2x.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Factoriser",
+          "statement": "a) 8x + 12 ; b) x² − 49 ; c) x² − 14x + 49 ; d) (x + 1)(x + 3) + (x + 1)(2x − 5).",
+          "hint": "Pour d), le facteur commun est (x + 1).",
+          "solution": "a) 4(2x + 3) ; b) (x + 7)(x − 7) ; c) (x − 7)² ; d) (x + 1)(3x − 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer",
+          "statement": "n est un entier naturel. a) Développe (n + 1)² − n². b) Déduis-en, sans poser d'opération, 51² − 50². c) Que peut-on dire de la différence des carrés de deux entiers consécutifs ?",
+          "hint": "Développe d'abord (n + 1)².",
+          "solution": "a) n² + 2n + 1 − n² = 2n + 1. b) 2 × 50 + 1 = 101. c) C'est toujours un nombre impair, égal à la somme des deux entiers.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Distance et droites",
+      "theme": "Configurations du plan",
+      "summary": "Distance d'un point à une droite, axe médian et bissectrice.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn village veut se relier à la route par le chemin le plus court. Dans quelle direction faut-il le tracer ?\n\n## 1. Distance d'un point à une droite\n\nLa perpendiculaire à (d) passant par A coupe (d) en H. La **distance de A à (d)** est la longueur **AH**. H est le **pied de la perpendiculaire**.\n\n**Propriété.** Pour tout point M de (d) différent de H, AH < AM. Le chemin perpendiculaire est le plus court.\n\n## 2. Distance de deux droites parallèles\n\nTous les points de (d') sont à la même distance de (d). Cette distance est la longueur d'un segment perpendiculaire aux deux droites.\n\n**Points à une distance donnée.** Les points situés à 3 cm de (d) forment **deux** droites parallèles à (d), une de chaque côté.\n\n## 3. Points à égale distance de deux droites\n\n- **Droites parallèles** : ce sont les points de l'**axe médian**, la droite parallèle aux deux et située à mi-distance.\n- **Droites sécantes** : ce sont les points des **deux bissectrices** des angles formés. Ces bissectrices sont perpendiculaires.\n\n## 4. Caractériser la bissectrice\n\n- **Propriété.** Si un point est sur la bissectrice d'un angle, il est à égale distance des côtés.\n- **Réciproque.** Si un point intérieur à un angle est à égale distance des côtés, il est sur la bissectrice.\n\n## 5. Construire la bissectrice au compas\n\n1. Trace un arc de centre O qui coupe les côtés en E et F.\n2. Avec la même ouverture, trace deux arcs de centres E et F.\n3. Ils se coupent en I. La droite (OI) est la bissectrice.\n\n## À retenir\n\n- La distance à une droite se mesure sur la perpendiculaire.\n- Égale distance des côtés d'un angle : bissectrice.",
+      "exercises": [
+        {
+          "title": "Le plus court",
+          "statement": "H est le pied de la perpendiculaire à (d) passant par A, et AH = 4 cm. M est un point de (d) différent de H. AM peut-il valoir 3,8 cm ?",
+          "hint": "Compare AM et AH.",
+          "solution": "Non : AM est toujours plus grand que AH, donc AM > 4 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lieu de points",
+          "statement": "Deux droites parallèles sont distantes de 6 cm. Où sont les points situés à égale distance des deux ? À quelle distance de chacune ?",
+          "hint": "Pense au milieu.",
+          "solution": "Sur l'axe médian, la parallèle située entre les deux, à 3 cm de chacune.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le puits",
+          "statement": "Deux routes se coupent. On veut un puits dans l'angle qu'elles forment, à égale distance des deux routes et à 5 cm du carrefour sur le plan. Comment le placer ?",
+          "hint": "Deux conditions, deux lignes.",
+          "solution": "Tracer la bissectrice de l'angle : égale distance des routes. Tracer un arc de centre le carrefour et de rayon 5 cm. Le puits est leur point d'intersection dans l'angle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Nombres rationnels",
+      "theme": "Calcul numérique",
+      "summary": "Quatre opérations, inverse, puissances et comparaison.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOn partage 3/4 de litre de jus dans des verres de 1/8 de litre. Combien de verres remplit-on ?\n\n## 1. Définition\n\nUn **nombre rationnel** est un nombre qui peut s'écrire a/b, avec a entier relatif et b entier relatif non nul. Leur ensemble est noté **ℚ**.\n\nExemples : 2/3 ; −5/4 ; 7 = 7/1 ; −0,25 = −1/4. Tout décimal est un rationnel, mais 1/3 n'est pas décimal.\n\n**Signes.** −(a/b) = (−a)/b = a/(−b).\n\n## 2. Simplifier\n\nOn divise par le **PGCD**. PGCD(84 ; 126) = 42, donc 84/126 = 2/3.\n\n## 3. Additionner et soustraire\n\nOn réduit au même dénominateur, si possible avec le **PPCM**.\n\n−5/12 + 7/18 = −15/36 + 14/36 = −1/36\n\n## 4. Multiplier\n\na/b × c/d = ac/bd. Exemple : −3/5 × 10/9 = −30/45 = −2/3.\n\n## 5. Inverse et quotient\n\nL'**inverse** de a/b (a non nul) est **b/a** : leur produit est 1. L'inverse de −2/7 est −7/2.\n\n**Diviser, c'est multiplier par l'inverse** : a/b ÷ c/d = a/b × d/c.\n\n3/4 ÷ 1/8 = 3/4 × 8 = 6. On remplit **6 verres**.\n\nNe confonds pas : l'**opposé** de 3 est −3, l'**inverse** de 3 est 1/3.\n\n## 6. Puissances\n\n- (a/b)ⁿ = aⁿ/bⁿ. Exemple : (−2/3)³ = −8/27\n- xᵐ × xⁿ = xᵐ⁺ⁿ ; (xᵐ)ⁿ = xᵐⁿ ; (xy)ⁿ = xⁿyⁿ\n\n## 7. Comparer\n\nMême dénominateur **positif**, puis on compare les numérateurs. −3/4 et −5/6 : −9/12 > −10/12, donc −3/4 > −5/6.\n\n## À retenir\n\n- Diviser par une fraction, c'est multiplier par son inverse.\n- On donne le résultat sous forme irréductible.",
+      "exercises": [
+        {
+          "title": "Inverse et opposé",
+          "statement": "Donne l'opposé et l'inverse de : a) 5/3 ; b) −4 ; c) −2/9.",
+          "hint": "Opposé : on change le signe. Inverse : on retourne la fraction.",
+          "solution": "a) −5/3 et 3/5 ; b) 4 et −1/4 ; c) 2/9 et −9/2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) 7/15 − 3/10 ; b) (−4/9) × (−3/8) ; c) 5/6 ÷ (−10/3) ; d) 1/2 + 3/4 × 2/5.",
+          "hint": "Attention à la priorité dans d).",
+          "solution": "a) 14/30 − 9/30 = 5/30 = 1/6. b) 12/72 = 1/6. c) 5/6 × (−3/10) = −15/60 = −1/4. d) 1/2 + 3/10 = 8/10 = 4/5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le salaire",
+          "statement": "Afi dépense 2/5 de son salaire pour le loyer, puis 1/3 du reste pour la nourriture. Il lui reste 48 000 FCFA. Quel est son salaire ?",
+          "hint": "Calcule la fraction qui reste à la fin.",
+          "solution": "Reste après le loyer : 3/5. Nourriture : 1/3 × 3/5 = 1/5. Il reste 3/5 − 1/5 = 2/5. Salaire : 48 000 ÷ 2/5 = 48 000 × 5/2 = 120 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Triangles : droite des milieux et points remarquables",
+      "theme": "Configurations du plan",
+      "summary": "Théorèmes des milieux et quatre points particuliers.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDans un triangle, joins les milieux de deux côtés. Le segment obtenu semble parallèle au troisième côté. Est-ce toujours vrai ?\n\n## 1. La droite des milieux\n\n![Droite des milieux dans un triangle](/cours/maths-4e/milieux.svg)\n\n- **Propriété 1.** La droite qui passe par les milieux de deux côtés d'un triangle est **parallèle** au troisième côté.\n- **Propriété 2.** Le segment qui joint ces milieux mesure la **moitié** du troisième côté.\n- **Réciproque.** La droite qui passe par le milieu d'un côté et qui est parallèle à un deuxième côté coupe le troisième en son **milieu**.\n\n**Exemple.** I est le milieu de [AB], J celui de [AC] et BC = 9 cm. Alors (IJ) // (BC) et IJ = 4,5 cm.\n\n## 2. Les points remarquables\n\n- **Médiatrices** : elles se coupent au **centre du cercle circonscrit**, à égale distance des trois sommets.\n- **Bissectrices** : elles se coupent au **centre du cercle inscrit**, à égale distance des trois côtés. Ce cercle est tangent aux côtés.\n- **Hauteurs** : elles se coupent en l'**orthocentre**.\n- **Médianes** : elles se coupent au **centre de gravité** G, situé aux **deux tiers** de chaque médiane à partir du sommet.\n\n**Exemple.** [AM] est une médiane de 12 cm. AG = 2/3 × 12 = 8 cm et GM = 4 cm.\n\nPour construire un de ces points, **deux** droites suffisent.\n\n## 3. Utiliser un point remarquable\n\nSi une droite passe par un sommet et par l'orthocentre, c'est la troisième **hauteur**. Si elle passe par un sommet et par le centre de gravité, c'est la troisième **médiane**.\n\n## À retenir\n\n- Milieu + milieu : parallèle et moitié.\n- Centre de gravité : aux 2/3 à partir du sommet.",
+      "exercises": [
+        {
+          "title": "Quel point ?",
+          "statement": "Quel est le point d'intersection : a) des médianes ; b) des hauteurs ; c) des bissectrices ; d) des médiatrices ?",
+          "hint": "Quatre noms différents.",
+          "solution": "a) Centre de gravité ; b) orthocentre ; c) centre du cercle inscrit ; d) centre du cercle circonscrit.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Dans le triangle EFG, EF = 8 cm, FG = 10 cm et EG = 6 cm. I, J et K sont les milieux de [EF], [FG] et [EG]. Calcule le périmètre du triangle IJK.",
+          "hint": "Chaque côté est la moitié d'un autre.",
+          "solution": "IJ = 6/2 = 3, JK = 8/2 = 4, IK = 10/2 = 5. Périmètre : 12 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un parallélogramme caché",
+          "statement": "ABCD est un quadrilatère. I, J, K, L sont les milieux de [AB], [BC], [CD] et [DA]. Montre que IJKL est un parallélogramme.",
+          "hint": "Trace la diagonale [AC].",
+          "solution": "Dans ABC : (IJ) // (AC) et IJ = AC/2. Dans ADC : (LK) // (AC) et LK = AC/2. Donc (IJ) // (LK) et IJ = LK. Les côtés opposés [IJ] et [LK] sont parallèles et de même longueur, et IJKL n'est pas croisé : c'est un parallélogramme.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le théorème de Pythagore",
+      "theme": "Configurations du plan",
+      "summary": "Calculer une longueur et reconnaître un triangle rectangle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn maçon vérifie qu'un mur est bien d'équerre avec une corde : 3 m, 4 m, 5 m. Pourquoi cela marche-t-il ?\n\n## 1. Le théorème\n\n**Si** le triangle ABC est rectangle en A, **alors** BC² = AB² + AC².\n\nLe carré de l'**hypoténuse** est égal à la somme des carrés des deux autres côtés.\n\n**Calculer l'hypoténuse.** AB = 6 cm et AC = 8 cm. BC² = 36 + 64 = 100, donc BC = 10 cm.\n\n**Calculer un côté de l'angle droit.** BC = 13 cm et AB = 5 cm. AC² = 169 − 25 = 144, donc AC = 12 cm.\n\nPour trouver un nombre positif dont on connaît le carré, on utilise la touche √ ou une table. Si BC² = 20, BC ≈ 4,47.\n\n## 2. La réciproque\n\n**Si** BC² = AB² + AC², **alors** le triangle ABC est rectangle en A.\n\n**Méthode.** On compare le carré du **plus grand** côté à la somme des carrés des deux autres.\n\n- 3, 4, 5 : 25 = 9 + 16. Le triangle est **rectangle**.\n- 5, 6, 8 : 64 et 25 + 36 = 61. Ils sont différents : il n'est **pas** rectangle.\n\n## 3. Relations dans le triangle rectangle\n\nABC est rectangle en A et H est le pied de la hauteur issue de A. L'aire peut se calculer de deux façons :\n\n**AB × AC = BC × AH**\n\n**Exemple.** AB = 6, AC = 8, BC = 10 : AH = 48 ÷ 10 = 4,8 cm.\n\n## À retenir\n\n- Le théorème sert à calculer, la réciproque à prouver l'angle droit.\n- L'hypoténuse est le plus grand côté.",
+      "exercises": [
+        {
+          "title": "L'hypoténuse",
+          "statement": "Un triangle rectangle a des côtés de l'angle droit de 9 cm et 12 cm. Calcule l'hypoténuse.",
+          "hint": "81 + 144.",
+          "solution": "81 + 144 = 225, donc l'hypoténuse mesure 15 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rectangle ?",
+          "statement": "Le triangle de côtés 7 cm, 24 cm et 25 cm est-il rectangle ? Et celui de côtés 4 cm, 5 cm et 6 cm ?",
+          "hint": "Commence par le carré du plus grand.",
+          "solution": "25² = 625 et 49 + 576 = 625 : oui. 6² = 36 et 16 + 25 = 41 : non.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'échelle",
+          "statement": "Une échelle de 5 m est posée contre un mur vertical. Son pied est à 1,4 m du mur. À quelle hauteur arrive-t-elle ?",
+          "hint": "L'échelle est l'hypoténuse.",
+          "solution": "h² = 5² − 1,4² = 25 − 1,96 = 23,04, donc h = 4,8 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Polygones réguliers",
+      "theme": "Configurations du plan",
+      "summary": "Triangle équilatéral, carré, hexagone et octogone.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLes alvéoles des abeilles sont des hexagones réguliers. Comment en construire un avec un simple compas ?\n\n## 1. Définition\n\nUn **polygone régulier** a tous ses côtés égaux et tous ses angles égaux. Il est **inscrit** dans un cercle dont le centre est le centre du polygone.\n\n![Hexagone et octogone réguliers](/cours/maths-4e/polygones.svg)\n\nL'**angle au centre** d'un polygone régulier à n côtés mesure 360° ÷ n.\n\n- Triangle équilatéral : 120°\n- Carré : 90°\n- Hexagone : 60°\n- Octogone : 45°\n\n## 2. Hexagone et triangle équilatéral\n\n**Propriété.** Le côté d'un hexagone régulier est égal au **rayon** du cercle.\n\n1. Trace un cercle de rayon r.\n2. Garde la même ouverture et reporte-la **six fois** sur le cercle.\n3. Joins les six points : c'est l'hexagone.\n4. Joins **un point sur deux** : c'est un triangle équilatéral.\n\n## 3. Carré et octogone\n\n1. Trace deux diamètres **perpendiculaires**. Leurs extrémités forment un carré.\n2. Trace les bissectrices des angles droits. Elles coupent le cercle en quatre autres points.\n3. Les huit points forment l'octogone.\n\n## 4. Angle intérieur\n\nLa somme des angles d'un polygone à n côtés est (n − 2) × 180°. Hexagone : 720°, soit 120° par angle.\n\n## À retenir\n\n- Angle au centre : 360° ÷ n.\n- Côté de l'hexagone = rayon.",
+      "exercises": [
+        {
+          "title": "Angle au centre",
+          "statement": "Calcule l'angle au centre d'un polygone régulier à : a) 5 côtés ; b) 9 côtés ; c) 12 côtés.",
+          "hint": "360° ÷ n.",
+          "solution": "a) 72° ; b) 40° ; c) 30°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Périmètre",
+          "statement": "Un hexagone régulier est inscrit dans un cercle de rayon 4,5 cm. Quel est son périmètre ?",
+          "hint": "Combien mesure un côté ?",
+          "solution": "Le côté mesure 4,5 cm. Périmètre : 6 × 4,5 = 27 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Angle de l'octogone",
+          "statement": "Calcule la mesure d'un angle intérieur d'un octogone régulier de deux façons.",
+          "hint": "Somme des angles, ou triangles isocèles de sommet le centre.",
+          "solution": "Somme : 6 × 180° = 1 080°, et 1 080 ÷ 8 = 135°. Ou bien : chaque triangle isocèle a un angle au centre de 45° et deux angles de (180 − 45) ÷ 2 = 67,5° ; un angle de l'octogone en contient deux : 135°.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Équations",
+      "theme": "Calcul littéral",
+      "summary": "Résoudre ax + b = 0 et mettre un problème en équation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Un taxi demande 500 FCFA au départ, puis 200 FCFA par kilomètre. J'ai payé 2 300 FCFA. » Quelle distance ai-je parcourue ?\n\n## 1. Règles de transformation\n\nUne équation garde les mêmes solutions si :\n\n- on ajoute ou retranche le **même nombre** aux deux membres ;\n- on multiplie ou divise les deux membres par le **même nombre non nul**.\n\nEn pratique, un terme qui change de membre change de signe.\n\n## 2. Résoudre ax + b = 0, avec a non nul\n\nax = −b, donc **x = −b/a**. Exemple : 3x + 7 = 0 donne x = −7/3.\n\n## 3. Équations qui s'y ramènent\n\n**Exemple 1.** 5x − 4 = 2x + 11\n\n1. 5x − 2x = 11 + 4\n2. 3x = 15\n3. x = 5\n\n**Exemple 2, avec parenthèses.** 2(x − 3) = 5 − (x + 2) donne 2x − 6 = 3 − x, puis 3x = 9 et x = 3.\n\n**Exemple 3, avec fractions.** x/2 + 1/3 = 5/6. On multiplie tout par 6 : 3x + 2 = 5, donc x = 1.\n\n**Cas particuliers.**\n\n- 0x = 5 : **aucune** solution.\n- 0x = 0 : **tous** les nombres sont solutions.\n\n## 4. Résoudre un problème\n\n1. Choisir l'inconnue. 2. Écrire l'équation. 3. Résoudre. 4. Vérifier. 5. Conclure.\n\n**Le taxi.** Soit x la distance en km : 200x + 500 = 2 300, donc 200x = 1 800 et x = 9. J'ai parcouru 9 km.\n\n## À retenir\n\n- Les x d'un côté, les nombres de l'autre.\n- On vérifie en remplaçant x dans l'équation de départ.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) 4x − 12 = 0 ; b) 7x + 3 = 24 ; c) 5 − 2x = 11.",
+          "hint": "Isole le terme en x.",
+          "solution": "a) 3 ; b) 3 ; c) −2x = 6, x = −3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "a) 6x + 1 = 4x − 9 ; b) 3(2x − 1) = 4x + 5 ; c) x/3 − 1/2 = x/6.",
+          "hint": "Multiplie c) par 6.",
+          "solution": "a) 2x = −10, x = −5. b) 6x − 3 = 4x + 5, x = 4. c) 2x − 3 = x, x = 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les âges",
+          "statement": "Un père a 42 ans et son fils 12 ans. Dans combien d'années le père aura-t-il le double de l'âge de son fils ?",
+          "hint": "Dans x années, ils auront 42 + x et 12 + x.",
+          "solution": "42 + x = 2(12 + x), donc 42 + x = 24 + 2x et x = 18. Dans 18 ans : 60 ans et 30 ans.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Inéquations",
+      "theme": "Calcul littéral",
+      "summary": "Résoudre ax + b < 0 et représenter les solutions.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nJ'ai 5 000 FCFA. Le cahier coûte 350 FCFA et je veux garder au moins 1 000 FCFA. Combien de cahiers puis-je acheter **au maximum** ?\n\n## 1. Définition\n\nUne **inéquation** est une inégalité avec une inconnue : 2x + 3 < 9. Elle a en général une **infinité** de solutions.\n\nSignes : < (strictement inférieur), > (strictement supérieur), ≤, ≥.\n\n## 2. Règles\n\n- On peut ajouter ou retrancher un même nombre aux deux membres.\n- On peut multiplier ou diviser par un même nombre **positif**.\n- Si l'on multiplie ou divise par un nombre **négatif**, on **change le sens** de l'inégalité.\n\n**Pourquoi ?** 2 < 5, mais −2 > −5.\n\n## 3. Exemples\n\n- 2x + 3 < 9 donne 2x < 6, donc x < 3.\n- −3x + 6 > 0 donne −3x > −6, donc x < 2. Le sens a changé.\n\n## 4. Représenter les solutions\n\nOn trace une droite graduée et on colorie la partie qui convient. Pour x < 3, on colorie à gauche de 3 et on met un crochet tourné vers l'extérieur : 3 n'est pas solution.\n\n## 5. Problème\n\nSoit x le nombre de cahiers : 5 000 − 350x ≥ 1 000, donc −350x ≥ −4 000 et x ≤ 11,4… On peut acheter **11 cahiers** au maximum.\n\n## À retenir\n\n- Diviser par un négatif renverse l'inégalité.\n- On interprète la solution : un nombre de cahiers est entier.",
+      "exercises": [
+        {
+          "title": "Tester",
+          "statement": "Parmi −1, 0, 2 et 5, lesquels sont solutions de 3x − 4 < 2 ?",
+          "hint": "Remplace x.",
+          "solution": "−7 < 2 : oui. −4 < 2 : oui. 2 < 2 : non. 11 < 2 : non. Solutions : −1 et 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "a) 5x − 10 > 0 ; b) −2x + 7 < 1 ; c) 4x + 1 ≥ 6x − 5.",
+          "hint": "Attention au signe du coefficient.",
+          "solution": "a) x > 2. b) −2x < −6, x > 3. c) −2x ≥ −6, x ≤ 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux forfaits",
+          "statement": "Forfait A : 2 000 FCFA par mois et 20 FCFA la minute. Forfait B : 50 FCFA la minute sans abonnement. À partir de combien de minutes A est-il plus avantageux ?",
+          "hint": "Écris prix de A < prix de B.",
+          "solution": "2 000 + 20x < 50x, donc 2 000 < 30x et x > 66,6… À partir de 67 minutes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Perspective cavalière",
+      "theme": "Configurations de l'espace",
+      "summary": "Dessiner un solide sur une feuille plane.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nComment dessiner une boîte pour que l'on voie qu'elle a du volume ? Il existe des règles précises.\n\n## 1. Les règles\n\n![Pavé droit en perspective cavalière](/cours/maths-4e/perspective.svg)\n\n1. La **face avant** est dessinée en vraie forme, avec ses vraies dimensions (ou à l'échelle).\n2. Les arêtes qui partent vers l'arrière sont dessinées **parallèles**, obliques et **réduites**. On prend souvent un angle de 45° et la moitié de la longueur.\n3. Les arêtes **visibles** sont en trait plein, les arêtes **cachées** en pointillés.\n4. Des droites parallèles dans la réalité restent parallèles sur le dessin.\n\n## 2. Ce que le dessin conserve ou non\n\n- **Conservés** : l'alignement, le parallélisme, les milieux.\n- **Pas toujours conservés** : les longueurs et les angles. Un angle droit peut paraître aigu ou obtus. Des droites peuvent sembler se couper sans se rencontrer en réalité.\n\n## 3. Dessiner un cube d'arête 4 cm\n\n1. Trace le carré avant ABCD de 4 cm.\n2. Depuis A, B, C et D, trace quatre segments parallèles, à 45°, de 2 cm.\n3. Joins leurs extrémités : c'est la face arrière.\n4. Mets en pointillés les trois arêtes cachées, qui partent d'un même sommet.\n\n## 4. Dessiner un prisme\n\nOn dessine une base, puis les arêtes latérales parallèles et de même longueur, puis la seconde base.\n\n## À retenir\n\n- Face avant en vraie grandeur, fuyantes parallèles et réduites.\n- Un dessin en perspective ne montre pas les vrais angles.",
+      "exercises": [
+        {
+          "title": "Compter",
+          "statement": "Dans la perspective d'un cube, combien d'arêtes sont en trait plein ? En pointillés ?",
+          "hint": "Il y a 12 arêtes.",
+          "solution": "9 en trait plein et 3 en pointillés.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dessiner",
+          "statement": "Dessine un pavé droit de face avant 6 cm sur 3 cm et de profondeur 4 cm, avec un angle de 45° et un coefficient 0,5. Quelle est la longueur des fuyantes ?",
+          "hint": "4 × 0,5.",
+          "solution": "Les fuyantes mesurent 2 cm. La face avant est un rectangle de 6 cm sur 3 cm en vraie grandeur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Voir ou calculer",
+          "statement": "ABCDEFGH est un cube d'arête 4 cm. ABFE est la face avant. Sur le dessin, le triangle ABC (B, C sur une fuyante) ne semble pas rectangle. Qu'en est-il ? Calcule AC.",
+          "hint": "ABCD est une face du cube.",
+          "solution": "ABCD est un carré, donc ABC est rectangle en B dans la réalité. AC² = 16 + 16 = 32, donc AC ≈ 5,7 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Nombres décimaux et calcul approché",
+      "theme": "Calcul numérique",
+      "summary": "Puissances de 10, notation scientifique, troncature et arrondi.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLa distance de la Terre au Soleil est d'environ 150 000 000 km. Un globule rouge mesure 0,000 007 m. Ces nombres sont pénibles à écrire !\n\n## 1. Puissances de 10\n\nPour n entier naturel non nul :\n\n- 10ⁿ = 1 suivi de n zéros. 10⁴ = 10 000\n- 10⁻ⁿ = 1/10ⁿ = 0,00…01, avec n chiffres après la virgule. 10⁻³ = 0,001\n- 10⁰ = 1\n\n**Règles** (m et p entiers relatifs) : 10ᵐ × 10ᵖ = 10ᵐ⁺ᵖ ; 10ᵐ ÷ 10ᵖ = 10ᵐ⁻ᵖ ; (10ᵐ)ᵖ = 10ᵐˣᵖ.\n\n## 2. Nombre décimal\n\nTout nombre décimal peut s'écrire **a × 10ᵖ** avec a et p entiers relatifs. −3,25 = −325 × 10⁻².\n\nUn **décimal d'ordre n** a au plus n chiffres après la virgule.\n\n## 3. Notation scientifique\n\nC'est l'écriture **a × 10ᵖ** où a a **un seul chiffre non nul** avant la virgule.\n\n- 150 000 000 = 1,5 × 10⁸\n- 0,000 007 = 7 × 10⁻⁶\n- 0,0452 = 4,52 × 10⁻²\n\n**Produit.** (3 × 10⁵) × (2,5 × 10⁻²) = 7,5 × 10³.\n\n**Comparer.** On compare d'abord les exposants, si les nombres sont positifs : 2 × 10⁵ > 9 × 10⁴.\n\n## 4. Valeurs approchées\n\n17/7 = 2,428 571…\n\n- **Troncature** à 2 décimales : on coupe. 2,42\n- **Approximation par défaut** d'ordre 2 : 2,42 ; **par excès** : 2,43\n- **Arrondi** d'ordre 2 : la plus proche. Le chiffre suivant est 8, donc 2,43\n\n**Règle de l'arrondi.** Chiffre suivant 0, 1, 2, 3 ou 4 : on garde. 5, 6, 7, 8 ou 9 : on augmente de 1.\n\n**Encadrement** d'ordre 2 : 2,42 < 17/7 < 2,43.\n\n## À retenir\n\n- Notation scientifique : un chiffre non nul avant la virgule.\n- Tronquer, c'est couper. Arrondir, c'est choisir le plus proche.",
+      "exercises": [
+        {
+          "title": "Notation scientifique",
+          "statement": "a) 45 000 ; b) 0,0032 ; c) 780 × 10⁴ ; d) 0,6 × 10⁻³.",
+          "hint": "Déplace la virgule et ajuste l'exposant.",
+          "solution": "a) 4,5 × 10⁴ ; b) 3,2 × 10⁻³ ; c) 7,8 × 10⁶ ; d) 6 × 10⁻⁴.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Arrondir",
+          "statement": "Donne la troncature et l'arrondi à 2 décimales : a) 22/7 ; b) 5/6 ; c) 13,098.",
+          "hint": "22/7 = 3,142857… ; 5/6 = 0,8333…",
+          "solution": "a) 3,14 et 3,14 ; b) 0,83 et 0,83 ; c) 13,09 et 13,10.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La lumière",
+          "statement": "La lumière parcourt 3 × 10⁵ km par seconde. Combien de temps met-elle pour venir du Soleil (1,5 × 10⁸ km) ? Donne le résultat en minutes et secondes.",
+          "hint": "t = d ÷ v.",
+          "solution": "1,5 × 10⁸ ÷ (3 × 10⁵) = 0,5 × 10³ = 500 s = 8 min 20 s.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Droites et plans de l'espace",
+      "theme": "Configurations de l'espace",
+      "summary": "Positions relatives dans un cube ou un pavé.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nRegarde ta classe : le sol, les murs, les arêtes. Deux droites peuvent ne pas se couper **sans** être parallèles !\n\nOn travaille avec le pavé droit ABCDEFGH, posé sur ABCD, avec E au-dessus de A, F de B, G de C et H de D.\n\n## 1. Déterminer une droite, un plan\n\n- **Une droite** : deux points distincts.\n- **Un plan** : trois points non alignés, **ou** une droite et un point extérieur, **ou** deux droites sécantes, **ou** deux droites strictement parallèles.\n\nLe plan qui contient A, B et C se note (ABC). Si un plan contient deux points d'une droite, il contient toute la droite.\n\n## 2. Deux droites\n\n- **Coplanaires** : dans un même plan. Elles sont alors sécantes ou parallèles.\n- **Non coplanaires** : aucun plan ne les contient. Exemple : (AB) et (CG).\n\n## 3. Une droite et un plan\n\n- **Sécants** : un seul point commun. (AE) et (ABC) se coupent en A.\n- **Parallèles** : aucun point commun, ou droite contenue dans le plan. (EF) // (ABC).\n\n**Propriété.** Si une droite est parallèle à une droite d'un plan, elle est parallèle à ce plan.\n\n**Droite perpendiculaire à un plan.** Elle est perpendiculaire à **deux droites sécantes** de ce plan. Elle est alors perpendiculaire à toutes les droites du plan. Exemple : (AE) ⊥ (ABC).\n\n## 4. Deux plans\n\n- **Parallèles** : (ABC) // (EFG).\n- **Sécants** : leur intersection est une **droite**. (ABC) et (ABF) se coupent selon (AB).\n- **Perpendiculaires** : l'un contient une droite perpendiculaire à l'autre. (ABF) ⊥ (ABC).\n\n**Propriétés.**\n\n- Deux plans perpendiculaires à une même droite sont parallèles.\n- Un plan qui coupe deux plans parallèles les coupe selon deux droites **parallèles**.\n\n## À retenir\n\n- Dans l'espace, « ne se coupent pas » ne veut pas dire « parallèles ».\n- Perpendiculaire à deux droites sécantes du plan : perpendiculaire au plan.",
+      "exercises": [
+        {
+          "title": "Dans le pavé",
+          "statement": "Donne : a) une droite parallèle à (AB) ; b) un plan parallèle à (ADH) ; c) une droite perpendiculaire au plan (ABF).",
+          "hint": "Imagine une boîte.",
+          "solution": "Par exemple : a) (CD), (EF) ou (GH) ; b) (BCG) ; c) (AD), (BC), (EH) ou (FG).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coplanaires ?",
+          "statement": "Dis si les droites sont sécantes, parallèles ou non coplanaires : a) (AE) et (CG) ; b) (AB) et (BF) ; c) (AD) et (FG) ; d) (AB) et (DH).",
+          "hint": "Cherche un plan qui contient les deux.",
+          "solution": "a) Parallèles ; b) sécantes en B ; c) parallèles ; d) non coplanaires.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Diagonale du cube",
+          "statement": "Dans un cube d'arête 6 cm, on admet que (AE) ⊥ (ABC). Montre que le triangle EAC est rectangle, puis calcule EC.",
+          "hint": "(AC) est contenue dans le plan (ABC).",
+          "solution": "(AE) est perpendiculaire à toutes les droites de (ABC), donc à (AC) : EAC est rectangle en A. AC² = 36 + 36 = 72. EC² = AE² + AC² = 36 + 72 = 108, donc EC ≈ 10,4 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Proportionnalité",
+      "theme": "Organisation des données",
+      "summary": "Proportions, quatrième proportionnelle et problèmes.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPour 5 kg de béton, il faut 0,8 kg de ciment. Et pour 300 kg ?\n\n## 1. Reconnaître\n\nUn tableau est de proportionnalité si tous les quotients sont égaux à un même nombre k, le **coefficient**. On écrit y = k × x. Sur un graphique, les points sont alignés avec l'origine.\n\n## 2. Les proportions\n\nUne **proportion** est une égalité de deux quotients : a/b = c/d.\n\n**Propriété.** Pour b et d non nuls, a/b = c/d équivaut à **a × d = b × c**. C'est l'égalité des **produits en croix**.\n\n**Exemple.** 6/9 = 10/15, car 6 × 15 = 90 et 9 × 10 = 90.\n\n## 3. La quatrième proportionnelle\n\nTrois nombres sont connus, on cherche le quatrième.\n\n**Exemple.** x/12 = 7/8 donne x = 12 × 7 ÷ 8 = 10,5.\n\n**Le béton.** 5 → 0,8 et 300 → x. x = 300 × 0,8 ÷ 5 = **48 kg**.\n\n## 4. Pourcentages\n\n- **Appliquer** : 18 % de 45 000 = 8 100.\n- **Retrouver le prix de départ** : après une baisse de 20 %, un article coûte 12 000 FCFA. Ce prix représente 80 % du prix initial : 12 000 ÷ 0,80 = 15 000 FCFA.\n\n## 5. Partage proportionnel\n\nTrois associés ont versé 20 000, 30 000 et 50 000 FCFA. Ils gagnent 40 000 FCFA. Total versé : 100 000, donc chaque franc rapporte 0,4. Parts : 8 000, 12 000 et 20 000 FCFA.\n\n## À retenir\n\n- Produits en croix égaux : proportion.\n- On vérifie que la situation est vraiment proportionnelle avant de calculer.",
+      "exercises": [
+        {
+          "title": "Trouver x",
+          "statement": "a) x/5 = 12/15 ; b) 9/x = 3/4 ; c) 7/2 = x/6.",
+          "hint": "Produits en croix.",
+          "solution": "a) 4 ; b) 12 ; c) 21.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La voiture",
+          "statement": "Une voiture consomme 6,5 L pour 100 km. a) Combien pour 340 km ? b) Quelle distance avec 26 L ?",
+          "hint": "Deux quatrièmes proportionnelles.",
+          "solution": "a) 340 × 6,5 ÷ 100 = 22,1 L. b) 26 × 100 ÷ 6,5 = 400 km.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Attention au piège",
+          "statement": "4 ouvriers construisent un mur en 6 jours. En travaillant au même rythme, combien de jours faut-il à 8 ouvriers ? Est-ce une situation de proportionnalité ?",
+          "hint": "Plus d'ouvriers, plus ou moins de jours ?",
+          "solution": "Il faut 3 jours. Quand le nombre d'ouvriers double, la durée est divisée par 2 : ce n'est pas une situation de proportionnalité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Angles et droites parallèles",
+      "theme": "Configurations du plan",
+      "summary": "Alternes-internes, alternes-externes et correspondants.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne route coupe deux rues parallèles. Les angles formés à chaque carrefour se ressemblent. Lesquels sont égaux ?\n\n## 1. Vocabulaire\n\n![Angles formés par deux droites et une sécante](/cours/maths-4e/angles-paralleles.svg)\n\nDeux droites (d) et (d') sont coupées par une **sécante** (s).\n\n- **Alternes-internes** : entre (d) et (d'), de part et d'autre de (s). Exemple : 3 et 5.\n- **Alternes-externes** : à l'extérieur de (d) et (d'), de part et d'autre de (s). Exemple : 1 et 7.\n- **Correspondants** : du même côté de (s), l'un à l'intérieur, l'autre à l'extérieur. Exemple : 1 et 5.\n\n## 2. Propriété\n\n**Si** (d) // (d'), **alors** deux angles alternes-internes ont la même mesure, deux angles alternes-externes aussi, deux angles correspondants aussi.\n\n## 3. Réciproque\n\n**Si** deux angles alternes-internes (ou alternes-externes, ou correspondants) ont la même mesure, **alors** (d) // (d').\n\n## 4. Exemple\n\n(d) // (d') et l'angle 1 mesure 65°.\n\n- L'angle 5 est correspondant de l'angle 1 : 65°.\n- L'angle 3 est opposé par le sommet à l'angle 1 : 65°.\n- L'angle 2 est supplémentaire de l'angle 1 : 115°.\n\n## 5. Une démonstration\n\n**La somme des angles d'un triangle est 180°.** Dans ABC, on trace la parallèle à (BC) passant par A. Les angles à la base se retrouvent en A comme alternes-internes. Avec l'angle A, ils forment un angle plat : 180°.\n\n## À retenir\n\n- Parallèles donc angles égaux ; angles égaux donc parallèles.\n- Il faut toujours nommer le type d'angles.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "Sur la figure, donne le nom de la paire : a) 4 et 6 ; b) 2 et 6 ; c) 2 et 8 ; d) 1 et 3.",
+          "hint": "Intérieur ou extérieur, même côté ou non ?",
+          "solution": "a) Alternes-internes ; b) correspondants ; c) alternes-externes ; d) opposés par le sommet.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "(d) // (d') et l'angle 4 mesure 72°. Calcule les angles 6, 5 et 8.",
+          "hint": "Commence par 6.",
+          "solution": "6 = 72° (alternes-internes avec 4). 5 = 180° − 72° = 108° (supplémentaire de 6). 8 = 72° (opposé par le sommet à 6).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prouver",
+          "statement": "ABC est isocèle en A et l'angle ABC mesure 50°. La demi-droite [Ax) est de l'autre côté de (AC) par rapport à B, et l'angle CAx mesure 50°. Montre que (Ax) // (BC).",
+          "hint": "Compare les angles ACB et CAx.",
+          "solution": "ABC est isocèle en A, donc ACB = ABC = 50°. Les angles ACB et CAx sont alternes-internes, pour les droites (BC) et (Ax) et la sécante (AC). Ils ont la même mesure, donc (Ax) // (BC).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Cercles : angle au centre et tangentes",
+      "theme": "Configurations du plan",
+      "summary": "Positions relatives et construction d'une tangente.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLa roue d'un vélo touche la route en un seul point. La route est **tangente** à la roue.\n\n## 1. Angle au centre\n\nUn **angle au centre** a pour sommet le centre du cercle. Il **intercepte** un arc.\n\nLa longueur de l'arc est **proportionnelle** à l'angle : L = 2πr × angle ÷ 360.\n\n**Exemple.** r = 6 cm, angle 60° : L ≈ 2 × 3,14 × 6 × 60 ÷ 360 = 6,28 cm.\n\n## 2. Droite et cercle\n\nSoit d la distance du centre O à la droite et r le rayon.\n\n- d < r : droite **sécante**, 2 points communs.\n- d = r : droite **tangente**, 1 point commun.\n- d > r : droite et cercle **disjoints**.\n\n**Propriété.** La tangente en un point A du cercle est **perpendiculaire** au rayon [OA].\n\n## 3. Deux cercles\n\nCercles de centres O et O', de rayons r et r' avec r > r', et OO' = d.\n\n- d > r + r' : disjoints, l'un à l'extérieur de l'autre.\n- d = r + r' : **tangents extérieurement**.\n- r − r' < d < r + r' : **sécants**.\n- d = r − r' : **tangents intérieurement**.\n- d < r − r' : l'un est à l'intérieur de l'autre.\n\n## 4. Construire une tangente\n\n**En un point A du cercle :** trace la perpendiculaire à (OA) passant par A.\n\n**Depuis un point M extérieur :**\n\n1. Trace [OM] et place son milieu I.\n2. Trace le cercle de diamètre [OM].\n3. Il coupe le cercle donné en A et B.\n4. (MA) et (MB) sont les deux tangentes.\n\n**Pourquoi ?** A est sur le cercle de diamètre [OM], donc le triangle OAM est rectangle en A.\n\n## À retenir\n\n- Tangente : perpendiculaire au rayon au point de contact.\n- D'un point extérieur, on peut mener deux tangentes, et MA = MB.",
+      "exercises": [
+        {
+          "title": "Position",
+          "statement": "Un cercle a un rayon de 5 cm. Donne la position d'une droite située à : a) 5 cm ; b) 3 cm ; c) 7 cm du centre.",
+          "hint": "Compare d et r.",
+          "solution": "a) Tangente ; b) sécante ; c) disjointe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux cercles",
+          "statement": "Rayons 6 cm et 4 cm. Donne la position des cercles si OO' vaut : a) 10 cm ; b) 7 cm ; c) 2 cm ; d) 12 cm.",
+          "hint": "Somme : 10. Différence : 2.",
+          "solution": "a) Tangents extérieurement ; b) sécants ; c) tangents intérieurement ; d) disjoints.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Longueur d'une tangente",
+          "statement": "M est à 13 cm du centre O d'un cercle de rayon 5 cm. (MA) est tangente en A. Calcule MA.",
+          "hint": "Le triangle OAM est rectangle.",
+          "solution": "OAM est rectangle en A : MA² = 13² − 5² = 169 − 25 = 144, donc MA = 12 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Projection",
+      "theme": "Applications du plan",
+      "summary": "Projeté d'un point, d'un segment, d'un milieu.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nÀ midi, l'ombre d'un bâton sur le sol est comme sa « projection ». Que devient le milieu du bâton ?\n\n## 1. Définition\n\nSoit deux droites **sécantes** (D) et (L). La **projection** sur (D) parallèlement à (L) associe à chaque point M le point M' de (D) tel que (MM') // (L).\n\nSi M est sur (D), M' = M.\n\nSi (L) est perpendiculaire à (D), c'est la **projection orthogonale**.\n\n## 2. Image d'un segment\n\n- L'image de [AB] est le segment [A'B'], en général de longueur **différente**.\n- Si (AB) // (L), l'image de [AB] est un **point**.\n- Si (AB) // (D), alors A'B' = AB.\n\nLa projection **ne conserve pas** les distances.\n\n## 3. Projeté du milieu\n\n**Propriété.** Si I est le milieu de [AB], alors son projeté I' est le milieu de [A'B'].\n\nPlus généralement, des segments de même longueur sur une droite se projettent en segments de même longueur.\n\n## 4. Partager un segment en parties égales\n\nPour partager [AB] en 5 parties égales, sans calcul :\n\n1. Trace une demi-droite [Ax).\n2. Reporte 5 fois la même ouverture de compas : tu obtiens C1, C2, C3, C4, C5.\n3. Trace (C5B).\n4. Trace les parallèles à (C5B) passant par C1, C2, C3 et C4.\n5. Elles coupent [AB] en 4 points qui le partagent en 5 parties égales.\n\n## À retenir\n\n- La projection conserve le milieu, pas les longueurs.\n- Parallèles régulières : partage régulier.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Une projection conserve toujours les longueurs. b) Le projeté d'un point de (D) est lui-même. c) Le projeté du milieu est le milieu.",
+          "hint": "Relis les propriétés.",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Partager",
+          "statement": "Explique comment partager un segment de 10 cm en 3 parties égales sans mesurer.",
+          "hint": "Combien de reports de compas ?",
+          "solution": "On trace [Ax), on reporte 3 fois la même longueur, on joint le dernier point à B, puis on trace les parallèles par les deux autres points. Elles coupent [AB] en deux points qui le partagent en trois.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trapèze",
+          "statement": "ABCD est un trapèze de bases [AB] et [CD]. I est le milieu de [AD]. La parallèle à (AB) passant par I coupe [BC] en J. Montre que J est le milieu de [BC].",
+          "hint": "Projette sur (BC) parallèlement à (AB).",
+          "solution": "Dans la projection sur (BC) parallèlement à (AB) : A → B, D → C car (DC) // (AB), et I → J. I est le milieu de [AD], donc son projeté J est le milieu de [BC].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Statistiques",
+      "theme": "Organisation des données",
+      "summary": "Effectifs, fréquences, moyenne et diagrammes.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn a demandé à 40 élèves leur moyen de transport : 18 marchent, 10 viennent à vélo, 8 à moto, 4 en bus. Comment présenter ces résultats ?\n\n## 1. Vocabulaire\n\n- **Population** : l'ensemble étudié. Ici, les 40 élèves.\n- **Individu** : un élément de la population.\n- **Caractère** : ce que l'on étudie. Il est **qualitatif** (moyen de transport) ou **quantitatif** (âge, note).\n- **Modalité** : une valeur du caractère. Exemple : « vélo ».\n- **Effectif** : nombre d'individus d'une modalité.\n- **Effectif total** : N = 40.\n\n## 2. Fréquence\n\n**fréquence = effectif ÷ effectif total**, souvent en pourcentage.\n\n- Marche : 18/40 = 45 % ; vélo : 25 % ; moto : 20 % ; bus : 10 %\n\nLa somme des fréquences est 1, soit 100 %.\n\n## 3. Moyenne\n\n**Moyenne = somme des (valeur × effectif) ÷ effectif total.**\n\n**Exemple.** Notes : 8 (3 élèves), 10 (5 élèves), 14 (2 élèves). Moyenne : (24 + 50 + 28) ÷ 10 = 10,2.\n\nOn ne calcule une moyenne que pour un caractère **quantitatif**.\n\n## 4. Diagrammes\n\n- **Bandes** : pour un caractère qualitatif. La hauteur est proportionnelle à l'effectif.\n- **Bâtons** : pour un caractère quantitatif.\n- **Circulaire** : l'angle est proportionnel. Angle = fréquence × 360°. Marche : 0,45 × 360 = 162°.\n\n![Diagramme circulaire des moyens de transport](/cours/maths-4e/circulaire.svg)\n\nUn bon diagramme a un titre, des axes nommés et une légende.\n\n## À retenir\n\n- Fréquence = effectif ÷ total.\n- Angle du diagramme circulaire = fréquence × 360°.",
+      "exercises": [
+        {
+          "title": "Fréquences",
+          "statement": "Dans une classe de 50 élèves, 15 parlent trois langues. Quelle est la fréquence en pourcentage ? Quel angle dans un diagramme circulaire ?",
+          "hint": "15 ÷ 50.",
+          "solution": "0,30 = 30 %. Angle : 0,30 × 360 = 108°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Moyenne",
+          "statement": "Nombre d'enfants dans 20 familles : 1 enfant (4 familles), 2 (6), 3 (5), 4 (3), 5 (2). Calcule la moyenne.",
+          "hint": "Multiplie puis additionne.",
+          "solution": "4 + 12 + 15 + 12 + 10 = 53. 53 ÷ 20 = 2,65 enfants par famille.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La note manquante",
+          "statement": "Kodjo a eu 9, 12, 11 et 8 à quatre devoirs. Quelle note doit-il avoir au cinquième pour obtenir 11 de moyenne ?",
+          "hint": "Quel total faut-il ?",
+          "solution": "Total voulu : 11 × 5 = 55. Total actuel : 40. Il lui faut 15.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Translation",
+      "theme": "Applications du plan",
+      "summary": "Faire glisser une figure sans la tourner.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn tiroir qui s'ouvre, une porte coulissante : l'objet **glisse** sans tourner. C'est une translation.\n\n## 1. Définition\n\nLa **translation** qui transforme A en B associe à chaque point M le point M' tel que **ABM'M soit un parallélogramme** (éventuellement aplati).\n\n![Triangle et son image par une translation](/cours/maths-4e/translation.svg)\n\nElle est définie par une **direction**, un **sens** et une **longueur**. On l'appelle translation de vecteur AB.\n\n## 2. Construire l'image d'un point\n\n1. Trace la parallèle à (AB) passant par M.\n2. Reporte la longueur AB à partir de M, dans le sens de A vers B.\n\nAu compas : arc de centre M et de rayon AB, arc de centre B et de rayon AM. On garde le point qui donne le parallélogramme ABM'M.\n\n## 3. Images de figures\n\n- Un segment : un segment **parallèle** et de même longueur.\n- Une droite : une droite **parallèle**.\n- Un cercle : un cercle de même rayon, dont le centre est l'image du centre.\n- Un angle : un angle de même mesure.\n\n## 4. Propriétés\n\nLa translation conserve les distances, l'alignement, les angles, le parallélisme, la perpendicularité, les milieux et les aires.\n\n## 5. Démontrer\n\n**Exemple.** Par la translation qui transforme A en B : C → D et E → F. Donc [CE] → [DF], d'où CE = DF et (CE) // (DF).\n\n## À retenir\n\n- Même direction, même sens, même longueur.\n- L'image d'une droite est une droite parallèle.",
+      "exercises": [
+        {
+          "title": "Sur un quadrillage",
+          "statement": "Une translation déplace chaque point de 4 carreaux à droite et 1 vers le haut. M est en (2 ; 3). Où est M' ? Et l'image de N(−1 ; 0) ?",
+          "hint": "Ajoute 4 et 1.",
+          "solution": "M'(6 ; 4) et N'(3 ; 1).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parallélogrammes",
+          "statement": "ABCD est un parallélogramme. Quelle est l'image par la translation qui transforme A en B : a) de A ; b) de D ; c) du segment [AD] ?",
+          "hint": "ABCD est un parallélogramme : (AB) // (DC) et AB = DC.",
+          "solution": "a) B ; b) C ; c) [BC].",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer un angle droit",
+          "statement": "ABC est rectangle en A. Par la translation qui transforme B en C, A a pour image D et C a pour image E. Montre que le triangle DCE est rectangle.",
+          "hint": "Dresse le tableau de correspondance.",
+          "solution": "B → C, A → D, C → E. Le triangle ABC a pour image DCE. L'angle droit BAC a pour image l'angle CDE. La translation conserve les angles, donc DCE est rectangle en D.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Vecteurs",
+      "theme": "Géométrie analytique",
+      "summary": "Égalité, opposé, somme et relation de Chasles.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« Souffle vers le nord à 20 km/h. » Pour décrire le vent, il faut une direction, un sens et une longueur : c'est un **vecteur**.\n\n*Dans cette leçon, on écrit « vecteur AB ». Dans ton cahier, dessine une flèche au-dessus de AB.*\n\n## 1. Définition\n\nLe **vecteur AB** représente la translation qui transforme A en B. Il a :\n\n- une **direction** : celle de la droite (AB) ;\n- un **sens** : de A vers B ;\n- une **longueur** : AB.\n\n**Vecteur nul** : vecteur AA. Il ne déplace rien.\n\n## 2. Vecteurs égaux\n\n**vecteur AB = vecteur CD** veut dire : même direction, même sens, même longueur.\n\n**Propriété.** vecteur AB = vecteur CD équivaut à : **ABDC est un parallélogramme** (attention à l'ordre), éventuellement aplati.\n\n[AB] et [CD] fléchés sont deux **représentants** du même vecteur.\n\n## 3. Opposé\n\nL'opposé de vecteur AB est **vecteur BA**. On écrit vecteur BA = −vecteur AB.\n\n## 4. Somme : relation de Chasles\n\n**vecteur AB + vecteur BC = vecteur AC**\n\nAller de A à B, puis de B à C, c'est aller de A à C.\n\n**Règle du parallélogramme.** Si ABCD est un parallélogramme, vecteur AB + vecteur AD = vecteur AC.\n\n## 5. Milieu\n\n**I est le milieu de [AB]** équivaut à **vecteur AI = vecteur IB**, ou encore à vecteur IA + vecteur IB = vecteur nul.\n\n## À retenir\n\n- vecteur AB = vecteur CD : ABDC est un parallélogramme.\n- Chasles : le point du milieu disparaît.",
+      "exercises": [
+        {
+          "title": "Chasles",
+          "statement": "Simplifie : a) vecteur MN + vecteur NP ; b) vecteur AB + vecteur BA ; c) vecteur EF + vecteur FG + vecteur GH.",
+          "hint": "L'extrémité de l'un est l'origine du suivant.",
+          "solution": "a) vecteur MP ; b) vecteur nul ; c) vecteur EH.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parallélogramme",
+          "statement": "ABCD est un parallélogramme de centre O. Complète : a) vecteur AB = vecteur … ; b) vecteur AO = vecteur … ; c) vecteur AB + vecteur AD = vecteur ….",
+          "hint": "Attention au sens.",
+          "solution": "a) DC ; b) OC ; c) AC.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer",
+          "statement": "A, B et C sont trois points non alignés. On construit D et E tels que vecteur AD = vecteur BC et vecteur AE = vecteur CB. Montre que A est le milieu de [DE].",
+          "hint": "Compare vecteur AD et vecteur AE.",
+          "solution": "vecteur CB est l'opposé de vecteur BC, donc vecteur AE = −vecteur AD. Alors vecteur AD + vecteur AE = vecteur nul : A est le milieu de [DE].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Repérage dans le plan",
+      "theme": "Géométrie analytique",
+      "summary": "Repères orthogonal et orthonormé, coordonnées d'un point.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSur un écran de téléphone, chaque point est repéré par deux nombres. C'est un **repère du plan**.\n\n## 1. Sur une droite\n\nUn repère d'une droite est formé d'une origine O et d'un point I tel que OI = 1. Chaque point a une **abscisse**. La distance de A(a) à B(b) est la plus grande abscisse moins la plus petite.\n\n## 2. Dans le plan\n\nUn repère est formé de deux axes gradués sécants en O.\n\n- **Orthogonal** : axes perpendiculaires.\n- **Orthonormé** : axes perpendiculaires **et** même unité.\n\nChaque point M a un couple de **coordonnées** (x ; y) : x est l'**abscisse**, y l'**ordonnée**.\n\n## 3. Lire et placer\n\n**Lire** : la parallèle à l'axe des ordonnées donne x, la parallèle à l'axe des abscisses donne y.\n\n**Placer M(−2 ; 1,5)** : va à −2 sur l'axe des abscisses, puis monte de 1,5.\n\n## 4. Milieu et symétriques\n\n- Symétrique de M(x ; y) par rapport à O : (−x ; −y).\n- Par rapport à l'axe des abscisses : (x ; −y).\n- Par rapport à l'axe des ordonnées : (−x ; y).\n\nCes deux dernières propriétés sont vraies dans un repère **orthogonal**.\n\n## À retenir\n\n- Orthonormé = perpendiculaire + même unité.\n- Abscisse d'abord, ordonnée ensuite.",
+      "exercises": [
+        {
+          "title": "Symétriques",
+          "statement": "A(3 ; −2). Donne les coordonnées de son symétrique par rapport : a) à O ; b) à l'axe des abscisses ; c) à l'axe des ordonnées.",
+          "hint": "Quel signe change ?",
+          "solution": "a) (−3 ; 2) ; b) (3 ; 2) ; c) (−3 ; −2).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nature d'une figure",
+          "statement": "Dans un repère orthonormé, place A(1 ; 1), B(4 ; 1), C(4 ; 4), D(1 ; 4). Quelle est la nature de ABCD ? Calcule AC.",
+          "hint": "Compte, puis utilise Pythagore.",
+          "solution": "C'est un carré de côté 3. AC² = 9 + 9 = 18, donc AC ≈ 4,2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quatrième sommet",
+          "statement": "A(−1 ; 2), B(3 ; 3), C(4 ; 0). Trouve D pour que ABCD soit un parallélogramme.",
+          "hint": "Le déplacement de B à C est le même que de A à D.",
+          "solution": "De B à C : (+1 ; −3). D = (−1 + 1 ; 2 − 3) = (0 ; −1).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Sphère et boule",
+      "theme": "Configurations de l'espace",
+      "summary": "Vocabulaire, aire et volume.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn ballon de football est vide à l'intérieur, une bille est pleine. L'un ressemble à une **sphère**, l'autre à une **boule**.\n\n## 1. Définitions\n\nSoit O un point et R une longueur.\n\n- La **sphère** de centre O et de rayon R est l'ensemble des points M de l'espace tels que OM = R. C'est une surface.\n- La **boule** est l'ensemble des points tels que OM ≤ R. Elle est pleine.\n\nUn **grand cercle** est un cercle de centre O et de rayon R tracé sur la sphère. L'équateur en est un, si l'on assimile la Terre à une sphère.\n\nOn obtient une sphère en faisant tourner un demi-cercle autour de son diamètre.\n\n## 2. Formules\n\n- **Aire de la sphère** : A = 4 × π × R²\n- **Volume de la boule** : V = 4/3 × π × R³\n\n**Exemple.** R = 6 cm, π ≈ 3,14 :\n\n- A ≈ 4 × 3,14 × 36 = 452,16 cm²\n- V ≈ 4/3 × 3,14 × 216 = 904,32 cm³\n\n## 3. Agrandir\n\nSi l'on multiplie le rayon par 2, l'aire est multipliée par **4** et le volume par **8**.\n\n## À retenir\n\n- Sphère : surface. Boule : solide plein.\n- Aire 4πR² ; volume 4/3 πR³.",
+      "exercises": [
+        {
+          "title": "Dedans, dessus, dehors",
+          "statement": "Une boule a pour centre O et rayon 5 cm. Les points A, B, C vérifient OA = 5, OB = 3, OC = 5,5. Lesquels sont sur la sphère ? Dans la boule ?",
+          "hint": "Compare au rayon.",
+          "solution": "Sur la sphère : A. Dans la boule : A et B. C est à l'extérieur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le ballon",
+          "statement": "Un ballon a un diamètre de 22 cm. Calcule l'aire de cuir nécessaire (π ≈ 3,14).",
+          "hint": "R = 11 cm.",
+          "solution": "A ≈ 4 × 3,14 × 121 = 1 519,76 cm², soit environ 0,15 m².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les billes",
+          "statement": "On fait fondre une boule de métal de rayon 6 cm pour fabriquer des billes de rayon 1 cm. Combien de billes obtient-on ?",
+          "hint": "Compare les volumes, sans calculer π.",
+          "solution": "Le rapport des volumes est 6³ ÷ 1³ = 216. On obtient 216 billes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

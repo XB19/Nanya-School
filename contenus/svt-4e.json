@@ -1,0 +1,599 @@
+{
+  "course": {
+    "title": "SVT 4e",
+    "subjectCode": "SVT",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel de SVT : 19 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les polluants chimiques",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Identifier les polluants, leurs effets et les solutions.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn maraîcher traite ses salades avec un insecticide la veille de la récolte. Où va le produit ? Dans l'assiette !\n\n## 1. Les polluants\n\n- **Solides** : piles, batteries, boîtes de conserve, déchets électroniques.\n- **Liquides** : insecticides, herbicides, engrais en excès, huiles de moteur, détergents.\n- **Gazeux** : dioxyde et monoxyde de carbone, dioxyde de soufre, fréons.\n\n## 2. Leurs effets\n\n- **Biodiversité** : des insectes utiles, des poissons et des oiseaux disparaissent.\n- **Accumulation** : le poison se concentre le long de la chaîne alimentaire. Plancton → petit poisson → gros poisson → Homme. C'est la **bioaccumulation**.\n- **Santé** : troubles respiratoires et digestifs, intoxications, certains cancers, malformations.\n- **Eau** : l'excès d'engrais fait pulluler les algues, qui étouffent les poissons.\n\n## 3. Les solutions\n\n- Compost et engrais verts, lutte biologique.\n- Respecter la dose et le **délai avant récolte**, porter gants et masque.\n- Ne jamais réutiliser un bidon de pesticide pour l'eau ou l'huile.\n- Interdire la **pêche au poison ou à l'explosif**.\n- Collecter piles et huiles usées.\n\n## À retenir\n\n- Un polluant chimique se concentre dans la chaîne alimentaire.\n- Moins de produits, mieux utilisés.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Solide, liquide ou gazeux ? a) huile de vidange ; b) pile ; c) monoxyde de carbone ; d) herbicide.",
+          "hint": "Dans quel état est-il ?",
+          "solution": "a) Liquide ; b) solide ; c) gazeux ; d) liquide.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bioaccumulation",
+          "statement": "Un lac contient 1 unité de mercure par litre, le plancton 100, les petits poissons 1 000, les gros 10 000. Quel animal est-il le plus risqué de manger ? Pourquoi ?",
+          "hint": "Suis la chaîne.",
+          "solution": "Les gros poissons : à chaque maillon, le mercure se concentre, car un prédateur mange de nombreuses proies.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller le maraîcher",
+          "statement": "Donne-lui quatre conseils pour protéger sa santé et celle des clients.",
+          "hint": "Avant, pendant, après le traitement.",
+          "solution": "Utiliser d'abord des moyens naturels, respecter la dose, porter gants et masque, attendre le délai avant récolte, laver les légumes, détruire les bidons vides selon les consignes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les ressources naturelles et leur gestion durable",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Ressources renouvelables ou non, et façons de les préserver.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe sable de la plage, le phosphate, le bois, le soleil : tous sont des ressources. Peut-on les prendre sans fin ?\n\n## 1. Trois sortes de ressources\n\n- **Renouvelables** : elles ne s'épuisent pas à notre échelle. Soleil, vent.\n- **Non renouvelables** : elles se forment en des millions d'années. Pétrole, gaz, phosphates, fer, calcaire.\n- **Altérables** : elles existent en quantité, mais on peut les abîmer. Eau, air, sol.\n\nLes forêts, les poissons et les animaux se **renouvellent lentement**. Ils disparaissent si l'on prélève plus vite qu'ils ne se reproduisent.\n\n## 2. Au Togo\n\nPhosphates (Hahotoé-Kpogamé), calcaire (Tabligbo), marbre, fer, sable, forêts, faune des parcs, poissons, soleil abondant.\n\n## 3. La gestion durable\n\n**Répondre aux besoins d'aujourd'hui sans priver les générations futures.**\n\n- Réglementer la chasse, la pêche, les carrières et la coupe du bois.\n- Respecter les **périodes de repos** de la chasse et de la pêche.\n- Reboiser et protéger les parcs.\n- Développer le **solaire**.\n- Restaurer les sites miniers.\n- Économiser et recycler.\n\n## À retenir\n\n- Non renouvelable ne veut pas dire inutilisable, mais à économiser.\n- Durable : penser aussi à demain.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "a) vent ; b) pétrole ; c) phosphate ; d) soleil ; e) eau.",
+          "hint": "Trois catégories.",
+          "solution": "Renouvelables : a) et d). Non renouvelables : b) et c). Altérable : e).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La pêche",
+          "statement": "Pourquoi interdit-on les filets à mailles très fines ?",
+          "hint": "Quels poissons prennent-ils ?",
+          "solution": "Ils capturent les jeunes poissons, qui n'ont pas encore pu se reproduire. Le nombre de poissons diminue d'année en année.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un village coupe 500 arbres par an et en plante 300, dont 60 % survivent. Quel est le bilan annuel ? Combien faudrait-il en planter pour compenser ?",
+          "hint": "60 % de 300.",
+          "solution": "180 arbres survivent : perte de 320 arbres par an. Pour compenser : 500 ÷ 0,60 ≈ 834 arbres à planter.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les différents types de roches",
+      "theme": "Géodynamique externe",
+      "summary": "Observer, décrire et classer.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn caillou n'est pas qu'un caillou : il raconte l'histoire de la Terre.\n\n## 1. Observer une roche\n\n- **Couleur** et aspect\n- **Dureté** : raye-t-elle le verre ? L'ongle la raye-t-il ?\n- **Cohérence** : meuble (sable) ou cohérente (granite)\n- **Réaction à l'acide** : effervescence si elle contient du calcaire\n- **Cristaux** : visibles à l'œil nu ou non\n\nUne **roche** est formée de **minéraux**. Le granite contient du quartz, du feldspath et du mica.\n\n## 2. Classer\n\n- **Sédimentaires** : formées par dépôt, souvent en couches. Sable, argile, calcaire, grès, phosphate, conglomérat.\n- **Magmatiques** : formées par refroidissement d'un magma.\n  - **Plutoniques**, en profondeur : granite.\n  - **Volcaniques**, en surface : basalte.\n- **Métamorphiques** : roches transformées par la chaleur et la pression. Gneiss, quartzite, marbre, micaschiste.\n\n## 3. Une clé simple\n\n1. Fait effervescence à l'acide : calcaire ou marbre.\n2. Meuble : sable, argile, gravier.\n3. Cristaux visibles en désordre : granite.\n4. Cristaux visibles en lits parallèles : gneiss.\n5. Sombre, sans cristaux visibles ou avec quelques-uns : basalte.\n\n## À retenir\n\n- Trois grandes familles : sédimentaire, magmatique, métamorphique.",
+      "exercises": [
+        {
+          "title": "La famille",
+          "statement": "a) granite ; b) sable ; c) gneiss ; d) basalte ; e) calcaire.",
+          "hint": "Relis la partie 2.",
+          "solution": "Magmatiques : a), d). Sédimentaires : b), e). Métamorphique : c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Identifier",
+          "statement": "Une roche claire, à grains visibles disposés sans ordre, raye le verre et ne réagit pas à l'acide. Quelle est-elle sans doute ?",
+          "hint": "Utilise la clé.",
+          "solution": "Un granite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Granite ou gneiss ?",
+          "statement": "Ces deux roches contiennent les mêmes minéraux. Comment les distinguer et que dit cette différence ?",
+          "hint": "Regarde la disposition des cristaux.",
+          "solution": "Dans le granite, les cristaux sont en désordre. Dans le gneiss, ils forment des lits clairs et sombres : la roche a été comprimée et chauffée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Érosion et altération des roches",
+      "theme": "Géodynamique externe",
+      "summary": "Comment l'eau, le vent et les êtres vivants détruisent les roches.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nDans les montagnes de la Kara, de grosses boules de granite semblent empilées. Personne ne les a posées là !\n\n## 1. Les agents\n\n- **L'eau** : pluie, ruissellement, infiltration, vagues.\n- **Le vent** : il emporte et projette des grains.\n- **Les racines** : elles élargissent les fissures.\n- **La température** : chaud et froid font éclater la roche.\n- **L'Homme** : déboisement, carrières, feux.\n\n## 2. Deux actions\n\n- **Érosion mécanique** : la roche est **cassée** sans changer de nature.\n- **Altération chimique** : l'eau chargée de dioxyde de carbone **transforme** des minéraux. Le feldspath du granite devient de l'**argile** ; le quartz résiste et donne du **sable**. Le calcaire se **dissout**.\n\n## 3. L'exemple du granite\n\n1. Le massif a des **fissures** (diaclases).\n2. L'eau s'y infiltre et altère la roche.\n3. Les angles s'arrondissent : il reste des **boules** au milieu d'un sable grossier, l'**arène granitique**.\n4. La pluie emporte l'arène. Les boules restent empilées : c'est le **chaos granitique**.\n\n## 4. Réduire l'érosion\n\nReboiser, couvrir le sol, cultiver en terrasses, pratiquer l'agroforesterie, limiter les carrières.\n\n## À retenir\n\n- Mécanique : on casse. Chimique : on transforme.\n- Granite altéré : sable et argile.",
+      "exercises": [
+        {
+          "title": "Mécanique ou chimique ?",
+          "statement": "a) Une racine fend un rocher. b) Le calcaire se dissout. c) Le feldspath devient argile. d) Le vent use une falaise.",
+          "hint": "La nature du minéral change-t-elle ?",
+          "solution": "a) Mécanique ; b) chimique ; c) chimique ; d) mécanique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "Chaos, fissures, boules dans l'arène, départ de l'arène.",
+          "hint": "Tout commence par les fissures.",
+          "solution": "Fissures, boules dans l'arène, départ de l'arène, chaos.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux monuments",
+          "statement": "Une statue en calcaire et une en granite sont exposées en ville depuis 100 ans. Laquelle est la plus abîmée ? Pourquoi ?",
+          "hint": "Pense à la pluie acide.",
+          "solution": "Celle en calcaire : la pluie, rendue acide par le dioxyde de carbone et la pollution, dissout le calcaire. Le granite résiste beaucoup mieux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La formation des roches sédimentaires",
+      "theme": "Géodynamique externe",
+      "summary": "Du grain de sable au grès.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nDes coquillages dans une roche, loin de la mer ? C'est qu'autrefois la mer était là.\n\n## 1. Les étapes\n\n1. **Érosion et altération** : une roche donne des particules et des ions dissous.\n2. **Transport** par l'eau, le vent.\n3. **Sédimentation** : quand le courant faiblit, les particules se **déposent**, les plus grosses d'abord.\n4. **Diagenèse** : les sédiments enfouis sont **tassés**, perdent leur eau et sont **cimentés**. Ils deviennent une roche dure.\n\nSable → **grès**. Galets → **conglomérat**. Boue calcaire et coquilles → **calcaire**.\n\n## 2. Trois origines\n\n- **Détritique** : débris d'autres roches. Sable, argile, grès, conglomérat.\n- **Chimique** : dépôt de substances dissoutes. Sel gemme, gypse, certains calcaires.\n- **Biologique** : restes d'êtres vivants. Calcaire coquillier, charbon. Les **phosphates** du Togo contiennent des dents de requins et des débris d'animaux marins.\n\n## 3. Les fossiles\n\nUn **fossile** est un reste ou une trace d'être vivant conservé dans une roche. Il renseigne sur l'âge et le milieu de dépôt. En général, la couche la plus basse est la plus ancienne.\n\n## À retenir\n\n- Érosion, transport, dépôt, diagenèse.\n- Les fossiles se trouvent surtout dans les roches sédimentaires.",
+      "exercises": [
+        {
+          "title": "Que devient-il ?",
+          "statement": "Quelle roche dure donne : a) le sable ; b) les galets ; c) la boue calcaire ?",
+          "hint": "Après la diagenèse.",
+          "solution": "a) Le grès ; b) le conglomérat ; c) le calcaire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'ordre de dépôt",
+          "statement": "Une rivière en crue transporte galets, sable et argile. Elle ralentit en arrivant dans un lac. Dans quel ordre se déposent-ils ?",
+          "hint": "Qui est le plus lourd ?",
+          "solution": "Galets, puis sable, puis argile, qui se dépose très lentement en eau calme.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Dans la mine de phosphate d'Hahotoé, on trouve des dents de requins. Que peut-on en conclure sur la région autrefois ?",
+          "hint": "Où vivent les requins ?",
+          "solution": "La mer recouvrait cette région. Les restes d'animaux marins se sont déposés au fond et ont contribué à former le phosphate.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La tuberculose",
+      "theme": "L'Homme et sa santé",
+      "summary": "Causes, signes, transmission et prévention.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn voisin tousse depuis trois semaines et maigrit. « C'est un mauvais sort », dit quelqu'un. Non : cela peut être la **tuberculose**, et elle se **guérit**.\n\n## 1. La cause\n\nUne bactérie, le **bacille de Koch (BK)**. Elle touche surtout les **poumons**, mais aussi les os (mal de Pott) ou les méninges.\n\n## 2. Les signes\n\n- **Toux de plus de deux semaines**, parfois avec du sang\n- Fièvre et sueurs la **nuit**\n- Amaigrissement, fatigue, perte d'appétit, douleur à la poitrine\n\n## 3. La transmission\n\nPar l'**air** : le malade non soigné tousse, parle ou éternue et rejette des bacilles. On ne l'attrape pas en serrant la main ni en partageant une assiette.\n\n**Facteurs favorables** : logement petit et mal aéré, contact prolongé avec un malade, mauvaise alimentation, VIH, tabac.\n\n## 4. Le traitement\n\n- **Dépistage** : examen des crachats, radiographie.\n- Des antibiotiques pendant **au moins six mois**, en général. Ils sont fournis gratuitement par le programme national.\n- On ne s'arrête **jamais** avant la fin, sinon le bacille devient **résistant**.\n\nAprès quelques semaines de traitement bien suivi, le malade n'est le plus souvent plus contagieux.\n\n## 5. La prévention\n\nVaccin **BCG** à la naissance, aération, se couvrir la bouche pour tousser, dépistage de l'entourage.\n\n## À retenir\n\n- Toux de plus de deux semaines : centre de santé.\n- La tuberculose se guérit si l'on suit tout le traitement.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "La tuberculose est due au … . Elle se transmet par l'… . Le vaccin s'appelle le … .",
+          "hint": "Trois mots.",
+          "solution": "Bacille de Koch ; air ; BCG.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Arrêter trop tôt",
+          "statement": "Après deux mois, Koffi se sent bien et arrête ses médicaments. Pourquoi est-ce dangereux ?",
+          "hint": "Tous les bacilles sont-ils morts ?",
+          "solution": "Des bacilles survivent. La maladie peut revenir et les bacilles devenir résistants aux médicaments. Il peut aussi contaminer sa famille.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Combattre la peur",
+          "statement": "La famille veut enfermer le malade et brûler ses assiettes. Que conseilles-tu ?",
+          "hint": "Comment se transmet-elle vraiment ?",
+          "solution": "L'accompagner au centre de santé, aérer la maison, lui faire couvrir sa bouche quand il tousse et faire dépister l'entourage. Les assiettes ne transmettent pas la maladie. Le rejeter le découragerait de se soigner.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La COVID-19",
+      "theme": "L'Homme et sa santé",
+      "summary": "Un virus, une pandémie et des gestes barrières.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn 2020, les écoles ont fermé presque partout dans le monde. Un être invisible à l'œil nu en était la cause.\n\n## 1. Le nom et la cause\n\n**COVID-19** vient de l'anglais *Coronavirus Disease 2019*. La maladie est due à un **virus**, le SARS-CoV-2, identifié d'abord à Wuhan, en Chine. En mars 2020, l'OMS a parlé de **pandémie** : une épidémie qui touche le monde entier. En mai 2023, l'OMS a mis fin à l'urgence mondiale, mais le virus circule toujours.\n\n## 2. Les signes\n\nFièvre, toux, fatigue, maux de tête et de gorge, courbatures, parfois perte de l'odorat. Dans les cas graves : difficulté à respirer. Ils apparaissent 2 à 14 jours après la contamination.\n\nLes signes ressemblent à ceux du paludisme ou de la grippe : seul un **test** permet de savoir. Certaines personnes contaminées n'ont **aucun signe**, mais transmettent le virus.\n\nLes personnes âgées et les malades du cœur, du poumon ou du diabète risquent plus une forme grave.\n\n## 3. La transmission\n\nPar les **gouttelettes** et les fines particules rejetées en parlant, toussant ou éternuant, surtout dans un lieu **fermé et mal aéré**. Plus rarement par les mains portées au visage.\n\n## 4. Les gestes barrières\n\n- Se laver souvent les mains.\n- Tousser dans son coude ou dans un mouchoir jeté aussitôt.\n- Aérer les pièces.\n- Porter un masque si l'on est malade ou près de personnes fragiles.\n- Garder ses distances et rester chez soi en cas de signes.\n- Se faire **vacciner** selon l'avis des agents de santé.\n\nUn **antibiotique** n'agit pas sur un virus.\n\n## À retenir\n\n- Virus, transmission par l'air, gestes simples.\n- Ces gestes protègent aussi de la grippe et du rhume.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) La COVID-19 est due à une bactérie. b) On peut la transmettre sans être malade. c) Aérer une salle est utile.",
+          "hint": "Virus ou bactérie ?",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une rumeur",
+          "statement": "Un message dit qu'un antibiotique guérit la COVID-19. Que réponds-tu ?",
+          "hint": "Sur quoi agit un antibiotique ?",
+          "solution": "Un antibiotique agit sur les bactéries, pas sur les virus. Il n'est utile que si un médecin trouve aussi une infection bactérienne. Il ne faut pas partager ce message.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'épidémie",
+          "statement": "Au début, 4 personnes sont malades et chacune en contamine 2 par semaine. Combien de nouveaux malades y a-t-il la 5e semaine ? Et si chacune n'en contamine qu'une ?",
+          "hint": "On double chaque semaine.",
+          "solution": "4 × 2⁵ = 128 nouveaux malades. Si chacun n'en contamine qu'un : 4 par semaine, l'épidémie n'accélère plus. Les gestes barrières changent tout.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le paludisme : approfondissement",
+      "theme": "L'Homme et sa santé",
+      "summary": "Le parasite, ses formes et la lutte collective.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe paludisme reste l'une des premières causes de consultation au Togo. Le connaître, c'est déjà le combattre.\n\n## 1. Agent et vecteur\n\n- **Agent pathogène** : le **plasmodium**, un parasite des globules rouges. L'espèce ***Plasmodium falciparum*** est la plus répandue en Afrique et la plus dangereuse.\n- **Vecteur** : l'**anophèle femelle**. Elle pique surtout la nuit, car elle a besoin de sang pour ses œufs.\n\nLes moustiques **Aedes** et **Culex** ne transmettent pas le paludisme. Aedes transmet la dengue et la fièvre jaune.\n\n## 2. Le cycle\n\n1. Le moustique injecte le parasite.\n2. Le parasite se multiplie dans le **foie**, sans signe.\n3. Il envahit les **globules rouges** et les fait éclater : c'est l'accès de fièvre.\n4. Un autre moustique pique le malade et avale le parasite.\n\n## 3. Les formes\n\n- **Simple** : fièvre, frissons, sueurs, maux de tête, courbatures.\n- **Grave** : convulsions, perte de conscience, forte anémie, difficulté à respirer. **C'est une urgence** : sans soins rapides, elle peut tuer.\n\n## 4. La lutte\n\n- **Individuelle** : moustiquaire imprégnée chaque nuit, grillages, habits longs, répulsif.\n- **Collective** : supprimer les eaux stagnantes, curer les caniveaux, désherber autour des maisons.\n- **Médicale** : test rapide, traitement complet, médicaments préventifs pour les femmes enceintes et les petits enfants, et **vaccins** recommandés par l'OMS pour les enfants.\n\n## À retenir\n\n- *P. falciparum* + anophèle femelle.\n- Convulsions ou perte de conscience : hôpital immédiatement.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Foie, piqûre, éclatement des globules rouges, fièvre.",
+          "hint": "Suis le cycle.",
+          "solution": "Piqûre, foie, éclatement des globules rouges, fièvre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le délai",
+          "statement": "Une personne piquée n'a de la fièvre qu'une à deux semaines plus tard. Pourquoi ?",
+          "hint": "Où est le parasite pendant ce temps ?",
+          "solution": "Il se multiplie d'abord dans le foie sans donner de signes. La fièvre commence quand il détruit les globules rouges.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lire des données",
+          "statement": "Dans un village, on compte 200 cas en 2022. En 2023, on distribue des moustiquaires et on cure les caniveaux : 120 cas. Calcule la baisse en pourcentage. Peut-on être sûr que ces actions en sont la seule cause ?",
+          "hint": "Baisse ÷ valeur de départ.",
+          "solution": "80 ÷ 200 = 40 % de baisse. Pas sûr : il a peut-être moins plu cette année-là. Il faudrait comparer avec un village voisin sans action, et sur plusieurs années.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le volcanisme",
+      "theme": "Géodynamique interne",
+      "summary": "Éruptions, types de volcans et prévention.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe mont Cameroun, dans le golfe de Guinée, est un volcan **actif**. Que se passe-t-il sous la montagne ?\n\n## 1. Définitions\n\nLe **magma** est de la roche fondue, chargée de gaz, située en profondeur. Quand il arrive à la surface et perd ses gaz, c'est la **lave**.\n\nUn volcan comprend une **chambre magmatique**, une **cheminée**, un **cône** et un **cratère**.\n\n## 2. Les produits\n\n- **Gaz** : surtout vapeur d'eau, dioxyde de carbone, dioxyde de soufre.\n- **Lave**.\n- **Projections** : cendres, lapilli, bombes.\n\n## 3. Deux types d'éruption\n\n- **Effusive** : lave **fluide**, longues coulées, peu d'explosions. Exemples : Hawaï, Nyiragongo (RD Congo).\n- **Explosive** : lave **visqueuse** qui bloque les gaz. Explosions, **nuées ardentes** très rapides et mortelles.\n\n**Expérience.** Bicarbonate, vinaigre et colorant dans une bouteille : le gaz pousse le liquide vers le haut, comme dans un volcan.\n\n## 4. Les étapes\n\nGonflement et petits séismes, émission de gaz, projections et coulées, puis retour au calme.\n\n## 5. Où ?\n\nAu bord des plaques : la **ceinture de feu du Pacifique**, les dorsales océaniques, le **Rift est-africain**. Certains sont loin des bords, sur des **points chauds**, comme Hawaï. Le Togo n'a **pas** de volcan actif.\n\n## 6. Effets et conduite\n\nVillages détruits, cultures brûlées, avions bloqués. Mais aussi des **sols très fertiles**, de l'énergie et du tourisme.\n\nEn cas d'alerte : écouter la radio, évacuer selon les consignes, se protéger le nez et la bouche des cendres, éviter les vallées.\n\n## À retenir\n\n- Fluide : effusif. Visqueux : explosif.\n- Volcans et séismes se trouvent souvent aux mêmes endroits.",
+      "exercises": [
+        {
+          "title": "Effusif ou explosif ?",
+          "statement": "a) Longues coulées de lave fluide. b) Nuée ardente. c) Lave visqueuse.",
+          "hint": "Le gaz s'échappe-t-il facilement ?",
+          "solution": "a) Effusif ; b) explosif ; c) explosif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vivre près d'un volcan",
+          "statement": "Pourquoi des millions de personnes vivent-elles près des volcans ?",
+          "hint": "Pense à l'agriculture.",
+          "solution": "Les sols volcaniques sont très fertiles. Il y a aussi du tourisme et parfois de l'énergie. Et un volcan peut rester calme très longtemps.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prévoir",
+          "statement": "Quels signes peuvent alerter les scientifiques avant une éruption ? Pourquoi est-il plus facile de prévoir une éruption qu'un séisme ?",
+          "hint": "Que fait le magma en montant ?",
+          "solution": "Petits séismes, gonflement du volcan, gaz plus abondants ou plus chauds. Le magma met des jours ou des semaines à monter et laisse des signes. Un séisme se produit d'un coup.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La formation des roches magmatiques",
+      "theme": "Géodynamique interne",
+      "summary": "Granite et basalte : la vitesse de refroidissement.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe granite et le basalte viennent tous deux d'un magma. Pourquoi l'un a-t-il de gros cristaux et l'autre non ?\n\n## 1. L'expérience\n\nOn fait fondre une substance qui cristallise, comme la vanilline, sous la surveillance du professeur.\n\n- Refroidissement **lent** : **gros** cristaux.\n- Refroidissement **rapide** : **petits** cristaux, ou pas du tout.\n\n## 2. Les roches plutoniques\n\nLe magma refroidit **lentement en profondeur**, pendant des milliers ou des millions d'années. Tout cristallise : la structure est **grenue**.\n\n**Granite** : roche claire avec quartz, feldspaths et micas. On le voit à la surface quand l'érosion a enlevé les roches situées au-dessus.\n\n## 3. Les roches volcaniques\n\nLe magma monte et refroidit **vite** en surface, en plusieurs temps :\n\n1. dans la chambre magmatique : quelques gros cristaux ;\n2. pendant la montée : de minuscules cristaux, les **microlites** ;\n3. à la surface : le reste durcit sans cristalliser, c'est le **verre**.\n\nLa structure est **microlitique**.\n\n**Basalte** : roche sombre, avec olivine et pyroxène.\n\n## 4. Comparer\n\n- Granite : profondeur, lent, grenu, clair.\n- Basalte : surface, rapide, microlitique, sombre.\n\n## À retenir\n\n- Lent donc gros cristaux. Rapide donc petits cristaux et verre.",
+      "exercises": [
+        {
+          "title": "Granite ou basalte ?",
+          "statement": "a) Roche sombre avec du verre. b) Entièrement cristallisée. c) Formée en surface. d) Contient du quartz visible.",
+          "hint": "Relis la partie 4.",
+          "solution": "a) Basalte ; b) granite ; c) basalte ; d) granite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "On trouve du granite au sommet d'une colline de la Kara. Comment est-il arrivé là, s'il se forme en profondeur ?",
+          "hint": "Que fait l'érosion ?",
+          "solution": "Les mouvements de la Terre l'ont soulevé et l'érosion a enlevé pendant des millions d'années les roches qui le recouvraient.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'obsidienne",
+          "statement": "L'obsidienne est une roche noire, brillante comme du verre, sans aucun cristal. Que peux-tu dire de son refroidissement ?",
+          "hint": "Aucun cristal n'a eu le temps de se former.",
+          "solution": "La lave a refroidi extrêmement vite, par exemple au contact de l'air ou de l'eau. C'est une roche volcanique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La formation des roches métamorphiques",
+      "theme": "Géodynamique interne",
+      "summary": "Des roches transformées sans fondre.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nL'argile molle devient brique dans le four, sans fondre. Dans la Terre aussi, la chaleur transforme les roches.\n\n## 1. Définition\n\nLe **métamorphisme** est la transformation d'une roche **à l'état solide**, sous l'effet de la **température**, de la **pression** et des fluides. Les minéraux se réorganisent ou de nouveaux apparaissent : c'est la **recristallisation**.\n\nSi la roche fond, ce n'est plus du métamorphisme : elle devient un magma.\n\n## 2. Exemples\n\n- Argile → schiste → **micaschiste** → **gneiss**\n- Calcaire → **marbre**\n- Grès → **quartzite**\n- Granite → **gneiss**\n\n## 3. Reconnaître\n\n- **Schistosité** : la roche se débite en feuillets.\n- **Foliation** : lits clairs et lits sombres alternés, comme dans le gneiss.\n\nCes plans se forment **perpendiculairement** à la pression.\n\n## 4. Où ?\n\n- **Métamorphisme régional** : dans les chaînes de montagnes, sur de grandes surfaces.\n- **Métamorphisme de contact** : autour d'un magma chaud, sur une petite zone.\n\nAu Togo, gneiss, micaschistes et quartzites sont très répandus : ils témoignent d'une ancienne chaîne de montagnes, vieille d'environ 600 millions d'années.\n\n## À retenir\n\n- Métamorphisme : à l'état solide.\n- Calcaire donne marbre, grès donne quartzite.",
+      "exercises": [
+        {
+          "title": "L'origine",
+          "statement": "De quelle roche vient souvent : a) le marbre ; b) le quartzite ; c) le micaschiste ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Du calcaire ; b) du grès ; c) de l'argile.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Distinguer",
+          "statement": "Quelle est la différence essentielle entre une roche magmatique et une roche métamorphique ?",
+          "hint": "La roche a-t-elle fondu ?",
+          "solution": "La roche magmatique vient d'un magma, donc d'une matière fondue. La roche métamorphique a été transformée sans fondre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un fossile écrasé",
+          "statement": "Dans un schiste, on trouve un fossile très aplati. Dans le gneiss voisin, il n'y en a aucun. Explique.",
+          "hint": "Compare l'intensité de la transformation.",
+          "solution": "Le schiste vient d'une argile qui contenait des fossiles, déformés par la pression. Dans le gneiss, la transformation a été plus forte et la recristallisation a effacé les traces.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Le cycle des roches et leur intérêt économique",
+      "theme": "Géodynamique interne",
+      "summary": "Tout se transforme, et tout peut servir.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn grain de sable de la plage d'Aného a peut-être appartenu à un granite, puis à un grès. Les roches voyagent dans le temps.\n\n## 1. Le cycle\n\n![Le cycle des roches](/cours/svt-4e/cycle-roches.svg)\n\n- Une roche à la surface subit l'**érosion** et donne des sédiments.\n- Les sédiments deviennent une **roche sédimentaire**.\n- Enfouie, chauffée et comprimée, elle devient **métamorphique**.\n- Si elle fond, elle donne un **magma**.\n- Le magma refroidit : **roche magmatique**.\n- Les mouvements de la Terre ramènent les roches à la surface.\n\nUne roche peut sauter une étape. Le cycle dure des **millions d'années**.\n\n## 2. L'intérêt économique\n\n- **Construction** : sable, gravier, granite, argile (briques), calcaire (ciment, chaux).\n- **Industrie et agriculture** : **phosphate** (engrais), fer, bauxite.\n- **Santé** : gypse (plâtre), argiles.\n- **Bijouterie et décoration** : or, diamant, marbre.\n- **Énergie** : pétrole, charbon, uranium.\n\n## 3. Au Togo\n\nPhosphates de Hahotoé-Kpogamé, calcaire de Tabligbo pour le ciment, marbre de Pagala et Gnaoulou, granite et gneiss des carrières, sable et gravier.\n\n## 4. Exploiter sans détruire\n\nPoussières, bruit, trous dangereux, eau polluée : on doit protéger les travailleurs et les riverains, reboucher et reboiser, et partager les bénéfices.\n\n## À retenir\n\n- Le cycle : sédimentaire, métamorphique, magmatique.\n- Les roches sont des ressources non renouvelables.",
+      "exercises": [
+        {
+          "title": "Le bon matériau",
+          "statement": "Quelle roche sert à fabriquer : a) l'engrais ; b) le ciment ; c) le plâtre ; d) les briques ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Phosphate ; b) calcaire (avec de l'argile) ; c) gypse ; d) argile.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Raconter",
+          "statement": "Raconte l'histoire d'un grain de quartz qui passe par les trois familles de roches.",
+          "hint": "Pars du granite.",
+          "solution": "Exemple : né dans un granite, il est libéré par l'érosion et transporté par une rivière. Il se dépose et devient grès. Enfoui et chauffé, le grès devient quartzite. L'érosion le libérera de nouveau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une carrière au village",
+          "statement": "Une entreprise veut ouvrir une carrière de granite. Donne deux avantages, deux risques et deux conditions à exiger.",
+          "hint": "Emploi, bruit, sécurité, remise en état.",
+          "solution": "Avantages : emplois, routes et matériaux. Risques : poussières et bruit, accidents. Conditions : étude d'impact avant le début, arrosage et horaires pour limiter les nuisances, remise en état et reboisement à la fin.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Les régimes alimentaires et les rations",
+      "theme": "Nutrition et alimentation",
+      "summary": "Qui mange quoi, et de quoi avons-nous besoin ?",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe moustique, le vautour et la chèvre mangent. Mais pas la même chose !\n\n## 1. Les régimes\n\n- **Végétariens** : herbivores (bœuf), granivores (tourterelle), frugivores.\n- **Carnivores** : prédateurs (lion), charognards (vautour), insectivores (hirondelle).\n- **Omnivores** : Homme, porc.\n- **Hématophages** : se nourrissent de sang. Moustique femelle, tique.\n- **Coprophages** : d'excréments. Bousier.\n- **Microphages** : de très petites particules. Moule, certaines baleines.\n\n## 2. Aliments simples et composés\n\n- **Aliment simple (nutriment de base)** : une seule catégorie de substance. Eau, sel, sucre.\n- **Aliment composé** : plusieurs. Pain, haricot, lait.\n\n## 3. La ration\n\nLa **ration alimentaire** est la quantité et la qualité d'aliments consommés en un jour. Elle dépend de l'âge, du sexe, de l'activité et de la santé.\n\n- **Nourrisson** : lait maternel exclusif jusqu'à **6 mois**, puis autres aliments en plus.\n- **Enfant et adolescent** : beaucoup d'aliments de construction, car ils grandissent.\n- **Femme enceinte ou allaitante** : plus de tout, surtout du fer et du calcium.\n- **Travailleur de force** : plus d'aliments énergétiques.\n- **Personne âgée** : fruits, légumes, protéines et eau, avec moins de sel.\n- **Malade** : selon l'avis de l'agent de santé.\n\n## 4. Composer un repas\n\nUn aliment énergétique, un aliment de construction, un fruit ou un légume, et de l'eau.\n\n## À retenir\n\n- Les besoins changent au cours de la vie.\n- La variété est la meilleure règle.",
+      "exercises": [
+        {
+          "title": "Le régime",
+          "statement": "a) vautour ; b) tique ; c) bousier ; d) porc.",
+          "hint": "Quatre régimes différents.",
+          "solution": "a) Charognard ; b) hématophage ; c) coprophage ; d) omnivore.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Adapter",
+          "statement": "Compare les besoins d'un élève de 13 ans et de son grand-père de 75 ans.",
+          "hint": "L'un grandit.",
+          "solution": "L'élève a besoin de beaucoup d'énergie et d'aliments de construction, car il grandit et bouge. Le grand-père a besoin de moins d'énergie, mais toujours de protéines, de fruits, de légumes et d'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une journée équilibrée",
+          "statement": "Compose trois repas avec des produits du Togo pour un adolescent.",
+          "hint": "Vérifie les trois rôles à chaque repas.",
+          "solution": "Exemple. Matin : bouillie de maïs et soja, orange. Midi : riz, haricots, poisson, sauce de légumes, eau. Soir : igname, œuf, gboma, mangue.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "La composition chimique des aliments",
+      "theme": "Nutrition et alimentation",
+      "summary": "Nutriments, tests et maladies par carence.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn enfant mange à sa faim, mais son ventre est gonflé et ses cheveux deviennent roux. Que lui manque-t-il ?\n\n## 1. Les substances\n\n- **Minérales** : eau, sels minéraux (calcium, fer, sodium, iode…).\n- **Organiques** : **glucides** (amidon, sucres), **lipides** (huiles, graisses), **protides** (protéines), **vitamines**.\n\n**Vitamines** solubles dans l'eau : B, C, PP. Solubles dans les graisses : A, D, E, K.\n\n## 2. Les tests\n\n*Réalisés avec le professeur. Certains produits sont dangereux.*\n\n- **Amidon** : eau iodée → **bleu foncé**.\n- **Sucre réducteur (glucose)** : liqueur de Fehling chauffée → **précipité rouge brique**.\n- **Protéines** : acide nitrique → jaune, puis orange avec l'ammoniaque ; ou test du biuret → **violet**.\n- **Lipides** : tache **translucide** sur le papier, qui ne sèche pas.\n- **Eau** : on chauffe, de la **buée** apparaît sur un verre froid.\n- **Chlorures** : nitrate d'argent → précipité **blanc** qui noircit à la lumière.\n- **Calcium** : oxalate d'ammonium → précipité **blanc**.\n\n## 3. Les rôles\n\n- Protides : construire. Glucides et lipides : énergie. Vitamines et sels : protéger et régler.\n\n## 4. Les carences\n\n- **Protéines** : **kwashiorkor** (ventre et jambes gonflés, cheveux décolorés).\n- **Énergie et protéines** : **marasme** (maigreur extrême).\n- **Vitamine A** : mauvaise vision la nuit. **C** : scorbut. **D** : rachitisme. **B1** : béribéri.\n- **Fer** : anémie. **Iode** : goitre, d'où le **sel iodé**.\n\nCe ne sont pas des mauvais sorts : on les évite par une alimentation variée, et un enfant atteint doit être vu **vite** au centre de santé.\n\n## À retenir\n\n- Six groupes : eau, sels minéraux, glucides, lipides, protides, vitamines.\n- Eau iodée : amidon. Fehling : glucose.",
+      "exercises": [
+        {
+          "title": "Le bon test",
+          "statement": "Quel résultat attends-tu ? a) Eau iodée sur du manioc. b) Papier frotté avec de l'arachide. c) Fehling chaud avec du jus de raisin.",
+          "hint": "Amidon, lipides, glucose.",
+          "solution": "a) Bleu foncé ; b) tache translucide ; c) précipité rouge brique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La carence",
+          "statement": "Associe : goitre, anémie, scorbut ; fer, vitamine C, iode. Donne un aliment utile pour chacun.",
+          "hint": "Un minéral ou une vitamine par maladie.",
+          "solution": "Goitre : iode (sel iodé, poisson de mer). Anémie : fer (viande, haricots, légumes-feuilles). Scorbut : vitamine C (orange, goyave).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyser un aliment",
+          "statement": "Un aliment inconnu bleuit à l'eau iodée, donne du violet au biuret et ne laisse pas de tache grasse. Que contient-il ? Propose un aliment possible.",
+          "hint": "Trois tests, trois conclusions.",
+          "solution": "De l'amidon et des protéines, presque pas de lipides. Ce peut être du haricot ou du niébé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "La structure du globe terrestre",
+      "theme": "Tectonique des plaques",
+      "summary": "Croûte, manteau et noyau.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe forage le plus profond du monde atteint environ 12 km. Le centre de la Terre est à 6 370 km. Comment savoir ce qu'il y a dessous ?\n\n## 1. Les méthodes\n\n- **Forages** : seulement quelques kilomètres.\n- **Volcans** : ils rapportent des roches profondes.\n- **Séismes** : leurs **ondes** changent de vitesse et de direction selon les matériaux. C'est la méthode la plus utile, comme une radiographie.\n\nUne limite où les ondes changent brusquement est une **discontinuité**.\n\n## 2. Les enveloppes\n\n![Structure interne de la Terre](/cours/svt-4e/globe.svg)\n\n- **La croûte** : continentale (30 à 70 km, surtout granitique) ou océanique (environ 5 à 10 km, basaltique).\n- **Le manteau** : jusqu'à **2 900 km**. Il est presque entièrement **solide**, mais se déforme très lentement.\n- **Le noyau externe** : jusqu'à **5 100 km** environ, **liquide**, surtout du fer. Il crée le champ magnétique.\n- **Le noyau interne (graine)** : jusqu'à 6 370 km, **solide**.\n\n## 3. Lithosphère et asthénosphère\n\n- **Lithosphère** : croûte + partie supérieure rigide du manteau, environ 100 km d'épaisseur en moyenne. Elle est découpée en **plaques**.\n- **Asthénosphère** : dessous, plus déformable. Les plaques s'y déplacent.\n\nLa température augmente avec la profondeur : environ 30 °C par kilomètre près de la surface.\n\n## À retenir\n\n- Croûte, manteau, noyau.\n- Le manteau est solide ; seul le noyau externe est liquide.",
+      "exercises": [
+        {
+          "title": "Solide ou liquide ?",
+          "statement": "a) manteau ; b) noyau externe ; c) graine ; d) croûte.",
+          "hint": "Un seul est liquide.",
+          "solution": "a) Solide ; b) liquide ; c) solide ; d) solide.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "À l'échelle",
+          "statement": "On dessine la Terre avec un cercle de rayon 6,4 cm. Quelle épaisseur aura le noyau entier, qui a un rayon d'environ 3 470 km ? (rayon de la Terre : 6 400 km)",
+          "hint": "1 cm représente 1 000 km.",
+          "solution": "Environ 3,5 cm. La croûte, avec 30 km, ne ferait que 0,03 cm : un simple trait.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une idée fausse",
+          "statement": "« Sous nos pieds, il y a un océan de lave. » Corrige cette phrase.",
+          "hint": "Le manteau est-il liquide ?",
+          "solution": "Le manteau est solide. Le magma ne se forme que localement, là où une petite partie de la roche fond. Seul le noyau externe, à plus de 2 900 km, est liquide.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Les mouvements des plaques",
+      "theme": "Tectonique des plaques",
+      "summary": "De Wegener à la tectonique des plaques.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nSur une carte, la côte de l'Afrique de l'Ouest s'emboîte avec celle du Brésil. Hasard ?\n\n## 1. L'histoire d'une idée\n\n- **1912, Wegener** : la **dérive des continents**. Arguments : forme des côtes, mêmes fossiles et mêmes roches des deux côtés de l'Atlantique. Il ne sait pas expliquer la cause et on ne le croit pas.\n- **Vers 1960, Hess** : le plancher océanique se forme aux **dorsales** et s'écarte.\n- **Fin des années 1960** : la **tectonique des plaques** réunit ces idées.\n\n## 2. Les plaques\n\nLa lithosphère est découpée en une douzaine de grandes **plaques** : africaine, eurasiatique, pacifique, sud-américaine… Une plaque peut porter à la fois un continent et un océan. Elles se déplacent de quelques **centimètres par an**, mesurés aujourd'hui par GPS.\n\n## 3. Trois mouvements\n\n- **Divergence** : elles s'écartent. Le magma monte et crée une nouvelle croûte. Dorsale atlantique, Rift est-africain.\n- **Convergence** : elles se rapprochent.\n  - **Subduction** : la plaque océanique, plus dense, plonge. Volcans et séismes violents. Andes, Japon.\n  - **Collision** : deux continents se rencontrent. Himalaya.\n- **Coulissage** : elles glissent côte à côte. Faille de San Andreas.\n\nLa croûte créée aux dorsales est compensée par celle qui disparaît en subduction : la Terre ne grossit pas.\n\n## 4. Le moteur\n\nLa chaleur interne provoque de lents mouvements du manteau, et la plaque qui plonge tire le reste derrière elle.\n\n## À retenir\n\n- Divergence, convergence, coulissage.\n- Volcans, séismes et montagnes se trouvent surtout aux limites de plaques.",
+      "exercises": [
+        {
+          "title": "Le mouvement",
+          "statement": "a) Himalaya ; b) dorsale atlantique ; c) San Andreas ; d) Andes.",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Convergence (collision) ; b) divergence ; c) coulissage ; d) convergence (subduction).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "L'Afrique et l'Amérique du Sud s'éloignent d'environ 3 cm par an. La distance actuelle est d'environ 3 000 km au plus court. Depuis combien de temps s'éloignent-elles, si la vitesse est constante ?",
+          "hint": "3 000 km = 300 000 000 cm.",
+          "solution": "300 000 000 ÷ 3 = 100 000 000 ans : environ 100 millions d'années.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Convaincre",
+          "statement": "On te dit : « Les continents ne bougent pas, je ne sens rien. » Donne trois arguments.",
+          "hint": "Côtes, fossiles, mesures.",
+          "solution": "Les côtes s'emboîtent, on trouve les mêmes fossiles et roches en Afrique et en Amérique du Sud, et le GPS mesure un déplacement de quelques centimètres par an, trop lent pour être senti.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Les séismes",
+      "theme": "Tectonique des plaques",
+      "summary": "Origine, mesure et protection.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn quelques secondes, une ville peut s'écrouler. Un séisme, c'est de l'énergie accumulée pendant des années qui se libère d'un coup.\n\n## 1. L'origine\n\nLes plaques bougent, mais les roches **bloquent** le long d'une **faille**. Les contraintes s'accumulent, puis la roche casse.\n\n- **Foyer** : point de départ, en profondeur.\n- **Épicentre** : point de la surface situé juste au-dessus. Les dégâts y sont en général les plus forts.\n- **Ondes sismiques** : elles se propagent dans toutes les directions.\n\n**Modèle.** Plie une règle en plastique : elle résiste, puis casse et vibre.\n\n## 2. Mesurer\n\n- Le **sismographe** enregistre les vibrations sur un sismogramme.\n- La **magnitude** (échelle de Richter et échelles plus récentes) mesure l'**énergie** libérée. Un degré de plus : environ 30 fois plus d'énergie.\n- L'**intensité** décrit les **dégâts** en un lieu. Elle diminue en général avec la distance.\n\n## 3. Les effets\n\nBâtiments écroulés, incendies, glissements de terrain, **tsunami** si le séisme a lieu sous la mer.\n\n## 4. Où ?\n\nAux limites de plaques : Pacifique, Méditerranée, Himalaya, Rift est-africain. Le Togo est peu exposé, mais des secousses ont été ressenties dans la région, notamment autour d'**Accra**, touchée par un séisme destructeur en **1939**.\n\n## 5. Se protéger\n\n- **Avant** : construire solide, repérer les endroits sûrs.\n- **Pendant** : à l'intérieur, s'abriter sous une table solide, loin des vitres. Dehors, s'éloigner des murs et des poteaux.\n- **Après** : sortir calmement par l'escalier, couper le gaz, écouter la radio. Près de la mer, gagner une hauteur.\n\n## À retenir\n\n- Magnitude : énergie. Intensité : dégâts.\n- On ne sait pas prévoir la date d'un séisme : on s'y prépare.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) Point de départ en profondeur. b) Point de la surface au-dessus. c) Appareil d'enregistrement.",
+          "hint": "Trois mots de la leçon.",
+          "solution": "a) Foyer ; b) épicentre ; c) sismographe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Magnitude ou intensité ?",
+          "statement": "Deux villes subissent le même séisme. L'une est détruite, l'autre presque intacte. Qu'est-ce qui est identique, qu'est-ce qui diffère ? Donne deux raisons.",
+          "hint": "Énergie et dégâts.",
+          "solution": "La magnitude est la même, l'intensité diffère. Raisons : distance à l'épicentre, solidité des constructions, nature du sol.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'orage et le séisme",
+          "statement": "Les ondes voyagent à environ 6 km/s. Une ville est à 90 km du foyer. Combien de temps a-t-elle si une alerte est envoyée au moment de la rupture ? Que peut-on faire ?",
+          "hint": "d ÷ v.",
+          "solution": "90 ÷ 6 = 15 secondes. C'est peu, mais assez pour s'abriter sous une table, arrêter un train ou couper le gaz automatiquement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Les organes génitaux et la reproduction humaine",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Puberté, organes, gamètes et grossesse.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nÀ l'adolescence, le corps change, parfois vite. Comprendre ces changements aide à les vivre sans peur ni honte.\n\n## 1. Puberté et adolescence\n\n- **Caractères primaires** : les organes génitaux, présents dès la naissance.\n- **Caractères secondaires** : ils apparaissent à la **puberté**, sous l'effet des **hormones**.\n  - Garçon : barbe, poils, voix grave, muscles, premières éjaculations.\n  - Fille : seins, poils, hanches plus larges, premières **règles**.\n\nL'âge de la puberté varie beaucoup d'une personne à l'autre : c'est normal.\n\n## 2. L'appareil génital masculin\n\n- **Testicules** : dans les bourses. Ils produisent les **spermatozoïdes** et la **testostérone**.\n- **Épididyme et canal déférent** : stockage et transport.\n- **Vésicules séminales et prostate** : liquide du sperme.\n- **Pénis et urètre**.\n\n## 3. L'appareil génital féminin\n\n- **Ovaires** : ils libèrent en général **un ovule par cycle** et produisent les **œstrogènes** et la **progestérone**.\n- **Trompes** : lieu habituel de la fécondation.\n- **Utérus** : l'embryon s'y développe. Son **col** s'ouvre sur le **vagin**.\n- **Vulve** : lèvres et clitoris.\n\n## 4. Les gamètes\n\n- **Spermatozoïde** : très petit et mobile. Tête avec noyau, pièce intermédiaire, flagelle.\n- **Ovule** : bien plus gros, immobile, avec des réserves.\n\n## 5. De la fécondation à la naissance\n\n1. Fécondation dans une trompe.\n2. Implantation dans l'utérus.\n3. **Embryon** jusqu'à la fin du 2e mois, puis **fœtus**.\n4. Naissance après environ **9 mois**, puis expulsion du placenta.\n\n## 6. Hygiène\n\nToilette externe quotidienne à l'eau et au savon doux, sous-vêtements propres en coton, changement régulier des protections pendant les règles. Le vagin se nettoie **tout seul** : pas de produit à l'intérieur. Douleur, écoulement ou démangeaison : agent de santé.\n\n**Important.** Ton corps t'appartient. Personne n'a le droit d'y toucher sans ton accord.\n\n## À retenir\n\n- Testicules : spermatozoïdes. Ovaires : ovules.\n- Fécondation dans une trompe, développement dans l'utérus.",
+      "exercises": [
+        {
+          "title": "L'organe",
+          "statement": "Où se produit : a) la fabrication des spermatozoïdes ; b) la libération de l'ovule ; c) la fécondation ; d) le développement du fœtus ?",
+          "hint": "Quatre organes.",
+          "solution": "a) Testicules ; b) ovaires ; c) trompe ; d) utérus.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer les gamètes",
+          "statement": "Donne trois différences entre le spermatozoïde et l'ovule.",
+          "hint": "Taille, mobilité, nombre.",
+          "solution": "Le spermatozoïde est très petit, mobile et produit par millions. L'ovule est plus gros, immobile et en général libéré un par cycle.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rassurer",
+          "statement": "Une amie de 14 ans s'inquiète de ne pas encore avoir ses règles. Que lui dis-tu ?",
+          "hint": "Tout le monde a-t-il le même rythme ?",
+          "solution": "L'âge des premières règles varie beaucoup, souvent entre 10 et 15 ans. Elle peut en parler à sa mère ou à un agent de santé, surtout si elle ne les a pas vers 15 ans.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Prévenir les grossesses précoces",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Causes, conséquences et choix responsables.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« Si tu m'aimes, prouve-le. » Cette phrase est une **pression**. Aimer quelqu'un, c'est respecter son choix.\n\n## 1. Les causes\n\n- Rapport sexuel non protégé.\n- Manque d'information et idées fausses.\n- Pression du petit ami, d'un groupe, ou cadeaux d'un adulte.\n- Rencontres dangereuses par les **réseaux sociaux**.\n- Pauvreté, mariage d'enfant, **violences**.\n\n## 2. Les conséquences\n\n- **Mère** : accouchement difficile, hémorragie, **fistule**, dangers d'un avortement clandestin.\n- **Enfant** : naissance prématurée, petit poids, décès.\n- **Avenir** : études interrompues, pauvreté, rejet.\n- **Le père** aussi a des responsabilités devant la loi.\n\n## 3. Prévenir\n\n- **Abstinence** : le moyen le plus sûr.\n- **Contraception** : préservatif, pilule, injection, implant. Un agent de santé explique le choix. Seul le **préservatif** protège aussi des IST.\n- S'informer, avoir des projets, choisir ses amis.\n- Refuser les cadeaux qui « demandent quelque chose ».\n- Protéger ses données et ses photos en ligne ; ne jamais rencontrer seul un inconnu d'Internet.\n\n## 4. En cas de difficulté\n\n- Une grossesse : aller tôt aux **consultations prénatales**. L'élève peut poursuivre ou reprendre ses études.\n- Une violence : aller au centre de santé **très vite, si possible dans les 72 heures**, pour des traitements qui réduisent le risque de grossesse et de VIH, et en parler à un adulte de confiance.\n\nLa victime n'est **jamais** responsable.\n\n## À retenir\n\n- La prévention est l'affaire des filles et des garçons.\n- Un vrai « oui » est libre ; un « non » se respecte.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) La pilule protège du VIH. b) Le préservatif protège de la grossesse et des IST. c) L'abstinence est le moyen le plus sûr.",
+          "hint": "Un seul moyen protège des deux.",
+          "solution": "a) Faux ; b) vrai, s'il est bien utilisé ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Répondre à la pression",
+          "statement": "Trouve deux réponses à : « Tout le monde le fait. »",
+          "hint": "Claires et courtes.",
+          "solution": "Exemples : « Moi, je ne veux pas, et c'est mon choix. » « Si tu me respectes, tu n'insistes pas. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "En ligne",
+          "statement": "Un « ami » rencontré sur un réseau social demande une photo intime, puis menace de tout dire. Que faire ?",
+          "hint": "Est-ce la faute de la victime ?",
+          "solution": "Ne plus répondre, ne rien envoyer ni payer, garder les messages comme preuves, bloquer le compte et prévenir tout de suite un adulte de confiance, qui peut alerter la police. C'est du chantage : la victime n'est pas coupable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

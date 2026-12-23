@@ -1,0 +1,599 @@
+{
+  "course": {
+    "title": "Anglais 4e",
+    "subjectCode": "ANG",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel d'anglais : 19 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "The trader (Le commerçant)",
+      "theme": "Commercial activities",
+      "summary": "Vendre, acheter et dire « moi aussi, moi non plus ».",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **trader** (commerçant), **stall** (étal), **receipt** (reçu)\n- **jewel** (bijou), **necklace** (collier), **perfume, cosmetics, suitcase** (valise), **bed sheet** (drap)\n- to **bargain** (marchander), to **cost** (coûter), to **make a list**\n- **at half price** (à moitié prix), **cheap, expensive**\n- **Colours** : green, orange, purple (violet), grey, brown, pink, black, yellow, white, red\n\n## Asking politely\n\n- *I **would like to** buy a bag.*\n- *What size do you take? — Size 42 / size L.*\n\n## Grammar: too, either, so do I, neither do I\n\n**Accord avec une phrase positive :**\n\n- *Kofi bought a shirt. Ami bought one, **too**.*\n- *Kofi bought a shirt. **So did** Ami.*\n\n**Accord avec une phrase négative :**\n\n- *I don't like pink. — I don't, **either**.*\n- *I don't like pink. — **Neither do** I.*\n\nOn reprend l'auxiliaire : *I am tired. — So **am** I. She can't come. — Neither **can** he.*\n\n## Read\n\n*Mrs Dossou has a stall at Assigamé. She sells bed sheets, bags and jewels. Today, purple necklaces are at half price. \"They cost 3,000 francs last week, now they cost 1,500,\" she says. Afi would like to buy one, and so would her sister. They bargain, laugh and pay. Mrs Dossou gives them a receipt.*\n\n## Remember\n\n- Positif : too / so. Négatif : either / neither.",
+      "exercises": [
+        {
+          "title": "Too or either?",
+          "statement": "a) I like green. I like green, …. b) He doesn't sell shoes. She doesn't, …. c) We are happy. They are happy, ….",
+          "hint": "Positif ou négatif ?",
+          "solution": "a) too; b) either; c) too.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Agree",
+          "statement": "Réponds avec so ou neither + I : a) I love music. b) I am hungry. c) I don't eat meat. d) I went to the market.",
+          "hint": "Reprends le bon auxiliaire.",
+          "solution": "a) So do I. b) So am I. c) Neither do I. d) So did I.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What does Mrs Dossou sell? b) How much is a necklace today? c) What does she give them?",
+          "hint": "Relis le texte.",
+          "solution": "a) Bed sheets, bags and jewels. b) 1,500 francs. c) A receipt.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "At the supermarket (Au supermarché)",
+      "theme": "Commercial activities",
+      "summary": "Pluriels en -ves, a / some, can et voix passive.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **supermarket, shelf** (rayon), **trolley** (chariot), **till** (caisse), **salesgirl** (vendeuse)\n- **tins** (conserves), **beverages** (boissons), **cream, toys** (jouets), **kerosene** (pétrole lampant), **birthday card, mineral water, body lotion, electric bulb** (ampoule)\n\n## Grammar: plurals in -ves\n\nshelf → shel**ves** ; leaf → lea**ves** ; loaf → loa**ves** ; knife → kni**ves** ; wife → wi**ves**. Mais roof → roof**s**.\n\n## Grammar: a / an, some\n\n- **a / an** + ce que l'on compte, au singulier : *a pen, an egg*\n- **some** + pluriel ou indénombrable : *some eggs, some oil*\n\n## Grammar: can\n\n*The girl **can** pay by phone.* (savoir, pouvoir) *She **can't** find the sugar.* Pas de s à la 3e personne.\n\n## Grammar: the passive\n\n**be + participe passé** : l'objet devient sujet.\n\n- Actif : *The salesgirl **arranges** the shelves.*\n- Passif : *The shelves **are arranged by** the salesgirl.*\n\n## Read\n\n*The supermarket is big and clean. Near the entrance, fruit is sold. Beverages are kept in fridges at the back. On the left, there are three shelves of tins; on the right, toys and birthday cards. Goods are paid for at the till. You can find everything, but prices are fixed: you can't bargain!*\n\n## Remember\n\n- f / fe → ves (souvent).",
+      "exercises": [
+        {
+          "title": "Plural",
+          "statement": "a) a leaf; b) a knife; c) a shelf; d) a roof.",
+          "hint": "Un seul garde le f.",
+          "solution": "a) leaves; b) knives; c) shelves; d) roofs.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Passive",
+          "statement": "Mets au passif : a) They sell bread here. b) The cashier gives the receipt. c) People clean the floor every day.",
+          "hint": "be + participe passé.",
+          "solution": "a) Bread is sold here. b) The receipt is given by the cashier. c) The floor is cleaned every day.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Describe",
+          "statement": "Décris en trois phrases l'intérieur d'une boutique que tu connais.",
+          "hint": "on the left, on the right, near the entrance.",
+          "solution": "Exemple : The till is near the entrance. On the left, there are shelves of tins and soap. Drinks are kept in a fridge at the back.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "At the trade fair (À la foire)",
+      "theme": "Commercial activities",
+      "summary": "Situer des stands et exprimer la conséquence.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **trade fair** : foire ; **stand** ; **exhibitor** : exposant ; **visitor** ; **guide**\n- **foreign goods** (produits étrangers), **home-made goods** (faits maison), **local goods**\n- **services, invoice** (facture), **conference, entertainment** (animation), **evening event**\n- to **admire**, to **choose**, to **promote**\n\n## Where is it?\n\n**in the middle / in the centre, on the left, on the right, in front of, behind, close to** (près de), **next to, between**\n\n*The Togo stand is in the centre, close to the stage.*\n\n## Grammar: so … that, such … that\n\n**so + adjectif + that** : si… que\n\n- *He was **so happy that** he danced all night.*\n- *The fair was **so crowded that** we couldn't walk.*\n\n**such + (a) + nom + that** : *It was **such a big crowd that** we got lost.*\n\n**so many + pluriel, so much + indénombrable** : *There were **so many** stands **that** we got tired.*\n\n## Read\n\n*The Lomé International Fair takes place every year. Last week, our class visited it. In the middle, local exhibitors were promoting shea butter and coffee. On the right, foreign goods were sold. The music was so loud that our guide had to shout. We tasted so much pineapple juice that we weren't hungry at lunch!*\n\n## Remember\n\n- so + adjectif + that ; such + nom + that.",
+      "exercises": [
+        {
+          "title": "So or such?",
+          "statement": "a) The bag was … heavy that I couldn't carry it. b) It was … a good film that I watched it twice. c) She ran … fast that she won.",
+          "hint": "Nom ou adjectif/adverbe ?",
+          "solution": "a) so; b) such; c) so.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Join",
+          "statement": "Relie avec so … that : a) The tea was hot. I couldn't drink it. b) Kossi was tired. He fell asleep.",
+          "hint": "so + adjectif + that.",
+          "solution": "a) The tea was so hot that I couldn't drink it. b) Kossi was so tired that he fell asleep.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What were local exhibitors promoting? b) Why did the guide shout? c) Why weren't the pupils hungry?",
+          "hint": "Relis le texte.",
+          "solution": "a) Shea butter and coffee. b) Because the music was very loud. c) Because they had tasted a lot of pineapple juice.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "The farmer (Le cultivateur)",
+      "theme": "Occupations and professions",
+      "summary": "Les outils et l'ordre des travaux.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **Tools** : hoe (houe), cutlass (coupe-coupe), axe (hache), shovel (pelle), digger\n- **seed** (graine), **crop** (culture), **harvest** (récolte), **barn** (grenier, grange), **fertilizer**\n- to **clear the land** (défricher), to **plough** (labourer), to **sow** (semer), to **plant**, to **weed** (désherber), to **water**, to **harvest**\n- maize, beans, cassava, yam, plantain, cocoa, coffee, rice\n\n## Grammar: when, before, after, as soon as, as long as\n\n- *We plant maize **after** we clear the land.*\n- *We clear the land **before** we plant.*\n- ***As soon as** it rains, we sow.* : dès que\n- ***As long as** it is dry, we wait.* : tant que\n\nPour le futur, on met le **présent** après ces mots : *As soon as it **rains**, we **will sow**.*\n\n**before / after + -ing** : *After **clearing** the land, we plough.*\n\n## Read\n\n*Mr Agbéko grows maize and cassava near Tsévié. In March, he clears the land with his cutlass. As soon as the first rain falls, he sows maize. When the plants grow a little, he weeds and puts compost under them. In July, the family harvests the maize and dries it before storing it in the barn. \"As long as the barn is full, we sleep well,\" he says.*\n\n## Remember\n\n- as soon as : dès que. as long as : tant que.",
+      "exercises": [
+        {
+          "title": "In order",
+          "statement": "Remets dans l'ordre : harvest, sow, clear the land, weed, store.",
+          "hint": "Pense au travail du champ.",
+          "solution": "clear the land, sow, weed, harvest, store.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choose",
+          "statement": "Complète avec before, after, as soon as, as long as : a) Wash your hands … you eat. b) … the bell rings, we go out. c) You can stay … you are quiet.",
+          "hint": "avant, dès que, tant que.",
+          "solution": "a) before; b) As soon as; c) as long as.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When does he sow? b) What does the family do before storing the maize? c) What tool does he use to clear the land?",
+          "hint": "Relis le texte.",
+          "solution": "a) As soon as the first rain falls. b) They dry it. c) A cutlass.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "The teacher (L'enseignant)",
+      "theme": "Occupations and professions",
+      "summary": "Rapporter un ordre, un conseil ou une suggestion.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **punctuality** (ponctualité), **bell** (cloche), **homework, lesson, mark** (note), **remark**\n- to **solve a problem** (résoudre), to **work out** (calculer), to **read out** (lire à voix haute), to **collect** (ramasser), to **congratulate** (féliciter), to **explain, to correct**\n- **patient, fair** (juste), **strict**\n\n## Grammar: reported orders\n\n**tell / ask + personne + to + verbe**\n\n- *\"Be careful, Ben,\" Afia said.* → *Afia **told Ben to be** careful.*\n- *\"Say hello to Kokou,\" they said.* → *They **asked me to say** hello to Kokou.*\n\nÀ la forme négative : **not to**\n\n- *\"Don't talk!\"* → *The teacher told us **not to talk**.*\n\n## Grammar: reported suggestions\n\n*\"Let's go to the cinema.\"* →\n\n- *He **suggested going** to the cinema.*\n- *He **suggested that we should go** to the cinema.*\n\nLes pronoms changent : *\"Show **me your** book\"* → *He told me to show **him my** book.*\n\n## Read\n\n*Mrs Tchalla is our maths teacher. She is never late. When the bell rings, she tells us to sit down and asks Koffi to read out the exercise. \"Don't copy. Think!\" she says. Yesterday, I solved a difficult problem and she congratulated me. She also suggested creating a study group. We now meet on Wednesdays.*\n\n## Remember\n\n- told + personne + (not) to + verbe.",
+      "exercises": [
+        {
+          "title": "Match",
+          "statement": "a) to collect; b) to congratulate; c) to solve; d) to read out. — féliciter, résoudre, lire à voix haute, ramasser.",
+          "hint": "Relis le vocabulaire.",
+          "solution": "a) ramasser; b) féliciter; c) résoudre; d) lire à voix haute.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Report the orders",
+          "statement": "a) \"Open your books,\" the teacher said to us. b) \"Don't run,\" she told Yao. c) \"Please help me,\" Ama said to me.",
+          "hint": "told / asked + to ou not to.",
+          "solution": "a) The teacher told us to open our books. b) She told Yao not to run. c) Ama asked me to help her.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Suggest",
+          "statement": "Rapporte : \"Let's play football,\" Edem said. (deux façons)",
+          "hint": "suggest + -ing, ou that … should.",
+          "solution": "Edem suggested playing football. / Edem suggested that we should play football.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "The carpenter (Le menuisier)",
+      "theme": "Occupations and professions",
+      "summary": "Rapporter une déclaration et exprimer un but.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **carpenter** (charpentier, menuisier), **cabinet maker** (ébéniste), **workshop** (atelier)\n- **wood, plank** (planche), **plywood** (contreplaqué), **nail** (clou), **screw** (vis)\n- **hammer** (marteau), **saw** (scie), **plane** (rabot), **screwdriver** (tournevis), **tape measure** (mètre)\n- **furniture, desk, bench** (banc), **cupboard, drawer** (tiroir), **stool** (tabouret), **roof** (toit)\n\n## Grammar: reported statements\n\nQuand le verbe introducteur est au passé, on **recule d'un temps** :\n\n- présent → passé : *\"I **make** chairs.\"* → *He said (that) he **made** chairs.*\n- will → would : *\"I **will** finish.\"* → *He said he **would** finish.*\n- passé / present perfect → past perfect : *\"I **have finished**.\"* → *He said he **had finished**.*\n- can → could\n\n**Mots qui changent** : today → that day ; tomorrow → the next day ; yesterday → the day before ; here → there.\n\n## Grammar: purpose\n\n- **to / in order to** + verbe : *He uses a saw **to cut** wood.*\n- **so that** + phrase : *He works late **so that** he can finish.*\n\n## Read\n\n*Mr Kpadé has a workshop in Atakpamé. I needed a desk, so I went there last Monday. He said that he had good wood and that the desk would be ready on Friday. On Friday, he told me that he was sorry: the drawer was not finished. He worked all night in order to keep his promise. On Saturday, the desk was beautiful!*\n\n## Remember\n\n- say **that** ; tell **somebody** that.",
+      "exercises": [
+        {
+          "title": "The right tool",
+          "statement": "What do you need: a) to cut wood; b) to hit nails; c) to measure; d) to turn screws?",
+          "hint": "Quatre outils.",
+          "solution": "a) a saw; b) a hammer; c) a tape measure; d) a screwdriver.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Report",
+          "statement": "a) \"I am tired,\" Kofi said. b) \"We will come tomorrow,\" they said. c) \"I have lost my hammer,\" he said.",
+          "hint": "Recule d'un temps.",
+          "solution": "a) Kofi said that he was tired. b) They said that they would come the next day. c) He said that he had lost his hammer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Say or tell?",
+          "statement": "a) He … me that he was busy. b) She … that it was late. c) They … us to wait.",
+          "hint": "tell est suivi d'une personne.",
+          "solution": "a) told; b) said; c) told.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "A visit to the zoo (Une visite au zoo)",
+      "theme": "Excursions and travels",
+      "summary": "Décrire des animaux et imaginer avec le conditionnel.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **lion, elephant, zebra, giraffe, gorilla, monkey** (singe), **antelope, parrot** (perroquet), **boa, python, bull** (taureau), **bee** (abeille), **termite**\n- **entry fee** (prix d'entrée), **ticket, guide, forest, agent** (employé), **zoology**\n- to **observe**, to **manage** (gérer), to **capture**, to **tame** (apprivoiser), to **domesticate** (domestiquer)\n- **exciting, amazing** (étonnant), **surprising, frightening** (effrayant)\n- **on foot** (à pied), **by bus, by car, by bike**\n\n**Expression** : *He **eats like a pig**.* : il mange très salement.\n\n## Grammar: superlatives (short adjectives)\n\n**the + adjectif + -est**\n\n- *The giraffe is **the tallest** animal.*\n- *This is **the biggest** elephant in the park.* (big → bi**gg**est)\n\n## Grammar: conditional type 2\n\nPour imaginer une situation qui n'est **pas réelle** :\n\n**If + passé, … would + verbe**\n\n- *If I **had** a car, I **would go** to the zoo.* (je n'ai pas de voiture)\n- *If I **were** a bird, I **would fly**.*\n- *What **would** you **do** if you **met** a lion?*\n\nPas de would après if.\n\n## Read\n\n*Last month, our class went to a wildlife park by bus. We paid the entry fee and a guide met us. \"Don't feed the animals,\" he told us. First, we observed antelopes and zebras. Then a monkey stole Essi's cap and climbed a tree! The python was the longest snake we had ever seen: it was amazing and a little frightening. \"What would you do if a lion escaped?\" Kossi asked. The guide laughed: \"I would run faster than you!\" We learned that wild animals are not toys: they need space and respect.*\n\n## Remember\n\n- If + passé → would + verbe.",
+      "exercises": [
+        {
+          "title": "Superlatives",
+          "statement": "a) The elephant is (heavy) animal in the park. b) The giraffe is (tall). c) It was (big) snake.",
+          "hint": "heavy change son y ; big double son g.",
+          "solution": "a) the heaviest; b) the tallest; c) the biggest.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conditional",
+          "statement": "a) If I (have) money, I (buy) a ticket. b) If she (be) a zookeeper, she (feed) the lions. c) What … you (do) if you (see) a python?",
+          "hint": "If + passé, would + verbe.",
+          "solution": "a) had, would buy; b) were, would feed; c) would you do, saw.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How did the class travel? b) What did the monkey do? c) What do wild animals need?",
+          "hint": "Relis le texte.",
+          "solution": "a) By bus. b) It stole Essi's cap and climbed a tree. c) They need space and respect.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Tourism (Le tourisme)",
+      "theme": "Excursions and travels",
+      "summary": "Faire, accepter et refuser une suggestion.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **tourist, guide, trip** (excursion), **tour** (circuit), **sightseeing** (visite), **souvenir**\n- **waterfall** (cascade), **mountain, beach, cave** (grotte), **palace, museum, national park**\n- to **visit**, to **book**, to **discover**, to **take pictures**, to **swim, to hike** (randonner)\n\n## Making suggestions\n\n- *How about **visiting** Koutammakou?* (+ -ing)\n- *What about **going** to the beach?* (+ -ing)\n- *What if we **went** to Kpalimé?* (+ passé)\n- *Let's **climb** Mount Agou.* (+ verbe simple)\n- *It would be good if you **came** with us.*\n\n## Answering\n\n- **Accepter** : *That's a very good idea! / I'd love to.*\n- **Refuser poliment** : *That's very kind of you, but I can't. / I'm afraid I'm busy.*\n\n## A letter\n\n*Dear Leila,*\n\n*I hope you are well in Tunis. Why don't you visit Togo next summer? You will discover beautiful places. In the north, people of Koutammakou build houses like small castles. Near Kpalimé, there are waterfalls and high mountains. How about climbing Mount Agou, the highest point in Togo? In Lomé, we could go to the beach and the big market. It would be great if you came in September for the festivals.*\n\n*Write soon,*\n*Your friend, Mawuli*\n\n## Remember\n\n- How about + -ing ? What if + passé ?",
+      "exercises": [
+        {
+          "title": "Complete",
+          "statement": "a) How about (swim)? b) Let's (go) to the museum. c) What about (take) a guide?",
+          "hint": "-ing ou verbe simple ?",
+          "solution": "a) swimming; b) go; c) taking.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Answer",
+          "statement": "Un ami te dit : \"What if we visited the caves on Sunday?\" Accepte, puis refuse poliment.",
+          "hint": "Une phrase pour chaque réponse.",
+          "solution": "Exemple : That's a very good idea! — That's very kind of you, but I'm busy on Sunday.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write",
+          "statement": "Écris trois phrases pour présenter un site touristique de ta région à un ami étranger.",
+          "hint": "Où, quoi, pourquoi.",
+          "solution": "Exemple : You should visit the Womé waterfall near Kpalimé. It is in a beautiful green forest. How about swimming there with us next August?",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "At the bus station (À la gare routière)",
+      "theme": "Excursions and travels",
+      "summary": "La voix passive, forme simple et progressive.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **bus station, platform** (quai), **departure, arrival, timetable** (horaires), **ticket office** (guichet)\n- **porter** (porteur), **hawker** (vendeur ambulant), **luggage, roof rack** (galerie)\n- to **load** (charger), to **unload**, to **check**, to **repair**, to **shout**, to **queue** (faire la queue)\n\n## Grammar: the passive\n\n**be + participe passé**. Le temps se voit dans **be**.\n\n- Présent : *Tickets **are sold** here.*\n- Passé : *The bus **was repaired** yesterday.*\n- Futur : *The luggage **will be checked**.*\n- **Présent continu** : *The bus **is being loaded**.* (on est en train de le charger)\n- **Passé continu** : *The bus **was being loaded** when we arrived.*\n\nOn ajoute **by** + agent si c'est utile : *The bus is driven **by** Mr Ali.*\n\n## Read\n\n*It is six in the morning at Agbalépédogan bus station. Our class is going to Mount Agou. Tickets have been bought by our teacher. The luggage is being loaded onto the roof. Water and bread are being sold by hawkers. A tyre was being changed when we arrived, so we have to wait. At last, our names are called and the door is closed. Goodbye, Lomé!*\n\n## Remember\n\n- is / are being + participe passé : action en cours, au passif.",
+      "exercises": [
+        {
+          "title": "Active or passive?",
+          "statement": "a) The driver checks the bus. b) The bus is checked. c) Tickets are being sold. d) They are selling tickets.",
+          "hint": "Le sujet fait-il l'action ?",
+          "solution": "a) active; b) passive; c) passive; d) active.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Make it passive",
+          "statement": "a) They are washing the bus. b) Someone stole my bag. c) They will open the office at five.",
+          "hint": "Garde le temps du verbe.",
+          "solution": "a) The bus is being washed. b) My bag was stolen. c) The office will be opened at five.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Where is the class going? b) What is being loaded? c) Why do they have to wait?",
+          "hint": "Relis le texte.",
+          "solution": "a) To Mount Agou. b) The luggage. c) Because a tyre was being changed.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Seasons in Africa (Les saisons en Afrique)",
+      "theme": "The seasons",
+      "summary": "Parler du temps qu'il fait et comparer.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **dry season** (saison sèche), **rainy season** (saison des pluies), **harmattan, monsoon** (mousson)\n- **rain, wind, mist** (brume), **rainbow** (arc-en-ciel), **thunderstorm** (orage), **drought** (sécheresse), **flood** (inondation), **humidity**\n- **hot, cold, cool** (frais), **wet** (humide), **dry, sunny, cloudy, dusty** (poussiéreux)\n- to **blow** (souffler), to **fall** (tomber)\n\n## What is the weather like?\n\n*It is hot and sunny. It is raining. It was windy yesterday.*\n\n## Grammar: comparatives\n\n- **Supériorité** : *-er than / more … than*. *March is **hotter than** August in Lomé.*\n- **Infériorité** : *less … than*, ou *not as … as*. *August is **less hot than** March. August is **not as hot as** March.*\n- **De plus en plus** : *It is getting **hotter and hotter**.*\n\n**Orthographe** : hot → ho**tt**er ; dry → dr**ier** ; wet → we**tt**er.\n\n## Read\n\n*In northern Togo, there are two seasons. The rainy season lasts from May to October. The countryside is green and farmers are busy. Then the dry season comes. In December, the harmattan blows from the Sahara: the air is dusty and nights are cool. In the south, there are four seasons: two rainy and two dry. Nowadays, rains are becoming less regular than before, and droughts are more frequent.*\n\n## Remember\n\n- less … than = not as … as.",
+      "exercises": [
+        {
+          "title": "What is it?",
+          "statement": "a) Seven colours in the sky. b) A dry wind from the Sahara. c) A long time without rain.",
+          "hint": "Trois mots.",
+          "solution": "a) a rainbow; b) the harmattan; c) a drought.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "a) Dapaong / dry / Kpalimé (supériorité). b) today / cloudy / yesterday (infériorité). c) nights / cool / days.",
+          "hint": "-er, more, less.",
+          "solution": "a) Dapaong is drier than Kpalimé. b) Today is less cloudy than yesterday. c) Nights are cooler than days.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How long does the rainy season last in the north? b) When does the harmattan blow? c) How many seasons are there in the south?",
+          "hint": "Relis le texte.",
+          "solution": "a) From May to October (about six months). b) In December. c) Four.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Seasons in Europe (Les saisons en Europe)",
+      "theme": "The seasons",
+      "summary": "Quatre saisons et le superlatif.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **spring** (printemps) : March, April, May\n- **summer** (été) : June, July, August\n- **autumn** (automne ; *fall* en américain) : September, October, November\n- **winter** (hiver) : December, January, February\n- **snow** (neige), **ice** (glace), **leaves** (feuilles), **flowers, coat** (manteau), **scarf** (écharpe), **gloves** (gants), **boots**\n- to **snow**, to **freeze** (geler), to **bloom** (fleurir)\n\n## Grammar: superlatives\n\n- court : *Winter is **the coldest** season.*\n- long : *Spring is **the most beautiful** season.*\n- infériorité : *January is **the least sunny** month.*\n- *good → the best ; bad → the worst*\n\nAprès un superlatif, on dit **in** pour un lieu : *the coldest month **in** Europe.*\n\n## Read: a letter from London\n\n*Dear Akou,*\n\n*It is January and it is freezing! Yesterday it snowed all day. The streets are white and we wear coats, scarves and gloves. The sun sets at four o'clock. It is much colder here than in Lomé. But I like winter, because we make snowmen. In summer, days are the longest of the year: it is still light at nine in the evening! What is the weather like in Togo now?*\n\n*Love, Emma*\n\n## Compare\n\n*When it is winter in Europe, it is the dry season in West Africa.*\n\n## Remember\n\n- the + -est ; the most / the least + adjectif long.",
+      "exercises": [
+        {
+          "title": "Which season?",
+          "statement": "a) It snows. b) Leaves fall. c) Flowers bloom. d) Days are the longest.",
+          "hint": "Quatre saisons.",
+          "solution": "a) winter; b) autumn; c) spring; d) summer.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Superlatives",
+          "statement": "a) February is (short) month. b) This is (interesting) book. c) It was (bad) day of my life.",
+          "hint": "Un irrégulier.",
+          "solution": "a) the shortest; b) the most interesting; c) the worst.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Answer Emma",
+          "statement": "Réponds à Emma en quatre phrases sur le temps au Togo en janvier.",
+          "hint": "Dear Emma, …",
+          "solution": "Exemple : Dear Emma, Thank you for your letter. In January, it is hot and dry in Lomé. The harmattan is blowing and mornings are cooler than usual. I have never seen snow! Love, Akou.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Means of communication (Les moyens d'information)",
+      "theme": "ICT",
+      "summary": "Comparer les médias.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **newspaper** (journal), **radio, television, telephone, letter, e-mail, Internet, social media** (réseaux sociaux), **poster** (affiche)\n- **message, news** (informations), **advertisement** (publicité), **journalist**\n- traditional: **drum, gong, town crier** (crieur public)\n- to **inform**, to **send**, to **receive**, to **share**, to **entertain** (divertir)\n- **fast, reliable** (fiable), **fake** (faux), **useful**\n\n**News** est singulier : *The news **is** good.*\n\n## Grammar: long adjectives\n\n- *The Internet is **more modern than** the newspaper.*\n- *A letter is **less expensive than** a phone, but slower.*\n- *The radio is **as useful as** television.*\n\n## Functions\n\n*We use the radio **to** get news. Social media are used **for** sharing pictures.*\n\n**to + verbe** ou **for + -ing** pour dire à quoi cela sert.\n\n## Read\n\n*Long ago, a drum or a town crier gave the news in the village. Then came letters, newspapers and the radio. Today, a message crosses the world in one second. The Internet is more powerful than all the other means, but it is not always reliable. Fake news travels faster than true news! Before sharing a message, ask yourself: Who wrote it? When? Is it confirmed by another source?*\n\n## Remember\n\n- used to do = used for doing.",
+      "exercises": [
+        {
+          "title": "Traditional or modern?",
+          "statement": "a) gong; b) e-mail; c) town crier; d) social media.",
+          "hint": "Deux et deux.",
+          "solution": "Traditional: a), c). Modern: b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "a) television / expensive / radio. b) letter / fast / e-mail (infériorité).",
+          "hint": "more … than ; less … than ou not as … as.",
+          "solution": "a) Television is more expensive than radio. b) A letter is less fast than an e-mail. / A letter is not as fast as an e-mail.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Who gave the news in the village long ago? b) What is the problem with the Internet? c) What should you ask before sharing?",
+          "hint": "Relis la fin du texte.",
+          "solution": "a) A drum or a town crier. b) It is not always reliable. c) Who wrote it, when, and whether it is confirmed by another source.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "The telephone (Le téléphone)",
+      "theme": "ICT",
+      "summary": "Téléphoner poliment et peser le pour et le contre.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **mobile phone / cell phone, smartphone, landline** (fixe), **call** (appel), **text message, missed call, ringtone** (sonnerie)\n- **battery, charger, network** (réseau), **mast** (antenne), **credit**\n- to **dial** (composer), to **ring** (sonner), to **pick up** (décrocher), to **hang up** (raccrocher), to **call back** (rappeler), to **disturb** (déranger)\n\n## On the phone\n\n- *Hello, **this is** Kossi speaking.*\n- *May I speak to Mrs Lawson, please?*\n- *Hold on, please.* : ne quittez pas\n- *She is not in. **Would you like to leave** a message?*\n\n## Grammar: polite requests\n\n- **Would you mind + -ing** : *Would you mind **speaking** more slowly?* : cela vous dérangerait-il de…\n- **Would you mind not + -ing** : *Would you mind **not shouting**?*\n- **would like to + verbe** : *I **would like to** speak to the head teacher.*\n\nPour accepter : *Not at all.* : pas du tout.\n\n## Advantages and disadvantages\n\n- **+** quick contact, emergencies, money transfer, learning\n- **−** cost, noise, accidents on the road, loss of time, bullying online\n\n***On the one hand**, it helps us. **On the other hand**, it can disturb us.*\n\n## Read\n\n*My uncle lives in Mango. Before, we wrote letters and waited for weeks. Now I call him every Sunday. Last year, a phone call saved my cousin: the ambulance came in ten minutes. But at school, phones must be switched off. \"Would you mind putting that away?\" our teacher often says.*\n\n## Remember\n\n- Would you mind + -ing ?",
+      "exercises": [
+        {
+          "title": "In English",
+          "statement": "a) Ne quittez pas. b) Puis-je parler à Ama ? c) Je rappellerai.",
+          "hint": "hold on, may I, call back.",
+          "solution": "a) Hold on, please. b) May I speak to Ama, please? c) I will call back.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Be polite",
+          "statement": "Transforme avec Would you mind : a) Close the door. b) Don't smoke here. c) Repeat your name.",
+          "hint": "+ -ing ; not + -ing.",
+          "solution": "a) Would you mind closing the door? b) Would you mind not smoking here? c) Would you mind repeating your name?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "For and against",
+          "statement": "Écris un avantage et un inconvénient du téléphone à l'école avec On the one hand / On the other hand.",
+          "hint": "Apprendre, déranger.",
+          "solution": "Exemple : On the one hand, a phone can help pupils find information. On the other hand, it can disturb the lesson.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "The radio (La radio)",
+      "theme": "ICT",
+      "summary": "Décrire un poste et exprimer un souhait.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **aerial / antenna** (antenne), **button** (bouton), **volume, loudspeaker** (haut-parleur), **battery, wave** (onde), **radio station**\n- **programme** (émission), **presenter** (animateur), **listener** (auditeur), **the news, weather forecast** (météo), **interview**\n- to **switch on / off** (allumer, éteindre), to **turn up / down** (monter, baisser), to **tune in** (se régler sur), to **broadcast** (diffuser)\n\n## Grammar: wish + past\n\nPour exprimer un **regret** ou un souhait sur le **présent** : **wish + passé**\n\n- *I **wish** I **had** a radio.* (je n'en ai pas)\n- *I **wish** I **lived** near the station.*\n- *She **wishes** she **could** sing.*\n- Avec be, on emploie souvent **were** : *I wish I **were** a presenter.*\n\nLe verbe est au passé, mais on parle du présent.\n\n## Read\n\n*My grandfather loves his old radio. Every morning at six, he switches it on, pulls out the aerial and tunes in to the news. He turns up the volume for the weather forecast, because he is a farmer. In our village, there is no Internet, but the radio is broadcast in Ewe and in French. \"I wish I could speak on the radio one day,\" I told him. He smiled: \"Start by listening!\"*\n\n## Remember\n\n- I wish + passé : ce n'est pas la réalité.",
+      "exercises": [
+        {
+          "title": "On, off, up, down",
+          "statement": "a) It is too loud: turn it …. b) I can't hear: turn it …. c) The programme is finished: switch it ….",
+          "hint": "Quatre petits mots.",
+          "solution": "a) down; b) up; c) off.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Wish",
+          "statement": "Exprime un souhait : a) I don't have a bike. b) I can't swim. c) I am not tall.",
+          "hint": "wish + passé.",
+          "solution": "a) I wish I had a bike. b) I wish I could swim. c) I wish I were taller.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When does the grandfather switch on his radio? b) Why is he interested in the weather forecast? c) In which languages is the radio broadcast?",
+          "hint": "Relis le texte.",
+          "solution": "a) Every morning at six. b) Because he is a farmer. c) In Ewe and in French.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "My environment (Mon environnement)",
+      "theme": "The environment",
+      "summary": "Instruments météo et conseils avec ought to.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **sun, sunshine, rain, wind, temperature, climate, frozen** (gelé)\n- **Instruments** : thermometer (température), rain gauge (pluviomètre), anemometer (vitesse du vent), wind vane (girouette), barometer (pression), hygrometer (humidité)\n- **weather station** ; to **measure**, to **record** (noter), to **forecast** (prévoir)\n- **surroundings** (environs), **clean, tidy** (rangé)\n\n## Grammar: ought to = should\n\nPour un conseil ou un devoir moral :\n\n- *You **ought to be** more careful. = You **should be** more careful.*\n- *We **ought to protect** our environment.*\n- Négation : *You **ought not to** waste water. = You **shouldn't** waste water.*\n\nought est suivi de **to**, should non.\n\n## Weather and climate\n\n**Weather** : aujourd'hui, cette semaine. **Climate** : la moyenne sur de longues années.\n\n## Read\n\n*Our science club has built a small weather station in the school yard. Every morning, we read the thermometer and the rain gauge and record the numbers. Last week, 45 millimetres of rain fell in one night! We noticed that the yard floods because the gutter is full of plastic. \"We ought to clean it before the next storm,\" Edem said. So we did. Taking care of our surroundings begins at school.*\n\n## Remember\n\n- ought **to** do ; should do.",
+      "exercises": [
+        {
+          "title": "Which instrument?",
+          "statement": "It measures: a) temperature; b) rain; c) the speed of the wind; d) air pressure.",
+          "hint": "Quatre instruments.",
+          "solution": "a) thermometer; b) rain gauge; c) anemometer; d) barometer.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rewrite with ought to",
+          "statement": "a) You should plant trees. b) They shouldn't burn plastic. c) He should save water.",
+          "hint": "N'oublie pas to.",
+          "solution": "a) You ought to plant trees. b) They ought not to burn plastic. c) He ought to save water.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What do the pupils read every morning? b) Why does the yard flood? c) What did Edem suggest?",
+          "hint": "Relis le texte.",
+          "solution": "a) The thermometer and the rain gauge. b) Because the gutter is full of plastic. c) He suggested cleaning it before the next storm.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Bushfires (Les feux de brousse)",
+      "theme": "The environment",
+      "summary": "Causes, dangers et obligations.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **bushfire, flame, smoke** (fumée), **ash** (cendre), **spark** (étincelle), **lightning** (foudre), **campfire**\n- **dry grass, shrub** (arbuste), **drought, hot weather, disaster**\n- **homeless** (sans-abri), **firefighter** (pompier), **firebreak** (pare-feu)\n- to **burn down** (brûler entièrement), to **spread** (se propager), to **put out** (éteindre), to **escape** (s'échapper)\n\n## Grammar: must and have to\n\n- **must** : obligation donnée par celui qui parle, ou règle forte. *You **must** put out the campfire.*\n- **have to** : obligation due aux circonstances. *We **have to** leave: the fire is near.*\n- **must** n'existe qu'au présent. Passé : **had to**. Futur : **will have to**.\n  - *They **had to** run.*\n- **mustn't** : interdit. **don't have to** : pas obligé.\n\n## Read\n\n*In January, the grass is dry and the harmattan is strong. One small spark can start a disaster. Last year, a hunter lit a fire near our village. The wind spread the flames very fast. People had to leave their houses. Two barns burned down and a family became homeless. Snakes, birds and small animals died. It took firefighters and villagers a whole day to put it out. Now the village has a firebreak, and nobody may light a fire without permission.*\n\n## Safety\n\n*If you see a fire, warn people, move away from the smoke, and call 118.*\n\n## Remember\n\n- had to : obligation passée.",
+      "exercises": [
+        {
+          "title": "Vocabulary",
+          "statement": "a) A person who fights fires. b) A person without a house. c) What remains after a fire.",
+          "hint": "Trois mots.",
+          "solution": "a) a firefighter; b) a homeless person; c) ash.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mustn't or don't have to?",
+          "statement": "a) You … throw cigarettes in dry grass. b) It's Sunday: we … go to school. c) Children … play with matches.",
+          "hint": "Interdit ou pas obligé ?",
+          "solution": "a) mustn't; b) don't have to; c) mustn't.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How did the fire start? b) What did people have to do? c) What does the village have now?",
+          "hint": "Relis le texte.",
+          "solution": "a) A hunter lit a fire. b) They had to leave their houses. c) It has a firebreak.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Air pollution (La pollution de l'air)",
+      "theme": "The environment",
+      "summary": "Donner un conseil fort avec had better.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **exhaust fumes** (gaz d'échappement), **factory** (usine), **chimney** (cheminée), **dust** (poussière), **smoke, carbon dioxide**\n- **asthma, cough, lungs** (poumons), **mask**\n- **global warming** (réchauffement), **acid rain** (pluies acides)\n- to **breathe** (respirer), to **pollute**, to **reduce**, to **cause**\n\n## Grammar: had better\n\n**had better + verbe** : ferait mieux de (conseil fort)\n\n- *You **had better wear** a mask. (You'd better)*\n- *You **had better not burn** plastic.* : not après better\n\nNe dis pas « had better to ».\n\n## Cause and effect\n\n- *Smoke **causes** asthma.*\n- *Many people cough **because of** the dust.*\n- *There are more cars; **as a result**, the air is dirtier.*\n\n## Read\n\n*In big cities, the air is getting dirtier. Old cars and motorbikes produce exhaust fumes. Some people burn rubbish in their yard, and the smoke is toxic. As a result, children and old people have asthma and coughs. What can we do? We had better walk or cycle short distances. The city had better plant trees and buy clean buses. And we had better not burn plastic. Clean air is free, but it is precious.*\n\n## Remember\n\n- had better (not) + verbe simple.",
+      "exercises": [
+        {
+          "title": "Cause or effect?",
+          "statement": "a) exhaust fumes; b) asthma; c) burning rubbish; d) global warming.",
+          "hint": "Qui provoque quoi ?",
+          "solution": "Causes: a), c). Effects: b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Advice",
+          "statement": "Conseille avec had better : a) Your friend has a bad cough. b) Your neighbour burns plastic every evening.",
+          "hint": "had better / had better not.",
+          "solution": "a) You had better see a doctor. b) You had better not burn plastic.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What produces exhaust fumes? b) Who suffers most? c) What should the city do?",
+          "hint": "Relis le texte.",
+          "solution": "a) Old cars and motorbikes. b) Children and old people. c) It should plant trees and buy clean buses.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "HIV and AIDS: sources of contamination (VIH/SIDA : les sources)",
+      "theme": "HIV and AIDS",
+      "summary": "S'informer avec must, should et needn't.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **HIV** (VIH), **AIDS** (SIDA), **STI** (IST), **virus, infection, blood** (sang), **test, treatment**\n- **syringe / needle** (seringue, aiguille), **razor blade** (lame), **condom** (préservatif), **breastfeeding** (allaitement)\n- **infected** (infecté), **health worker** (agent de santé)\n- to **catch, to spread, to transmit, to protect**\n\n## How is HIV transmitted?\n\n1. Through **unprotected sex**.\n2. Through **infected blood**: shared needles or blades.\n3. **From mother to child**: during pregnancy, birth or breastfeeding. Treatment greatly reduces this risk.\n\nYou **cannot** get HIV from shaking hands, eating together, mosquitoes or toilets.\n\n## Grammar: must, mustn't, needn't, should\n\n- *You **mustn't share** needles or razor blades.* : interdit\n- *You **should take** a test if you are not sure.* : conseil\n- *You **needn't be** afraid of shaking hands. (= don't need to be)* : pas nécessaire\n\nNe confonds pas **mustn't** (interdit) et **needn't** (pas nécessaire).\n\n## Read\n\n*A nurse came to our school. \"HIV is a virus. AIDS is the last stage of the infection when it is not treated,\" she explained. \"A person with HIV may look healthy for years. Only a test can tell. There is no cure yet, but with daily treatment people live long lives, work and have healthy children.\" Then she answered our questions. We learned that silence and ignorance are dangerous too.*\n\n## Remember\n\n- mustn't ≠ needn't.",
+      "exercises": [
+        {
+          "title": "True or false?",
+          "statement": "a) Mosquitoes transmit HIV. b) A mother can transmit HIV to her baby. c) You can see that a person has HIV.",
+          "hint": "Relis « How is HIV transmitted? ».",
+          "solution": "a) False; b) true; c) false.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mustn't or needn't?",
+          "statement": "a) You … use an old razor blade. b) You … avoid eating with your friend. c) You … touch blood without gloves.",
+          "hint": "Interdit ou pas nécessaire ?",
+          "solution": "a) mustn't; b) needn't; c) mustn't.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What is the difference between HIV and AIDS? b) How can you know if you have HIV? c) What can people with treatment do?",
+          "hint": "Trois phrases de l'infirmière.",
+          "solution": "a) HIV is the virus; AIDS is the last stage of the untreated infection. b) Only with a test. c) They can live long lives, work and have healthy children.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Avoiding HIV and stigmatisation (Éviter le VIH et la stigmatisation)",
+      "theme": "HIV and AIDS",
+      "summary": "Se protéger et respecter les autres.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **stigmatisation / stigma, discrimination, to reject** (rejeter), **rumour** (rumeur)\n- **support** (soutien), **respect, kindness** (gentillesse), **secret, counsellor** (conseiller)\n- **abstinence, faithful** (fidèle), **condom, regular test**\n\n## Grammar: verbs + -ing\n\n- **avoid + -ing** : *Avoid **sharing** blades.*\n- **stop + -ing** : *Stop **spreading** rumours!*\n- **prevent somebody from + -ing** : *Treatment **prevents** the virus **from multiplying**.*\n- **abstain from + -ing** : *He **abstains from having** sex.*\n\n**stop to do** a un autre sens : *He stopped **to drink*** : il s'est arrêté pour boire.\n\n## How to stay safe\n\n- Abstain, or be faithful to one tested partner.\n- Use a condom correctly.\n- Use a new blade or needle every time.\n- Take a test and start treatment early.\n\n## Fight stigma, not people\n\n*You can hug, eat with, study with and play with a person living with HIV. Treat people as you want to be treated, and never tell someone else's secret.*\n\n## Read\n\n*When people heard that Yawa's mother had HIV, some pupils stopped playing with her. Yawa cried and wanted to leave school. Her friend Kodjo stood up in class: \"You can't catch HIV by sitting next to someone. Stop spreading rumours!\" The teacher congratulated him and invited a counsellor. After that day, the class changed. Yawa's mother takes her treatment every day, and she sells the best doughnuts in the street.*\n\n## Remember\n\n- avoid, stop, prevent from + **-ing**.",
+      "exercises": [
+        {
+          "title": "Put in -ing",
+          "statement": "a) Avoid (share) needles. b) Stop (laugh) at him. c) The rain prevented us from (play).",
+          "hint": "share perd son e.",
+          "solution": "a) sharing; b) laughing; c) playing.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Why did Yawa want to leave school? b) What did Kodjo say? c) What does Yawa's mother do every day?",
+          "hint": "Relis le texte.",
+          "solution": "a) Because some pupils stopped playing with her. b) That you can't catch HIV by sitting next to someone. c) She takes her treatment.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A message",
+          "statement": "Écris trois phrases pour une affiche contre la stigmatisation.",
+          "hint": "stop, avoid, respect.",
+          "solution": "Exemple : HIV is a virus, not a crime. Stop spreading rumours! Show respect and support: it costs nothing.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    }
+  ]
+}

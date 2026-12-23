@@ -1,0 +1,227 @@
+{
+  "course": {
+    "title": "Géographie 4e",
+    "subjectCode": "HG",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel de géographie : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Le continent africain : présentation",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Localisation, limites et grandes régions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSur beaucoup de cartes, le Groenland paraît aussi grand que l'Afrique. En réalité, l'Afrique est environ **14 fois** plus vaste !\n\n## 1. Localisation\n\nL'Afrique est traversée par l'**équateur** et par les deux **tropiques** (du Cancer au nord, du Capricorne au sud). C'est le continent le plus chaud. Le méridien de Greenwich passe à l'ouest, près d'Accra et du Togo.\n\n## 2. Limites\n\n- **Nord** : mer Méditerranée\n- **Ouest** : océan Atlantique\n- **Est** : océan Indien\n- **Nord-est** : mer Rouge et canal de Suez, qui la sépare de l'Asie\n\n## 3. Comparaison\n\nSuperficie : environ **30,3 millions de km²**, îles comprises. C'est le **deuxième** continent après l'Asie (44 millions), devant l'Amérique du Nord (24), l'Amérique du Sud (18), l'Antarctique (14), l'Europe (10) et l'Océanie (9). Si l'on compte l'Amérique comme un seul continent, l'Afrique est troisième.\n\nPopulation : environ **1,5 milliard** d'habitants, deuxième après l'Asie.\n\n## 4. Les régions\n\nL'ONU y compte **54 États membres** :\n\n- **Afrique du Nord** : Maroc, Algérie, Tunisie, Libye, Égypte, Soudan\n- **Afrique de l'Ouest** : Togo, Ghana, Bénin, Nigeria, Sénégal, Mali…\n- **Afrique centrale** : Cameroun, Gabon, Congo, RD Congo, Tchad…\n- **Afrique de l'Est** : Éthiopie, Kenya, Tanzanie, Ouganda…\n- **Afrique australe** : Afrique du Sud, Namibie, Botswana…\n\nL'**Union africaine (UA)**, dont le siège est à **Addis-Abeba**, réunit les États du continent.\n\n## 5. Croquis\n\nTrace un quadrillage, reporte les points de la côte case par case, puis place l'équateur, les tropiques, les mers et océans et le Togo. Ajoute titre, légende, orientation et échelle.\n\n## À retenir\n\n- Environ 30 millions de km², 54 États.\n- Traversée par l'équateur et les deux tropiques.",
+      "exercises": [
+        {
+          "title": "Les limites",
+          "statement": "Quelle mer ou quel océan borde l'Afrique : a) au nord ; b) à l'ouest ; c) à l'est ?",
+          "hint": "Regarde une carte.",
+          "solution": "a) Mer Méditerranée ; b) océan Atlantique ; c) océan Indien (et mer Rouge au nord-est).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Densité",
+          "statement": "Calcule la densité moyenne de l'Afrique avec 1,5 milliard d'habitants et 30 millions de km². Compare avec le Togo (environ 143 hab./km²).",
+          "hint": "1 500 ÷ 30.",
+          "solution": "50 hab./km². Le Togo est presque trois fois plus densément peuplé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Carte et réalité",
+          "statement": "Pourquoi l'Afrique paraît-elle trop petite sur certaines cartes du monde ?",
+          "hint": "Peut-on aplatir une orange ?",
+          "solution": "On ne peut pas représenter une sphère à plat sans la déformer. La projection de Mercator agrandit les régions proches des pôles, comme le Groenland ou l'Europe, et pas celles proches de l'équateur.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les enjeux démographiques",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Jeunesse, exode rural et émigration.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn Afrique, une personne sur deux a **moins de 20 ans** environ. Est-ce une chance ou un problème ? Les deux !\n\n## 1. Une population très jeune\n\n**Pourquoi ?** La natalité est élevée et la mortalité des enfants a beaucoup baissé.\n\n- **Avantages** : renouvellement assuré, main-d'œuvre, créativité, marché en croissance.\n- **Problèmes** : besoin d'écoles, de formations, d'hôpitaux et surtout d'**emplois**. Sans travail, risque de délinquance, de départ ou de recrutement par des groupes violents.\n\n## 2. L'exode rural massif\n\nL'**exode rural** est le départ des habitants des campagnes vers les villes.\n\n- **Causes** : pauvreté, manque de terres, d'écoles et de soins, attrait de la ville, sécheresse, insécurité.\n- **Avantages** : main-d'œuvre pour la ville, argent envoyé au village, diffusion d'idées.\n- **Problèmes** : campagnes vieillies, **bidonvilles**, chômage, embouteillages, déchets.\n\n**Lagos**, **Kinshasa** et **Le Caire** dépassent dix millions d'habitants.\n\n## 3. L'émigration clandestine\n\nDes jeunes partent sans papiers vers l'Europe ou le Golfe, par le **Sahara** et la **Méditerranée** ou l'**Atlantique**.\n\n- **Ce qu'ils espèrent** : emploi, études, aide à la famille.\n- **La réalité** : passeurs, violences, prison, esclavage moderne, naufrages. **Des milliers de personnes meurent** chaque année sur ces routes.\n- **Pour le pays** : argent envoyé par ceux qui réussissent, mais **fuite des cerveaux** et familles brisées.\n\nLa plupart des migrants africains restent en réalité **en Afrique**.\n\n## 4. Des solutions\n\nFormation professionnelle, emplois au village, électricité et Internet en zone rurale, soutien aux jeunes entrepreneurs, voies légales pour étudier ou travailler, information honnête sur les risques.\n\n## À retenir\n\n- Une jeunesse formée est une richesse.\n- On migre surtout parce qu'on manque de perspectives chez soi.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Avantage ou problème de l'exode rural ? a) argent envoyé au village ; b) bidonvilles ; c) main-d'œuvre en ville ; d) champs abandonnés.",
+          "hint": "Pour qui ?",
+          "solution": "Avantages : a), c). Problèmes : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Croissance",
+          "statement": "Une ville de 2 millions d'habitants grandit de 4 % par an. Combien a-t-elle d'habitants en plus la première année ? Cite deux besoins qui augmentent.",
+          "hint": "4 % de 2 millions.",
+          "solution": "80 000 habitants de plus. Il faut plus d'eau, de logements, d'écoles, de transports et de ramassage des déchets.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller un ami",
+          "statement": "Un ami de 18 ans veut payer un passeur 1 500 000 FCFA pour l'Europe. Que lui dis-tu ? Propose une autre idée pour cet argent.",
+          "hint": "Risques réels et projet local.",
+          "solution": "Le voyage est mortellement dangereux et le passeur ne garantit rien. Avec cette somme, il peut suivre une formation, acheter du matériel et lancer une activité, ou préparer un dossier d'études légal.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les problèmes environnementaux majeurs",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Changement climatique, désert, érosion et pollution.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nL'Afrique produit environ **4 %** des émissions mondiales de dioxyde de carbone. Pourtant, elle subit fortement le changement climatique.\n\n## 1. Les problèmes et des exemples\n\n- **Réchauffement** et pluies irrégulières : récoltes perdues.\n- **Sécheresse** : Sahel, Corne de l'Afrique.\n- **Désertification** : terres dégradées au sud du Sahara. Le **lac Tchad** a perdu l'essentiel de sa surface depuis les années 1960, même s'il a un peu remonté depuis.\n- **Inondations** : Niger, Nigeria, Lomé.\n- **Cyclones** : Idai au Mozambique en 2019.\n- **Érosion côtière** : du Sénégal au Nigeria, dont Aného.\n- **Déforestation** : bassin du Congo.\n- **Pollution** : plastiques, pétrole dans le delta du Niger, déchets électroniques importés.\n\n## 2. Les causes\n\n- **Mondiales** : gaz à effet de serre des pays industrialisés surtout.\n- **Locales** : déboisement, feux de brousse, surpâturage, mines mal contrôlées, constructions en zone inondable, déchets, ports et barrages qui bloquent le sable.\n\n## 3. Des solutions\n\n- **Énergies renouvelables** : soleil, vent, eau, chaleur du sous-sol au Kenya.\n- **Reboisement** : la **Grande Muraille verte**, du Sénégal à Djibouti.\n- Agriculture économe en eau, agroforesterie.\n- Gestion durable des forêts, contrôle des mines.\n- Tri et recyclage, interdiction des sachets, comme au **Rwanda**.\n- Digues, épis, systèmes d'alerte.\n- Aide des pays les plus pollueurs : c'est la **justice climatique**.\n\n## À retenir\n\n- L'Afrique pollue peu, mais souffre beaucoup.\n- Les solutions sont locales **et** mondiales.",
+      "exercises": [
+        {
+          "title": "Le problème",
+          "statement": "Associe : a) lac Tchad ; b) Aného ; c) bassin du Congo ; d) delta du Niger.",
+          "hint": "Quatre problèmes.",
+          "solution": "a) Assèchement ; b) érosion côtière ; c) déforestation ; d) pollution pétrolière.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une part",
+          "statement": "L'Afrique réunit environ 18 % de la population mondiale et 4 % des émissions. Que peut-on dire des émissions par habitant ?",
+          "hint": "Compare les deux pourcentages.",
+          "solution": "Elles sont bien plus faibles que la moyenne : 4 ÷ 18 ≈ 0,22, soit environ le cinquième de la moyenne mondiale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un débat",
+          "statement": "« L'Afrique pollue peu, elle n'a donc rien à faire. » Donne un argument pour comprendre cette idée et deux arguments contre.",
+          "hint": "Responsabilité et intérêt.",
+          "solution": "Pour : les principaux responsables doivent agir d'abord et aider. Contre : le déboisement et les déchets nuisent déjà aux Africains, et s'adapter protège les vies. De plus, le solaire est une chance économique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'agriculture africaine",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Conditions naturelles, caractéristiques et modernisation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nL'Afrique a de vastes terres cultivables, mais importe beaucoup de blé et de riz. Pourquoi ?\n\n## 1. Les conditions naturelles\n\n- **Relief** : surtout plateaux et plaines, favorables. Montagnes à l'est (Kilimandjaro, 5 895 m).\n- **Eaux** : grands fleuves : **Nil** (6 650 km environ), **Congo**, **Niger**, **Zambèze**. Mais une faible part des terres est **irriguée**.\n- **Climats** : équatorial (pluie toute l'année), tropical (saison sèche), désertique, méditerranéen au nord et à l'extrême sud.\n- **Sols** : souvent fragiles et pauvres en humus ; riches dans les vallées et les zones volcaniques.\n- **Végétation** : forêt dense, savanes, steppes, déserts.\n\n## 2. Les caractéristiques\n\n- Elle occupe environ **la moitié** des travailleurs.\n- **Petites exploitations familiales**, outils manuels.\n- Dépendance aux **pluies**.\n- **Rendements faibles**.\n- **Cultures vivrières** : mil, maïs, manioc, igname, riz.\n- **Cultures commerciales** : cacao (Côte d'Ivoire et Ghana, premiers mondiaux), café, coton, thé, anacarde, fleurs au Kenya.\n- **Élevage** surtout pastoral, au Sahel.\n\n**Problèmes** : prix décidés ailleurs, stockage insuffisant, peu de crédit, accès des **femmes** à la terre, conflits.\n\n## 3. La modernisation\n\n- **Irrigation** : vallée du Nil, Office du Niger au Mali.\n- Semences améliorées, engrais, mécanisation.\n- **Transformation** sur place.\n- Au **Togo** : zones d'aménagement agricole planifiées (**ZAAP**), agropole de **Kara**, coopératives.\n- Téléphone : prix, météo, paiement.\n\nModerniser ne veut pas dire abandonner les savoirs paysans : associer cultures et arbres reste une technique d'avenir.\n\n## 4. Croquis de l'hydrographie\n\nSur le contour de l'Afrique, trace le Nil, le Congo, le Niger et le Zambèze, puis les lacs Victoria, Tanganyika et Tchad.\n\n## À retenir\n\n- Fort potentiel, rendements encore faibles.\n- Eau, crédit, stockage et transformation sont les clés.",
+      "exercises": [
+        {
+          "title": "Vivrière ou commerciale ?",
+          "statement": "a) cacao ; b) mil ; c) manioc ; d) coton.",
+          "hint": "Nourrir ou exporter ?",
+          "solution": "a) Commerciale ; b) vivrière ; c) vivrière ; d) commerciale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rendement",
+          "statement": "Un champ de 2 hectares donne 2,4 tonnes de maïs. Calcule le rendement. Avec une irrigation et de bonnes semences, il atteint 3 t/ha. Quelle récolte obtient-on ?",
+          "hint": "Tonnes par hectare.",
+          "solution": "1,2 t/ha. Avec 3 t/ha : 6 tonnes, soit 2,5 fois plus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le chocolat",
+          "statement": "La Côte d'Ivoire produit beaucoup de cacao, mais le chocolat est surtout fabriqué en Europe. Quel problème cela pose-t-il ? Que proposer ?",
+          "hint": "Où est gagnée la plus grande partie de l'argent ?",
+          "solution": "L'essentiel de la valeur est gagné lors de la transformation et de la vente. Le producteur gagne peu et subit les prix mondiaux. Il faut transformer davantage sur place et s'entendre entre pays producteurs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'industrie africaine",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Des ressources immenses, une industrie à développer.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn téléphone contient souvent du cobalt de RD Congo. Pourtant, il est assemblé ailleurs. Pourquoi ?\n\n## 1. Les potentialités\n\n- **Minerais** : cobalt et cuivre (RD Congo, Zambie), or (Ghana, Afrique du Sud, Mali), platine (Afrique du Sud), bauxite (Guinée), fer, uranium (Niger, Namibie), phosphates (Maroc, Togo).\n- **Énergie** : pétrole et gaz (Nigeria, Angola, Algérie, Libye), barrages (Congo, Nil), soleil et vent.\n- **Produits agricoles** à transformer.\n- **Main-d'œuvre** jeune et marché de 1,5 milliard de personnes.\n\n## 2. Les caractéristiques\n\n- Faible part dans la production industrielle mondiale : environ **2 %**.\n- Dominée par l'**extraction** : on exporte **brut**.\n- Industries légères : aliments, boissons, textile, ciment.\n- Beaucoup de capitaux étrangers.\n- Très inégale : fortes en **Afrique du Sud**, **Égypte**, **Maroc**, **Nigeria**.\n\n**Freins** : électricité chère et coupée, transports, manque de techniciens, crédit, corruption, concurrence des importations.\n\n## 3. Les efforts\n\n- **Zones industrielles** : Tanger (automobiles), Hawassa en Éthiopie (textile), **Adétikopé au Togo** (textile, soja, coton).\n- Raffinerie géante **Dangote** au Nigeria.\n- Obligation de transformer sur place : bois au Gabon, bauxite, cajou.\n- **Zone de libre-échange continentale (ZLECAf)**.\n\n## 4. Industrie et durabilité\n\nCréer des emplois sans polluer : traiter les eaux, protéger les ouvriers, interdire le travail des **enfants**, utiliser le solaire.\n\n## À retenir\n\n- Beaucoup de matières premières, peu de transformation.\n- Transformer sur place crée emplois et valeur.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : Guinée, RD Congo, Nigeria, Maroc ; cobalt, phosphates, bauxite, pétrole.",
+          "hint": "Une ressource par pays.",
+          "solution": "Guinée : bauxite. RD Congo : cobalt. Nigeria : pétrole. Maroc : phosphates.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le cercle",
+          "statement": "Explique comment les coupures d'électricité freinent une usine de jus de fruits.",
+          "hint": "Machines, froid, coûts.",
+          "solution": "Les machines s'arrêtent, les fruits et les jus s'abîment sans froid, et il faut un groupe électrogène cher. Le jus coûte plus cher et se vend moins bien que le jus importé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Valeur ajoutée",
+          "statement": "Une tonne de coton fibre vaut 1 000 000 FCFA. Transformée en fil, elle vaut 1 800 000 FCFA ; en vêtements, 8 000 000 FCFA. Quelle valeur perd le pays qui exporte la fibre brute ? Cette valeur est-elle entièrement un bénéfice ?",
+          "hint": "Soustraction, puis coûts.",
+          "solution": "7 000 000 FCFA de valeur créée ailleurs. Ce n'est pas un bénéfice pur : il faut payer salaires, machines et énergie. Mais ces dépenses feraient vivre des familles sur place.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le commerce africain",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Échanges internes et échanges avec le monde.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nIl est parfois plus facile d'acheter un produit venu de Chine qu'un produit du pays voisin. Comment changer cela ?\n\n## 1. Les caractéristiques\n\n- L'Afrique réalise environ **3 %** du commerce mondial.\n- Elle **exporte** surtout des **matières premières** : pétrole, minerais, cacao, coton.\n- Elle **importe** des machines, véhicules, médicaments, blé, riz, carburants.\n- Le commerce **informel** est très important : petits vendeurs, commerçantes qui passent les frontières.\n\nLa **balance commerciale** compare exportations et importations. Si l'on importe plus, elle est **déficitaire**.\n\n## 2. Le commerce entre pays africains\n\nIl ne représente qu'environ **15 %** des échanges du continent, contre plus de 60 % pour l'Europe.\n\n**Obstacles** : mauvaises routes, douanes lentes, monnaies différentes, produits semblables, insécurité, tracasseries.\n\n## 3. Avec le reste du monde\n\nPrincipaux partenaires : Union européenne, **Chine**, Inde, États-Unis, Émirats arabes unis.\n\n**Problèmes** : prix des matières premières instables, produits importés moins chers qui gênent les producteurs locaux, normes difficiles à respecter, dette.\n\n## 4. Des solutions : l'intégration\n\n- **CEDEAO** : créée en 1975 pour la libre circulation en Afrique de l'Ouest. Le Mali, le Burkina Faso et le Niger l'ont quittée en janvier 2025.\n- **UEMOA** : huit pays qui partagent le **franc CFA**, dont le Togo.\n- **ZLECAf** : zone de libre-échange continentale, lancée en janvier **2021**, siège à **Accra**. Elle veut réduire les droits de douane.\n\n## À retenir\n\n- Exporter transformé, commercer davantage entre voisins.\n- ZLECAf : un grand marché africain.",
+      "exercises": [
+        {
+          "title": "Exporter ou importer ?",
+          "statement": "Pour la plupart des pays africains : a) cacao ; b) machines ; c) pétrole brut ; d) médicaments.",
+          "hint": "Brut ou transformé ?",
+          "solution": "Exportés : a), c). Importés : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Balance",
+          "statement": "Un pays exporte pour 900 milliards et importe pour 1 300 milliards de FCFA. Calcule sa balance commerciale. Quel est son état ?",
+          "hint": "Exportations moins importations.",
+          "solution": "900 − 1 300 = −400 milliards : elle est déficitaire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une commerçante",
+          "statement": "Dédé achète des tomates au Burkina Faso et les vend à Lomé. Cite trois difficultés possibles et une amélioration pour chacune.",
+          "hint": "Route, frontière, conservation.",
+          "solution": "Route longue et abîmée : l'entretenir. Contrôles et paiements illégaux à la frontière : guichet unique et affichage des taxes. Tomates qui s'abîment : caisses adaptées et camions frigorifiques, ou transformation en purée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Transports et télécommunications",
+      "theme": "L'Afrique face au développement durable",
+      "summary": "Relier le continent.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nPendant longtemps, pour aller en avion d'une capitale africaine à une autre, il fallait parfois passer par l'Europe !\n\n## 1. Les transports\n\n- **Route** : elle assure la plus grande part du trafic. Réseau peu dense, une minorité des routes est goudronnée.\n- **Chemin de fer** : construit à l'époque coloniale pour relier **mines et ports**, peu connecté.\n- **Mer** : l'essentiel du commerce extérieur. Grands ports : **Tanger Med**, Port-Saïd, Durban, **Lomé**, Abidjan, Lagos.\n- **Air** : en croissance. **Ethiopian Airlines** ; **ASKY**, compagnie basée à Lomé.\n- **Fleuves** : Congo, Nil, Niger.\n\n**Problèmes** : accidents, vieux véhicules, coûts élevés, seize pays **sans accès à la mer**.\n\n## 2. Les télécommunications\n\n- Peu de lignes fixes, mais le **téléphone mobile** s'est répandu très vite. L'Afrique a « sauté une étape ».\n- Le **paiement mobile** est né en grande partie en Afrique, avec **M-Pesa** au Kenya en 2007. Au Togo : T-Money (devenu Mixx by Yas) et Flooz.\n- **Internet** progresse, mais moins de la moitié des Africains l'utilisent. Il reste cher, surtout à la campagne.\n\n## 3. Les efforts\n\n- **Route** : corridor Abidjan-Lagos, modernisation de la RN1 au Togo.\n- **Rail** : lignes nouvelles au Kenya, en Éthiopie-Djibouti, au Maroc (train à grande vitesse), au Nigeria, en Tanzanie.\n- **Ports** agrandis, dont Lomé.\n- **Câbles sous-marins** : le câble *Equiano* est arrivé à Lomé en 2022. Satellites.\n\n## 4. Vers des transports durables\n\nBus en site propre, motos **électriques**, rail, contrôle des véhicules, sécurité routière.\n\n## À retenir\n\n- La route domine, le rail se réveille.\n- Le mobile a transformé la vie quotidienne.",
+      "exercises": [
+        {
+          "title": "Le bon transport",
+          "statement": "Quel moyen choisir pour : a) 10 000 tonnes de phosphate vers l'Inde ; b) un médicament urgent vers Nairobi ; c) des ignames de Bassar à Lomé ?",
+          "hint": "Quantité, urgence, distance.",
+          "solution": "a) Bateau ; b) avion ; c) camion.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le rail colonial",
+          "statement": "Pourquoi les vieux chemins de fer africains ne relient-ils presque pas les pays entre eux ?",
+          "hint": "À quoi servaient-ils ?",
+          "solution": "Ils ont été construits pour amener les produits des mines et des plantations vers les ports, puis vers l'Europe, et non pour développer les échanges entre Africains. Chaque colonisateur avait aussi ses normes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Paiement mobile",
+          "statement": "Donne deux avantages et deux risques du paiement par téléphone.",
+          "hint": "Banque, distance, arnaques, frais.",
+          "solution": "Avantages : payer et envoyer de l'argent sans banque ni voyage, moins d'argent liquide à transporter. Risques : arnaques par faux messages et vol du code secret, frais et pannes de réseau.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

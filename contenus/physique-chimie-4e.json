@@ -1,0 +1,506 @@
+{
+  "course": {
+    "title": "Physique-Chimie 4e",
+    "subjectCode": "PC",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel de physique-chimie : 16 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Aimant et bobine",
+      "theme": "Électricité",
+      "summary": "Pôles, interactions et électroaimants.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDans une casse, une grue soulève des voitures sans crochet et les lâche d'un simple bouton. Quel est son secret ?\n\n## 1. L'aimant\n\nUn **aimant** attire le **fer**, l'acier, le nickel et le cobalt. Il n'attire ni le cuivre, ni l'aluminium, ni le plastique.\n\nIl a toujours **deux pôles** : **nord (N)** et **sud (S)**. Si on le casse en deux, chaque morceau a encore deux pôles.\n\n**Interaction :**\n\n- deux pôles **identiques se repoussent** ;\n- deux pôles **différents s'attirent**.\n\nSuspendu librement, un aimant s'oriente à peu près nord-sud : c'est le principe de la **boussole**.\n\n## 2. La bobine\n\nUne **bobine** est un fil de cuivre isolé enroulé en spires. **Parcourue par un courant continu**, elle se comporte comme un aimant : elle a une **face nord** et une **face sud**.\n\n- Si l'on **inverse le sens du courant**, les faces s'échangent.\n- Si l'on coupe le courant, elle n'attire plus.\n\nOn identifie les faces avec un aimant : la face repoussée par un pôle nord est la face nord.\n\n## 3. L'électroaimant\n\nC'est une bobine avec un **noyau de fer doux**. Il est bien plus puissant, et on peut l'allumer et l'éteindre. Sa force augmente avec l'intensité et le nombre de spires.\n\n## 4. Applications\n\nGrue de casse, sonnette, relais, haut-parleur, serrure électrique, moteur, tri des métaux.\n\n**Attention.** Un aimant puissant peut abîmer une carte bancaire ou un disque dur. Avaler de petits aimants est **très dangereux**.\n\n## À retenir\n\n- Mêmes pôles : répulsion. Pôles contraires : attraction.\n- Bobine + courant + fer doux = électroaimant.",
+      "exercises": [
+        {
+          "title": "Attirer ou repousser ?",
+          "statement": "a) N et N ; b) N et S ; c) aimant et clou en fer ; d) aimant et fil de cuivre.",
+          "hint": "Trois réponses différentes sont possibles.",
+          "solution": "a) Répulsion ; b) attraction ; c) attraction ; d) rien.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Renforcer",
+          "statement": "Donne trois façons d'augmenter la force d'un électroaimant.",
+          "hint": "Courant, spires, noyau.",
+          "solution": "Augmenter l'intensité, augmenter le nombre de spires, placer un noyau de fer doux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Barreau mystère",
+          "statement": "Tu as deux barreaux identiques. L'un est un aimant, l'autre du fer. Comment les distinguer sans autre objet ?",
+          "hint": "Le milieu d'un aimant attire très peu.",
+          "solution": "On approche l'extrémité du barreau A du milieu du barreau B. S'il y a forte attraction, A est l'aimant. S'il n'y a presque rien, B est l'aimant, car le milieu d'un aimant attire très peu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Structure de l'atome",
+      "theme": "Structure de l'atome",
+      "summary": "Électrisation, noyau et électrons.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nFrotte une règle en plastique sur un tissu, puis approche-la de petits papiers : ils sautent ! D'où vient cette force ?\n\n## 1. L'électrisation par frottement\n\nUn corps frotté peut s'**électriser**. Il existe **deux sortes d'électricité** :\n\n- **positive (+)** : par exemple le verre frotté avec de la laine ou de la soie ;\n- **négative (−)** : par exemple l'ébonite frottée avec de la fourrure.\n\n**Règle.** Deux corps de même signe se **repoussent**. Deux corps de signes contraires s'**attirent**.\n\n## 2. Le modèle de l'atome\n\n- Au centre, le **noyau**, chargé **positivement**.\n- Autour, les **électrons**, chargés **négativement**. Ils sont tous identiques.\n- Entre les deux, du **vide**.\n\nLe noyau est environ **100 000 fois** plus petit que l'atome, mais il contient presque toute la **masse**. Si l'atome était un stade, le noyau serait une petite bille au centre.\n\n## 3. L'électroneutralité\n\nUn atome est **électriquement neutre** : la charge positive du noyau compense la charge négative des électrons.\n\n- Hydrogène : 1 charge + et 1 électron. Carbone : 6 et 6. Oxygène : 8 et 8. Fer : 26 et 26. Cuivre : 29 et 29.\n\n## 4. Expliquer l'électrisation\n\nQuand on frotte deux corps, des **électrons passent** de l'un à l'autre.\n\n- Celui qui en **gagne** devient **négatif**.\n- Celui qui en **perd** devient **positif**.\n\nLe noyau ne bouge pas.\n\n## À retenir\n\n- Atome = noyau (+) + électrons (−), neutre au total.\n- S'électriser, c'est gagner ou perdre des électrons.",
+      "exercises": [
+        {
+          "title": "Compter",
+          "statement": "L'atome de sodium a 11 électrons. Combien de charges positives a son noyau ? Pourquoi ?",
+          "hint": "L'atome est neutre.",
+          "solution": "11, car l'atome est électriquement neutre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Qui a gagné ?",
+          "statement": "Après frottement, une règle est négative et le tissu positif. Que s'est-il passé ? La règle et le tissu s'attirent-ils ?",
+          "hint": "Quelles particules se déplacent ?",
+          "solution": "Des électrons sont passés du tissu à la règle. Oui, ils s'attirent, car leurs signes sont contraires.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "À l'échelle",
+          "statement": "Un atome a un diamètre de 10⁻¹⁰ m et son noyau 10⁻¹⁵ m. Si le noyau était une bille de 1 cm, quel serait le diamètre de l'atome ?",
+          "hint": "Calcule le rapport.",
+          "solution": "10⁻¹⁰ ÷ 10⁻¹⁵ = 10⁵. 10⁵ × 1 cm = 100 000 cm = 1 km.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le courant électrique dans un métal",
+      "theme": "Structure de l'atome",
+      "summary": "Électrons libres et sens conventionnel.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLe courant va du + vers le −. Mais les électrons, eux, vont dans l'autre sens ! Comment est-ce possible ?\n\n## 1. Les électrons libres\n\nDans un métal, certains électrons ne sont pas attachés à un atome : ce sont des **électrons libres**. Ils se déplacent en désordre entre les atomes.\n\n## 2. Quand on ferme le circuit\n\nLa pile les met en mouvement **ordonné**. Le **courant électrique dans un métal** est un déplacement d'ensemble d'électrons libres.\n\nLes électrons sont négatifs : ils sont attirés par la borne + et repoussés par la borne −. À l'extérieur de la pile, ils vont de la borne **−** à la borne **+**.\n\n## 3. Le sens conventionnel\n\nAvant de connaître l'électron, les savants avaient choisi : le courant va de **+ vers −**, à l'extérieur du générateur. On a gardé cette convention.\n\n**Sens des électrons = sens contraire du courant.**\n\nLes électrons avancent lentement, moins d'un millimètre par seconde en général. Mais ils se mettent tous en mouvement presque en même temps, donc la lampe s'allume aussitôt.\n\n## 4. Conducteurs et isolants\n\n- **Conducteur** métallique : beaucoup d'électrons libres.\n- **Isolant** : presque aucun. Ses électrons restent liés aux atomes.\n\n## À retenir\n\n- Courant dans un métal : déplacement d'électrons libres.\n- Électrons : de − vers +. Courant : de + vers −.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Dans un métal, le courant est dû au déplacement des … . Ils vont de la borne … vers la borne … à l'extérieur de la pile.",
+          "hint": "Attention au sens.",
+          "solution": "électrons libres ; − ; +.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Isolant",
+          "statement": "Pourquoi le plastique d'un fil ne conduit-il pas le courant, alors qu'il contient des électrons ?",
+          "hint": "Sont-ils libres ?",
+          "solution": "Ses électrons sont liés aux atomes et ne peuvent pas circuler. Il n'a presque pas d'électrons libres.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un ampère correspond à environ 6 × 10¹⁸ électrons par seconde. Combien d'électrons traversent une lampe parcourue par 0,2 A pendant 1 minute ?",
+          "hint": "Multiplie par l'intensité et par la durée.",
+          "solution": "6 × 10¹⁸ × 0,2 × 60 = 72 × 10¹⁸ = 7,2 × 10¹⁹ électrons.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Tension alternative",
+      "theme": "Électricité",
+      "summary": "Production, oscillogramme et caractéristiques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLa dynamo d'un vélo éclaire dès que tu pédales. Il n'y a pourtant pas de pile à l'intérieur.\n\n## 1. Produire une tension\n\nOn déplace un **aimant** près d'une **bobine** reliée à un appareil à zéro central.\n\n- On approche l'aimant : l'aiguille dévie d'un côté.\n- On l'éloigne : elle dévie de l'autre côté.\n- Aimant immobile : pas de tension.\n\nLa tension change sans cesse de sens : elle est **alternative**.\n\n## 2. Continu ou alternatif\n\n- **Tension continue** (symbole ⎓) : elle garde le même sens. Pile, batterie.\n- **Tension alternative** (symbole ∼) : elle change de sens régulièrement. Prise de courant.\n\n**Test.** Deux diodes lumineuses montées en sens contraires : en continu, une seule s'allume ; en alternatif, elles s'allument tour à tour, trop vite pour l'œil.\n\n## 3. L'alternateur\n\nIl comprend un aimant ou un électroaimant tournant, le **rotor**, et une bobine fixe, le **stator**. Il transforme l'énergie du mouvement en énergie électrique. À Nangbéto, c'est l'eau du barrage qui le fait tourner.\n\n## 4. Lire un oscillogramme\n\n![Oscillogramme d'une tension alternative](/cours/physique-chimie-4e/oscillogramme.svg)\n\n- **Tension maximale Um** : hauteur entre le milieu et le sommet × sensibilité verticale.\n- **Période T** : durée d'un motif complet, en secondes. Nombre de divisions × durée de balayage.\n- **Fréquence f** : nombre de motifs par seconde, en **hertz (Hz)**. **f = 1 ÷ T**\n\n**Exemple.** 3 divisions, 2 V par division : Um = 6 V. 4 divisions, 5 ms par division : T = 20 ms = 0,02 s et f = 50 Hz.\n\n## À retenir\n\n- Aimant en mouvement + bobine = tension.\n- f = 1 ÷ T, avec T en secondes.",
+      "exercises": [
+        {
+          "title": "Continu ou alternatif ?",
+          "statement": "a) pile ; b) prise de la maison ; c) batterie de moto ; d) alternateur.",
+          "hint": "Garde-t-elle le même sens ?",
+          "solution": "a) Continu ; b) alternatif ; c) continu ; d) alternatif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire",
+          "statement": "Sur un écran, le sommet est à 2,5 divisions (sensibilité 4 V/div) et un motif occupe 5 divisions (2 ms/div). Trouve Um, T et f.",
+          "hint": "Convertis T en secondes.",
+          "solution": "Um = 10 V. T = 10 ms = 0,01 s. f = 1 ÷ 0,01 = 100 Hz.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La bicyclette",
+          "statement": "Pourquoi la lampe d'un vélo brille-t-elle plus quand on roule vite, et s'éteint-elle à l'arrêt ?",
+          "hint": "Que fait l'aimant de la génératrice ?",
+          "solution": "L'aimant tourne plus vite, donc la tension produite est plus grande. À l'arrêt, l'aimant est immobile : il n'y a plus de tension.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La tension du secteur",
+      "theme": "Électricité",
+      "summary": "Caractéristiques, dangers et protections.",
+      "durationMinutes": 120,
+      "content": "**Danger.** On ne fait **aucune** expérience avec une prise de courant.\n\n## Pour commencer\n\nSous un fer à repasser, on lit « 220 V ∼ 50 Hz ». Que veulent dire ces nombres ?\n\n## 1. Les caractéristiques\n\n- **Alternative**, de fréquence **50 Hz** : 50 motifs par seconde.\n- Tension **efficace** : environ **220 V**. C'est la valeur indiquée par un voltmètre en alternatif et sur les appareils.\n- Tension maximale : Um ≈ 1,41 × 220 ≈ 311 V.\n\n## 2. La prise\n\n- **Phase** : borne dangereuse, 220 V par rapport au neutre.\n- **Neutre**.\n- **Terre** : tige métallique ou contact reliés au sol. Elle protège.\n\nL'électricien repère la phase avec un tournevis testeur.\n\n## 3. Les dangers\n\n- **Électrisation** : le courant traverse le corps. Si elle est mortelle, c'est l'**électrocution**.\n- Danger dès environ **50 V** en alternatif, et 25 V si la peau est mouillée.\n- **Incendie** : court-circuit ou trop d'appareils sur une prise.\n\nOn s'électrise en touchant la **phase et le neutre**, ou la **phase et le sol**.\n\n## 4. Les protections\n\n- **Fusible et disjoncteur** : ils coupent si l'intensité est trop forte.\n- **Disjoncteur différentiel** : il coupe si du courant s'échappe vers la terre, par exemple à travers une personne.\n- **Prise de terre** : elle évacue le courant d'un appareil défectueux.\n\n## 5. En cas d'accident\n\n**Ne touche pas la victime.** Coupe le disjoncteur. Si c'est impossible, n'approche pas et appelle les secours (**118**). Quand le courant est coupé, on vérifie si elle respire.\n\n## À retenir\n\n- Secteur : 220 V efficaces, 50 Hz.\n- Couper d'abord, secourir ensuite.",
+      "exercises": [
+        {
+          "title": "Période",
+          "statement": "La fréquence du secteur est 50 Hz. Calcule sa période.",
+          "hint": "T = 1 ÷ f.",
+          "solution": "1 ÷ 50 = 0,02 s = 20 ms.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel protecteur ?",
+          "statement": "a) Trop d'appareils sur une ligne. b) Une machine à laver dont la carcasse touche la phase.",
+          "hint": "Fusible, terre, différentiel.",
+          "solution": "a) Le fusible ou le disjoncteur coupe. b) La prise de terre évacue le courant et le disjoncteur différentiel coupe.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'oiseau sur le fil",
+          "statement": "Un oiseau se pose sur un seul fil électrique sans danger. Pourquoi ? Que se passerait-il s'il touchait deux fils ?",
+          "hint": "Faut-il une différence entre deux points ?",
+          "solution": "Ses deux pattes sont sur le même fil : il n'y a presque pas de tension entre elles, donc pas de courant dans son corps. S'il touchait deux fils, une forte tension existerait et il serait électrocuté.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le transformateur",
+      "theme": "Électricité",
+      "summary": "Élever ou abaisser une tension alternative.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLe chargeur branché sur 220 V fournit 5 V au téléphone. Que se passe-t-il à l'intérieur ?\n\n## 1. Description\n\nUn **transformateur** comprend deux bobines autour d'un même **noyau** de fer :\n\n- le **primaire**, relié à la source, avec **N₁** spires et une tension **U₁** ;\n- le **secondaire**, relié à l'appareil, avec **N₂** spires et une tension **U₂**.\n\nIl ne fonctionne qu'en **alternatif**.\n\n## 2. Rapport de transformation\n\n**k = U₂ ÷ U₁ = N₂ ÷ N₁**\n\n- k > 1 : **élévateur** de tension.\n- k < 1 : **abaisseur**.\n\n**Exemple.** N₁ = 1 000, N₂ = 50, U₁ = 220 V. k = 0,05 et U₂ = 220 × 0,05 = 11 V. Il est abaisseur.\n\n## 3. Le transport de l'électricité\n\n1. La centrale produit une tension moyenne.\n2. Un transformateur **élévateur** la porte à plusieurs dizaines ou centaines de milliers de volts. L'intensité diminue et les **pertes** par chauffage des câbles aussi.\n3. Près des villes, des **abaisseurs** la réduisent par étapes.\n4. La maison reçoit 220 V.\n\nAu Togo, la CEB transporte une grande partie de l'électricité et la CEET la distribue.\n\n## 4. Danger\n\nUn poste de transformation est à **haute tension** : n'y entre jamais, même pour récupérer un ballon.\n\n## À retenir\n\n- k = U₂/U₁ = N₂/N₁.\n- On transporte sous haute tension pour perdre moins d'énergie.",
+      "exercises": [
+        {
+          "title": "Élévateur ou abaisseur ?",
+          "statement": "a) k = 0,1 ; b) k = 20 ; c) N₁ = 500 et N₂ = 2 000.",
+          "hint": "Compare k à 1.",
+          "solution": "a) Abaisseur ; b) élévateur ; c) k = 4, élévateur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un transformateur a 1 100 spires au primaire sous 220 V. On veut 12 V au secondaire. Combien de spires faut-il ?",
+          "hint": "N₂ = N₁ × U₂ ÷ U₁.",
+          "solution": "1 100 × 12 ÷ 220 = 60 spires.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Avec une pile",
+          "statement": "Kossi relie une pile de 4,5 V au primaire d'un transformateur et mesure 0 V au secondaire. L'appareil est-il en panne ?",
+          "hint": "Quel type de tension fournit une pile ?",
+          "solution": "Non. La pile fournit une tension continue, qui ne varie pas. Le transformateur a besoin d'une tension alternative.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les ions",
+      "theme": "Structure de l'atome",
+      "summary": "Cations, anions et test de l'ion cuivre.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nSur une bouteille d'eau, on lit : Ca²⁺, Na⁺, HCO₃⁻. Que veulent dire ces petits signes ?\n\n## 1. Définition\n\nUn **ion** est un atome, ou un groupe d'atomes, qui a **gagné ou perdu** un ou plusieurs électrons. Il n'est plus neutre.\n\n- **Cation** : il a **perdu** des électrons, il est **positif**. Na⁺, Ca²⁺, Cu²⁺, Fe²⁺, H⁺\n- **Anion** : il en a **gagné**, il est **négatif**. Cl⁻, SO₄²⁻, CO₃²⁻, OH⁻\n\n**Exemple.** L'atome de cuivre a 29 électrons. L'ion Cu²⁺ en a 27.\n\n## 2. Une solution ionique\n\nLe sel de cuisine contient des ions Na⁺ et Cl⁻. L'ensemble reste **neutre** : il y a autant de charges + que de charges −.\n\nLe chlorure de calcium contient **deux** Cl⁻ pour **un** Ca²⁺ : sa formule est CaCl₂.\n\n## 3. L'ion cuivre Cu²⁺\n\n- Il donne une couleur **bleue** à la solution.\n- **Test.** On ajoute quelques gouttes de **soude** : un **précipité bleu** d'hydroxyde de cuivre se forme.\n\nCu²⁺ + 2 OH⁻ → Cu(OH)₂\n\n*Sécurité : la soude est corrosive. Gants et lunettes. Le sulfate de cuivre est toxique.*\n\n## 4. D'autres tests à la soude\n\n- Fe²⁺ : précipité **vert**\n- Fe³⁺ : précipité **rouille**\n- Zn²⁺ : précipité **blanc**\n\n## À retenir\n\n- Cation : positif, électrons perdus. Anion : négatif, électrons gagnés.\n- Cu²⁺ + soude : précipité bleu.",
+      "exercises": [
+        {
+          "title": "Cation ou anion ?",
+          "statement": "a) K⁺ ; b) Cl⁻ ; c) Al³⁺ ; d) SO₄²⁻.",
+          "hint": "Regarde le signe.",
+          "solution": "Cations : a) et c). Anions : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compter",
+          "statement": "L'atome d'aluminium a 13 électrons, celui de chlore 17. Combien en ont Al³⁺ et Cl⁻ ?",
+          "hint": "Perdu ou gagné ?",
+          "solution": "Al³⁺ : 10. Cl⁻ : 18.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver la formule",
+          "statement": "Le sulfate d'aluminium contient des ions Al³⁺ et SO₄²⁻. Trouve sa formule.",
+          "hint": "Il faut autant de charges + que de −.",
+          "solution": "2 Al³⁺ donnent 6 charges +, 3 SO₄²⁻ donnent 6 charges −. Formule : Al₂(SO₄)₃.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "De l'ion cuivre au cuivre, et inversement",
+      "theme": "Structure de l'atome",
+      "summary": "Deux transformations par échange d'électrons.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** L'acide nitrique est **très corrosif** et dégage un **gaz toxique**. Cette expérience est réservée au professeur, sous hotte ou en plein air.\n\n## Pour commencer\n\nPlonge un clou dans une solution bleue de sulfate de cuivre. Une heure plus tard, il est rouge et la solution a pâli.\n\n## 1. Fer et ions cuivre\n\n**Observations**\n\n- Un dépôt **rouge** de cuivre se forme sur le fer.\n- La couleur bleue s'atténue : les ions Cu²⁺ disparaissent.\n- La soude donne un précipité **vert** : des ions Fe²⁺ sont apparus.\n\n**Interprétation**\n\n- Fe → Fe²⁺ + 2 e⁻ : le fer **perd** deux électrons.\n- Cu²⁺ + 2 e⁻ → Cu : l'ion cuivre les **gagne**.\n\n**Bilan : Fe + Cu²⁺ → Fe²⁺ + Cu**\n\nLes électrons passent directement du fer à l'ion cuivre.\n\n## 2. Cuivre et acide nitrique\n\n**Observations** : le cuivre disparaît, la solution devient **bleue** et des vapeurs **rousses** toxiques (dioxyde d'azote) se dégagent.\n\n**Interprétation** : Cu → Cu²⁺ + 2 e⁻. Le cuivre est devenu ion.\n\n## 3. Le vocabulaire\n\n- **Oxydation** : perte d'électrons.\n- **Réduction** : gain d'électrons.\n\n## 4. Conservation\n\nDans un bilan, les atomes **et les charges** se conservent. Fe + Cu²⁺ → Fe²⁺ + Cu : deux charges + de chaque côté.\n\n## À retenir\n\n- Cu²⁺ gagne 2 électrons : cuivre métal.\n- Cu perd 2 électrons : ion bleu.",
+      "exercises": [
+        {
+          "title": "Gagner ou perdre ?",
+          "statement": "a) Cu²⁺ devient Cu ; b) Fe devient Fe²⁺ ; c) Zn devient Zn²⁺.",
+          "hint": "La charge augmente ou diminue ?",
+          "solution": "a) Gagne 2 électrons ; b) perd 2 électrons ; c) perd 2 électrons.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le zinc",
+          "statement": "On plonge une lame de zinc dans une solution de Cu²⁺. Un dépôt rouge apparaît. Écris les deux demi-équations et le bilan.",
+          "hint": "Comme avec le fer.",
+          "solution": "Zn → Zn²⁺ + 2 e⁻ ; Cu²⁺ + 2 e⁻ → Cu. Bilan : Zn + Cu²⁺ → Zn²⁺ + Cu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le mauvais seau",
+          "statement": "Un paysan prépare de la bouillie au sulfate de cuivre dans un seau en fer. Que va-t-il arriver au seau et au produit ? Que lui conseilles-tu ?",
+          "hint": "Quelle réaction va se produire ?",
+          "solution": "Le fer réagit avec les ions cuivre : le seau s'abîme et le produit perd ses ions cuivre, donc son efficacité. Il faut un seau en plastique, avec des gants.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le poids d'un corps",
+      "theme": "Mécanique",
+      "summary": "Ne plus confondre masse et poids.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSur la Lune, un astronaute saute très haut avec son lourd équipement. A-t-il maigri ? Non : sa masse n'a pas changé.\n\n## 1. Le poids\n\nLe **poids** P d'un corps est la **force d'attraction** exercée par la Terre sur ce corps.\n\n- Unité : le **newton (N)**\n- Appareil : le **dynamomètre**\n- Direction : la **verticale** ; sens : vers le **bas**\n\n## 2. La masse\n\nLa **masse** m mesure la quantité de matière. Elle se mesure en **kilogrammes** avec une **balance**. Elle est la même partout.\n\n## 3. La relation\n\nOn mesure le poids de plusieurs masses : 0,1 kg → 0,98 N ; 0,2 kg → 1,96 N ; 0,5 kg → 4,9 N. Le quotient P ÷ m est **constant**.\n\n**P = m × g**\n\ng est l'**intensité de la pesanteur**, en N/kg. Sur Terre, g ≈ **9,8 N/kg**, souvent arrondi à 10.\n\n**Exemple.** m = 50 kg : P = 50 × 9,8 = 490 N.\n\n## 4. Le poids change selon le lieu\n\n- g diminue un peu avec l'altitude et varie un peu selon la latitude.\n- Sur la **Lune**, g ≈ 1,6 N/kg : le poids y est environ **six fois** plus petit.\n\nDans la vie courante, on dit « je pèse 50 kilos ». En physique, c'est la **masse** qui vaut 50 kg.\n\n## À retenir\n\n- P = m × g ; P en N, m en kg.\n- La masse ne change pas, le poids dépend du lieu.",
+      "exercises": [
+        {
+          "title": "Poids ou masse ?",
+          "statement": "a) Se mesure en newtons. b) Ne change pas sur la Lune. c) Se mesure avec une balance. d) Est une force.",
+          "hint": "Deux et deux.",
+          "solution": "Poids : a), d). Masse : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) Quel est le poids d'un sac de 25 kg (g = 9,8 N/kg) ? b) Un objet a un poids de 147 N. Quelle est sa masse ?",
+          "hint": "m = P ÷ g.",
+          "solution": "a) 245 N. b) 147 ÷ 9,8 = 15 kg.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sur la Lune",
+          "statement": "Un astronaute équipé a une masse de 150 kg. Calcule son poids sur la Terre et sur la Lune (1,6 N/kg). Quelle masse aurait le même poids sur la Terre ?",
+          "hint": "Deux calculs, puis m = P ÷ 9,8.",
+          "solution": "Terre : 1 470 N. Lune : 240 N. Masse équivalente sur Terre : 240 ÷ 9,8 ≈ 24,5 kg.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La poussée d'Archimède",
+      "theme": "Mécanique",
+      "summary": "Pourquoi certains corps flottent.",
+      "durationMinutes": 600,
+      "content": "## Pour commencer\n\nDans l'eau, tu portes facilement un ami que tu ne peux pas soulever sur la plage. L'eau t'aide : elle **pousse vers le haut**.\n\n## 1. Mise en évidence\n\nUn solide accroché à un dynamomètre : P = 5 N dans l'air. Plongé dans l'eau, l'appareil indique P' = 3 N : c'est le **poids apparent**.\n\nLa **poussée d'Archimède** est la force verticale, dirigée vers le **haut**, exercée par un fluide sur un corps immergé.\n\n**P_A = P − P'** = 5 − 3 = 2 N.\n\n## 2. De quoi dépend-elle ?\n\n- Du **volume immergé** : plus il est grand, plus la poussée est forte.\n- De la **masse volumique du liquide** : plus forte dans l'eau salée que dans l'eau douce.\n\nElle ne dépend **ni** de la masse du solide, **ni** de sa forme, **ni** de la profondeur, si le corps est entièrement plongé.\n\n## 3. Le principe d'Archimède\n\nTout corps plongé dans un fluide reçoit une poussée égale au **poids du fluide déplacé**.\n\n**P_A = ρ × V × g**, avec ρ en kg/m³ (liquide), V en m³ (volume immergé), g en N/kg.\n\n**Exemple.** V = 200 cm³ = 0,000 2 m³ dans l'eau : P_A = 1 000 × 0,000 2 × 9,8 = 1,96 N.\n\n## 4. Flotter ou couler\n\nPour un corps entièrement plongé puis lâché :\n\n- P > P_A : il **coule**.\n- P < P_A : il **remonte**, puis flotte.\n- P = P_A : il reste **entre deux eaux**.\n\n**Quand un corps flotte, P = P_A**, avec seulement une partie immergée.\n\n## 5. La densité\n\n**d = masse volumique du corps ÷ masse volumique de l'eau.** Elle n'a pas d'unité.\n\n- Fer : 7,9 ; huile : 0,9 ; glace : 0,92 ; bois : souvent 0,5 à 0,9.\n- d < 1 : un corps plein flotte sur l'eau.\n\nUn **bateau** en acier flotte, car il est creux : il déplace un grand volume d'eau.\n\n## 6. Dans les gaz\n\nL'air pousse aussi. Une **montgolfière** monte, car l'air chaud est plus léger que l'air froid. Un ballon d'hélium fait de même.\n\n**Sécurité.** Porte un gilet de sauvetage en pirogue : il augmente ton volume presque sans augmenter ton poids.\n\n## À retenir\n\n- P_A = P − P' = poids du fluide déplacé.\n- Corps qui flotte : P = P_A.",
+      "exercises": [
+        {
+          "title": "Mesurer",
+          "statement": "Un solide pèse 8 N dans l'air et 5,5 N dans l'eau. Calcule la poussée.",
+          "hint": "P − P'.",
+          "solution": "8 − 5,5 = 2,5 N.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Couler ou flotter",
+          "statement": "Un objet a une masse de 300 g et un volume de 400 cm³. Calcule sa densité. Flotte-t-il sur l'eau ? Et sur de l'alcool de densité 0,79 ?",
+          "hint": "Compare les densités.",
+          "solution": "300 ÷ 400 = 0,75. Il flotte sur l'eau (0,75 < 1) et aussi sur l'alcool (0,75 < 0,79).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La pirogue",
+          "statement": "Une pirogue de 80 kg porte 3 personnes de 60 kg. Quel volume d'eau déplace-t-elle quand elle flotte ? (eau : 1 000 kg/m³)",
+          "hint": "Elle flotte : poids = poids de l'eau déplacée.",
+          "solution": "Masse totale : 80 + 180 = 260 kg. Elle déplace 260 kg d'eau, soit 0,26 m³ = 260 L.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Transformation électrochimique du cuivre",
+      "theme": "Structure de l'atome",
+      "summary": "L'électrolyse d'une solution de sulfate de cuivre.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Générateur de **basse tension** uniquement. Gants et lunettes.\n\n## Pour commencer\n\nComment recouvrir une clé d'une fine couche de cuivre ? Avec de l'électricité.\n\n## 1. L'expérience\n\nOn plonge deux **électrodes** dans une solution de sulfate de cuivre et on les relie à un générateur **continu**.\n\n- **Anode** : reliée à la borne **+**.\n- **Cathode** : reliée à la borne **−**.\n\nCette opération s'appelle une **électrolyse**.\n\n## 2. Avec deux électrodes en cuivre\n\n- **À la cathode** : un dépôt de cuivre se forme, sa masse **augmente**. Cu²⁺ + 2 e⁻ → Cu\n- **À l'anode** : le cuivre se dissout, sa masse **diminue**. Cu → Cu²⁺ + 2 e⁻\n\nLa masse gagnée par l'une est à peu près égale à la masse perdue par l'autre. La couleur bleue ne change pas. C'est l'**électrolyse à anode soluble**.\n\n## 3. Comparer\n\n- **Transformation chimique** : les électrons passent directement d'une espèce à l'autre (fer et Cu²⁺).\n- **Transformation électrochimique** : les électrons passent par le **circuit extérieur**, grâce au générateur.\n\n## 4. Applications\n\n- **Purifier** le cuivre pour les fils électriques.\n- **Recouvrir** un objet : cuivrage, argenture, dorure, nickelage. L'objet est placé à la **cathode**.\n\n## À retenir\n\n- Cathode : Cu²⁺ devient Cu. Anode : Cu devient Cu²⁺.\n- L'objet à recouvrir se place à la cathode.",
+      "exercises": [
+        {
+          "title": "Anode ou cathode ?",
+          "statement": "a) Reliée au +. b) Sa masse augmente. c) Le cuivre y devient ion.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Anode ; b) cathode ; c) anode.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les masses",
+          "statement": "Avant l'électrolyse, chaque électrode de cuivre a une masse de 20 g. Après, la cathode a une masse de 22,4 g. Quelle est la masse de l'anode ?",
+          "hint": "Ce que l'une gagne, l'autre le perd.",
+          "solution": "20 − 2,4 = 17,6 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argenter une cuillère",
+          "statement": "Comment recouvrir d'argent une cuillère en laiton ? Précise les électrodes et la solution.",
+          "hint": "Remplace le cuivre par l'argent.",
+          "solution": "La cuillère est la cathode (borne −), une lame d'argent est l'anode (borne +), et la solution contient des ions argent Ag⁺. À la cathode : Ag⁺ + e⁻ → Ag.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Sources et récepteurs de lumière",
+      "theme": "Optique",
+      "summary": "Classer ce qui émet et ce qui reçoit.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLa Lune éclaire la nuit. Est-elle une lampe ? Pas du tout !\n\n## 1. Les sources\n\nUne **source de lumière** est un corps qui émet de la lumière.\n\n- **Source primaire** : elle **produit** sa lumière. Soleil, étoiles, flamme, lampe, luciole.\n- **Source secondaire** (corps éclairé) : elle **renvoie** la lumière reçue. Lune, planètes, mur, livre.\n\n**Naturelle ou artificielle.** Soleil, éclair, luciole ; lampe, écran, bougie.\n\n**Chaude ou froide.**\n\n- **Incandescente** : elle éclaire parce qu'elle est très chaude. Soleil, flamme, ancienne ampoule à filament.\n- **Luminescente** : sans être très chaude. LED, tube fluorescent, luciole.\n\nLes **LED** consomment beaucoup moins d'électricité que les ampoules à filament.\n\n## 2. Voir un objet\n\nOn voit un objet si de la lumière **part de lui et entre dans l'œil**. Dans le noir complet, on ne voit rien.\n\n## 3. Les récepteurs\n\nUn **récepteur** est sensible à la lumière.\n\n- **Naturels** : l'œil, la peau, les feuilles vertes.\n- **Artificiels** :\n  - **chimiques** : pellicule photo ;\n  - **photoélectriques** : panneau solaire, capteur d'appareil photo, cellule des lampadaires.\n\n## 4. Protéger ses yeux\n\nNe regarde **jamais** le Soleil, une soudure ou un laser : ils peuvent brûler la rétine sans douleur.\n\n## À retenir\n\n- Primaire : produit. Secondaire : renvoie.\n- L'œil est un récepteur, il n'envoie pas de lumière.",
+      "exercises": [
+        {
+          "title": "Primaire ou secondaire ?",
+          "statement": "a) Lune ; b) étoile ; c) tableau ; d) LED ; e) miroir.",
+          "hint": "Produit-il sa lumière ?",
+          "solution": "Primaires : b), d). Secondaires : a), c), e).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dans le noir",
+          "statement": "Les yeux d'un chat brillent la nuit dans les phares. Sont-ils des sources primaires ?",
+          "hint": "Brillent-ils dans le noir complet ?",
+          "solution": "Non. Ils renvoient la lumière des phares. Ce sont des sources secondaires.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Économies",
+          "statement": "Une ampoule à filament de 60 W est remplacée par une LED de 8 W qui éclaire autant. Elle est allumée 5 h par jour. Quelle énergie économise-t-on en 30 jours, en kWh ?",
+          "hint": "Énergie = puissance × durée.",
+          "solution": "Écart : 52 W. 52 × 5 × 30 = 7 800 Wh = 7,8 kWh.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "La propagation rectiligne de la lumière",
+      "theme": "Optique",
+      "summary": "Rayon lumineux, chambre noire et vitesse.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn rayon de soleil entre par un trou du toit : dans la poussière, on voit une ligne bien droite.\n\n## 1. Transparent, translucide, opaque\n\n- **Transparent** : on voit nettement à travers. Verre, eau claire.\n- **Translucide** : la lumière passe, mais on ne distingue pas les objets. Papier huilé, verre dépoli.\n- **Opaque** : la lumière ne passe pas. Bois, métal.\n\n## 2. La propagation\n\nDans un milieu **transparent et homogène**, la lumière se propage en **ligne droite**.\n\n- **Rayon lumineux** : une droite fléchée qui indique le trajet. C'est un modèle.\n- **Faisceau** : ensemble de rayons. Il peut être **divergent**, **convergent** ou **parallèle**.\n\n## 3. La chambre noire\n\n![Image d'une bougie dans une chambre noire](/cours/physique-chimie-4e/chambre-noire.svg)\n\nC'est une boîte percée d'un petit trou, avec un écran translucide en face.\n\n**L'image est renversée**, et de couleurs identiques à l'objet.\n\n- Elle grandit si l'on approche l'objet ou si l'on allonge la boîte.\n- Trou plus grand : image plus lumineuse, mais floue.\n\n**Construction :** de chaque extrémité de l'objet, trace un rayon qui passe par le trou jusqu'à l'écran.\n\n**Relation :** taille de l'image ÷ taille de l'objet = distance trou-écran ÷ distance objet-trou.\n\n## 4. La vitesse de la lumière\n\nDans le vide : **c ≈ 300 000 km/s**. Rien ne va plus vite.\n\n- **Unité astronomique (UA)** : distance Terre-Soleil, environ 150 millions de km.\n- **Année-lumière (al)** : distance parcourue par la lumière en un an, environ **9 500 milliards de km**. C'est une **distance**, pas une durée.\n\n## À retenir\n\n- Ligne droite dans un milieu transparent et homogène.\n- Regarder loin, c'est regarder dans le passé.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "a) eau claire ; b) carton ; c) papier calque ; d) vitre.",
+          "hint": "Voit-on à travers ?",
+          "solution": "a) Transparent ; b) opaque ; c) translucide ; d) transparent.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Taille de l'image",
+          "statement": "Un arbre de 6 m est à 12 m d'une chambre noire de 20 cm de profondeur. Quelle est la taille de l'image ?",
+          "hint": "Même rapport des distances.",
+          "solution": "6 × 0,20 ÷ 12 = 0,10 m = 10 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La Lune",
+          "statement": "Un signal laser envoyé vers la Lune revient après 2,56 s. Calcule la distance Terre-Lune.",
+          "hint": "Le trajet est un aller-retour.",
+          "solution": "300 000 × 2,56 ÷ 2 = 384 000 km.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Ombres, phases de la Lune et éclipses",
+      "theme": "Optique",
+      "summary": "Expliquer le ciel avec la propagation de la lumière.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLe **29 mars 2006**, la nuit est tombée en plein jour au Togo pendant quelques minutes. C'était une éclipse totale de Soleil.\n\n## 1. Les ombres\n\nUn objet **opaque** éclairé par une petite source présente :\n\n- une **ombre propre** : sa partie non éclairée ;\n- un **cône d'ombre** : la zone derrière lui sans lumière ;\n- une **ombre portée** : sur un écran ou le sol.\n\nAvec une source **étendue**, il y a aussi une **pénombre**, zone partiellement éclairée.\n\n## 2. Le jour et la nuit\n\nLa Terre **tourne sur elle-même** en 24 heures. La moitié éclairée a le jour, l'autre la nuit.\n\n## 3. Les phases de la Lune\n\nLa Lune tourne autour de la Terre. Le Soleil éclaire toujours une moitié de la Lune, mais nous n'en voyons qu'une partie.\n\n1. **Nouvelle Lune** : invisible\n2. **Premier croissant**\n3. **Premier quartier**\n4. **Pleine Lune**\n5. **Dernier quartier**\n6. **Dernier croissant**\n\nLa **lunaison** dure environ **29,5 jours**. Les phases ne sont **pas** dues à l'ombre de la Terre.\n\n## 4. Les éclipses\n\n- **De Soleil** : la **Lune** passe entre le Soleil et la Terre. Elle a lieu à la **nouvelle Lune**. Totale dans une petite zone, partielle autour.\n- **De Lune** : la **Terre** passe entre le Soleil et la Lune. Elle a lieu à la **pleine Lune**.\n\nIl n'y a pas d'éclipse chaque mois, car l'orbite de la Lune est un peu inclinée.\n\n**Danger.** On ne regarde une éclipse de Soleil qu'avec des **lunettes spéciales** certifiées. Lunettes de soleil, radiographies et verres fumés ne protègent **pas**.\n\n## À retenir\n\n- Éclipse de Soleil : Soleil, Lune, Terre. Éclipse de Lune : Soleil, Terre, Lune.\n- Ce ne sont pas des signes de malheur, mais des alignements prévisibles.",
+      "exercises": [
+        {
+          "title": "Quel ordre ?",
+          "statement": "Donne l'ordre des trois astres lors : a) d'une éclipse de Lune ; b) d'une éclipse de Soleil.",
+          "hint": "Qui est au milieu ?",
+          "solution": "a) Soleil, Terre, Lune ; b) Soleil, Lune, Terre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Prévoir",
+          "statement": "C'est la pleine Lune le 4 mai. Vers quelle date sera la prochaine pleine Lune ? Et la prochaine nouvelle Lune ?",
+          "hint": "29,5 jours, et la moitié.",
+          "solution": "Pleine Lune vers le 2 ou 3 juin. Nouvelle Lune environ 15 jours après le 4 mai, vers le 18 ou 19 mai.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux éclipses",
+          "statement": "Pourquoi beaucoup plus de gens peuvent-ils voir une éclipse totale de Lune qu'une éclipse totale de Soleil ?",
+          "hint": "Compare la taille des ombres.",
+          "solution": "L'ombre de la Lune sur la Terre est petite : l'éclipse de Soleil n'est totale que dans une bande étroite. L'éclipse de Lune se passe sur la Lune : toute la moitié de la Terre où il fait nuit peut la voir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le courant dans les électrolytes",
+      "theme": "Structure de l'atome",
+      "summary": "La double migration des ions.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Basse tension continue uniquement, jamais le secteur.\n\n## Pour commencer\n\nL'eau pure conduit très mal le courant. Ajoute du sel : la lampe s'allume. Il n'y a pourtant pas d'électrons libres dans l'eau !\n\n## 1. Tester des solutions\n\n- Eau distillée, eau sucrée : la lampe reste éteinte.\n- Eau salée, sulfate de cuivre, acide : elle s'allume.\n\nLe sucre donne des **molécules**, neutres. Le sel donne des **ions**.\n\nUn **électrolyte** est une substance dont la solution conduit le courant grâce à ses **ions**.\n\n## 2. La double migration\n\nOn place au centre d'un papier mouillé un cristal qui contient un cation et un anion colorés, puis on applique une tension continue. Une tache avance vers la borne −, une autre vers la borne +.\n\n- Les **cations (+)** vont vers la **cathode (−)**, dans le sens du courant.\n- Les **anions (−)** vont vers l'**anode (+)**, dans le sens contraire.\n\nC'est la **double migration des ions**.\n\n## 3. Comparer\n\n- **Dans un métal** : déplacement d'**électrons libres**, un seul sens.\n- **Dans un électrolyte** : déplacement d'**ions**, dans les **deux sens**.\n\nDans un circuit, les électrons circulent dans les fils et les ions dans la solution. Les échanges ont lieu à la surface des électrodes.\n\n## 4. Applications\n\nBatteries, piles, électrolyse. C'est aussi pourquoi la peau **mouillée** par la sueur, qui contient des ions, rend l'électricité plus dangereuse.\n\n## À retenir\n\n- Métal : électrons. Solution : ions.\n- Cations vers −, anions vers +.",
+      "exercises": [
+        {
+          "title": "Conduit ou pas ?",
+          "statement": "a) eau sucrée ; b) eau salée ; c) eau distillée ; d) solution de sulfate de cuivre.",
+          "hint": "Y a-t-il des ions ?",
+          "solution": "b) et d) conduisent bien. a) et c) presque pas.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Où vont-ils ?",
+          "statement": "Une solution contient des ions Cu²⁺ et SO₄²⁻. Vers quelle électrode va chacun ?",
+          "hint": "Les contraires s'attirent.",
+          "solution": "Cu²⁺ va vers la cathode (−). SO₄²⁻ va vers l'anode (+).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer la couleur",
+          "statement": "Lors de l'expérience, on observe une tache bleue vers la borne − et une tache jaune vers la borne +. Que peux-tu dire des ions responsables ?",
+          "hint": "Signe de la charge.",
+          "solution": "L'ion bleu est positif, comme Cu²⁺. L'ion jaune est négatif, comme l'ion chromate CrO₄²⁻.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "La réflexion de la lumière",
+      "theme": "Optique",
+      "summary": "Image dans un miroir plan et lois de la réflexion.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLève la main droite devant un miroir : ton image semble lever la gauche. Où se trouve-t-elle exactement ?\n\n## 1. L'expérience des deux bougies\n\nOn place une vitre verticale. Devant, une bougie **allumée** ; derrière, une bougie identique **éteinte**. On déplace la seconde jusqu'à ce qu'elle semble allumée.\n\n**On constate** : les deux bougies sont à la **même distance** de la vitre et le segment qui les joint lui est **perpendiculaire**.\n\n## 2. L'image\n\nL'image dans un miroir plan est :\n\n- **symétrique** de l'objet par rapport au miroir ;\n- de **même taille** ;\n- **droite** (non renversée) ;\n- **virtuelle** : on la voit, mais on ne peut pas la recueillir sur un écran.\n\n## 3. Les lois\n\n![Réflexion d'un rayon sur un miroir plan](/cours/physique-chimie-4e/reflexion.svg)\n\n- **Normale** : droite perpendiculaire au miroir au point d'incidence I.\n- **Angle d'incidence i** : entre le rayon incident et la normale.\n- **Angle de réflexion r** : entre le rayon réfléchi et la normale.\n\n1. Le rayon incident, le rayon réfléchi et la normale sont dans un **même plan**.\n2. **i = r**\n\nAttention : les angles se mesurent avec la **normale**, pas avec le miroir.\n\n## 4. Construire un rayon réfléchi\n\nLe rayon qui part de A et se réfléchit en I semble venir de l'image A'. On trace A', puis la droite (A'I) : sa partie devant le miroir est le rayon réfléchi.\n\n## 5. Applications\n\nRétroviseur, périscope, télescope, four solaire. Une surface rugueuse renvoie la lumière dans toutes les directions : c'est la **diffusion**. Elle permet de voir les objets.\n\n## À retenir\n\n- Image symétrique, virtuelle et de même taille.\n- i = r, mesurés à partir de la normale.",
+      "exercises": [
+        {
+          "title": "Distances",
+          "statement": "Tu es à 1,5 m d'un miroir plan. À quelle distance de toi se trouve ton image ?",
+          "hint": "Elle est aussi loin derrière.",
+          "solution": "1,5 + 1,5 = 3 m.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Angles",
+          "statement": "Un rayon arrive en faisant un angle de 35° avec le miroir. Quel est l'angle d'incidence ? L'angle de réflexion ? L'angle entre les deux rayons ?",
+          "hint": "La normale est à 90° du miroir.",
+          "solution": "i = 90° − 35° = 55°. r = 55°. Angle entre les rayons : 110°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le miroir minimal",
+          "statement": "Une personne mesure 1,70 m. Quelle hauteur minimale doit avoir un miroir plan vertical pour qu'elle s'y voie en entier ?",
+          "hint": "Droite des milieux dans le triangle œil-image.",
+          "solution": "La moitié de sa taille : 0,85 m, à condition de placer le miroir à la bonne hauteur. Le miroir est à mi-chemin entre l'œil et l'image, donc la droite des milieux donne la moitié.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
