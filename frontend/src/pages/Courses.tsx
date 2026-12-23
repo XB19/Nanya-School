@@ -6,6 +6,7 @@ import type { CourseSummary, Level, StudentDashboard, Subject } from '../api/typ
 import { useUser } from '../auth/AuthContext';
 import CourseCard from '../components/CourseCard';
 import { Card, Empty, ErrorBox, Loader, PageHeader } from '../components/ui';
+import { groupBy } from '../utils/filters';
 import { searchCourses } from '../utils/search';
 import { useFetch } from '../utils/useFetch';
 
@@ -53,6 +54,8 @@ export default function Courses() {
     setParams(next);
   };
 
+  const groups = groupBy(list, (c) => c.level.name, (c) => c.level.position);
+
   const staff = user.role === 'TEACHER' || user.role === 'ADMIN';
 
   return (
@@ -82,9 +85,14 @@ export default function Courses() {
       {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? (
         <Card><Empty title="Aucun cours trouvé" icon={<BookOpen />}>Essayez un autre mot, un autre niveau ou une autre matière.</Empty></Card>
       ) : (
-        <div className="grid grid-4">
-          {list.map((c) => <CourseCard key={c.id} course={c} percent={progress.get(c.id)} showStatus={staff} />)}
-        </div>
+        groups.map((g) => (
+          <section key={g.name} className="mb-3">
+            {groups.length > 1 && <h2 className="group-title">{g.name} <span>{g.items.length} cours</span></h2>}
+            <div className="grid grid-4">
+              {g.items.map((c) => <CourseCard key={c.id} course={c} percent={progress.get(c.id)} showStatus={staff} />)}
+            </div>
+          </section>
+        ))
       )}
     </>
   );

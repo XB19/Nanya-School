@@ -2,18 +2,31 @@ import { Link2, PlusCircle, UserCheck, UserX } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { api, HttpError, qs } from '../../api/client';
 import type { Level, Role, User } from '../../api/types';
+import { FilterSelect, SearchBox } from '../../components/Filters';
 import { Avatar, Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
 import { roleLabel } from '../../utils/format';
+import { options } from '../../utils/filters';
+import { matches } from '../../utils/search';
 import { useFetch } from '../../utils/useFetch';
 
 export default function AdminUsers() {
   const [role, setRole] = useState<Role | ''>('');
+  const [q, setQ] = useState('');
+  const [level, setLevelFilter] = useState('');
   const [creating, setCreating] = useState(false);
   const [linking, setLinking] = useState(false);
   const [levels, setLevels] = useState<Level[]>([]);
   const { data, loading, error, reload, setData } = useFetch(() => api.get<User[]>(`/api/users${qs({ role })}`), [role]);
 
   useEffect(() => { api.get<Level[]>('/api/levels').then(setLevels).catch(() => {}); }, []);
+
+  const levelOf = (u: User) => u.levelName ?? '';
+  const rank = (u: User) => levels.find((l) => l.id === u.levelId)?.position ?? 0;
+  const students = role === 'STUDENT';
+  const found = (data ?? []).filter((u) => matches(`${u.firstName} ${u.lastName} ${u.email} ${u.phone ?? ''} ${u.schoolClassName ?? ''}`, q));
+  const list = found.filter((u) => !students || !level || levelOf(u) === level)
+    .sort((a, b) => `${a.lastName} ${a.firstName}`.localeCompare(`${b.lastName} ${b.firstName}`, 'fr'));
+  const pickRole = (r: Role | '') => { setRole(r); setLevelFilter(''); };
 
   const toggle = async (u: User) => {
     const updated = await api.patch<User>(`/api/users/${u.id}/enabled?value=${!u.enabled}`);
@@ -31,17 +44,25 @@ export default function AdminUsers() {
           <button className="btn btn-outline" onClick={() => setLinking(true)}><Link2 /> Rattacher un enfant</button>
           <button className="btn btn-primary" onClick={() => setCreating(true)}><PlusCircle /> Nouveau compte</button>
         </>} />
-      <div className="tabs mb-3">
+      <div className="filter-bar mb-3">
+      <div className="tabs wrap">
         {(['', 'STUDENT', 'PARENT', 'TEACHER', 'ACCOUNTANT', 'ADMIN'] as const).map((r) => (
-          <button key={r} className={`tab ${role === r ? 'active' : ''}`} onClick={() => setRole(r)}>{r ? roleLabel[r] : 'Tous'}</button>
+          <button key={r} className={`tab ${role === r ? 'active' : ''}`} onClick={() => pickRole(r)}>{r ? roleLabel[r] : 'Tous'}</button>
         ))}
       </div>
+      <div className="filters">
+        <SearchBox value={q} onChange={setQ} placeholder="Nom, email, téléphone, classe…" />
+        {students && <FilterSelect label="Tous les niveaux" value={level} onChange={setLevelFilter}
+          options={options((data ?? []).filter(levelOf), found.filter(levelOf), levelOf, rank)} />}
+        {data && <span className="small muted">{list.length} compte{list.length > 1 ? 's' : ''}</span>}
+      </div>
+      </div>
       <Card>
-        {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? <Empty title="Aucun utilisateur" /> : (
+        {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title={q ? 'Aucun compte ne correspond' : 'Aucun utilisateur'} /> : (
           <table className="table">
             <thead><tr><th>Utilisateur</th><th>Rôle</th><th>Niveau · classe</th><th>Statut</th><th /></tr></thead>
             <tbody>
-              {data.map((u) => (
+              {list.map((u) => (
                 <tr key={u.id}>
                   <td><div className="row"><Avatar first={u.firstName} last={u.lastName} size="sm" /><div><div className="strong">{u.firstName} {u.lastName}</div><div className="tiny muted">{u.email}</div></div></div></td>
                   <td><Badge tone="info">{roleLabel[u.role]}</Badge></td>

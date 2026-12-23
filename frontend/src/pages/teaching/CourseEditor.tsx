@@ -1,6 +1,6 @@
 import { ArrowLeft, Dumbbell, Pencil, PlusCircle, Save, Trash2 } from 'lucide-react';
 import { useEffect, useState, type FormEvent } from 'react';
-import { Link, useNavigate, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../../api/client';
 import type {
   CourseDetail, CourseSummary, Difficulty, Exercise, LessonDetail, LessonSummary, Level, ResourceType, Subject,
@@ -11,6 +11,7 @@ export default function CourseEditor() {
   const { id } = useParams();
   const navigate = useNavigate();
   const [levels, setLevels] = useState<Level[]>([]);
+  const back = `/teaching/courses${(useLocation().state as { filters?: string } | null)?.filters ?? ''}`;
   const [subjects, setSubjects] = useState<Subject[]>([]);
   const [detail, setDetail] = useState<CourseDetail | null>(null);
   const [loading, setLoading] = useState(!!id);
@@ -56,7 +57,7 @@ export default function CourseEditor() {
   const removeCourse = async () => {
     if (!window.confirm('Supprimer définitivement ce cours ?')) return;
     await api.del(`/api/courses/${id}`);
-    navigate('/teaching/courses');
+    navigate(back);
   };
   const removeLesson = async (l: LessonSummary) => {
     if (!window.confirm(`Supprimer la leçon « ${l.title} » ?`)) return;
@@ -74,7 +75,7 @@ export default function CourseEditor() {
 
   return (
     <>
-      <Link to="/teaching/courses" className="link row mb-2"><ArrowLeft size={16} /> Gérer les cours</Link>
+      <Link to={back} className="link row mb-2"><ArrowLeft size={16} /> Gérer les cours</Link>
       <PageHeader title={id ? 'Modifier le cours' : 'Nouveau cours'}
         actions={id && <><Link to={`/courses/${id}`} className="btn btn-outline">Voir le cours</Link>
           <button className="btn btn-danger" onClick={removeCourse}><Trash2 /> Supprimer</button></>} />

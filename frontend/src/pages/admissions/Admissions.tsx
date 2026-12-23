@@ -3,8 +3,11 @@ import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { api, HttpError } from '../../api/client';
 import type { Admission, AdmissionStatus, Level, RequiredDocument } from '../../api/types';
+import { FilterSelect, FilterTabs, SearchBox } from '../../components/Filters';
 import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
 import { admissionLabel, admissionTone, fmtDate } from '../../utils/format';
+import { options } from '../../utils/filters';
+import { matches } from '../../utils/search';
 import { useFetch } from '../../utils/useFetch';
 
 const STATUSES: AdmissionStatus[] = ['SOUMIS', 'INCOMPLET', 'COMPLET', 'ADMIS', 'REFUSE'];
@@ -13,11 +16,17 @@ const STATUSES: AdmissionStatus[] = ['SOUMIS', 'INCOMPLET', 'COMPLET', 'ADMIS', 
 export default function Admissions() {
   const navigate = useNavigate();
   const [status, setStatus] = useState<AdmissionStatus | ''>('');
+  const [q, setQ] = useState('');
+  const [level, setLevel] = useState('');
   const [creating, setCreating] = useState(false);
   const [settings, setSettings] = useState(false);
   const { data, loading, error, reload } = useFetch(() => api.get<Admission[]>('/api/admissions'));
-  const list = (data ?? []).filter((a) => !status || a.status === status);
-  const count = (s: AdmissionStatus) => (data ?? []).filter((a) => a.status === s).length;
+  const levelOf = (a: Admission) => a.levelName;
+  const found = (data ?? []).filter((a) => matches(
+    `${a.reference} ${a.studentLastName} ${a.studentFirstName} ${a.guardianFirstName} ${a.guardianLastName} ${a.guardianPhone ?? ''} ${a.guardianEmail}`, q));
+  const inLevel = found.filter((a) => !level || a.levelName === level);
+  const inStatus = found.filter((a) => !status || a.status === status);
+  const list = inLevel.filter((a) => !status || a.status === status);
 
   return (
     <>
@@ -26,12 +35,18 @@ export default function Admissions() {
           <button className="btn btn-outline" onClick={() => setSettings(true)}><Settings2 /> Pièces demandées</button>
           <button className="btn btn-primary" onClick={() => setCreating(true)}><PlusCircle /> Dossier au guichet</button>
         </>} />
-      <div className="tabs mb-3">
-        <button className={`tab ${status === '' ? 'active' : ''}`} onClick={() => setStatus('')}>Tous ({data?.length ?? 0})</button>
-        {STATUSES.map((s) => <button key={s} className={`tab ${status === s ? 'active' : ''}`} onClick={() => setStatus(s)}>{admissionLabel[s]} ({count(s)})</button>)}
+      <div className="filter-bar mb-3">
+        <FilterTabs label="Statut" value={status} onChange={(v) => setStatus(v as AdmissionStatus | '')} options={[
+          { value: '', label: 'Tous', count: inLevel.length },
+          ...STATUSES.map((s) => ({ value: s, label: admissionLabel[s], count: inLevel.filter((a) => a.status === s).length })),
+        ]} />
+        <div className="filters">
+          <SearchBox value={q} onChange={setQ} placeholder="Élève, responsable, téléphone, dossier…" />
+          <FilterSelect label="Toutes les classes" value={level} onChange={setLevel} options={options(data ?? [], inStatus, levelOf, (a) => a.levelId)} />
+        </div>
       </div>
       <Card>
-        {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title="Aucun dossier" icon={<FileText />} /> : (
+        {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title={data?.length ? 'Aucun dossier ne correspond' : 'Aucun dossier'} icon={<FileText />} /> : (
           <table className="table">
             <thead><tr><th>Dossier</th><th>Élève</th><th>Classe demandée</th><th>Responsable</th><th>Pièces</th><th>Statut</th></tr></thead>
             <tbody>

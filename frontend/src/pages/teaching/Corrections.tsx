@@ -2,10 +2,11 @@ import { CheckCircle2, ClipboardCheck } from 'lucide-react';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../api/client';
-import type { AssessmentSummary, Submission } from '../../api/types';
+import type { AssessmentSummary, Level, Submission } from '../../api/types';
 import { useUser } from '../../auth/AuthContext';
 import { Badge, Card, Empty, Loader, PageHeader } from '../../components/ui';
 import { fmtDateTime, fmtScore } from '../../utils/format';
+import { groupBy } from '../../utils/filters';
 import { useFetch } from '../../utils/useFetch';
 
 export default function Corrections() {
@@ -13,6 +14,7 @@ export default function Corrections() {
   const [assessmentId, setAssessmentId] = useState('');
   const pending = useFetch(() => (user.role === 'TEACHER' ? api.get<Submission[]>('/api/submissions/pending') : Promise.resolve([])), []);
   const assessments = useFetch(() => api.get<AssessmentSummary[]>('/api/assessments'), []);
+  const levels = useFetch(() => api.get<Level[]>('/api/levels'), []);
   const copies = useFetch(() => (assessmentId ? api.get<Submission[]>(`/api/assessments/${assessmentId}/submissions`) : Promise.resolve([])), [assessmentId]);
 
   return (
@@ -28,7 +30,9 @@ export default function Corrections() {
       <Card title="Copies par évaluation" action={
         <select className="select" style={{ width: 'auto', minWidth: 260 }} value={assessmentId} onChange={(e) => setAssessmentId(e.target.value)}>
           <option value="">Choisir une évaluation…</option>
-          {assessments.data?.map((a) => <option key={a.id} value={a.id}>{a.title} · {a.levelName}</option>)}
+          {groupBy(assessments.data ?? [], (a) => a.levelName, (a) => levels.data?.find((l) => l.name === a.levelName)?.position ?? 0).map((g) => (
+            <optgroup key={g.name} label={g.name}>{g.items.map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}</optgroup>
+          ))}
         </select>
       }>
         {!assessmentId ? <Empty title="Sélectionnez une évaluation" icon={<ClipboardCheck />} />
