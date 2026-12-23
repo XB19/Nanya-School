@@ -1,14 +1,13 @@
 import { CheckCheck, Megaphone, Send, Trash2 } from 'lucide-react';
 import { useState } from 'react';
-import { Link } from 'react-router-dom';
 import { api } from '../api/client';
 import type { AppNotification, Level } from '../api/types';
 import { useUser } from '../auth/AuthContext';
 import { notificationIcon } from '../components/Announcements';
-import { refreshNotificationBadge } from '../components/Layout';
 import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../components/ui';
 import { notificationLabel, timeAgo } from '../utils/format';
 import { useFetch } from '../utils/useFetch';
+import { applyRead, refreshNotificationBadge, useNotificationChange, useOpenNotification } from '../utils/useNotifications';
 
 export default function Notifications() {
   const user = useUser();
@@ -17,12 +16,9 @@ export default function Notifications() {
   const { data, loading, error, reload, setData } = useFetch(
     () => api.get<AppNotification[]>(`/api/notifications?unreadOnly=${unreadOnly}`), [unreadOnly]);
 
-  const read = async (n: AppNotification) => {
-    if (n.read) return;
-    await api.patch(`/api/notifications/${n.id}/read`);
-    setData(data?.map((x) => (x.id === n.id ? { ...x, read: true } : x)));
-    refreshNotificationBadge();
-  };
+  const { item, modal } = useOpenNotification();
+  useNotificationChange((readId) => setData((l) => l && applyRead(l, readId)));
+
   const remove = async (id: number) => {
     await api.del(`/api/notifications/${id}`);
     setData(data?.filter((x) => x.id !== id));
@@ -30,8 +26,8 @@ export default function Notifications() {
   };
   const readAll = async () => {
     await api.patch('/api/notifications/read-all');
-    reload();
-    refreshNotificationBadge();
+    if (unreadOnly) reload();
+    refreshNotificationBadge('all');
   };
 
   return (
@@ -52,22 +48,24 @@ export default function Notifications() {
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? (
           <Empty title="Aucune notification" />
         ) : data.map((n) => (
-          <div key={n.id} className="list-item" onClick={() => read(n)} style={{ cursor: n.read ? 'default' : 'pointer' }}>
-            <div className={`list-icon ${n.read ? '' : 'cyan'}`}>{notificationIcon(n.type)}</div>
-            <div style={{ flex: 1 }}>
-              <div className="row wrap">
+          <div key={n.id} className="list-item">
+            {item(n, 'notif-open', <>
+            <span className={`list-icon ${n.read ? '' : 'cyan'}`}>{notificationIcon(n.type)}</span>
+            <span className="body">
+              <span className="row wrap">
                 <span className={`list-title ${n.read ? '' : 'blue'}`}>{n.title}</span>
                 <Badge tone="neutral">{notificationLabel[n.type]}</Badge>
                 {!n.read && <Badge tone="cyan">Nouveau</Badge>}
-              </div>
-              <div className="list-sub">{n.message}</div>
-              <div className="tiny muted mt-1">{timeAgo(n.createdAt)}
-                {n.link && <> · <Link to={n.link} className="link">Ouvrir</Link></>}</div>
-            </div>
-            <button className="icon-btn" aria-label="Supprimer" onClick={(e) => { e.stopPropagation(); remove(n.id); }}><Trash2 size={17} /></button>
+              </span>
+              <span className="list-sub">{n.message}</span>
+              <span className="tiny muted mt-1">{timeAgo(n.createdAt)}</span>
+            </span>
+            </>)}
+            <button className="icon-btn" aria-label="Supprimer" onClick={() => remove(n.id)}><Trash2 size={17} /></button>
           </div>
         ))}
       </Card>
+      {modal}
       {broadcast && <BroadcastModal onClose={() => setBroadcast(false)} />}
     </>
   );

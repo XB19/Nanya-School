@@ -363,6 +363,16 @@ p { margin: 0; }
 .announce .d { color: var(--muted); font-size: 12.5px; }
 .announce.unread .t::after { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); margin-left: 8px; vertical-align: middle; }
 
+.announce .body, .notif-open .body { display: grid; flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.announce.clickable, .notif-open { width: 100%; border: 0; background: none; font: inherit; color: inherit; text-align: left; text-decoration: none; cursor: pointer; border-radius: 10px; }
+.announce.clickable { padding: 9px 10px; margin: 0 -10px; width: calc(100% + 20px); }
+.announce.clickable:hover, .notif-open:hover { background: var(--soft); }
+.announce .go { width: 16px; height: 16px; color: var(--muted); align-self: center; margin: 0; }
+.notif-open { display: flex; gap: 14px; align-items: flex-start; padding: 6px 8px; flex: 1; min-width: 0; }
+.notif-list { max-height: min(380px, 60vh); overflow-y: auto; padding: 8px 18px; }
+.notif-list > p { padding: 18px 0; }
+.notif-foot { padding: 10px; border-top: 1px solid var(--border-2); }
+
 /* Big number (GPA) */
 .big-number { font-size: 64px; font-weight: 800; line-height: 1; color: var(--primary); letter-spacing: -0.03em; }
 .big-number small { font-size: 22px; color: var(--muted-2); font-weight: 700; }
@@ -538,7 +548,9 @@ p { margin: 0; }
 @media (max-width: 900px) {
   .app-shell { grid-template-columns: 1fr; }
   .sidebar { height: auto; flex-direction: row; overflow-x: auto; padding: 10px 12px; border-right: 0; border-bottom: 1px solid var(--border); }
-  .topbar { position: static; margin: 0 -12px 12px; padding: 12px; }
+  .topbar { position: relative; margin: 0 -12px 12px; padding: 12px; }
+  .notif-wrap { position: static; }
+  .notif-wrap .dropdown { left: 12px; right: 12px; top: 100%; width: auto; }
   .sidebar .nav { flex-direction: row; }
   .sidebar .nav-section, .sidebar-footer, .brand-name, .school-chip { display: none; }
   .brand { padding: 0 8px 0 0; }

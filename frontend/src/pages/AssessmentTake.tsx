@@ -4,7 +4,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api/client';
 import type { AssessmentDetail, AssessmentSummary, Submission } from '../api/types';
 import { useUser } from '../auth/AuthContext';
-import { refreshNotificationBadge } from '../components/Layout';
+import { refreshNotificationBadge } from '../utils/useNotifications';
 import QuestionInput, { type AnswerState } from '../components/QuestionInput';
 import { Badge, Card, ErrorBox, Loader } from '../components/ui';
 import { assessmentTypeLabel, fmtDateTime, fmtScore } from '../utils/format';

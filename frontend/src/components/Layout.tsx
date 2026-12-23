@@ -1,17 +1,19 @@
 import {
-  Bell, BookOpen, Bot, Building2, CalendarDays, CheckCheck, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
+  Bell, BookOpen, Bot, Building2, CalendarDays, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
   GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Settings2,
   RefreshCw, Sparkles, TrendingUp, UserRound, Users, Wallet,
 } from 'lucide-react';
 import { useEffect, useState, type ReactNode } from 'react';
 import { NavLink, Outlet, useNavigate } from 'react-router-dom';
 import { api } from '../api/client';
-import type { AppNotification, Role } from '../api/types';
+import type { Role } from '../api/types';
 import { useUser, useAuth } from '../auth/AuthContext';
-import { currentAcademicYear, roleLabel, timeAgo } from '../utils/format';
+import { currentAcademicYear, roleLabel } from '../utils/format';
 import CourseSearch from './CourseSearch';
+import NotificationBell from './NotificationBell';
 import { Avatar } from './ui';
 import { useNodeInfo } from '../utils/useNodeInfo';
+import { useNotificationChange } from '../utils/useNotifications';
 
 interface NavItem { to: string; label: string; icon: ReactNode; roles: Role[]; end?: boolean }
 
@@ -45,37 +47,24 @@ export default function Layout() {
   const navigate = useNavigate();
   const [collapsed, setCollapsed] = useState(false);
   const [unread, setUnread] = useState(0);
-  const [notifs, setNotifs] = useState<AppNotification[]>([]);
-  const [openMenu, setOpenMenu] = useState<'notifs' | 'user' | null>(null);
+  const [openMenu, setOpenMenu] = useState<'user' | null>(null);
 
-  const loadNotifs = () => {
+  const countUnread = () => {
     api.get<{ count: number }>('/api/notifications/unread-count').then((r) => setUnread(r.count)).catch(() => {});
   };
-
   useEffect(() => {
-    loadNotifs();
-    const id = window.setInterval(loadNotifs, 60_000);
-    const onRefresh = () => loadNotifs();
-    window.addEventListener('nanya:notifications', onRefresh);
-    return () => {
-      window.clearInterval(id);
-      window.removeEventListener('nanya:notifications', onRefresh);
-    };
+    countUnread();
+    const id = window.setInterval(countUnread, 60_000);
+    return () => window.clearInterval(id);
   }, []);
+  useNotificationChange(countUnread);
 
   useEffect(() => {
-    if (openMenu === 'notifs') api.get<AppNotification[]>('/api/notifications').then((l) => setNotifs(l.slice(0, 6))).catch(() => {});
     if (!openMenu) return;
     const close = () => setOpenMenu(null);
     const t = window.setTimeout(() => window.addEventListener('click', close), 0);
     return () => { window.clearTimeout(t); window.removeEventListener('click', close); };
   }, [openMenu]);
-
-  const markAll = async () => {
-    await api.patch('/api/notifications/read-all');
-    setUnread(0);
-    setNotifs((l) => l.map((n) => ({ ...n, read: true })));
-  };
 
   const items = NAV.filter((n) => n.roles.includes(user.role));
   const subtitle = user.role === 'STUDENT' ? (user.schoolClassName ?? user.levelName ?? 'Élève') : roleLabel[user.role];
@@ -130,39 +119,7 @@ export default function Layout() {
             </button>
           )}
 
-          <div className="dropdown-wrap">
-            <button className="icon-btn" aria-label="Notifications"
-              onClick={(e) => { e.stopPropagation(); setOpenMenu(openMenu === 'notifs' ? null : 'notifs'); }}>
-              <Bell size={20} />
-              {unread > 0 && <span className="dot">{unread > 9 ? '9+' : unread}</span>}
-            </button>
-            {openMenu === 'notifs' && (
-              <div className="dropdown wide" onClick={(e) => e.stopPropagation()}>
-                <div className="dropdown-head">
-                  <strong>Notifications</strong>
-                  {unread > 0 && <button className="link small row" onClick={markAll}><CheckCheck size={15} /> Tout lire</button>}
-                </div>
-                <div style={{ maxHeight: 360, overflowY: 'auto', padding: '4px 16px' }}>
-                  {notifs.length === 0 && <p className="muted small" style={{ padding: '18px 0' }}>Aucune notification.</p>}
-                  {notifs.map((n) => (
-                    <div key={n.id} className={`announce ${n.read ? '' : 'unread'}`}>
-                      <Bell />
-                      <div>
-                        <div className="t">{n.title}</div>
-                        <div className="d">{n.message}</div>
-                        <div className="tiny muted">{timeAgo(n.createdAt)}</div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-                <div style={{ padding: 10, borderTop: '1px solid var(--border-2)' }}>
-                  <button className="btn btn-ghost btn-block btn-sm" onClick={() => { setOpenMenu(null); navigate('/notifications'); }}>
-                    Voir toutes les notifications
-                  </button>
-                </div>
-              </div>
-            )}
-          </div>
+          <NotificationBell unread={unread} onOpen={() => setOpenMenu(null)} />
 
           <div className="dropdown-wrap">
             <button className="user-chip" onClick={(e) => { e.stopPropagation(); setOpenMenu(openMenu === 'user' ? null : 'user'); }}>
@@ -202,6 +159,3 @@ export default function Layout() {
     </div>
   );
 }
-
-/** Demande au layout de rafraîchir le compteur de notifications. */
-export const refreshNotificationBadge = () => window.dispatchEvent(new Event('nanya:notifications'));
