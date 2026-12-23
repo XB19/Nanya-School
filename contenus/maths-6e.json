@@ -1,0 +1,618 @@
+{
+  "course": {
+    "title": "Mathématiques 6e",
+    "subjectCode": "MATH",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel de mathématiques et sa progression annuelle : 16 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Droites du plan",
+      "theme": "Configurations du plan",
+      "summary": "Points, droites, demi-droites, droites perpendiculaires et parallèles.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nTends une ficelle entre deux piquets : elle dessine un trait bien droit. Si tu pouvais la prolonger sans fin des deux côtés, tu obtiendrais une **droite**.\n\n## 1. Points et droites\n\n- Un **point** marque un endroit précis. On le note avec une lettre majuscule : A, B, M…\n- Une **droite** est un trait droit qui n'a ni début ni fin. On n'en dessine donc qu'une partie.\n- Par deux points distincts A et B, il passe **une seule** droite. On la note **(AB)** ou (BA). On peut aussi la nommer avec une minuscule : (d).\n\n**Appartenance.** Si le point M est sur la droite (AB), on écrit **M ∈ (AB)** et on lit « M appartient à la droite (AB) ». Si N n'est pas sur cette droite, on écrit **N ∉ (AB)**.\n\n**Points alignés.** Des points sont **alignés** quand ils sont sur une même droite.\n\n## 2. Demi-droites\n\nUne **demi-droite** est une partie de droite limitée d'un seul côté par un point, appelé **origine**. La demi-droite d'origine A qui passe par B se note **[AB)**.\n\n**Attention :** [AB) et [BA) ne sont pas les mêmes. La première commence en A, la deuxième commence en B.\n\n## 3. Positions de deux droites\n\n![Droites sécantes, perpendiculaires et parallèles](/cours/maths-6e/droites.svg)\n\n- **Sécantes** : elles se coupent en un seul point, appelé point d'intersection.\n- **Perpendiculaires** : elles sont sécantes et forment un angle droit. On écrit **(d) ⊥ (d')**.\n- **Parallèles** : elles ne sont pas sécantes. On écrit **(d) // (d')**. Deux droites confondues sont aussi parallèles.\n\n## 4. Construire\n\n**La perpendiculaire à (d) passant par A :**\n\n1. Place un côté de l'angle droit de l'équerre le long de (d).\n2. Fais glisser l'équerre jusqu'à ce que l'autre côté de l'angle droit touche A.\n3. Trace le trait, prolonge-le à la règle et code l'angle droit par un petit carré.\n\n**La parallèle à (d) passant par A :**\n\n1. Trace la droite (k) perpendiculaire à (d) passant par A.\n2. Trace la droite perpendiculaire à (k) passant par A : c'est la parallèle cherchée.\n\n## 5. Propriétés\n\n- **Propriété 1.** Si deux droites sont perpendiculaires à une même droite, alors elles sont parallèles entre elles.\n- **Propriété 2.** Si deux droites sont parallèles, alors toute droite perpendiculaire à l'une est perpendiculaire à l'autre.\n- **Propriété 3.** Si deux droites sont parallèles à une même droite, alors elles sont parallèles entre elles.\n\n**Exemple.** On sait que (a) ⊥ (k) et (b) ⊥ (k). D'après la propriété 1, (a) // (b).\n\n## À retenir\n\n- (AB) est une droite ; [AB) est une demi-droite d'origine A.\n- ∈ veut dire « appartient à » ; ∉ veut dire « n'appartient pas à ».\n- ⊥ veut dire « perpendiculaire à » ; // veut dire « parallèle à ».",
+      "exercises": [
+        {
+          "title": "Lire les notations",
+          "statement": "Écris avec les symboles : a) la droite qui passe par E et F ; b) la demi-droite d'origine E qui passe par F ; c) le point K n'appartient pas à la droite (EF).",
+          "hint": "Le crochet se met du côté de l'origine.",
+          "solution": "a) (EF) ; b) [EF) ; c) K ∉ (EF).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vrai ou faux",
+          "statement": "Réponds par vrai ou faux : a) Deux droites perpendiculaires sont sécantes. b) Deux droites sécantes sont toujours perpendiculaires. c) Les demi-droites [AB) et [BA) sont les mêmes.",
+          "hint": "Pour montrer qu'une phrase est fausse, un seul contre-exemple suffit.",
+          "solution": "a) Vrai. b) Faux : elles peuvent se couper sans former d'angle droit. c) Faux : elles n'ont pas la même origine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Trace une droite (d) et place un point A qui n'est pas sur (d). Construis la droite (k) perpendiculaire à (d) passant par A, puis la droite (m) perpendiculaire à (k) passant par A. Que peux-tu dire de (d) et (m) ?",
+          "hint": "Regarde quelle droite est perpendiculaire à la fois à (d) et à (m).",
+          "solution": "(d) ⊥ (k) et (m) ⊥ (k). Deux droites perpendiculaires à une même droite sont parallèles, donc (d) // (m).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les rues du quartier",
+          "statement": "Dans un quartier de Lomé, la rue des Cocotiers est parallèle à la rue du Marché. La rue de l'École est perpendiculaire à la rue du Marché. Quelle est la position de la rue de l'École par rapport à la rue des Cocotiers ? Justifie.",
+          "hint": "Utilise la propriété 2.",
+          "solution": "Les rues des Cocotiers et du Marché sont parallèles. La rue de l'École est perpendiculaire à l'une, donc elle est perpendiculaire à l'autre. La rue de l'École est perpendiculaire à la rue des Cocotiers.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Nombres entiers naturels, multiples et diviseurs",
+      "theme": "Calcul numérique",
+      "summary": "Lire, écrire, comparer et calculer avec les entiers ; critères de divisibilité.",
+      "durationMinutes": 600,
+      "content": "## Pour commencer\n\nUne commerçante a 135 mangues. Peut-elle faire des tas de 5 sans qu'il en reste ? Et des tas de 9 ? À la fin de la leçon, tu sauras répondre sans poser de division.\n\n## 1. L'ensemble IN\n\nLes nombres 0, 1, 2, 3, 4… sont les **entiers naturels**. Leur ensemble se note **IN**. On écrit 7 ∈ IN, mais 2,5 ∉ IN.\n\n**Chiffre et nombre.** Il y a dix chiffres, de 0 à 9. Ils servent à écrire tous les nombres. 482 est un nombre de trois chiffres.\n\n## 2. Lire et écrire un entier\n\nOn groupe les chiffres par **classes** de trois, en partant de la droite : unités, mille, millions, milliards. Chaque classe a des unités, des dizaines et des centaines.\n\n**Exemple.** 3 045 207 se lit « trois millions quarante-cinq mille deux cent sept ».\n\n- Le **chiffre** des dizaines de 5 207 est 0.\n- Le **nombre** de dizaines de 5 207 est 520.\n\n**Orthographe.** « Mille » est invariable. « Cent » et « vingt » prennent un s s'ils sont multipliés et terminent le nombre : quatre-vingts, deux cents, mais quatre-vingt-trois, deux cent sept.\n\n## 3. Comparer et ranger\n\n- Si deux entiers n'ont pas autant de chiffres, le plus grand est celui qui en a le plus : 1 002 > 987.\n- S'ils en ont autant, on compare les chiffres un par un en partant de la gauche : 4 582 < 4 591, car 8 < 9.\n\n**Ordre croissant** : du plus petit au plus grand. **Ordre décroissant** : du plus grand au plus petit.\n\n## 4. Les opérations\n\n- **Addition** : 25 + 17 = 42. 25 et 17 sont les **termes**, 42 est la **somme**.\n- **Soustraction** : 42 − 17 = 25. Le résultat est la **différence**.\n- **Multiplication** : 6 × 8 = 48. 6 et 8 sont les **facteurs**, 48 est le **produit**.\n- **Division** : 47 divisé par 6 donne 7 et il reste 5. On écrit 47 = 6 × 7 + 5. 47 est le **dividende**, 6 le **diviseur**, 7 le **quotient**, 5 le **reste**. Le reste est toujours plus petit que le diviseur.\n\n**Ordre de grandeur.** Avant de calculer 398 × 21, on estime : 400 × 20 = 8 000. Le résultat exact, 8 358, est proche : c'est rassurant.\n\n## 5. Multiples et diviseurs\n\n48 = 6 × 8. On dit que :\n\n- 48 est un **multiple** de 6 et de 8 ;\n- 6 et 8 sont des **diviseurs** de 48 ;\n- 48 est **divisible** par 6 et par 8.\n\nLes multiples de 6 sont 0, 6, 12, 18, 24… Il y en a une infinité. Les diviseurs de 12 sont 1, 2, 3, 4, 6 et 12.\n\n## 6. Critères de divisibilité\n\nUn entier est divisible :\n\n- par **2** si son chiffre des unités est 0, 2, 4, 6 ou 8 ;\n- par **5** si son chiffre des unités est 0 ou 5 ;\n- par **10** s'il se termine par 0, par **100** s'il se termine par 00, par **1 000** s'il se termine par 000 ;\n- par **3** si la somme de ses chiffres est divisible par 3 ;\n- par **9** si la somme de ses chiffres est divisible par 9.\n\n**Retour aux mangues.** 135 se termine par 5, donc il est divisible par 5. De plus, 1 + 3 + 5 = 9, donc 135 est divisible par 9. La commerçante peut faire des tas de 5 ou des tas de 9.\n\n## À retenir\n\n- Si a = b × c, alors a est un multiple de b et de c, et b et c sont des diviseurs de a.\n- Pour 2, 5 et 10, on regarde le dernier chiffre. Pour 3 et 9, on ajoute tous les chiffres.",
+      "exercises": [
+        {
+          "title": "Lire et écrire",
+          "statement": "a) Écris en chiffres : deux millions trente mille quatre-vingts. b) Écris en lettres : 70 305.",
+          "hint": "Fais des classes de trois chiffres et n'oublie pas les zéros.",
+          "solution": "a) 2 030 080. b) Soixante-dix mille trois cent cinq.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ranger",
+          "statement": "Range dans l'ordre croissant : 7 089 ; 7 809 ; 798 ; 7 098 ; 70 001.",
+          "hint": "Compte d'abord les chiffres.",
+          "solution": "798 < 7 089 < 7 098 < 7 809 < 70 001.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Divisibilité",
+          "statement": "Parmi 2, 3, 5, 9 et 10, trouve tous les diviseurs de : a) 540 ; b) 231 ; c) 1 125.",
+          "hint": "Calcule la somme des chiffres pour 3 et 9.",
+          "solution": "a) 540 finit par 0 et 5 + 4 + 0 = 9 : il est divisible par 2, 3, 5, 9 et 10. b) 2 + 3 + 1 = 6 : seulement par 3. c) 1 125 finit par 5 et 1 + 1 + 2 + 5 = 9 : par 3, 5 et 9.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les cartons de cahiers",
+          "statement": "Une école reçoit 1 250 cahiers rangés en paquets de 12. a) Combien de paquets complets y a-t-il ? b) Combien de cahiers reste-t-il ? c) Combien de cahiers faut-il ajouter pour compléter un dernier paquet ?",
+          "hint": "Pose la division de 1 250 par 12.",
+          "solution": "a) 1 250 = 12 × 104 + 2, donc il y a 104 paquets complets. b) Il reste 2 cahiers. c) Il faut 12 − 2 = 10 cahiers de plus.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Segments",
+      "theme": "Configurations du plan",
+      "summary": "Longueur, milieu et médiatrice d'un segment.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDeux villages A et B veulent creuser un puits à la même distance de chacun. Où peut-on le placer ? La médiatrice donne la réponse.\n\n## 1. Le segment\n\nLe **segment** d'extrémités A et B est la partie de la droite (AB) comprise entre A et B. On le note **[AB]** ou [BA].\n\nLa droite (AB) est le **support** du segment [AB].\n\n## 2. Longueur et distance\n\n- La **longueur** du segment [AB] se note **AB**, sans crochets : AB = 5 cm.\n- La **distance** entre les points A et B est la longueur AB.\n- Deux segments de même longueur se codent avec la même marque.\n\n**Attention aux notations :** (AB) est une droite, [AB) une demi-droite, [AB] un segment et AB un nombre.\n\n## 3. Le milieu\n\nLe **milieu** du segment [AB] est le point I **du segment** qui est à égale distance de A et de B : I ∈ [AB] et IA = IB.\n\n**Construction à la règle graduée.** Si AB = 7 cm, on place I sur [AB] à 7 ÷ 2 = 3,5 cm de A.\n\n## 4. La médiatrice\n\n![Médiatrice du segment AB](/cours/maths-6e/mediatrice.svg)\n\nLa **médiatrice** d'un segment est la droite qui est **perpendiculaire** à ce segment et qui passe par son **milieu**.\n\n**Construction à la règle et à l'équerre :**\n\n1. Place le milieu I de [AB] avec la règle graduée.\n2. Avec l'équerre, trace la perpendiculaire à (AB) passant par I.\n3. Code l'angle droit et les deux longueurs égales.\n\n**Propriété.** Si un point est sur la médiatrice d'un segment, alors il est à égale distance des extrémités de ce segment.\n\n**Exemple.** M est sur la médiatrice de [AB] et MA = 4 cm. Donc MB = 4 cm.\n\n**Retour au puits.** On peut le creuser en n'importe quel point de la médiatrice de [AB].\n\n## À retenir\n\n- Milieu : sur le segment **et** à égale distance des extrémités.\n- Médiatrice : perpendiculaire au segment **et** passe par son milieu.",
+      "exercises": [
+        {
+          "title": "La bonne notation",
+          "statement": "Complète avec (EF), [EF], [EF) ou EF : a) … = 6 cm ; b) … est une droite ; c) … est un segment ; d) … est une demi-droite.",
+          "hint": "Une longueur est un nombre.",
+          "solution": "a) EF ; b) (EF) ; c) [EF] ; d) [EF).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le milieu",
+          "statement": "I est le milieu du segment [AB] et AB = 9 cm. Calcule IA et IB.",
+          "hint": "Le milieu partage le segment en deux parties égales.",
+          "solution": "IA = IB = 9 ÷ 2 = 4,5 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire une médiatrice",
+          "statement": "Trace un segment [AB] de 8 cm, puis sa médiatrice (d). Place sur (d) un point M qui n'est pas sur [AB]. Que peux-tu dire de MA et MB ? Pourquoi ?",
+          "hint": "Place d'abord le milieu, à 4 cm de A.",
+          "solution": "MA = MB, car tout point de la médiatrice d'un segment est à égale distance de ses extrémités.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Milieu ou pas ?",
+          "statement": "Koffi dit : « Si IA = IB, alors I est le milieu de [AB]. » A-t-il raison ? Fais une figure pour expliquer.",
+          "hint": "Pense aux points de la médiatrice.",
+          "solution": "Non. Un point de la médiatrice situé hors du segment vérifie IA = IB, mais il n'est pas sur [AB]. Pour être le milieu, I doit aussi appartenir au segment [AB].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Nombres décimaux",
+      "theme": "Calcul numérique",
+      "summary": "Lire, comparer, encadrer et calculer avec des nombres à virgule.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nAu marché, un sac de maïs pèse 2,75 kg et un autre 2,8 kg. Lequel est le plus lourd ? Attention, ce n'est pas celui qui a le plus de chiffres !\n\n## 1. Écriture d'un nombre décimal\n\nDans 34,527 :\n\n- 34 est la **partie entière** ;\n- 0,527 est la **partie décimale** ;\n- 5 est le chiffre des **dixièmes**, 2 celui des **centièmes**, 7 celui des **millièmes**.\n\n34,527 se lit « 34 unités et 527 millièmes » ou « trente-quatre virgule cinq cent vingt-sept ».\n\nL'ensemble des nombres décimaux arithmétiques se note **D**. Un entier naturel est aussi un décimal : 7 = 7,0.\n\n**Zéros inutiles.** 4,50 = 4,5 et 03,2 = 3,2. Mais dans 4,05, le zéro est utile.\n\n**Chiffre et nombre.** Dans 34,527, le **chiffre** des dixièmes est 5, mais le **nombre** de dixièmes est 345.\n\n## 2. Repérer sur une demi-droite graduée\n\nSur une demi-droite graduée, chaque point est repéré par un nombre, son **abscisse**. On écrit A(2,5) pour dire que l'abscisse de A est 2,5. Ce point est juste au milieu, entre 2 et 3.\n\n## 3. Comparer\n\n1. On compare d'abord les parties entières.\n2. Si elles sont égales, on compare les dixièmes, puis les centièmes, puis les millièmes.\n\n**Exemple.** 2,75 et 2,8 ont la même partie entière. Au rang des dixièmes, 7 < 8. Donc 2,75 < 2,8 : le deuxième sac est plus lourd.\n\n**Astuce.** On peut ajouter un zéro : 2,8 = 2,80 et 75 < 80.\n\n## 4. Encadrer\n\n**Encadrer** un nombre, c'est le placer entre deux autres.\n\n- Par deux entiers consécutifs : 7 < 7,46 < 8.\n- Avec un chiffre après la virgule : 7,4 < 7,46 < 7,5.\n- Avec deux chiffres après la virgule : 3,14 < 3,146 < 3,15.\n\n## 5. Calculer\n\n**Addition et soustraction.** On aligne les virgules et on complète avec des zéros.\n\n- 12,5 + 3,75 = 12,50 + 3,75 = 16,25\n- 20 − 7,35 = 20,00 − 7,35 = 12,65\n\n**Multiplication.** On multiplie sans tenir compte des virgules, puis on place la virgule. Le produit a autant de chiffres après la virgule que les deux facteurs réunis.\n\n- 3,2 × 1,45 : on calcule 32 × 145 = 4 640. Il y a 1 + 2 = 3 chiffres après la virgule, donc 3,2 × 1,45 = 4,640 = 4,64.\n\n**Multiplier ou diviser par 10, 100, 1 000.** La virgule avance ou recule de 1, 2 ou 3 rangs.\n\n- 4,57 × 100 = 457\n- 38,2 ÷ 10 = 3,82\n\n**Division par un entier.** On met la virgule au quotient au moment où l'on abaisse le chiffre des dixièmes : 17,4 ÷ 4 = 4,35.\n\n**Division par un décimal.** On multiplie les deux nombres par 10, 100 ou 1 000 pour que le diviseur devienne entier : 7,5 ÷ 0,5 = 75 ÷ 5 = 15.\n\n**Ordre de grandeur.** 19,8 × 5,1 est proche de 20 × 5 = 100. Le résultat exact est 100,98.\n\n## À retenir\n\n- Un nombre qui a plus de chiffres après la virgule n'est pas forcément plus grand.\n- Pour additionner ou soustraire, on aligne les virgules.",
+      "exercises": [
+        {
+          "title": "Lire les rangs",
+          "statement": "Dans 508,362, donne : a) la partie entière ; b) le chiffre des centièmes ; c) le nombre de dixièmes.",
+          "hint": "Le nombre de dixièmes, c'est tout ce qui se trouve à gauche, jusqu'au rang des dixièmes compris.",
+          "solution": "a) 508 ; b) 6 ; c) 5 083.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ranger",
+          "statement": "Range dans l'ordre décroissant : 5,3 ; 5,28 ; 5,09 ; 5,304.",
+          "hint": "Écris tous les nombres avec trois chiffres après la virgule.",
+          "solution": "5,304 > 5,3 > 5,28 > 5,09.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Pose et calcule : a) 45,7 + 8,96 ; b) 30 − 12,48 ; c) 6,4 × 2,5 ; d) 9,6 ÷ 0,4.",
+          "hint": "Pour d), multiplie les deux nombres par 10.",
+          "solution": "a) 54,66 ; b) 17,52 ; c) 16 ; d) 96 ÷ 4 = 24.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Au marché",
+          "statement": "Ama achète 2,5 kg de tomates à 600 FCFA le kilogramme et 1,5 kg d'oignons à 500 FCFA le kilogramme. Elle paie avec un billet de 5 000 FCFA. Combien lui rend-on ?",
+          "hint": "Calcule d'abord le prix des tomates, puis celui des oignons.",
+          "solution": "Tomates : 2,5 × 600 = 1 500 FCFA. Oignons : 1,5 × 500 = 750 FCFA. Total : 2 250 FCFA. On lui rend 5 000 − 2 250 = 2 750 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Programme de calcul",
+      "theme": "Calcul numérique",
+      "summary": "Priorités, parenthèses, propriétés des opérations et premières formules avec des lettres.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nCombien font 2 + 3 × 4 ? Certains trouvent 20, d'autres 14. Pour que tout le monde trouve la même chose, on suit des règles.\n\n## 1. Les règles de priorité\n\n1. On calcule d'abord ce qui est **entre parenthèses**.\n2. On fait ensuite les **multiplications et les divisions**, de gauche à droite.\n3. On fait enfin les **additions et les soustractions**, de gauche à droite.\n\n**Exemples.**\n\n- 2 + 3 × 4 = 2 + 12 = 14\n- (2 + 3) × 4 = 5 × 4 = 20\n- 20 − 6 + 4 = 14 + 4 = 18\n- 15 − (4 + 2 × 3) = 15 − (4 + 6) = 15 − 10 = 5\n\n## 2. Les propriétés utiles\n\n- **On peut changer l'ordre** des termes d'une somme ou des facteurs d'un produit : 7 + 5 = 5 + 7 et 7 × 5 = 5 × 7.\n- **On peut regrouper** comme on veut dans une somme ou dans un produit : 2,5 + 8 + 7,5 = (2,5 + 7,5) + 8 = 18.\n- **Distributivité** : 7 × (10 + 2) = 7 × 10 + 7 × 2 = 84. On peut aussi écrire 7 × (10 − 1) = 7 × 10 − 7 × 1 = 63.\n\n**Attention :** ces changements d'ordre ne marchent pas avec la soustraction ni avec la division.\n\n**Calculs astucieux.**\n\n- 4 × 13 × 25 = (4 × 25) × 13 = 100 × 13 = 1 300\n- 15 × 102 = 15 × 100 + 15 × 2 = 1 530\n- 6 × 7,3 + 6 × 2,7 = 6 × (7,3 + 2,7) = 6 × 10 = 60\n\n## 3. Suivre un programme de calcul\n\n« Choisis un nombre. Ajoute 3. Multiplie le résultat par 2. »\n\n- Avec 5 : (5 + 3) × 2 = 16.\n- Avec un nombre quelconque x : (x + 3) × 2.\n\n## 4. Calculer avec des lettres\n\nUne lettre peut remplacer un nombre. Une **formule** dit comment calculer pour toutes les valeurs.\n\n- Aire d'un rectangle de longueur L et de largeur l : **A = L × l**\n- Volume d'un pavé droit de longueur L, de largeur l et de hauteur h : **V = L × l × h**\n\n**Exemple.** Pour L = 6 cm et l = 2,5 cm : A = 6 × 2,5 = 15 cm².\n\n## À retenir\n\n- Parenthèses d'abord, puis × et ÷, puis + et −.\n- Pour utiliser une formule, on remplace chaque lettre par sa valeur.",
+      "exercises": [
+        {
+          "title": "Respecter les priorités",
+          "statement": "Calcule : a) 8 + 2 × 5 ; b) (8 + 2) × 5 ; c) 30 − 12 ÷ 4 ; d) 18 − 5 + 3.",
+          "hint": "Souligne d'abord le calcul à faire en premier.",
+          "solution": "a) 18 ; b) 50 ; c) 27 ; d) 16.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer astucieusement",
+          "statement": "Calcule de façon rapide : a) 2 × 37 × 50 ; b) 3,8 + 9 + 6,2 ; c) 25 × 104 ; d) 8 × 6,5 + 8 × 3,5.",
+          "hint": "Cherche à obtenir 10 ou 100.",
+          "solution": "a) (2 × 50) × 37 = 3 700. b) (3,8 + 6,2) + 9 = 19. c) 25 × 100 + 25 × 4 = 2 600. d) 8 × (6,5 + 3,5) = 80.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Programme de calcul",
+          "statement": "« Choisis un nombre, multiplie-le par 4, puis enlève 5. » a) Que trouves-tu avec 3 ? b) Et avec 2,5 ? c) Écris le résultat pour un nombre x.",
+          "hint": "Écris une seule expression pour chaque question.",
+          "solution": "a) 4 × 3 − 5 = 7. b) 4 × 2,5 − 5 = 5. c) 4 × x − 5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Fournitures",
+          "statement": "Afi achète 3 cahiers à 350 FCFA et 2 stylos à 150 FCFA. Elle paie avec 2 000 FCFA. Écris en une seule expression la somme qu'on lui rend, puis calcule-la.",
+          "hint": "Mets la dépense totale entre parenthèses.",
+          "solution": "2 000 − (3 × 350 + 2 × 150) = 2 000 − (1 050 + 300) = 2 000 − 1 350 = 650. On lui rend 650 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Angles",
+      "theme": "Configurations du plan",
+      "summary": "Nommer, mesurer, construire des angles et tracer une bissectrice.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOuvre une porte un peu, puis beaucoup. L'ouverture entre la porte et le mur est un **angle**. Pour la mesurer, on utilise un rapporteur.\n\n## 1. Vocabulaire et notation\n\nUn angle est formé par deux demi-droites de même origine.\n\n- L'origine commune est le **sommet**.\n- Les deux demi-droites sont les **côtés**.\n\nL'angle de sommet O et de côtés [OA) et [OB) se nomme **angle AOB**. La lettre du sommet est **au milieu**. Dans ton cahier, on met un chapeau au-dessus des trois lettres. L'angle AOB est aussi l'angle BOA.\n\n## 2. Mesurer avec un rapporteur\n\nL'unité est le **degré**, noté °.\n\n1. Place le centre du rapporteur sur le sommet.\n2. Aligne le zéro sur un côté de l'angle.\n3. Lis la graduation sur l'autre côté, en partant de ce zéro.\n\n**Vérifie toujours :** un angle plus fermé que l'angle droit mesure moins de 90°.\n\n## 3. Les angles particuliers\n\n![Angles aigu, droit, obtus et plat](/cours/maths-6e/angles.svg)\n\n- Angle **nul** : 0°\n- Angle **aigu** : entre 0° et 90°\n- Angle **droit** : 90°\n- Angle **obtus** : entre 90° et 180°\n- Angle **plat** : 180°\n\n## 4. Angles adjacents\n\nDeux angles sont **adjacents** quand ils ont le même sommet, un côté commun, et qu'ils sont situés de part et d'autre de ce côté commun.\n\nSi les angles AOB et BOC sont adjacents et ne dépassent pas 180° à eux deux, on ajoute leurs mesures : angle AOC = angle AOB + angle BOC.\n\n**Exemple.** Si AOB = 35° et BOC = 50°, alors AOC = 35° + 50° = 85°.\n\n## 5. Bissectrice d'un angle\n\nLa **bissectrice** d'un angle est la droite qui passe par son sommet et le partage en deux angles adjacents de même mesure.\n\n**Construction au rapporteur.** Pour un angle de 70°, on trace depuis le sommet la demi-droite qui fait 35° avec un côté, à l'intérieur de l'angle. Puis on prolonge le trait.\n\n## À retenir\n\n- Le sommet est toujours la lettre du milieu.\n- Droit : 90°. Plat : 180°.\n- La bissectrice partage l'angle en deux angles égaux.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "Donne la nature de chaque angle : 90° ; 25° ; 180° ; 130° ; 89°.",
+          "hint": "Compare chaque mesure à 90° et à 180°.",
+          "solution": "90° : droit. 25° : aigu. 180° : plat. 130° : obtus. 89° : aigu.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nommer",
+          "statement": "Un angle a pour sommet M et pour côtés [MP) et [MR). Donne ses deux noms.",
+          "hint": "Le sommet est au milieu.",
+          "solution": "Angle PMR ou angle RMP.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Construis un angle AOB de 110°, puis sa bissectrice. Quelle est la mesure de chacun des deux angles obtenus ? Sont-ils aigus ou obtus ?",
+          "hint": "Partage 110° en deux parties égales.",
+          "solution": "110° ÷ 2 = 55°. Chaque angle mesure 55° : ils sont aigus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Angles adjacents",
+          "statement": "L'angle AOC est plat. Le point B est tel que les angles AOB et BOC sont adjacents, et AOB = 64°. La droite (OD) est la bissectrice de l'angle BOC, avec D à l'intérieur de cet angle. Calcule BOC, puis BOD.",
+          "hint": "Un angle plat mesure 180°.",
+          "solution": "BOC = 180° − 64° = 116°. La bissectrice le partage en deux : BOD = 116° ÷ 2 = 58°.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Fractions",
+      "theme": "Calcul numérique",
+      "summary": "Fractions égales, simplification, comparaison, somme, différence et produit par un entier.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOn coupe un pain en 4 parts égales et tu en manges 3. Tu as mangé les **3/4** du pain.\n\n*Dans cette leçon, 3/4 se lit « trois quarts ». Dans ton cahier, écris le 3 au-dessus du 4, avec un trait entre les deux.*\n\n## 1. Vocabulaire\n\nDans la fraction a/b, a et b sont des entiers naturels et b n'est pas nul.\n\n- a est le **numérateur** : le nombre de parts prises.\n- b est le **dénominateur** : le nombre de parts égales dans une unité.\n\na/b est aussi le quotient de a par b : 3/4 = 3 ÷ 4 = 0,75.\n\n**Par rapport à 1.** Si le numérateur est plus petit que le dénominateur, la fraction est plus petite que 1. S'il est plus grand, elle est plus grande que 1. Ainsi 3/4 < 1, 5/4 > 1 et 4/4 = 1.\n\n## 2. Fractions décimales\n\nUne fraction de dénominateur 10, 100, 1 000… s'écrit facilement avec une virgule, et inversement.\n\n- 7/10 = 0,7\n- 235/100 = 2,35\n- 0,048 = 48/1 000\n\n## 3. Fractions égales et simplification\n\n**Règle.** On obtient une fraction égale en multipliant ou en divisant le numérateur **et** le dénominateur par un même nombre non nul.\n\n- 2/3 = (2 × 5)/(3 × 5) = 10/15\n- 18/24 = (18 ÷ 6)/(24 ÷ 6) = 3/4\n\n**Simplifier** une fraction, c'est trouver une fraction égale avec un numérateur et un dénominateur plus petits. Les critères de divisibilité aident beaucoup.\n\n## 4. Comparer des fractions de même dénominateur\n\nLa plus grande est celle qui a le plus grand numérateur : 5/9 > 4/9.\n\n## 5. Additionner et soustraire\n\n**Même dénominateur.** On ajoute ou on soustrait les numérateurs et on garde le dénominateur.\n\n- 2/7 + 3/7 = 5/7\n- 8/9 − 4/9 = 4/9\n\n**Dénominateurs différents.** On écrit d'abord les fractions avec le même dénominateur.\n\n- 1/2 + 1/3 = 3/6 + 2/6 = 5/6\n- 3/4 − 1/6 = 9/12 − 2/12 = 7/12\n\n**Attention :** on n'ajoute jamais les dénominateurs.\n\n## 6. Multiplier un entier par une fraction\n\n**Règle.** n × a/b = (n × a)/b\n\n- 5 × 2/3 = 10/3\n- Prendre les 3/4 de 20, c'est calculer 20 × 3/4 = 60/4 = 15.\n\n## À retenir\n\n- On ne change pas une fraction si l'on multiplie ou divise le haut et le bas par le même nombre non nul.\n- Pour additionner ou soustraire, il faut le même dénominateur.",
+      "exercises": [
+        {
+          "title": "Changer d'écriture",
+          "statement": "Écris avec une virgule : a) 9/10 ; b) 407/100. Écris en fraction décimale : c) 0,6 ; d) 1,25.",
+          "hint": "Compte les zéros du dénominateur.",
+          "solution": "a) 0,9 ; b) 4,07 ; c) 6/10 ; d) 125/100.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Simplifier",
+          "statement": "Simplifie le plus possible : a) 15/20 ; b) 12/18 ; c) 45/60.",
+          "hint": "Utilise les critères de divisibilité par 2, 3 et 5.",
+          "solution": "a) 3/4 ; b) 2/3 ; c) 3/4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Calcule et simplifie si possible : a) 3/8 + 1/8 ; b) 2/3 + 1/4 ; c) 5/6 − 1/3 ; d) 6 × 5/12.",
+          "hint": "Pour b), un dénominateur commun est 12.",
+          "solution": "a) 4/8 = 1/2. b) 8/12 + 3/12 = 11/12. c) 5/6 − 2/6 = 3/6 = 1/2. d) 30/12 = 5/2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le champ",
+          "statement": "Un paysan sème du maïs sur les 2/5 de son champ et du manioc sur 1/3. Le reste est en haricots. a) Quelle fraction du champ est en haricots ? b) Le champ mesure 3 000 m². Quelle est l'aire en haricots ?",
+          "hint": "Le champ entier est représenté par 1, c'est-à-dire 15/15.",
+          "solution": "a) 2/5 + 1/3 = 6/15 + 5/15 = 11/15. Il reste 15/15 − 11/15 = 4/15. b) 3 000 × 4/15 = 12 000/15 = 800 m².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Cercles et disques",
+      "theme": "Configurations du plan",
+      "summary": "Rayon, diamètre, corde, arc ; périmètre du cercle et aire du disque.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nAttache une chèvre à un piquet avec une corde de 4 m. Si elle marche avec la corde bien tendue, elle dessine un **cercle**. L'herbe qu'elle peut atteindre forme un **disque**.\n\n## 1. Le cercle et le disque\n\n- Le **cercle** de centre O et de rayon r est l'ensemble des points situés à la distance r de O. On le note (C) ou C(O ; r).\n- Le **disque** de centre O et de rayon r est l'ensemble des points situés à une distance de O **inférieure ou égale** à r. C'est le cercle et tout son intérieur.\n\n**Appartenance.** M est sur le cercle de centre O et de rayon 3 cm si OM = 3 cm. Si OM est plus petit que 3 cm, M est à l'intérieur. Si OM est plus grand, M est à l'extérieur.\n\n## 2. Vocabulaire\n\n![Rayon, diamètre, corde et arc d'un cercle](/cours/maths-6e/cercle.svg)\n\n- **Rayon** : segment qui joint le centre à un point du cercle. C'est aussi sa longueur r.\n- **Corde** : segment qui joint deux points du cercle.\n- **Diamètre** : corde qui passe par le centre. Sa longueur est d = 2 × r.\n- **Arc de cercle** : partie du cercle comprise entre deux de ses points.\n- **Demi-cercle** : arc limité par les extrémités d'un diamètre.\n\n**Propriété.** Le centre du cercle est le milieu de chaque diamètre.\n\n## 3. Construire\n\n**Avec le centre et le rayon :** écarte le compas de la longueur du rayon, place la pointe sur le centre et tourne.\n\n**Avec un diamètre [AB] :** place le milieu O de [AB], pose la pointe en O et ouvre le compas jusqu'en A.\n\n## 4. Périmètre et aire\n\nLe nombre **π** (pi) sert à calculer dans les cercles. On prend souvent π ≈ 3,14.\n\n- **Périmètre (longueur) du cercle** : P = 2 × π × r, ou P = π × d\n- **Aire du disque** : A = π × r × r\n\n**Exemple.** Pour un rayon de 5 cm :\n\n- P ≈ 2 × 3,14 × 5 = 31,4 cm\n- A ≈ 3,14 × 5 × 5 = 78,5 cm²\n\n**Attention :** le périmètre est en cm ou en m, l'aire en cm² ou en m². Si l'on te donne le diamètre, divise-le par 2 pour avoir le rayon.\n\n## À retenir\n\n- d = 2 × r ; P = 2 × π × r ; A = π × r × r.\n- Le cercle est la ligne, le disque est la surface.",
+      "exercises": [
+        {
+          "title": "Rayon et diamètre",
+          "statement": "a) Un cercle a un rayon de 3,5 cm. Quel est son diamètre ? b) Un cercle a un diamètre de 11 cm. Quel est son rayon ?",
+          "hint": "d = 2 × r.",
+          "solution": "a) 7 cm ; b) 5,5 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Où est le point ?",
+          "statement": "On trace le cercle de centre O et de rayon 4 cm. Où se trouvent A, B et C si OA = 4 cm, OB = 2,9 cm et OC = 4,1 cm ?",
+          "hint": "Compare chaque distance au rayon.",
+          "solution": "A est sur le cercle, B est à l'intérieur, C est à l'extérieur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Trace un segment [AB] de 6 cm, puis le cercle de diamètre [AB]. Place un point M sur ce cercle, différent de A et de B. Comment s'appelle le segment [AM] ? Quelle est la distance de M au centre ?",
+          "hint": "Le centre est le milieu de [AB].",
+          "solution": "[AM] est une corde. La distance de M au centre est le rayon : 6 ÷ 2 = 3 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La chèvre",
+          "statement": "Une chèvre est attachée à un piquet par une corde de 4 m. Prends π ≈ 3,14. a) Quelle aire d'herbe peut-elle brouter ? b) On entoure cette zone d'une clôture. Quelle est sa longueur ?",
+          "hint": "L'aire est celle d'un disque, la clôture suit le cercle.",
+          "solution": "a) A ≈ 3,14 × 4 × 4 = 50,24 m². b) P ≈ 2 × 3,14 × 4 = 25,12 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Situations de proportionnalité",
+      "theme": "Organisation des données",
+      "summary": "Reconnaître et utiliser un tableau de proportionnalité.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn beignet coûte 50 FCFA. Deux beignets coûtent 100 FCFA, trois beignets 150 FCFA. Le prix augmente régulièrement avec le nombre de beignets : c'est une situation de **proportionnalité**.\n\n## 1. Reconnaître la proportionnalité\n\nDeux grandeurs sont **proportionnelles** quand on passe toujours de l'une à l'autre en multipliant par le **même nombre**. Ce nombre est le **coefficient de proportionnalité**.\n\n**Exemple.** Riz vendu au kilogramme :\n\n- 2 kg coûtent 1 200 FCFA et 1 200 ÷ 2 = 600\n- 5 kg coûtent 3 000 FCFA et 3 000 ÷ 5 = 600\n- 8 kg coûtent 4 800 FCFA et 4 800 ÷ 8 = 600\n\nOn trouve toujours 600 : le prix est proportionnel à la masse et le coefficient est 600. Il représente le prix d'un kilogramme.\n\n**Contre-exemple.** Kodjo mesure 1 m à 4 ans. À 8 ans, il ne mesure pas 2 m. La taille n'est pas proportionnelle à l'âge.\n\n## 2. Le tableau de proportionnalité\n\nOn range les deux grandeurs sur deux lignes :\n\n- Masse (kg) : 2 | 5 | 8\n- Prix (FCFA) : 1 200 | 3 000 | 4 800\n\nOn passe de la première ligne à la deuxième en multipliant par 600. On revient de la deuxième à la première en divisant par 600.\n\n## 3. Trois méthodes pour calculer\n\n**Avec le coefficient.** Prix de 7 kg : 7 × 600 = 4 200 FCFA.\n\n**En multipliant une colonne.** 2 kg coûtent 1 200 FCFA. Pour 6 kg, c'est 3 fois plus : 3 × 1 200 = 3 600 FCFA.\n\n**En ajoutant deux colonnes.** 7 kg, c'est 2 kg + 5 kg. Le prix est 1 200 + 3 000 = 4 200 FCFA.\n\nLes deux dernières méthodes utilisent les **propriétés de linéarité**.\n\n## 4. Passer par l'unité\n\n4 cahiers coûtent 1 400 FCFA. Combien coûtent 7 cahiers ?\n\n1. Prix d'un cahier : 1 400 ÷ 4 = 350 FCFA.\n2. Prix de 7 cahiers : 7 × 350 = 2 450 FCFA.\n\n## À retenir\n\n- Proportionnalité : on multiplie toujours par le même nombre.\n- Pour vérifier un tableau, on calcule tous les quotients. S'ils sont égaux, il y a proportionnalité.",
+      "exercises": [
+        {
+          "title": "Proportionnel ou non ?",
+          "statement": "Dis s'il y a proportionnalité : a) 3 savons coûtent 900 FCFA et 5 savons coûtent 1 500 FCFA. b) 2 pains coûtent 300 FCFA et 6 pains coûtent 800 FCFA.",
+          "hint": "Calcule à chaque fois le prix d'un seul objet.",
+          "solution": "a) 900 ÷ 3 = 300 et 1 500 ÷ 5 = 300 : oui. b) 300 ÷ 2 = 150, mais 800 ÷ 6 ne fait pas 150 (6 × 150 = 900) : non.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coefficient",
+          "statement": "5 litres d'essence coûtent 3 500 FCFA. a) Quel est le coefficient qui permet de passer du nombre de litres au prix ? b) Combien coûtent 12 litres ?",
+          "hint": "Cherche le prix d'un litre.",
+          "solution": "a) 3 500 ÷ 5 = 700. b) 12 × 700 = 8 400 FCFA.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Recette",
+          "statement": "Pour 4 personnes, il faut 600 g de farine de maïs. Combien en faut-il : a) pour 8 personnes ; b) pour 2 personnes ; c) pour 10 personnes ?",
+          "hint": "10 = 8 + 2.",
+          "solution": "a) 2 × 600 = 1 200 g. b) 600 ÷ 2 = 300 g. c) 1 200 + 300 = 1 500 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le voyage",
+          "statement": "Un taxi-brousse roule toujours à la même vitesse et parcourt 120 km en 2 heures. a) Quelle distance parcourt-il en 5 heures ? b) Combien de temps met-il pour faire 420 km ?",
+          "hint": "Calcule la distance parcourue en 1 heure.",
+          "solution": "En 1 heure : 120 ÷ 2 = 60 km. a) 5 × 60 = 300 km. b) 420 ÷ 60 = 7 heures.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Triangles",
+      "theme": "Configurations du plan",
+      "summary": "Triangles particuliers, droites remarquables, constructions, périmètre et aire.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nRegarde la charpente d'un toit : elle est faite de triangles. Cette forme est très solide, car on ne peut pas la déformer.\n\n## 1. Vocabulaire\n\nUn **triangle** a trois sommets, trois côtés et trois angles. Dans le triangle ABC, le côté **opposé** au sommet A est [BC].\n\n## 2. Triangles particuliers\n\n![Triangles rectangle, isocèle et équilatéral](/cours/maths-6e/triangles.svg)\n\n- **Rectangle** : il a un angle droit. Le côté opposé à l'angle droit est l'**hypoténuse**.\n- **Isocèle** : il a deux côtés de même longueur. Leur sommet commun est le **sommet principal** et le côté opposé est la **base**.\n- **Équilatéral** : ses trois côtés ont la même longueur.\n\n## 3. Droites particulières\n\n- **Hauteur** : droite qui passe par un sommet et qui est perpendiculaire au côté opposé.\n- **Médiane** : droite qui passe par un sommet et par le milieu du côté opposé.\n- **Médiatrice** : médiatrice d'un des côtés. Elle ne passe pas toujours par un sommet.\n- **Bissectrice** : bissectrice d'un des angles du triangle.\n\n## 4. Construire un triangle\n\n**Avec trois longueurs.** AB = 6 cm, AC = 4 cm, BC = 5 cm :\n\n1. Trace [AB] de 6 cm.\n2. Trace un arc de cercle de centre A et de rayon 4 cm.\n3. Trace un arc de cercle de centre B et de rayon 5 cm.\n4. Les arcs se coupent en C. Trace [AC] et [BC].\n\n**Avec un angle et deux longueurs.** AB = 6 cm, angle BAC = 50°, AC = 4 cm : trace [AB], construis l'angle de 50° en A, puis place C à 4 cm de A sur le deuxième côté.\n\n**Avec une longueur et deux angles.** Trace [AB], puis l'angle en A et l'angle en B du même côté de (AB). Les deux demi-droites se coupent en C.\n\n**Triangle rectangle en A :** commence par l'angle droit à l'équerre.\n\n## 5. Périmètre et aire\n\n- **Périmètre** : somme des longueurs des trois côtés.\n- **Aire** : A = (base × hauteur) ÷ 2. La hauteur est celle qui correspond à la base choisie.\n\n**Exemple.** Un triangle a une base de 8 cm et une hauteur de 5 cm : A = (8 × 5) ÷ 2 = 20 cm².\n\n**Triangle rectangle.** On multiplie les deux côtés de l'angle droit et on divise par 2.\n\n## À retenir\n\n- Pour justifier la nature d'un triangle, on utilise les longueurs des côtés ou l'angle droit.\n- Aire = base × hauteur ÷ 2. N'oublie pas de diviser par 2.",
+      "exercises": [
+        {
+          "title": "Quelle est sa nature ?",
+          "statement": "Donne la nature du triangle : a) AB = 5 cm, BC = 5 cm, AC = 3 cm ; b) DE = EF = DF = 4 cm ; c) l'angle MNP mesure 90°.",
+          "hint": "Pour c), regarde le sommet de l'angle droit.",
+          "solution": "a) ABC est isocèle en B. b) DEF est équilatéral. c) MNP est rectangle en N.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nommer une droite",
+          "statement": "Dans le triangle ABC, une droite passe par A et par le milieu de [BC]. Une autre passe par B et est perpendiculaire à (AC). Donne le nom de chacune.",
+          "hint": "Relis les définitions de la partie 3.",
+          "solution": "La première est la médiane issue de A. La deuxième est la hauteur issue de B.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Construis un triangle IJK isocèle en I tel que IJ = 6 cm et JK = 4 cm. Quelle est la longueur IK ? Calcule le périmètre.",
+          "hint": "Isocèle en I veut dire IJ = IK.",
+          "solution": "IK = 6 cm. Périmètre : 6 + 6 + 4 = 16 cm. Pour construire, trace [JK] de 4 cm, puis deux arcs de rayon 6 cm de centres J et K.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le terrain triangulaire",
+          "statement": "Un terrain a la forme d'un triangle rectangle. Les côtés de l'angle droit mesurent 30 m et 40 m, le troisième côté mesure 50 m. a) Quelle est son aire ? b) Le mètre de grillage coûte 1 500 FCFA. Combien coûte le grillage pour entourer le terrain ?",
+          "hint": "Pour le grillage, il faut d'abord le périmètre.",
+          "solution": "a) (30 × 40) ÷ 2 = 600 m². b) Périmètre : 30 + 40 + 50 = 120 m. Prix : 120 × 1 500 = 180 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Pourcentages et échelles",
+      "theme": "Organisation des données",
+      "summary": "Calculer un pourcentage, une réduction, une distance sur une carte.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Réduction de 20 % ! » Sur un sac à 5 000 FCFA, combien économise-t-on vraiment ?\n\n## 1. Comprendre un pourcentage\n\n**20 %** se lit « vingt pour cent » et veut dire 20 pour 100, soit 20/100 = 0,20.\n\n**Règle.** Pour prendre t % d'un nombre, on le multiplie par t/100.\n\n**Exemple.** 20 % de 5 000 FCFA : 5 000 × 20/100 = 1 000 FCFA. On économise 1 000 FCFA.\n\n**À connaître.**\n\n- 50 %, c'est la moitié.\n- 25 %, c'est le quart.\n- 10 %, c'est le dixième.\n- 100 %, c'est le tout.\n\n## 2. Réduction et augmentation\n\n- **Réduction de 20 %** sur 5 000 FCFA : on enlève 1 000. Nouveau prix : 4 000 FCFA.\n- **Augmentation de 10 %** sur 5 000 FCFA : on ajoute 500. Nouveau prix : 5 500 FCFA.\n\n## 3. Trouver un pourcentage\n\nDans une classe de 50 élèves, 30 sont des filles. Quel est le pourcentage de filles ?\n\n30/50 = 60/100. Il y a donc 60 % de filles.\n\n## 4. L'échelle\n\nUne carte ou un plan est une réduction de la réalité. Les distances sur le plan sont **proportionnelles** aux distances réelles.\n\n**Échelle = distance sur le plan ÷ distance réelle**, avec les deux distances dans la **même unité**.\n\nUne échelle de **1/1 000** veut dire que 1 cm sur le plan représente 1 000 cm en réalité, soit 10 m.\n\n- Si l'échelle est plus petite que 1, le dessin est une **réduction**, comme une carte.\n- Si elle est plus grande que 1, le dessin est un **agrandissement**, comme le dessin d'un insecte.\n\n## 5. Calculer avec une échelle\n\n**Distance réelle.** Sur une carte au 1/200 000, deux villes sont à 6 cm. En réalité : 6 × 200 000 = 1 200 000 cm = 12 km.\n\n**Distance sur le plan.** Une salle mesure 8 m de long. Sur un plan au 1/100 : 8 m = 800 cm et 800 ÷ 100 = 8 cm.\n\n**Trouver l'échelle.** 5 cm sur le plan représentent 20 m, soit 2 000 cm. L'échelle est 5/2 000 = 1/400.\n\n## À retenir\n\n- t % d'un nombre, c'est ce nombre × t/100.\n- 1 m = 100 cm et 1 km = 100 000 cm. On convertit avant de calculer une échelle.",
+      "exercises": [
+        {
+          "title": "Calculer un pourcentage",
+          "statement": "Calcule : a) 10 % de 7 500 ; b) 25 % de 800 ; c) 5 % de 1 200.",
+          "hint": "25 %, c'est le quart.",
+          "solution": "a) 750 ; b) 200 ; c) 60.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réduction",
+          "statement": "Une paire de chaussures coûte 12 000 FCFA. Le vendeur fait une réduction de 15 %. Quel est le nouveau prix ?",
+          "hint": "Calcule d'abord le montant de la réduction.",
+          "solution": "Réduction : 12 000 × 15/100 = 1 800 FCFA. Nouveau prix : 12 000 − 1 800 = 10 200 FCFA.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résultats d'examen",
+          "statement": "Dans une école, 40 élèves sur 50 ont réussi un examen. a) Quel est le pourcentage de réussite ? b) Quel est le pourcentage d'échec ?",
+          "hint": "Écris 40/50 avec le dénominateur 100.",
+          "solution": "a) 40/50 = 80/100, soit 80 %. b) 100 % − 80 % = 20 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le plan de l'école",
+          "statement": "Sur un plan au 1/500, la cour rectangulaire mesure 12 cm sur 8 cm. a) Calcule ses dimensions réelles en mètres. b) Calcule son aire réelle.",
+          "hint": "Calcule d'abord les longueurs réelles, puis l'aire.",
+          "solution": "a) 12 × 500 = 6 000 cm = 60 m et 8 × 500 = 4 000 cm = 40 m. b) 60 × 40 = 2 400 m².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Parallélogrammes",
+      "theme": "Configurations du plan",
+      "summary": "Parallélogramme, rectangle, losange et carré : propriétés, constructions, périmètre et aire.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne porte, un carreau, un losange sur un pagne : toutes ces formes ont quatre côtés et sont de la même famille, celle des **parallélogrammes**.\n\n## 1. Le parallélogramme\n\nUn **parallélogramme** est un quadrilatère dont les côtés opposés sont **parallèles**.\n\n![Parallélogramme, rectangle, losange et carré](/cours/maths-6e/parallelogrammes.svg)\n\nDans le parallélogramme ABCD :\n\n- les **sommets** sont A, B, C et D. On les nomme en tournant autour de la figure ;\n- les **côtés** sont [AB], [BC], [CD] et [DA] ;\n- les **diagonales** sont [AC] et [BD]. Elles se coupent au **centre** O.\n\n**Propriétés.** Dans un parallélogramme :\n\n- les côtés opposés ont la même longueur ;\n- les diagonales se coupent en leur milieu ;\n- les angles opposés ont la même mesure.\n\n## 2. Les parallélogrammes particuliers\n\n- **Rectangle** : parallélogramme qui a un angle droit. Ses quatre angles sont droits et ses diagonales ont la même longueur.\n- **Losange** : parallélogramme qui a deux côtés consécutifs de même longueur. Ses quatre côtés sont égaux et ses diagonales sont perpendiculaires.\n- **Carré** : à la fois rectangle et losange. Il a toutes les propriétés des deux.\n\n## 3. Reconnaître un parallélogramme\n\nUn quadrilatère est un parallélogramme si :\n\n- ses côtés opposés sont parallèles deux à deux, **ou**\n- ses diagonales se coupent en leur milieu.\n\n## 4. Construire le quatrième sommet\n\nOn connaît A, B et C. On cherche D pour que ABCD soit un parallélogramme.\n\n**Au compas :**\n\n1. Trace un arc de centre A et de rayon BC.\n2. Trace un arc de centre C et de rayon AB.\n3. D est le point où les arcs se coupent, tel que ABCD ne soit pas croisé.\n\n**À la règle et à l'équerre :** trace la parallèle à (BC) passant par A, puis la parallèle à (AB) passant par C. Elles se coupent en D.\n\n## 5. Périmètres et aires\n\n- **Parallélogramme** : P = 2 × (a + b), où a et b sont deux côtés consécutifs. A = base × hauteur.\n- **Rectangle** : P = 2 × (L + l) et A = L × l.\n- **Carré** de côté c : P = 4 × c et A = c × c.\n- **Losange** de côté c : P = 4 × c.\n\n**Attention :** la hauteur du parallélogramme est la distance entre la base et le côté opposé. Ce n'est pas la longueur du côté penché.\n\n**Exemple.** Un parallélogramme a une base de 9 cm, un autre côté de 5 cm et une hauteur de 4 cm. P = 2 × (9 + 5) = 28 cm et A = 9 × 4 = 36 cm².\n\n## À retenir\n\n- Diagonales de même milieu : parallélogramme.\n- Un carré est un rectangle et aussi un losange.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "ABCD est un parallélogramme de centre O. AB = 7 cm, BC = 4 cm et OA = 3 cm. Donne CD, AD et AC.",
+          "hint": "O est le milieu des diagonales.",
+          "solution": "CD = AB = 7 cm. AD = BC = 4 cm. AC = 2 × OA = 6 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Tout carré est un rectangle. b) Tout rectangle est un carré. c) Les diagonales d'un losange sont perpendiculaires.",
+          "hint": "Pense aux définitions.",
+          "solution": "a) Vrai. b) Faux : ses côtés consécutifs peuvent avoir des longueurs différentes. c) Vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quelle est sa nature ?",
+          "statement": "Les segments [EG] et [FH] ont le même milieu O. De plus, EG = FH. Quelle est la nature du quadrilatère EFGH ? Justifie.",
+          "hint": "Commence par montrer que c'est un parallélogramme.",
+          "solution": "Les diagonales se coupent en leur milieu, donc EFGH est un parallélogramme. Ses diagonales ont aussi la même longueur, donc c'est un rectangle.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La parcelle",
+          "statement": "Une parcelle a la forme d'un parallélogramme de base 25 m et de hauteur 12 m. L'autre côté mesure 15 m. a) Calcule son aire. b) On plante un arbuste tous les 5 m sur tout le tour. Combien faut-il d'arbustes ?",
+          "hint": "Sur un tour fermé, il y a autant d'arbustes que d'intervalles.",
+          "solution": "a) 25 × 12 = 300 m². b) Périmètre : 2 × (25 + 15) = 80 m. Nombre d'arbustes : 80 ÷ 5 = 16.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Nombres décimaux relatifs",
+      "theme": "Calcul numérique",
+      "summary": "Nombres positifs et négatifs, droite graduée et sommes.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nDans un congélateur, il fait 18 degrés au-dessous de zéro. On note cette température **−18 °C**. Dehors, il fait 32 degrés au-dessus de zéro : **+32 °C**.\n\n## 1. Vocabulaire\n\nUn **nombre relatif** est formé d'un signe, + ou −, et d'un nombre appelé **distance à zéro**.\n\n- −4,5 est un nombre **négatif**. Sa distance à zéro est 4,5.\n- +7 est un nombre **positif**. Sa distance à zéro est 7.\n- 0 est à la fois positif et négatif.\n\n**Convention d'écriture.** On peut enlever le signe + d'un nombre positif : +7 = 7.\n\n**Nombres opposés.** Deux nombres sont opposés s'ils ont la même distance à zéro et des signes contraires : −3 et +3.\n\n## 2. Les ensembles de nombres\n\n- **IN** : entiers naturels. Exemples : 0, 4, 15.\n- **ℤ** : entiers relatifs. Exemples : −6, 0, 4.\n- **D** : décimaux arithmétiques, c'est-à-dire positifs. Exemples : 2,5 et 4.\n- **ID** : décimaux relatifs. Exemples : −3,2 ; −6 ; 0 ; 2,5.\n\nTout entier naturel est aussi un entier relatif, et tout entier relatif est un décimal relatif. On écrit : −6 ∈ ℤ, mais −6 ∉ IN.\n\n## 3. La droite graduée\n\n![Droite graduée avec les points A(−3) et B(+2)](/cours/maths-6e/relatifs.svg)\n\nSur une droite graduée, on choisit une **origine** O d'abscisse 0, un sens et une unité. Les nombres positifs sont d'un côté de O, les négatifs de l'autre.\n\nLe nombre qui repère un point est son **abscisse** : A(−3) et B(+2).\n\n## 4. Additionner deux nombres relatifs\n\n**Même signe.** On ajoute les distances à zéro et on garde le signe commun.\n\n- (+5) + (+3) = +8\n- (−5) + (−3) = −8\n- (−2,5) + (−4) = −6,5\n\n**Signes contraires.** On soustrait la plus petite distance à zéro de la plus grande. On prend le signe du nombre qui a la plus grande distance à zéro.\n\n- (+7) + (−3) = +4\n- (−9) + (+4) = −5\n- (+1,5) + (−4) = −2,5\n\n**Opposés.** La somme de deux nombres opposés est 0 : (−6) + (+6) = 0.\n\n**Pour comprendre.** Pense à l'argent : + est un gain, − est une dette. Tu as une dette de 9 et tu gagnes 4. Il te reste une dette de 5.\n\n## 5. Additionner plusieurs nombres\n\nOn peut changer l'ordre et regrouper. On met souvent ensemble les positifs, puis les négatifs.\n\n(−3) + (+8) + (−4) + (+2) = (+10) + (−7) = +3\n\n## À retenir\n\n- Même signe : on ajoute et on garde le signe.\n- Signes contraires : on soustrait et on prend le signe du plus éloigné de zéro.",
+      "exercises": [
+        {
+          "title": "Appartenance",
+          "statement": "Complète avec ∈ ou ∉ : a) −4 … IN ; b) −4 … ℤ ; c) 3,7 … ℤ ; d) −2,5 … ID ; e) 6 … ID.",
+          "hint": "ℤ ne contient que des entiers.",
+          "solution": "a) ∉ ; b) ∈ ; c) ∉ ; d) ∈ ; e) ∈.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Droite graduée",
+          "statement": "Trace une droite graduée d'unité 1 cm. Place A(−4), B(+3), C(−1,5) et D, dont l'abscisse est l'opposée de celle de B.",
+          "hint": "L'opposé de +3 a la même distance à zéro.",
+          "solution": "L'abscisse de D est −3. De gauche à droite, on trouve A(−4), D(−3), C(−1,5), O(0) et B(+3).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer des sommes",
+          "statement": "Calcule : a) (−7) + (−5) ; b) (+12) + (−20) ; c) (−3,5) + (+6) ; d) (−4) + (+9) + (−6) + (+1).",
+          "hint": "Pour d), regroupe les positifs et les négatifs.",
+          "solution": "a) −12 ; b) −8 ; c) +2,5 ; d) (+10) + (−10) = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le petit commerce",
+          "statement": "Yao note ses gains et ses pertes de la semaine en FCFA : lundi +2 500 ; mardi −1 200 ; mercredi −800 ; jeudi +3 000 ; vendredi −1 500. A-t-il gagné ou perdu de l'argent ? Combien ?",
+          "hint": "Ajoute tous les gains, puis toutes les pertes.",
+          "solution": "Gains : 2 500 + 3 000 = 5 500. Pertes : 1 200 + 800 + 1 500 = 3 500. (+5 500) + (−3 500) = +2 000. Il a gagné 2 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Figures symétriques par rapport à une droite",
+      "theme": "Applications du plan",
+      "summary": "Symétrie par pliage, construction et axes de symétrie.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPlie une feuille avec une tache d'encre fraîche, puis ouvre-la : tu obtiens deux taches qui se correspondent. Le pli est un **axe de symétrie**.\n\n## 1. Figures et points symétriques\n\nDeux figures sont **symétriques par rapport à une droite (d)** si elles se superposent quand on plie le long de (d).\n\n**Définition pour un point.** Le symétrique du point A par rapport à (d) est le point A' tel que (d) soit la **médiatrice** du segment [AA'].\n\nSi A est sur (d), il est son propre symétrique.\n\n![Triangle et son symétrique par rapport à une droite](/cours/maths-6e/symetrie-axiale.svg)\n\n## 2. Construire le symétrique d'un point\n\nAvec l'équerre et la règle graduée :\n\n1. Trace la perpendiculaire à (d) passant par A. Elle coupe (d) en H.\n2. De l'autre côté de (d), place A' sur cette perpendiculaire tel que HA' = HA.\n3. Code l'angle droit et les longueurs égales.\n\n## 3. Construire le symétrique d'une figure\n\n- **Segment** : on construit les symétriques des deux extrémités et on les joint.\n- **Droite** : on construit les symétriques de deux de ses points.\n- **Angle** : on construit le symétrique du sommet et d'un point de chaque côté.\n- **Cercle** : on construit le symétrique du centre et on garde le **même rayon**.\n\n## 4. Propriétés\n\nLa symétrie par rapport à une droite **conserve** :\n\n- les distances : si A' et B' sont les symétriques de A et B, alors A'B' = AB ;\n- l'alignement : les symétriques de points alignés sont alignés ;\n- les mesures d'angles.\n\nDonc une figure et sa symétrique ont la même forme et les mêmes dimensions.\n\n## 5. Axe de symétrie d'une figure\n\nUne droite est un **axe de symétrie** d'une figure si la figure est sa propre symétrique par rapport à cette droite.\n\n- Un segment a pour axes de symétrie sa médiatrice et son support.\n- Un angle a pour axe sa bissectrice.\n- Un triangle isocèle non équilatéral en a 1, un triangle équilatéral en a 3.\n- Un rectangle non carré en a 2, un losange non carré 2, un carré 4.\n- Un cercle en a une infinité : toutes les droites qui passent par son centre.\n\n## À retenir\n\n- (d) est la médiatrice de [AA'].\n- La symétrie conserve les longueurs, l'alignement et les angles.",
+      "exercises": [
+        {
+          "title": "Compter les axes",
+          "statement": "Combien d'axes de symétrie ont : a) la lettre A ; b) la lettre H ; c) un carré ; d) un triangle équilatéral ?",
+          "hint": "Imagine que tu plies la figure.",
+          "solution": "a) 1 ; b) 2 ; c) 4 ; d) 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Utiliser les propriétés",
+          "statement": "E' et F' sont les symétriques de E et F par rapport à une droite (d). On sait que EF = 5,2 cm. Combien mesure E'F' ? Pourquoi ?",
+          "hint": "Que conserve la symétrie ?",
+          "solution": "E'F' = 5,2 cm, car la symétrie conserve les distances.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Trace un triangle ABC et une droite (d) qui ne le coupe pas. Construis le triangle A'B'C', symétrique de ABC par rapport à (d). Comment vérifier ta construction ?",
+          "hint": "Construis d'abord les symétriques des trois sommets.",
+          "solution": "On construit A', B' et C' à l'équerre et à la règle, puis on les joint. On vérifie que A'B' = AB, B'C' = BC et A'C' = AC, ou l'on plie la feuille le long de (d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Cercle et symétrie",
+          "statement": "(C) est le cercle de centre O et de rayon 3 cm. La droite (d) est à 5 cm de O. O' est le symétrique de O par rapport à (d). a) Combien mesure OO' ? b) Décris le symétrique de (C). c) Les deux cercles se coupent-ils ?",
+          "hint": "(d) est la médiatrice de [OO'].",
+          "solution": "a) OO' = 2 × 5 = 10 cm. b) C'est le cercle de centre O' et de rayon 3 cm. c) Non : la distance des centres est 10 cm et la somme des rayons est 6 cm. Chaque cercle reste de son côté de (d).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Figures symétriques par rapport à un point",
+      "theme": "Applications du plan",
+      "summary": "Symétrie par demi-tour, construction et centre de symétrie.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nÉcris la lettre S sur un papier et fais-lui faire un demi-tour. Tu vois encore un S. Le point autour duquel tu as tourné est un **centre de symétrie**.\n\n## 1. Figures et points symétriques\n\nDeux figures sont **symétriques par rapport à un point O** si l'une se superpose à l'autre après un **demi-tour** autour de O.\n\n**Définition pour un point.** Le symétrique du point A par rapport à O est le point A' tel que O soit le **milieu** du segment [AA'].\n\nLe symétrique de O est O lui-même.\n\n![Triangle et son symétrique par rapport à un point](/cours/maths-6e/symetrie-centrale.svg)\n\n## 2. Construire le symétrique d'un point\n\n1. Trace la demi-droite [AO).\n2. Avec le compas ou la règle graduée, reporte la longueur OA de l'autre côté de O.\n3. Tu obtiens A', avec OA' = OA.\n\n## 3. Construire le symétrique d'une figure\n\n- **Segment** : on construit les symétriques des extrémités et on les joint.\n- **Droite** : on construit les symétriques de deux points.\n- **Angle** : on construit le symétrique du sommet et d'un point de chaque côté.\n- **Cercle** : on construit le symétrique du centre et on garde le même rayon.\n\n## 4. Propriétés\n\nLa symétrie par rapport à un point **conserve** :\n\n- les distances ;\n- l'alignement des points ;\n- les mesures d'angles.\n\n**En plus :** le symétrique d'une droite par rapport à un point est une droite qui lui est **parallèle**.\n\n## 5. Centre de symétrie d'une figure\n\nUn point O est le **centre de symétrie** d'une figure si la figure est sa propre symétrique par rapport à O.\n\n- Un segment a pour centre de symétrie son milieu.\n- Un parallélogramme a pour centre de symétrie le point où ses diagonales se coupent. C'est donc vrai aussi pour le rectangle, le losange et le carré.\n- Un cercle a pour centre de symétrie son centre.\n- Un triangle n'a **pas** de centre de symétrie.\n\n## Ne confonds pas\n\n- Par rapport à une **droite** : on plie. La droite est la médiatrice de [AA'].\n- Par rapport à un **point** : on fait un demi-tour. Le point est le milieu de [AA'].\n\n## À retenir\n\n- O est le milieu de [AA'].\n- Une droite et sa symétrique par rapport à un point sont parallèles.",
+      "exercises": [
+        {
+          "title": "Le bon mot",
+          "statement": "Complète : A' est le symétrique de A par rapport à O, donc O est le … de [AA']. Si OA = 3,5 cm, alors AA' = … cm.",
+          "hint": "O est à égale distance de A et de A'.",
+          "solution": "O est le milieu de [AA'] et AA' = 7 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Centre de symétrie",
+          "statement": "Parmi ces figures, lesquelles ont un centre de symétrie : la lettre Z, la lettre A, un rectangle, un triangle équilatéral, un cercle ?",
+          "hint": "Imagine un demi-tour.",
+          "solution": "La lettre Z, le rectangle et le cercle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire un parallélogramme",
+          "statement": "Trace un triangle ABC. Place O, le milieu de [AC], puis construis D, le symétrique de B par rapport à O. Quelle est la nature de ABCD ? Justifie.",
+          "hint": "Que représente O pour [BD] ?",
+          "solution": "O est le milieu de [AC] et aussi de [BD]. Les diagonales de ABCD se coupent en leur milieu, donc ABCD est un parallélogramme.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Justifier",
+          "statement": "E, F et G sont alignés dans cet ordre, avec EF = 2 cm et FG = 3 cm. E', F' et G' sont leurs symétriques par rapport à un point O qui n'est pas sur (EF). a) Les points E', F' et G' sont-ils alignés ? b) Calcule E'G'. c) Que peux-tu dire des droites (EG) et (E'G') ?",
+          "hint": "Cite à chaque fois la propriété utilisée.",
+          "solution": "a) Oui, la symétrie conserve l'alignement. b) EG = 2 + 3 = 5 cm et la symétrie conserve les distances, donc E'G' = 5 cm. c) Elles sont parallèles, car le symétrique d'une droite par rapport à un point est une droite parallèle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Cube et pavé droit",
+      "theme": "Configurations de l'espace",
+      "summary": "Décrire, construire un patron, calculer des aires et un volume.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne boîte d'allumettes, un carton, une brique : ce sont des **pavés droits**. Un dé à jouer est un **cube**. Prends une boîte et observe-la pendant la leçon.\n\n## 1. Décrire\n\nLe **pavé droit** (ou parallélépipède rectangle) est un solide qui a :\n\n- **6 faces** rectangulaires. Les faces opposées sont identiques ;\n- **12 arêtes** ;\n- **8 sommets**.\n\nSes trois dimensions sont la **longueur** L, la **largeur** l et la **hauteur** h.\n\nLe **cube** est un pavé droit dont les 6 faces sont des **carrés** identiques. Toutes ses arêtes ont la même longueur a.\n\n**Bases et faces latérales.** Si le solide est posé sur une table, les faces du dessous et du dessus sont les **bases**. Les quatre autres sont les **faces latérales**.\n\n## 2. Le patron\n\nLe **patron** d'un solide est la figure plane que l'on obtient en l'ouvrant à plat. En le découpant et en le pliant, on retrouve le solide.\n\n![Un patron de cube et un patron de pavé droit](/cours/maths-6e/patrons.svg)\n\n**Fabriquer un cube d'arête 4 cm :**\n\n1. Trace sur du carton quatre carrés de 4 cm de côté, alignés.\n2. Ajoute un carré de chaque côté de la bande, l'un au-dessus et l'autre au-dessous.\n3. Ajoute de petites languettes pour coller, découpe, plie et colle.\n\nIl existe plusieurs patrons différents pour un même solide.\n\n## 3. Les aires\n\n**Pavé droit**\n\n- Aire latérale (les 4 faces de côté) : **2 × (L + l) × h**\n- Aire totale : **aire latérale + 2 × L × l**\n\n**Cube d'arête a**\n\n- Aire latérale : **4 × a × a**\n- Aire totale : **6 × a × a**\n\n**Exemple.** Pavé droit avec L = 5 cm, l = 3 cm et h = 4 cm :\n\n- Aire latérale : 2 × (5 + 3) × 4 = 64 cm²\n- Aire totale : 64 + 2 × 5 × 3 = 94 cm²\n\n## 4. Le volume\n\n- **Pavé droit** : V = L × l × h\n- **Cube** : V = a × a × a\n\n**Exemple.** Le même pavé droit : V = 5 × 3 × 4 = 60 cm³.\n\n**Volume et contenance.** 1 dm³ = 1 litre et 1 m³ = 1 000 litres.\n\n**Attention :** les trois dimensions doivent être dans la **même unité**.\n\n## À retenir\n\n- 6 faces, 12 arêtes, 8 sommets.\n- Les aires sont en cm² ou en m², les volumes en cm³ ou en m³.",
+      "exercises": [
+        {
+          "title": "Observer",
+          "statement": "Un pavé droit mesure 6 cm, 4 cm et 3 cm. a) Combien a-t-il d'arêtes de 6 cm ? b) Combien a-t-il de faces de 6 cm sur 4 cm ?",
+          "hint": "Prends une boîte et compte.",
+          "solution": "a) 4 arêtes. b) 2 faces, qui sont opposées.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le cube",
+          "statement": "Un cube a une arête de 5 cm. Calcule son aire latérale, son aire totale et son volume.",
+          "hint": "Une face a une aire de 5 × 5 = 25 cm².",
+          "solution": "Aire latérale : 4 × 25 = 100 cm². Aire totale : 6 × 25 = 150 cm². Volume : 5 × 5 × 5 = 125 cm³.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fabriquer une boîte",
+          "statement": "Dessine un patron d'un pavé droit de 5 cm, 3 cm et 2 cm. Quelle aire de carton faut-il, sans compter les languettes ?",
+          "hint": "L'aire de carton est l'aire totale.",
+          "solution": "Aire latérale : 2 × (5 + 3) × 2 = 32 cm². Bases : 2 × 5 × 3 = 30 cm². Total : 62 cm². Le patron a 6 rectangles : deux de 5 × 3, deux de 5 × 2 et deux de 3 × 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le réservoir",
+          "statement": "Un réservoir d'eau a la forme d'un pavé droit de 2 m de long, 1,5 m de large et 1,2 m de haut. a) Calcule son volume. b) Combien de litres contient-il ? c) Une famille utilise 180 litres par jour. Combien de jours dure le réservoir plein ?",
+          "hint": "1 m³ = 1 000 litres.",
+          "solution": "a) 2 × 1,5 × 1,2 = 3,6 m³. b) 3 600 litres. c) 3 600 ÷ 180 = 20 jours.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

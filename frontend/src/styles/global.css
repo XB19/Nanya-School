@@ -390,6 +390,7 @@ p { margin: 0; }
 .markdown h3 { font-size: 16px; margin: 18px 0 8px; }
 .markdown p { margin: 0 0 12px; }
 .markdown code { background: var(--soft); padding: 2px 6px; border-radius: 6px; font-size: 13px; }
+.markdown img { display: block; max-width: 100%; height: auto; margin: 14px auto; border-radius: 10px; }
 .markdown blockquote { margin: 12px 0; padding: 10px 16px; border-left: 4px solid var(--cyan); background: var(--cyan-50); border-radius: 0 10px 10px 0; }
 .lesson-nav-item { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border-radius: 12px; cursor: pointer; }
 .lesson-nav-item:hover { background: var(--soft); }
