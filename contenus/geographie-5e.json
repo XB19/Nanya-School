@@ -1,0 +1,320 @@
+{
+  "course": {
+    "title": "Géographie 5e",
+    "subjectCode": "HG",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de géographie : 10 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La région des Savanes : présentation",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Situation, préfectures, paysages et population.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo compte **cinq régions**. Partons du nord : voici la région des **Savanes**, pays des vastes horizons.\n\n## 1. Localisation\n\nC'est la région la plus au **nord**. Limites : au nord, le **Burkina Faso** ; à l'est, le **Bénin** ; à l'ouest, le **Ghana** ; au sud, la région de la **Kara**.\n\n## 2. Administration\n\n- Chef-lieu : **Dapaong**\n- Superficie : environ **8 500 km²**\n- Sept préfectures : **Tône** (Dapaong), **Oti** (Mango), **Oti-Sud** (Gando), **Kpendjal** (Mandouri), **Kpendjal-Ouest** (Naki-Est), **Tandjoaré**, **Cinkassé**\n\n## 3. Le milieu naturel\n\n- **Relief** : la vaste **plaine de l'Oti** et, au nord, les plateaux et falaises de grès de **Dapaong** et de Bombouaka.\n- **Climat** : tropical, avec **une** saison des pluies (de mai à octobre environ) et une longue saison sèche. L'**harmattan**, vent sec et poussiéreux, souffle de novembre à février.\n- **Cours d'eau** : l'**Oti** et ses affluents.\n- **Sols** : souvent pauvres et fragiles, plus riches près des rivières.\n- **Végétation** : savane herbeuse et arbustive, avec baobab, karité et néré.\n\n## 4. La population\n\nEnviron **1 143 500 habitants** au recensement de 2022. Densité : environ 135 habitants par km².\n\nPeuples : **Moba**, **Gourma**, **Anoufom (Tchokossi)**, Bissa, Mossi, Peuls.\n\n## 5. Croquis du relief\n\n1. Trace le contour de la région.\n2. Colorie en vert la plaine de l'Oti et en orange les plateaux de Dapaong.\n3. Trace l'Oti en bleu.\n4. Place Dapaong et Mango.\n5. Ajoute titre, légende, orientation et échelle.\n\n## À retenir\n\n- Chef-lieu : Dapaong. Fleuve : l'Oti.\n- Une seule saison des pluies.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Les Savanes ont pour chef-lieu …, pour cours d'eau principal l'… et pour voisin au nord le … .",
+          "hint": "Relis les parties 1 à 3.",
+          "solution": "Dapaong ; Oti ; Burkina Faso.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer une densité",
+          "statement": "La région a environ 1 143 500 habitants sur 8 500 km². Calcule sa densité.",
+          "hint": "Population ÷ superficie.",
+          "solution": "1 143 500 ÷ 8 500 ≈ 134,5, soit environ 135 habitants par km².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi les villages et les champs sont-ils souvent près des rivières et des bas-fonds ?",
+          "hint": "Pense à la longue saison sèche.",
+          "solution": "L'eau y reste plus longtemps et les sols y sont plus fertiles. On peut y cultiver et abreuver les animaux en saison sèche. Il y a cependant un risque d'inondation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La région des Savanes : vie économique et culturelle",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Activités, culture et problèmes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ Cinkassé, au point de rencontre de trois pays, des camions attendent du matin au soir. Le commerce y est roi.\n\n## 1. Les activités économiques\n\n- **Agriculture** : sorgho, mil, maïs, riz, niébé, arachide, soja, **coton**. Oignons et tomates en saison sèche, près de l'eau.\n- **Élevage** : bœufs, moutons, chèvres, porcs, pintades. C'est l'une des grandes régions d'élevage du pays.\n- **Commerce** : marchés de **Dapaong**, de Mango et surtout de **Cinkassé**, à la frontière.\n- **Artisanat** : tissage, vannerie, poterie, cuir, beurre de karité.\n- **Industrie** : peu développée, surtout l'égrenage du coton.\n- **Tourisme** : **grottes de Nano** et de Maproug, peintures rupestres de Namoudjoga. Il est aujourd'hui freiné par l'insécurité.\n\n## 2. La vie culturelle\n\n- **Fêtes** : fêtes des **moissons**, comme Tingban-Paab en pays moba et gourma.\n- **Danses** avec tambours et flûtes.\n- **Cuisine** : pâte de mil ou de sorgho, sauces au gombo et au baobab, pintade, boisson de sorgho (tchakpalo ou tchoukoutou) pour les adultes.\n\n## 3. Les problèmes\n\n- Longue saison sèche, pluies irrégulières et inondations.\n- Sols épuisés.\n- **Pauvreté** plus forte que dans les autres régions.\n- Manque de routes, d'eau potable, d'écoles et de centres de santé.\n- Tensions parfois entre éleveurs et agriculteurs.\n- **Insécurité** près de la frontière nord depuis 2021, et accueil de nombreux réfugiés et déplacés.\n\n## 4. Des solutions\n\nRetenues d'eau et forages, reboisement, couloirs pour le bétail, transformation sur place du soja, de la tomate et du karité, formation des jeunes.\n\n## À retenir\n\n- Agriculture, élevage et commerce de frontière.\n- L'eau, la pauvreté et la sécurité sont les grands défis.",
+      "exercises": [
+        {
+          "title": "Trier",
+          "statement": "Agriculture, élevage ou artisanat ? a) coton ; b) pintades ; c) poterie ; d) niébé.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Agriculture ; b) élevage ; c) artisanat ; d) agriculture.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Cinkassé",
+          "statement": "Pourquoi le marché de Cinkassé est-il si important ?",
+          "hint": "Regarde sa position sur la carte.",
+          "solution": "La ville est à la rencontre du Togo, du Burkina Faso et du Ghana, sur la grande route qui part du port de Lomé. Les marchandises et les acheteurs des trois pays s'y retrouvent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Proposer",
+          "statement": "Un groupe de femmes récolte des noix de karité et les vend brutes, peu cher. Comment peut-elle gagner plus ?",
+          "hint": "Transformer avant de vendre.",
+          "solution": "En fabriquant du beurre de karité et du savon, puis en se regroupant en coopérative pour vendre en plus grande quantité et négocier le prix.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La région de la Kara : présentation",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Montagnes, rivières, préfectures et population.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDes murs de pierres sèches retiennent la terre sur les pentes des monts kabyè. Ici, on cultive même la montagne.\n\n## 1. Localisation\n\nLimites : au nord, les **Savanes** ; au sud, la région **Centrale** ; à l'est, le **Bénin** ; à l'ouest, le **Ghana**.\n\n## 2. Administration\n\n- Chef-lieu : **Kara**\n- Superficie : environ **11 700 km²**\n- Sept préfectures : **Kozah** (Kara), **Binah** (Pagouda), **Doufelgou** (Niamtougou), **Kéran** (Kantè), **Assoli** (Bafilo), **Bassar** (Bassar), **Dankpen** (Guérin-Kouka)\n\n## 3. Le milieu naturel\n\n- **Relief** : la chaîne de l'**Atakora** et les **monts kabyè**, séparés par des plaines. À l'ouest, la plaine de l'Oti.\n- **Climat** : tropical, avec une saison des pluies et une saison sèche. Il fait plus frais sur les hauteurs.\n- **Sols** : pierreux sur les pentes, meilleurs dans les vallées.\n- **Végétation** : savane arborée et forêts le long des rivières.\n\n## 4. L'hydrographie\n\n- La **Kara**, affluent de l'Oti, donne son nom à la région.\n- La **Kéran** et le **Mô**, autres affluents de l'Oti.\n- L'**Oti** borde l'ouest de la région.\n\n**Croquis :** trace le contour, puis en bleu l'Oti, la Kara et la Kéran avec une flèche dans le sens du courant. Place Kara, Bassar, Kantè et Bafilo. Ajoute titre, légende, orientation et échelle.\n\n## 5. La population\n\nEnviron **985 500 habitants** en 2022. Densité : environ 84 habitants par km², mais bien plus autour de Kara.\n\nPeuples : **Kabyè**, **Nawdeba (Losso)**, **Bassar**, **Konkomba**, **Lamba**, **Batammariba (Tamberma)**, Tem à Bafilo.\n\n## À retenir\n\n- Région de montagnes et de rivières.\n- La Kara et la Kéran se jettent dans l'Oti.",
+      "exercises": [
+        {
+          "title": "Chefs-lieux",
+          "statement": "Donne le chef-lieu des préfectures : a) Kozah ; b) Assoli ; c) Kéran ; d) Binah.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Kara ; b) Bafilo ; c) Kantè ; d) Pagouda.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Terrasses",
+          "statement": "Pourquoi les paysans kabyè construisent-ils des murets de pierres sur les pentes ?",
+          "hint": "Que fait la pluie sur une pente ?",
+          "solution": "Les murets freinent l'eau et retiennent la terre. Ils évitent l'érosion et créent de petits espaces plats à cultiver.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Densités",
+          "statement": "La densité moyenne est de 84 habitants par km², mais elle est bien plus forte dans la Kozah que dans la Kéran. Propose deux explications.",
+          "hint": "Ville, relief, parc, histoire.",
+          "solution": "La Kozah a une grande ville, avec emplois, universités et routes. La Kéran a de vastes espaces protégés et des terres moins occupées.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La région de la Kara : vie économique et culturelle",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Agriculture, patrimoine, fêtes et défis.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAu nord-est de la région, des maisons en terre ressemblent à de petits châteaux forts. Elles sont connues dans le monde entier.\n\n## 1. Les activités économiques\n\n- **Agriculture** : igname, sorgho, maïs, riz, arachide, haricot, coton. **Bassar** est réputé pour ses ignames.\n- **Élevage** : bœufs, chèvres, moutons, porcs, volailles.\n- **Industrie** : brasserie et égrenage du coton à Kara. L'ancien travail du fer a rendu Bassar célèbre.\n- **Commerce** : grands marchés de **Kara** et de **Kétao**.\n- **Artisanat** : forge traditionnelle en pays kabyè, poterie, tissage à Bafilo.\n- **Services** : université de Kara, aéroport international de **Niamtougou**.\n- **Tourisme** : le **Koutammakou**, pays des Batammariba, inscrit au patrimoine mondial de l'**UNESCO** depuis **2004**, avec ses maisons fortifiées, les *takienta* ; la **faille d'Alédjo** ; le parc de la **Kéran**.\n\n## 2. La vie culturelle\n\n- **Evala** : luttes d'initiation des jeunes gens kabyè, en juillet.\n- **Akpéma** : cérémonie des jeunes filles kabyè.\n- **D'pontr** : fête des ignames en pays bassar, avec la danse du feu.\n- **Cuisine** : igname pilée, pâte de sorgho, boisson de sorgho pour les adultes.\n\n## 3. Les problèmes\n\n- Manque de terres cultivables dans les montagnes et érosion.\n- **Exode rural** des jeunes vers Lomé et l'étranger.\n- Peu d'usines et d'emplois.\n- Pistes difficiles en saison des pluies.\n\n## 4. Des solutions\n\nTerrasses et reboisement, transformation de l'igname et du soja, tourisme respectueux, formation professionnelle.\n\n## À retenir\n\n- Koutammakou : patrimoine mondial.\n- Evala : initiation des jeunes kabyè.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : Evala, D'pontr, takienta ; Bassar, Kabyè, Batammariba.",
+          "hint": "Fête, fête, maison.",
+          "solution": "Evala : Kabyè. D'pontr : Bassar. Takienta : Batammariba.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Exode rural",
+          "statement": "Donne deux causes et une conséquence du départ des jeunes.",
+          "hint": "Pourquoi partent-ils ? Que devient le village ?",
+          "solution": "Causes : manque de terres et d'emplois. Conséquence : il reste moins de bras pour les champs et le village vieillit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tourisme respectueux",
+          "statement": "Des visiteurs veulent entrer partout au Koutammakou et photographier les cérémonies. Propose trois règles.",
+          "hint": "Respect, accord, partage de l'argent.",
+          "solution": "Demander l'accord des habitants avant d'entrer ou de photographier, suivre un guide local et respecter les lieux sacrés, faire en sorte qu'une partie de l'argent serve au village.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La région Centrale : présentation",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Un carrefour entre le nord et le sud.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPour aller de Lomé à Dapaong par la route nationale 1, on traverse Sokodé. C'est le **carrefour** du pays.\n\n## 1. Localisation\n\nLimites : au nord, la **Kara** ; au sud, les **Plateaux** ; à l'est, le **Bénin** ; à l'ouest, le **Ghana**.\n\n## 2. Administration\n\n- Chef-lieu : **Sokodé**\n- Superficie : environ **13 300 km²**\n- Cinq préfectures : **Tchaoudjo** (Sokodé), **Tchamba** (Tchamba), **Sotouboua** (Sotouboua), **Blitta** (Blitta), **Mô** (Djarkpanga)\n\n## 3. Le milieu naturel\n\n- **Relief** : à l'ouest, les **monts Fazao** et Malfakassa ; à l'est, une vaste plaine, celle du **Mono**.\n- **Climat** : tropical, de transition entre le nord et le sud. La saison des pluies est plus longue qu'au nord.\n- **Cours d'eau** : le **Mono** prend sa source dans la région ; le **Mô** coule vers l'Oti.\n- **Sols** : plutôt favorables à l'agriculture.\n- **Végétation** : savane boisée et forêts claires.\n\n## 4. La population\n\nEnviron **795 500 habitants** en 2022 : c'est la région la **moins peuplée**. Densité : environ 60 habitants par km².\n\nPeuples : **Tem (Kotokoli)**, **Tchamba**, Anyanga, Adélé, et de nombreux Kabyè et Losso venus cultiver des terres.\n\n## 5. Croquis du relief\n\n1. Trace le contour de la région.\n2. Colorie en marron les monts Fazao-Malfakassa à l'ouest et en vert la plaine à l'est.\n3. Trace le Mono en bleu.\n4. Place Sokodé, Tchamba, Sotouboua et Blitta.\n5. Ajoute titre, légende, orientation et échelle.\n\n## À retenir\n\n- Chef-lieu : Sokodé. Montagnes à l'ouest, plaine à l'est.\n- Région la moins peuplée.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Sokodé est le chef-lieu. b) La région touche la mer. c) Le Mono y prend sa source.",
+          "hint": "Regarde les limites.",
+          "solution": "a) Vrai ; b) faux ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "La Centrale compte environ 795 500 habitants sur 13 300 km², les Savanes 1 143 500 sur 8 500 km². Laquelle est la plus dense ?",
+          "hint": "Deux divisions.",
+          "solution": "Centrale : environ 60 hab./km². Savanes : environ 135 hab./km². Les Savanes sont plus denses.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Carrefour",
+          "statement": "Quels avantages et quels inconvénients y a-t-il à être sur la grande route nord-sud ?",
+          "hint": "Commerce, emplois, accidents, déchets.",
+          "solution": "Avantages : commerce, restaurants, garages, transports faciles. Inconvénients : accidents, bruit, pollution, dépendance au passage des camions.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La région Centrale : vie économique et culturelle",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Agriculture, élevage, artisanat et fêtes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ Sokodé, lors de la fête **Gadao-Adossa**, des danseurs avancent au milieu des lames de couteaux. C'est la célèbre « fête des couteaux ».\n\n## 1. Les activités économiques\n\n- **Agriculture** : igname, maïs, manioc, sorgho, riz, soja, arachide, **coton**, **anacarde** (cajou).\n- **Élevage** : bœufs, moutons, chèvres, volailles. Le lait des Peuls sert à faire le fromage *wagashi*.\n- **Industrie** : transformation de l'anacarde à Tchamba et du soja ; exploitation du bois.\n- **Commerce** : marché de **Sokodé**, et celui de Sotouboua.\n- **Artisanat** : **tissage** de pagnes à Sokodé et dans les environs, broderie, cuir.\n- **Tourisme** : parc national **Fazao-Malfakassa**, le plus grand du Togo, avec antilopes, singes et quelques éléphants.\n\n## 2. La vie culturelle\n\n- **Gadao-Adossa** : fête des Tem à Sokodé.\n- **Fêtes musulmanes** : Tabaski et fin du ramadan, très suivies.\n- **Kilikpo** : fête des moissons à **Tchamba**.\n- **Cuisine** : igname pilée, *wassa-wassa* fait avec de la farine d'igname, fromage wagashi.\n\n## 3. Les problèmes\n\n- Déboisement et production de charbon de bois.\n- **Braconnage** dans le parc.\n- Feux de brousse.\n- Conflits entre éleveurs et cultivateurs.\n- Pistes rurales en mauvais état et manque d'eau potable.\n\n## 4. Des solutions\n\nReboisement, foyers améliorés, surveillance du parc avec les villages voisins, couloirs pour le bétail, usines de transformation.\n\n## À retenir\n\n- Igname, coton, anacarde et élevage.\n- Gadao-Adossa : la grande fête tem.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le plus grand parc du Togo est le parc … . La grande fête de Sokodé est … .",
+          "hint": "Relis la leçon.",
+          "solution": "Fazao-Malfakassa ; Gadao-Adossa.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le charbon",
+          "statement": "Pourquoi la production de charbon de bois est-elle un problème ? Propose une autre solution.",
+          "hint": "Combien d'arbres faut-il ?",
+          "solution": "On coupe beaucoup d'arbres, le sol se dégrade et les animaux perdent leur milieu. On peut utiliser des foyers améliorés, le gaz, et planter des arbres à croissance rapide.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'anacarde",
+          "statement": "Un producteur vend ses noix de cajou brutes 400 FCFA le kilo. Il faut environ 5 kg de noix brutes pour 1 kg d'amandes, vendues 4 000 FCFA. Que gagne-t-on à transformer ?",
+          "hint": "Compare la valeur de 5 kg bruts et de 1 kg d'amandes.",
+          "solution": "5 kg bruts : 2 000 FCFA. 1 kg d'amandes : 4 000 FCFA. On gagne 2 000 FCFA de plus, moins les frais de transformation. Cela crée aussi des emplois.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La région des Plateaux : présentation",
+      "theme": "Les régions économiques du Togo",
+      "summary": "La plus vaste région, entre montagnes vertes et plaines.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAutour de Kpalimé, l'air est frais, les cascades tombent dans la forêt et les papillons sont partout. Bienvenue dans les **Plateaux**.\n\n## 1. Localisation\n\nLimites : au nord, la **Centrale** ; au sud, la **Maritime** ; à l'est, le **Bénin** ; à l'ouest, le **Ghana**.\n\n## 2. Administration\n\n- Chef-lieu : **Atakpamé**\n- Superficie : environ **17 000 km²**. C'est la région la plus **vaste**.\n- Douze préfectures : **Ogou** (Atakpamé), **Anié**, **Est-Mono** (Elavagnon), **Haho** (Notsé), **Moyen-Mono** (Tohoun), **Kloto** (Kpalimé), **Agou** (Agou-Gadzépé), **Danyi** (Danyi-Apéyémé), **Kpélé** (Kpélé-Adéta), **Wawa** (Badou), **Akébou** (Kougnohou), **Amou** (Amlamé)\n\n## 3. Le milieu naturel\n\n- **Relief** : à l'ouest, montagnes et plateaux de **Danyi**, d'Akposso et de Kloto, avec le **mont Agou** (986 m), point culminant du Togo. À l'est, la plaine du **Mono**.\n- **Climat** : plus humide à l'ouest, avec de longues pluies ; à l'est, deux saisons des pluies au sud qui se rapprochent en une seule vers le nord.\n- **Cours d'eau** : le **Mono**, avec le barrage de **Nangbéto**, l'**Amou**, l'Ogou, l'Anié, le Haho.\n- **Végétation** : forêts à l'ouest, savane à l'est.\n\n## 4. Les sols\n\n- **À l'ouest** : sols profonds et fertiles, riches en humus, bons pour le café et le cacao.\n- **À l'est** : sols ferrugineux, moyennement fertiles, bons pour le maïs et le coton.\n- **Dans les vallées** : sols argileux, bons pour le riz.\n\n**Croquis :** trace le contour, colorie ces trois types de sols et place Atakpamé, Kpalimé, Badou et Notsé. Ajoute titre, légende, orientation et échelle.\n\n## 5. La population\n\nEnviron **1 636 000 habitants** en 2022, soit environ 96 habitants par km².\n\nPeuples : **Ewé**, **Akposso**, **Akébou**, **Ifè (Ana)**, Adja, et des Kabyè, Losso et autres venus travailler la terre.\n\n## À retenir\n\n- La plus vaste région, avec douze préfectures.\n- Mont Agou : 986 m.",
+      "exercises": [
+        {
+          "title": "Chefs-lieux",
+          "statement": "Associe : Kloto, Wawa, Haho, Ogou ; Notsé, Atakpamé, Kpalimé, Badou.",
+          "hint": "Relis la partie 2.",
+          "solution": "Kloto : Kpalimé. Wawa : Badou. Haho : Notsé. Ogou : Atakpamé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ouest et est",
+          "statement": "Compare l'ouest et l'est de la région : relief, sols, cultures.",
+          "hint": "Trois points de comparaison.",
+          "solution": "Ouest : montagnes, sols profonds et humides, café et cacao. Est : plaine, sols ferrugineux, maïs et coton.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pluie et montagne",
+          "statement": "Pourquoi pleut-il plus près des montagnes de Kpalimé que dans la plaine de Notsé ?",
+          "hint": "Que fait l'air humide quand il monte ?",
+          "solution": "L'air humide venu de la mer est obligé de monter le long des montagnes. En montant, il se refroidit, la vapeur se condense et il pleut.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La région des Plateaux : vie économique et culturelle",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Le grenier du Togo : café, cacao, coton et tourisme.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe chocolat commence ici, dans une cabosse de cacao cueillie près de Badou.\n\n## 1. Les activités économiques\n\n- **Cultures d'exportation** : **café** et **cacao** à l'ouest, **coton** à l'est, huile de palme.\n- **Cultures vivrières** : maïs, igname, manioc, riz, haricot, fruits et légumes. On l'appelle souvent le « grenier du Togo ».\n- **Élevage** : volailles, chèvres, moutons, porcs, bœufs à l'est.\n- **Énergie** : barrage hydroélectrique de **Nangbéto**, partagé avec le Bénin ; centrale solaire de **Blitta** juste au nord, dans la Centrale.\n- **Industrie** : égrenage du coton à Atakpamé et Notsé, transformation de fruits, de café et de cacao.\n- **Commerce** : marchés d'**Atakpamé**, de **Kpalimé**, d'**Anié** et de Notsé.\n- **Artisanat** : **Kpalimé** est connue pour la sculpture sur bois, la poterie, le batik et son centre artisanal.\n- **Tourisme** : mont **Agou**, cascades de **Womé**, **Kpimé** et **Akloa**, château Vial, vestiges de Notsé.\n\n## 2. La vie culturelle\n\n- **Agbogbo-Za** : fête historique des Ewé à **Notsé**, en septembre.\n- **Odon-Tsu** : fête de l'igname à Atakpamé.\n- **Ovazu** : fête des moissons des Akposso et Akébou.\n- **Danse** : le **tchébé**, sur échasses, près d'Atakpamé.\n- **Cuisine** : foufou d'igname ou de manioc, sauces aux légumes, riz de montagne.\n\n## 3. Les problèmes\n\n- **Déboisement** et sols appauvris.\n- Plantations de café et de cacao **vieillies** et prix qui changent beaucoup.\n- **Conflits fonciers** entre propriétaires et cultivateurs.\n- Villages de montagne difficiles d'accès.\n\n## 4. Des solutions\n\nReplanter, agroforesterie, transformer sur place, papiers clairs pour les terres, entretien des pistes, écotourisme.\n\n## À retenir\n\n- Café et cacao à l'ouest, coton à l'est.\n- Agbogbo-Za se fête à Notsé.",
+      "exercises": [
+        {
+          "title": "Vivrière ou d'exportation ?",
+          "statement": "a) cacao ; b) igname ; c) café ; d) riz.",
+          "hint": "Pour manger sur place ou vendre au loin ?",
+          "solution": "a) D'exportation ; b) vivrière ; c) d'exportation ; d) vivrière.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un prix qui change",
+          "statement": "Un planteur vend 200 kg de cacao. Une année, le prix est de 1 500 FCFA le kilo, l'année suivante de 1 000 FCFA. Combien perd-il ? Que peut-il faire ?",
+          "hint": "Calcule les deux recettes.",
+          "solution": "300 000 − 200 000 = 100 000 FCFA de moins. Il peut cultiver aussi des vivres, se regrouper en coopérative ou transformer une partie du cacao.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Protéger et produire",
+          "statement": "Comment produire du cacao sans détruire la forêt ?",
+          "hint": "Le cacaoyer aime l'ombre.",
+          "solution": "Avec l'agroforesterie : on plante les cacaoyers sous de grands arbres gardés ou replantés. Ils protègent le sol, donnent de l'ombre et parfois des fruits ou du bois.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La région Maritime : présentation",
+      "theme": "Les régions économiques du Togo",
+      "summary": "La côte, le lac et la capitale.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nElle est la plus petite région du Togo, mais près d'un Togolais sur deux y habite. Pourquoi ?\n\n## 1. Localisation\n\nLimites : au nord, les **Plateaux** ; au sud, l'**océan Atlantique** ; à l'est, le **Bénin** ; à l'ouest, le **Ghana**. La côte est longue d'environ **50 km**.\n\n## 2. Administration\n\n- Chef-lieu : **Tsévié**. **Lomé** est la capitale du pays.\n- Superficie : environ **6 100 km²**\n- Huit préfectures : **Golfe** (Lomé), **Agoè-Nyivé**, **Lacs** (Aného), **Bas-Mono** (Afagnan), **Vo** (Vogan), **Yoto** (Tabligbo), **Zio** (Tsévié), **Avé** (Kévé)\n\nLomé et ses environs forment le **Grand Lomé**, qui a sa propre organisation.\n\n## 3. Le milieu naturel\n\n- **Relief** : une côte basse et sableuse, des lagunes, puis un plateau peu élevé de **terre de barre**.\n- **Climat** : **quatre saisons**, deux des pluies (mars-juillet et septembre-octobre environ) et deux sèches. À Lomé, il pleut peu : moins de 1 000 mm par an.\n- **Végétation** : savane, cocotiers sur la côte, un peu de **mangrove** près d'Aného et du Mono.\n\n## 4. L'hydrographie\n\n- Le **Zio** et le **Haho** se jettent dans le **lac Togo**.\n- Le **Mono** forme la frontière avec le Bénin au sud et se jette dans la mer.\n- La lagune de Lomé et celle d'Aného.\n\n**Croquis :** trace le contour, puis en bleu le Zio, le Haho, le Mono, le lac Togo et l'océan. Place Lomé, Tsévié, Aného et Tabligbo. Ajoute titre, légende, orientation et échelle.\n\n## 5. La population\n\nEnviron **3 535 000 habitants** en 2022 avec le Grand Lomé, qui en compte à lui seul environ **2 188 000**. Densité : environ 580 habitants par km².\n\nPeuples : **Ewé**, **Guin (Mina)**, **Ouatchi**, et des personnes venues de tout le pays.\n\n## À retenir\n\n- La plus petite et la plus peuplée.\n- Zio et Haho se jettent dans le lac Togo.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Les deux rivières qui alimentent le lac Togo sont le … et le … . Le chef-lieu de la région est … .",
+          "hint": "Attention, ce n'est pas Lomé.",
+          "solution": "Zio ; Haho ; Tsévié.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une part de la population",
+          "statement": "Le Togo compte environ 8 095 000 habitants et la Maritime environ 3 535 000. Quel pourcentage ?",
+          "hint": "Partie ÷ total × 100.",
+          "solution": "3 535 000 ÷ 8 095 000 × 100 ≈ 43,7 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi ici ?",
+          "statement": "Donne trois raisons qui expliquent la forte population de cette région.",
+          "hint": "Port, emplois, études, administration.",
+          "solution": "Lomé est la capitale : administration, emplois, université et hôpitaux. Le port attire commerces et usines. Les transports y sont plus faciles. Beaucoup de jeunes viennent donc y vivre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La région Maritime : vie économique et culturelle",
+      "theme": "Les régions économiques du Togo",
+      "summary": "Port, industries, commerce, fêtes et défis.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDes navires géants accostent au **port de Lomé**. Leurs conteneurs partent ensuite vers le Burkina Faso, le Niger et le Mali.\n\n## 1. Les activités économiques\n\n- **Port autonome de Lomé** : port en **eau profonde**, l'un des plus importants d'Afrique de l'Ouest pour les conteneurs.\n- **Mines** : **phosphates** de Hahotoé et Kpogamé, **calcaire** de Tabligbo pour le ciment.\n- **Industrie** : ciment, boissons, alimentation, plastique, textile. La plateforme industrielle d'**Adétikopé** a ouvert en 2021.\n- **Commerce** : grand marché de Lomé (**Assigamé**), marchés de Vogan et de Tsévié. Les « **Nana Benz** » ont rendu célèbre la vente de pagnes.\n- **Agriculture** : maïs, manioc, haricot, légumes, palmier à huile, cocotier.\n- **Pêche** : en mer, dans le lac Togo et le Mono.\n- **Services** : banques, université, aéroport, tourisme.\n- **Sites** : plages, **Togoville**, Aného, maison des esclaves d'**Agbodrafo**, musée national.\n\n## 2. La vie culturelle\n\n- **Epe-Ekpe** : fête des Guin à **Glidji**, près d'Aného, en septembre, avec la prise de la **pierre sacrée**.\n- **Ayizan** : fête du haricot à **Tsévié**, en août.\n- **Danses** : agbadja, akpessè.\n- **Cuisine** : pâte de maïs, *akoumé* et *adémè*, *gboma dessi*, *ablo*, poisson frit.\n\n## 3. Les problèmes\n\n- **Érosion côtière** : la mer avance et détruit maisons et routes.\n- **Inondations** dans les quartiers bas de Lomé.\n- Déchets, embouteillages et pollution de l'air.\n- Chômage, logements chers, quartiers sans eau courante.\n- Terres agricoles remplacées par des maisons.\n\n## 4. Des solutions\n\nÉpis et digues, caniveaux entretenus, tri des déchets, transports en commun, respect des zones non constructibles, développement des autres villes du pays.\n\n## À retenir\n\n- Le port de Lomé est un moteur de l'économie.\n- Mer qui avance et inondations : deux grands défis.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : Hahotoé, Tabligbo, Glidji, Tsévié ; Ayizan, phosphates, Epe-Ekpe, calcaire.",
+          "hint": "Deux ressources et deux fêtes.",
+          "solution": "Hahotoé : phosphates. Tabligbo : calcaire. Glidji : Epe-Ekpe. Tsévié : Ayizan.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le port",
+          "statement": "Pourquoi le port de Lomé est-il utile au Burkina Faso, au Niger et au Mali ?",
+          "hint": "Regarde leur position.",
+          "solution": "Ces pays n'ont pas de côte. Leurs marchandises arrivent par la mer à Lomé, puis montent par la route.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La mer avance",
+          "statement": "Entre deux dates, la mer a avancé de 60 m en 12 ans dans un village. Calcule l'avancée moyenne par an. Une maison est à 40 m de l'eau : dans combien d'années sera-t-elle menacée si rien ne change ?",
+          "hint": "Divise, puis divise encore.",
+          "solution": "60 ÷ 12 = 5 m par an. 40 ÷ 5 = 8 ans. En réalité, l'avancée est irrégulière : une tempête peut l'accélérer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "course": {
+    "title": "SVT 5e",
+    "subjectCode": "SVT",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de SVT : 14 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La pollution par les déchets solides",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Identifier les polluants solides, leurs effets et les solutions.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nAprès une pluie à Lomé, la rue est inondée : le caniveau est bouché par des sachets. Un déchet mal jeté peut devenir une catastrophe.\n\n## 1. Les polluants solides\n\nUn **polluant** est une substance ou un objet qui dégrade le milieu et nuit aux êtres vivants.\n\n- Sachets, bouteilles et autres **plastiques**\n- **Piles, batteries** et accumulateurs usagés\n- **Vieux écrans** de télévision et d'ordinateur\n- **Résidus et poussières** des mines et carrières\n\n## 2. Leurs effets\n\n- Les plastiques empêchent l'eau de s'infiltrer et bouchent les caniveaux : **inondations**.\n- L'eau stagne dans les déchets : les **moustiques** s'y multiplient.\n- Les piles libèrent des **métaux toxiques** dans le sol et l'eau.\n- Les animaux avalent des sachets et meurent.\n- Les poussières abîment les poumons.\n\n## 3. Les solutions\n\n- **Réduire** : refuser les sachets inutiles, utiliser un panier et une gourde.\n- **Collecter et trier** les ordures.\n- **Recycler** le plastique et le métal.\n- **Composter** les restes de cuisine.\n- Choisir des matériaux **biodégradables**.\n- **Ne pas brûler** les plastiques : leur fumée est toxique.\n- Mettre les piles à part.\n\n## À retenir\n\n- Les plastiques bouchent, les piles empoisonnent.\n- Réduire, trier, recycler, ne pas brûler.",
+      "exercises": [
+        {
+          "title": "Trier",
+          "statement": "Biodégradable ou non ? a) feuille de bananier ; b) sachet ; c) pile ; d) épluchures.",
+          "hint": "Les êtres vivants du sol peuvent-ils le décomposer ?",
+          "solution": "a) Oui ; b) non ; c) non ; d) oui.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Relier",
+          "statement": "Explique le lien entre les sachets jetés dans la rue et le paludisme.",
+          "hint": "Où pondent les moustiques ?",
+          "solution": "Les sachets retiennent l'eau et bouchent les caniveaux. L'eau stagne, les moustiques y pondent et peuvent transmettre le paludisme.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan d'action",
+          "statement": "Propose trois actions pour ton quartier, en disant qui peut faire chacune.",
+          "hint": "Habitants, école, mairie.",
+          "solution": "Exemple : les habitants trient et utilisent des paniers ; l'école organise une journée de nettoyage ; la mairie place des bacs et assure le ramassage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La chaîne alimentaire",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Producteurs, consommateurs, décomposeurs et équilibre de la nature.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nL'herbe est mangée par le criquet, le criquet par le margouillat, le margouillat par l'épervier. Que se passe-t-il si les criquets disparaissent ?\n\n## 1. Une chaîne alimentaire\n\nC'est une suite d'êtres vivants où chacun est mangé par le suivant. La flèche veut dire « **est mangé par** ».\n\n**herbe → criquet → margouillat → épervier**\n\n## 2. Les maillons\n\n- **Producteurs** : les plantes vertes. Elles fabriquent leur matière avec de l'eau, des sels minéraux, du dioxyde de carbone et la lumière.\n- **Consommateurs** : 1er ordre, les herbivores ; 2e ordre, ceux qui mangent les herbivores ; 3e ordre, ceux qui mangent les précédents.\n- **Décomposeurs** : bactéries, champignons et petits animaux du sol. Ils transforment les restes et les cadavres en sels minéraux.\n\n## 3. Le réseau alimentaire\n\nUn animal mange souvent plusieurs aliments. Les chaînes se croisent et forment un **réseau trophique**.\n\n## 4. L'équilibre de la nature\n\nLes êtres vivants dépendent les uns des autres.\n\n- Si l'on tue tous les serpents, les souris se multiplient et mangent les récoltes.\n- Si les plantes disparaissent, tous les autres meurent.\n\nLa matière est **recyclée** : plantes → animaux → décomposeurs → sels minéraux → plantes.\n\n## À retenir\n\n- Une chaîne commence par un producteur.\n- Toucher un maillon, c'est toucher toute la chaîne.",
+      "exercises": [
+        {
+          "title": "Les maillons",
+          "statement": "Dans la chaîne maïs → poule → Homme, donne le producteur et les consommateurs avec leur ordre.",
+          "hint": "Qui fabrique sa propre matière ?",
+          "solution": "Producteur : le maïs. Consommateur de 1er ordre : la poule. Consommateur de 2e ordre : l'Homme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Construis une chaîne avec : grenouille, herbe, serpent, criquet.",
+          "hint": "Commence par la plante.",
+          "solution": "herbe → criquet → grenouille → serpent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prévoir",
+          "statement": "Dans un champ, un produit chimique tue tous les insectes. Quelles conséquences pour les margouillats, les éperviers et certaines fleurs ?",
+          "hint": "Pense aussi aux abeilles.",
+          "solution": "Les margouillats manquent de nourriture et diminuent. Les éperviers, qui les mangent, diminuent aussi. Les fleurs pollinisées par les insectes donnent moins de fruits et de graines.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'élevage des animaux",
+      "theme": "Les êtres vivants et leur environnement",
+      "summary": "Régimes alimentaires et choix d'un élevage selon la région.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn éleveur donne de l'herbe à ses poissons et de la viande à ses chèvres. Que va-t-il se passer ?\n\n## 1. Nourrir selon le régime\n\n- **Volailles** : graines, insectes, restes sains.\n- **Chèvres, moutons, bœufs** : herbe, feuilles, foin.\n- **Porcs** : restes d'aliments, son de céréales, végétaux.\n- **Lapins** : herbe tendre, foin, légumes. L'herbe trop mouillée peut les rendre malades.\n- **Poissons d'élevage** : débris végétaux, son, petits animaux comme les asticots.\n- **Abeilles** : nectar et pollen des fleurs.\n\n## 2. Choisir selon la région\n\n- **Savanes et Kara** : beaucoup d'herbe et d'espace, bons pour les bœufs, les moutons, les chèvres et les pintades.\n- **Près d'un cours d'eau ou d'un étang** : la **pisciculture**.\n- **Près des villes** : poulets de chair et œufs, faciles à vendre.\n- **Zones boisées et fleuries** : l'**apiculture**.\n\nL'élevage de porcs convient là où l'on consomme cette viande.\n\n## 3. Avant de se lancer\n\nCalcule les dépenses (animaux, abri, nourriture, soins) et les recettes attendues. **Bénéfice = recettes − dépenses.**\n\n## 4. Soigner\n\nAbri propre, eau propre, vaccins, animaux malades isolés, visites du vétérinaire. On ne donne pas d'antibiotiques sans son avis.\n\n## À retenir\n\n- La nourriture doit correspondre au régime de l'animal.\n- Un bon élevage est adapté à la région et au marché.",
+      "exercises": [
+        {
+          "title": "Quelle nourriture ?",
+          "statement": "Que donner : a) à des lapins ; b) à des poules ; c) à des chèvres ?",
+          "hint": "Pense à leur régime.",
+          "solution": "a) Herbe tendre, foin, légumes ; b) graines et restes sains ; c) herbe et feuilles.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer un bénéfice",
+          "statement": "Un élève aide à élever 20 poulets. Achat : 10 000 FCFA. Nourriture et soins : 30 000 FCFA. Deux poulets meurent. Les autres sont vendus 3 000 FCFA l'un. Quel est le bénéfice ?",
+          "hint": "Combien de poulets sont vendus ?",
+          "solution": "18 × 3 000 = 54 000 FCFA. Dépenses : 40 000 FCFA. Bénéfice : 14 000 FCFA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller",
+          "statement": "Un groupe de jeunes vit près d'une rivière, à 5 km d'un grand marché. Quel élevage lui conseilles-tu ? Donne deux raisons et une précaution.",
+          "hint": "Utilise l'eau et la proximité du marché.",
+          "solution": "La pisciculture : l'eau est proche et le poisson se vend vite au marché. Précaution : garder l'eau propre et protéger les étangs des inondations.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Une alimentation équilibrée",
+      "theme": "L'Homme et sa santé",
+      "summary": "Les groupes d'aliments, leur rôle et la composition d'un repas.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nManger de la pâte à tous les repas remplit le ventre. Mais est-ce suffisant pour grandir et rester en bonne santé ?\n\n## 1. Les aliments de chez nous\n\n- **Céréales** : maïs, riz, mil, sorgho, pain\n- **Tubercules** : igname, manioc, patate douce\n- **Légumineuses** : haricot, niébé, soja\n- **Graines oléagineuses** : arachide, sésame, noix de palme\n- **Viandes, poissons, œufs**\n- **Lait et produits laitiers**\n- **Fruits et légumes** : mangue, papaye, orange, gombo, adémè, tomate\n\n## 2. Leurs rôles\n\n- **Aliments de construction** : ils aident à grandir et à réparer le corps. Viande, poisson, œufs, lait, haricots, soja.\n- **Aliments énergétiques** : ils donnent de la force. Pâte, riz, igname, manioc, huile, arachide.\n- **Aliments protecteurs** : ils aident le corps à bien fonctionner et à résister aux maladies. Fruits et légumes.\n\nL'**eau** est indispensable. C'est la seule boisson dont le corps a besoin.\n\n## 3. Un repas équilibré\n\nOn associe au moins **un aliment de chaque groupe**.\n\n**Exemple.** Pâte de maïs, sauce adémè avec du poisson, une orange et de l'eau.\n\nLes besoins changent avec l'âge et l'activité. Un enfant a besoin de beaucoup d'aliments de construction. Un travailleur de force a besoin de plus d'énergie.\n\n## 4. Mal nourri\n\nUn manque prolongé d'aliments de construction ou d'énergie peut provoquer de graves maladies chez l'enfant. L'excès de sucre, de sel et de gras est aussi mauvais. On peut bien manger à petit prix : les haricots et le soja peuvent remplacer une partie de la viande.\n\n## À retenir\n\n- Construire, donner de l'énergie, protéger.\n- Un bon repas est varié.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Construction, énergie ou protection ? a) œuf ; b) riz ; c) papaye ; d) niébé.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Construction ; b) énergie ; c) protection ; d) construction.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter un repas",
+          "statement": "Un repas contient du riz et de l'huile. Que manque-t-il ? Propose deux ajouts de chez nous.",
+          "hint": "Cherche les groupes absents.",
+          "solution": "Il manque des aliments de construction et de protection. Par exemple des haricots ou du poisson, et une sauce de légumes ou une mangue.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Petit budget",
+          "statement": "Une famille ne peut pas acheter de viande chaque jour. Comment peut-elle garder des repas équilibrés ?",
+          "hint": "Quels aliments de construction sont moins chers ?",
+          "solution": "Elle peut utiliser haricot, niébé, soja, arachide, œufs ou petits poissons, avec des légumes-feuilles et des fruits de saison.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Une maladie parasitaire : l'ascaridiose",
+      "theme": "L'Homme et sa santé",
+      "summary": "Le ver ascaris, son cycle, les signes et la prévention.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn enfant a souvent mal au ventre et maigrit. À l'examen des selles, l'infirmier voit des œufs de vers.\n\n## 1. Les maladies parasitaires\n\nUn **parasite** vit aux dépens d'un autre être vivant, son **hôte**. Exemples de maladies parasitaires : ascaridiose, paludisme, amibiase, bilharziose, filariose, ténia. Le **ver de Guinée** a été éliminé du Togo.\n\n## 2. L'ascaris\n\nC'est un long ver rond et blanchâtre qui vit dans l'intestin. Il peut mesurer de 15 à 35 cm environ.\n\n**Son cycle :**\n\n1. Une personne avale des **œufs** avec des aliments, de l'eau ou des mains sales.\n2. Dans l'intestin, les **larves** sortent des œufs.\n3. Elles passent dans le sang et gagnent les **poumons**.\n4. Elles remontent dans la gorge et sont avalées.\n5. Elles deviennent adultes dans l'intestin et pondent. Les œufs sortent avec les selles.\n\n## 3. Les signes\n\nToux sèche au passage dans les poumons, nausées, vomissements, douleurs au ventre, perte d'appétit, fatigue. En cas de signes, on va au **centre de santé** : il existe des médicaments efficaces.\n\n## 4. La prévention\n\n- Se laver les mains au savon avant de manger et après les toilettes.\n- Laver soigneusement fruits et légumes.\n- Boire de l'eau potable, sinon la faire **bouillir**.\n- Utiliser des **latrines**.\n- Ne pas utiliser de selles humaines fraîches comme engrais.\n- Prendre le déparasitant donné par les agents de santé.\n\n## À retenir\n\n- On attrape l'ascaris par la bouche, à cause de la saleté.\n- Mains propres, latrines, eau potable.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) L'ascaris est un insecte. b) On l'attrape en avalant ses œufs. c) Les latrines aident à l'éviter.",
+          "hint": "Relis le cycle.",
+          "solution": "a) Faux, c'est un ver ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer la toux",
+          "statement": "Pourquoi une personne qui a un ver de l'intestin peut-elle tousser ?",
+          "hint": "Suis le trajet des larves.",
+          "solution": "Les larves passent par les poumons avant de revenir dans l'intestin. Elles y provoquent une toux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Couper le cycle",
+          "statement": "Trouve deux endroits du cycle où l'on peut arrêter la maladie et dis comment.",
+          "hint": "La sortie des œufs et leur entrée.",
+          "solution": "À la sortie : utiliser des latrines pour que les œufs n'aillent pas dans le sol. À l'entrée : se laver les mains et laver les aliments pour ne pas avaler d'œufs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le VIH/SIDA et les maladies opportunistes",
+      "theme": "L'Homme et sa santé",
+      "summary": "Ce que fait le virus, les risques, le dépistage et le respect.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 6e, tu as appris comment le VIH se transmet. Mais pourquoi une personne non soignée attrape-t-elle beaucoup de maladies ?\n\n## 1. Ce que fait le VIH\n\nLe **VIH** attaque des globules blancs, les cellules qui défendent le corps. Sans traitement, les défenses s'affaiblissent peu à peu.\n\nDes microbes qu'un corps en bonne santé combat facilement provoquent alors des **maladies opportunistes** : tuberculose, diarrhées prolongées, infections de la peau et des poumons. On parle de **SIDA** à ce stade.\n\nSignes possibles : amaigrissement, fièvre et diarrhée qui durent, toux, fatigue. Ces signes existent aussi dans d'autres maladies : seul un **test** permet de savoir.\n\n## 2. La transmission\n\n- Voie sexuelle\n- Voie sanguine\n- De la mère à l'enfant\n\n**Comportements à risque** : rapport sexuel non protégé, réutilisation de lames, d'aiguilles ou de seringues, contact avec du sang sans gants, partenaires multiples, drogues injectées.\n\n## 3. Le dépistage et le traitement\n\nLe test est simple. Les résultats sont confidentiels, et un agent de santé explique la suite.\n\nLes médicaments **antirétroviraux** bloquent la multiplication du virus. Pris chaque jour, ils protègent les défenses. Quand le virus devient indétectable dans le sang, la personne ne le transmet plus par voie sexuelle.\n\n## 4. Vivre ensemble\n\nUne personne qui vit avec le VIH peut étudier, travailler et avoir une famille. La rejeter est injuste et l'empêche de se soigner.\n\n## À retenir\n\n- Maladie opportuniste : elle profite de défenses affaiblies.\n- Un traitement pris tôt et chaque jour change tout.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le VIH attaque les cellules de … du corps. Les maladies qui en profitent sont dites … .",
+          "hint": "Deux mots de la partie 1.",
+          "solution": "Défense ; opportunistes.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bien portant ?",
+          "statement": "Un homme se sent en pleine forme et dit : « Je n'ai pas le VIH. » Peut-il en être sûr ?",
+          "hint": "Y a-t-il toujours des signes ?",
+          "solution": "Non. On peut porter le virus des années sans signe. Seul un test le dit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un soin à la maison",
+          "statement": "Un barbier du quartier utilise la même lame pour tous ses clients. Quels risques et quelles solutions ?",
+          "hint": "Pense au sang.",
+          "solution": "Une lame peut porter du sang et transmettre le VIH ou l'hépatite B. Il faut une lame neuve pour chaque client, ou apporter la sienne.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'absorption de l'eau et des sels minéraux",
+      "theme": "Nutrition et alimentation des êtres vivants",
+      "summary": "Les besoins des plantes, les poils absorbants et la circulation de la sève.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUne plante oubliée sans eau pendant quelques jours se fane. Arrosée à temps, elle se redresse. Par où l'eau est-elle entrée ?\n\n## 1. Les besoins d'une plante verte\n\nEau, sels minéraux, dioxyde de carbone, lumière et une température convenable.\n\n## 2. L'expérience\n\nOn prend deux jeunes plantes identiques.\n\n- Plante A : racines dans l'eau. Elle reste en bonne santé.\n- Plante B : racines hors de l'eau. Elle se fane puis meurt.\n\n**Conclusion.** La plante a besoin d'eau et l'absorbe par ses **racines**.\n\nSi l'on place seulement la pointe d'une racine dans l'eau, ou seulement la zone des poils, on constate que l'eau entre surtout par la **zone pilifère**.\n\n## 3. Les poils absorbants\n\nLa **zone pilifère** porte des milliers de **poils absorbants**, très fins. Ils entourent les grains du sol et absorbent l'eau et les sels minéraux. Ils sont fragiles : on repique une jeune plante avec sa motte de terre.\n\n## 4. La circulation\n\n- **La sève brute** : eau et sels minéraux. Elle monte des racines aux feuilles par le **xylème**.\n- **La sève élaborée** : eau et sucres fabriqués par les feuilles. Elle va vers toute la plante par le **phloème**.\n\n**Expérience.** Place une fleur blanche dans de l'eau colorée. Après quelques heures, les pétales se colorent : l'eau est montée par la tige.\n\n## 5. Cultiver\n\nPour un jardin : sol meuble, compost, arrosage tôt le matin ou le soir, désherbage, espace entre les plants.\n\n## À retenir\n\n- L'eau entre par les poils absorbants.\n- Sève brute : vers le haut. Sève élaborée : vers toute la plante.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie : xylème, phloème ; sève brute, sève élaborée.",
+          "hint": "Laquelle vient des racines ?",
+          "solution": "Xylème : sève brute. Phloème : sève élaborée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Repiquer",
+          "statement": "Pourquoi vaut-il mieux repiquer une tomate avec sa motte de terre, le soir ?",
+          "hint": "Pense aux poils absorbants et à la chaleur.",
+          "solution": "La motte protège les poils absorbants, fragiles. Le soir, il fait moins chaud et la plante perd moins d'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Imaginer une expérience",
+          "statement": "Comment prouver qu'une plante a besoin de sels minéraux, et pas seulement d'eau ?",
+          "hint": "Change une seule chose entre deux plantes.",
+          "solution": "On cultive deux plantes identiques dans les mêmes conditions : l'une avec de l'eau distillée, l'autre avec de l'eau contenant des sels minéraux. Si la première pousse mal, les sels minéraux sont nécessaires.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La photosynthèse",
+      "theme": "Nutrition et alimentation des êtres vivants",
+      "summary": "Comment les plantes vertes fabriquent leur matière.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn manguier ne mange pas. Pourtant, il devient énorme et donne des fruits sucrés. D'où vient toute cette matière ?\n\n## 1. Définition\n\nLa **photosynthèse** est la fabrication de matière organique (sucres, **amidon**) par les plantes vertes, grâce à la **lumière**.\n\n**eau + dioxyde de carbone → sucres + dioxygène**, avec la lumière et la chlorophylle\n\nLa **chlorophylle** est la substance verte des feuilles. Elle capte la lumière.\n\n## 2. Mettre l'amidon en évidence\n\nL'**eau iodée** devient **bleu foncé** au contact de l'amidon.\n\n1. On cache une partie d'une feuille avec du papier noir et on laisse la plante au soleil.\n2. Le professeur décolore la feuille dans de l'alcool chaud, chauffé au **bain-marie, jamais directement sur une flamme** car l'alcool s'enflamme.\n3. On ajoute de l'eau iodée.\n\n**Résultat.** La partie éclairée devient bleu foncé, la partie cachée non. **Il faut de la lumière.**\n\nAvec une feuille à taches blanches, seules les parties vertes bleuissent : **il faut de la chlorophylle**.\n\n## 3. Les conditions\n\nLumière, eau, dioxyde de carbone, chlorophylle, sels minéraux et température convenable.\n\n## 4. Photosynthèse et respiration\n\nLa plante **respire** jour et nuit, comme nous. Le jour, à la lumière, la photosynthèse l'emporte : la plante rejette plus de dioxygène qu'elle n'en utilise.\n\n## 5. L'intérêt des plantes vertes\n\n- Elles produisent du dioxygène et absorbent du dioxyde de carbone.\n- Elles sont le début des chaînes alimentaires.\n- Elles donnent du bois, des fibres et des remèdes.\n- Elles protègent le sol et influencent le climat.\n\n## À retenir\n\n- Lumière + chlorophylle + eau + dioxyde de carbone → matière organique et dioxygène.\n- L'eau iodée révèle l'amidon.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Pour la photosynthèse, la plante utilise de l'…, du … de carbone et de la … . Elle rejette du … .",
+          "hint": "Relis le bilan.",
+          "solution": "eau ; dioxyde ; lumière ; dioxygène.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Une plante reste 3 jours dans le noir. On teste une feuille à l'eau iodée : elle ne bleuit pas. Explique.",
+          "hint": "D'où vient l'amidon ?",
+          "solution": "Sans lumière, la plante ne fabrique plus d'amidon. Elle a utilisé celui qu'elle avait en réserve.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le jardin à l'ombre",
+          "statement": "Mawuli cultive des tomates sous un grand manguier. Elles restent petites. Propose une explication et une solution.",
+          "hint": "Que manque-t-il ?",
+          "solution": "Le manguier cache la lumière et prend aussi de l'eau et des sels minéraux. La photosynthèse est faible. Il faut installer les tomates dans un endroit ensoleillé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La reproduction sexuée chez les animaux et les végétaux",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Gamètes, fécondation, fleurs, graines et spores.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne chatte a des petits, un haricot donne des graines. Ces deux êtres vivants si différents ont un point commun : la **fécondation**.\n\n## 1. Définition\n\nLa **reproduction sexuée** fait intervenir deux cellules reproductrices, les **gamètes**, l'une mâle et l'autre femelle. Leur union, la **fécondation**, donne un **œuf** (ou cellule-œuf).\n\n## 2. Chez les animaux\n\n- Gamète mâle : **spermatozoïde**. Gamète femelle : **ovule**.\n- Le plus souvent, il y a des mâles et des femelles.\n- Certains animaux sont **hermaphrodites** : ils ont les deux sexes, comme l'escargot et le ver de terre. Ils s'accouplent quand même à deux.\n\n**Étapes :** production des gamètes, accouplement ou ponte, fécondation, développement de l'œuf, jeune, adulte.\n\n## 3. Chez les plantes à fleurs\n\n- **Étamines** : organes mâles. Elles produisent le **pollen**.\n- **Pistil** : organe femelle. Il contient les **ovules**.\n\n**Étapes :**\n\n1. **Pollinisation** : le vent, les insectes ou l'eau transportent le pollen sur le pistil.\n2. **Fécondation**.\n3. L'ovule devient une **graine** et l'ovaire devient un **fruit**.\n4. **Germination** : avec de l'eau, de l'air et une bonne température, la graine donne une nouvelle plante.\n\n## 4. Chez les plantes sans fleurs\n\nLes **fougères** et les mousses n'ont ni fleurs ni graines. Elles se dispersent par des **spores**, visibles sous les feuilles de fougère. La spore germe et donne une petite plante qui produit les gamètes.\n\n## À retenir\n\n- Gamète mâle + gamète femelle → œuf.\n- La fleur donne le fruit, l'ovule donne la graine.",
+      "exercises": [
+        {
+          "title": "Mâle ou femelle ?",
+          "statement": "a) ovule ; b) pollen ; c) spermatozoïde ; d) pistil ; e) étamine.",
+          "hint": "Cinq mots, deux colonnes.",
+          "solution": "Mâle : pollen, spermatozoïde, étamine. Femelle : ovule, pistil.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "Fruit, germination, pollinisation, fleur, fécondation.",
+          "hint": "Tout commence par la fleur.",
+          "solution": "Fleur, pollinisation, fécondation, fruit, germination.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sans abeilles",
+          "statement": "Un agriculteur constate que ses courges fleurissent, mais donnent peu de fruits depuis que les abeilles ont disparu. Explique et propose deux solutions.",
+          "hint": "Quel est le rôle de l'abeille ?",
+          "solution": "Les abeilles transportent le pollen. Sans elles, il y a moins de fécondations, donc moins de fruits. Solutions : réduire les insecticides, installer des ruches, ou polliniser à la main avec un pinceau.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Les grossesses précoces",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Causes, conséquences et prévention.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans une classe, une élève de 15 ans ne revient pas après les vacances : elle est enceinte. Que s'est-il passé, et comment éviter cette situation ?\n\n## 1. Définition et causes\n\nUne grossesse est **précoce** quand elle survient chez une adolescente dont le corps n'a pas fini de grandir.\n\n- **Cause directe** : un rapport sexuel non protégé.\n- **Causes indirectes** : manque d'information, pauvreté, pression d'un camarade ou d'un adulte, promesses de cadeaux, violences, mariage d'enfant.\n\nUne grossesse peut survenir **dès le premier rapport**.\n\n## 2. Les conséquences\n\n- **Pour la mère** : complications pendant la grossesse et l'accouchement, parfois très graves.\n- **Pour l'enfant** : naissance trop tôt, petit poids, risque de décès.\n- **Pour la vie sociale** : études interrompues, difficultés d'argent, rejet.\n\nLe garçon est **autant responsable** que la fille.\n\n## 3. La prévention\n\n- L'abstinence est le moyen le plus sûr.\n- S'informer auprès d'un agent de santé, d'un enseignant ou d'un parent.\n- Savoir dire **non**, et respecter le non de l'autre.\n- Refuser les cadeaux donnés en échange de quelque chose.\n- Un agent de santé peut expliquer les moyens de contraception.\n\n## 4. Demander de l'aide\n\nUn adulte qui a un rapport sexuel avec un enfant commet un **crime ou un délit puni par la loi**, même s'il est enseignant ou parent. La victime n'est jamais coupable. Parles-en à un adulte de confiance ou à un centre de santé.\n\nUne élève enceinte a le droit d'être soignée, soutenue et de **reprendre ses études**.\n\n## À retenir\n\n- La prévention concerne les filles **et** les garçons.\n- Dire non, s'informer, demander de l'aide.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) On ne peut pas être enceinte dès le premier rapport. b) Le garçon est aussi responsable. c) Une élève enceinte doit abandonner l'école.",
+          "hint": "Relis les parties 1, 2 et 4.",
+          "solution": "a) Faux ; b) vrai ; c) faux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer",
+          "statement": "Santé ou vie sociale ? a) accouchement difficile ; b) arrêt des études ; c) bébé né trop tôt ; d) rejet par la famille.",
+          "hint": "Le corps ou la vie avec les autres ?",
+          "solution": "Santé : a) et c). Vie sociale : b) et d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aider une amie",
+          "statement": "Un homme offre un téléphone à ton amie et lui demande de « venir le remercier chez lui ». Que lui conseilles-tu ?",
+          "hint": "Que cache peut-être ce cadeau ?",
+          "solution": "Refuser le cadeau et ne pas y aller, surtout pas seule. En parler tout de suite à un parent ou à un adulte de confiance. Elle n'a rien fait de mal.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La reproduction asexuée",
+      "theme": "Reproduction des êtres vivants",
+      "summary": "Division cellulaire, bouturage, marcottage, drageonnage et greffage.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nOn plante un morceau de tige de manioc et on obtient un nouveau pied de manioc, sans graine. Comment est-ce possible ?\n\n## 1. Définition\n\nLa **reproduction asexuée** se fait **sans gamètes ni fécondation**, à partir d'un seul parent. Les descendants ressemblent beaucoup au parent.\n\n## 2. Chez certains êtres microscopiques\n\nL'**amibe** et la paramécie sont formées d'une seule cellule. Elles se divisent en **deux**, puis en quatre, puis en huit. Le programme les classe avec les animaux ; les scientifiques les appellent aujourd'hui des **protistes**.\n\n## 3. Chez les plantes : la multiplication végétative\n\n- **Bouturage** : on plante un morceau de tige. Manioc, canne à sucre.\n- **Par tubercule** : on plante un morceau d'igname qui porte un bourgeon.\n- **Drageonnage** : on sépare un rejet qui pousse au pied de la plante. Bananier, ananas.\n- **Marcottage** : on enterre une tige encore attachée. Elle fait des racines, puis on la sépare. La patate douce fait souvent des racines sur ses tiges couchées.\n- **Greffage** : on fixe un **greffon**, d'une variété à bons fruits, sur un **porte-greffe** robuste de la même famille. Manguier, oranger.\n\n## 4. Avantages et limites\n\n- **Avantages** : rapide, on garde les qualités du parent, fruits plus tôt.\n- **Limites** : toutes les plantes se ressemblent, donc une même maladie peut toutes les détruire.\n\n## 5. Faire une bouture de manioc\n\n1. Choisis une tige saine et mûre.\n2. Coupe un morceau d'environ 20 cm avec plusieurs bourgeons.\n3. Plante-le incliné, bourgeons vers le haut, dans un sol meuble et humide.\n\n## À retenir\n\n- Asexuée : un seul parent, pas de gamètes.\n- Bouturage, drageonnage, marcottage, greffage.",
+      "exercises": [
+        {
+          "title": "La bonne technique",
+          "statement": "a) un morceau de tige de manioc ; b) un rejet de bananier ; c) un greffon de manguier sur un autre manguier.",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Bouturage ; b) drageonnage ; c) greffage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Une amibe se divise en deux toutes les 24 heures. Combien y en a-t-il après 5 jours ?",
+          "hint": "On double chaque jour.",
+          "solution": "2, 4, 8, 16, 32 : il y en a 32.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Risque",
+          "statement": "Un paysan plante tout son champ avec des boutures d'un seul pied de manioc. Quel est l'avantage ? Quel est le danger ? Que lui conseilles-tu ?",
+          "hint": "Tous les plants se ressemblent.",
+          "solution": "Avantage : tous auront les qualités du pied choisi. Danger : s'il est sensible à une maladie, tout le champ peut être perdu. Conseil : planter plusieurs variétés saines.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Le sol et ses caractéristiques",
+      "theme": "Géodynamique et géologie du Togo",
+      "summary": "Types de sols et propriétés.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nAprès la pluie, la cour en sable sèche vite. Le terrain d'argile reste plein de boue. Pourquoi ?\n\n## 1. Les types de sols\n\n- **Sableux** : gros grains, clair, meuble. L'eau passe vite.\n- **Argileux** : grains très fins, collant quand il est mouillé, dur et fendu quand il est sec. L'eau passe mal.\n- **Limoneux** : grains moyens, doux au toucher, souvent fertile.\n- **Latéritique** : rouge, riche en fer, parfois en cuirasse très dure.\n- **Humifère** : sombre, riche en humus, meuble et fertile.\n\n## 2. Les propriétés\n\n- **Texture** : taille des grains.\n- **Porosité** : espaces entre les grains.\n- **Perméabilité** : facilité avec laquelle l'eau traverse.\n- **Capacité de rétention** : quantité d'eau que le sol garde.\n- **Teneur en humus** : part de matière organique décomposée.\n\n## 3. Comparer deux sols\n\n1. Coupe deux bouteilles identiques, bouche le goulot avec du coton et retourne-les.\n2. Mets la même masse de sable sec dans l'une, d'argile sèche dans l'autre.\n3. Verse 100 mL d'eau dans chacune.\n4. Après 10 minutes, mesure l'eau recueillie.\n\n**Exemple de résultat.** Sable : 75 mL recueillis, donc 25 mL retenus. Argile : 15 mL recueillis, donc 85 mL non passés. Le sable est plus **perméable**, l'argile **retient** plus.\n\n## 4. Le sol et les plantes\n\n- Arachide, manioc, carotte : sols légers et meubles.\n- Riz : sols argileux qui gardent l'eau.\n- Cocotier : sols sableux de la côte.\n\nOn peut améliorer un sol : c'est l'**amendement**.\n\n## À retenir\n\n- Sable : perméable. Argile : retient l'eau.\n- L'humus rend le sol fertile.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "a) Rouge et dur, riche en fer. b) Collant quand il est mouillé. c) Sombre et fertile. d) L'eau le traverse très vite.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Latéritique ; b) argileux ; c) humifère ; d) sableux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "On verse 200 mL d'eau sur un sol et on recueille 130 mL. Quelle quantité d'eau est retenue ? Quel pourcentage ?",
+          "hint": "Eau versée moins eau recueillie.",
+          "solution": "200 − 130 = 70 mL. 70 ÷ 200 × 100 = 35 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir un terrain",
+          "statement": "Abla veut cultiver du riz et des arachides. Elle a un terrain argileux et un terrain sableux enrichi de compost. Que lui conseilles-tu ?",
+          "hint": "Les gousses d'arachide se forment sous la terre.",
+          "solution": "Le riz sur le terrain argileux, qui garde l'eau. Les arachides sur le terrain sableux et meuble : les gousses s'y développent et s'arrachent facilement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "La dégradation des sols",
+      "theme": "Géodynamique et géologie du Togo",
+      "summary": "Le rôle du climat et de l'Homme, et la protection.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn champ donnait dix sacs de maïs. Dix ans plus tard, il en donne quatre. Le sol s'est **dégradé**.\n\n## 1. L'action du climat\n\n**L'eau**\n\n- La pluie violente casse les mottes.\n- Le **ruissellement** emporte la terre et creuse des ravins.\n- Le **lessivage** entraîne les sels minéraux en profondeur, loin des racines.\n\n**Le vent** balaie les grains fins d'un sol sec et nu : c'est la **déflation**.\n\n## 2. L'action de l'Homme\n\n- **Déboisement** : plus de racines pour retenir la terre.\n- **Feux de brousse tardifs** : ils détruisent l'humus et les petits êtres vivants.\n- **Surpâturage** : l'herbe est rasée, le sol est tassé.\n- **Mauvaises pratiques** : cultiver toujours la même plante, labourer dans le sens de la pente, abuser de produits chimiques.\n- **Mines et carrières** : phosphates, calcaire, fer. Le sol est enlevé et doit être restauré.\n\n## 3. Protéger\n\n- **Reboiser** et couvrir le sol avec des plantes.\n- **Agroforesterie** : associer arbres et cultures.\n- **Terrasses** et cordons de pierres sur les pentes.\n- **Rotation** des cultures.\n- Éviter les feux tardifs et limiter le nombre d'animaux.\n- Remettre en état les sites miniers.\n\n## À retenir\n\n- L'eau et le vent agissent surtout sur un sol **nu**.\n- Couvrir le sol, c'est le protéger.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) L'eau entraîne les sels minéraux en profondeur. b) Le vent emporte les grains fins. c) L'eau coule à la surface.",
+          "hint": "Trois mots de la partie 1.",
+          "solution": "a) Lessivage ; b) déflation ; c) ruissellement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi les feux de brousse rendent-ils le sol moins fertile à long terme ?",
+          "hint": "Que deviennent l'humus et la couverture végétale ?",
+          "solution": "Le feu détruit la matière organique et les êtres vivants du sol. Le sol reste nu : la pluie et le vent l'emportent ensuite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sensibiliser",
+          "statement": "Écris un message de 3 phrases pour les habitants d'un village qui brûle ses champs chaque année.",
+          "hint": "Un fait, une conséquence, une solution.",
+          "solution": "Exemple : « Le feu nettoie vite, mais il brûle la richesse de notre terre. Chaque année, nos récoltes diminuent. Laissons les herbes coupées sur le sol : elles le nourrissent et le protègent. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Les sols en agriculture",
+      "theme": "Géodynamique et géologie du Togo",
+      "summary": "Associer cultures et sols, et améliorer la fertilité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux voisins cultivent le même maïs. L'un récolte deux fois plus que l'autre. Son secret : il nourrit son sol.\n\n## 1. Les cultures\n\n- **Vivrières** (pour se nourrir) : maïs, sorgho, mil, igname, manioc, haricot, légumes.\n- **D'exportation** (pour vendre à l'étranger) : café, cacao, coton, anacarde, soja, palmier à huile.\n\nAu Togo, le café et le cacao poussent surtout dans les montagnes humides des **Plateaux**, le coton dans plusieurs régions, du nord aux Plateaux.\n\n## 2. Sols favorables et défavorables\n\n- **Favorables** : profonds, meubles, riches en humus.\n- **Défavorables** : pauvres en humus, lessivés, très durs ou trop argileux.\n\n## 3. Améliorer le sol\n\n- **Fumier** : excréments d'animaux et litière.\n- **Compost** : déchets végétaux décomposés.\n- **Engrais vert** : plante que l'on enfouit pour nourrir le sol.\n- **Paillage** : paille sur le sol. Il garde l'humidité et freine les mauvaises herbes.\n- **Légumineuses** (niébé, soja, arachide) : elles enrichissent le sol en **azote**.\n- **Rotation** : maïs une année, niébé l'année suivante.\n\nDes **semences sélectionnées** donnent aussi de meilleures récoltes. Les engrais chimiques s'utilisent avec mesure : l'excès pollue l'eau.\n\n## 4. Faire du compost\n\n1. Creuse une fosse à l'ombre.\n2. Alterne couches de paille, de déchets verts et de fumier.\n3. Arrose et couvre.\n4. Retourne le tas toutes les 2 à 3 semaines.\n5. Après quelques mois, il est sombre et sent la terre : il est prêt.\n\nPas de plastique, de verre ni de piles dans le compost.\n\n## À retenir\n\n- Un sol cultivé doit être nourri.\n- Compost, fumier, paillage, légumineuses et rotation.",
+      "exercises": [
+        {
+          "title": "Vivrière ou d'exportation ?",
+          "statement": "a) igname ; b) cacao ; c) coton ; d) mil.",
+          "hint": "Nourrir la famille ou vendre à l'étranger ?",
+          "solution": "a) Vivrière ; b) d'exportation ; c) d'exportation ; d) vivrière.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rotation",
+          "statement": "Pourquoi est-il utile de cultiver du niébé après du maïs ?",
+          "hint": "Que fait une légumineuse ?",
+          "solution": "Le maïs prend beaucoup d'azote. Le niébé, une légumineuse, en apporte au sol. La récolte suivante sera meilleure.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un plan pour Yawo",
+          "statement": "Yawo a un sol pauvre et peu d'argent, mais il a cinq chèvres et beaucoup de paille. Propose-lui un plan sur un an.",
+          "hint": "Utilise ce qu'il a déjà.",
+          "solution": "Ramasser le fumier des chèvres et la paille pour faire du compost en saison sèche. L'étaler avant les semis. Pailler le sol. Associer maïs et niébé, et garder les restes de récolte pour le prochain compost.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

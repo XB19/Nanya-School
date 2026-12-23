@@ -5,12 +5,19 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 
 | Fichier | Cours | Leçons | Exercices |
 |---|---|---|---|
+| `anglais-5e.json` | Anglais 5e | 18 | 54 |
 | `anglais-6e.json` | Anglais 6e | 19 | 57 |
+| `geographie-5e.json` | Géographie 5e | 10 | 30 |
 | `geographie-6e.json` | Géographie 6e | 8 | 24 |
+| `histoire-5e.json` | Histoire 5e | 8 | 24 |
 | `histoire-6e.json` | Histoire 6e | 9 | 27 |
+| `maths-5e.json` | Mathématiques 5e | 17 | 51 |
 | `maths-6e.json` | Mathématiques 6e | 16 | 64 |
+| `physique-chimie-5e.json` | Physique-Chimie 5e | 11 | 33 |
 | `physique-chimie-6e.json` | Physique-Chimie 6e | 10 | 30 |
+| `svt-5e.json` | SVT 5e | 14 | 42 |
 | `svt-6e.json` | SVT 6e | 12 | 36 |
+| `technologie-5e.json` | Technologie 5e | 7 | 21 |
 | `technologie-6e.json` | Technologie 6e | 9 | 27 |
 
 `importer-cours.mjs` importe les cours par l'API, en **brouillon**. Un cours qui existe déjà est ignoré.

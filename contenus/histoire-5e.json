@@ -1,0 +1,258 @@
+{
+  "course": {
+    "title": "Histoire 5e",
+    "subjectCode": "HG",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel d'histoire : 8 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Naissance et développement du christianisme et de l'islam",
+      "theme": "Les mutations religieuses",
+      "summary": "Les origines, les croyances et l'expansion de deux grandes religions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans ton quartier, il y a peut-être une église et une mosquée. Où et quand ces deux religions sont-elles nées ? L'historien décrit ce que les croyants disent de leur foi et ce que les sources permettent d'établir.\n\n## 1. Le christianisme : les origines\n\nIl naît au **Ier siècle** en **Palestine**, alors sous domination romaine, dans le milieu du **judaïsme**.\n\n- **Jésus** parcourt le pays avec ses disciples. Il enseigne l'amour de Dieu et du prochain.\n- Vers l'an 30, il est condamné et crucifié à **Jérusalem**.\n- Pour les chrétiens, il est le **Fils de Dieu** et il est **ressuscité**.\n\n## 2. Croyances et pratiques chrétiennes\n\n- Livre sacré : la **Bible** (Ancien et Nouveau Testament).\n- Les **dix commandements**.\n- Le **baptême**, qui marque l'entrée dans la communauté.\n- Le **carême**, temps de prière et de jeûne avant Pâques.\n\n## 3. Son évolution\n\n- Les apôtres, dont **Pierre** et **Paul**, diffusent le message.\n- Les chrétiens sont parfois **persécutés** dans l'Empire romain.\n- En **313**, l'empereur **Constantin** autorise le christianisme (édit de Milan).\n- En **380**, l'empereur Théodose en fait la religion officielle.\n- L'Église s'organise avec le pape, les évêques et les prêtres.\n\n## 4. L'islam : les origines\n\nIl naît au **VIIe siècle** en **Arabie**.\n\n- **Mahomet (Muhammad)** naît à **La Mecque** vers 570.\n- Vers 610, selon les musulmans, il reçoit la **révélation** de Dieu.\n- En **622**, il part pour **Médine** : c'est l'**Hégire**, début du calendrier musulman.\n- En 630, il revient à La Mecque. Il meurt en 632.\n\n## 5. Croyances et pratiques musulmanes\n\n**Islam** veut dire « soumission à Dieu ». Le livre sacré est le **Coran**, divisé en 114 **sourates**.\n\n**Les cinq piliers :** la profession de foi, les cinq prières quotidiennes, l'aumône, le jeûne du **ramadan**, le pèlerinage à La Mecque pour qui le peut.\n\n## 6. Son expansion\n\nL'islam s'étend par des **conquêtes**, mais aussi par le **commerce**, l'enseignement et l'exemple des lettrés. En Afrique de l'Ouest, il arrive surtout avec les **marchands** qui traversent le Sahara.\n\n## 7. Se méfier de l'extrémisme\n\nUn **extrémiste violent** veut imposer ses idées par la force. Cela existe dans plusieurs religions et idéologies. L'isolement, l'injustice, la colère ou de mauvais modèles peuvent y pousser. L'immense majorité des croyants vit sa foi en paix.\n\n## À retenir\n\n- Christianisme : Ier siècle, Jésus, la Bible.\n- Islam : VIIe siècle, Mahomet, le Coran.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Christianisme ou islam ? a) Coran ; b) baptême ; c) ramadan ; d) Bible ; e) Hégire.",
+          "hint": "Cinq mots, deux religions.",
+          "solution": "Christianisme : b) et d). Islam : a), c) et e).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dates",
+          "statement": "Place dans l'ordre : Hégire, édit de Milan, mort de Mahomet, crucifixion de Jésus.",
+          "hint": "30, 313, 622, 632.",
+          "solution": "Crucifixion (vers 30), édit de Milan (313), Hégire (622), mort de Mahomet (632).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Points communs",
+          "statement": "Trouve trois points communs entre les deux religions.",
+          "hint": "Dieu, livre, pratiques.",
+          "solution": "Elles croient en un seul Dieu, ont un livre sacré, et demandent la prière, le jeûne et l'aide aux pauvres. Toutes deux sont nées au Proche-Orient.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Christianisme et islam aujourd'hui",
+      "theme": "Les mutations religieuses",
+      "summary": "Leur diversité, leur place en Afrique et la culture de la paix.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ Noël, des musulmans rendent visite à leurs voisins chrétiens. À la Tabaski, c'est l'inverse. Au Togo, cette entente est une richesse à protéger.\n\n## 1. Le christianisme aujourd'hui\n\nC'est la religion qui compte le plus de fidèles dans le monde. Elle est diverse :\n\n- l'**Église catholique**, dirigée par le pape à Rome ;\n- les **Églises protestantes** et **évangéliques**, très nombreuses ;\n- les **Églises orthodoxes**.\n\nLa pratique diminue dans une grande partie de l'Europe et le nombre de fidèles augmente vite en **Afrique**. Le christianisme y est très ancien : **Égypte** et **Éthiopie** sont chrétiennes dès les premiers siècles.\n\n## 2. L'islam aujourd'hui\n\nC'est la deuxième religion du monde, et elle est en croissance. Les deux grandes branches sont le **sunnisme**, majoritaire, et le **chiisme**.\n\nL'islam est très présent en Afrique du Nord et de l'Ouest : Sénégal, Mali, Niger, Mauritanie, Algérie. En Afrique de l'Ouest, il s'est mêlé aux cultures locales.\n\n## 3. Des difficultés communes\n\n- Concurrence et critiques entre groupes.\n- Personnes qui utilisent la religion pour gagner de l'argent ou du pouvoir.\n- **Intolérance** et groupes **extrémistes** minoritaires, dont les premières victimes sont souvent leurs propres coreligionnaires.\n\n## 4. Les religions au Togo\n\nOn y trouve des chrétiens, des musulmans et des pratiquants des **religions traditionnelles**. L'État est **laïc** : il ne favorise aucune religion et garantit la liberté de culte.\n\n## 5. Construire la paix\n\n- **Paix** : absence de violence, mais aussi justice et respect.\n- **Tolérance** : accepter que l'autre croie autrement.\n- **Non-violence** : régler un désaccord par le dialogue.\n\nContre l'extrémisme : vérifier les messages reçus, ne pas partager ceux qui appellent à la haine, et prévenir un adulte de confiance.\n\n## À retenir\n\n- Chaque religion a plusieurs courants.\n- État laïc : liberté de croire ou de ne pas croire.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Le christianisme est arrivé en Afrique seulement au XXe siècle. b) L'État togolais est laïc. c) L'islam a plusieurs branches.",
+          "hint": "Pense à l'Éthiopie.",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Définir",
+          "statement": "Avec tes mots, explique « tolérance » et donne un exemple à l'école.",
+          "hint": "Accepter la différence.",
+          "solution": "C'est accepter que les autres pensent ou croient autrement. Exemple : ne pas se moquer d'un camarade qui jeûne, ou qui ne jeûne pas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un message de haine",
+          "statement": "Tu reçois un message audio qui insulte une religion et appelle à attaquer ses fidèles. Que fais-tu ? Pourquoi ?",
+          "hint": "Vérifier, ne pas partager, prévenir.",
+          "solution": "Je ne le partage pas, car je propagerais la haine. Je le montre à un adulte de confiance, qui peut le signaler. J'en parle calmement avec mes amis pour qu'ils ne le diffusent pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'empire du Ghana",
+      "theme": "Les empires du Soudan occidental",
+      "summary": "Le pays de l'or : histoire et civilisation.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Ghana ancien n'est **pas** le pays voisin du Togo ! Il se trouvait bien plus au nord, entre la Mauritanie et le Mali actuels.\n\n## 1. Situer\n\nL'empire s'étendait au sud-ouest du Sahara, entre les fleuves **Sénégal** et **Niger**. Sa capitale était sans doute **Koumbi Saleh**.\n\nEn 1957, la colonie britannique de la Gold Coast devient indépendante et prend le nom de **Ghana** en hommage à ce grand empire.\n\n## 2. Son histoire\n\n- **Naissance** : fondé par les **Soninké**, avant le VIIIe siècle.\n- **Apogée** : aux **IXe, Xe et XIe siècles**.\n- **Déclin** : à la fin du XIe siècle, sous l'effet des attaques des **Almoravides**, de la sécheresse et des révoltes. Les historiens discutent encore de l'importance de chaque cause. Au début du XIIIe siècle, le royaume **sosso** domine la région, puis le Mali.\n\n## 3. L'organisation politique\n\n- Le roi porte le titre de **ghana** (« chef de guerre ») ou de **kaya maghan** (« maître de l'or »).\n- Le fils de la **sœur** du roi lui succède : la succession est **matrilinéaire**.\n- Il est entouré de ministres, de gouverneurs et d'une puissante armée.\n\n## 4. L'économie\n\n- **L'or** du Bambouk fait la richesse du pays.\n- Il est échangé contre le **sel** du Sahara, indispensable et rare au sud.\n- Des **caravanes** de chameaux relient le Ghana au Maghreb. Le roi perçoit des **taxes**.\n- On pratique aussi l'agriculture, l'élevage et l'artisanat.\n\n## 5. Religion et société\n\nLa plupart des habitants suivent la religion traditionnelle. Les marchands musulmans ont leur quartier et leurs mosquées. Au **XIe siècle**, le géographe **Al-Bakri** décrit la richesse de la cour. La société comprend nobles, hommes libres, artisans et esclaves.\n\n## À retenir\n\n- Ghana ancien : Mauritanie et Mali actuels.\n- Richesse : échange de l'or contre le sel.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "L'empire du Ghana a été fondé par les … . Sa richesse venait du commerce de l'… et du … .",
+          "hint": "Relis les parties 2 et 4.",
+          "solution": "Soninké ; or ; sel.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux Ghana",
+          "statement": "Donne deux différences entre l'empire du Ghana et la République du Ghana.",
+          "hint": "Lieu et époque.",
+          "solution": "L'empire était entre la Mauritanie et le Mali actuels, et a brillé du IXe au XIe siècle. La République est au bord du golfe de Guinée et existe depuis 1957.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi le sel ?",
+          "statement": "Pourquoi des marchands acceptaient-ils d'échanger de l'or contre du sel ?",
+          "hint": "À quoi sert le sel dans un pays chaud ?",
+          "solution": "Le sel est nécessaire au corps et permet de conserver la viande et le poisson. Il était rare au sud du Sahara, donc très cher, alors que l'or y était plus abondant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'empire du Mali",
+      "theme": "Les empires du Soudan occidental",
+      "summary": "De Soundjata Keïta à Mansa Moussa.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn enfant qui ne pouvait pas marcher devient le fondateur d'un immense empire. C'est ce que racontent les **griots** à propos de **Soundjata Keïta**.\n\n## 1. Situer\n\nÀ son apogée, l'empire va de l'océan **Atlantique** à la boucle du **Niger**. Il couvre une partie du Mali, du Sénégal, de la Gambie, de la Guinée et de la Mauritanie actuels.\n\n**Villes :** **Niani** (souvent citée comme capitale), **Djenné**, **Tombouctou**, **Gao**, **Oualata**.\n\nLa République du Mali, indépendante en 1960, a pris le nom de l'empire, car une partie de son territoire en était le cœur.\n\n## 2. Son histoire\n\n- **Naissance** : en **1235**, Soundjata bat **Soumaoro Kanté**, roi du Sosso, à **Kirina**.\n- **Apogée** : sous **Mansa Moussa** (vers 1312-1337). En **1324**, il part en pèlerinage à La Mecque avec tant d'or que le prix de l'or baisse au Caire.\n- **Déclin** : à partir de la fin du XIVe siècle, à cause des querelles de succession et des attaques des Mossi, des Touareg et des Songhaï.\n\n## 3. L'organisation politique\n\n- Le souverain est le **mansa** (« roi des rois »).\n- L'empire est divisé en provinces.\n- La **charte de Kouroukan Fouga**, transmise par la tradition orale, fixe les droits et devoirs de chacun. Elle parle de respect de la vie et d'entente entre les clans.\n\n## 4. L'économie\n\nAgriculture, élevage, pêche, artisanat, et surtout **commerce transsaharien** : or, sel, cuivre, tissus. On vendait aussi des **esclaves**.\n\n## 5. Société et culture\n\n- Société hiérarchisée : nobles, hommes libres, gens de métier (forgerons, griots…), esclaves.\n- L'islam est la religion des dirigeants et des villes ; dans les campagnes, les religions traditionnelles restent fortes.\n- **Tombouctou** devient un grand centre de savoir. Mansa Moussa y fait construire la mosquée **Djingareyber**. Au XIVe siècle, le voyageur **Ibn Battûta** visite l'empire et loue sa sécurité.\n\n## À retenir\n\n- 1235 : bataille de Kirina.\n- Mansa Moussa et Tombouctou : l'apogée.",
+      "exercises": [
+        {
+          "title": "Qui suis-je ?",
+          "statement": "a) J'ai fondé l'empire du Mali. b) J'ai fait un célèbre pèlerinage en 1324. c) J'ai perdu la bataille de Kirina.",
+          "hint": "Trois noms de la partie 2.",
+          "solution": "a) Soundjata Keïta ; b) Mansa Moussa ; c) Soumaoro Kanté.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Sources",
+          "statement": "Cite une source orale et une source écrite sur l'empire du Mali.",
+          "hint": "Griots et voyageurs.",
+          "solution": "Orale : le récit de Soundjata raconté par les griots. Écrite : le récit de voyage d'Ibn Battûta.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trop d'or",
+          "statement": "Pourquoi le prix de l'or a-t-il baissé au Caire après le passage de Mansa Moussa ?",
+          "hint": "Que se passe-t-il au marché quand il y a trop de tomates ?",
+          "solution": "Il en a distribué et dépensé énormément. Quand un produit devient très abondant, son prix baisse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'empire songhaï",
+      "theme": "Les empires du Soudan occidental",
+      "summary": "Gao, Sonni Ali Ber et Askia Mohammed.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAprès le Mali, un nouvel empire domine la boucle du Niger. Sa capitale est un port sur le fleuve : **Gao**.\n\n## 1. Situer\n\nL'empire **songhaï (ou songhoï)** s'étend le long du fleuve **Niger**. Il couvre une partie du Mali, du Niger, du nord du Nigeria et de la Mauritanie actuels. Il est encore plus vaste que l'empire du Mali.\n\n## 2. Son histoire\n\n- **Naissance** : le royaume de Gao est ancien, mais longtemps soumis au Mali. **Sonni Ali Ber** (1464-1492) en fait un empire. Il prend **Tombouctou** et **Djenné**.\n- **Apogée** : sous **Askia Mohammed** (1493-1528). Il organise l'administration, protège les savants et fait le pèlerinage à La Mecque.\n- **Chute** : en **1591**, l'armée du **Maroc**, équipée d'armes à feu, bat les Songhaï à **Tondibi**.\n\n## 3. L'organisation politique\n\n- Le souverain porte le titre de **sonni**, puis d'**askia**.\n- Des gouverneurs dirigent les provinces, des ministres s'occupent du fleuve, des champs et des finances.\n- L'empire a une **armée permanente** : infanterie, cavalerie et flotte de pirogues.\n\nLes querelles entre les fils de l'askia ont souvent affaibli le pouvoir.\n\n## 4. L'économie\n\n- Agriculture et pêche grâce au Niger.\n- Commerce transsaharien : or, sel de **Teghazza**, tissus, esclaves.\n- **Gao**, **Tombouctou** et **Djenné** sont de grands marchés. Askia Mohammed fait contrôler les **poids et mesures**.\n\n## 5. Société et culture\n\nSociété hiérarchisée. L'islam domine dans les villes, les croyances traditionnelles dans les campagnes. À **Tombouctou**, l'enseignement de **Sankoré** attire des étudiants de loin et des milliers de **manuscrits** y sont copiés.\n\n## À retenir\n\n- Sonni Ali Ber conquiert, Askia Mohammed organise.\n- 1591 : défaite de Tondibi.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range du plus ancien au plus récent : empire songhaï, empire du Ghana, empire du Mali.",
+          "hint": "Relis les trois leçons.",
+          "solution": "Ghana, Mali, Songhaï.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer la défaite",
+          "statement": "Pourquoi l'armée songhaï, plus nombreuse, a-t-elle perdu à Tondibi ?",
+          "hint": "Compare les armes et la situation politique.",
+          "solution": "Les Marocains avaient des armes à feu, que les Songhaï n'avaient presque pas. L'empire était aussi affaibli par des querelles de succession.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Trouve trois points communs aux empires du Ghana, du Mali et du Songhaï.",
+          "hint": "Fleuve, commerce, société.",
+          "solution": "Ils se situent près du fleuve Niger ou du Sénégal, s'enrichissent grâce au commerce de l'or et du sel à travers le Sahara, et ont une société hiérarchisée avec un souverain puissant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les peuples et ethnies du Togo",
+      "theme": "Le peuplement du Togo",
+      "summary": "La diversité du Togo, le brassage et le vivre-ensemble.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans une classe de Lomé, on peut entendre l'ewé, le mina, le kabyè, le tem et le moba. Pourtant, tous les élèves sont togolais.\n\n## 1. Quelques définitions\n\nUne **ethnie** est un groupe de personnes qui partagent une langue, une histoire et des coutumes. Le Togo en compte une **quarantaine**.\n\n## 2. Où vivent-elles à l'origine ?\n\n- **Savanes** : Moba, Gourma, Anoufom (Tchokossi), Bissa, Mossi, Peuls.\n- **Kara** : Kabyè, Nawdeba (Losso), Bassar, Konkomba, Lamba, Batammariba (Tamberma).\n- **Centrale** : Tem (Kotokoli), Tchamba, Anyanga, Adélé.\n- **Plateaux** : Ewé, Akposso, Akébou, Ifè (Ana), Adja.\n- **Maritime** : Ewé, Guin (Mina), Ouatchi.\n\nCette liste n'est pas complète. Un même peuple peut vivre dans plusieurs régions, et aussi au Ghana ou au Bénin : les **frontières** ont été tracées à l'époque coloniale sans tenir compte des peuples.\n\n## 3. Un pays de brassage\n\nLes peuples ont toujours bougé et échangé : migrations, commerce, mariages. Au XXe siècle, le mouvement s'accélère avec les plantations de café et de cacao, les écoles, les fonctionnaires mutés et la croissance de **Lomé**.\n\nBeaucoup de familles sont aujourd'hui issues de plusieurs ethnies : c'est le **brassage ethnique**.\n\n## 4. Vivre ensemble\n\n- Apprendre quelques mots de la langue de l'autre.\n- Refuser les moqueries et les préjugés.\n- Partager les fêtes.\n- Régler les conflits par le **dialogue**.\n\nCertains groupes violents cherchent à opposer les ethnies pour recruter. L'emploi, l'école, le sport et le dialogue sont de meilleures voies que la violence.\n\n## À retenir\n\n- Le Togo compte une quarantaine d'ethnies.\n- La diversité est une richesse, l'unité se construit chaque jour.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Dans quelle région vivent surtout à l'origine : a) les Kabyè ; b) les Moba ; c) les Tem ; d) les Guin ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Kara ; b) Savanes ; c) Centrale ; d) Maritime.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Demande à trois camarades les langues parlées dans leur famille. Que montre ce petit sondage ?",
+          "hint": "Compte les langues différentes.",
+          "solution": "La réponse dépend de la classe. En général, on trouve plusieurs langues, parfois dans une même famille : c'est le brassage ethnique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un préjugé",
+          "statement": "Un élève dit : « Les gens de telle ethnie sont tous pareils. » Que réponds-tu ?",
+          "hint": "Une phrase sur « tous » est-elle prudente ?",
+          "solution": "C'est un préjugé. Dans chaque ethnie, les personnes ont des caractères, des métiers et des idées différents. On juge quelqu'un sur ses actes, pas sur son origine.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les traditions d'origine des peuples du Togo",
+      "theme": "Le peuplement du Togo",
+      "summary": "Récits du ciel, de la terre et des migrations.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Notre ancêtre est descendu du ciel. » Plusieurs peuples racontent ainsi leur naissance. Que nous apprennent ces récits ?\n\n## 1. Trois sortes de récits\n\n- **Venus du ciel** : le premier ancêtre est descendu sur la terre. On trouve ce type de récit chez les **Kabyè**.\n- **Sortis de la terre** : l'ancêtre est sorti du sol ou d'une grotte.\n- **Venus d'ailleurs** : une longue **migration**. Les Ewé racontent leur départ de **Notsé**, et avant cela de **Tado** et de **Kétou** (Bénin). Les Guin viennent de la région d'**Accra** et d'Elmina (Ghana). Les Anoufom viennent de l'actuelle **Côte d'Ivoire**.\n\n## 2. Quelques lieux d'origine\n\n- **Tado** : berceau des peuples aja.\n- **Notsé** : cité entourée d'une muraille, liée au roi **Agokoli** et à l'exode des Ewé.\n- **Les montagnes du nord** : le massif kabyè.\n- **Bassar** : centre ancien du travail du fer.\n\n## 3. Comment comprendre ces récits ?\n\nIls ne sont pas des reportages. Mais ils ont un sens.\n\n- « Descendu du ciel » ou « sorti de la terre » peut vouloir dire : **nous sommes ici depuis très longtemps**, cette terre est la nôtre.\n- Le récit de migration garde le souvenir d'un vrai **déplacement**.\n- Tous **unissent** le groupe et transmettent des règles.\n\n## 4. Le travail de l'historien\n\nIl compare le récit avec d'autres traditions, la **langue**, les objets trouvés par l'**archéologie** et les textes des voyageurs. L'archéologie montre que le territoire du Togo est habité depuis la Préhistoire.\n\n## À retenir\n\n- Trois types : ciel, terre, migration.\n- Un récit d'origine donne un sens, l'historien le vérifie.",
+      "exercises": [
+        {
+          "title": "Classer le récit",
+          "statement": "Ciel, terre ou migration ? a) « Nos ancêtres ont quitté Notsé la nuit. » b) « Le premier homme est descendu par une chaîne. » c) « L'ancêtre est sorti d'un trou de la montagne. »",
+          "hint": "D'où vient l'ancêtre ?",
+          "solution": "a) Migration ; b) ciel ; c) terre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver le sens",
+          "statement": "Pourquoi un peuple dirait-il que ses ancêtres sont « sortis de la terre » ?",
+          "hint": "Pense au droit sur le sol.",
+          "solution": "Pour montrer qu'il est là depuis si longtemps que personne ne se souvient d'une arrivée, et que cette terre lui appartient.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquêter",
+          "statement": "Comment vérifier un récit qui dit qu'un peuple vient d'une ville du Ghana ?",
+          "hint": "Langue, traditions, objets, écrits.",
+          "solution": "Comparer sa langue avec celle de cette ville, voir si les habitants de là-bas racontent le même départ, comparer poteries et coutumes, chercher des textes anciens.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "L'expansion maritime de l'Europe",
+      "theme": "Le monde occidental du Xe au XVIe siècle",
+      "summary": "Causes, voyages et conséquences des grandes découvertes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1400, les Européens ignorent l'existence de l'Amérique. En 1522, un navire a fait le tour du monde. Que s'est-il passé ?\n\n## 1. Les causes\n\n- **Économiques** : ils veulent l'or et les **épices** d'Asie sans passer par des intermédiaires.\n- **Religieuses** : diffuser le christianisme.\n- **Politiques** : les rois du Portugal et d'Espagne veulent plus de puissance.\n- **Scientifiques** : goût de l'aventure et de la connaissance.\n\n## 2. Les progrès techniques\n\n- La **boussole**, venue de Chine, et l'**astrolabe**, perfectionné par les savants arabes.\n- La **caravelle**, navire rapide et maniable.\n- De meilleures **cartes** marines, les portulans.\n- L'**imprimerie**, qui diffuse les savoirs.\n\n## 3. Les grands voyages\n\n- **1471-1472 environ** : des Portugais longent la côte de l'actuel Togo.\n- **1488** : **Bartolomeu Dias** passe le cap de Bonne-Espérance.\n- **1492** : **Christophe Colomb** atteint les Antilles, en croyant arriver en Asie.\n- **1498** : **Vasco de Gama** atteint l'Inde en contournant l'Afrique.\n- **1519-1522** : l'expédition de **Magellan** fait le premier tour du monde. Magellan meurt en route ; **Elcano** ramène le dernier navire.\n\n## 4. « Découverte » ?\n\nL'Amérique était **déjà habitée** par des millions de personnes, avec de grandes civilisations comme les **Aztèques** et les **Incas**. Le mot « découverte » exprime le point de vue des Européens. Le nom « Amérique » vient du navigateur **Amerigo Vespucci**.\n\n## 5. Les conséquences\n\n- **Pour les peuples d'Amérique** : conquête, travail forcé et maladies venues d'Europe. La population s'effondre.\n- **Pour l'Afrique** : comptoirs sur les côtes et début de la **traite négrière atlantique**.\n- **Pour l'Europe** : richesse et empires coloniaux.\n- **Échanges de plantes** : maïs, manioc, tomate, piment, arachide et cacao, venus d'Amérique, sont aujourd'hui au cœur de la cuisine et de l'agriculture du Togo.\n\n## À retenir\n\n- 1492 : Colomb. 1498 : Vasco de Gama. 1519-1522 : tour du monde.\n- Ces voyages ont enrichi l'Europe et causé d'immenses souffrances ailleurs.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Qui ? a) a atteint l'Amérique en 1492 ; b) a atteint l'Inde en 1498 ; c) a lancé l'expédition du premier tour du monde.",
+          "hint": "Trois navigateurs.",
+          "solution": "a) Christophe Colomb ; b) Vasco de Gama ; c) Magellan.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dans l'assiette",
+          "statement": "Parmi igname, maïs, manioc, sorgho et tomate, quelles plantes viennent d'Amérique ?",
+          "hint": "Relis la fin de la leçon.",
+          "solution": "Maïs, manioc et tomate. Le sorgho est africain, comme l'igname cultivée depuis longtemps en Afrique de l'Ouest.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux points de vue",
+          "statement": "Présente 1492 du point de vue d'un marin espagnol, puis d'un habitant des Antilles.",
+          "hint": "L'un arrive, l'autre voit arriver.",
+          "solution": "Marin : une réussite après un voyage dangereux, l'espoir d'or et de gloire. Habitant : l'arrivée d'inconnus armés, bientôt suivie de violences, de travail forcé et de maladies.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

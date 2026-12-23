@@ -1,0 +1,351 @@
+{
+  "course": {
+    "title": "Physique-Chimie 5e",
+    "subjectCode": "PC",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de physique-chimie : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "État solide et état liquide : la masse volumique",
+      "theme": "États et propriétés de la matière",
+      "summary": "Définir, mesurer, calculer et convertir une masse volumique.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Qu'est-ce qui est le plus lourd : le fer ou le bois ? » La question est incomplète. Il faut comparer le **même volume**.\n\n## 1. Définition\n\nLa **masse volumique** d'un corps est la masse d'une unité de volume de ce corps. On la note ρ (rhô).\n\n**ρ = m ÷ V**\n\nUnités : kg/m³ (légale), g/cm³, kg/L. On en tire m = ρ × V et V = m ÷ ρ.\n\n**Quelques valeurs :** eau 1 g/cm³ ; huile environ 0,9 ; aluminium 2,7 ; fer 7,9 ; cuivre 8,9.\n\n## 2. Mesurer celle d'un solide\n\n1. Mesure sa masse m avec une balance.\n2. Mesure son volume V par déplacement d'eau, ou par calcul s'il a une forme simple.\n3. Calcule m ÷ V.\n\n**Exemple.** Une pièce de métal : m = 135 g et V = 50 cm³. ρ = 135 ÷ 50 = 2,7 g/cm³. C'est sans doute de l'aluminium.\n\n## 3. Mesurer celle d'un liquide\n\n1. Pèse une éprouvette vide : m1.\n2. Verse un volume V et pèse : m2.\n3. ρ = (m2 − m1) ÷ V.\n\n## 4. Convertir\n\n- 1 g/cm³ = 1 kg/dm³ = 1 000 kg/m³\n- 1 kg/dm³ = 1 kg/L et 1 g/cm³ = 1 g/mL\n\n**Exemple.** 7,9 g/cm³ = 7 900 kg/m³.\n\n## 5. Flotter ou couler\n\nUn corps plein flotte sur l'eau si sa masse volumique est **plus petite** que celle de l'eau. L'huile flotte, le fer coule. Un bateau en acier flotte car il est creux et contient beaucoup d'air.\n\n## À retenir\n\n- ρ = m ÷ V.\n- 1 g/cm³ = 1 000 kg/m³.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Un liquide a une masse de 184 g et un volume de 200 cm³. Calcule sa masse volumique. Flotte-t-il sur l'eau, s'il ne se mélange pas à elle ?",
+          "hint": "m ÷ V.",
+          "solution": "184 ÷ 200 = 0,92 g/cm³. Oui, car 0,92 < 1.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Convertir et utiliser",
+          "statement": "La masse volumique du cuivre est 8,9 g/cm³. a) Convertis en kg/m³. b) Quelle est la masse de 20 cm³ de cuivre ?",
+          "hint": "× 1 000 ; puis m = ρ × V.",
+          "solution": "a) 8 900 kg/m³. b) 8,9 × 20 = 178 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Vrai or ?",
+          "statement": "Une bague « en or » a une masse de 18 g et un volume de 2 cm³. L'or pur a une masse volumique de 19,3 g/cm³. Est-elle en or pur ?",
+          "hint": "Calcule et compare.",
+          "solution": "18 ÷ 2 = 9 g/cm³, bien moins que 19,3. Elle n'est pas en or pur. La valeur est proche de celle du cuivre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "L'état gazeux et la pression",
+      "theme": "États et propriétés de la matière",
+      "summary": "Masse de l'air, propriétés des gaz, pression et manomètre.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOn ne voit pas l'air. A-t-il une masse ? Pourquoi un pneu gonflé porte-t-il une moto ?\n\n## 1. L'air a une masse\n\nOn pèse un ballon bien gonflé. On laisse sortir 5 L d'air et on le pèse à nouveau : il a perdu environ 6 g.\n\nDans les conditions habituelles, **1 L d'air a une masse d'environ 1,2 g** (1,3 g à 0 °C). C'est beaucoup moins que l'eau : 1 000 g.\n\n## 2. Les propriétés des gaz\n\n- **Compressibles** : on peut réduire leur volume.\n- **Expansibles** : ils occupent tout l'espace offert.\n- **Élastiques** : quand on relâche le piston d'une seringue bouchée, l'air reprend son volume.\n\n## 3. La pression\n\nUn gaz pousse sur les parois du récipient : il exerce une **pression**. Quand on comprime un gaz, sa pression **augmente**.\n\nL'unité légale est le **pascal (Pa)**. On utilise aussi :\n\n- l'hectopascal : 1 hPa = 100 Pa\n- le bar : 1 bar = 100 000 Pa = 1 000 hPa\n\nOn la mesure avec un **manomètre**. Attention : le manomètre d'un garage indique la pression **en plus** de celle de l'air extérieur.\n\n## 4. La pression atmosphérique\n\nL'air qui nous entoure exerce la **pression atmosphérique**. Au niveau de la mer, elle vaut environ **1 013 hPa**. Elle diminue quand on monte. On la mesure avec un **baromètre**.\n\n**Expérience.** Remplis un verre d'eau à ras bord, pose dessus une feuille de carton et retourne-le en tenant le carton. Lâche le carton : l'eau ne tombe pas. L'air pousse sur le carton par-dessous.\n\n## À retenir\n\n- Un gaz a une masse, est compressible, expansible et élastique.\n- Pression atmosphérique au niveau de la mer : environ 1 013 hPa.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 2 bars en Pa ; b) 1 013 hPa en Pa ; c) 50 000 Pa en bar.",
+          "hint": "1 bar = 100 000 Pa.",
+          "solution": "a) 200 000 Pa ; b) 101 300 Pa ; c) 0,5 bar.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'air de la classe",
+          "statement": "Une salle mesure 8 m sur 6 m sur 3 m. Quelle est la masse de l'air qu'elle contient ? (1 L d'air : 1,2 g)",
+          "hint": "1 m³ = 1 000 L, donc 1 m³ d'air a une masse de 1,2 kg.",
+          "solution": "V = 8 × 6 × 3 = 144 m³. Masse : 144 × 1,2 = 172,8 kg.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La paille",
+          "statement": "Explique pourquoi une boisson monte dans une paille quand on aspire.",
+          "hint": "Compare la pression dans la paille et à l'extérieur.",
+          "solution": "En aspirant, on diminue la pression de l'air dans la paille. La pression atmosphérique, plus grande, pousse sur la surface de la boisson et la fait monter.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Molécules et atomes",
+      "theme": "Discontinuité de la matière",
+      "summary": "Particules, formules, corps purs simples et composés.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn ouvre un flacon de parfum au fond de la classe. Quelques minutes plus tard, tout le monde le sent. Comment le parfum a-t-il voyagé ?\n\n## 1. La matière est faite de particules\n\nLa matière est formée de particules minuscules, séparées par du vide : c'est le **caractère particulaire** de la matière.\n\n- **Solide** : particules serrées et ordonnées.\n- **Liquide** : proches, mais mobiles.\n- **Gaz** : très éloignées et très agitées. C'est pourquoi un gaz est compressible.\n\n## 2. Les atomes\n\nUn **atome** est une particule de base de la matière. On le représente par une boule et on le note avec un **symbole**.\n\n- Hydrogène **H** ; carbone **C** ; oxygène **O** ; azote **N** ; soufre **S** ; fer **Fe** ; cuivre **Cu**\n\nLe symbole commence par une majuscule. S'il a une deuxième lettre, elle est minuscule.\n\nLe diamètre d'un atome est d'environ **0,1 nanomètre**, soit un dix-millionième de millimètre.\n\n## 3. Les molécules\n\nUne **molécule** est un groupe d'atomes liés. Sa **formule** donne la nature et le nombre d'atomes.\n\n- Dihydrogène : **H₂**, deux atomes H\n- Dioxygène : **O₂** ; diazote : **N₂**\n- Eau : **H₂O**, deux H et un O\n- Dioxyde de carbone : **CO₂**, un C et deux O\n\n2 H₂O veut dire deux molécules d'eau : quatre H et deux O.\n\n## 4. Corps purs et mélanges\n\n- **Corps pur simple** : une seule sorte d'atomes. O₂, H₂, fer.\n- **Corps pur composé** : plusieurs sortes d'atomes. H₂O, CO₂.\n- **Mélange** : plusieurs corps purs. L'**air** contient environ 78 % de diazote, 21 % de dioxygène et 1 % d'autres gaz.\n\n## À retenir\n\n- Molécule = atomes liés.\n- L'air est un mélange, l'eau pure est un corps pur composé.",
+      "exercises": [
+        {
+          "title": "Lire une formule",
+          "statement": "Donne les atomes contenus dans : a) CO₂ ; b) CH₄ ; c) 3 H₂O.",
+          "hint": "Le chiffre en bas concerne l'atome placé juste avant.",
+          "solution": "a) 1 C et 2 O ; b) 1 C et 4 H ; c) 6 H et 3 O.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer",
+          "statement": "Corps pur simple, corps pur composé ou mélange ? a) N₂ ; b) l'air ; c) CO₂ ; d) l'eau salée ; e) le cuivre.",
+          "hint": "Compte les sortes d'atomes.",
+          "solution": "a) Simple ; b) mélange ; c) composé ; d) mélange ; e) simple.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Compressible ?",
+          "statement": "Utilise les particules pour expliquer pourquoi on peut comprimer l'air, mais presque pas l'eau.",
+          "hint": "Y a-t-il beaucoup d'espace entre elles ?",
+          "solution": "Dans l'air, les molécules sont très éloignées : on peut les rapprocher. Dans l'eau, elles sont déjà presque au contact.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'intensité du courant électrique",
+      "theme": "Électricité",
+      "summary": "Sens, unité et mesure avec un ampèremètre.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** On travaille uniquement avec des piles, jamais avec l'électricité de la maison.\n\n## Pour commencer\n\nDeux lampes identiques brillent différemment. Dans l'une, le courant est plus fort. Comment le mesurer ?\n\n## 1. Le sens du courant\n\nÀ l'extérieur de la pile, le courant va de la borne **+** vers la borne **−**. Une **diode** ne laisse passer le courant que dans un sens : elle permet de le vérifier.\n\n## 2. L'intensité\n\nL'**intensité** indique si le courant est plus ou moins fort. On la note **I**. Son unité est l'**ampère (A)**.\n\n- 1 A = 1 000 mA (milliampères)\n\n**Ordres de grandeur :** diode lumineuse 20 mA ; petite lampe de poche 200 à 300 mA ; fer à repasser environ 5 A.\n\n## 3. Mesurer avec un ampèremètre\n\n![Ampèremètre en série, voltmètre en dérivation](/cours/physique-chimie-5e/mesures.svg)\n\nL'**ampèremètre** se branche **en série**. Son symbole est un cercle avec la lettre A.\n\n1. Ouvre le circuit.\n2. Choisis le **plus grand calibre**.\n3. Fais entrer le courant par la borne **A** (ou mA) et sortir par **COM**.\n4. Ferme le circuit et lis.\n5. Si la valeur est plus petite que le calibre inférieur, descends d'un calibre pour plus de précision.\n\n**Le bon calibre** est le plus petit calibre supérieur à la valeur mesurée. Pour 150 mA, entre 20 mA, 200 mA et 2 A : on choisit 200 mA.\n\n**Ne branche jamais un ampèremètre directement aux bornes d'une pile** : c'est un court-circuit.\n\n**Appareil à aiguille.** I = calibre × lecture ÷ nombre total de divisions.\n\n## À retenir\n\n- L'intensité se mesure en ampères, avec un ampèremètre **en série**.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 0,25 A en mA ; b) 450 mA en A ; c) 1,2 A en mA.",
+          "hint": "1 A = 1 000 mA.",
+          "solution": "a) 250 mA ; b) 0,45 A ; c) 1 200 mA.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir le calibre",
+          "statement": "Calibres : 10 A, 2 A, 200 mA, 20 mA. On mesure 35 mA. Quel est le meilleur calibre ?",
+          "hint": "Le plus petit qui dépasse 35 mA.",
+          "solution": "200 mA. Le calibre 20 mA est trop petit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aiguille",
+          "statement": "Un ampèremètre à aiguille est sur le calibre 500 mA. Le cadran a 100 divisions et l'aiguille indique 64. Quelle est l'intensité ?",
+          "hint": "Utilise la formule.",
+          "solution": "500 × 64 ÷ 100 = 320 mA = 0,32 A.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La tension électrique",
+      "theme": "Électricité",
+      "summary": "Unité et mesure avec un voltmètre.",
+      "durationMinutes": 240,
+      "content": "**Sécurité.** On ne met **jamais** les fiches d'un voltmètre dans une prise de la maison : 220 V peuvent tuer.\n\n## Pour commencer\n\nSur une pile, on lit « 1,5 V ». Sur une batterie de voiture, « 12 V ». Que veut dire V ?\n\n## 1. La tension\n\nLa **tension** se note **U**. Son unité est le **volt (V)**. Elle existe entre **deux points** d'un circuit.\n\n- 1 kV = 1 000 V ; 1 V = 1 000 mV\n\n**Exemples :** pile ronde 1,5 V ; pile rectangulaire 9 V ; batterie 12 V ; prise de la maison environ 220 V.\n\nUne pile isolée a une tension entre ses bornes **même sans courant**. Une lampe isolée n'en a pas.\n\n## 2. Mesurer avec un voltmètre\n\nLe **voltmètre** se branche **en dérivation**, aux deux bornes de l'appareil. Son symbole est un cercle avec la lettre V.\n\n1. Le circuit reste fermé.\n2. Choisis le plus grand calibre en **continu**.\n3. Relie la borne **V** du côté de la borne + de la pile et **COM** du côté de la borne −.\n4. Lis, puis adapte le calibre.\n\nSi l'écran affiche un signe −, les fils sont inversés.\n\n## 3. Adapter\n\nUn appareil porte sa **tension nominale**, celle qui lui convient. Une lampe 6 V sous 6 V brille normalement ; sous 3 V, faiblement ; sous 12 V, elle grille.\n\n## 4. Tension ou intensité ?\n\n- **Tension** : entre deux points, voltmètre en dérivation, en volts.\n- **Intensité** : dans le circuit, ampèremètre en série, en ampères.\n\n## À retenir\n\n- Voltmètre : **en dérivation**. Ampèremètre : **en série**.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "La tension se mesure en …, avec un …, branché en … .",
+          "hint": "Trois mots.",
+          "solution": "Volts ; voltmètre ; dérivation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lampe et pile",
+          "statement": "On a des lampes de 3,5 V, 6 V et 12 V et une pile de 4,5 V. Laquelle convient le mieux ? Que feraient les autres ?",
+          "hint": "Cherche la tension nominale la plus proche.",
+          "solution": "Celle de 3,5 V : elle brille un peu plus que la normale. Celle de 6 V brille faiblement, celle de 12 V presque pas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interrupteur ouvert",
+          "statement": "Dans un circuit pile, lampe et interrupteur ouvert, quelle est la tension aux bornes de la lampe ? Et aux bornes de la pile de 4,5 V ?",
+          "hint": "Le courant passe-t-il ?",
+          "solution": "Aucun courant ne passe : 0 V aux bornes de la lampe. La pile garde environ 4,5 V entre ses bornes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Lois des circuits en série et en dérivation",
+      "theme": "Électricité",
+      "summary": "Unicité et additivité des intensités et des tensions.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDans une guirlande, les lampes sont en série. À la maison, elles sont en dérivation. Les grandeurs électriques n'y suivent pas les mêmes lois.\n\n## 1. Circuit en série\n\n- **Intensité** : elle est **la même partout**. I = I1 = I2.\n- **Tension** : la tension de la pile est égale à la **somme** des tensions des appareils. U = U1 + U2.\n\n**Exemple.** Pile de 6 V, deux lampes en série. Si U1 = 2,5 V, alors U2 = 6 − 2,5 = 3,5 V.\n\n## 2. Circuit avec dérivation\n\n- **Tension** : elle est **la même** aux bornes de chaque branche. U = U1 = U2.\n- **Intensité** : l'intensité dans la branche principale est la **somme** des intensités dans les dérivations. I = I1 + I2.\n\n**Exemple.** I1 = 0,2 A et I2 = 0,35 A : la pile fournit I = 0,55 A.\n\nUn point où se rejoignent plusieurs branches s'appelle un **nœud**.\n\n## 3. Pourquoi la maison est en dérivation\n\nChaque appareil reçoit la même tension, environ 220 V, et fonctionne seul. Mais si l'on branche trop d'appareils sur une même prise, les intensités s'ajoutent : le fil chauffe et peut provoquer un **incendie**.\n\n## À retenir\n\n- Série : même intensité, tensions qui s'ajoutent.\n- Dérivation : même tension, intensités qui s'ajoutent.",
+      "exercises": [
+        {
+          "title": "Appliquer",
+          "statement": "a) En série, I1 = 0,3 A. Que vaut I2 ? b) En dérivation, U1 = 4,5 V. Que vaut U2 ?",
+          "hint": "Une grandeur est la même.",
+          "solution": "a) 0,3 A ; b) 4,5 V.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois lampes",
+          "statement": "Trois lampes identiques sont en série avec une pile de 9 V. Quelle est la tension aux bornes de chacune ?",
+          "hint": "Elles se partagent la tension.",
+          "solution": "9 ÷ 3 = 3 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La multiprise",
+          "statement": "Une multiprise supporte 10 A. On y branche un fer (5 A), une bouilloire (8 A) et un ventilateur (0,3 A). Est-ce dangereux ?",
+          "hint": "Les appareils sont en dérivation.",
+          "solution": "5 + 8 + 0,3 = 13,3 A > 10 A. Oui : la multiprise chauffe et peut prendre feu. Il ne faut pas utiliser le fer et la bouilloire en même temps sur elle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La combustion du carbone",
+      "theme": "Réactions chimiques",
+      "summary": "Expérience, produit formé et équation-bilan.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Expérience faite par le professeur, dans un lieu aéré.\n\n## Pour commencer\n\nUn morceau de charbon de bois rougit, puis disparaît presque entièrement. Où est passée la matière ?\n\n## 1. L'expérience\n\n- Dans l'air, le charbon de bois brûle lentement, sans vraie flamme.\n- Dans un flacon de **dioxygène**, il brûle vivement, avec un vif éclat.\n\nOn verse de l'**eau de chaux** dans le flacon : elle se **trouble**. Il s'est formé du **dioxyde de carbone**.\n\n## 2. Le bilan\n\n- Réactifs : carbone et dioxygène\n- Produit : dioxyde de carbone\n\ncarbone + dioxygène → dioxyde de carbone\n\n**C + O₂ → CO₂**\n\n## 3. Une équation équilibrée\n\nDans une réaction chimique, les **atomes se conservent** : ils se séparent et s'assemblent autrement.\n\n- À gauche : 1 C et 2 O.\n- À droite : 1 C et 2 O.\n\nL'équation est **équilibrée**.\n\n## 4. Quand le dioxygène manque\n\nIl se forme du **monoxyde de carbone**, CO, invisible, sans odeur et **mortel**. On n'utilise jamais un foyer à charbon dans une pièce fermée.\n\n## À retenir\n\n- C + O₂ → CO₂.\n- Les atomes ne disparaissent pas : ils se réorganisent.",
+      "exercises": [
+        {
+          "title": "Réactifs et produit",
+          "statement": "Pour C + O₂ → CO₂, donne les réactifs, le produit et le test qui permet de le reconnaître.",
+          "hint": "Avant et après la flèche.",
+          "solution": "Réactifs : carbone et dioxygène. Produit : dioxyde de carbone. Test : l'eau de chaux se trouble.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrée ?",
+          "statement": "Dis si chaque équation est équilibrée : a) S + O₂ → SO₂ ; b) H₂ + O₂ → H₂O.",
+          "hint": "Compte les atomes de chaque côté.",
+          "solution": "a) Oui : 1 S et 2 O de chaque côté. b) Non : 2 O à gauche, 1 O à droite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Où est la masse ?",
+          "statement": "12 g de carbone réagissent avec 32 g de dioxygène. Quelle masse de dioxyde de carbone obtient-on ? Pourquoi ?",
+          "hint": "Les atomes se conservent.",
+          "solution": "12 + 32 = 44 g. Les atomes se conservent, donc la masse totale aussi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La combustion du fer et la rouille",
+      "theme": "Réactions chimiques",
+      "summary": "Combustion vive et oxydation lente.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPeut-on brûler du fer ? Un clou dans une flamme rougit seulement. Mais de la **paille de fer** peut brûler avec des étincelles !\n\n## 1. La combustion vive\n\n*Expérience faite par le professeur, avec des lunettes.*\n\nDe la paille de fer chauffée au rouge est plongée dans du **dioxygène**. Elle brûle avec de vives **étincelles**. De petites boules gris-noir se forment : c'est l'**oxyde magnétique de fer**, attiré par un aimant.\n\n**fer + dioxygène → oxyde magnétique de fer**\n\nLe fer divisé brûle mieux : il a plus de contact avec le dioxygène.\n\n## 2. L'oxydation lente : la rouille\n\nObserve quatre clous pendant une semaine :\n\n- dans l'air humide : il **rouille** ;\n- dans l'eau du robinet : il **rouille** ;\n- dans l'air bien sec : il ne rouille pas ;\n- dans l'eau bouillie, sans air, couverte d'huile : il ne rouille pas.\n\n**Conclusion.** Il faut **du dioxygène et de l'eau**. L'eau salée accélère la rouille : à Lomé, près de la mer, le fer s'abîme vite.\n\nLa **rouille**, brun-rouge et poreuse, contient surtout de l'**oxyde ferrique hydraté**. Elle laisse passer l'air : la corrosion continue en profondeur.\n\n## 3. Protéger le fer\n\nPeinture, graisse, zinc (galvanisation), étain ou acier inoxydable.\n\n## À retenir\n\n- Vive : flamme ou étincelles. Lente : la rouille.\n- Rouille = fer + dioxygène + eau.",
+      "exercises": [
+        {
+          "title": "Vive ou lente ?",
+          "statement": "a) Paille de fer dans le dioxygène. b) Vélo laissé sous la pluie. c) Étincelles d'une meuleuse.",
+          "hint": "Quelques secondes ou plusieurs jours ?",
+          "solution": "a) Vive ; b) lente ; c) vive.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les outils",
+          "statement": "Un paysan range sa houe mouillée. Que va-t-il se passer ? Donne-lui deux conseils.",
+          "hint": "Enlève l'eau ou l'air.",
+          "solution": "Elle va rouiller. Il doit l'essuyer et la ranger au sec, puis la graisser légèrement.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Pourquoi le clou placé dans l'eau bouillie couverte d'huile ne rouille-t-il pas ?",
+          "hint": "À quoi servent l'ébullition et l'huile ?",
+          "solution": "L'ébullition chasse l'air dissous dans l'eau, et l'huile empêche l'air de revenir. Sans dioxygène, il n'y a pas de rouille.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La combustion du dihydrogène",
+      "theme": "Réactions chimiques",
+      "summary": "Produire le gaz, le reconnaître et écrire l'équation.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Expériences faites **par le professeur**. L'acide est corrosif et le mélange dihydrogène-air **explose**. Lunettes et gants obligatoires.\n\n## Pour commencer\n\nUn gaz très léger, qui brûle en ne produisant que de l'eau : c'est le **dihydrogène**. Certains véhicules l'utilisent déjà.\n\n## 1. Le produire\n\nOn verse de l'**acide chlorhydrique** dilué sur de la limaille de **fer**. Un dégagement de bulles apparaît : c'est du dihydrogène, recueilli dans un tube.\n\n## 2. Le reconnaître\n\nOn approche une flamme de l'ouverture du tube : on entend un petit **« pop »**. C'est le test du dihydrogène.\n\n## 3. Sa combustion\n\nLe dihydrogène pur brûle calmement avec une flamme très pâle. Sur un verre froid, de la **buée** apparaît : le produit est de l'**eau**.\n\ndihydrogène + dioxygène → eau\n\n## 4. Équilibrer l'équation\n\n1. On écrit les formules : H₂ + O₂ → H₂O.\n2. Il y a 2 O à gauche et 1 à droite. On met 2 devant H₂O : H₂ + O₂ → 2 H₂O.\n3. Il y a maintenant 4 H à droite. On met 2 devant H₂.\n\n**2 H₂ + O₂ → 2 H₂O**\n\nVérification : 4 H et 2 O de chaque côté. On ne change **jamais** les petits chiffres d'une formule.\n\n## À retenir\n\n- Test du dihydrogène : « pop ».\n- Sa combustion ne donne que de l'eau.",
+      "exercises": [
+        {
+          "title": "Le bon test",
+          "statement": "Quel gaz reconnaît-on avec : a) l'eau de chaux qui se trouble ; b) un « pop » à l'approche d'une flamme ?",
+          "hint": "Deux gaz différents.",
+          "solution": "a) Le dioxyde de carbone ; b) le dihydrogène.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "Équilibre : a) C + O₂ → CO ; b) CH₄ + O₂ → CO₂ + H₂O.",
+          "hint": "Ajuste d'abord C et H, puis O.",
+          "solution": "a) 2 C + O₂ → 2 CO. b) CH₄ + 2 O₂ → CO₂ + 2 H₂O.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Carburant propre ?",
+          "statement": "On dit que la combustion du dihydrogène est « propre ». Donne une raison pour et une question à se poser.",
+          "hint": "Que produit-elle ? Comment obtient-on le gaz ?",
+          "solution": "Pour : elle ne produit que de l'eau, pas de dioxyde de carbone. Question : comment le dihydrogène est-il fabriqué ? S'il est produit avec du pétrole ou du gaz, cela pollue.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "L'acide chlorhydrique et le calcaire",
+      "theme": "Réactions chimiques",
+      "summary": "Effervescence et test du calcaire.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** L'acide brûle la peau et les yeux. Lunettes et gants. En cas de contact, rincer longtemps à l'eau et prévenir le professeur.\n\n## Pour commencer\n\nUn géologue verse une goutte d'acide sur une roche. Elle mousse. Il sait aussitôt de quelle roche il s'agit.\n\n## 1. L'expérience\n\nOn verse quelques gouttes d'**acide chlorhydrique** dilué sur de la **craie**, qui est du calcaire.\n\n- On observe une **effervescence** : des bulles se forment vivement.\n- Le gaz trouble l'**eau de chaux** : c'est du **dioxyde de carbone**.\n- Le calcaire disparaît peu à peu.\n\n## 2. Le bilan\n\n**calcaire + acide chlorhydrique → chlorure de calcium + dioxyde de carbone + eau**\n\nLe calcaire est surtout formé de **carbonate de calcium**, CaCO₃.\n\n## 3. Le test du calcaire\n\nUne roche qui fait **effervescence** avec l'acide contient du calcaire.\n\n- Craie, coquilles d'œuf et de coquillages : oui.\n- Granite, sable de quartz : non.\n\nÀ la maison, le **vinaigre** ou le jus de citron, moins dangereux, donnent quelques bulles sur une coquille d'œuf.\n\n## 4. Applications\n\n- Les géologues reconnaissent les roches.\n- On enlève le **tartre** d'une bouilloire avec du vinaigre.\n- Au Togo, le **calcaire** exploité à Tabligbo sert à fabriquer le ciment.\n\n**Attention.** Ne mélange jamais un détartrant acide avec de l'eau de Javel : il se dégage un **gaz toxique**.\n\n## À retenir\n\n- Acide + calcaire : effervescence et dioxyde de carbone.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "L'acide sur le calcaire provoque une … . Le gaz formé est le … . On le reconnaît avec l'… .",
+          "hint": "Relis la partie 1.",
+          "solution": "Effervescence ; dioxyde de carbone ; eau de chaux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois roches",
+          "statement": "Roche A : bulles qui troublent l'eau de chaux. Roche B : rien. Roche C : bulles faibles. Que conclus-tu ?",
+          "hint": "Le test indique la présence de calcaire.",
+          "solution": "A contient beaucoup de calcaire. B n'en contient pas. C en contient sans doute un peu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La bouilloire",
+          "statement": "Une couche blanche s'est formée dans la bouilloire. Comment vérifier que c'est du calcaire et l'enlever sans danger ?",
+          "hint": "Un acide faible de la cuisine.",
+          "solution": "Verser un peu de vinaigre : si des bulles apparaissent, il y a du calcaire. Laisser agir, débarrasser, puis rincer plusieurs fois. Ne pas ajouter d'eau de Javel.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Un cycle de réactions chimiques",
+      "theme": "Réactions chimiques",
+      "summary": "Suivre le soufre et comprendre la conservation des atomes.",
+      "durationMinutes": 120,
+      "content": "**Sécurité.** Ces expériences sont **réservées au professeur**, sous hotte ou en plein air. Le sulfure d'hydrogène est un gaz **très toxique**. On ne les refait jamais ailleurs.\n\n## Pour commencer\n\nUn atome de soufre peut passer d'une substance à une autre et revenir à son point de départ. Suivons-le.\n\n## 1. Étape 1 : fer et soufre\n\nOn chauffe un mélange de fer en poudre et de soufre. Le mélange devient incandescent, même quand on arrête de chauffer. Un solide gris-noir se forme : le **sulfure de fer**. L'aimant ne l'attire presque plus.\n\nfer + soufre → sulfure de fer, soit **Fe + S → FeS**\n\n**Mélange ou corps composé ?** Avant de chauffer, l'aimant sépare le fer du soufre : c'est un mélange. Après, on ne peut plus les séparer ainsi : c'est une nouvelle substance.\n\n## 2. Étape 2 : sulfure de fer et acide\n\nL'acide chlorhydrique réagit avec le sulfure de fer. Un gaz se dégage : le **sulfure d'hydrogène**, H₂S, à l'odeur d'œuf pourri.\n\n## 3. Étape 3 : combustion du sulfure d'hydrogène\n\n- **Avec peu d'air** : il se dépose du **soufre** jaune et il se forme de l'eau. 2 H₂S + O₂ → 2 S + 2 H₂O\n- **Avec assez d'air** : il se forme du dioxyde de soufre et de l'eau.\n\nOn a retrouvé le **soufre** du départ : le **cycle** est bouclé.\n\nsoufre → sulfure de fer → sulfure d'hydrogène → soufre\n\n## 4. La conservation des atomes\n\nL'atome de soufre était présent à chaque étape. Dans une réaction chimique, les atomes ne sont ni créés ni détruits : ils **se réorganisent**. La **masse totale** reste donc la même.\n\n## À retenir\n\n- Les substances changent, les atomes restent.\n- Masse des réactifs utilisés = masse des produits formés.",
+      "exercises": [
+        {
+          "title": "Mélange ou réaction ?",
+          "statement": "a) On mélange du fer et du soufre. b) On chauffe et on obtient du sulfure de fer.",
+          "hint": "Une nouvelle substance apparaît-elle ?",
+          "solution": "a) Simple mélange ; b) réaction chimique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vérifier",
+          "statement": "Vérifie que 2 H₂S + O₂ → 2 S + 2 H₂O est équilibrée.",
+          "hint": "Compte H, S et O.",
+          "solution": "À gauche : 4 H, 2 S, 2 O. À droite : 2 S, 4 H, 2 O. Elle est équilibrée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les masses",
+          "statement": "7 g de fer réagissent exactement avec 4 g de soufre. a) Quelle masse de sulfure de fer obtient-on ? b) Et avec 21 g de fer, quelle masse de soufre faut-il ?",
+          "hint": "Conservation, puis proportionnalité.",
+          "solution": "a) 7 + 4 = 11 g. b) 21 = 3 × 7, donc 3 × 4 = 12 g de soufre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

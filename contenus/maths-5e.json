@@ -1,0 +1,537 @@
+{
+  "course": {
+    "title": "Mathématiques 5e",
+    "subjectCode": "MATH",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de mathématiques : 17 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Distance et segments",
+      "theme": "Configurations du plan",
+      "summary": "Inégalité triangulaire, médiatrice et régions du plan.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nPour aller de l'école au marché, est-il plus court d'aller tout droit ou de passer par la maison ? Tout droit, bien sûr. C'est l'idée de l'**inégalité triangulaire**.\n\n## 1. L'inégalité triangulaire\n\n**Propriété.** Pour trois points A, B et M du plan : **AB ≤ AM + MB**.\n\n- Si M appartient au segment [AB], alors AM + MB = AB.\n- Si M n'appartient pas à [AB], alors AM + MB > AB.\n\n**Conséquence.** On peut construire un triangle si la plus grande longueur est **plus petite que la somme des deux autres**.\n\n**Exemples.** 7, 5 et 4 : 5 + 4 = 9 et 7 < 9, le triangle existe. 9, 4 et 3 : 4 + 3 = 7 et 9 > 7, il n'existe pas.\n\n## 2. La médiatrice\n\nLa **médiatrice** de [AB] est la droite perpendiculaire à (AB) qui passe par le milieu de [AB].\n\n- **Propriété.** Si un point est sur la médiatrice de [AB], alors il est à égale distance de A et de B.\n- **Réciproque.** Si un point est à égale distance de A et de B, alors il est sur la médiatrice de [AB].\n\n## 3. Construire la médiatrice au compas\n\n1. Prends une ouverture de compas plus grande que la moitié de AB.\n2. Trace un arc de centre A de chaque côté du segment.\n3. Garde la même ouverture et trace deux arcs de centre B.\n4. Les arcs se coupent en deux points. La droite qui passe par ces points est la médiatrice.\n\n## 4. Les régions du plan\n\nLa médiatrice (d) de [AB] partage le plan en deux régions.\n\n- Si MA < MB, M est dans la région qui contient A.\n- Si MA > MB, M est dans la région qui contient B.\n- Si MA = MB, M est sur (d).\n\n## À retenir\n\n- Plus grande longueur < somme des deux autres : le triangle existe.\n- Être sur la médiatrice, c'est être à égale distance des extrémités.",
+      "exercises": [
+        {
+          "title": "Le triangle existe-t-il ?",
+          "statement": "Peut-on construire un triangle avec : a) 6 cm, 4 cm, 3 cm ; b) 8 cm, 3 cm, 4 cm ; c) 10 cm, 6 cm, 4 cm ?",
+          "hint": "Compare la plus grande longueur à la somme des deux autres.",
+          "solution": "a) 4 + 3 = 7 > 6 : oui. b) 3 + 4 = 7 < 8 : non. c) 6 + 4 = 10 : les points sont alignés, on n'obtient pas un vrai triangle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver la région",
+          "statement": "(d) est la médiatrice de [EF]. On a ME = 5 cm et MF = 3,8 cm ; NE = NF = 4 cm. Où se trouvent M et N ?",
+          "hint": "Compare les distances aux deux extrémités.",
+          "solution": "MF < ME : M est dans la région qui contient F. NE = NF : N est sur (d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le puits de trois villages",
+          "statement": "Trois villages A, B et C forment un triangle. On veut un puits à la même distance des trois. Comment trouver sa place sur une carte ?",
+          "hint": "Il doit être à égale distance de A et B, et aussi de B et C.",
+          "solution": "On trace la médiatrice de [AB] et celle de [BC]. Leur point d'intersection O vérifie OA = OB et OB = OC, donc OA = OB = OC. On place le puits en O.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Nombres décimaux relatifs",
+      "theme": "Calcul numérique",
+      "summary": "Comparer, additionner, soustraire et multiplier des relatifs.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nÀ Dapaong, un thermomètre passe de 18 °C la nuit à 35 °C le jour. En montagne, dans un pays froid, il passe de −12 °C à −3 °C. Dans quel cas la hausse est-elle la plus grande ?\n\n## 1. Rappels\n\nUn décimal relatif a un **signe** et une **distance à zéro**. Deux nombres **opposés** ont la même distance à zéro et des signes contraires. L'opposé de −3,5 est 3,5.\n\n## 2. Comparer\n\n- Un nombre négatif est plus petit qu'un nombre positif : −8 < 2.\n- De deux nombres positifs, le plus grand a la plus grande distance à zéro.\n- De deux nombres **négatifs**, le plus grand a la plus **petite** distance à zéro : −3 > −7.\n\nSur une droite graduée vers la droite, le plus petit est toujours à gauche.\n\n## 3. Additionner\n\n- **Même signe** : on ajoute les distances à zéro et on garde le signe. (−4) + (−2,5) = −6,5\n- **Signes contraires** : on soustrait les distances à zéro et on prend le signe du nombre qui a la plus grande. (−9) + (+3) = −6\n\n## 4. Soustraire\n\n**Règle.** Soustraire un nombre, c'est **ajouter son opposé**.\n\n- 5 − 8 = 5 + (−8) = −3\n- (−4) − (−6) = (−4) + (+6) = 2\n- (−2,5) − 3 = (−2,5) + (−3) = −5,5\n\n**Distance entre deux points d'une droite graduée** : on soustrait la plus petite abscisse de la plus grande. Entre −3 et 4 : 4 − (−3) = 7.\n\n## 5. Multiplier\n\n**Règle des signes.** On multiplie les distances à zéro, puis :\n\n- mêmes signes : le produit est **positif** ;\n- signes contraires : le produit est **négatif**.\n\nExemples : (−3) × (−4) = 12 ; (−3) × 5 = −15 ; 2,5 × (−2) = −5.\n\n**Plusieurs facteurs non nuls.** On compte les facteurs négatifs. Nombre pair : produit positif. Nombre impair : produit négatif.\n\n## À retenir\n\n- Soustraire = ajouter l'opposé.\n- Moins par moins donne plus ; plus par moins donne moins.",
+      "exercises": [
+        {
+          "title": "Ranger",
+          "statement": "Range dans l'ordre croissant : −2,5 ; 3 ; −4 ; 0 ; −2,45 ; 1,8.",
+          "hint": "Le plus petit a la plus grande distance à zéro parmi les négatifs.",
+          "solution": "−4 < −2,5 < −2,45 < 0 < 1,8 < 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) (−7) − 5 ; b) 3,5 − (−2) ; c) (−6) × (−1,5) ; d) (−2) × 3 × (−4) × (−1).",
+          "hint": "Pour d), compte les facteurs négatifs.",
+          "solution": "a) −12 ; b) 5,5 ; c) 9 ; d) trois facteurs négatifs : −24.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les températures",
+          "statement": "Calcule la hausse de température : a) de 18 °C à 35 °C ; b) de −12 °C à −3 °C. Puis donne l'écart entre −12 °C et 35 °C.",
+          "hint": "Température finale moins température de départ.",
+          "solution": "a) 35 − 18 = 17 °C. b) (−3) − (−12) = −3 + 12 = 9 °C. La première hausse est la plus grande. Écart : 35 − (−12) = 47 °C.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Angles",
+      "theme": "Configurations du plan",
+      "summary": "Angles complémentaires, supplémentaires et opposés par le sommet.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nOuvre une paire de ciseaux. Quand tu écartes les lames, les poignées s'écartent du même angle. Pourquoi ?\n\n## 1. Deux angles complémentaires\n\nDeux angles sont **complémentaires** si la somme de leurs mesures est **90°**.\n\nExemple : 35° et 55°. Le complément de 35° est 90° − 35° = 55°.\n\n## 2. Deux angles supplémentaires\n\nDeux angles sont **supplémentaires** si la somme de leurs mesures est **180°**.\n\nExemple : 110° et 70°. Le supplément de 110° est 180° − 110° = 70°.\n\nSi deux angles sont adjacents et supplémentaires, leurs côtés non communs forment une droite.\n\n## 3. Angles opposés par le sommet\n\n![Angles opposés par le sommet](/cours/maths-5e/angles-opposes.svg)\n\nDeux droites sécantes en O forment quatre angles. Deux angles sont **opposés par le sommet** s'ils ont le même sommet et si leurs côtés sont dans le prolongement l'un de l'autre.\n\n**Propriété.** Deux angles opposés par le sommet ont la **même mesure**.\n\n**Pourquoi ?** Chacun est le supplément du même troisième angle.\n\n## 4. Calculer un angle\n\n**Exemple.** Deux droites se coupent en O et l'un des angles mesure 40°.\n\n- L'angle opposé mesure aussi 40°.\n- Les deux autres mesurent 180° − 40° = 140°.\n\n## À retenir\n\n- Complémentaires : 90°. Supplémentaires : 180°.\n- Opposés par le sommet : même mesure.",
+      "exercises": [
+        {
+          "title": "Complément et supplément",
+          "statement": "Donne le complément et le supplément de : a) 30° ; b) 62° ; c) 45°.",
+          "hint": "90° moins l'angle, puis 180° moins l'angle.",
+          "solution": "a) 60° et 150° ; b) 28° et 118° ; c) 45° et 135°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quatre angles",
+          "statement": "Deux droites sécantes forment un angle de 125°. Calcule les trois autres angles en justifiant.",
+          "hint": "Un angle opposé, deux angles supplémentaires.",
+          "solution": "L'angle opposé par le sommet mesure 125°. Les deux autres sont supplémentaires de 125° : 180° − 125° = 55° chacun.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux angles inconnus",
+          "statement": "Deux angles sont supplémentaires. L'un mesure le double de l'autre. Combien mesurent-ils ?",
+          "hint": "À eux deux, ils font trois fois le plus petit.",
+          "solution": "3 fois le petit angle = 180°, donc le petit mesure 60° et le grand 120°.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Puissances",
+      "theme": "Calcul numérique",
+      "summary": "Définition et calculs avec un exposant entier naturel non nul.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne nouvelle est racontée à 2 personnes. Chacune la raconte à 2 autres, et ainsi de suite. Au dixième tour, combien de nouvelles personnes l'apprennent ?\n\n## 1. Définition\n\nPour un nombre décimal relatif a et un entier n supérieur ou égal à 2, **aⁿ** est le produit de n facteurs égaux à a. De plus, a¹ = a.\n\n- 2³ = 2 × 2 × 2 = 8. On lit « 2 exposant 3 » ou « 2 au cube ».\n- 5² = 5 × 5 = 25. On lit « 5 au carré ».\n\nDans aⁿ, n est l'**exposant**.\n\n**Attention.** 2³ n'est pas 2 × 3.\n\n## 2. Puissance d'un nombre négatif\n\n- (−2)² = (−2) × (−2) = 4\n- (−2)³ = (−2) × (−2) × (−2) = −8\n\nExposant pair : résultat positif. Exposant impair : résultat négatif.\n\n**Attention aux parenthèses.** (−3)² = 9, mais −3² = −(3 × 3) = −9.\n\n## 3. Puissances de 10\n\n10² = 100 ; 10³ = 1 000 ; 10⁶ = 1 000 000. L'exposant indique le nombre de zéros.\n\n## 4. Règles de calcul\n\n- **Produit de deux puissances du même nombre** : aᵐ × aⁿ = aᵐ⁺ⁿ. Exemple : 3² × 3⁴ = 3⁶.\n- **Puissance d'un produit** : (a × b)ⁿ = aⁿ × bⁿ. Exemple : (2 × 5)³ = 2³ × 5³ = 8 × 125 = 1 000.\n\n**Priorité.** On calcule les puissances avant les multiplications et les additions : 4 + 3 × 2² = 4 + 3 × 4 = 16.\n\n**Retour à la nouvelle.** Au dixième tour : 2¹⁰ = 1 024 personnes.\n\n## À retenir\n\n- aⁿ : n facteurs égaux à a.\n- On ajoute les exposants quand on multiplie des puissances du même nombre.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "a) 3⁴ ; b) (−5)² ; c) (−1)⁷ ; d) 10⁵ ; e) 0,2³.",
+          "hint": "Écris chaque produit.",
+          "solution": "a) 81 ; b) 25 ; c) −1 ; d) 100 000 ; e) 0,008.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une seule puissance",
+          "statement": "Écris sous la forme d'une seule puissance : a) 5³ × 5² ; b) 7 × 7⁴ ; c) 2⁵ × 3⁵ ; d) (−4)² × (−4)³.",
+          "hint": "7 = 7¹.",
+          "solution": "a) 5⁵ ; b) 7⁵ ; c) (2 × 3)⁵ = 6⁵ ; d) (−4)⁵.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les bactéries",
+          "statement": "Une bactérie se divise en deux toutes les 30 minutes. Combien y en a-t-il après 4 heures, si on part d'une seule ?",
+          "hint": "Combien de fois 30 minutes y a-t-il dans 4 heures ?",
+          "solution": "4 heures = 8 fois 30 minutes. Il y a 2⁸ = 256 bactéries.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Symétries par rapport à une droite et à un point",
+      "theme": "Applications du plan",
+      "summary": "Construire, utiliser les propriétés et reconnaître axes et centres.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nRegarde les motifs d'un pagne : ils se répètent souvent par pliage ou par demi-tour. Ce sont des symétries.\n\n## 1. Rappels\n\n- A' est le symétrique de A **par rapport à la droite (d)** si (d) est la médiatrice de [AA'].\n- A' est le symétrique de A **par rapport au point O** si O est le milieu de [AA'].\n\nUn point de (d) est son propre symétrique par rapport à (d). O est son propre symétrique par rapport à O.\n\n## 2. Construire au compas\n\n**Symétrique de A par rapport à (d) :**\n\n1. Trace un arc de centre A qui coupe (d) en deux points E et F.\n2. Avec la même ouverture, trace un arc de centre E et un arc de centre F, de l'autre côté de (d).\n3. Ils se coupent en A'.\n\n**Symétrique de A par rapport à O :** trace [AO), puis reporte OA de l'autre côté de O.\n\n## 3. Les propriétés\n\nLes deux symétries **conservent** :\n\n- les distances ;\n- l'alignement ;\n- les mesures d'angles ;\n- le **milieu** : si I est le milieu de [AB], alors I' est le milieu de [A'B'] ;\n- le **parallélisme** et la **perpendicularité**.\n\nLe symétrique d'un segment est un segment de même longueur. Celui d'un cercle est un cercle de même rayon. Celui d'une droite par rapport à un **point** est une droite **parallèle**.\n\n## 4. Éléments de symétrie\n\n- **Axe** : rectangle (2 s'il n'est pas carré), losange (2 s'il n'est pas carré), carré (4), triangle isocèle (1 s'il n'est pas équilatéral), triangle équilatéral (3).\n- **Centre** : segment, parallélogramme, rectangle, losange, carré, cercle.\n\n## 5. Rédiger une justification\n\n**Exemple.** On sait que I est le milieu de [AB] et que A', B', I' sont les symétriques de A, B, I par rapport à O. *Or* une symétrie conserve le milieu. *Donc* I' est le milieu de [A'B'].\n\n## À retenir\n\n- Droite : médiatrice de [AA']. Point : milieu de [AA'].\n- On sait que… Or… Donc…",
+      "exercises": [
+        {
+          "title": "Longueurs et angles",
+          "statement": "Le triangle A'B'C' est le symétrique de ABC par rapport à (d). AB = 5 cm, angle ABC = 48°. Donne A'B' et l'angle A'B'C'.",
+          "hint": "Que conservent les symétries ?",
+          "solution": "A'B' = 5 cm et A'B'C' = 48°, car la symétrie conserve les distances et les mesures d'angles.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Perpendiculaires",
+          "statement": "(a) et (b) sont perpendiculaires. (a') et (b') sont leurs symétriques par rapport à O. Que peux-tu dire de (a') et (b') ? Et de (a) et (a') ?",
+          "hint": "Deux propriétés différentes.",
+          "solution": "(a') ⊥ (b'), car la symétrie conserve la perpendicularité. (a) // (a'), car une droite et sa symétrique par rapport à un point sont parallèles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer",
+          "statement": "ABC est un triangle. E est le symétrique de B par rapport à A et F est le symétrique de C par rapport à A. Démontre que (EF) // (BC) et que EF = BC.",
+          "hint": "Quel est le symétrique de (BC) par rapport à A ?",
+          "solution": "E et F sont les symétriques de B et C par rapport à A, donc (EF) est la symétrique de (BC) et [EF] celui de [BC]. Une droite et sa symétrique par rapport à un point sont parallèles : (EF) // (BC). La symétrie conserve les distances : EF = BC.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Division euclidienne",
+      "theme": "Calcul numérique",
+      "summary": "Quotient, reste et encadrement par deux multiples.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn range 47 œufs dans des plateaux de 6. Combien de plateaux sont pleins ? Combien d'œufs reste-t-il ?\n\n## 1. Définition\n\nEffectuer la **division euclidienne** de l'entier naturel a par l'entier naturel non nul b, c'est trouver les entiers q et r tels que :\n\n**a = b × q + r avec r < b**\n\n- a : **dividende** ; b : **diviseur** ; q : **quotient** ; r : **reste**.\n\n**Exemple.** 47 = 6 × 7 + 5 et 5 < 6. Il y a 7 plateaux pleins et il reste 5 œufs.\n\n## 2. Encadrer\n\nSi a n'est pas un multiple de b : **b × q < a < b × (q + 1)**.\n\n**Exemple.** 6 × 7 < 47 < 6 × 8, c'est-à-dire 42 < 47 < 48.\n\n## 3. Vérifier une division\n\nIl faut contrôler **deux** choses : l'égalité et r < b.\n\n**Exemple.** 50 = 7 × 6 + 8 est une égalité vraie. Mais 8 > 7 : ce n'est pas la division euclidienne de 50 par 7. La bonne écriture est 50 = 7 × 7 + 1.\n\n## 4. Reste nul\n\nSi r = 0, alors a est un **multiple** de b et b est un **diviseur** de a.\n\n## À retenir\n\n- a = b × q + r avec r < b.\n- Le reste est toujours strictement plus petit que le diviseur.",
+      "exercises": [
+        {
+          "title": "Diviser",
+          "statement": "Écris la division euclidienne de : a) 85 par 9 ; b) 132 par 11 ; c) 200 par 15.",
+          "hint": "Cherche le plus grand multiple qui ne dépasse pas.",
+          "solution": "a) 85 = 9 × 9 + 4 ; b) 132 = 11 × 12 + 0 ; c) 200 = 15 × 13 + 5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire une égalité",
+          "statement": "On a 157 = 12 × 13 + 1. Sans calcul, donne le quotient et le reste de la division de 157 par 12, puis par 13.",
+          "hint": "Compare le reste aux deux diviseurs.",
+          "solution": "Par 12 : quotient 13, reste 1. Par 13 : quotient 12, reste 1. Dans les deux cas, 1 est plus petit que le diviseur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le bus de la classe",
+          "statement": "125 élèves partent en sortie. Un minibus transporte 18 élèves. Combien faut-il de minibus ? Combien de places restent libres ?",
+          "hint": "Que faire des élèves du reste ?",
+          "solution": "125 = 18 × 6 + 17. Six minibus ne suffisent pas : il en faut 7. Places libres : 18 × 7 − 125 = 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Nombres premiers, PGCD et PPCM",
+      "theme": "Calcul numérique",
+      "summary": "Décomposer un nombre et trouver des diviseurs et des multiples communs.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDeux coqs chantent ensemble à 5 h. Le premier chante toutes les 12 minutes, le deuxième toutes les 18 minutes. Quand chanteront-ils de nouveau ensemble ?\n\n## 1. Nombres premiers\n\nUn **nombre premier** est un entier naturel qui a exactement **deux** diviseurs : 1 et lui-même. 1 n'est pas premier.\n\n**Les nombres premiers plus petits que 100 :** 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97.\n\n## 2. Décomposer en facteurs premiers\n\nOn divise par les nombres premiers, du plus petit au plus grand.\n\n- 60 = 2 × 30 = 2 × 2 × 15 = **2² × 3 × 5**\n- 84 = 2 × 42 = 2 × 2 × 21 = **2² × 3 × 7**\n\n## 3. Le PGCD\n\nLe **PGCD** de deux nombres est leur **plus grand diviseur commun**.\n\n**Méthode.** On prend les facteurs premiers **communs**, avec le plus **petit** exposant.\n\nPGCD(60 ; 84) = 2² × 3 = **12**.\n\n## 4. Le PPCM\n\nLe **PPCM** est leur **plus petit multiple commun non nul**.\n\n**Méthode.** On prend **tous** les facteurs premiers, avec le plus **grand** exposant.\n\nPPCM(60 ; 84) = 2² × 3 × 5 × 7 = **420**.\n\n**Vérification.** PGCD × PPCM = produit des deux nombres : 12 × 420 = 5 040 = 60 × 84.\n\n**Retour aux coqs.** 12 = 2² × 3 et 18 = 2 × 3². PPCM = 2² × 3² = 36. Ils chantent ensemble après 36 minutes, à 5 h 36.\n\n## À retenir\n\n- Partager en groupes égaux les plus grands possible : PGCD.\n- Se retrouver en même temps : PPCM.",
+      "exercises": [
+        {
+          "title": "Premier ou pas ?",
+          "statement": "Parmi 21, 23, 27, 39, 41 et 51, lesquels sont premiers ?",
+          "hint": "Pense à la divisibilité par 3.",
+          "solution": "23 et 41. Les autres sont divisibles par 3 : 21, 27, 39, 51.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Décomposer",
+          "statement": "Décompose 72 et 90, puis calcule leur PGCD et leur PPCM.",
+          "hint": "Commence par diviser par 2.",
+          "solution": "72 = 2³ × 3² ; 90 = 2 × 3² × 5. PGCD = 2 × 3² = 18. PPCM = 2³ × 3² × 5 = 360.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les colis",
+          "statement": "Une association a 96 cahiers et 72 stylos. Elle veut faire le plus grand nombre de colis identiques sans reste. Combien de colis ? Que contient chacun ?",
+          "hint": "Le nombre de colis divise 96 et 72.",
+          "solution": "96 = 2⁵ × 3 et 72 = 2³ × 3². PGCD = 2³ × 3 = 24. Il y a 24 colis de 96 ÷ 24 = 4 cahiers et 72 ÷ 24 = 3 stylos.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Triangles",
+      "theme": "Configurations du plan",
+      "summary": "Somme des angles, triangles particuliers et droites remarquables.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDécoupe un triangle en papier, déchire ses trois coins et place-les côte à côte. Ils forment un angle plat !\n\n## 1. La somme des angles\n\n**Propriété.** La somme des mesures des angles d'un triangle est **180°**.\n\n**Exemple.** Si deux angles mesurent 50° et 70°, le troisième mesure 180° − (50° + 70°) = 60°.\n\n## 2. Angles des triangles particuliers\n\n- **Triangle rectangle** : les deux angles aigus sont **complémentaires** (somme 90°).\n- **Triangle isocèle** : les deux angles à la **base** ont la même mesure. Réciproquement, si deux angles d'un triangle ont la même mesure, il est isocèle.\n- **Triangle équilatéral** : les trois angles mesurent **60°**.\n- **Triangle rectangle isocèle** : 90°, 45° et 45°.\n\n**Exemple.** Un triangle isocèle a un angle au sommet principal de 40°. Chaque angle à la base mesure (180° − 40°) ÷ 2 = 70°.\n\n## 3. Droites particulières\n\n- **Hauteur** : passe par un sommet, perpendiculaire au côté opposé.\n- **Médiane** : passe par un sommet et par le milieu du côté opposé.\n- **Médiatrice** d'un côté.\n- **Bissectrice** d'un angle.\n\nDans un triangle isocèle, la hauteur, la médiane et la bissectrice issues du sommet principal sont **confondues** avec la médiatrice de la base.\n\n## 4. Construire\n\nOn peut construire un triangle si l'on connaît :\n\n- ses trois côtés ;\n- deux côtés et l'angle qu'ils forment ;\n- un côté et les deux angles qui lui sont adjacents.\n\nSi l'on donne un autre angle, on calcule d'abord celui qui manque.\n\n## À retenir\n\n- Somme des angles : 180°.\n- Isocèle : deux angles égaux. Équilatéral : trois angles de 60°.",
+      "exercises": [
+        {
+          "title": "Le troisième angle",
+          "statement": "Calcule le troisième angle : a) 35° et 85° ; b) 90° et 27° ; c) 60° et 60°. Donne la nature du triangle dans les cas b) et c).",
+          "hint": "180° moins la somme.",
+          "solution": "a) 60°. b) 63° : triangle rectangle. c) 60° : triangle équilatéral.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Triangle isocèle",
+          "statement": "Un triangle isocèle a un angle à la base de 52°. Calcule les deux autres angles.",
+          "hint": "Les angles à la base sont égaux.",
+          "solution": "L'autre angle à la base mesure 52°. L'angle au sommet principal : 180° − 2 × 52° = 76°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver la nature",
+          "statement": "Dans le triangle EFG, l'angle E mesure 38° et l'angle F mesure 104°. Quelle est la nature de EFG ? Justifie.",
+          "hint": "Calcule l'angle G.",
+          "solution": "G = 180° − (38° + 104°) = 38°. Les angles E et G ont la même mesure, donc EFG est isocèle en F.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Fractions",
+      "theme": "Calcul numérique",
+      "summary": "Fraction irréductible, comparaison, somme, différence et produit.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nAfi mange les 3/8 d'une pizza et Koffi en mange les 5/12. Qui a mangé le plus ?\n\n## 1. Fraction irréductible\n\nUne fraction est **irréductible** si on ne peut plus la simplifier. On divise le numérateur et le dénominateur par leur **PGCD**.\n\n**Exemple.** PGCD(60 ; 84) = 12, donc 60/84 = 5/7.\n\n## 2. Écrire sous la forme q + r/b\n\n**Exemple.** 17 = 5 × 3 + 2, donc 17/5 = 3 + 2/5. On en déduit que 3 < 17/5 < 4.\n\n## 3. Fraction et écriture décimale\n\n- 3/8 = 0,375 : c'est un nombre décimal.\n- 1/3 = 0,333… : ce n'est pas un nombre décimal. On peut l'**encadrer** : 0,33 < 1/3 < 0,34.\n\n## 4. Comparer\n\n- **À 1** : numérateur plus petit que le dénominateur, fraction plus petite que 1.\n- **Même dénominateur** : on compare les numérateurs.\n- **Dénominateurs différents** : on réduit au même dénominateur. Le PPCM donne le plus petit.\n\n**La pizza.** PPCM(8 ; 12) = 24. 3/8 = 9/24 et 5/12 = 10/24. Koffi a mangé un peu plus.\n\n## 5. Additionner et soustraire\n\nOn réduit au même dénominateur, puis on ajoute ou soustrait les numérateurs.\n\n- 5/6 + 3/4 = 10/12 + 9/12 = 19/12\n- 7/10 − 4/15 = 21/30 − 8/30 = 13/30\n\n## 6. Multiplier deux fractions\n\n**Règle.** a/b × c/d = (a × c)/(b × d)\n\n- 2/3 × 5/7 = 10/21\n- 4/9 × 3/8 = 12/72 = 1/6\n\nOn peut simplifier **avant** de multiplier.\n\n**Prendre une fraction d'une fraction**, c'est multiplier : la moitié de 3/4, c'est 1/2 × 3/4 = 3/8.\n\n## À retenir\n\n- Somme et différence : même dénominateur obligatoire.\n- Produit : on multiplie les numérateurs entre eux et les dénominateurs entre eux.",
+      "exercises": [
+        {
+          "title": "Rendre irréductible",
+          "statement": "a) 24/36 ; b) 45/75 ; c) 56/42.",
+          "hint": "Divise par le PGCD.",
+          "solution": "a) 2/3 ; b) 3/5 ; c) 4/3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Donne le résultat sous forme irréductible : a) 3/4 + 5/6 ; b) 7/8 − 5/12 ; c) 9/10 × 5/6.",
+          "hint": "PPCM pour a) et b).",
+          "solution": "a) 9/12 + 10/12 = 19/12. b) 21/24 − 10/24 = 11/24. c) 45/60 = 3/4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'héritage",
+          "statement": "Un terrain de 4 800 m² est partagé. Ablavi reçoit 3/8 du terrain. Komi reçoit les 2/5 du reste. a) Quelle fraction du terrain reçoit Komi ? b) Quelle est l'aire de sa part ?",
+          "hint": "Calcule d'abord le reste.",
+          "solution": "a) Reste : 1 − 3/8 = 5/8. Komi : 2/5 × 5/8 = 10/40 = 1/4. b) 4 800 ÷ 4 = 1 200 m².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Cercle",
+      "theme": "Configurations du plan",
+      "summary": "Cercle circonscrit à un triangle et positions d'un point.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTrois maisons veulent partager une antenne placée à la même distance de chacune. Le centre d'un cercle passant par les trois maisons donne la réponse.\n\n## 1. Régions du plan\n\nSoit (C) le cercle de centre O et de rayon r.\n\n- OM = r : M est **sur** le cercle.\n- OM < r : M est à l'**intérieur**.\n- OM > r : M est à l'**extérieur**.\n\n## 2. Le cercle circonscrit à un triangle\n\n![Cercle circonscrit à un triangle](/cours/maths-5e/cercle-circonscrit.svg)\n\n**Propriété.** Les trois médiatrices des côtés d'un triangle se coupent en un même point O. Ce point est à égale distance des trois sommets.\n\nLe cercle de centre O qui passe par les trois sommets est le **cercle circonscrit** au triangle.\n\n**Construction :**\n\n1. Trace les médiatrices de deux côtés.\n2. Elles se coupent en O.\n3. Trace le cercle de centre O qui passe par un sommet. Il passe aussi par les deux autres.\n\n**Position de O.** Trois angles aigus : O est à l'intérieur du triangle. Un angle obtus : O est à l'extérieur.\n\n## 3. Cas du triangle rectangle\n\n**Propriété.** Si un triangle est rectangle, le centre de son cercle circonscrit est le **milieu de l'hypoténuse**. L'hypoténuse est un diamètre.\n\n**Exemple.** ABC est rectangle en A et BC = 10 cm. Le rayon du cercle est 5 cm. Si O est le milieu de [BC], alors OA = OB = OC = 5 cm.\n\n## À retenir\n\n- Centre du cercle circonscrit : intersection des médiatrices.\n- Triangle rectangle : le centre est le milieu de l'hypoténuse.",
+      "exercises": [
+        {
+          "title": "Rayon",
+          "statement": "Un triangle rectangle a une hypoténuse de 13 cm. Où est le centre de son cercle circonscrit ? Quel est son rayon ?",
+          "hint": "L'hypoténuse est un diamètre.",
+          "solution": "Le centre est le milieu de l'hypoténuse. Le rayon est 13 ÷ 2 = 6,5 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "Construis un triangle ABC avec AB = 6 cm, AC = 5 cm et BC = 4 cm, puis son cercle circonscrit. Explique ta méthode.",
+          "hint": "Deux médiatrices suffisent.",
+          "solution": "On trace les médiatrices de [AB] et de [BC] au compas. Elles se coupent en O. On trace le cercle de centre O et de rayon OA ; il passe par B et C.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une propriété utile",
+          "statement": "MNP est rectangle en M. I est le milieu de [NP] et MI = 4 cm. Calcule NP et donne la nature du triangle MIN.",
+          "hint": "I est le centre du cercle circonscrit.",
+          "solution": "IM = IN = IP = 4 cm, donc NP = 8 cm. Comme IM = IN, le triangle MIN est isocèle en I.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Notion d'équation",
+      "theme": "Calcul littéral",
+      "summary": "Résoudre x + a = b et a × x = b.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Je pense à un nombre. Je lui ajoute 7 et je trouve 12. Quel est ce nombre ? » Tu viens de rencontrer une **équation**.\n\n## 1. Vocabulaire\n\nUne **équation** est une égalité qui contient un nombre inconnu, souvent noté x : c'est l'**inconnue**.\n\nUne **solution** est une valeur de x qui rend l'égalité vraie. **Résoudre**, c'est trouver toutes les solutions.\n\n**Tester.** Pour x + 7 = 12 : avec x = 4, 4 + 7 = 11, non. Avec x = 5, 5 + 7 = 12, oui. 5 est la solution.\n\n## 2. Équation x + a = b\n\nOn **soustrait a** aux deux membres : **x = b − a**.\n\n- x + 7 = 12 donne x = 12 − 7 = 5\n- x + 9 = 4 donne x = 4 − 9 = −5\n- x − 3 = 8 donne x = 8 + 3 = 11\n\n## 3. Équation a × x = b, avec a non nul\n\nOn **divise** les deux membres par a : **x = b ÷ a**.\n\n- 4x = 20 donne x = 20 ÷ 4 = 5\n- 5x = 12 donne x = 2,4\n- −2x = 6 donne x = −3, car −2 × (−3) = 6\n\n4x veut dire 4 × x.\n\n## 4. Vérifier\n\nOn remplace x par la valeur trouvée. Pour x − 3 = 8 et x = 11 : 11 − 3 = 8. C'est juste.\n\n## 5. Résoudre un problème\n\n1. Choisir l'inconnue.\n2. Écrire l'équation.\n3. La résoudre.\n4. Vérifier et répondre par une phrase.\n\n**Exemple.** 6 cahiers identiques coûtent 2 100 FCFA. Soit x le prix d'un cahier : 6x = 2 100, donc x = 350. Un cahier coûte 350 FCFA.\n\n## À retenir\n\n- x + a = b : x = b − a. ax = b : x = b ÷ a (a non nul).\n- On vérifie toujours.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) x + 15 = 40 ; b) x − 6 = 9 ; c) 7x = 63 ; d) x + 8 = 3.",
+          "hint": "Fais l'opération contraire.",
+          "solution": "a) 25 ; b) 15 ; c) 9 ; d) −5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Tester",
+          "statement": "−2 est-il solution de : a) x + 5 = 3 ; b) 4x = 8 ; c) 3x = −6 ?",
+          "hint": "Remplace x par −2.",
+          "solution": "a) −2 + 5 = 3 : oui. b) 4 × (−2) = −8 : non. c) 3 × (−2) = −6 : oui.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mettre en équation",
+          "statement": "Edem a dépensé 1 750 FCFA et il lui reste 2 250 FCFA. Combien avait-il ? Écris une équation et résous-la.",
+          "hint": "Ce qu'il avait moins ce qu'il a dépensé.",
+          "solution": "Soit x la somme de départ : x − 1 750 = 2 250, donc x = 2 250 + 1 750 = 4 000. Il avait 4 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Polygones",
+      "theme": "Configurations du plan",
+      "summary": "Triangles et parallélogrammes particuliers, trapèze et aires.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn champ, un toit, un panneau « Stop » : leurs formes sont des **polygones**.\n\n## 1. Définition\n\nUn **polygone** est une ligne fermée faite de segments. Triangle : 3 côtés. Quadrilatère : 4. Pentagone : 5. Hexagone : 6. Octogone : 8.\n\nUne **diagonale** est un segment qui joint deux sommets non consécutifs.\n\n## 2. Reconnaître un parallélogramme particulier\n\n**À partir d'un parallélogramme :**\n\n- s'il a un angle droit, c'est un **rectangle** ;\n- si ses diagonales ont la même longueur, c'est un **rectangle** ;\n- s'il a deux côtés consécutifs égaux, c'est un **losange** ;\n- si ses diagonales sont perpendiculaires, c'est un **losange** ;\n- s'il est à la fois rectangle et losange, c'est un **carré**.\n\n## 3. Le trapèze\n\n![Trapèze et sa hauteur](/cours/maths-5e/trapeze.svg)\n\nUn **trapèze** est un quadrilatère qui a deux côtés opposés **parallèles** : la **grande base** B et la **petite base** b. La **hauteur** h est la distance entre les bases.\n\n- **Trapèze rectangle** : il a deux angles droits.\n- **Trapèze isocèle** : ses côtés non parallèles sont égaux (et il n'est pas un parallélogramme).\n\n## 4. Éléments de symétrie\n\n- Triangle isocèle : un axe, la médiatrice de la base. Équilatéral : trois axes.\n- Rectangle : un centre et deux axes, les médiatrices des côtés.\n- Losange : un centre et deux axes, les diagonales.\n- Carré : un centre et quatre axes.\n\n## 5. Aires\n\n- **Parallélogramme** : A = base × hauteur\n- **Trapèze** : A = (B + b) × h ÷ 2\n- **Losange** de diagonales D et d : A = D × d ÷ 2\n\n**Exemple.** Trapèze avec B = 9 cm, b = 5 cm et h = 4 cm : A = (9 + 5) × 4 ÷ 2 = 28 cm².\n\n## À retenir\n\n- On montre d'abord que c'est un parallélogramme, puis on cherche la propriété en plus.\n- Aire du trapèze : somme des bases × hauteur ÷ 2.",
+      "exercises": [
+        {
+          "title": "Aires",
+          "statement": "Calcule l'aire : a) d'un parallélogramme de base 12 cm et de hauteur 5 cm ; b) d'un trapèze de bases 10 cm et 6 cm et de hauteur 3 cm.",
+          "hint": "N'oublie pas de diviser par 2 pour le trapèze.",
+          "solution": "a) 60 cm². b) (10 + 6) × 3 ÷ 2 = 24 cm².",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quelle nature ?",
+          "statement": "ABCD est un parallélogramme et AB = BC. Ses diagonales ont la même longueur. Quelle est sa nature ?",
+          "hint": "Deux propriétés à utiliser.",
+          "solution": "AB = BC : c'est un losange. Diagonales égales : c'est un rectangle. Il est les deux à la fois : c'est un carré.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le champ",
+          "statement": "Un champ a la forme d'un trapèze de bases 80 m et 50 m et de hauteur 40 m. On y récolte 0,3 kg de maïs par mètre carré. Quelle masse récolte-t-on ?",
+          "hint": "Calcule d'abord l'aire.",
+          "solution": "A = (80 + 50) × 40 ÷ 2 = 2 600 m². Récolte : 2 600 × 0,3 = 780 kg.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Proportionnalité et représentation graphique",
+      "theme": "Organisation des données",
+      "summary": "Graphiques, vitesse, masse volumique et débit.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn robinet remplit un bidon de 20 litres en 4 minutes. Combien de temps faut-il pour un fût de 200 litres ?\n\n## 1. Reconnaître sur un graphique\n\n**Propriété.** Une situation est une situation de proportionnalité si les points de son graphique sont **alignés avec l'origine** du repère.\n\n![Graphique d'une situation de proportionnalité](/cours/maths-5e/graphique.svg)\n\n- Points alignés avec l'origine : proportionnalité.\n- Points non alignés, ou alignés sans l'origine : pas de proportionnalité.\n\n## 2. Construire le graphique\n\n1. Trace deux axes perpendiculaires et gradue-les.\n2. Nomme chaque axe avec son unité.\n3. Place un point pour chaque colonne du tableau.\n4. Vérifie l'alignement avec l'origine.\n\n## 3. Trois coefficients utiles\n\n- **Vitesse moyenne** : v = d ÷ t. En km/h si d est en km et t en h. Exemple : 150 km en 3 h, v = 50 km/h.\n- **Débit** : volume écoulé ÷ temps. Exemple : 20 L en 4 min, soit 5 L/min.\n- **Masse volumique** : masse ÷ volume. Exemple : 790 g pour 100 cm³ de fer, soit 7,9 g/cm³.\n\nOn en tire d = v × t et t = d ÷ v.\n\n**Attention aux durées.** 1 h 30 min = 1,5 h, et non 1,30 h.\n\n**Retour au robinet.** 200 ÷ 5 = 40 minutes.\n\n## À retenir\n\n- Proportionnalité : points alignés **avec l'origine**.\n- d = v × t.",
+      "exercises": [
+        {
+          "title": "Vitesse",
+          "statement": "a) Un car parcourt 240 km en 4 h. Quelle est sa vitesse moyenne ? b) À cette vitesse, quelle distance fait-il en 2 h 30 min ?",
+          "hint": "2 h 30 min = 2,5 h.",
+          "solution": "a) 240 ÷ 4 = 60 km/h. b) 60 × 2,5 = 150 km.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Graphique",
+          "statement": "On a les points (1 ; 3), (2 ; 6) et (4 ; 10). Est-ce une situation de proportionnalité ?",
+          "hint": "Calcule les quotients.",
+          "solution": "3 ÷ 1 = 3, 6 ÷ 2 = 3, mais 10 ÷ 4 = 2,5. Non : les points ne sont pas tous alignés avec l'origine.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Remplir la citerne",
+          "statement": "Une citerne de 3 m³ se remplit avec un débit de 25 L/min. Combien de temps faut-il, en heures ?",
+          "hint": "1 m³ = 1 000 L.",
+          "solution": "3 m³ = 3 000 L. 3 000 ÷ 25 = 120 minutes = 2 heures.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Repérage sur une droite et sur un quadrillage",
+      "theme": "Géométrie analytique",
+      "summary": "Abscisse, déplacements et couples de coordonnées.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Avance de 3 cases, puis monte de 2. » Avec deux nombres, on peut décrire un déplacement ou donner une position.\n\n## 1. Sur une droite graduée\n\nChaque point est repéré par un seul nombre, son **abscisse**. A(−2,5) se trouve entre −3 et −2.\n\n## 2. Coder un déplacement\n\nUn déplacement sur un quadrillage se code par un **couple** d'entiers relatifs (a ; b).\n\n- Premier nombre : horizontal. **Positif** vers la droite, **négatif** vers la gauche.\n- Deuxième nombre : vertical. **Positif** vers le haut, **négatif** vers le bas.\n\n**Exemple.** (3 ; −2) : 3 carreaux à droite et 2 vers le bas.\n\nL'**ordre compte** : (3 ; 2) et (2 ; 3) sont des couples différents.\n\n## 3. Les coordonnées d'un point\n\n![Points dans un repère](/cours/maths-5e/repere.svg)\n\nOn choisit une origine O et deux axes perpendiculaires. Un point M est repéré par un couple **(x ; y)** :\n\n- x est son **abscisse**, lue sur l'axe horizontal ;\n- y est son **ordonnée**, lue sur l'axe vertical.\n\nL'origine a pour coordonnées (0 ; 0).\n\n**Placer M(2 ; −3) :** pars de O, avance de 2 à droite, descends de 3.\n\n## 4. Points sur les axes\n\n- Sur l'axe des abscisses, l'ordonnée est 0 : (4 ; 0).\n- Sur l'axe des ordonnées, l'abscisse est 0 : (0 ; −1).\n\n## À retenir\n\n- D'abord l'abscisse, ensuite l'ordonnée.",
+      "exercises": [
+        {
+          "title": "Coder",
+          "statement": "Code le déplacement : a) 4 à droite et 1 vers le haut ; b) 2 à gauche et 5 vers le bas ; c) 3 vers le haut.",
+          "hint": "Droite et haut : positif.",
+          "solution": "a) (4 ; 1) ; b) (−2 ; −5) ; c) (0 ; 3).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Placer des points",
+          "statement": "Place A(1 ; 2), B(5 ; 2), C(5 ; −1) et D(1 ; −1). Quelle est la nature de ABCD ? Donne ses dimensions.",
+          "hint": "Compte les carreaux.",
+          "solution": "ABCD est un rectangle de longueur 5 − 1 = 4 et de largeur 2 − (−1) = 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enchaîner",
+          "statement": "Un point part de A(−2 ; 1), se déplace de (5 ; −3), puis de (−1 ; 4). Où arrive-t-il ? Quel déplacement direct donne le même résultat ?",
+          "hint": "Ajoute les nombres correspondants.",
+          "solution": "−2 + 5 − 1 = 2 et 1 − 3 + 4 = 2 : il arrive en (2 ; 2). Déplacement direct : (4 ; 1).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Pourcentages et échelles",
+      "theme": "Organisation des données",
+      "summary": "Appliquer et trouver un pourcentage, utiliser une échelle.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDeux boutiques vendent la même radio à 15 000 FCFA. L'une fait −10 %, l'autre enlève 1 200 FCFA. Laquelle choisir ?\n\n## 1. Appliquer un pourcentage\n\nPrendre t % d'un nombre, c'est le multiplier par t/100.\n\n- 10 % de 15 000 : 15 000 × 10/100 = 1 500 FCFA. La première boutique est plus avantageuse.\n\n**Réduction ou augmentation en une étape.**\n\n- Réduction de 10 % : on paie 90 %, donc prix × 0,90.\n- Augmentation de 5 % : prix × 1,05.\n\n## 2. Trouver un pourcentage\n\n**Pourcentage = partie ÷ total × 100.**\n\n**Exemple.** 18 élèves sur 45 viennent à vélo : 18 ÷ 45 × 100 = 40 %.\n\n## 3. Comparer des parts\n\nClasse A : 24 reçus sur 30, soit 80 %. Classe B : 30 reçus sur 40, soit 75 %. La classe A a un meilleur taux, même si elle a moins de reçus.\n\n## 4. Échelle\n\n**Échelle = distance sur le plan ÷ distance réelle**, dans la même unité.\n\n- **Distance réelle** : 7 cm sur une carte au 1/500 000 : 7 × 500 000 = 3 500 000 cm = 35 km.\n- **Distance sur le plan** : 24 m au 1/200 : 2 400 ÷ 200 = 12 cm.\n- **Agrandissement** : une fourmi de 5 mm dessinée avec 4 cm. 40 ÷ 5 = 8 : l'échelle est 8/1.\n\n## À retenir\n\n- Pourcentage : partie ÷ total × 100.\n- Échelle : mêmes unités avant de diviser.",
+      "exercises": [
+        {
+          "title": "Prix soldé",
+          "statement": "Un pantalon à 8 000 FCFA est soldé à −25 %. Quel est son nouveau prix ?",
+          "hint": "On paie 75 %.",
+          "solution": "8 000 × 0,75 = 6 000 FCFA.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver l'échelle",
+          "statement": "Une route de 45 km mesure 9 cm sur une carte. Quelle est l'échelle ?",
+          "hint": "45 km en centimètres.",
+          "solution": "45 km = 4 500 000 cm. 4 500 000 ÷ 9 = 500 000. L'échelle est 1/500 000.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Hausse puis baisse",
+          "statement": "Un article à 10 000 FCFA augmente de 20 %, puis baisse de 20 %. Revient-il à 10 000 FCFA ?",
+          "hint": "Calcule en deux étapes.",
+          "solution": "Après la hausse : 12 000 FCFA. Baisse de 20 % : 12 000 × 0,80 = 9 600 FCFA. Non, car les 20 % ne sont pas calculés sur le même prix.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Prisme droit",
+      "theme": "Configurations de l'espace",
+      "summary": "Description, patron, aires et volume.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne tente canadienne, une boîte de chocolat triangulaire, une brique : ce sont des **prismes droits**.\n\n## 1. Description\n\n![Prisme droit et cylindre droit](/cours/maths-5e/solides.svg)\n\nUn **prisme droit** est un solide qui a :\n\n- deux **bases** : deux polygones superposables et parallèles ;\n- des **faces latérales** : des rectangles, perpendiculaires aux bases ;\n- une **hauteur** : la distance entre les bases, égale à la longueur des arêtes latérales.\n\nUn prisme à base **triangulaire** a 5 faces, 9 arêtes et 6 sommets. Le pavé droit et le cube sont aussi des prismes droits.\n\n## 2. Le patron\n\nIl est formé des deux bases et de rectangles côte à côte. **Exemple.** Base triangulaire de côtés 3, 4 et 5 cm, hauteur 6 cm : trois rectangles de 3 × 6, 4 × 6 et 5 × 6, et deux triangles.\n\n## 3. Aires\n\n- **Aire latérale** = périmètre de la base × hauteur\n- **Aire totale** = aire latérale + 2 × aire de la base\n\n## 4. Volume\n\n**V = aire de la base × hauteur**\n\n## 5. Exemple complet\n\nBase : triangle rectangle de côtés 3, 4 et 5 cm. Hauteur : 6 cm.\n\n- Périmètre de la base : 12 cm. Aire latérale : 12 × 6 = 72 cm²\n- Aire de la base : 3 × 4 ÷ 2 = 6 cm². Aire totale : 72 + 12 = 84 cm²\n- Volume : 6 × 6 = 36 cm³\n\n## À retenir\n\n- Aire latérale : périmètre de la base × hauteur.\n- Volume : aire de la base × hauteur.",
+      "exercises": [
+        {
+          "title": "Compter",
+          "statement": "Combien de faces, d'arêtes et de sommets a un prisme droit dont la base est un pentagone ?",
+          "hint": "Deux bases à 5 côtés.",
+          "solution": "7 faces (2 bases et 5 rectangles), 15 arêtes et 10 sommets.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un prisme droit a pour base un triangle rectangle de côtés 6, 8 et 10 cm. Sa hauteur est 15 cm. Calcule son aire latérale et son volume.",
+          "hint": "L'angle droit est entre les côtés de 6 et 8 cm.",
+          "solution": "Aire latérale : (6 + 8 + 10) × 15 = 360 cm². Aire de base : 6 × 8 ÷ 2 = 24 cm². Volume : 24 × 15 = 360 cm³.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La tente",
+          "statement": "Une tente a la forme d'un prisme droit couché. Sa base est un triangle de 2 m de large et 1,5 m de haut. Elle est longue de 3 m. Quel volume d'air contient-elle ?",
+          "hint": "La longueur de la tente est la hauteur du prisme.",
+          "solution": "Aire de la base : 2 × 1,5 ÷ 2 = 1,5 m². Volume : 1,5 × 3 = 4,5 m³.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Cylindre droit",
+      "theme": "Configurations de l'espace",
+      "summary": "Description, patron, aires et volume.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne boîte de tomates, un seau droit, une pile : ce sont des **cylindres**. Combien d'eau contient un fût ?\n\n## 1. Description\n\nUn **cylindre droit** (ou cylindre de révolution) a :\n\n- deux **bases** : deux disques superposables et parallèles ;\n- une **surface latérale** courbe ;\n- un **axe** : la droite qui passe par les centres des bases ;\n- une **hauteur** h : la distance entre les bases.\n\nOn l'obtient en faisant tourner un rectangle autour d'un de ses côtés.\n\n## 2. Le patron\n\nIl est formé de deux disques et d'un **rectangle**. Le rectangle a pour dimensions la hauteur h et le **périmètre de la base**, 2 × π × r.\n\n**Exemple.** r = 3 cm et h = 8 cm : rectangle de 8 cm sur 2 × 3,14 × 3 = 18,84 cm.\n\n## 3. Aires\n\n- **Aire latérale** = 2 × π × r × h\n- **Aire totale** = aire latérale + 2 × π × r × r\n\n## 4. Volume\n\n**V = π × r × r × h**, c'est-à-dire aire de la base × hauteur.\n\n**Exemple.** r = 3 cm, h = 8 cm, π ≈ 3,14 :\n\n- Aire latérale : 2 × 3,14 × 3 × 8 = 150,72 cm²\n- Aire totale : 150,72 + 2 × 3,14 × 9 = 207,24 cm²\n- Volume : 3,14 × 9 × 8 = 226,08 cm³\n\n## À retenir\n\n- Le patron contient un rectangle de longueur 2πr.\n- Volume = aire du disque × hauteur.",
+      "exercises": [
+        {
+          "title": "Le patron",
+          "statement": "Un cylindre a un rayon de 5 cm et une hauteur de 12 cm. Donne les dimensions du rectangle de son patron (π ≈ 3,14).",
+          "hint": "Une dimension est le périmètre du disque.",
+          "solution": "12 cm et 2 × 3,14 × 5 = 31,4 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Volume",
+          "statement": "Calcule le volume d'un cylindre de diamètre 8 cm et de hauteur 10 cm (π ≈ 3,14).",
+          "hint": "Le rayon est la moitié du diamètre.",
+          "solution": "r = 4 cm. V ≈ 3,14 × 4 × 4 × 10 = 502,4 cm³.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le fût",
+          "statement": "Un fût cylindrique a un rayon de 30 cm et une hauteur de 90 cm. Combien de litres d'eau contient-il ? Combien de bidons de 20 L peut-on remplir ? (π ≈ 3,14)",
+          "hint": "1 L = 1 000 cm³.",
+          "solution": "V ≈ 3,14 × 30 × 30 × 90 = 254 340 cm³ = 254,34 L. 254,34 ÷ 20 = 12,7 : on remplit 12 bidons entiers.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

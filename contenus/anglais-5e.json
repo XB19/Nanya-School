@@ -1,0 +1,568 @@
+{
+  "course": {
+    "title": "Anglais 5e",
+    "subjectCode": "ANG",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel d'anglais : 18 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "On the road (Sur la route)",
+      "theme": "Man's movements",
+      "summary": "Parler de la circulation avec when, as soon as et while.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **road** : route ; **tarred road** : route goudronnée ; **crossroads** : carrefour ; **roundabout** : rond-point\n- **traffic lights** : feux tricolores ; **pedestrian** : piéton ; **cyclist** : cycliste ; **zebra crossing** : passage piéton\n- **car, bus, motorbike, bicycle, taxi, ambulance**\n- **crash helmet** : casque ; **road regulations** : code de la route\n- to **speed** (rouler trop vite), to **slow down** (ralentir), to **hit** (heurter), to **run over** (écraser), to **cross** (traverser)\n\n## Grammar: when, as soon as, while\n\n- **when** (quand) : ***When** the light is red, cars stop.*\n- **as soon as** (dès que) : ***As soon as** the light turns green, they go.*\n- **while** (pendant que) : *Don't use your phone **while** you are riding.*\n\nAprès ces mots, on n'emploie **pas** will : *When I **arrive**, I will call you.*\n\n## Read\n\n*Yesterday, Kodjo was going to school. While he was crossing the road, a motorbike came very fast. The rider had no crash helmet. As soon as he saw Kodjo, he slowed down. Kodjo was lucky! Now he always looks left and right before he crosses.*\n\n## Road safety\n\n- *Wear a crash helmet.*\n- *Use the zebra crossing.*\n- *Don't speed.*\n\n## Remember\n\n- when, as soon as, while + présent, même pour parler du futur.",
+      "exercises": [
+        {
+          "title": "Choose the word",
+          "statement": "a) … the light is red, stop. b) Don't talk to the driver … he is driving. c) I will phone you … I get home.",
+          "hint": "Quand, pendant que, dès que.",
+          "solution": "a) When; b) while; c) as soon as (ou when).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Where was Kodjo going? b) What did the rider not have? c) What does Kodjo do now before he crosses?",
+          "hint": "Relis le texte.",
+          "solution": "a) He was going to school. b) He had no crash helmet. c) He looks left and right.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Give advice",
+          "statement": "Écris deux règles pour les motocyclistes, une positive et une négative.",
+          "hint": "Verbe seul, puis Don't.",
+          "solution": "Exemple : Wear your crash helmet. Don't speed in town.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Travelling by bus (Le voyage en bus)",
+      "theme": "Man's movements",
+      "summary": "Raconter un voyage avec ago et les adverbes de fréquence.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **bus station** : gare routière ; **bus stop** : arrêt ; **ticket** : billet\n- **driver** : chauffeur ; **driver's mate** : apprenti ; **booking clerk** : vendeur de billets ; **passenger** : passager\n- **luggage** : bagages ; **seat** : place ; **fare** : prix du trajet\n- to **get on** (monter), to **get off** (descendre), to **book a seat** (réserver), to **leave** (partir), to **arrive**\n\nEn Afrique de l'Ouest, on entend aussi *lorry station* et *bookman*.\n\n## Grammar: ago\n\n**Durée + ago**, avec le **passé simple** : il y a.\n\n- *I travelled to Kara **two weeks ago**.*\n- *The bus left **ten minutes ago**.*\n\n## Adverbs of frequency\n\n**always, usually, often, sometimes, rarely, never**\n\n- Avant le verbe : *My uncle **always travels** by bus.*\n- Après **to be** : *The bus **is often** late.*\n\n## Dialogue\n\n- **Afi:** Good morning. I want a ticket to Sokodé, please.\n- **Clerk:** The next bus leaves at seven.\n- **Afi:** How much is the fare?\n- **Clerk:** 6,000 francs. Have you got any luggage?\n- **Afi:** Yes, one bag.\n- **Clerk:** Here is your ticket. Seat number 12. Have a good journey!\n\n## Remember\n\n- **luggage** ne prend jamais de s.",
+      "exercises": [
+        {
+          "title": "Place the adverb",
+          "statement": "a) I travel by bus. (often) b) The driver is careful. (always) c) She takes a taxi. (never)",
+          "hint": "Avant le verbe, mais après to be.",
+          "solution": "a) I often travel by bus. b) The driver is always careful. c) She never takes a taxi.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Use \"ago\"",
+          "statement": "Traduis : a) Il est arrivé il y a une heure. b) Nous avons visité Kpalimé il y a trois mois.",
+          "hint": "Passé simple + durée + ago.",
+          "solution": "a) He arrived an hour ago. b) We visited Kpalimé three months ago.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) Where is Afi going? b) What time does the bus leave? c) How much luggage has she got?",
+          "hint": "Relis le dialogue.",
+          "solution": "a) She is going to Sokodé. b) It leaves at seven. c) She has got one bag.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "At the airport (À l'aéroport)",
+      "theme": "Man's movements",
+      "summary": "Voyager en avion avec since, for et prefer to.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **airport** : aéroport ; **aeroplane / plane** : avion ; **flight** : vol\n- **pilot** ; **flight attendant** : hôtesse, steward ; **passport** ; **air ticket** ; **customs** : douane\n- **departure lounge** : salle d'embarquement\n- to **take off** (décoller), to **land** (atterrir), to **fly** (voler), to **travel abroad** (voyager à l'étranger)\n\n## Grammar: since and for\n\nAvec le **present perfect** (have/has + participe passé), pour une action commencée dans le passé et qui continue.\n\n- **since** + point de départ : *I have been here **since** 8 o'clock.*\n- **for** + durée : *I have been here **for** two hours.*\n\n## Collective nouns\n\n- **luggage, furniture** (meubles) : toujours au singulier. *My luggage **is** heavy.*\n- **people, police, cattle** (bétail) : verbe au pluriel. *The police **are** here.*\n- **sheep, fish** : même forme au singulier et au pluriel. *one sheep, two sheep*\n\n## Comparing and preferring\n\n- *A plane is **faster than** a bus.*\n- *I **prefer** the plane **to** the bus.*\n\n## Read\n\n*Mr Lawson is at Lomé airport. He is flying to Accra. He has been in the departure lounge for one hour. His luggage is already on the plane. At ten o'clock, the plane takes off. It lands in Accra less than an hour later. \"It is quicker than the bus, but it is more expensive,\" he says.*\n\n## Remember\n\n- since + début ; for + durée.",
+      "exercises": [
+        {
+          "title": "Since or for?",
+          "statement": "a) … three days; b) … Monday; c) … 2020; d) … ten minutes.",
+          "hint": "Début ou durée ?",
+          "solution": "a) for; b) since; c) since; d) for.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Is or are?",
+          "statement": "a) The police … at the airport. b) My luggage … here. c) The people … happy.",
+          "hint": "Relis « Collective nouns ».",
+          "solution": "a) are; b) is; c) are.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "Compare : a) a car / a bicycle (fast); b) a bus ticket / an air ticket (cheap).",
+          "hint": "-er than.",
+          "solution": "a) A car is faster than a bicycle. b) A bus ticket is cheaper than an air ticket.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "In town (En ville)",
+      "theme": "The town",
+      "summary": "Demander et indiquer son chemin.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **street** : rue ; **one-way street** : sens unique ; **building** : bâtiment ; **storey building** : immeuble à étages\n- **bank, university, library** (bibliothèque), **bookshop** (librairie), **post office** (poste), **hospital, market, cinema**\n- **embassy** : ambassade ; **ministry** : ministère ; **Parliament**\n- **butcher's** (boucherie), **hairdresser's** (coiffeur), **tailor** (tailleur), **seamstress** (couturière)\n\nAttention : **library** = bibliothèque ; **bookshop** = librairie.\n\n## Asking the way\n\n- *Excuse me, can you **show me the way to** the bank?*\n- *Would you please **tell me the way to** the post office?*\n\n## Giving directions\n\n- *Go **straight ahead**.* : tout droit\n- *Turn **left** / **right**.* : à gauche, à droite\n- *Take the first street on the right.*\n- *It is **opposite** the market, **next to** the bookshop.* : en face de, à côté de\n\n## Grammar: present perfect + already\n\n**have / has + already + participe passé** : déjà\n\n- *I **have already visited** the museum.*\n- *She **has already gone** to the bank.*\n\n## Dialogue\n\n- **Visitor:** Excuse me, would you please tell me the way to the library?\n- **Edem:** Go straight ahead and turn left at the traffic lights. It is opposite the bank.\n- **Visitor:** Is it far?\n- **Edem:** No, it is five minutes on foot.\n- **Visitor:** Thank you very much.\n\n## Remember\n\n- *Would you please…?* est très poli.",
+      "exercises": [
+        {
+          "title": "Where do you go?",
+          "statement": "a) to buy a book; b) to borrow a book; c) to buy meat; d) to have a dress made.",
+          "hint": "Attention à library et bookshop.",
+          "solution": "a) to the bookshop; b) to the library; c) to the butcher's; d) to the seamstress.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Already",
+          "statement": "Écris avec already : a) I (finish) my work. b) They (eat). c) Kossi (see) this film.",
+          "hint": "have/has + already + participe passé.",
+          "solution": "a) I have already finished my work. b) They have already eaten. c) Kossi has already seen this film.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Give directions",
+          "statement": "Explique en deux phrases comment aller de ton école au marché.",
+          "hint": "Go…, turn…, it is opposite…",
+          "solution": "Exemple : Go straight ahead and turn right at the crossroads. The market is opposite the church.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "At the bank (À la banque)",
+      "theme": "The town",
+      "summary": "Ouvrir un compte et parler d'une condition avec if.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **account** : compte ; **current account** : compte courant ; **savings account** : compte d'épargne\n- **savings** : économies ; **interest rate** : taux d'intérêt ; **bank charges** : frais bancaires\n- **cheque**, **banknote** (billet), **receipt** (reçu), **cash card** (carte de retrait), **ATM** (distributeur)\n- **banker** : banquier ; **cashier** : caissier\n- to **open an account**, to **deposit** (déposer), to **withdraw** (retirer), to **save** (épargner)\n\n## Grammar: if, type 1\n\nPour une condition possible dans le futur :\n\n**If + présent simple, … will + verbe**\n\n- *If you **save** money, you **will buy** a bicycle.*\n- *If you **don't have** an identity card, you **will not open** an account.*\n\nOn ne met **jamais** will juste après if. L'ordre peut changer : *You will buy a bicycle **if** you save money.*\n\n## How to open an account\n\n1. Go to the bank with your identity card and two photos.\n2. Fill in a form.\n3. Deposit some money.\n4. Keep your receipt.\n\nChildren usually need a parent.\n\n## Dialogue\n\n- **Mrs Ayité:** I want to open a savings account, please.\n- **Banker:** Fill in this form. If you deposit 10,000 francs today, we will open your account at once.\n- **Mrs Ayité:** Will I have a cash card?\n- **Banker:** Yes. Keep your secret code safe. Never tell it to anyone.\n\n## Remember\n\n- If + présent, will + verbe.",
+      "exercises": [
+        {
+          "title": "Match",
+          "statement": "a) to put money in; b) to take money out; c) to keep money for later.",
+          "hint": "withdraw, save, deposit.",
+          "solution": "a) to deposit; b) to withdraw; c) to save.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "If",
+          "statement": "Conjugue : a) If you (work) hard, you (pass) your exam. b) If it (rain), we (stay) at home. c) She (be) late if she (not hurry).",
+          "hint": "Présent après if, will dans l'autre partie.",
+          "solution": "a) work, will pass. b) rains, will stay. c) will be, doesn't hurry.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A dangerous call",
+          "statement": "Un inconnu te téléphone : \"I am from your bank. Tell me your secret code.\" Que réponds-tu en anglais ?",
+          "hint": "Relis le conseil du banquier.",
+          "solution": "Exemple : No, I will not tell you my code. It is secret. Goodbye.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "At the hospital (À l'hôpital)",
+      "theme": "Man and his health",
+      "summary": "Décrire un malaise, comparer et former des adverbes.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **hospital, clinic** ; **doctor, nurse** (infirmier) ; **patient** ; **health record** : carnet de santé\n- **disease / sickness** : maladie ; **treatment** : traitement ; **medicine** : médicament\n- **pain** (douleur), **fever** (fièvre), **headache**, **stomach ache**, **cough** (toux), **thermometer**, **injection**, **X-ray**, **surgery** (opération)\n\n## Dialogue\n\n- **Doctor:** What is the matter?\n- **Patient:** I have a headache and a fever.\n- **Doctor:** How long have you been sick?\n- **Patient:** For two days.\n- **Doctor:** The nurse will do a malaria test. Then I will give you the right treatment.\n- **Patient:** Thank you, doctor.\n\n## Grammar: comparing with adjectives\n\n- **Adjectif court** : -er than. *A hospital is **bigger than** a clinic.*\n- **Adjectif long** : **more** … than. *Surgery is **more expensive than** a test.*\n- good → **better** ; bad → **worse**\n\n## Grammar: adverbs in -ly\n\nAdjectif + **ly** : slow → slow**ly** ; quick → quick**ly** ; careful → careful**ly** ; easy → eas**ily**.\n\nExceptions : good → **well** ; fast → **fast** ; hard → **hard**.\n\n*The nurse works **carefully**.*\n\n## The doctor's advice\n\n- *Drink a lot of water.*\n- *Take all your medicine.*\n- *Come back if you don't feel better.*\n\n## Remember\n\n- Un adjectif décrit une personne ou une chose, un adverbe décrit une action.",
+      "exercises": [
+        {
+          "title": "Make adverbs",
+          "statement": "a) slow; b) careful; c) good; d) easy.",
+          "hint": "Un seul est irrégulier.",
+          "solution": "a) slowly; b) carefully; c) well; d) easily.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "a) health / important / money; b) malaria / dangerous / a cold; c) today my fever is / bad / yesterday.",
+          "hint": "Adjectif long : more. bad : worse.",
+          "solution": "a) Health is more important than money. b) Malaria is more dangerous than a cold. c) Today my fever is worse than yesterday.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) What are the patient's symptoms? b) How long has he been sick? c) What will the nurse do?",
+          "hint": "Relis le dialogue.",
+          "solution": "a) A headache and a fever. b) For two days. c) She (he) will do a malaria test.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "At the drugstore (À la pharmacie)",
+      "theme": "Man and his health",
+      "summary": "Acheter un médicament et comprendre une ordonnance.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **drugstore** (américain), **chemist's / pharmacy** (britannique) : pharmacie\n- **pharmacist** : pharmacien ; **prescription** : ordonnance ; **bill** : facture\n- **tablet** : comprimé ; **pill** : pilule ; **syrup** : sirop ; **antibiotic** ; **ointment** : pommade\n- **on duty** : de garde\n\n## How often?\n\n- **once a day** : une fois par jour\n- **twice a day** : deux fois par jour\n- **three times a day** : trois fois par jour\n- **every six hours** : toutes les six heures\n- **before meals / after meals** : avant, après les repas\n\n## Dialogue\n\n- **Pharmacist:** Good evening. Can I help you?\n- **Koffi:** Good evening. I need this medicine for my mother. Here is the prescription.\n- **Pharmacist:** She must take one tablet twice a day, after meals, for five days.\n- **Koffi:** One tablet twice a day, after meals. How much is it?\n- **Pharmacist:** 3,200 francs. She must finish all the tablets.\n- **Koffi:** Thank you. Goodbye.\n\n## Be careful\n\n- *Never take medicine without a prescription or advice from a health worker.*\n- *Check the expiry date.* : vérifie la date de péremption\n- *Don't buy medicine in the street.* It can be fake (faux).\n- *Keep medicine away from children.*\n\n## Remember\n\n- once, twice, three times.",
+      "exercises": [
+        {
+          "title": "In English",
+          "statement": "a) deux fois par jour ; b) avant les repas ; c) pendant trois jours ; d) une ordonnance.",
+          "hint": "Relis la leçon.",
+          "solution": "a) twice a day; b) before meals; c) for three days; d) a prescription.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculate",
+          "statement": "Koffi's mother takes one tablet twice a day for five days. How many tablets does she need?",
+          "hint": "Multiplie.",
+          "solution": "She needs ten tablets.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Write a dialogue",
+          "statement": "Écris trois échanges entre un patient et un pharmacien.",
+          "hint": "Saluer, demander, expliquer la prise, payer.",
+          "solution": "Exemple : — Good morning. I have a prescription for this syrup. — Here it is. Take it three times a day. — How much is it? — 1,500 francs.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Man and his environment (L'homme et son environnement)",
+      "theme": "The environment",
+      "summary": "Parler de la nature avec must, should et le futur négatif.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **environment** ; **soil** (sol), **sea** (mer), **river** (rivière), **forest** (forêt), **desert**\n- **climate** ; **wildlife** (faune sauvage), **flora, fauna**\n- **deforestation, desertification, erosion, extinction**\n- **bush fire** (feu de brousse), **fertilizer** (engrais), **ozone layer** (couche d'ozone)\n- to **protect** (protéger), to **destroy** (détruire), to **cut down** (abattre)\n\n## Grammar: must and should\n\n- **must** : obligation forte. *We **must** protect our rivers.*\n- **should** : conseil. *You **should** plant a tree.*\n- Négation : *You **mustn't** burn the bush. You **shouldn't** waste water.*\n\nAprès must et should, verbe simple sans to.\n\n## Grammar: the future in the negative\n\n**will not (won't) + verbe**\n\n- *I **won't cut down** this tree.*\n- *We **will not kill** wild animals.*\n\n## Read\n\n*Man needs nature. Trees give us fruit, wood and clean air. Rivers give us water and fish. But people cut down trees and start bush fires. The soil becomes poor and animals disappear. If we don't act, our children will not see elephants or big forests. We should plant trees and protect wildlife.*\n\n## Remember\n\n- must = il faut ; should = il faudrait, tu devrais.",
+      "exercises": [
+        {
+          "title": "Must or should?",
+          "statement": "a) (obligation) You … stop bush fires. b) (conseil) You … use less water.",
+          "hint": "L'un est plus fort que l'autre.",
+          "solution": "a) must; b) should.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Make negative promises",
+          "statement": "Mets au futur négatif : a) I (throw) rubbish in the river. b) We (burn) the forest. c) Yao (kill) birds.",
+          "hint": "won't + verbe.",
+          "solution": "a) I won't throw rubbish in the river. b) We won't burn the forest. c) Yao won't kill birds.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What do trees give us? b) What happens when people cut down trees? c) What should we do?",
+          "hint": "Trois phrases du texte.",
+          "solution": "a) Fruit, wood and clean air. b) The soil becomes poor and animals disappear. c) We should plant trees and protect wildlife.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Pollution",
+      "theme": "The environment",
+      "summary": "Décrire la pollution et donner des conseils.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **rubbish** : ordures ; **rubbish heap** : tas d'ordures ; **rubbish bin / dustbin** : poubelle\n- **smoke** (fumée), **noise** (bruit), **bad smell** (mauvaise odeur)\n- **plastic products** ; **industrial waste** : déchets industriels ; **oil slick** : nappe de pétrole\n- **air / water / noise pollution** ; **greenhouse effect** : effet de serre\n- **gutter** : caniveau ; **sanitation** : assainissement\n- to **pollute, to throw away** (jeter), to **collect**, to **recycle**\n\n## Grammar: giving advice\n\n- *I **would advise you to** use a dustbin.* : je te conseille de\n- *I would advise you **not to** burn plastic.*\n- *It is **advisable to** walk to school.* : il est conseillé de\n\n## Promises\n\n- *I **will not pour** oil into the river.*\n- *Koffi **won't throw** rubbish in the gutter.*\n\n## Read\n\n*Our street was dirty. There was a big rubbish heap in front of the school and a bad smell everywhere. When it rained, water stayed in the gutters and mosquitoes came. One day, the pupils decided to act. They collected the rubbish and put three dustbins in the street. Now the street is clean and people are healthier.*\n\n## Remember\n\n- advise somebody **to do** ; advise somebody **not to do**.",
+      "exercises": [
+        {
+          "title": "Which pollution?",
+          "statement": "Air, water or noise? a) smoke from motorbikes; b) an oil slick; c) loud music at night.",
+          "hint": "Trois sortes de pollution.",
+          "solution": "a) air pollution; b) water pollution; c) noise pollution.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Give advice",
+          "statement": "Conseille : a) à quelqu'un qui brûle du plastique ; b) à quelqu'un qui jette ses ordures dans le caniveau.",
+          "hint": "I would advise you (not) to…",
+          "solution": "a) I would advise you not to burn plastic. b) I would advise you to use a dustbin.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Where was the rubbish heap? b) Why did mosquitoes come? c) What did the pupils do?",
+          "hint": "Réponds au passé.",
+          "solution": "a) It was in front of the school. b) Because water stayed in the gutters. c) They collected the rubbish and put three dustbins in the street.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Preserving our forest (Préservons notre forêt)",
+      "theme": "The environment",
+      "summary": "Reboiser et dire \"It is no good + -ing\".",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **forest, tree, plant, seed** (graine) ; **tree nursery** : pépinière ; **seedling** : jeune plant\n- **natural resources, mineral resources**\n- **awareness campaign** : campagne de sensibilisation\n- to **plant**, to **water** (arroser), to **protect**, to **preserve**, to **avoid** (éviter), to **raise awareness** (sensibiliser)\n\n## Grammar: It is no good + -ing\n\nPour dire qu'une action est mauvaise ou inutile :\n\n- *It is no good **cutting** down young trees.*\n- *It is no good **starting** bush fires.*\n\n**avoid** est aussi suivi de -ing : *Avoid **burning** the grass.*\n\n## Causes and effects of deforestation\n\n- **Causes** : farming, firewood and charcoal, bush fires, building.\n- **Effects** : erosion, less rain, less wildlife, poor soil.\n\nUtilise **because of** + nom : *Animals disappear **because of** deforestation.*\n\n## Read\n\n*In Togo, people plant trees on 1st June. Last year, our school had its own tree nursery. We planted fifty seedlings around the playground. Each class watered ten trees. Some goats ate a few plants, so we built small fences. Today, forty trees are still alive. It is no good planting trees if nobody looks after them!*\n\n## Remember\n\n- It is no good + verbe en **-ing**.",
+      "exercises": [
+        {
+          "title": "Put in -ing",
+          "statement": "a) It is no good (kill) wild animals. b) Avoid (cut) young trees. c) It is no good (waste) wood.",
+          "hint": "cut double le t ; waste perd le e.",
+          "solution": "a) killing; b) cutting; c) wasting.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How many seedlings did they plant? b) Why did they build fences? c) How many trees are alive today?",
+          "hint": "Relis le texte.",
+          "solution": "a) Fifty. b) Because goats ate some plants. c) Forty.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A poster",
+          "statement": "Écris trois phrases pour une affiche sur la forêt.",
+          "hint": "must, it is no good, avoid.",
+          "solution": "Exemple : We must protect our forest. It is no good starting bush fires. Plant a tree today!",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Life in the village (La vie au village)",
+      "theme": "Traditional ceremonies",
+      "summary": "Habitudes présentes et passées avec used to.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **farming** (agriculture), **farmer, farm, crops** (cultures), **harvest** (récolte)\n- **solidarity, friendship, cooperative work** (entraide), **community life**\n- **big family** ; **dowry** : dot ; **elder** : ancien\n- **water shortage** (manque d'eau), **poverty, famine, illiteracy** (analphabétisme)\n- **rural exodus** : exode rural ; **slum** : bidonville\n\n## Grammar: used to + verb\n\nPour une habitude **passée** qui n'existe plus :\n\n- *Atsoupé **used to dance** agbadja when she was young.*\n- *We **didn't use to have** electricity.*\n\n## Grammar: be used to + -ing\n\nPour une habitude **présente**, « être habitué à » :\n\n- *We **are used to going** to the farm every Saturday.*\n- *She **is used to getting up** early.*\n\nCompare : *He **used to walk** to school* (avant) et *He **is used to walking*** (il en a l'habitude).\n\n## A letter\n\n*Dear Mary,*\n\n*I am happy to write to you. I live in a small village near Notsé. Life is quiet here. My parents are farmers. We are used to getting up at five o'clock. On Saturdays, everybody helps on one family's farm. We didn't use to have clean water, but now there is a pump. Tell me about your town.*\n\n*Your friend,*\n*Komlan*\n\n## Remember\n\n- **used to** + verbe : avant. **be used to** + -ing : habitude actuelle.",
+      "exercises": [
+        {
+          "title": "Past or present habit?",
+          "statement": "a) My grandfather used to hunt. b) I am used to working at night. c) They used to live in Lomé.",
+          "hint": "Y a-t-il « be » avant used ?",
+          "solution": "a) past; b) present; c) past.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Complete",
+          "statement": "a) We used to (fetch) water from the river. b) She is used to (cook) for ten people. c) I used to (be) afraid of dogs.",
+          "hint": "Verbe simple ou -ing ?",
+          "solution": "a) fetch; b) cooking; c) be.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Answer Komlan",
+          "statement": "Écris une courte lettre de quatre phrases à Komlan.",
+          "hint": "Dear Komlan, … Your friend, …",
+          "solution": "Exemple : Dear Komlan, Thank you for your letter. I live in Lomé, near the market. There are many cars and it is noisy, but I like my school. I am used to playing football on the beach on Sundays. Your friend, Ama.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "The yam festival (La fête des ignames)",
+      "theme": "Traditional ceremonies",
+      "summary": "Raconter une fête au passé simple.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **festival, feast** (festin), **custom** (coutume), **event** (événement)\n- **yam, pounded yam, crops, harvest**\n- **traditional priest** : prêtre traditionnel ; **ancestors** : ancêtres ; **libation**\n- **dance, drum** (tambour), **flute, gong, castanets**\n- to **celebrate** (célébrer), to **perform** (exécuter), to **enjoy oneself** (s'amuser), to **meet** (se réunir)\n\n**Dances of Togo** : agbadja, akpessè, bobobo, gagalo, kamou.\n\n## Grammar: the past simple (regular verbs)\n\n- verbe + **ed** : play → play**ed** ; cook → cook**ed**\n- verbe en **e** : + d : dance → dance**d**\n- consonne + **y** : ied : carry → carr**ied**\n- verbe court : on double la consonne : stop → sto**pped**\n\nNégation : *They **didn't dance**.* Question : ***Did** they **dance**?*\n\n## Read\n\n*Last August, our village celebrated the yam festival. In the morning, the traditional priest thanked the ancestors. Then the women cooked the new yams and pounded them. Everybody tasted the first yams. In the afternoon, the villagers danced kamou and Uncle Mawusé played the drum. We enjoyed ourselves until midnight.*\n\n## Write a short text\n\n1. **Introduction** : when and where?\n2. **Body** : what happened first, then, after that?\n3. **Conclusion** : how did you feel?\n\n## Remember\n\n- did / didn't + verbe simple.",
+      "exercises": [
+        {
+          "title": "Past simple",
+          "statement": "a) celebrate; b) play; c) stop; d) carry; e) cook.",
+          "hint": "Relis les règles d'orthographe.",
+          "solution": "a) celebrated; b) played; c) stopped; d) carried; e) cooked.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When did the village celebrate the festival? b) Who played the drum? c) What did the women do?",
+          "hint": "Réponds au passé.",
+          "solution": "a) Last August. b) Uncle Mawusé. c) They cooked the new yams and pounded them.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Negative",
+          "statement": "Mets à la forme négative : a) They danced agbadja. b) I tasted the soup.",
+          "hint": "didn't + verbe simple.",
+          "solution": "a) They didn't dance agbadja. b) I didn't taste the soup.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "The naming ceremony (La cérémonie du huitième jour)",
+      "theme": "Traditional ceremonies",
+      "summary": "Donner un nom à un bébé ; enough, stop et start + -ing.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **baby, parents, relatives** (parents, famille), **guest** (invité), **present** (cadeau)\n- **naming ceremony** : cérémonie du nom ; **name** : nom ; to **name** : nommer\n- **speech** : discours ; **kola nut** : noix de cola ; **blessing** : bénédiction\n- to **clap** (applaudir), to **cheer** (acclamer)\n- **balafon, kora, flute, drum**\n\n## Grammar: enough\n\n- **enough + nom** : *There is **enough food** for everybody.*\n- **adjectif + enough** : *The room is **big enough**.*\n- Négation : *There aren't **enough chairs**.*\n\n## Grammar: stop, start, begin + -ing\n\n- *The baby **started crying**.*\n- *Everybody **stopped talking**.*\n- *The guests **began singing**.*\n\n## Read\n\n*Eight days after his birth, the baby came out of the house for the first time. Relatives and guests were in the yard. Grandfather Mouzou made a speech and gave a name to the child: Kodzo, because he was born on a Monday. Everybody clapped and cheered. Then the drums started playing. There was enough porridge, fufu and fried yam for all the guests.*\n\nBeaucoup de familles ewé donnent un nom selon le **jour de naissance** : Kodzo (lundi), Kofi (vendredi), Afi (vendredi, fille), Ama (samedi, fille), Kossi (dimanche).\n\n## Remember\n\n- enough **avant** le nom, **après** l'adjectif.",
+      "exercises": [
+        {
+          "title": "Enough",
+          "statement": "Place enough : a) We have (chairs). b) The yard is (big). c) There isn't (water).",
+          "hint": "Nom ou adjectif ?",
+          "solution": "a) enough chairs; b) big enough; c) enough water.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "-ing",
+          "statement": "a) The baby stopped (cry). b) They started (dance). c) She began (sing).",
+          "hint": "dance perd son e.",
+          "solution": "a) crying; b) dancing; c) singing.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When does the ceremony take place? b) Who gave the name? c) Why is the baby called Kodzo?",
+          "hint": "Relis le texte.",
+          "solution": "a) Eight days after the birth. b) Grandfather Mouzou. c) Because he was born on a Monday.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "At the cinema (Au cinéma)",
+      "theme": "Entertainments",
+      "summary": "Parler de films, du futur et du superlatif.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **cinema, screen** (écran), **ticket, film / movie**\n- **actor, actress, star**\n- **cartoon** (dessin animé), **love film, horror film** (film d'horreur), **thriller** (film à suspense), **western, soap opera** (feuilleton), **the news** (informations)\n- **exciting** (passionnant), **boring** (ennuyeux), **horrible, funny** (drôle)\n- *What is on tonight?* : qu'est-ce qui passe ce soir ?\n\n## Grammar: superlative\n\n- **Adjectif long** : **the most** + adjectif. *It is **the most exciting** film of the year.*\n- **Adjectif court** : **the** + adjectif + **est**. *He is **the youngest** actor.*\n- good → **the best** ; bad → **the worst**\n\n## Grammar: the simple future\n\n**will + verbe** : *The film **will start** at eight. We **will buy** the tickets tomorrow.*\n\nQuestion : *Will you come? — Yes, I will. / No, I won't.*\n\n## Dialogue\n\n- **Yao:** What is on at the cinema on Saturday?\n- **Essi:** A Togolese film. My sister says it is the funniest film of the year.\n- **Yao:** Great! What time will it start?\n- **Essi:** At four o'clock. Will you come with me?\n- **Yao:** Yes, I will. I will ask my parents first.\n\n## Remember\n\n- the most + long ; the …-est + court ; the best, the worst.",
+      "exercises": [
+        {
+          "title": "Superlative",
+          "statement": "a) (exciting) … film; b) (good) … actress; c) (long) … film; d) (bad) … song.",
+          "hint": "Deux sont irréguliers.",
+          "solution": "a) the most exciting; b) the best; c) the longest; d) the worst.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Future",
+          "statement": "Conjugue avec will : a) The film (finish) at ten. b) I (not watch) a horror film. c) … they (buy) tickets?",
+          "hint": "Négation : won't.",
+          "solution": "a) will finish; b) won't watch; c) Will they buy tickets?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) What kind of film is it? b) What time will it start? c) Who will Yao ask?",
+          "hint": "Relis le dialogue.",
+          "solution": "a) It is a (funny) Togolese film. b) It will start at four o'clock. c) He will ask his parents.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "The music band (Le groupe musical)",
+      "theme": "Entertainments",
+      "summary": "Instruments, comparaison d'égalité et mots de liaison.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **band** : groupe ; **orchestra, concert, song, tune** (air), **melody**\n- **singer** : chanteur ; **trumpeter** : trompettiste ; **drummer** : batteur\n- **drums, guitar, trumpet, saxophone, piano, violin, flute, microphone**\n- to **attend a concert** : assister à un concert ; **wonderful** : merveilleux ; **well dressed** : bien habillé\n\nOn dit **play the** + instrument : *She plays **the** guitar.*\n\n## Grammar: as … as\n\n- Égalité : *The guitar is **as beautiful as** the violin.*\n- Négation : *A flute is **not as big as** a piano.*\n\n## Grammar: and, but, so, or\n\n- **and** (et) : *He sings **and** dances.*\n- **but** (mais) : *The song is short **but** beautiful.*\n- **so** (donc) : *I was tired, **so** I went home.*\n- **or** (ou) : *Do you prefer drums **or** guitar?*\n\n## Read\n\n*Last Saturday, I attended a concert at our school. The band had five musicians: a singer, two guitarists, a drummer and a trumpeter. The singer was well dressed and her voice was wonderful. The trumpeter was as good as a professional. At first people were shy, but soon everybody was dancing. The microphone stopped working, so the singer sang without it!*\n\n## Remember\n\n- as + adjectif + as : aussi… que.",
+      "exercises": [
+        {
+          "title": "Linking words",
+          "statement": "a) I like music … I can't sing. b) It was late, … we left. c) Do you want tea … water?",
+          "hint": "mais, donc, ou.",
+          "solution": "a) but; b) so; c) or.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "As … as",
+          "statement": "a) Afi / tall / her sister (égalité). b) this song / not / good / the first one.",
+          "hint": "as … as ; not as … as.",
+          "solution": "a) Afi is as tall as her sister. b) This song is not as good as the first one.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) How many musicians were there? b) How was the singer's voice? c) Why did she sing without a microphone?",
+          "hint": "Relis le texte.",
+          "solution": "a) There were five. b) It was wonderful. c) Because the microphone stopped working.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "A football match (Un match de football)",
+      "theme": "Entertainments",
+      "summary": "Raconter un match avec who, whom, which et that.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **football field / pitch** : terrain ; **player** ; **goalkeeper** : gardien ; **referee** : arbitre ; **captain**\n- **goal** (but), **penalty, corner kick, offside** (hors-jeu), **shot** (tir), **whistle** (sifflet)\n- **red / yellow card** ; **jersey** (maillot) ; **boots** (chaussures à crampons)\n- **supporter, spectator, opponent** (adversaire)\n- to **kick**, to **shoot** (tirer), to **score**, to **defend**, to **beat** (battre), to **win**\n\n## Grammar: relative pronouns\n\n- **who** : personne, sujet. *The player **who** scored is my cousin.*\n- **whom** : personne, complément (style soigné). *The man **whom** you met is the referee.*\n- **which** : chose ou animal. *The ball **which** is on the field is new.*\n- **that** : personne ou chose. *The match **that** I watched was terrific.*\n\n**On peut supprimer** le relatif quand il est complément : *The match I watched was terrific.* On ne peut pas le supprimer quand il est sujet.\n\nAprès une **virgule**, on n'emploie pas that : *Adebayor, **who** was captain of Togo, scored many goals.*\n\n## Read\n\n*The final was exciting. The team which had red jerseys attacked first. Their captain, who is quicker than the others, shot, but the goalkeeper stopped the ball. In the second half, the referee gave a penalty. Koffi, who never misses, scored. The supporters who were wearing red cried, but they clapped for the winners.*\n\n## Remember\n\n- who : personnes. which : choses. that : les deux.",
+      "exercises": [
+        {
+          "title": "Who or which?",
+          "statement": "a) the boy … plays; b) the whistle … I found; c) the woman … trains the team; d) the field … is near the school.",
+          "hint": "Personne ou chose ?",
+          "solution": "a) who; b) which; c) who; d) which.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Join the sentences",
+          "statement": "a) I know a girl. She plays football. b) He bought a jersey. It is too small.",
+          "hint": "Remplace le pronom par who ou which.",
+          "solution": "a) I know a girl who plays football. b) He bought a jersey which is too small.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Can we remove it?",
+          "statement": "Peut-on supprimer le relatif ? a) The film that I saw. b) The player who scored.",
+          "hint": "Est-il sujet du verbe ?",
+          "solution": "a) Oui : The film I saw. b) Non, car who est le sujet de scored.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "At the reception (À la réception)",
+      "theme": "At the restaurant",
+      "summary": "Réserver, payer et exprimer une préférence.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **receptionist, counter** (comptoir), **guest** (client), **customer**\n- **bill** (addition), **price, discount** (réduction), **balance / change** (monnaie)\n- **starter** (entrée), **main course** (plat principal), **dessert**\n- **soft drink** (boisson sans alcool), **cold / hot drink**\n- to **book a room / a table** (réserver), to **order** (commander), to **pay**, to **check**\n\n## Quantities\n\n**a glass of** water, **a bottle of** juice, **a cup of** tea, **a plate of** rice, **a slice of** bread, **a piece of** cake.\n\n## Grammar: would rather, had better\n\n- **would rather** + verbe : préférer. *I **would rather** drink water. (I'd rather)*\n- *I would rather have rice **than** beans.*\n- **had better** + verbe : ferait mieux de. *You **had better** book now. (You'd better)*\n- Négation : *I would rather **not** go. You had better **not** be late.*\n\nPas de **to** après ces expressions.\n\n## Dialogue\n\n- **Receptionist:** Good evening, sir. Can I help you?\n- **Mr Bodjona:** Good evening. I would like to book a table for four.\n- **Receptionist:** For eight o'clock?\n- **Mr Bodjona:** I would rather come at seven.\n- **Receptionist:** You had better come early, sir. We are very busy tonight.\n- **Mr Bodjona:** All right. Is there a discount for children?\n- **Receptionist:** Yes, ten per cent.\n\n## Remember\n\n- I'd rather = je préfère ; you'd better = tu ferais mieux de.",
+      "exercises": [
+        {
+          "title": "Quantities",
+          "statement": "Complète avec cup, slice, bottle, plate : a) a … of tea; b) a … of rice; c) a … of juice; d) a … of bread.",
+          "hint": "Un mot par phrase.",
+          "solution": "a) cup; b) plate; c) bottle; d) slice.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rather or better?",
+          "statement": "a) (préférence) I … eat fish. b) (conseil) You … wash your hands. c) (préférence) She … stay at home.",
+          "hint": "would rather ou had better.",
+          "solution": "a) would rather; b) had better; c) would rather.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) How many people will come? b) What time does Mr Bodjona prefer? c) How much is the discount for children?",
+          "hint": "Relis le dialogue.",
+          "solution": "a) Four. b) Seven o'clock. c) Ten per cent.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "A meal at the restaurant (Un repas au restaurant)",
+      "theme": "At the restaurant",
+      "summary": "Commander et exprimer sa satisfaction.",
+      "durationMinutes": 180,
+      "content": "## Vocabulary\n\n- **menu, waiter** (serveur), **waitress** (serveuse), **cook** (cuisinier), **tip** (pourboire)\n- **appetizer / starter, main course, dessert, vegetarian food, fast food**\n- to **serve**, to **order a meal**, to **pay the bill**\n- **delicious, appetizing, tasty** (savoureux), **fresh, salty, sweet**\n\n## Useful sentences\n\n- *What is on the menu today?*\n- *I would like…, please.*\n- *Anything to drink?*\n- *Can I have the bill, please?*\n- *Keep the change.* : gardez la monnaie\n\n## Grammar: exclamations\n\n- **How** + adjectif ! ***How** delicious!* : que c'est délicieux !\n- **What** + (a) nom ! ***What** a good meal!* : quel bon repas !\n- **so** + adjectif : *I am **so** glad!*\n- **such** + (a) + adjectif + nom : *It is **such a** nice restaurant!*\n\n## Dialogue\n\n- **Waitress:** Good afternoon. Here is the menu.\n- **Abla:** What is the main course today?\n- **Waitress:** Fufu with goat meat, or rice and beans with fish.\n- **Abla:** I would like rice and beans with fish, please.\n- **Waitress:** Anything to drink?\n- **Abla:** A glass of pineapple juice.\n- *(later)*\n- **Abla:** How delicious! What a wonderful cook you have! Can I have the bill, please?\n- **Waitress:** 3,500 francs, please.\n- **Abla:** Here is 4,000 francs. Keep the change.\n\n## Remember\n\n- How + adjectif ! What + nom ! so + adjectif, such + nom.",
+      "exercises": [
+        {
+          "title": "How or what?",
+          "statement": "a) … nice! b) … a big fish! c) … beautiful! d) … a good idea!",
+          "hint": "Adjectif seul ou nom ?",
+          "solution": "a) How; b) What; c) How; d) What.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "So or such?",
+          "statement": "a) The soup is … hot. b) It is … a good meal. c) I am … happy.",
+          "hint": "such est suivi d'un nom.",
+          "solution": "a) so; b) such; c) so.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Questions on the dialogue",
+          "statement": "a) What does Abla order? b) How much is the bill? c) How much is the tip?",
+          "hint": "Fais une soustraction.",
+          "solution": "a) Rice and beans with fish and a glass of pineapple juice. b) 3,500 francs. c) 500 francs.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    }
+  ]
+}

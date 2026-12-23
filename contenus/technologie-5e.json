@@ -1,0 +1,227 @@
+{
+  "course": {
+    "title": "Technologie 5e",
+    "subjectCode": "PC",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de technologie : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Un filtre artisanal pour l'eau",
+      "theme": "Réalisation d'un objet technique",
+      "summary": "Eau pure, eau potable, traitements et fabrication d'un filtre.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nL'eau du marigot semble claire. Peut-on la boire ? Non : des microbes invisibles peuvent s'y cacher.\n\n## 1. Eau potable et eau pure\n\n- **Eau potable** : on peut la boire sans danger. Elle est claire, sans odeur, sans microbes dangereux, et contient un peu de sels minéraux.\n- **Eau pure** : elle ne contient que des molécules d'eau. L'eau **distillée** est presque pure. Elle sert dans les laboratoires et les batteries, pas comme boisson habituelle.\n\n## 2. Les techniques\n\n- **Décantation** : on laisse reposer, la boue tombe au fond.\n- **Filtration** : l'eau traverse une matière qui retient les particules.\n- **Ébullition** : une minute à gros bouillons tue les microbes dangereux.\n- **Désinfection chimique** : chlore ou comprimés, en respectant la dose indiquée.\n- **Distillation** : on fait bouillir l'eau, puis on refroidit la vapeur. On obtient de l'eau presque pure.\n\n## 3. Fabriquer le filtre\n\n**Matériel** : une bouteille en plastique de 1,5 L, du coton ou un tissu propre, du sable fin, du gravier, du charbon de bois écrasé, tout bien lavé.\n\n1. Un adulte coupe le fond de la bouteille.\n2. Retourne-la, goulot en bas, au-dessus d'un récipient.\n3. De bas en haut, place le coton, le charbon, le sable fin, puis le gravier.\n4. Verse lentement l'eau **décantée**.\n5. Jette la première eau recueillie et recommence.\n\nLe gravier arrête les gros débris, le sable les petits, le charbon retient des odeurs et des couleurs.\n\n**Attention.** Ce filtre rend l'eau **claire, mais pas potable**. Les microbes passent. Il faut ensuite la faire **bouillir** ou la désinfecter.\n\n## 4. L'usine de traitement\n\nPompage, tamisage, décantation, filtration sur sable, désinfection au chlore, stockage dans un château d'eau, distribution.\n\n## À retenir\n\n- Claire ne veut pas dire potable.\n- Décanter, filtrer, puis désinfecter.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Quelle technique : a) laisse tomber la boue ; b) tue les microbes par la chaleur ; c) donne une eau presque pure ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Décantation ; b) ébullition ; c) distillation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une erreur dangereuse",
+          "statement": "Kodjo filtre l'eau du marigot et la boit aussitôt : « Elle est transparente ! » Que lui dis-tu ?",
+          "hint": "Que laisse passer le filtre ?",
+          "solution": "Le filtre ne retient pas les microbes. L'eau claire peut donner le choléra ou la typhoïde. Il faut la faire bouillir avant de la boire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Améliorer",
+          "statement": "Ton filtre donne encore une eau trouble. Propose trois améliorations.",
+          "hint": "Joue sur les matériaux et la vitesse.",
+          "solution": "Mieux laver le sable et le charbon, augmenter l'épaisseur du sable fin, laisser l'eau décanter plus longtemps, verser plus lentement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La protection des matériaux",
+      "theme": "Les matériaux",
+      "summary": "Protéger le fer, le bois et les plastiques.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn portail rouille, une porte est mangée par les termites, une chaise en plastique devient cassante. Chaque matériau a son ennemi.\n\n## 1. Pourquoi protéger ?\n\nPour que l'objet dure plus longtemps, reste sûr et garde son aspect. C'est aussi moins de dépenses et moins de déchets.\n\n## 2. Les métaux ferreux\n\nEnnemis : l'air humide et l'eau salée.\n\n- **Peinture, vernis, graisse** : ils forment une barrière. On enlève d'abord la rouille, puis on passe une couche antirouille.\n- **Galvanisation** : on recouvre l'acier de **zinc**, comme sur les tôles des toits.\n- **Protection électrochimique** : on fixe sur l'acier un bloc de métal plus facile à attaquer, comme le zinc. Il s'use **à la place** de l'acier. On l'utilise sur les coques de bateau.\n\n## 3. Le bois\n\nEnnemis : eau, champignons, termites, soleil.\n\n- **Peinture, vernis, huile**.\n- **Produits de traitement** contre les insectes et les champignons. Ils sont toxiques : gants, masque, lieu aéré, et un adulte pour les appliquer.\n- **Bonne construction** : éviter le contact avec le sol, laisser circuler l'air, choisir un bois résistant comme le teck.\n\n## 4. Les plastiques\n\nEnnemi : les rayons **ultraviolets** du soleil. Le plastique jaunit et casse.\n\n- **Stabilisants** ajoutés à la fabrication.\n- **Métallisation** : une fine couche de métal réfléchit la lumière.\n- **Enfouissement** : les tuyaux d'eau sont enterrés à l'abri du soleil.\n\n## À retenir\n\n- On cherche l'ennemi, puis on place une barrière.\n- Une protection s'entretient.",
+      "exercises": [
+        {
+          "title": "L'ennemi",
+          "statement": "Quel est l'ennemi principal : a) d'une grille en fer près de la mer ; b) d'un poteau en bois dans la terre ; c) d'une bassine en plastique au soleil ?",
+          "hint": "Un ennemi par matériau.",
+          "solution": "a) L'air humide et salé ; b) les termites et l'humidité ; c) les rayons ultraviolets.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dans l'ordre",
+          "statement": "Remets dans l'ordre pour un portail rouillé : peindre, brosser la rouille, laisser sécher, passer l'antirouille.",
+          "hint": "On prépare la surface d'abord.",
+          "solution": "Brosser la rouille, passer l'antirouille, laisser sécher, peindre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le zinc",
+          "statement": "Pourquoi une tôle galvanisée légèrement rayée résiste-t-elle mieux à la rouille qu'une tôle peinte rayée ?",
+          "hint": "Quel métal est attaqué en premier ?",
+          "solution": "Le zinc est attaqué avant l'acier : il continue de le protéger près de la rayure. La peinture, elle, n'est qu'une barrière : là où elle manque, l'acier rouille.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La dilatation thermique",
+      "theme": "Les matériaux",
+      "summary": "Solides, liquides et gaz qui se dilatent avec la chaleur.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nÀ midi, le toit en tôle craque. Personne n'est dessus. C'est le métal qui s'allonge !\n\n## 1. Définition\n\nLa **dilatation thermique** est l'augmentation du volume d'un corps quand sa **température augmente**. Quand il refroidit, il se **contracte**.\n\n## 2. Les solides\n\n**Expérience.** Une boule de métal passe juste dans un anneau. On la chauffe : elle ne passe plus. Froide, elle passe à nouveau.\n\n- **Dilatation linéaire** : surtout en longueur, pour un fil ou un rail.\n- **Dilatation volumique** : dans toutes les directions.\n\nElle dépend du **matériau**, des **dimensions** de départ et de la **variation de température**.\n\n**Applications :**\n\n- **Joints de dilatation** des ponts et des rails : un espace vide pour s'allonger.\n- **Tôles** : les trous sont un peu plus larges que les vis.\n- **Bilame** : deux métaux collés qui se dilatent différemment. Il se courbe et coupe le courant dans le thermostat d'un fer à repasser.\n\n## 3. Les liquides\n\nIls se dilatent plus que les solides.\n\n- **Thermomètre à alcool** : l'alcool monte dans le tube.\n- **Vase d'expansion** d'un moteur : il reçoit le liquide dilaté.\n\nOn ne remplit pas une bouteille à ras bord avant de la chauffer.\n\n## 4. Les gaz\n\nIls se dilatent beaucoup. Dans un récipient fermé, le gaz ne peut pas prendre plus de place : sa **pression augmente**.\n\n**Danger.** Une bombe aérosol, même vide, ou une bouteille de gaz, peut **exploser** si on la chauffe. On ne la jette jamais au feu et on ne la laisse pas au soleil.\n\n## À retenir\n\n- Chauffer dilate, refroidir contracte.\n- Gaz enfermé + chaleur = danger d'explosion.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Un métal chauffé se contracte. b) Les liquides se dilatent plus que les solides. c) On peut jeter une bombe aérosol vide au feu.",
+          "hint": "Relis la leçon.",
+          "solution": "a) Faux ; b) vrai ; c) faux, c'est très dangereux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les rails",
+          "statement": "Un rail de 1 m s'allonge de 0,012 mm quand la température monte de 1 °C. De combien s'allonge un rail de 20 m pour une hausse de 30 °C ?",
+          "hint": "Multiplie par la longueur et par la hausse.",
+          "solution": "0,012 × 20 × 30 = 7,2 mm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le couvercle bloqué",
+          "statement": "Le couvercle en métal d'un bocal en verre est bloqué. Pourquoi le passer sous l'eau chaude aide-t-il ?",
+          "hint": "Quel matériau se dilate le plus ?",
+          "solution": "Le métal se dilate plus que le verre. Le couvercle s'élargit un peu et se dévisse mieux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Du cadran solaire à la montre connectée",
+      "theme": "Évolution d'un objet technique",
+      "summary": "Mesurer le temps à travers les âges.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nComment savait-on l'heure il y a 3 000 ans ? On regardait l'ombre.\n\n## 1. Les étapes\n\n- **Cadran solaire** (Antiquité) : l'ombre d'une tige indique l'heure. Inutile la nuit et par temps couvert.\n- **Bougie graduée et sablier** : ils mesurent une **durée**.\n- **Horloge à balancier** (XVIIe siècle) : les oscillations régulières du balancier rythment les rouages.\n- **Montre à ressort spiral** (XVIIe siècle) : un petit ressort remplace le balancier. On peut la porter.\n- **Montre à quartz** (vers 1969) : une pile fait vibrer un cristal de quartz 32 768 fois par seconde. Précise et peu chère.\n- **Montre numérique** : elle affiche des chiffres.\n- **Montre connectée** : elle échange des données avec un téléphone. Elle peut compter les pas et mesurer le pouls.\n- **Horloge atomique** (milieu du XXe siècle) : la plus précise. Elle sert de référence et permet au GPS de fonctionner.\n\n## 2. Les fonctions d'usage\n\n- **Se repérer dans le temps** : quelle heure est-il ?\n- **Délimiter une durée** : sablier, minuteur.\n- **Mesurer une durée** : chronomètre.\n\n## 3. Ce qui fait évoluer un objet\n\nDe nouveaux **besoins** (navigation, trains, sport), de nouvelles **connaissances**, de nouveaux **matériaux** et de nouvelles **énergies** : Soleil, poids, ressort, pile, batterie.\n\nChaque progrès a aussi un prix : la montre connectée doit être rechargée souvent et devient un déchet électronique.\n\n## 4. Préparer un exposé\n\nPlan simple : présentation, principe, avantages, limites, sources. Parle clairement et montre une image ou un objet.\n\n## À retenir\n\n- Même besoin, principes différents.\n- La précision a énormément augmenté.",
+      "exercises": [
+        {
+          "title": "Quelle énergie ?",
+          "statement": "a) montre à quartz ; b) cadran solaire ; c) montre connectée.",
+          "hint": "D'où vient l'énergie ou le signal ?",
+          "solution": "a) Une pile ; b) le Soleil ; c) une batterie rechargeable.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fonction d'usage",
+          "statement": "Quelle fonction remplit : a) un sablier de cuisine ; b) l'horloge de l'école ; c) le chronomètre d'une course ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Délimiter une durée ; b) se repérer dans le temps ; c) mesurer une durée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une petite erreur",
+          "statement": "Une horloge retarde de 15 secondes par jour. De combien retarde-t-elle en 30 jours ? Une montre à quartz retarde de 15 secondes par mois. Compare.",
+          "hint": "Convertis en minutes.",
+          "solution": "15 × 30 = 450 s = 7 min 30 s par mois. La montre à quartz est environ 30 fois plus précise.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Introduction au dessin technique",
+      "theme": "Dessin technique",
+      "summary": "Un langage commun, ses outils et ses conventions.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTu veux faire fabriquer une table par un menuisier qui habite loin. Une phrase ne suffit pas. Un **dessin technique**, oui.\n\n## 1. À quoi sert-il ?\n\nC'est un **langage** compris par tous les techniciens. Il sert à :\n\n- **fabriquer** l'objet ;\n- **vérifier** qu'il est conforme ;\n- le **reproduire** en grand nombre, partout dans le monde.\n\nIl s'est développé avec l'**industrie** : il fallait des pièces identiques et interchangeables.\n\n## 2. Les conventions\n\n- **Trait continu fort** : contours et arêtes visibles.\n- **Trait interrompu fin** : arêtes cachées.\n- **Trait mixte fin** (long, court, long) : axes de symétrie.\n- **Cotes** : les dimensions, en **millimètres**, écrites au-dessus d'une flèche double.\n- **Échelle** : 1:1 taille réelle, 1:10 réduction, 2:1 agrandissement.\n- **Cartouche** : cadre avec le titre, l'échelle, le nom et la date.\n\n## 3. Les vues\n\nOn dessine l'objet vu **de face**, **de dessus** et **de gauche**. En Europe et au Togo, on place la vue de dessus **sous** la vue de face, et la vue de gauche **à droite**.\n\n## 4. Les outils\n\n- **À la main** : planche, feuille au format A4 ou A3, crayon bien taillé, règle, équerres, compas, gomme.\n- **À l'ordinateur** : logiciels de **DAO** (dessin assisté par ordinateur) et de **CAO** (conception).\n\nUn dessin technique est propre, précis et **à l'échelle**. Un **croquis** est fait à main levée.\n\n## À retenir\n\n- Le dessin technique est un langage universel.\n- Les cotes sont en millimètres.",
+      "exercises": [
+        {
+          "title": "Quel trait ?",
+          "statement": "a) une arête visible ; b) une arête cachée ; c) un axe de symétrie.",
+          "hint": "Continu, interrompu ou mixte ?",
+          "solution": "a) Continu fort ; b) interrompu fin ; c) mixte fin.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Échelle",
+          "statement": "Une planche mesure 1 200 mm sur 300 mm. Quelles sont ses dimensions sur un dessin à l'échelle 1:10 ? Quelles cotes écris-tu ?",
+          "hint": "Les cotes donnent toujours les vraies dimensions.",
+          "solution": "On la dessine avec 120 mm sur 30 mm, mais on écrit les cotes réelles : 1 200 et 300.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trois vues",
+          "statement": "Une brique mesure 220 mm de long, 100 mm de large et 60 mm de haut. On la regarde de face, sa grande longueur devant soi. Donne les dimensions des trois vues.",
+          "hint": "Quelles dimensions vois-tu de chaque côté ?",
+          "solution": "Face : 220 × 60. Dessus : 220 × 100. Gauche : 100 × 60.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "L'interrupteur va-et-vient",
+      "theme": "Étude d'un composant électrique",
+      "summary": "Commander une lampe de deux endroits.",
+      "durationMinutes": 180,
+      "content": "**Sécurité.** On étudie du matériel **neuf ou débranché** et on fait les essais avec une **pile**. L'installation d'une maison est réservée à un électricien.\n\n## Pour commencer\n\nTu allumes la lampe du couloir en entrant et tu l'éteins à l'autre bout. Comment une seule lampe obéit-elle à deux interrupteurs ?\n\n## 1. Comparer\n\n- **Interrupteur simple** : 2 bornes. Il ouvre ou ferme le circuit.\n- **Interrupteur va-et-vient** : **3 bornes**. Une borne **commune** (C) est reliée à la borne 1 **ou** à la borne 2. Il n'a pas de position « arrêt » : il change de chemin.\n\nMatériaux identiques : bornes et lame en laiton ou en cuivre, boîtier en plastique isolant.\n\n## 2. Le câblage\n\n![Schéma d'un montage va-et-vient](/cours/technologie-5e/va-et-vient.svg)\n\n- La pile est reliée à la borne commune du premier interrupteur.\n- Deux fils, appelés **navettes**, relient les bornes 1 et 1, puis 2 et 2.\n- La borne commune du second interrupteur est reliée à la lampe, puis à la pile.\n\n## 3. Le fonctionnement\n\n- Les deux interrupteurs sont sur la **même** navette : le circuit est **fermé**, la lampe brille.\n- Ils sont sur des navettes **différentes** : le circuit est **ouvert**, la lampe est éteinte.\n\nChaque fois qu'on actionne **l'un ou l'autre**, la lampe change d'état.\n\n## 4. Vérifier\n\nAprès le montage, on essaie les **quatre** positions : 1-1, 1-2, 2-1, 2-2. La lampe doit briller dans deux cas.\n\n**Utilité :** couloir, escalier, chambre avec deux portes.\n\n## À retenir\n\n- Va-et-vient : 3 bornes et 2 navettes.\n- Même navette : allumé.",
+      "exercises": [
+        {
+          "title": "Allumée ou éteinte ?",
+          "statement": "Positions des deux interrupteurs : a) 1 et 1 ; b) 1 et 2 ; c) 2 et 2.",
+          "hint": "Sont-ils sur la même navette ?",
+          "solution": "a) Allumée ; b) éteinte ; c) allumée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Donne une ressemblance et deux différences entre l'interrupteur simple et le va-et-vient.",
+          "hint": "Matériaux, bornes, utilité.",
+          "solution": "Ressemblance : lame conductrice et boîtier isolant. Différences : 3 bornes au lieu de 2 ; il commande une lampe de deux endroits quand on l'utilise par paire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La panne",
+          "statement": "Dans un montage, la lampe brille en position 1-1, mais jamais en 2-2. Où est sans doute la panne ?",
+          "hint": "Quel fil n'est utilisé qu'en 2-2 ?",
+          "solution": "La navette qui relie les bornes 2 est coupée ou mal serrée. Le reste du circuit fonctionne, puisque la lampe brille en 1-1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les logiciels",
+      "theme": "Outil informatique",
+      "summary": "Logiciel système, applications, logiciels libres et propriétaires.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn ordinateur neuf sans logiciel est comme une radio sans station : il ne sait rien faire.\n\n## 1. Définition\n\nUn **logiciel** est un ensemble de programmes qui dit à l'ordinateur ce qu'il doit faire.\n\n- **Logiciel système** : il fait fonctionner la machine et gère les périphériques, la mémoire et les fichiers. Exemples : Windows, macOS, Linux ; Android et iOS pour les téléphones.\n- **Logiciel d'application** : il permet une tâche précise.\n\n## 2. Les familles d'applications\n\n- **Traitement de texte** : écrire une lettre. Word, LibreOffice Writer.\n- **Tableur-grapheur** : calculer et tracer des graphiques. Excel, LibreOffice Calc.\n- **Navigateur** : afficher des pages web. Chrome, Firefox.\n- **Moteur de recherche** : service en ligne pour trouver des pages. Google, Bing. À ne pas confondre avec le navigateur.\n- **Multimédia** : images, sons, vidéos.\n- **Jeux**.\n- **CAO** : concevoir un objet. **FAO** : piloter une machine qui le fabrique.\n\n## 3. Libre ou propriétaire ?\n\nUn **logiciel libre** donne **quatre libertés** :\n\n1. l'utiliser pour tous les usages ;\n2. étudier son fonctionnement et l'adapter ;\n3. en distribuer des copies ;\n4. l'améliorer et partager ses améliorations.\n\nUn **logiciel propriétaire** limite ces droits.\n\n**Libre ne veut pas dire gratuit.** Un logiciel propriétaire peut être gratuit, et un logiciel libre peut être vendu.\n\n## 4. Bien choisir\n\nBesoin, prix, licence, système de l'ordinateur, aide disponible, sécurité. Copier un logiciel propriétaire sans autorisation est **illégal**, et ces copies contiennent souvent des **virus**.\n\n## À retenir\n\n- Le système fait marcher la machine, l'application répond à un besoin.\n- Libre = quatre libertés.",
+      "exercises": [
+        {
+          "title": "Système ou application ?",
+          "statement": "a) Linux ; b) Firefox ; c) Android ; d) un tableur.",
+          "hint": "Fait-il marcher la machine ?",
+          "solution": "a) Système ; b) application ; c) système ; d) application.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bon logiciel",
+          "statement": "Quelle famille utiliser pour : a) calculer les moyennes de la classe ; b) écrire un exposé ; c) dessiner une pièce à fabriquer ?",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Tableur ; b) traitement de texte ; c) logiciel de CAO.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'école choisit",
+          "statement": "Une école a 20 ordinateurs et un petit budget. Donne deux arguments pour des logiciels libres et une précaution.",
+          "hint": "Coût, copie, formation.",
+          "solution": "Elle peut les installer légalement sur tous les postes, souvent sans payer, et les élèves peuvent les copier chez eux. Précaution : prévoir une formation pour les enseignants habitués à d'autres logiciels.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
