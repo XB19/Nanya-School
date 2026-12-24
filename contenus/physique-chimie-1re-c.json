@@ -1,0 +1,761 @@
+{
+  "course": {
+    "title": "Physique-Chimie 1re C",
+    "subjectCode": "PC",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, série C, construit sur le programme officiel de physique-chimie : 24 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Travail et puissance en translation",
+      "theme": "Mécanique",
+      "summary": "Travail d'une force constante, travail du poids et puissance.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nTu portes un sac de ciment sans bouger : tu te fatigues, mais au sens du physicien tu ne fournis **aucun travail**. Pour travailler, une force doit **déplacer** son point d'application.\n\n## 1. Travail d'une force constante\n\nUne force est **constante** si sa direction, son sens et sa valeur ne changent pas. Pour un déplacement de A vers B :\n\n**W(F) = vecteur F · vecteur AB = F × AB × cos α**\n\nW en **joules (J)**, F en newtons, AB en mètres, α angle entre la force et le déplacement.\n\n- **α < 90°** : W > 0, travail **moteur**\n- **α = 90°** : W = 0\n- **α > 90°** : W < 0, travail **résistant**\n\n**Exemple.** On tire une caisse sur 20 m avec une corde inclinée de 30°, F = 150 N : W = 150 × 20 × 0,866 ≈ **2 600 J**.\n\nPour un déplacement non rectiligne, le travail d'une force constante ne dépend que des points A et B, pas du chemin suivi.\n\n## 2. Travail du poids\n\n**W(P) = m × g × h**, avec **h = z_A − z_B** (différence d'altitude)\n\n- descente : W > 0 ; montée : W < 0 ; déplacement horizontal : W = 0\n\n**Exemple.** 50 kg montés de 3 m : W(P) = −50 × 9,8 × 3 = −1 470 J, que l'on passe par une échelle ou par une rampe.\n\n## 3. Autres forces\n\n- **Réaction sans frottement** : perpendiculaire au déplacement, W = 0.\n- **Frottement f constant**, opposé au mouvement : **W = −f × AB** (AB : longueur du trajet).\n\n**Plan incliné** d'angle α, sur une longueur L : h = L sin α.\n\n## 4. Puissance\n\n- **Puissance moyenne** : **P = W/Δt**, en **watts (W)**\n- **Puissance instantanée** : **P = vecteur F · vecteur v = F × v × cos α**\n\n1 cheval-vapeur = 736 W.\n\n**Exemple.** Une moto roule à 72 km/h (20 m/s) contre une résistance totale de 200 N. Puissance du moteur transmise : 200 × 20 = **4 000 W**.\n\nÀ vitesse constante sur route plate, la force motrice compense exactement les frottements : la somme des travaux est nulle.\n\n## 5. Exemple complet\n\nUn treuil monte à vitesse constante une charge de 200 kg de 12 m en 30 s (g = 9,8). Tension T = mg = 1 960 N. W(T) = 23 520 J. P = 784 W.\n\n## À retenir\n\n- W = F × AB × cos α ; travail du poids : ± mgh.\n- P = W/Δt = F v cos α.",
+      "exercises": [
+        {
+          "title": "Moteur ou résistant ?",
+          "statement": "a) Le poids d'une pierre qui tombe. b) Le frottement sur une luge. c) Le poids d'un chariot sur sol horizontal.",
+          "hint": "Regarde l'angle.",
+          "solution": "a) Moteur ; b) résistant ; c) nul.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rampe",
+          "statement": "On pousse une caisse de 40 kg à vitesse constante sur une rampe de 5 m qui s'élève de 1 m. Le frottement vaut 30 N (g = 9,8). Calcule le travail de la poussée, parallèle à la rampe, et sa valeur.",
+          "hint": "La somme des travaux est nulle.",
+          "solution": "W(P) = −392 J. W(f) = −150 J. W(F) = 542 J, donc F = 542/5 ≈ 108 N.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Côte",
+          "statement": "Une voiture de 1 000 kg monte à 54 km/h une côte de pente 6 % (on s'élève de 6 m pour 100 m). Frottements : 400 N (g = 9,8). Quelle est la puissance du moteur ?",
+          "hint": "Force = mg sin α + f.",
+          "solution": "v = 15 m/s. mg sin α = 588 N. Force totale : 988 N. P = 988 × 15 ≈ 14 800 W, soit environ 20 chevaux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Travail et puissance en rotation",
+      "theme": "Mécanique",
+      "summary": "Moment, couple et puissance d'un moteur.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUne clé, un volant, une poulie : pour faire tourner, ce qui compte n'est pas seulement la force, mais aussi son **bras de levier**.\n\n## 1. Moment d'une force\n\nPour un solide mobile autour d'un axe fixe (Δ), et une force F située dans un plan perpendiculaire à l'axe :\n\n**M = F × d** (N·m), d : distance de l'axe à la droite d'action.\n\nOn compte M positif si la force fait tourner dans le sens choisi, négatif sinon.\n\n## 2. Travail d'une force de moment constant\n\nQuand le solide tourne d'un angle θ :\n\n**W = M × θ**, avec **θ en radians**\n\n1 tour = 2π rad ; n tours : θ = 2πn.\n\n**Exemple.** On tourne une manivelle de 30 cm avec une force de 40 N, perpendiculaire au bras, pendant 10 tours. M = 12 N·m, θ = 62,8 rad, W ≈ **754 J**.\n\n## 3. Couple de forces\n\nDeux forces parallèles, de **sens contraires** et de même valeur F, distantes de D. Leur somme est nulle, mais elles font tourner :\n\n**M_C = F × D** et **W = M_C × θ**\n\nVolant, robinet, tournevis, moteur électrique.\n\n## 4. Couple de torsion\n\nUn fil métallique que l'on tord d'un angle θ exerce un couple de rappel qui s'oppose à la torsion :\n\n**M = −C × θ**, C : **constante de torsion** du fil (N·m/rad)\n\nLe moment **varie** avec θ. Le travail se calcule avec l'aire sous la droite M(θ). Quand l'angle passe de θ₁ à θ₂ :\n\n**W = ½ C θ₁² − ½ C θ₂²**\n\n**Exemple.** C = 0,02 N·m/rad. On tord le fil de 0 à π rad : W du couple de torsion = −½ × 0,02 × π² ≈ −0,099 J. L'opérateur doit fournir au moins 0,099 J.\n\n## 5. Puissance\n\n**P = M × ω**, avec ω en rad/s\n\nPour N tours par minute : **ω = 2πN/60**.\n\n**Exemple.** Un moteur de moulin tourne à 1 500 tr/min avec un couple de 20 N·m. ω = 157 rad/s. P ≈ **3 140 W**.\n\n**Boîte de vitesses.** À puissance égale, si ω diminue, M augmente. En première, une moto a beaucoup de couple et peu de vitesse : c'est ce qu'il faut pour démarrer en côte.\n\n## 6. Exemple : le treuil\n\nUn tambour de rayon 10 cm soulève 60 kg à vitesse constante, avec une manivelle de 40 cm (g = 9,8). Équilibre des moments : F × 0,40 = 588 × 0,10, donc F = **147 N**. On gagne en force, mais la main parcourt 4 fois plus de chemin : le travail est le même.\n\n## À retenir\n\n- W = Mθ (radians) ; P = Mω.\n- Une machine simple ne fait pas gagner de travail.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 1 200 tr/min en rad/s ; b) 25 tours en radians.",
+          "hint": "2πN/60.",
+          "solution": "a) 125,7 rad/s ; b) 157 rad.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Meuleuse",
+          "statement": "Une meuleuse de 750 W tourne à 6 000 tr/min. Quel est le moment du couple moteur ? Quel travail fournit-elle en 2 minutes ?",
+          "hint": "M = P/ω.",
+          "solution": "ω = 628 rad/s, M ≈ 1,19 N·m. W = 750 × 120 = 90 000 J.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le puits",
+          "statement": "Un tambour de rayon 12 cm remonte un seau de 15 kg d'une profondeur de 18 m en 45 s (g = 9,8). Calcule le nombre de tours, le moment à exercer et la puissance.",
+          "hint": "Longueur enroulée = Rθ.",
+          "solution": "θ = 18/0,12 = 150 rad, soit 23,9 tours. M = 147 × 0,12 = 17,64 N·m. W = 17,64 × 150 = 2 646 J, P ≈ 58,8 W.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Énergie cinétique et moment d'inertie",
+      "theme": "Mécanique",
+      "summary": "L'énergie du mouvement.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nUn camion lent peut faire plus de dégâts qu'une balle de tennis rapide. L'énergie du mouvement dépend de la **masse** et, plus encore, de la **vitesse**.\n\n## 1. Solide en translation\n\n**Ec = ½ m v²** — en joules, m en kg, v en **m/s**\n\n**Exemple.** Voiture de 1 000 kg à 72 km/h : Ec = ½ × 1 000 × 20² = **200 000 J**. À 144 km/h, elle est **4 fois** plus grande.\n\n## 2. Solide en rotation\n\nLes points éloignés de l'axe vont plus vite. On définit le **moment d'inertie** :\n\n**J = Σ mᵢ rᵢ²**, en **kg·m²**, et **Ec = ½ J ω²**\n\nJ dépend de la masse **et** de sa répartition autour de l'axe.\n\n## 3. Moments d'inertie usuels\n\nLe **centre d'inertie G** d'un solide homogène ayant un centre de symétrie est ce centre. Pour un axe passant par G :\n\n- **cerceau** ou cylindre creux mince : **J = mR²**\n- **disque** ou cylindre plein : **J = ½ mR²**\n- **sphère pleine** : **J = (2/5) mR²**\n- **tige** de longueur L, axe perpendiculaire en son milieu : **J = (1/12) mL²**\n\nÀ masse et rayon égaux, un cerceau est plus difficile à lancer qu'un disque : toute sa masse est loin de l'axe.\n\n## 4. Théorème de Huygens\n\nPour un axe (Δ) **parallèle** à l'axe passant par G, à la distance d :\n\n**J_Δ = J_G + m d²**\n\n**Tige tournant autour d'une extrémité** : J = mL²/12 + m(L/2)² = **mL²/3**.\n\n## 5. Translation et rotation à la fois\n\nUne roue qui roule avance et tourne :\n\n**Ec = ½ m v² + ½ J ω²**\n\nSi elle **roule sans glisser** : v = Rω.\n\n**Cylindre plein** : Ec = ½mv² + ½ × ½mR² × v²/R² = **¾ m v²**.\n\n## 6. Exemple\n\nUn volant en forme de disque, m = 50 kg, R = 0,40 m, tourne à 600 tr/min. J = ½ × 50 × 0,16 = 4 kg·m². ω = 62,8 rad/s. Ec = ½ × 4 × 62,8² ≈ **7 900 J**.\n\nUn **volant d'inertie** stocke de l'énergie et régularise la marche des moteurs.\n\n## À retenir\n\n- Translation : ½mv². Rotation : ½Jω².\n- J augmente quand la masse s'éloigne de l'axe.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Calcule l'énergie cinétique : a) d'un sprinteur de 70 kg à 10 m/s ; b) d'une moto de 200 kg à 54 km/h.",
+          "hint": "54 km/h = 15 m/s.",
+          "solution": "a) 3 500 J ; b) 22 500 J.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux roues",
+          "statement": "Un cerceau et un disque ont m = 2 kg et R = 0,5 m et tournent à 10 rad/s. Compare leurs énergies cinétiques.",
+          "hint": "J = mR² et ½mR².",
+          "solution": "Cerceau : J = 0,5, Ec = 25 J. Disque : J = 0,25, Ec = 12,5 J : deux fois moins.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'haltère",
+          "statement": "Deux boules de 3 kg, considérées comme ponctuelles, sont fixées aux extrémités d'une tige de 1 kg et de 1,2 m. L'ensemble tourne autour du milieu à 2 tours par seconde. Calcule J et Ec.",
+          "hint": "2 × m × r² + tige.",
+          "solution": "J = 2 × 3 × 0,36 + 1,44/12 = 2,16 + 0,12 = 2,28 kg·m². ω = 12,57 rad/s. Ec ≈ 180 J.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Une bille roule",
+          "statement": "Montre que l'énergie cinétique d'une sphère pleine qui roule sans glisser est (7/10)mv².",
+          "hint": "J = (2/5)mR², ω = v/R.",
+          "solution": "Ec = ½mv² + ½ × (2/5)mR² × v²/R² = (½ + 1/5)mv² = (7/10)mv².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Théorème de l'énergie cinétique et chocs",
+      "theme": "Mécanique",
+      "summary": "Prévoir une vitesse, un freinage, une collision.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nÀ 100 km/h, faut-il deux fois plus de distance pour freiner qu'à 50 km/h ? Non : **quatre** fois plus !\n\n## 1. Le théorème\n\n**Dans un référentiel galiléen (le sol), la variation d'énergie cinétique d'un solide entre deux instants est égale à la somme des travaux des forces extérieures.**\n\n**Ec(B) − Ec(A) = Σ W(F)**\n\n**Méthode**\n\n1. Système et référentiel. 2. Bilan des forces, avec un schéma. 3. Travail de chaque force. 4. Théorème. 5. Calcul.\n\n## 2. Chute libre\n\nUn corps est en **chute libre** s'il n'est soumis **qu'à son poids**. Lâché sans vitesse d'une hauteur h :\n\n½mv² = mgh, donc **v = √(2gh)**\n\nLa masse a disparu : tous les corps tombent de la même façon dans le vide. De plus **v = gt** et **h = ½gt²**.\n\n**Exemple.** h = 20 m, g = 9,8 : v ≈ 19,8 m/s (71 km/h).\n\n## 3. Freinage\n\nForce de freinage f constante, arrêt sur une distance d :\n\n0 − ½mv² = −f × d, donc **d = mv²/(2f)**\n\n**Exemple.** 1 000 kg, 20 m/s, f = 5 000 N : d = **40 m**. À 40 m/s : 160 m. Il faut y ajouter la distance parcourue pendant le temps de réaction.\n\n## 4. Quantité de mouvement\n\n**vecteur p = m vecteur v**, en kg·m/s\n\n**Lors d'un choc entre deux solides isolés, la quantité de mouvement totale se conserve.**\n\n## 5. Choc mou\n\nLes deux corps restent **accrochés**. m₁ arrive à la vitesse v₁ sur m₂ au repos :\n\nm₁v₁ = (m₁ + m₂)V, donc **V = m₁v₁/(m₁ + m₂)**\n\nL'énergie cinétique **diminue** : une partie devient chaleur et déformation.\n\n**Exemple.** Un wagon de 20 t à 3 m/s s'accroche à un wagon de 10 t : V = 2 m/s. Ec passe de 90 kJ à 60 kJ.\n\n## 6. Choc élastique\n\nLa quantité de mouvement **et** l'énergie cinétique se conservent. Sur une même droite, m₂ au repos :\n\n**v₁' = (m₁ − m₂)v₁/(m₁ + m₂)** et **v₂' = 2m₁v₁/(m₁ + m₂)**\n\n- **m₁ = m₂** : la première s'arrête, la seconde part à v₁. Regarde des billes !\n- m₁ beaucoup plus petite que m₂ : elle rebondit.\n\n## À retenir\n\n- Variation de Ec = somme des travaux.\n- Tous les chocs : p se conserve. Élastique : Ec aussi.",
+      "exercises": [
+        {
+          "title": "Chute",
+          "statement": "Une mangue tombe de 5 m sans vitesse initiale (g = 9,8). Quelle est sa vitesse au sol ?",
+          "hint": "√(2gh).",
+          "solution": "√98 ≈ 9,9 m/s.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Glissade",
+          "statement": "Un enfant de 30 kg part sans vitesse du haut d'un toboggan de 3 m de haut et de 6 m de long. Il arrive à 6 m/s. Calcule la force de frottement, supposée constante (g = 9,8).",
+          "hint": "½mv² = mgh − fL.",
+          "solution": "540 = 882 − 6f, f = 57 N.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux billes",
+          "statement": "Une bille de 100 g à 4 m/s heurte de face une bille de 300 g au repos. Calcule les vitesses après le choc s'il est : a) mou ; b) élastique. Vérifie l'énergie dans b).",
+          "hint": "Formules du cours.",
+          "solution": "a) V = 0,4/0,4 = 1 m/s. b) v₁' = −0,2 × 4/0,4 = −2 m/s (elle rebondit) ; v₂' = 2 m/s. Ec avant : 0,8 J ; après : 0,2 + 0,6 = 0,8 J.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Énergie mécanique",
+      "theme": "Mécanique",
+      "summary": "Énergie potentielle, conservation et pertes.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nL'eau du barrage de Nangbéto est immobile, mais elle peut faire tourner des turbines. Son énergie est **en réserve**, à cause de sa hauteur.\n\n## 1. Énergie potentielle de pesanteur\n\nC'est l'énergie que possède un corps du fait de son **altitude** :\n\n**Ep = m × g × z**\n\nz est l'altitude par rapport à un **niveau de référence** que l'on choisit (Ep = 0).\n\n**Lien avec le travail du poids** : **W(P) = Ep(A) − Ep(B) = −ΔEp**. Quand le corps descend, Ep diminue.\n\n## 2. Énergie potentielle de torsion\n\nUn fil de torsion tordu d'un angle θ emmagasine : **Ep = ½ C θ²**.\n\nLe travail du couple de torsion est égal à −ΔEp. Un ressort de raideur k allongé de x possède de même Ep = ½kx².\n\n## 3. Énergie mécanique\n\n**E = Ec + Ep**\n\n- **Conservation.** Si seul le poids travaille (pas de frottement), **E est constante** : Ec(A) + Ep(A) = Ec(B) + Ep(B).\n- **Non-conservation.** Si d'autres forces travaillent : **ΔE = somme des travaux des forces autres que le poids**. Avec des frottements : ΔE = W(f) < 0. L'énergie « perdue » devient **chaleur**.\n\n## 4. Le pendule\n\nFil de longueur ℓ, écarté d'un angle α et lâché sans vitesse. Hauteur de départ au-dessus du point le plus bas :\n\n**h = ℓ(1 − cos α)**\n\nLa tension est perpendiculaire à la vitesse : elle ne travaille pas. E se conserve. Au point le plus bas : **v = √[2gℓ(1 − cos α)]**.\n\n**Exemple.** ℓ = 1 m, α = 60° : h = 0,5 m, v = √9,8 ≈ **3,1 m/s**.\n\n## 5. Lancer vertical\n\nUne balle est lancée vers le haut à 15 m/s. Hauteur maximale : h = v²/(2g) = 225/19,6 ≈ **11,5 m**. En passant à mi-hauteur, Ec et Ep sont égales.\n\n## 6. Une chaîne d'énergie\n\nBarrage : potentielle → cinétique (eau) → cinétique (turbine) → électrique.\n\n**Puissance d'une chute d'eau** : P = (masse d'eau par seconde) × g × h × rendement. Pour 100 m³/s tombant de 30 m avec un rendement de 85 % : 10⁵ × 9,8 × 30 × 0,85 ≈ **25 MW**.\n\n## À retenir\n\n- Sans frottement, Ec + Ep reste constante.\n- Avec frottement, E diminue de |W(f)|.",
+      "exercises": [
+        {
+          "title": "Réserve",
+          "statement": "Calcule Ep d'un sac de 25 kg à 4 m du sol (g = 9,8), puis sa vitesse s'il tombe.",
+          "hint": "E se conserve.",
+          "solution": "980 J ; v = √78,4 ≈ 8,9 m/s.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Piste",
+          "statement": "Un chariot part sans vitesse d'une hauteur de 5 m, passe en bas, puis sur une bosse de 3 m. Sans frottement, calcule ses vitesses en bas et sur la bosse (g = 9,8).",
+          "hint": "½v² = g(5 − z).",
+          "solution": "En bas : √98 ≈ 9,9 m/s. Sur la bosse : √39,2 ≈ 6,3 m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Avec frottement",
+          "statement": "Un skieur de 60 kg descend de 40 m de dénivelé et arrive à 20 m/s, parti sans vitesse (g = 9,8). Quelle énergie a été perdue ? La piste mesure 160 m : calcule la force de frottement moyenne.",
+          "hint": "ΔE = W(f).",
+          "solution": "E initiale : 23 520 J. Ec finale : 12 000 J. Perte : 11 520 J. f = 11 520/160 = 72 N.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Force et champ électrostatiques",
+      "theme": "Électricité",
+      "summary": "Loi de Coulomb et lignes de champ.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nFrotte une règle en plastique sur tes cheveux secs : elle attire de petits bouts de papier **sans les toucher**. Autour d'elle, l'espace a changé : il y règne un **champ**.\n\n## 1. La loi de Coulomb\n\nDeux charges ponctuelles q₁ et q₂, distantes de d, exercent l'une sur l'autre des forces portées par la droite qui les joint, de même valeur :\n\n**F = k × |q₁ × q₂| ÷ d²**, avec **k = 9 × 10⁹** N·m²·C⁻² (vide ou air)\n\n- charges de **même** signe : **répulsion** ; de signes **contraires** : **attraction**.\n\n**Exemple.** 2 µC et −3 µC à 30 cm : F = 9 × 10⁹ × 6 × 10⁻¹² ÷ 0,09 = **0,6 N**, attractive.\n\n## 2. Le champ électrostatique\n\nUne charge q placée en un point subit une force F. On définit le champ en ce point :\n\n**vecteur F = q × vecteur E** — E en **V/m** (ou N/C)\n\n- **q > 0** : F et E ont le même sens. **q < 0** : sens contraires.\n\n## 3. Champ d'une charge ponctuelle Q\n\n**E = k × |Q| ÷ d²**\n\n- Q > 0 : le champ s'**éloigne** de Q (centrifuge).\n- Q < 0 : il se **dirige vers** Q (centripète).\n\n## 4. Plusieurs charges\n\nLes champs s'ajoutent **vectoriellement** : vecteur E = vecteur E₁ + vecteur E₂ + …\n\n**Exemple.** Deux charges égales +Q en A et B. Au milieu de [AB] : E₁ et E₂ sont opposés, donc **E = 0**. Si les charges sont opposées, +Q et −Q, les champs s'ajoutent.\n\n## 5. Lignes de champ\n\nEn chaque point, la ligne de champ est **tangente** au champ et orientée dans son sens. Elle va des charges **+** vers les charges **−**. Plus les lignes sont serrées, plus le champ est intense.\n\n## 6. Champ uniforme\n\nEntre deux **plaques parallèles** soumises à une tension U et distantes de d, le champ est le **même partout** : perpendiculaire aux plaques, de la plaque **+** vers la plaque **−** :\n\n**E = U ÷ d**\n\n![Champ uniforme entre deux plaques](/cours/physique-chimie-1re-cd/champ.svg)\n\n**Exemple.** U = 500 V, d = 2 cm : E = 25 000 V/m.\n\n## 7. La foudre\n\nQuand le champ dépasse environ 3 millions de V/m, l'air devient conducteur : une étincelle jaillit. Sous l'orage, on évite les arbres isolés et les grands espaces ; on s'abrite dans un bâtiment ou une voiture fermée.\n\n## À retenir\n\n- F = k|q₁q₂|/d² ; F = qE ; plaques : E = U/d.\n- Le champ va du + vers le −.",
+      "exercises": [
+        {
+          "title": "Comparer",
+          "statement": "La distance entre deux charges est multipliée par 3. Que devient la force ? Et si l'on double en plus l'une des charges ?",
+          "hint": "1/d².",
+          "solution": "Divisée par 9. Puis multipliée par 2 : 2/9 de la valeur initiale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Champ d'une charge",
+          "statement": "Calcule le champ créé par Q = −4 nC à 10 cm. Quel est son sens ? Quelle force subit une charge de +2 µC placée là ?",
+          "hint": "9 × 10⁹ × 4 × 10⁻⁹ ÷ 0,01.",
+          "solution": "E = 3 600 V/m, dirigé vers Q. F = 7,2 × 10⁻³ N, dirigée vers Q (attraction).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pendule électrique",
+          "statement": "Une boule de 1 g, de charge 0,2 µC, pend à un fil entre deux plaques verticales. Le fil s'incline de 30° (g = 9,8). Calcule la force électrique, puis E.",
+          "hint": "tan α = F/P.",
+          "solution": "P = 9,8 × 10⁻³ N. F = P tan 30° ≈ 5,7 × 10⁻³ N. E = F/q ≈ 28 000 V/m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Énergie potentielle électrostatique",
+      "theme": "Électricité",
+      "summary": "Travail d'une force électrique et accélération de particules.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nDans un vieux téléviseur, des électrons étaient lancés à des dizaines de milliers de km/s. Qui les poussait ? Une **tension** électrique.\n\n## 1. Travail de la force électrique\n\nDans un champ **uniforme**, la force F = qE est constante. Son travail de A vers B :\n\n**W = q × vecteur E · vecteur AB = q × (V_A − V_B) = q × U_AB**\n\nIl ne dépend pas du chemin suivi, comme le travail du poids.\n\n- Le champ est dirigé vers les **potentiels décroissants**.\n- Une charge positive, laissée libre, va vers les potentiels décroissants ; une charge négative, vers les potentiels croissants.\n\n## 2. Énergie potentielle électrostatique\n\n**Ep = q × V** (à une constante près)\n\n**W = Ep(A) − Ep(B) = −ΔEp**\n\n## 3. L'électronvolt\n\nUnité pratique pour les particules : **1 eV = 1,6 × 10⁻¹⁹ J**. C'est l'énergie que gagne un électron accéléré sous 1 volt.\n\n1 keV = 10³ eV ; 1 MeV = 10⁶ eV.\n\n## 4. Accélérer une particule\n\nUne particule de charge q et de masse m part sans vitesse et traverse une tension U. Théorème de l'énergie cinétique :\n\n**½ m v² = |q| × |U|**, donc **v = √(2|q||U|/m)**\n\n**Exemple.** Électron (m = 9,1 × 10⁻³¹ kg) sous 1 000 V : v = √(2 × 1,6 × 10⁻¹⁹ × 1 000 ÷ 9,1 × 10⁻³¹) ≈ **1,9 × 10⁷ m/s**, soit 19 000 km/s.\n\nCette formule est valable tant que v reste petite devant la vitesse de la lumière.\n\nLe **poids** de l'électron est négligeable devant la force électrique : ici, des milliards de fois plus petit.\n\n## 5. Conservation de l'énergie\n\nSi seules des forces électriques travaillent : **Ec + qV = constante**.\n\n## 6. Applications\n\n- **Tubes à rayons X** des hôpitaux\n- **Imprimantes laser** et **photocopieuses** : de l'encre en poudre chargée est attirée par le papier\n- **Filtres électrostatiques** : ils captent les poussières des cheminées d'usine\n- **Accélérateurs de particules** : recherche et traitement de cancers\n\n## 7. Comparer pesanteur et électricité\n\n- Pesanteur : P = mg, Ep = mgz, W = mg(z_A − z_B)\n- Électricité : F = qE, Ep = qV, W = q(V_A − V_B)\n\nLa ressemblance aide à retenir. Une différence : la masse est toujours positive, la charge peut être négative.\n\n## À retenir\n\n- W = q U_AB ; Ep = qV.\n- 1 eV = 1,6 × 10⁻¹⁹ J.",
+      "exercises": [
+        {
+          "title": "Travail",
+          "statement": "Une charge de 3 µC passe d'un point à 200 V à un point à 50 V. Calcule le travail de la force électrique.",
+          "hint": "q(V_A − V_B).",
+          "solution": "3 × 10⁻⁶ × 150 = 4,5 × 10⁻⁴ J : moteur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Proton",
+          "statement": "Un proton (m = 1,67 × 10⁻²⁷ kg) est accéléré sous 5 000 V. Donne son énergie en eV et en J, puis sa vitesse.",
+          "hint": "Charge e.",
+          "solution": "5 000 eV = 8 × 10⁻¹⁶ J. v = √(1,6 × 10⁻¹⁵ ÷ 1,67 × 10⁻²⁷) ≈ 9,8 × 10⁵ m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Freiner un électron",
+          "statement": "Un électron entre à 8 × 10⁶ m/s dans un champ uniforme de 2 000 V/m, dans le sens du champ. Est-il freiné ? Sur quelle distance s'arrête-t-il ?",
+          "hint": "La force est opposée au champ.",
+          "solution": "q < 0 : force opposée au mouvement, il est freiné. ½mv² = 2,91 × 10⁻¹⁷ J. eEd = 3,2 × 10⁻¹⁶ × d. d ≈ 0,091 m, soit 9,1 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Générateurs, récepteurs et bilan d'énergie",
+      "theme": "Électricité",
+      "summary": "Loi de Pouillet généralisée et rendements.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nUne batterie alimente un moteur et une lampe. Où va chaque joule ? Un physicien tient ses comptes, comme un commerçant.\n\n## 1. Lois d'Ohm\n\n- **Conducteur ohmique** : U = RI\n- **Générateur** (E, r) : **U = E − rI**\n- **Récepteur** (E', r') : **U = E' + r'I**. E' : force contre-électromotrice.\n\n![Tension d'un générateur et d'un récepteur en fonction de l'intensité](/cours/physique-chimie-1re-cd/gen-rec.svg)\n\nUn **moteur** transforme l'énergie électrique en énergie mécanique, un **électrolyseur** en énergie chimique. Un moteur a E' ≈ proportionnelle à sa vitesse : bloqué, **E' = 0**.\n\n## 2. Loi de Pouillet généralisée\n\nCircuit en série : **I = (ΣE − ΣE') ÷ ΣR** (toutes les résistances, y compris internes)\n\n**Exemple.** E = 24 V, r = 1 Ω ; R = 3 Ω ; moteur E' = 12 V, r' = 2 Ω. I = 12/6 = **2 A**.\n\n## 3. Bilan du générateur\n\nE I = U I + r I²\n\n- **engendrée** : P_g = EI ; **fournie au circuit** : P_u = UI ; perdue : rI²\n- **rendement : η = U/E**\n\n## 4. Bilan d'un récepteur\n\n- **Conducteur ohmique** : P = RI², entièrement en chaleur (**effet Joule**)\n- **Moteur, électrolyseur** : reçue UI = E'I (utile) + r'I² (chaleur). **Rendement : η' = E'/U**\n- **Transistor** : il reçoit P = U_CE × I_C + U_BE × I_B ≈ U_CE × I_C, dissipée en chaleur. C'est pourquoi on lui fixe un **radiateur**.\n\n## 5. Bilan du circuit\n\n**Puissance engendrée = puissance utile + ΣRI²**\n\nPour l'exemple :\n\n- engendrée : 24 × 2 = **48 W**\n- utile au moteur : 12 × 2 = **24 W**\n- chaleur : 6 × 4 = **24 W**\n- rendement du circuit : 24/48 = **50 %**\n\n## 6. Associations de générateurs\n\n- **Série** : E = ΣE, r = Σr. Pour n piles identiques : (nE ; nr).\n- **Parallèle**, n piles **identiques** : (E ; r/n). Elles durent plus longtemps et supportent une intensité plus grande.\n- On ne branche jamais en parallèle des piles différentes : la plus forte se décharge dans l'autre.\n\n## 7. Puissance maximale\n\nUn générateur (E, r) fournit le plus de puissance à un conducteur R quand **R = r**. Le rendement n'est alors que de 50 %. Pour un bon rendement, on prend au contraire R bien plus grand que r.\n\n## À retenir\n\n- Pouillet : f.é.m. moins f.c.é.m., sur résistance totale.\n- Énergie conservée : engendrée = utile + Joule.",
+      "exercises": [
+        {
+          "title": "Lire",
+          "statement": "Un récepteur suit la loi U = 6 + 2I. Donne E', r', la tension pour 0,5 A et le rendement.",
+          "hint": "η' = E'/U.",
+          "solution": "6 V ; 2 Ω ; 7 V ; 6/7 ≈ 86 %.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Électrolyseur",
+          "statement": "Un générateur (12 V ; 0,5 Ω) alimente un électrolyseur (2 V ; 0,5 Ω) en série avec un rhéostat. On veut I = 2 A. Quelle est la résistance du rhéostat ? Fais le bilan des puissances.",
+          "hint": "10/ΣR = 2.",
+          "solution": "ΣR = 5 Ω, R = 4 Ω. Engendrée 24 W ; utile (chimique) 4 W ; Joule 20 W.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Moteur bloqué",
+          "statement": "Un moteur (r' = 1 Ω) alimenté sous 12 V est parcouru par 2 A. Calcule E', la puissance mécanique et le rendement. On le bloque : que valent I et la puissance dissipée ? Conclus.",
+          "hint": "Bloqué : E' = 0.",
+          "solution": "E' = 10 V, P = 20 W, η' = 83 %. Bloqué : I = 12 A, P = 144 W en chaleur, contre 4 W en marche normale : il brûle si l'on ne coupe pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'amplificateur opérationnel",
+      "theme": "Électricité",
+      "summary": "Montages linéaires et comparateur.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nLe signal d'un micro est de quelques millièmes de volt. Pour l'entendre dans toute la cour, il faut l'**amplifier**. Un petit composant à huit pattes s'en charge.\n\n## 1. Description\n\nL'**amplificateur opérationnel (A.O.)** est un circuit intégré. Bornes principales :\n\n- **entrée inverseuse E⁻**, **entrée non inverseuse E⁺**, **sortie S**\n- alimentation symétrique **+15 V et −15 V** (à brancher en **premier**)\n\n## 2. A.O. idéal\n\n- Les courants d'entrée sont **nuls** : i⁺ = i⁻ = 0.\n- En **régime linéaire** (la sortie est reliée à E⁻), la tension entre les entrées est nulle : **ε = 0**, donc V(E⁺) = V(E⁻).\n- La sortie reste entre −U_sat et **+U_sat** (environ ±13 à 15 V).\n\n## 3. Montages en régime linéaire\n\n![Montage amplificateur inverseur](/cours/physique-chimie-1re-cd/ao.svg)\n\n- **Suiveur** (S reliée directement à E⁻, signal sur E⁺) : **Us = Ue**. Il ne prend aucun courant à la source : il sert à **isoler** un capteur.\n- **Inverseur** : **Us = −(R₂/R₁) × Ue**\n- **Non inverseur** : **Us = (1 + R₂/R₁) × Ue**\n- **Sommateur** (inverseur) : Us = −R₂ × (U₁/R₁ + U₂/R₁'). Si toutes les résistances sont égales : **Us = −(U₁ + U₂)**\n- **Soustracteur** (résistances égales) : **Us = U₂ − U₁**\n\n**Démontrer l'inverseur.** E⁺ est à la masse et ε = 0, donc E⁻ est à 0 V. Le courant dans R₁ est I = Ue/R₁. Comme i⁻ = 0, le même courant traverse R₂ : Us = −R₂I = −(R₂/R₁)Ue.\n\n**Exemple.** R₁ = 1 kΩ, R₂ = 10 kΩ, Ue = 0,3 V : Us = −3 V. Si Ue = 2 V, la formule donne −20 V : impossible, l'A.O. est **saturé** à environ −15 V.\n\n## 4. Régime saturé : le comparateur\n\nSans liaison entre S et E⁻ :\n\n- **V(E⁺) > V(E⁻)** : Us = **+U_sat**\n- **V(E⁺) < V(E⁻)** : Us = **−U_sat**\n\n**Application.** Un thermostat compare la tension d'un capteur à une tension de référence, et met en marche un ventilateur au-delà d'une température choisie.\n\n## 5. Bilan énergétique\n\nL'énergie fournie à la charge ne vient **pas** du signal d'entrée, mais de l'**alimentation** ±15 V.\n\n**Suiveur** : capteur de 5 V, charge de 1 kΩ. Courant pris au capteur : 0. Puissance reçue par la charge : 5²/1 000 = 25 mW, fournie par l'alimentation à travers l'A.O.\n\nUn A.O. ordinaire ne fournit pas plus d'une vingtaine de milliampères.\n\n## À retenir\n\n- Régime linéaire : i = 0 et ε = 0.\n- Comparateur : sortie à +U_sat ou −U_sat.",
+      "exercises": [
+        {
+          "title": "Quelle sortie ?",
+          "statement": "R₁ = 2 kΩ, R₂ = 8 kΩ, Ue = 1,5 V. Calcule Us pour : a) l'inverseur ; b) le non-inverseur.",
+          "hint": "−R₂/R₁ ; 1 + R₂/R₁.",
+          "solution": "a) −6 V ; b) 7,5 V.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparateur",
+          "statement": "U_sat = 14 V. E⁻ est à 5 V. Donne Us quand E⁺ vaut 4,9 V, puis 5,2 V.",
+          "hint": "Compare.",
+          "solution": "−14 V, puis +14 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Concevoir",
+          "statement": "Un capteur donne 0 à 50 mV. On veut 0 à 5 V, positifs, avec R₁ = 1 kΩ. Quel montage, quelle R₂ ? Pour quelle tension d'entrée la sortie sature-t-elle à 14 V ?",
+          "hint": "Gain 100.",
+          "solution": "Non-inverseur : 1 + R₂/R₁ = 100, R₂ = 99 kΩ. Saturation : 14/100 = 0,14 V.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le condensateur",
+      "theme": "Électricité",
+      "summary": "Charge, capacité, associations et énergie.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nLe flash d'un appareil photo se recharge en quelques secondes, puis se vide en un éclair. Son réservoir est un **condensateur**.\n\n## 1. Description\n\nDeux plaques conductrices, les **armatures**, séparées par un isolant, le **diélectrique**.\n\nLes armatures portent toujours des charges **opposées** : +q et −q.\n\n## 2. Deux modes de fonctionnement\n\n- **Charge** (récepteur) : relié à un générateur à travers une résistance, il accumule des charges. L'intensité est grande au début, puis tend vers **0**. La tension tend vers celle du générateur.\n- **Décharge** (générateur) : relié à une résistance, il se vide. Le courant circule en sens **contraire**.\n\n![Charge puis décharge d'un condensateur](/cours/physique-chimie-1re-cd/condensateur.svg)\n\nLe produit **τ = RC** (en secondes) donne l'ordre de grandeur de la durée : après 5RC, la charge est pratiquement terminée.\n\nEn courant **continu**, un condensateur chargé se comporte comme un interrupteur **ouvert**.\n\n## 3. La capacité\n\n**q = C × U** — C en **farads (F)**\n\n1 µF = 10⁻⁶ F ; 1 nF = 10⁻⁹ F ; 1 pF = 10⁻¹² F.\n\n**Exemple.** C = 470 µF, U = 12 V : q = 5,64 × 10⁻³ C.\n\nÀ intensité constante : q = I × t.\n\n## 4. Les associations\n\n- **Parallèle** : même tension, les charges s'ajoutent. **C = C₁ + C₂ + …**\n- **Série** : même charge, les tensions s'ajoutent. **1/C = 1/C₁ + 1/C₂ + …**\n\nC'est l'**inverse** des résistances !\n\n**Exemple.** 6 µF et 3 µF. Parallèle : 9 µF. Série : 2 µF.\n\n## 5. L'énergie emmagasinée\n\n**W = ½ C U² = ½ q U = q²/(2C)**\n\n**Exemple.** Flash : C = 1 000 µF, U = 300 V. W = ½ × 10⁻³ × 90 000 = **45 J**. Libérée en 1 ms : puissance moyenne de 45 kW !\n\n## 6. Précautions\n\n- **Tension de claquage** : au-delà, l'isolant est percé.\n- **Condensateur électrochimique (polarisé)** : respecter + et −, sinon il peut **exploser**.\n- **Danger** : un condensateur peut rester chargé longtemps après la coupure du courant. On n'ouvre jamais un téléviseur, un four à micro-ondes ou un onduleur : c'est l'affaire d'un professionnel, qui le décharge avant d'intervenir.\n\n## À retenir\n\n- q = CU ; W = ½CU².\n- Parallèle : on additionne les capacités.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "C = 100 µF, U = 20 V. Calcule la charge et l'énergie.",
+          "hint": "10⁻⁴ F.",
+          "solution": "q = 2 × 10⁻³ C ; W = 0,02 J.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois condensateurs",
+          "statement": "C₁ = 4 µF et C₂ = 2 µF sont en parallèle ; l'ensemble est en série avec C₃ = 6 µF, sous 12 V. Calcule la capacité équivalente, la charge totale et la tension aux bornes de C₃.",
+          "hint": "6 et 6 en série.",
+          "solution": "C = 3 µF. q = 36 µC. U₃ = 36/6 = 6 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Partage de charge",
+          "statement": "Un condensateur de 10 µF chargé sous 100 V est relié à un condensateur identique, déchargé. Trouve la tension finale et compare les énergies avant et après. Où est passée la différence ?",
+          "hint": "La charge totale se conserve.",
+          "solution": "q = 10⁻³ C se répartit sur 20 µF : U = 50 V. Avant : 0,05 J. Après : ½ × 2 × 10⁻⁵ × 2 500 = 0,025 J. La moitié a été dissipée par effet Joule dans les fils et l'étincelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Montages dérivateur et intégrateur",
+      "theme": "Électricité",
+      "summary": "Des A.O. qui calculent des dérivées et des primitives.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLes premiers ordinateurs analogiques calculaient des dérivées… avec des condensateurs. Comment un circuit peut-il « faire des maths » ?\n\n## 1. Rappel utile\n\nPour un condensateur : q = C u, et l'intensité est la dérivée de la charge :\n\n**i = dq/dt = C × du/dt**\n\nOn note du/dt la dérivée de u par rapport au temps.\n\n## 2. Le montage dérivateur\n\nOn part de l'inverseur. On remplace **R₁ par un condensateur C** ; R reste entre E⁻ et S.\n\nE⁻ est à 0 V, donc u_C = Ue et i = C dUe/dt. Ce courant traverse R : Us = −Ri.\n\n**Us = −R C × dUe/dt**\n\n## 3. Le montage intégrateur\n\nOn échange : **R à l'entrée**, **C entre E⁻ et S**.\n\ni = Ue/R et Us = −u_C, donc i = −C dUs/dt.\n\n**dUs/dt = −Ue/(R C)**\n\nUs est, au signe et au facteur 1/RC près, une **primitive** de Ue.\n\n## 4. Lire les oscillogrammes\n\n![Signal triangulaire et sa dérivée en créneaux](/cours/physique-chimie-1re-cd/derivateur.svg)\n\n- **Dérivateur**\n  - Ue **triangulaire** → Us en **créneaux** (la pente est constante par morceaux)\n  - Ue constante → Us = 0\n- **Intégrateur**\n  - Ue en **créneaux** → Us **triangulaire**\n  - Ue constante positive → Us décroît en droite, jusqu'à la saturation\n\n## 5. Exemple : dérivateur\n\nR = 10 kΩ, C = 0,1 µF : RC = 10⁻³ s. Ue triangulaire monte de −2 V à +2 V en 2 ms : pente 4 ÷ (2 × 10⁻³) = 2 000 V/s. Us = −10⁻³ × 2 000 = **−2 V**. Quand Ue descend, Us = **+2 V**.\n\n## 6. Exemple : intégrateur\n\nRC = 10⁻³ s, Ue = +3 V pendant 1 ms. dUs/dt = −3 000 V/s : Us baisse de **3 V**.\n\n## 7. Applications\n\n- Détecter des variations brusques (dérivateur)\n- Générateurs de signaux : créneaux et triangles\n- Mesurer une charge ou une énergie, filtrer des parasites (intégrateur)\n\nUn dérivateur amplifie les parasites rapides : dans la pratique, on ajoute une petite résistance en série avec C.\n\n## À retenir\n\n- Dérivateur : C à l'entrée. Intégrateur : C en retour.\n- Triangle → créneau par dérivation ; l'inverse par intégration.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "On envoie un signal en créneaux et l'on obtient un signal triangulaire. Quel est le montage ? Où est le condensateur ?",
+          "hint": "Primitive d'une constante.",
+          "solution": "Un intégrateur ; le condensateur est entre l'entrée inverseuse et la sortie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dérivateur",
+          "statement": "R = 20 kΩ, C = 50 nF. Ue croît de 0 à 5 V en 10 ms, puis reste constante. Donne Us.",
+          "hint": "RC = 10⁻³ s.",
+          "solution": "Pente 500 V/s : Us = −0,5 V pendant 10 ms, puis 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Intégrateur",
+          "statement": "RC = 2 ms. Ue est un créneau de ±4 V, de période 4 ms. Calcule l'amplitude crête à crête de Us et décris le signal.",
+          "hint": "Demi-période : 2 ms.",
+          "solution": "Pente : ∓4/(2 × 10⁻³) = ∓2 000 V/s. En 2 ms : variation de 4 V. Us est triangulaire, de 4 V crête à crête ; il descend quand Ue = +4 V et monte quand Ue = −4 V.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Réaliser une alimentation stabilisée",
+      "theme": "Électricité",
+      "summary": "Du secteur alternatif à une tension continue.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTon téléphone a besoin de 5 V **continus**. La prise fournit 220 V **alternatifs**. Dans le chargeur, plusieurs composants se passent le relais.\n\n**Sécurité.** On étudie ce montage avec un transformateur isolé, en très basse tension. On n'ouvre **jamais** un chargeur branché sur le secteur.\n\n## 1. La chaîne\n\n**Transformateur → pont de diodes → condensateur → régulateur (ou diode Zener)**\n\n![Tensions aux étapes d'une alimentation stabilisée](/cours/physique-chimie-1re-cd/alimentation.svg)\n\n## 2. Le rôle de chaque étage\n\n1. **Transformateur** : il **abaisse** la tension. Elle reste **sinusoïdale**. Rapport : U₂/U₁ = N₂/N₁.\n2. **Pont de diodes** : il **redresse** les deux alternances. La tension est toujours positive, mais varie de 0 au maximum, à **100 Hz**.\n3. **Condensateur** : il **filtre** (lisse). Il se charge aux maximums et se décharge lentement entre deux. Il reste une petite **ondulation**.\n4. **Régulateur** ou **Zener** : il **stabilise**. La sortie est constante, même si l'entrée ou la charge varie un peu.\n\n## 3. L'ondulation\n\nEntre deux maximums (Δt = 10 ms), la charge consomme I :\n\n**ΔU ≈ I × Δt ÷ C**\n\n**Exemple.** I = 0,1 A, C = 1 000 µF : ΔU ≈ 0,1 × 0,01 ÷ 10⁻³ = **1 V**. Avec 4 700 µF, elle tombe à 0,2 V.\n\n## 4. Stabiliser avec une Zener\n\nLa Zener est branchée **en inverse**, en dérivation avec la charge, et une **résistance de protection R** est placée en série avant elle. La tension reste **U_Z**.\n\n**Exemple.** Entrée 12 V, U_Z = 5 V, charge 20 mA, courant Zener voulu 10 mA : R = (12 − 5) ÷ 0,03 ≈ **233 Ω**. On choisit 220 Ω, valeur normalisée. Puissance dans R : 7²/220 ≈ 0,22 W.\n\n## 5. Le régulateur intégré\n\nLe modèle **7805** donne +5 V. Trois bornes : entrée, masse, sortie. L'entrée doit dépasser la sortie d'au moins 2 à 3 V. Il s'échauffe : P = (U_entrée − U_sortie) × I. Un radiateur est souvent nécessaire.\n\n## 6. Trouver une panne avec l'oscilloscope\n\n- Sinusoïde au secondaire : le transformateur fonctionne.\n- Une alternance manque après le pont : une diode est coupée.\n- Grandes « bosses » : le condensateur est usé ou absent.\n- Sortie trop basse : charge trop forte ou régulateur en surchauffe.\n\n## À retenir\n\n- Abaisser, redresser, filtrer, stabiliser.\n- Plus C est grand, plus l'ondulation est faible.",
+      "exercises": [
+        {
+          "title": "Quel composant ?",
+          "statement": "Qui : a) redresse ; b) lisse ; c) abaisse ; d) stabilise ?",
+          "hint": "Dans l'ordre de la chaîne : c, a, b, d.",
+          "solution": "a) Pont de diodes ; b) condensateur ; c) transformateur ; d) Zener ou régulateur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformateur et pont",
+          "statement": "Un transformateur donne 9 V efficaces. Quelle est la tension maximale au secondaire ? Après le pont (0,7 V par diode, deux diodes conduisent) ?",
+          "hint": "U√2.",
+          "solution": "12,7 V ; 12,7 − 1,4 = 11,3 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir le condensateur",
+          "statement": "On veut 0,5 A avec une ondulation maximale de 2 V, après un redressement double alternance à 50 Hz. Quelle capacité ? Quelle puissance dissipe un régulateur 7805 alimenté sous 10 V en moyenne ?",
+          "hint": "Δt = 10 ms.",
+          "solution": "C = 0,5 × 0,01 ÷ 2 = 2 500 µF. P = (10 − 5) × 0,5 = 2,5 W : radiateur conseillé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Propagation d'un signal",
+      "theme": "Vibrations et ondes",
+      "summary": "Onde, célérité et longueur d'onde.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nJette un caillou dans une mare. Une feuille qui flotte monte et descend, mais **n'avance pas** avec la vague. Ce qui voyage, ce n'est pas l'eau : c'est le **signal**.\n\n## 1. Vocabulaire\n\n- **Signal** : perturbation brève. **Phénomène vibratoire** : mouvement qui se répète.\n- **Onde** : propagation d'une perturbation, **sans transport de matière**, mais avec transport d'**énergie**.\n- **Transversale** : la perturbation est **perpendiculaire** à la propagation. Corde.\n- **Longitudinale** : elle est **parallèle**. Ressort comprimé, **son**.\n- **De torsion** : le long d'une échelle de perroquet.\n- **Mécanique** : il faut un **milieu matériel**. **Électromagnétique** (lumière, radio, téléphone) : elle se propage aussi dans le **vide**.\n\n## 2. La célérité\n\n**c = d ÷ Δt**\n\nSon dans l'air : 340 m/s ; dans l'eau : 1 500 m/s ; dans l'acier : 5 000 m/s. Lumière dans le vide : 3 × 10⁸ m/s.\n\n**Corde tendue** : c = √(F/µ), F tension (N), µ masse par mètre (kg/m). Plus la corde est tendue, plus l'onde va vite.\n\n**Retard.** Un point M, à la distance x de la source, reproduit son mouvement avec un retard **τ = x/c** : y_M(t) = y_S(t − x/c).\n\n## 3. L'onde sinusoïdale\n\n- **Période T** (s) : période **temporelle**. **Fréquence N = 1/T** (Hz), imposée par la source.\n- **Longueur d'onde λ** (m) : période **spatiale**, distance parcourue pendant T.\n\n**λ = c × T = c ÷ N**\n\n![Aspect d'une corde à un instant donné](/cours/physique-chimie-1re-cd/onde.svg)\n\n**Exemple.** La note la (440 Hz) dans l'air : λ = 340/440 ≈ 0,77 m.\n\nQuand une onde change de milieu, N reste la même ; c et λ changent.\n\n## 4. État vibratoire de deux points\n\n- **En phase** : distance = **kλ** (k entier)\n- **En opposition de phase** : distance = **(2k + 1)λ/2**\n\n## 5. Mesurer\n\n- **Oscilloscope** : période = nombre de divisions × base de temps.\n- **Stroboscope** : lampe qui donne des éclairs à la fréquence N_e. La corde paraît **immobile** si N = kN_e. La plus grande fréquence d'éclairs qui donne une seule image immobile est égale à N. Si N_e est légèrement inférieure à N, on voit un **ralenti** dans le sens réel ; légèrement supérieure, un ralenti en sens inverse.\n\nAttention : la lumière stroboscopique peut déclencher des crises chez les personnes épileptiques.\n\n## 6. Deux applications\n\n- **Orage** : 3 s entre l'éclair et le tonnerre : l'orage est à environ 1 km.\n- **Sonar, échographie** : on mesure le temps d'aller-retour d'un ultrason. d = c × t ÷ 2.\n\n## À retenir\n\n- L'onde transporte de l'énergie, pas de matière.\n- λ = cT = c/N.",
+      "exercises": [
+        {
+          "title": "Transversale ou longitudinale ?",
+          "statement": "a) Son dans l'air ; b) secousse sur une corde ; c) compression d'un ressort.",
+          "hint": "Direction de la perturbation.",
+          "solution": "Longitudinales : a), c). Transversale : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corde",
+          "statement": "Une lame vibre à 50 Hz au bout d'une corde. Six crêtes consécutives s'étendent sur 1 m. Calcule λ et c.",
+          "hint": "Entre 6 crêtes, il y a 5 λ.",
+          "solution": "λ = 0,20 m ; c = 10 m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Phase",
+          "statement": "Avec la même corde, dis si deux points distants de : a) 60 cm ; b) 50 cm ; c) 25 cm vibrent en phase, en opposition ou autrement.",
+          "hint": "Divise par 20 cm.",
+          "solution": "a) 3λ : en phase. b) 2,5λ : en opposition. c) 1,25λ : ni l'un ni l'autre (quadrature).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Réflexion, réfraction et diffraction",
+      "theme": "Optique",
+      "summary": "Lois de Descartes et passage par un petit trou.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nUn film arrive chez toi en suivant un fil de verre plus fin qu'un cheveu, sur des milliers de kilomètres. La lumière reste prisonnière du fil. Comment ?\n\n## 1. Lois de Descartes\n\nTous les angles se mesurent **par rapport à la normale**. Les rayons réfléchi et réfracté sont dans le plan d'incidence.\n\n- **Réflexion** : i' = i\n- **Réfraction** : **n₁ sin i₁ = n₂ sin i₂**\n\nIndice : **n = c/v**. Air 1 ; eau 1,33 ; verre 1,5 ; diamant 2,42.\n\n![Un rayon passe de l'air à l'eau](/cours/physique-chimie-1re-cd/refraction.svg)\n\n**Exemple.** Air → verre, i₁ = 45° : sin i₂ = 0,707/1,5 = 0,471, i₂ ≈ **28°**.\n\n## 2. Réflexion totale\n\nDu milieu le **plus** réfringent vers le **moins** réfringent, si i₁ dépasse l'**angle limite** :\n\n**sin λ = n₂/n₁** (λ désigne ici l'angle limite)\n\n- verre → air : 41,8° ; eau → air : 48,8°\n\n**Applications** : **fibre optique**, prismes à réflexion totale des jumelles, mirages.\n\n## 3. Lame à faces parallèles\n\nUn rayon qui traverse une vitre ressort **parallèle** à sa direction d'entrée, légèrement décalé.\n\n## 4. Le prisme\n\nAngle au sommet A. On a : sin i = n sin r ; r + r' = A ; n sin r' = sin i'. **Déviation : D = i + i' − A**. L'indice dépend de la couleur : le prisme **disperse** la lumière blanche, et le violet est le plus dévié.\n\n## 5. La diffraction\n\nUne onde qui rencontre une **ouverture** ou un **obstacle** de petite taille change de direction et s'**étale** derrière lui.\n\n**Condition** : la taille a de l'ouverture est de l'ordre de la longueur d'onde (pour la lumière, l'effet reste visible jusqu'à une centaine de λ environ).\n\nPour une fente de largeur a éclairée par un laser, la tache centrale a un demi-angle **θ ≈ λ/a** (radians). Plus la fente est **étroite**, plus la tache est **large**.\n\n**Exemple.** λ = 650 nm, a = 0,1 mm : θ = 6,5 × 10⁻³ rad. Sur un écran à 2 m, la tache centrale a une largeur 2 × 2 × 6,5 × 10⁻³ = 2,6 cm.\n\n**Ondes mécaniques.** À la surface de l'eau, une vague droite qui passe par une ouverture étroite devient **circulaire**. Le son, de longueur d'onde proche du mètre, contourne une porte ouverte : tu entends quelqu'un que tu ne vois pas. La fréquence et la longueur d'onde ne changent pas.\n\nLa diffraction prouve que la lumière se comporte comme une **onde**.\n\n## À retenir\n\n- n₁ sin i₁ = n₂ sin i₂ ; réflexion totale au-delà de l'angle limite.\n- Diffraction : ouverture petite, tache grande.",
+      "exercises": [
+        {
+          "title": "Réfraction",
+          "statement": "Un rayon passe de l'air dans un liquide : i₁ = 40°, i₂ = 28°. Calcule l'indice du liquide (sin 40° = 0,643 ; sin 28° = 0,469).",
+          "hint": "n = sin i₁/sin i₂.",
+          "solution": "n ≈ 1,37.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fibre",
+          "statement": "Le cœur d'une fibre a l'indice 1,50 et la gaine 1,46. Quel est l'angle limite ? Un rayon qui frappe la gaine à 80° reste-t-il dans le cœur ?",
+          "hint": "1,46/1,50 = 0,973.",
+          "solution": "Environ 76,7°. 80° est plus grand : réflexion totale, il reste dans le cœur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mesurer un cheveu",
+          "statement": "Un cheveu placé dans un laser (λ = 650 nm) donne, sur un écran à 3 m, une tache centrale de 6,5 cm de large. Quelle est l'épaisseur du cheveu ? (même formule que la fente)",
+          "hint": "Largeur = 2Dλ/a.",
+          "solution": "a = 2 × 3 × 6,5 × 10⁻⁷ ÷ 0,065 = 6 × 10⁻⁵ m = 60 µm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Les lentilles minces",
+      "theme": "Optique",
+      "summary": "Images, formules, focométrie et instruments.",
+      "durationMinutes": 510,
+      "content": "## Pour commencer\n\nAvec deux verres bien choisis, Galilée a vu les lunes de Jupiter en 1610. Un smartphone en contient souvent une demi-douzaine.\n\n## 1. Caractéristiques\n\n- **Convergente** : bords minces, **f' > 0**. **Divergente** : bords épais, **f' < 0**.\n- **O** : centre optique. **F'** : foyer image. **F** : foyer objet, symétrique de F'.\n- **Vergence C = 1/f'**, en dioptries (δ), f' en mètres.\n\n- **Plans focaux** : perpendiculaires à l'axe en F et F'. Tout faisceau parallèle, même incliné, converge en un point du plan focal image, un **foyer secondaire**. On le trouve avec le rayon qui passe par O.\n\n## 2. Construire\n\n1. Rayon passant par O : non dévié.\n2. Rayon parallèle à l'axe : sort en passant par F' (ou semble en venir, si la lentille est divergente).\n3. Rayon passant par F (ou se dirigeant vers F) : sort parallèle à l'axe.\n\n![Construction de l'image renversée d'un objet AB](/cours/physique-chimie-3e/lentille.svg)\n\n## 3. Les formules\n\nMesures algébriques, sens positif : celui de la lumière.\n\n- **1/OA' − 1/OA = 1/OF'**\n- **γ = A'B'/AB = OA'/OA**\n\n**Objet** : réel si OA < 0, virtuel si OA > 0. **Image** : réelle si OA' > 0, virtuelle si OA' < 0.\n\n**Exemples**\n\n- Convergente f' = 10 cm, OA = −30 cm : OA' = +15 cm, γ = −0,5. Réelle, renversée.\n- Loupe, OA = −5 cm : OA' = −10 cm, γ = +2. Virtuelle, droite.\n- **Objet virtuel**, OA = +10 cm : OA' = +5 cm, γ = +0,5. Réelle, droite.\n- **Divergente** f' = −20 cm, OA = −20 cm : OA' = −10 cm, γ = +0,5. Virtuelle, droite, plus petite. C'est toujours le cas pour un objet réel.\n\n## 4. Mesurer une distance focale\n\n- **Objet à l'infini** : l'image se forme dans le plan focal.\n- **Autocollimation** : miroir plan derrière la lentille ; on déplace l'ensemble jusqu'à voir l'image **nette dans le plan de l'objet**. La distance objet-lentille est alors f'.\n- **Silbermann** : image de même taille, renversée : **D = 4f'**.\n- **Bessel** : objet et écran fixes, distants de D > 4f'. Deux positions de la lentille, distantes de d, donnent une image nette : **f' = (D² − d²)/(4D)**.\n\n**Exemple.** D = 100 cm, d = 60 cm : f' = 6 400/400 = **16 cm**.\n\n## 5. Associer des lentilles\n\n- **Accolées** : **C = C₁ + C₂**.\n- **Séparées** : l'image donnée par la première est l'**objet** de la seconde.\n\n## 6. L'œil et les instruments\n\n- **Myopie** : trop convergent, lentille **divergente**. **Hypermétropie** : lentille **convergente**. **Presbytie** : manque d'accommodation.\n- **Microscope** : l'objectif donne une image réelle agrandie, l'oculaire sert de loupe.\n- **Lunette astronomique** : F' de l'objectif confondu avec F de l'oculaire. Grossissement f'₁/f'₂.\n\nUn myope qui ne voit pas au-delà de 50 cm est corrigé par des lentilles de contact de f' = −50 cm, soit C = **−2 δ**.\n\n## À retenir\n\n- 1/OA' − 1/OA = 1/OF' ; γ = OA'/OA.\n- Image d'une lentille : objet de la suivante.",
+      "exercises": [
+        {
+          "title": "Vergence",
+          "statement": "Donne C ou f' : a) f' = 25 cm ; b) C = −5 δ ; c) deux lentilles accolées de +6 δ et −2 δ.",
+          "hint": "Mètres.",
+          "solution": "a) 4 δ ; b) −20 cm ; c) 4 δ, f' = 25 cm.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Position et taille",
+          "statement": "f' = 12 cm. Un objet de 3 cm est à 20 cm devant la lentille. Caractérise l'image.",
+          "hint": "1/12 − 1/20 = 2/60.",
+          "solution": "OA' = +30 cm ; γ = −1,5 ; image réelle, renversée, de 4,5 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux lentilles",
+          "statement": "L₁ (f' = 10 cm) et L₂ (f' = 20 cm) sont distantes de 40 cm. Un objet est à 15 cm devant L₁. Trouve l'image finale et le grandissement total.",
+          "hint": "D'abord L₁, puis objet pour L₂.",
+          "solution": "L₁ : 1/10 − 1/15 = 1/30, OA₁ = +30 cm, γ₁ = −2. L'image est à 10 cm devant L₂ : OA = −10. 1/20 − 1/10 = −1/20 : OA' = −20 cm, γ₂ = +2. γ = −4 : image finale virtuelle, renversée par rapport à l'objet, 4 fois plus grande.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Généralités sur les composés organiques",
+      "theme": "Chimie organique",
+      "summary": "Analyse élémentaire et formule brute.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nChauffe fort du sucre, du bois ou de la viande : il reste du **charbon**. Le carbone est la signature de la chimie organique.\n\n## 1. Définition\n\nLa **chimie organique** étudie les composés du **carbone**, sauf quelques-uns comme CO, CO₂ et les carbonates. On en connaît des dizaines de millions, naturels (glucose, urée) ou de synthèse (plastiques, médicaments).\n\n**Éléments** : toujours C, presque toujours H, souvent O et N, parfois S, Cl, P.\n\n## 2. Analyse élémentaire qualitative\n\nOn brûle ou on décompose l'échantillon :\n\n- **CO₂** trouble l'eau de chaux : présence de **carbone**.\n- **Eau** (sulfate de cuivre anhydre qui bleuit) : présence d'**hydrogène**.\n- **Ammoniac** (bleuit le papier rouge humide) : présence d'**azote**.\n\n## 3. Analyse quantitative\n\nOn brûle une masse m du composé, puis on pèse CO₂ et H₂O.\n\n- **m(C) = 12/44 × m(CO₂)**\n- **m(H) = 2/18 × m(H₂O)**\n- **m(O)** : par différence\n\n**Composition centésimale** : %C = 100 × m(C)/m, etc.\n\n## 4. Trouver la formule brute\n\nPour CₓHᵧO_z de masse molaire M :\n\n**12x/%C = y/%H = 16z/%O = M/100**\n\nLa masse molaire vient souvent de la **densité** de la vapeur : **M = 29d**.\n\n**Exemple.** 0,46 g d'un liquide donne 0,88 g de CO₂ et 0,54 g d'eau. d = 1,59.\n\n- m(C) = 0,24 g ; m(H) = 0,06 g ; m(O) = 0,16 g\n- %C = 52,2 ; %H = 13,0 ; %O = 34,8\n- M = 29 × 1,59 ≈ 46 g/mol\n- x = 46 × 52,2/1 200 = 2 ; y = 6 ; z = 46 × 34,8/1 600 = 1\n\n**Formule : C₂H₆O.**\n\n## 5. Écrire les formules\n\n- **Brute** : C₂H₆O.\n- **Développée** : toutes les liaisons apparaissent.\n- **Semi-développée** : on n'écrit pas les liaisons avec H. CH₃–CH₂–OH.\n\n**Valences** : C 4, N 3, O 2, H et Cl 1.\n\n**Isomères** : même formule brute, structures différentes. C₂H₆O peut être l'**éthanol** CH₃–CH₂–OH, liquide, ou le **méthoxyméthane** CH₃–O–CH₃, gaz.\n\n## 6. Le squelette carboné\n\n- **Chaîne ouverte** : linéaire ou ramifiée. **Cyclique**.\n- Liaisons C–C **simples** (saturé), C=C **doubles** ou C≡C **triples** (insaturé).\n\n## À retenir\n\n- m(C) = 3/11 de la masse de CO₂ ; m(H) = 1/9 de la masse d'eau.\n- Isomères : même formule brute, molécules différentes.",
+      "exercises": [
+        {
+          "title": "Pourcentages",
+          "statement": "Calcule la composition centésimale du méthane CH₄ et du glucose C₆H₁₂O₆.",
+          "hint": "M = 16 et 180.",
+          "solution": "CH₄ : 75 % C, 25 % H. Glucose : 40 % C, 6,7 % H, 53,3 % O.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un hydrocarbure",
+          "statement": "Un hydrocarbure gazeux contient 82,8 % de carbone. Sa densité est 2. Trouve sa formule brute et ses isomères.",
+          "hint": "M = 58.",
+          "solution": "x = 58 × 82,8/1 200 = 4 ; y = 58 × 17,2/100 = 10 : C₄H₁₀. Isomères : butane et méthylpropane.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Composé azoté",
+          "statement": "0,30 g d'un composé donne 0,22 g de CO₂, 0,18 g d'eau et 0,14 g d'azote. M = 60 g/mol. Trouve la formule. C'est un engrais présent dans l'urine : lequel ?",
+          "hint": "O par différence.",
+          "solution": "m(C) = 0,06 ; m(H) = 0,02 ; m(N) = 0,14 ; m(O) = 0,08. n = 0,005 mol. C : 1 ; H : 4 ; N : 2 ; O : 1. CH₄N₂O : l'urée, CO(NH₂)₂.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Les alcanes",
+      "theme": "Chimie organique",
+      "summary": "Structure, nomenclature et réactions.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLe gaz de cuisine, l'essence, le bitume des routes et la bougie sont de la même famille : les **alcanes**.\n\n## 1. Définition et structure\n\n**Hydrocarbures saturés** à chaîne ouverte, de formule **CₙH₂ₙ₊₂**. Toutes les liaisons sont **simples**.\n\nLe carbone est **tétraédrique** : ses quatre liaisons pointent vers les sommets d'un tétraèdre, avec des angles de 109,5°. C–C : 154 pm ; C–H : 110 pm. La rotation est **libre** autour de C–C.\n\n**Cyclanes** : chaîne fermée, **CₙH₂ₙ**. Cyclohexane C₆H₁₂.\n\n## 2. Nommer\n\n**Chaîne linéaire** : méthane, éthane, propane, butane, pentane (5), hexane (6), heptane (7), octane (8), nonane (9), décane (10).\n\n**Groupes alkyles** : on enlève un H. CH₃– **méthyle** ; C₂H₅– **éthyle** ; C₃H₇– propyle.\n\n**Chaîne ramifiée**\n\n1. Trouver la chaîne **la plus longue** : elle donne le nom.\n2. La numéroter pour donner aux ramifications les **plus petits** numéros.\n3. Nommer les groupes par ordre **alphabétique**, sans tenir compte de di, tri.\n\n**Exemples**\n\n- CH₃–CH(CH₃)–CH₂–CH₃ : **2-méthylbutane**\n- CH₃–C(CH₃)₂–CH₃ : **2,2-diméthylpropane**\n- CH₃–CH(CH₃)–CH(C₂H₅)–CH₂–CH₃ : **3-éthyl-2-méthylpentane**\n\n**Cycle** : préfixe cyclo-. Cyclopentane, méthylcyclohexane.\n\n**C₅H₁₂ a trois isomères** : pentane, 2-méthylbutane, 2,2-diméthylpropane.\n\n## 3. Propriétés physiques\n\nC₁ à C₄ : gaz ; C₅ à C₁₇ environ : liquides ; au-delà : solides (paraffine). Insolubles dans l'eau, moins denses qu'elle.\n\n## 4. Combustion\n\n**Complète** : **CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O**\n\nButane : 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O.\n\n**Incomplète** : carbone et **CO**, très toxique.\n\nAvec le dichlore, sous l'effet d'une flamme, l'alcane est détruit : CH₄ + 2 Cl₂ → C + 4 HCl.\n\n## 5. Substitution\n\nUn atome d'**halogène** remplace un **H**, sous l'action de la **lumière**. Le squelette carboné est conservé.\n\n- CH₄ + Cl₂ → CH₃Cl + HCl — chlorométhane\n- CH₃Cl + Cl₂ → CH₂Cl₂ + HCl — dichlorométhane\n- puis CHCl₃, trichlorométhane (chloroforme), et CCl₄, tétrachlorométhane\n\nEn général, on obtient un **mélange**. Le bilan : un H remplacé donne une molécule HCl.\n\n## 6. Origine\n\n**Pétrole** et **gaz naturel**. Le raffinage sépare les hydrocarbures par **distillation** : gaz, essence, kérosène, gazole, fioul, bitume. Le **biogaz** contient aussi du méthane.\n\n## À retenir\n\n- CₙH₂ₙ₊₂ ; chaîne la plus longue, plus petits numéros.\n- Réactions : combustion et substitution.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) CH₃–CH₂–CH₂–CH₃ ; b) CH₃–CH(CH₃)–CH₃ ; c) CH₃–CH₂–CH(CH₃)–CH₂–CH₃.",
+          "hint": "Chaîne la plus longue.",
+          "solution": "a) Butane ; b) méthylpropane ; c) 3-méthylpentane.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Combustion",
+          "statement": "On brûle 5,8 g de butane. Calcule les volumes de O₂ nécessaire et de CO₂ formé (24 L/mol).",
+          "hint": "0,1 mol.",
+          "solution": "O₂ : 0,65 mol, 15,6 L. CO₂ : 0,4 mol, 9,6 L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dérivé chloré",
+          "statement": "Un alcane réagit avec le dichlore pour donner un dérivé monochloré contenant 38,4 % de chlore en masse. Trouve l'alcane et écris les formules possibles du dérivé pour l'alcane linéaire.",
+          "hint": "M = 35,5/0,384.",
+          "solution": "M ≈ 92,5 : CₙH₂ₙ₊₁Cl, 14n + 36,5 = 92,5, n = 4 : C₄H₁₀. À partir du butane linéaire : 1-chlorobutane et 2-chlorobutane.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Alcènes et alcynes",
+      "theme": "Chimie organique",
+      "summary": "Doubles et triples liaisons, isomérie et polymères.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn fruit mûr placé près de bananes vertes les fait mûrir plus vite. Il dégage un gaz simple : l'**éthylène**, un alcène.\n\n## 1. Structures\n\n- **Alcènes : CₙH₂ₙ**, une double liaison **C=C**. Éthylène CH₂=CH₂ : molécule **plane**, angles de 120°, C=C 134 pm. **Pas de rotation** autour de la double liaison.\n- **Alcynes : CₙH₂ₙ₋₂**, une triple liaison **C≡C**. Acétylène HC≡CH : molécule **linéaire**, angles de 180°, C≡C 120 pm.\n\n## 2. Nommer\n\nOn remplace -ane par **-ène** ou **-yne**, avec le numéro de la liaison multiple. La chaîne principale **contient** la liaison multiple, et l'on numérote pour lui donner le plus petit numéro.\n\n- CH₃–CH=CH₂ : propène\n- CH₃–CH=CH–CH₃ : but-2-ène\n- CH₂=C(CH₃)–CH₂–CH₃ : 2-méthylbut-1-ène\n- HC≡C–CH₂–CH₃ : but-1-yne\n\n## 3. Isoméries\n\n- **De chaîne** : squelette différent. But-1-ène et méthylpropène.\n- **De position** : place de la double liaison. But-1-ène et but-2-ène.\n- **Z/E** : chaque carbone de C=C porte **deux groupes différents**. **Z** : les groupes principaux du **même côté** ; **E** : de côtés **opposés**.\n\n![Isomères Z et E du but-2-ène](/cours/physique-chimie-1re-cd/ze.svg)\n\n## 4. Réactions de destruction\n\n- **Combustion** : C₂H₄ + 3 O₂ → 2 CO₂ + 2 H₂O. Flamme éclairante, parfois fuligineuse.\n- Dans le dichlore, avec une flamme : C₂H₂ + Cl₂ → 2 C + 2 HCl.\n\n## 5. Réactions d'addition\n\nLa liaison multiple s'**ouvre** et deux groupes s'ajoutent.\n\n- **Dihydrogène** (catalyseur Ni) : CH₂=CH₂ + H₂ → CH₃–CH₃\n- **Dibrome** : CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. L'eau de brome **se décolore** : c'est le **test** des liaisons multiples.\n- **HCl** : CH₂=CH₂ + HCl → CH₃–CH₂Cl\n- **Eau** (catalyseur acide) : CH₂=CH₂ + H₂O → CH₃–CH₂OH, éthanol\n\n**Règle de Markovnikov** : sur un alcène dissymétrique, l'**hydrogène** se fixe surtout sur le carbone **le plus hydrogéné**. CH₃–CH=CH₂ + HCl → CH₃–**CHCl**–CH₃ (majoritaire).\n\n**Alcynes** : l'addition se fait en une ou deux étapes. HC≡CH + H₂ → CH₂=CH₂ (palladium désactivé), puis CH₃–CH₃ (nickel, excès de H₂). HC≡CH + HCl → CH₂=CHCl, **chlorure de vinyle**.\n\n## 6. La polymérisation\n\nDes milliers de molécules d'alcène s'ajoutent les unes aux autres :\n\n**n CH₂=CH₂ → –(CH₂–CH₂)–ₙ** : **polyéthylène** (sachets, bidons)\n\n- chlorure de vinyle → **PVC** (tuyaux) ; propène → polypropylène (cordes, chaises) ; styrène → polystyrène\n\nn : **degré de polymérisation**. M(polymère) = n × M(motif).\n\nCes plastiques ne se dégradent presque pas dans la nature : on réduit, on réutilise, on recycle.\n\n## À retenir\n\n- Alcènes CₙH₂ₙ ; alcynes CₙH₂ₙ₋₂. Ils décolorent l'eau de brome.\n- Réaction typique : l'addition.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) CH₂=CH–CH₂–CH₃ ; b) CH₃–C≡C–CH₃ ; c) CH₃–C(CH₃)=CH–CH₃.",
+          "hint": "Le plus petit numéro à la liaison multiple.",
+          "solution": "a) But-1-ène ; b) but-2-yne ; c) 2-méthylbut-2-ène.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Additions",
+          "statement": "Écris les équations et nomme le produit principal : a) propène + H₂O ; b) but-2-ène + Br₂. Le but-2-ène a-t-il des isomères Z/E ? Et le but-1-ène ?",
+          "hint": "Markovnikov pour a).",
+          "solution": "a) CH₃–CH=CH₂ + H₂O → CH₃–CHOH–CH₃, propan-2-ol. b) CH₃–CHBr–CHBr–CH₃, 2,3-dibromobutane. But-2-ène : oui. But-1-ène : non, son premier carbone porte deux H.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Polymère et alcène",
+          "statement": "a) Un polyéthylène a une masse molaire de 42 000 g/mol : quel est son degré de polymérisation ? b) 2,8 g d'un alcène fixent exactement 8 g de dibrome (M = 160 g/mol). Trouve sa formule brute.",
+          "hint": "b) 1 mole de Br₂ par mole d'alcène.",
+          "solution": "a) 42 000/28 = 1 500. b) n = 0,05 mol, M = 56 = 14n : C₄H₈.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Les composés aromatiques",
+      "theme": "Chimie organique",
+      "summary": "Le benzène et ses réactions.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nEn 1865, Kekulé propose pour le benzène une molécule en **anneau**. La légende dit qu'il avait rêvé d'un serpent qui se mord la queue.\n\n## 1. La molécule de benzène\n\n**Formule brute : C₆H₆.**\n\n- Six carbones aux sommets d'un **hexagone régulier**, chacun lié à un H.\n- Molécule **plane**, angles de 120°.\n- Les six liaisons C–C ont la **même longueur : 140 pm**, entre la simple (154) et la double (134).\n\nIl n'y a donc pas trois vraies doubles liaisons : six électrons sont **partagés** par tout l'anneau. On le dessine avec un **cercle** au centre de l'hexagone. Le **noyau benzénique** est très **stable**.\n\n![Représentations du noyau benzénique et positions ortho, méta, para](/cours/physique-chimie-1re-cd/benzene.svg)\n\n## 2. Composés aromatiques\n\nIls contiennent au moins un **noyau benzénique**.\n\n- C₆H₅–CH₃ : méthylbenzène (**toluène**)\n- C₆H₅–OH : **phénol**\n- C₆H₅–CH=CH₂ : **styrène**\n- C₆H₅–NH₂ : aniline\n- C₁₀H₈ : **naphtalène**, deux noyaux accolés\n\n**Danger.** Le benzène est **cancérogène** : on ne l'utilise pas au lycée. L'essence en contient un peu : on ne la respire pas et on ne s'en sert pas pour se laver les mains.\n\n## 3. Isomères ortho, méta, para\n\nAvec **deux** groupes sur le noyau :\n\n- **ortho** : positions 1 et 2 (voisines)\n- **méta** : 1 et 3\n- **para** : 1 et 4 (opposées)\n\nExemple : 1,2-, 1,3- et 1,4-diméthylbenzène (xylènes).\n\n## 4. Combustion\n\n2 C₆H₆ + 15 O₂ → 12 CO₂ + 6 H₂O\n\nÀ l'air, la flamme est très **fuligineuse** (noire), car la molécule est riche en carbone.\n\n## 5. Additions : plus difficiles que pour un alcène\n\n- **Dihydrogène** (catalyseur, chaleur, pression) : C₆H₆ + 3 H₂ → C₆H₁₂, cyclohexane\n- **Dichlore**, sous l'action de la **lumière** : C₆H₆ + 3 Cl₂ → C₆H₆Cl₆, hexachlorocyclohexane\n\nLe benzène ne décolore **pas** l'eau de brome à froid : il n'est pas un alcène.\n\n## 6. Substitutions : la réaction typique\n\nUn H est remplacé ; le noyau est **conservé**.\n\n- **Chloration**, avec un catalyseur (AlCl₃ ou FeCl₃), à l'abri de la lumière : C₆H₆ + Cl₂ → C₆H₅Cl + HCl\n- **Bromation** : C₆H₆ + Br₂ → C₆H₅Br + HBr\n- **Nitration** : C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O\n\n**Même réactif, conditions différentes** : avec Cl₂, la lumière donne l'addition, le catalyseur la substitution.\n\n## À retenir\n\n- Noyau benzénique : plan, régulier, très stable.\n- Substitution d'abord ; addition difficilement.",
+      "exercises": [
+        {
+          "title": "Aromatique ou non ?",
+          "statement": "a) Cyclohexane ; b) toluène ; c) hexane ; d) phénol.",
+          "hint": "Un noyau C₆ avec cercle.",
+          "solution": "Aromatiques : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Isomères",
+          "statement": "Dessine ou décris les isomères du dichlorobenzène C₆H₄Cl₂ et nomme-les.",
+          "hint": "Deux groupes identiques.",
+          "solution": "1,2-dichlorobenzène (ortho), 1,3-dichlorobenzène (méta), 1,4-dichlorobenzène (para).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rendement",
+          "statement": "On fait réagir 39 g de benzène (M = 78) avec un excès de dichlore, en présence de FeCl₃. On obtient 45 g de chlorobenzène (M = 112,5). Calcule le rendement et la masse de HCl formée.",
+          "hint": "0,5 mol de benzène.",
+          "solution": "Théorique : 0,5 × 112,5 = 56,25 g. Rendement : 80 %. HCl : 0,4 mol, soit 14,6 g.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Les composés organiques oxygénés",
+      "theme": "Chimie organique",
+      "summary": "Groupes fonctionnels, tests et préparations.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nL'alcool du sodabi, l'odeur du vinaigre, le parfum de l'ananas : trois molécules différentes, un point commun, l'**oxygène**.\n\n## 1. Les groupes fonctionnels\n\nUn **groupe fonctionnel** est un ensemble d'atomes qui donne à la molécule ses propriétés.\n\n- **Alcool** : R–**OH**. CH₃–CH₂–OH, éthanol\n- **Éther-oxyde** : R–**O**–R'. CH₃–O–CH₃, méthoxyméthane\n- **Aldéhyde** : R–**CHO** (C=O en **bout** de chaîne). CH₃–CHO, éthanal\n- **Cétone** : R–**CO**–R' (C=O **dans** la chaîne). CH₃–CO–CH₃, propanone (acétone)\n- **Acide carboxylique** : R–**COOH**. CH₃–COOH, acide éthanoïque (acétique)\n- **Ester** : R–**COO**–R'. CH₃–COO–C₂H₅, éthanoate d'éthyle\n\n**Terminaisons** : -ol, -al, -one, acide …oïque, …oate de …yle.\n\n## 2. Trois classes d'alcools\n\nOn regarde le carbone qui porte –OH :\n\n- **primaire** : lié à un seul autre carbone (ou aucun). Éthanol\n- **secondaire** : à deux. Propan-2-ol\n- **tertiaire** : à trois. 2-méthylpropan-2-ol\n\n## 3. Reconnaître aldéhydes et cétones\n\n- **DNPH** : précipité **jaune-orangé** avec les **deux**. Il détecte C=O.\n\n**Tests positifs seulement avec les aldéhydes**\n\n- **Réactif de Schiff** : devient **rose-violet**.\n- **Liqueur de Fehling**, à chaud : précipité **rouge brique** (Cu₂O).\n- **Réactif de Tollens** : **miroir d'argent**.\n\nLe glucose donne aussi un précipité rouge avec la liqueur de Fehling.\n\n## 4. L'oxydation des alcools\n\n- **Primaire** → **aldéhyde** → **acide carboxylique**\n- **Secondaire** → **cétone**\n- **Tertiaire** → pas d'oxydation ménagée\n\nOxydants : ions permanganate ou dichromate en milieu acide, ou O₂ de l'air avec un catalyseur (cuivre, platine).\n\n- CH₃CH₂OH + ½ O₂ → CH₃CHO + H₂O\n- CH₃CHO + ½ O₂ → CH₃COOH\n\n## 5. Préparations\n\n- **Éthanol** : fermentation du glucose, C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂ ; ou hydratation de l'éthylène.\n- **Éthanal** : oxydation ménagée de l'éthanol.\n- **Acide éthanoïque** : oxydation de l'éthanal ; fermentation acétique du vin.\n- **Cétone** : oxydation d'un alcool secondaire. Propan-2-ol → propanone.\n- **Ester** : acide + alcool ⇌ ester + eau. Odeurs de fruits.\n\n## 6. Sécurité et santé\n\n- **Méthanol** CH₃OH : très toxique. Quelques millilitres rendent **aveugle**, un peu plus **tue**. On peut en trouver dans des alcools frelatés.\n- **Méthanal** (formol) : irritant et cancérogène.\n- Éthanol, acétone et éthers sont très **inflammables**.\n\n## À retenir\n\n- DNPH : aldéhydes et cétones. Schiff, Fehling, Tollens : aldéhydes seulement.\n- Alcool primaire → aldéhyde → acide ; secondaire → cétone.",
+      "exercises": [
+        {
+          "title": "Quelle fonction ?",
+          "statement": "a) CH₃–CH₂–CHO ; b) CH₃–CO–CH₂–CH₃ ; c) H–COOH ; d) CH₃–COO–CH₃.",
+          "hint": "Où est C=O ?",
+          "solution": "a) Aldéhyde (propanal) ; b) cétone (butanone) ; c) acide (méthanoïque) ; d) ester (éthanoate de méthyle).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Isomères et classes",
+          "statement": "Écris les quatre alcools de formule C₄H₁₀O, avec leur nom et leur classe.",
+          "hint": "Deux squelettes.",
+          "solution": "Butan-1-ol (primaire), butan-2-ol (secondaire), 2-méthylpropan-1-ol (primaire), 2-méthylpropan-2-ol (tertiaire).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Un alcool A, C₃H₈O, s'oxyde en B. B donne un précipité avec la DNPH, mais ne réagit ni avec Schiff ni avec Fehling. Identifie A et B. Qu'aurait donné l'isomère de A ?",
+          "hint": "B est une cétone.",
+          "solution": "B : propanone. A : propan-2-ol (secondaire). L'isomère propan-1-ol donnerait du propanal, positif à Schiff et Fehling, puis de l'acide propanoïque.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Oxydoréduction en solution aqueuse",
+      "theme": "Chimie générale",
+      "summary": "Couples, demi-équations et place de l'ion hydronium.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nUn clou plongé dans du sulfate de cuivre rougit. Un fil de cuivre plongé dans du nitrate d'argent se couvre de cristaux brillants. Dans les deux cas, des **électrons** changent de camp.\n\n## 1. Interpréter\n\n**Zinc et ions cuivre.** La solution bleue se décolore, du cuivre rouge se dépose, et la soude révèle des ions Zn²⁺.\n\n- Zn → Zn²⁺ + 2 e⁻ (**oxydation**)\n- Cu²⁺ + 2 e⁻ → Cu (**réduction**)\n- **Bilan : Zn + Cu²⁺ → Zn²⁺ + Cu**\n\n## 2. Vocabulaire\n\n- **Oxydant** : capte des électrons ; il est **réduit**.\n- **Réducteur** : cède des électrons ; il est **oxydé**.\n- **Couple Ox/Red** : **Ox + n e⁻ ⇌ Red**. Cu²⁺/Cu, Fe³⁺/Fe²⁺.\n\n## 3. Écrire un bilan\n\n1. Écrire les deux demi-équations.\n2. Multiplier pour égaliser les **électrons**.\n3. Additionner, vérifier les **atomes** et les **charges**.\n\n**Aluminium et ions argent** : Al → Al³⁺ + 3 e⁻ ; (Ag⁺ + e⁻ → Ag) × 3. **Al + 3 Ag⁺ → Al³⁺ + 3 Ag**.\n\n## 4. Classification qualitative\n\nLe fer réduit Cu²⁺, mais le cuivre ne réduit pas Fe²⁺ : Cu²⁺ est un oxydant **plus fort** que Fe²⁺, et Fe un réducteur plus fort que Cu.\n\n![Classement de quelques couples oxydant-réducteur](/cours/physique-chimie-1re-cd/classement.svg)\n\n**Règle du gamma** : l'oxydant du couple le plus **haut** réagit avec le réducteur du couple le plus **bas**.\n\n## 5. La place du couple H₃O⁺/H₂\n\n**Acide chlorhydrique dilué sur des métaux**\n\n- Zn, Fe, Al : dégagement de **dihydrogène**.\n- Cu, Ag, Au : **aucune** réaction.\n\n**2 H₃O⁺ + 2 e⁻ → H₂ + 2 H₂O**\n\nBilan avec le fer : **Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O**\n\nLe couple H₃O⁺/H₂ se place donc **entre** les métaux attaqués (en dessous) et ceux qui ne le sont pas (au-dessus).\n\n**Attention.** L'acide nitrique attaque le cuivre : ce n'est pas H₃O⁺ qui agit, mais l'ion **nitrate**.\n\n## 6. Calcul\n\nMasse de cuivre déposée par 1,3 g de zinc (M = 65), avec un excès de Cu²⁺ : n = 0,02 mol, m(Cu) = 0,02 × 63,5 = **1,27 g**.\n\n## À retenir\n\n- Oxydation : perte d'électrons. Réduction : gain.\n- H₃O⁺ attaque Zn, Fe, Al ; pas Cu, Ag, Au.",
+      "exercises": [
+        {
+          "title": "Identifier",
+          "statement": "Pb + 2 Ag⁺ → Pb²⁺ + 2 Ag. Donne oxydant, réducteur, demi-équations et couples.",
+          "hint": "Qui perd ?",
+          "solution": "Oxydant Ag⁺, réducteur Pb. Pb → Pb²⁺ + 2 e⁻ ; Ag⁺ + e⁻ → Ag (× 2). Couples Pb²⁺/Pb et Ag⁺/Ag.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Alliage",
+          "statement": "On traite 10 g de laiton (cuivre et zinc) par un excès d'acide chlorhydrique. Il se dégage 1,2 L de H₂ (24 L/mol). Quelle est la composition de l'alliage ?",
+          "hint": "Seul le zinc réagit.",
+          "solution": "n(H₂) = 0,05 mol = n(Zn). m(Zn) = 3,25 g : 32,5 % de zinc et 67,5 % de cuivre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quel est le limitant ?",
+          "statement": "On plonge 2,8 g de fer (M = 56) dans 200 mL de sulfate de cuivre à 0,15 mol/L. Trouve le réactif limitant, la masse de cuivre déposée et la concentration finale en Fe²⁺.",
+          "hint": "Fe + Cu²⁺ → Fe²⁺ + Cu.",
+          "solution": "n(Fe) = 0,05 ; n(Cu²⁺) = 0,03 : Cu²⁺ limitant. m(Cu) = 0,03 × 63,5 ≈ 1,9 g. [Fe²⁺] = 0,03/0,2 = 0,15 mol/L.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "Piles et potentiels d'oxydoréduction",
+      "theme": "Chimie générale",
+      "summary": "Pile Daniell, électrode à hydrogène et prévision des réactions.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nPour classer des coureurs, on peut les faire courir deux par deux… ou les chronométrer tous. Le **potentiel** est le « chronomètre » des couples redox.\n\n## 1. La pile Daniell\n\n![Schéma de la pile Daniell](/cours/physique-chimie-1re-cd/daniell.svg)\n\n**(−) Zn / Zn²⁺ // Cu²⁺ / Cu (+)**\n\n- **Borne −** (anode) : Zn → Zn²⁺ + 2 e⁻\n- **Borne +** (cathode) : Cu²⁺ + 2 e⁻ → Cu\n- **Bilan** : Zn + Cu²⁺ → Zn²⁺ + Cu\n- **Pont salin** : il laisse passer les ions, ferme le circuit et garde les solutions neutres.\n- f.é.m. à vide : environ **1,10 V** (concentrations égales)\n\nUne pile = deux **demi-piles**. Le couple le **plus réducteur** forme la borne **−**.\n\n## 2. L'électrode normale à hydrogène (E.N.H.)\n\nLame de platine dans une solution où [H₃O⁺] = 1 mol/L, avec du H₂ à la pression normale. Par convention : **E°(H₃O⁺/H₂) = 0,00 V**, à toute température.\n\n**Potentiel d'un couple** : f.é.m. de la pile formée par sa demi-pile et l'E.N.H., avec le signe de sa borne. Le potentiel **standard (normal) E°** correspond à des concentrations de 1 mol/L, à 25 °C.\n\n## 3. Valeurs usuelles de E° (V)\n\n- Au³⁺/Au : **1,50** ; Ag⁺/Ag : **0,80** ; Cu²⁺/Cu : **0,34**\n- H₃O⁺/H₂ : **0,00**\n- Pb²⁺/Pb : **−0,13** ; Sn²⁺/Sn : **−0,14** ; Ni²⁺/Ni : −0,26 ; Fe²⁺/Fe : **−0,44** ; Zn²⁺/Zn : **−0,76** ; Al³⁺/Al : **−1,66**\n\nPlus E° est **grand**, plus l'**oxydant** est fort. Plus E° est **petit**, plus le **réducteur** est fort.\n\n## 4. Demi-pile de référence secondaire\n\nL'E.N.H. est délicate à utiliser. On la remplace par une demi-pile pratique de potentiel connu, comme Cu²⁺/Cu (0,34 V) ou l'électrode au calomel (environ 0,24 V).\n\n**Exemple.** Une demi-pile X²⁺/X forme avec Cu²⁺/Cu une pile de 0,47 V, dont le cuivre est la borne +. E(X) = 0,34 − 0,47 = **−0,13 V** : c'est le plomb.\n\n## 5. Calculer une f.é.m.\n\n**E = E°(borne +) − E°(borne −)**, toujours positive\n\n- Zn-Cu : 0,34 − (−0,76) = **1,10 V**\n- Fe-Ag : 0,80 + 0,44 = **1,24 V**. Bilan : Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag\n\nOn ne multiplie **jamais** E° par le nombre d'électrons.\n\n## 6. Prévoir une réaction\n\nL'oxydant du couple de **plus grand** E° réagit avec le réducteur du couple de **plus petit** E°. La réaction est pratiquement **totale** si l'écart dépasse environ 0,3 V.\n\nLa prévision ne dit rien de la **vitesse**. L'aluminium, très réducteur, résiste à l'air : une fine couche d'alumine le protège.\n\n## À retenir\n\n- f.é.m. = E° de la borne + moins E° de la borne −.\n- Grand E° : bon oxydant. Petit E° : bon réducteur.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Calcule la f.é.m. standard et indique la borne − : a) Zn-Ag ; b) Pb-Cu.",
+          "hint": "Plus petit E° : borne −.",
+          "solution": "a) 1,56 V, zinc. b) 0,47 V, plomb.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Prévoir",
+          "statement": "Que se passe-t-il si l'on plonge : a) une lame de nickel dans du sulfate de cuivre ; b) une lame de cuivre dans du chlorure d'étain Sn²⁺ ?",
+          "hint": "Compare les E°.",
+          "solution": "a) 0,34 > −0,26 : Ni + Cu²⁺ → Ni²⁺ + Cu. b) Rien : le cuivre ne peut pas réduire Sn²⁺.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Durée d'une pile",
+          "statement": "Une pile Daniell contient 100 mL de CuSO₄ à 0,5 mol/L et une lame de zinc en excès. Quelle charge maximale peut-elle fournir (1 mol d'électrons = 96 500 C) ? Combien de temps peut-elle débiter 50 mA ?",
+          "hint": "2 électrons par Cu²⁺.",
+          "solution": "n(Cu²⁺) = 0,05 mol, électrons : 0,1 mol, q = 9 650 C. t = 9 650/0,05 = 193 000 s ≈ 53,6 h.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "Oxydoréduction généralisée et dosages",
+      "theme": "Chimie générale",
+      "summary": "Ions permanganate, nombre d'oxydation et manganimétrie.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUne goutte de permanganate violet tombe dans une solution d'ions fer II… et **disparaît**. On continue. Soudain, la couleur violette reste. Cette goutte-là contient la réponse.\n\n## 1. Demi-équation en milieu acide\n\n**Méthode**\n\n1. Équilibrer l'élément qui change (Mn, Cr…).\n2. Équilibrer **O** avec **H₂O**.\n3. Équilibrer **H** avec **H⁺** (que l'on remplace ensuite par H₃O⁺).\n4. Équilibrer les **charges** avec des **électrons**.\n\n**MnO₄⁻/Mn²⁺** : MnO₄⁻ + 8 H⁺ + 5 e⁻ ⇌ Mn²⁺ + 4 H₂O. Avec H₃O⁺ : **MnO₄⁻ + 8 H₃O⁺ + 5 e⁻ ⇌ Mn²⁺ + 12 H₂O**.\n\n**Autres couples** (E° en V)\n\n- **Cr₂O₇²⁻/Cr³⁺** (1,33) : Cr₂O₇²⁻ + 14 H⁺ + 6 e⁻ ⇌ 2 Cr³⁺ + 7 H₂O. Orange → vert\n- **NO₃⁻/NO** (0,96) : NO₃⁻ + 4 H⁺ + 3 e⁻ ⇌ NO + 2 H₂O\n- **O₂/H₂O** (1,23) : O₂ + 4 H⁺ + 4 e⁻ ⇌ 2 H₂O\n- **Cl₂/Cl⁻** (1,36) ; **I₂/I⁻** (0,54) : I₂ + 2 e⁻ ⇌ 2 I⁻\n- **S₄O₆²⁻/S₂O₃²⁻** (0,08) : S₄O₆²⁻ + 2 e⁻ ⇌ 2 S₂O₃²⁻\n- **CH₃CHO/CH₃CH₂OH** : CH₃CHO + 2 H⁺ + 2 e⁻ ⇌ CH₃CH₂OH\n- **CH₃COOH/CH₃CH₂OH** : CH₃COOH + 4 H⁺ + 4 e⁻ ⇌ CH₃CH₂OH + H₂O\n\nE°(MnO₄⁻/Mn²⁺) = 1,51 V : un oxydant très fort.\n\n## 2. Oxydation de l'éthanol\n\nAvec le dichromate, l'éthanol donne de l'éthanal, puis de l'acide éthanoïque. La couleur passe de l'orange au **vert**. Les premiers alcootests utilisaient cette réaction :\n\n2 Cr₂O₇²⁻ + 16 H⁺ + 3 C₂H₅OH → 4 Cr³⁺ + 3 CH₃COOH + 11 H₂O\n\n## 3. Le nombre d'oxydation (n.o.)\n\n- Corps simple : **0**. Ion monoatomique : sa **charge**.\n- Dans un composé : **O : −II** (sauf peroxydes), **H : +I** (sauf hydrures).\n- La somme des n.o. est égale à la **charge** totale.\n\nMnO₄⁻ : x + 4 × (−2) = −1, x = **+VII**. Cr₂O₇²⁻ : 2x − 14 = −2, x = **+VI**.\n\n**Oxydation** : le n.o. **augmente**. **Réduction** : il **diminue**. S'il ne change pour aucun élément, ce n'est pas une oxydoréduction.\n\n## 4. Dosage des ions Fe²⁺ par le permanganate\n\n**MnO₄⁻ + 5 Fe²⁺ + 8 H₃O⁺ → Mn²⁺ + 5 Fe³⁺ + 12 H₂O**\n\nLe permanganate est dans la burette. Milieu acidifié par l'acide **sulfurique**. **Équivalence** : première teinte **rose-violet** persistante. Pas besoin d'indicateur.\n\nÀ l'équivalence : **n(Fe²⁺) = 5 × n(MnO₄⁻)**, soit **C_red V_red = 5 C_ox V_ox**.\n\n**Exemple.** 20 mL de Fe²⁺ dosés par 16 mL de MnO₄⁻ à 0,02 mol/L : C = 5 × 0,02 × 16 ÷ 20 = **0,08 mol/L**.\n\n## 5. Dosage du diiode par le thiosulfate\n\n**I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻**\n\nLa couleur brune pâlit. On ajoute de l'**empois d'amidon** vers la fin : bleu, puis **incolore** à l'équivalence. **n(I₂) = ½ n(S₂O₃²⁻)**.\n\n## À retenir\n\n- O avec H₂O, H avec H⁺, charges avec e⁻.\n- Fe²⁺ : 5 pour un MnO₄⁻. I₂ : 1 pour 2 S₂O₃²⁻.",
+      "exercises": [
+        {
+          "title": "Nombres d'oxydation",
+          "statement": "Donne le n.o. de : a) N dans NO₃⁻ ; b) S dans SO₄²⁻ ; c) Fe dans Fe₂O₃ ; d) Cl dans Cl₂.",
+          "hint": "O : −II.",
+          "solution": "a) +V ; b) +VI ; c) +III ; d) 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "Écris le bilan de l'action des ions nitrate sur le cuivre, en milieu acide (il se forme NO et Cu²⁺).",
+          "hint": "3 et 2 électrons.",
+          "solution": "(NO₃⁻ + 4 H⁺ + 3 e⁻ → NO + 2 H₂O) × 2 ; (Cu → Cu²⁺ + 2 e⁻) × 3. 3 Cu + 2 NO₃⁻ + 8 H⁺ → 3 Cu²⁺ + 2 NO + 4 H₂O.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comprimé de fer",
+          "statement": "On dissout un comprimé dans l'eau acidifiée et l'on complète à 100 mL. 10 mL sont dosés par 7,2 mL de KMnO₄ à 0,004 mol/L. Quelle masse de fer (M = 56) contient le comprimé ?",
+          "hint": "n(Fe²⁺) = 5 n(MnO₄⁻), puis × 10.",
+          "solution": "n(MnO₄⁻) = 2,88 × 10⁻⁵ ; n(Fe²⁺) = 1,44 × 10⁻⁴ dans 10 mL, 1,44 × 10⁻³ dans 100 mL. m ≈ 0,081 g = 81 mg.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "title": "Électrolyse, corrosion et protection des métaux",
+      "theme": "Chimie générale",
+      "summary": "Forcer une réaction, empêcher une autre.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nPrès de la mer, à Lomé ou Aného, les toits de tôle et les vélos rouillent bien plus vite qu'à Dapaong. Pourquoi ?\n\n## 1. L'électrolyse\n\nUn **générateur** impose une réaction qui ne se ferait pas seule.\n\n- **Anode (+)** : **oxydation**. C'est le réducteur **le plus fort** présent qui réagit en général.\n- **Cathode (−)** : **réduction**. C'est l'oxydant **le plus fort** présent qui réagit en général.\n\nL'eau peut réagir : 2 H₂O → O₂ + 4 H⁺ + 4 e⁻ (anode) ; 2 H₂O + 2 e⁻ → H₂ + 2 OH⁻ (cathode).\n\n## 2. Quatre exemples\n\n- **Chlorure d'étain II**, électrodes de graphite : anode 2 Cl⁻ → Cl₂ + 2 e⁻ ; cathode Sn²⁺ + 2 e⁻ → Sn (aiguilles brillantes). Bilan : Sn²⁺ + 2 Cl⁻ → Sn + Cl₂.\n- **Bromure de cuivre** : anode 2 Br⁻ → Br₂ + 2 e⁻ (coloration brune) ; cathode Cu²⁺ + 2 e⁻ → Cu. Bilan : Cu²⁺ + 2 Br⁻ → Cu + Br₂.\n- **Anode soluble** : sulfate de cuivre, anode en cuivre. Anode Cu → Cu²⁺ + 2 e⁻ ; cathode Cu²⁺ + 2 e⁻ → Cu. Le cuivre est **transporté**.\n- **Eau** (acidifiée par H₂SO₄) : **2 H₂O → 2 H₂ + O₂**. Deux volumes de H₂ à la cathode, un de O₂ à l'anode.\n\n## 3. Calculer une masse déposée\n\n**q = I × t** et **n(e⁻) = q ÷ F**, avec **F = 96 500 C/mol**\n\n**Exemple.** 2 A pendant 1 h 20 min dans Cu²⁺ : q = 9 600 C ; n(e⁻) = 0,0995 mol ; n(Cu) = 0,0497 ; m ≈ **3,2 g**.\n\n## 4. Applications\n\n- **Métallurgie** : aluminium, zinc. **Raffinage** du cuivre.\n- **Galvanoplastie** : chromage, argenture, zingage.\n- **Chimie** : dichlore, soude, dihydrogène.\n- Recharge des **accumulateurs**.\n\n## 5. La corrosion\n\nC'est l'oxydation d'un métal par son environnement. Pour le fer :\n\n- Fe → Fe²⁺ + 2 e⁻\n- O₂ + 2 H₂O + 4 e⁻ → 4 OH⁻\n\nPuis l'hydroxyde de fer s'oxyde en **rouille**, mélange d'oxydes de fer III hydratés, **poreuse** : l'attaque continue. Il faut du **dioxygène ET de l'eau**. Le **sel** accélère tout, car l'eau salée conduit mieux : des **micro-piles** se forment à la surface du métal. Voilà pour les tôles d'Aného.\n\nL'aluminium, lui, se couvre d'**alumine** imperméable, qui le protège.\n\n## 6. Protéger\n\n- **Couche isolante** : peinture, huile, vernis, émail, plastique.\n- **Couche métallique** : **zinc** (galvanisation), étain, chrome, nickel.\n- **Alliage** : acier **inoxydable** (chrome et nickel).\n- **Anode sacrificielle** : un bloc de **zinc** ou de magnésium fixé sur la coque d'un bateau. Plus réducteur, il s'oxyde **à la place** du fer. On le remplace régulièrement.\n\n**Zinc ou étain ?** Si le revêtement est rayé, le zinc protège encore le fer, car E° = −0,76 < −0,44. L'étain, moins réducteur que le fer, accélère au contraire sa corrosion.\n\n## À retenir\n\n- Anode : oxydation. Cathode : réduction. n(e⁻) = It/F.\n- Rouille : fer + dioxygène + eau ; le sel accélère.",
+      "exercises": [
+        {
+          "title": "Rouille ou non ?",
+          "statement": "Un clou est placé : a) dans l'air sec ; b) dans l'eau salée aérée ; c) dans l'huile ; d) dans l'eau bouillie, recouverte d'huile. Lequel rouille le plus ? Lesquels ne rouillent presque pas ?",
+          "hint": "Eau et O₂.",
+          "solution": "b) rouille le plus. a), c) et d) presque pas : il manque l'eau ou le dioxygène.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Argenture",
+          "statement": "On argente un plateau (Ag⁺ + e⁻ → Ag, M = 108) avec 0,5 A pendant 2 h. Quelle masse d'argent se dépose ?",
+          "hint": "q = 3 600 C.",
+          "solution": "n = 3 600/96 500 = 0,0373 mol ; m ≈ 4,0 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le pétrolier",
+          "statement": "Pour protéger une coque, on fixe 200 kg de zinc (M = 65,4). Le courant de protection moyen est de 5 A. Combien de temps durent ces anodes ? Pourquoi ne pas utiliser du cuivre ?",
+          "hint": "2 électrons par zinc.",
+          "solution": "n(Zn) = 3 058 mol, électrons 6 116 mol, q ≈ 5,9 × 10⁸ C. t ≈ 1,18 × 10⁸ s ≈ 3,7 ans. Le cuivre est moins réducteur que le fer : c'est la coque qui s'oxyderait plus vite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "Physique-Chimie 1re A4",
+    "subjectCode": "PC",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, série A4, construit sur le programme officiel de physique-chimie : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Générateurs et récepteurs : la loi d'Ohm",
+      "theme": "Énergie",
+      "summary": "Tension aux bornes d'une pile, d'un moteur et loi de Pouillet.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTu branches un ventilateur sur une batterie. La batterie **fournit** de l'énergie, le ventilateur la **reçoit** et la transforme en mouvement. Comment décrire cet échange ?\n\n## 1. Trois sortes de dipôles\n\n- **Générateur** : il fournit de l'énergie électrique. Pile, batterie, panneau solaire, groupe électrogène.\n- **Conducteur ohmique** : il transforme toute l'énergie reçue en **chaleur**. Fer à repasser, réchaud.\n- **Récepteur actif** : il transforme une partie de l'énergie en **autre chose** que la chaleur. **Moteur** : mécanique. **Électrolyseur** ou batterie en charge : chimique.\n\n## 2. Les lois d'Ohm\n\n**Conducteur ohmique** : U = R × I\n\n**Générateur** : **U = E − r × I**\n\n- E : force électromotrice (f.é.m.), en volts : la tension quand rien n'est branché\n- r : résistance interne, en ohms\n\n**Récepteur** : **U = E' + r' × I**\n\n- E' : force **contre**-électromotrice (f.c.é.m.), en volts\n- r' : résistance interne\n\n![Tension d'un générateur et d'un récepteur en fonction de l'intensité](/cours/physique-chimie-1re-cd/gen-rec.svg)\n\nLa tension d'un générateur **baisse** quand l'intensité augmente. Celle d'un récepteur **monte**.\n\n## 3. Exemples\n\n**Batterie** : E = 12 V, r = 0,5 Ω, I = 2 A. U = 12 − 0,5 × 2 = **11 V**.\n\n**Moteur** : E' = 8 V, r' = 1 Ω, I = 2 A. U = 8 + 1 × 2 = **10 V**.\n\n## 4. La loi de Pouillet\n\nDans un circuit en série avec un générateur (E, r), un conducteur ohmique R et un récepteur (E', r') :\n\n**I = (E − E') ÷ (R + r + r')**\n\n**Exemple.** E = 12 V, r = 0,5 Ω, R = 0,5 Ω, E' = 8 V, r' = 1 Ω. I = 4 ÷ 2 = **2 A**.\n\nSi E est plus petite que E', le récepteur ne fonctionne pas.\n\n## 5. Moteur bloqué : danger\n\nSi l'on empêche un moteur de tourner, sa f.c.é.m. devient nulle. L'intensité augmente beaucoup et le moteur **chauffe**, jusqu'à brûler. Dans l'exemple : I = 12 ÷ 2 = 6 A au lieu de 2 A. Un ventilateur bloqué se débranche tout de suite.\n\n## À retenir\n\n- Générateur : U = E − rI. Récepteur : U = E' + r'I.\n- Pouillet : différence des f.é.m. sur somme des résistances.",
+      "exercises": [
+        {
+          "title": "Générateur ou récepteur ?",
+          "statement": "a) Pile qui allume une lampe ; b) moteur de moulin ; c) panneau solaire ; d) batterie en charge.",
+          "hint": "Donne ou reçoit ?",
+          "solution": "Générateurs : a), c). Récepteurs : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer les tensions",
+          "statement": "Une pile a E = 9 V et r = 2 Ω. Elle débite 0,5 A. Calcule la tension à ses bornes, puis l'intensité de court-circuit.",
+          "hint": "U = E − rI.",
+          "solution": "U = 8 V. Court-circuit : I = 9 ÷ 2 = 4,5 A.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le circuit complet",
+          "statement": "Un générateur (24 V ; 1 Ω) alimente en série un conducteur de 3 Ω et un moteur (12 V ; 2 Ω). Calcule I, puis la tension aux bornes de chaque appareil. Vérifie.",
+          "hint": "Pouillet d'abord.",
+          "solution": "I = 12 ÷ 6 = 2 A. Générateur : 22 V. Conducteur : 6 V. Moteur : 16 V. 6 + 16 = 22 V : c'est cohérent.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Le bilan d'énergie d'un circuit",
+      "theme": "Énergie",
+      "summary": "Puissance utile, pertes et rendement.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTouche le chargeur de ton téléphone : il est tiède. Une partie de l'énergie que tu paies part en **chaleur**. Combien ?\n\n## 1. Puissance et énergie\n\n**P = U × I** (watts) et **W = P × t** (joules, si t est en secondes)\n\n1 kWh = 3 600 000 J.\n\n## 2. L'effet Joule\n\nTout conducteur parcouru par un courant chauffe :\n\n**P_J = R × I²**\n\n- **Utile** : fer à repasser, bouilloire, fusible.\n- **Nuisible** : échauffement des fils, des moteurs, des téléphones.\n\nSi l'intensité double, les pertes sont multipliées par **4**. Voilà pourquoi on transporte l'électricité sous haute tension et faible intensité.\n\n## 3. Le générateur\n\nOn multiplie U = E − rI par I : **UI = EI − rI²**\n\n- **P_g = E × I** : puissance engendrée\n- P_J = r × I² : puissance perdue dans le générateur\n- **P_u = U × I** : puissance utile, fournie au circuit\n\n**Rendement : η = P_u ÷ P_g = U ÷ E**\n\n## 4. Le récepteur\n\nUI = E'I + r'I²\n\n- **P_r = U × I** : puissance reçue\n- **P_u = E' × I** : puissance utile (mécanique ou chimique)\n- P_J = r' × I² : perdue en chaleur\n\n**Rendement : η' = E' ÷ U**\n\n## 5. Le circuit entier\n\n**L'énergie se conserve** : puissance engendrée = puissance utile + toutes les pertes par effet Joule.\n\n**Exemple.** E = 12 V, r = 0,5 Ω, R = 0,5 Ω, moteur 8 V et 1 Ω, I = 2 A.\n\n- Engendrée : 12 × 2 = **24 W**\n- Utile au moteur : 8 × 2 = **16 W**\n- Pertes : (0,5 + 0,5 + 1) × 4 = **8 W**\n- 16 + 8 = 24 : c'est bien conservé.\n\n**Rendement du circuit** : 16 ÷ 24 ≈ **67 %**.\n\nUn rendement est toujours **inférieur à 1**. Une machine qui promet plus d'énergie qu'elle n'en reçoit est une arnaque.\n\n## 6. À la maison\n\n- Une lampe à incandescence a un rendement lumineux d'environ 5 %, une lampe à LED bien supérieur.\n- Des fils trop fins chauffent : perte d'énergie et risque d'**incendie**.\n- Débrancher ce qui ne sert pas : la veille consomme aussi.\n\n## À retenir\n\n- P = UI ; effet Joule : RI².\n- Rendement : utile ÷ dépensé, toujours moins de 100 %.",
+      "exercises": [
+        {
+          "title": "Effet Joule",
+          "statement": "Un réchaud de 40 Ω est parcouru par 5,5 A. Calcule la puissance, puis l'énergie en 30 minutes, en kWh.",
+          "hint": "RI².",
+          "solution": "40 × 30,25 = 1 210 W. 1,21 × 0,5 ≈ 0,6 kWh.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rendement d'un moteur",
+          "statement": "Un moteur est alimenté sous 24 V et parcouru par 3 A. Sa résistance interne est de 2 Ω. Calcule la puissance reçue, perdue, utile et le rendement.",
+          "hint": "2 × 3².",
+          "solution": "Reçue : 72 W. Perdue : 18 W. Utile : 54 W. Rendement : 75 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La pompe solaire",
+          "statement": "Un panneau fournit 200 W à une pompe. Son rendement global est de 60 %. Quelle énergie utile donne-t-elle en 5 h ? Quelle masse d'eau peut-elle monter de 20 m (10 J par kg et par mètre) ?",
+          "hint": "120 W pendant 18 000 s.",
+          "solution": "120 × 18 000 = 2 160 000 J. Il faut 200 J par kg : 10 800 kg, soit 10 800 litres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Réaction chimique et énergie thermique",
+      "theme": "Énergie",
+      "summary": "Réactions qui chauffent, réactions qui refroidissent.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLe gaz qui brûle chauffe ta marmite. Mais certaines poches de sport deviennent **froides** quand on les presse. Une réaction chimique peut donner de la chaleur… ou en prendre.\n\n## 1. Trois cas\n\n- **Exothermique** : elle **dégage** de la chaleur. Combustions, chaux vive dans l'eau, respiration.\n- **Endothermique** : elle **absorbe** de la chaleur. Cuisson du calcaire en chaux. La dissolution du nitrate d'ammonium refroidit aussi l'eau.\n- **Athermique** : ni l'un ni l'autre. Formation d'un ester à partir d'un acide et d'un alcool.\n\n## 2. Les alcanes\n\nCe sont des hydrocarbures de formule **CₙH₂ₙ₊₂**.\n\n- méthane CH₄ ; éthane C₂H₆ ; propane C₃H₈ ; butane C₄H₁₀\n\n**Combustion complète** :\n\n**CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O**\n\n- CH₄ + 2 O₂ → CO₂ + 2 H₂O\n- 2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O\n\n**Combustion incomplète** (manque d'air) : flamme jaune, carbone (suie) et **monoxyde de carbone**, un poison mortel sans odeur. **Toujours aérer.**\n\n## 3. La chaleur libérée\n\nPour un alcane à n atomes de carbone, une formule approchée donne la chaleur libérée par **mole** :\n\n**q = 210 + 664 × n** (en kJ/mol)\n\n- méthane (n = 1) : 874 kJ/mol\n- butane (n = 4) : 210 + 2 656 = **2 866 kJ/mol**\n\n**Exemple.** Une bouteille contient 6 kg de butane (M = 58 g/mol). Quantité : 6 000 ÷ 58 ≈ 103 mol. Énergie : 103 × 2 866 ≈ 296 000 kJ, soit **296 MJ**.\n\n## 4. Le pouvoir calorifique\n\nC'est l'énergie libérée par **1 kg** (ou 1 m³) de combustible.\n\n- bois sec : environ 15 MJ/kg\n- charbon de bois : environ 30 MJ/kg\n- essence : environ 45 MJ/kg\n- butane : environ 49 MJ/kg\n- dihydrogène : environ 120 MJ/kg\n\n## 5. L'acétylène\n\n**2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O**\n\nMélangé au dioxygène dans un **chalumeau**, il donne une flamme à plus de **3 000 °C**. Le soudeur porte des lunettes filtrantes, des gants et un tablier.\n\n## 6. Utiliser cette énergie\n\nCuisine, chauffage, moteurs, centrales électriques. Mais brûler des combustibles fossiles rejette du CO₂ et renforce l'effet de serre. **Biogaz**, foyers améliorés et énergie solaire sont des solutions d'avenir.\n\n**En cas de fuite de gaz** : fermer le robinet, ouvrir les fenêtres, ne rien allumer, même pas la lumière.\n\n## À retenir\n\n- Exothermique : dégage. Endothermique : absorbe.\n- Une combustion sans assez d'air produit du CO mortel.",
+      "exercises": [
+        {
+          "title": "Exo ou endo ?",
+          "statement": "a) Bougie qui brûle ; b) cuisson du calcaire ; c) chaux vive et eau ; d) poche de froid.",
+          "hint": "Chaud ou froid ?",
+          "solution": "Exothermiques : a), c). Endothermiques : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Propane",
+          "statement": "Écris l'équation de la combustion complète du propane et calcule la chaleur libérée par 88 g (M = 44 g/mol).",
+          "hint": "n = 3.",
+          "solution": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O. q = 210 + 1 992 = 2 202 kJ/mol. 2 mol : 4 404 kJ.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bois ou gaz ?",
+          "statement": "Pour cuire, une famille a besoin de 12 MJ utiles par jour. Foyer à bois : rendement 15 %, 15 MJ/kg. Gaz : rendement 60 %, 49 MJ/kg. Calcule les masses nécessaires par jour.",
+          "hint": "Énergie à dépenser = utile ÷ rendement.",
+          "solution": "Bois : 80 MJ, soit 5,3 kg. Gaz : 20 MJ, soit 0,41 kg.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Réflexion et réfraction de la lumière",
+      "theme": "Optique",
+      "summary": "Les lois de Descartes et la réflexion totale.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPlonge un bâton dans l'eau : il semble **cassé**. Le poisson que tu vises n'est pas là où tu le vois. La lumière a changé de direction.\n\n## 1. Vocabulaire\n\nUn rayon arrive sur la surface qui sépare deux milieux (**dioptre**).\n\n- **Rayon incident** : il arrive. **Rayon réfléchi** : il repart dans le même milieu. **Rayon réfracté** : il entre dans le second milieu.\n- **Normale** : droite perpendiculaire à la surface au point d'incidence.\n- Tous les angles se mesurent **par rapport à la normale**.\n\n## 2. La réflexion\n\n1. Le rayon réfléchi est dans le plan formé par le rayon incident et la normale.\n2. **Angle de réflexion = angle d'incidence.**\n\n## 3. La réfraction\n\nChaque milieu transparent a un **indice** n. Air : 1. Eau : 1,33. Verre : environ 1,5. Diamant : 2,42. Plus n est grand, plus la lumière y va lentement : v = c ÷ n.\n\n1. Le rayon réfracté est dans le même plan.\n2. **n₁ × sin i₁ = n₂ × sin i₂**\n\n![Un rayon passe de l'air à l'eau](/cours/physique-chimie-1re-cd/refraction.svg)\n\n- De l'air vers l'eau : le rayon se **rapproche** de la normale.\n- De l'eau vers l'air : il s'en **éloigne**.\n- S'il arrive selon la normale, il n'est pas dévié.\n\n**Exemple.** Air → eau, i₁ = 45°. sin i₂ = sin 45° ÷ 1,33 = 0,707 ÷ 1,33 ≈ 0,532. i₂ ≈ **32°**.\n\n## 4. La réflexion totale\n\nQuand la lumière passe d'un milieu **plus** réfringent à un milieu **moins** réfringent (eau → air), le rayon s'éloigne de la normale. Au-delà d'un **angle limite**, il ne sort plus : il est **totalement réfléchi**.\n\n**sin i_limite = n₂ ÷ n₁**\n\n- eau → air : 1 ÷ 1,33 ≈ 0,752, soit environ **49°**\n- verre → air : environ **42°**\n\n**Applications** : **fibre optique** (Internet, endoscope), éclat du diamant, mirages.\n\n## 5. Dans la vie courante\n\n- Une rivière paraît **moins profonde** qu'elle ne l'est : attention à la baignade.\n- Le pêcheur au harpon vise **sous** le poisson qu'il voit.\n\n## À retenir\n\n- Réflexion : angles égaux. Réfraction : n₁ sin i₁ = n₂ sin i₂.\n- Réflexion totale : seulement vers un milieu d'indice plus petit.",
+      "exercises": [
+        {
+          "title": "Réflexion",
+          "statement": "Un rayon fait un angle de 35° avec un miroir. Quel est l'angle d'incidence ? L'angle de réflexion ?",
+          "hint": "L'angle se mesure avec la normale.",
+          "solution": "90 − 35 = 55° ; réflexion : 55°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Entrer dans le verre",
+          "statement": "Un rayon passe de l'air au verre (n = 1,5) avec un angle d'incidence de 60°. Calcule l'angle de réfraction (sin 60° ≈ 0,866).",
+          "hint": "sin i₂ = 0,866 ÷ 1,5.",
+          "solution": "0,577, soit environ 35°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sous l'eau",
+          "statement": "Une lampe au fond d'un bassin éclaire vers la surface avec un angle d'incidence de 55°. La lumière sort-elle ? Et à 30° (sin 30° = 0,5) ?",
+          "hint": "Angle limite : 49°.",
+          "solution": "À 55° > 49° : réflexion totale, elle ne sort pas. À 30° : sin i₂ = 1,33 × 0,5 = 0,665, i₂ ≈ 42° : elle sort.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La dispersion de la lumière",
+      "theme": "Optique",
+      "summary": "Lumière blanche, arc-en-ciel et laser.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAprès la pluie, le soleil revient et un **arc-en-ciel** apparaît. D'où viennent ces couleurs ? Elles étaient cachées dans la lumière blanche !\n\n## 1. L'expérience de Newton\n\nUn fin faisceau de lumière blanche traverse un **prisme**. Il en sort un **spectre** : rouge, orangé, jaune, vert, bleu, indigo, violet.\n\n![Dispersion de la lumière blanche par un prisme](/cours/physique-chimie-1re-a4/prisme.svg)\n\n**La lumière blanche est un mélange de toutes ces couleurs.** Le prisme ne les fabrique pas, il les **sépare**. Si l'on place un second prisme à l'envers, on retrouve du blanc.\n\n## 2. L'explication\n\nL'indice du verre dépend légèrement de la couleur. Il est plus grand pour le **violet** que pour le **rouge**. Le violet est donc **plus dévié**.\n\n**Longueur d'onde** : chaque couleur en a une. Violet : environ 400 nm. Rouge : environ 700 nm. En dessous, les **ultraviolets** ; au-dessus, les **infrarouges**, tous deux invisibles.\n\n## 3. Lumière monochromatique et laser\n\n- **Polychromatique** : plusieurs couleurs. Soleil, lampe.\n- **Monochromatique** : une seule couleur. Le prisme la dévie, mais ne la décompose pas.\n\nLe **laser** donne une lumière monochromatique, très **directive** et très **concentrée**. On l'utilise en chirurgie, pour lire les codes-barres, couper du métal, mesurer des distances et transmettre des données.\n\n**Danger.** Un laser peut brûler la rétine en un instant et pour toujours. On ne le dirige jamais vers des yeux, un véhicule ou un avion.\n\n## 4. L'arc-en-ciel\n\nIl faut du **soleil derrière soi** et de la **pluie devant soi**. Dans chaque goutte :\n\n1. la lumière entre et se **réfracte** ;\n2. elle se **réfléchit** au fond de la goutte ;\n3. elle ressort en se réfractant encore : les couleurs se séparent.\n\nLe rouge est à l'extérieur, le violet à l'intérieur.\n\n## 5. Dans l'art\n\nLe peintre et l'éclairagiste jouent avec les couleurs. Sur scène, on **ajoute** des lumières : rouge + vert + bleu donne du blanc. En peinture, on **mélange** des pigments qui absorbent la lumière : tout mélanger donne un brun sombre.\n\n## À retenir\n\n- Lumière blanche : mélange de couleurs. Le prisme les sépare.\n- Laser : une seule couleur, dangereux pour les yeux.",
+      "exercises": [
+        {
+          "title": "Mono ou poly ?",
+          "statement": "a) Soleil ; b) laser rouge ; c) lampe de poche blanche.",
+          "hint": "Combien de couleurs ?",
+          "solution": "Polychromatiques : a), c). Monochromatique : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'ordre",
+          "statement": "Range par déviation croissante dans un prisme : violet, jaune, rouge, bleu.",
+          "hint": "Le moins dévié est le rouge.",
+          "solution": "Rouge, jaune, bleu, violet.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Midi et arc-en-ciel",
+          "statement": "Pourquoi ne voit-on presque jamais d'arc-en-ciel à midi à Lomé ?",
+          "hint": "Où est le Soleil ?",
+          "solution": "L'arc se forme à l'opposé du Soleil, sous un angle d'environ 42°. À midi, sous les tropiques, le Soleil est très haut : l'arc serait sous l'horizon. On le voit surtout le matin ou en fin d'après-midi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les lentilles minces",
+      "theme": "Optique",
+      "summary": "Foyer, vergence et construction des images.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nTon œil, un téléphone, un microscope et les lunettes de grand-mère utilisent le même objet : une **lentille**.\n\n## 1. Deux familles\n\n- **Convergente** : bords **minces**, centre épais. Elle rassemble les rayons et grossit un texte placé tout près.\n- **Divergente** : bords **épais**. Elle écarte les rayons et rapetisse le texte.\n\n## 2. Vocabulaire\n\n- **Centre optique O** ; **axe principal**.\n- **Foyer image F'** : là où convergent les rayons arrivés parallèles à l'axe.\n- **Foyer objet F** : symétrique de F' par rapport à O.\n- **Distance focale f = OF'**, en mètres.\n- **Vergence C = 1/f**, en **dioptries (δ)**. Convergente : C > 0. Divergente : C < 0.\n\nf = 20 cm = 0,20 m : C = 5 δ.\n\n## 3. Trouver la distance focale\n\n- **Objet très éloigné** : l'image d'un arbre lointain se forme dans le plan focal. On mesure la distance entre la lentille et l'écran.\n- **Méthode de Silbermann** : on déplace la lentille et l'écran jusqu'à obtenir une image **de même taille** que l'objet, renversée. Alors la distance objet-écran vaut **D = 4f**.\n\n## 4. Construire une image\n\n**Trois rayons**\n\n1. Passant par **O** : non dévié.\n2. **Parallèle** à l'axe : ressort par **F'**.\n3. Passant par **F** : ressort parallèle à l'axe.\n\nDeux suffisent.\n\n![Construction de l'image renversée d'un objet AB](/cours/physique-chimie-3e/lentille.svg)\n\n**Objet avant F** : image **réelle** (visible sur un écran) et **renversée**.\n\n- très loin : petite. Appareil photo, œil.\n- à 2f : même taille.\n- entre 2f et f : agrandie. Vidéoprojecteur.\n\n**Objet entre F et O** : image **virtuelle**, **droite** et **agrandie**. C'est la **loupe**.\n\n**Objet en F** : image à l'infini.\n\n## 5. Attention au soleil\n\nUne lentille convergente concentre la lumière du Soleil en un point brûlant. Elle peut allumer un feu. **Ne regarde jamais le Soleil** à travers une lentille ou des jumelles.\n\n## À retenir\n\n- C = 1/f, avec f en mètres.\n- Avant F : image réelle renversée. Entre F et O : loupe.",
+      "exercises": [
+        {
+          "title": "Vergence",
+          "statement": "a) f = 50 cm : C ? b) C = 10 δ : f ? c) C = −4 δ : quel type de lentille ?",
+          "hint": "Mètres.",
+          "solution": "a) 2 δ ; b) 10 cm ; c) divergente.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Construire",
+          "statement": "f = 3 cm. Un objet de 2 cm est à 6 cm de la lentille. Construis l'image et décris-la.",
+          "hint": "6 = 2f.",
+          "solution": "Image réelle, renversée, à 6 cm de l'autre côté, haute de 2 cm : même taille.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Silbermann",
+          "statement": "On obtient une image de même taille quand l'écran est à 80 cm de l'objet. Calcule f et C. Où est la lentille ?",
+          "hint": "D = 4f.",
+          "solution": "f = 20 cm, C = 5 δ. La lentille est au milieu, à 40 cm de l'objet.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Formules des lentilles et correction de la vue",
+      "theme": "Optique",
+      "summary": "Relation de Descartes, grandissement et lunettes.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Je vois mal le tableau, mais je lis bien mon livre. » De quel défaut s'agit-il ? Et quelles lunettes faut-il ?\n\n## 1. Des distances avec un signe\n\nOn oriente l'axe dans le sens de la lumière. Les distances se comptent à partir de O :\n\n- **avant** la lentille : **négatives** ;\n- **après** : **positives**.\n\nUn objet réel est donc à une position **OA négative**.\n\n## 2. La relation de Descartes\n\n**1/OA' − 1/OA = 1/OF'**\n\n- OA' > 0 : image réelle. OA' < 0 : image virtuelle.\n\n**Grandissement** : **γ = A'B'/AB = OA'/OA**\n\n- γ < 0 : image renversée. γ > 0 : image droite.\n- |γ| > 1 : agrandie.\n\n**Exemple 1.** OF' = 10 cm, OA = −30 cm. 1/OA' = 1/10 − 1/30 = 2/30. OA' = **15 cm**. γ = 15/(−30) = **−0,5** : réelle, renversée, deux fois plus petite.\n\n**Exemple 2 (loupe).** OA = −5 cm. 1/OA' = 1/10 − 1/5 = −1/10. OA' = **−10 cm**. γ = **+2** : virtuelle, droite, deux fois plus grande.\n\n## 3. Deux lentilles accolées\n\n**C = C₁ + C₂** (théorème des vergences)\n\nC₁ = 5 δ et C₂ = 3 δ : C = 8 δ, f = 12,5 cm.\n\n## 4. L'œil et ses défauts\n\nLe **cristallin** est une lentille convergente. La **rétine** est l'écran. L'œil **accommode** : il change sa vergence pour voir de près.\n\n![Œil myope et œil hypermétrope, sans puis avec correction](/cours/physique-chimie-3e/oeil-defauts.svg)\n\n- **Myopie** : œil trop convergent. L'image se forme **avant** la rétine. On voit mal de **loin**. Lentille **divergente** (C < 0).\n- **Hypermétropie** : œil pas assez convergent. L'image se formerait **derrière**. Fatigue de près. Lentille **convergente** (C > 0).\n- **Presbytie** : avec l'âge, l'œil accommode mal. Lunettes convergentes pour lire.\n\nSur une ordonnance, « −2,00 » indique une myopie corrigée par une vergence de −2 δ. Seul un spécialiste choisit les bons verres.\n\n## 5. D'autres instruments\n\n- **Appareil photo** et téléphone : image réelle sur un capteur.\n- **Microscope** : deux lentilles, l'objectif et l'oculaire.\n- **Lunette astronomique**, projecteur de cinéma.\n\n## À retenir\n\n- Objet réel : OA négatif.\n- Myope : divergente. Hypermétrope : convergente.",
+      "exercises": [
+        {
+          "title": "Quel défaut ?",
+          "statement": "a) Verres −1,5 δ ; b) verres +2 δ chez un enfant ; c) verres +2 δ pour lire à 50 ans.",
+          "hint": "Signe et âge.",
+          "solution": "a) Myopie ; b) hypermétropie ; c) presbytie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "OF' = 20 cm, OA = −60 cm, objet de 6 cm. Trouve la position, la taille et la nature de l'image.",
+          "hint": "1/20 − 1/60 = 2/60.",
+          "solution": "OA' = 30 cm ; γ = −0,5 ; image de 3 cm, réelle et renversée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projecteur",
+          "statement": "Un projecteur a une lentille de 10 cm de distance focale. L'écran est à 4,10 m. Où placer la diapositive ? Quel est le grandissement ?",
+          "hint": "OA' = 410 cm.",
+          "solution": "1/OA = 1/410 − 1/10 = −40/410, OA = −10,25 cm. γ = 410/(−10,25) = −40 : on place la diapositive à l'envers.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "L'oxydoréduction",
+      "theme": "Chimie",
+      "summary": "Transferts d'électrons entre métaux et ions.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nPlonge un clou en fer dans une solution bleue de sulfate de cuivre. Une heure après, il est couvert de **cuivre** rouge. Magie ? Non : des **électrons** ont changé de propriétaire.\n\n## 1. Zinc et ions cuivre\n\nOn met de la poudre de zinc dans une solution de sulfate de cuivre.\n\n**Observations** : la couleur bleue disparaît, un dépôt rouge de cuivre apparaît, le mélange s'échauffe. Avec la soude, on obtient un précipité **blanc** : des ions Zn²⁺ se sont formés.\n\n**Interprétation**\n\n- Zn → Zn²⁺ + 2 e⁻\n- Cu²⁺ + 2 e⁻ → Cu\n\n**Bilan : Zn + Cu²⁺ → Zn²⁺ + Cu**\n\nCes deux premières lignes sont des **demi-équations électroniques**.\n\n## 2. Les mots\n\n- **Oxydation** : **perte** d'électrons. **Réduction** : **gain** d'électrons.\n- **Oxydant** : il **gagne** des électrons (Cu²⁺). **Réducteur** : il **perd** des électrons (Zn).\n- **Oxydoréduction** : transfert d'électrons du réducteur vers l'oxydant.\n\n**Astuce.** Oxydant : il « prend ». Réducteur : il « donne ». L'oxydant est **réduit**, le réducteur est **oxydé**.\n\n## 3. Le couple oxydant/réducteur\n\n**Ox + n e⁻ ⇌ Red**. On écrit toujours l'oxydant en premier : **Cu²⁺/Cu**, **Zn²⁺/Zn**, **Ag⁺/Ag**, **Fe²⁺/Fe**, **Al³⁺/Al**.\n\n## 4. Cuivre et ions argent\n\nUn fil de cuivre dans du nitrate d'argent se couvre de cristaux brillants d'argent, et la solution bleuit.\n\n- Cu → Cu²⁺ + 2 e⁻\n- Ag⁺ + e⁻ → Ag (**× 2**)\n\n**Bilan : Cu + 2 Ag⁺ → Cu²⁺ + 2 Ag**\n\nOn multiplie pour qu'il y ait **autant** d'électrons perdus que gagnés. On vérifie aussi les **charges**.\n\n## 5. Classer les couples\n\nLe zinc réagit avec Cu²⁺, mais le cuivre ne réagit **pas** avec Zn²⁺.\n\n![Classement de quelques couples oxydant-réducteur](/cours/physique-chimie-1re-cd/classement.svg)\n\n**Règle du gamma.** L'oxydant le plus fort réagit avec le réducteur le plus fort : l'oxydant du haut avec le réducteur du bas.\n\nDu réducteur le plus fort au plus faible : **Al, Zn, Fe, Pb, Cu, Ag, Au**.\n\n## 6. Applications\n\n- **Bijouterie et sculpture** : dépôt d'argent ou de cuivre, patine du bronze.\n- **Zinc** des toits et des seaux : il s'oxyde à la place du fer.\n- **Ne garde pas** une sauce acide dans une marmite en aluminium abîmée.\n\n## À retenir\n\n- Oxydation : perte. Réduction : gain.\n- Autant d'électrons perdus que gagnés.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "Fe + Cu²⁺ → Fe²⁺ + Cu. Donne l'oxydant, le réducteur, l'espèce oxydée, l'espèce réduite et les deux couples.",
+          "hint": "Qui perd des électrons ?",
+          "solution": "Oxydant : Cu²⁺ (il est réduit). Réducteur : Fe (il est oxydé). Couples : Cu²⁺/Cu et Fe²⁺/Fe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "Écris les demi-équations et le bilan de la réaction de l'aluminium avec les ions Cu²⁺.",
+          "hint": "3 électrons d'un côté, 2 de l'autre.",
+          "solution": "Al → Al³⁺ + 3 e⁻ (× 2) ; Cu²⁺ + 2 e⁻ → Cu (× 3). 2 Al + 3 Cu²⁺ → 2 Al³⁺ + 3 Cu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prévoir",
+          "statement": "Prévois s'il y a réaction, et justifie : a) argent dans du sulfate de cuivre ; b) fer dans du nitrate de plomb ; c) cuivre dans du sulfate de fer.",
+          "hint": "Utilise le classement.",
+          "solution": "a) Non : l'argent est un réducteur plus faible que le cuivre. b) Oui : Fe + Pb²⁺ → Fe²⁺ + Pb. c) Non : le cuivre est un réducteur plus faible que le fer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Piles et électrolyse",
+      "theme": "Chimie",
+      "summary": "De la pile Daniell au dépôt de cuivre.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nEt si l'on obligeait les électrons du zinc à passer par un **fil** pour rejoindre les ions cuivre ? On aurait du courant. C'est l'idée de John Daniell, en 1836.\n\n## 1. La pile Daniell\n\n![Schéma de la pile Daniell](/cours/physique-chimie-1re-cd/daniell.svg)\n\n- **Demi-pile zinc** : lame de zinc dans du sulfate de zinc.\n- **Demi-pile cuivre** : lame de cuivre dans du sulfate de cuivre.\n- **Pont salin** : papier imbibé de chlorure de potassium. Il ferme le circuit et maintient l'équilibre des charges.\n\n**Notation** : **(−) Zn / Zn²⁺ // Cu²⁺ / Cu (+)**\n\n## 2. Son fonctionnement\n\n- **Borne −** : Zn → Zn²⁺ + 2 e⁻. Le zinc s'**use**. C'est une oxydation.\n- Les électrons circulent dans le fil, du zinc vers le cuivre.\n- **Borne +** : Cu²⁺ + 2 e⁻ → Cu. Du cuivre se **dépose**. C'est une réduction.\n\n**Bilan : Zn + Cu²⁺ → Zn²⁺ + Cu**\n\nUn voltmètre branché à vide indique la **force électromotrice** : environ **1,1 V**.\n\nLa pile transforme de l'énergie **chimique** en énergie **électrique**.\n\n## 3. D'autres piles\n\nLe métal **le plus réducteur** est toujours la borne **négative**.\n\n- **Plomb-cuivre** : (−) Pb / Pb²⁺ // Cu²⁺ / Cu (+), environ 0,47 V\n- **Zinc-plomb** : (−) Zn / Zn²⁺ // Pb²⁺ / Pb (+), environ 0,63 V\n\n**À toi de jouer.** Un clou zingué et un morceau de cuivre plantés dans un citron donnent presque 1 V.\n\n## 4. L'électrolyse\n\nC'est l'inverse : on **force** une réaction avec un générateur. L'énergie électrique devient chimique.\n\n- **Anode** : reliée à la borne **+**. **Oxydation**.\n- **Cathode** : reliée à la borne **−**. **Réduction**.\n\n## 5. Électrolyse à anode soluble\n\nSolution de sulfate de cuivre, **anode en cuivre**.\n\n- Anode : Cu → Cu²⁺ + 2 e⁻. Elle **se dissout**.\n- Cathode : Cu²⁺ + 2 e⁻ → Cu. Le cuivre **se dépose**.\n\n**Bilan** : le cuivre passe de l'anode à la cathode. La concentration de la solution ne change pas.\n\n**Applications**\n\n- **Raffinage** : obtenir du cuivre très pur.\n- **Galvanoplastie** : recouvrir un objet de cuivre, d'argent ou d'or. Bijoux, trophées, couverts.\n\n## 6. Piles usagées\n\nElles contiennent des métaux **toxiques**. On ne les jette ni dans la nature ni au feu : on les rassemble pour un point de collecte.\n\n## À retenir\n\n- Pile : chimique → électrique. Électrolyse : l'inverse.\n- Dans les deux cas, l'oxydation a lieu à l'anode.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "Dans la pile Daniell : a) le zinc est la borne + ; b) le cuivre se dépose ; c) les électrons passent par le pont salin.",
+          "hint": "Dans le pont, ce sont des ions.",
+          "solution": "a) Faux ; b) vrai ; c) faux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une nouvelle pile",
+          "statement": "On associe Fe²⁺/Fe et Ag⁺/Ag. Donne les bornes, la notation, les réactions et le bilan.",
+          "hint": "Le fer est plus réducteur.",
+          "solution": "(−) Fe / Fe²⁺ // Ag⁺ / Ag (+). À − : Fe → Fe²⁺ + 2 e⁻. À + : Ag⁺ + e⁻ → Ag. Bilan : Fe + 2 Ag⁺ → Fe²⁺ + 2 Ag.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argenter une bague",
+          "statement": "On veut recouvrir d'argent une bague en cuivre. Décris le montage : bague, lame d'argent, solution, générateur. Que se passe-t-il à chaque électrode ?",
+          "hint": "Où se fait le dépôt ?",
+          "solution": "La bague est la cathode (borne −), la lame d'argent l'anode (borne +), dans une solution contenant des ions Ag⁺. Anode : Ag → Ag⁺ + e⁻. Cathode : Ag⁺ + e⁻ → Ag, sur la bague. La lame s'use pendant que la bague s'argente.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -17,18 +17,27 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `histoire-4e.json` | Histoire 4e | 11 | 33 |
 | `histoire-5e.json` | Histoire 5e | 8 | 24 |
 | `histoire-6e.json` | Histoire 6e | 9 | 27 |
+| `maths-1re-a4.json` | Mathématiques 1re A4 | 10 | 30 |
+| `maths-1re-c.json` | Mathématiques 1re C | 28 | 86 |
+| `maths-1re-d.json` | Mathématiques 1re D | 24 | 72 |
 | `maths-2nde-a4.json` | Mathématiques 2nde A4 | 10 | 30 |
 | `maths-2nde-cd.json` | Mathématiques 2nde CD | 21 | 63 |
 | `maths-3e.json` | Mathématiques 3e | 18 | 54 |
 | `maths-4e.json` | Mathématiques 4e | 21 | 63 |
 | `maths-5e.json` | Mathématiques 5e | 17 | 51 |
 | `maths-6e.json` | Mathématiques 6e | 16 | 64 |
+| `physique-chimie-1re-a4.json` | Physique-Chimie 1re A4 | 9 | 27 |
+| `physique-chimie-1re-c.json` | Physique-Chimie 1re C | 24 | 73 |
+| `physique-chimie-1re-d.json` | Physique-Chimie 1re D | 21 | 63 |
 | `physique-chimie-2nde-a4.json` | Physique-Chimie 2nde A4 | 13 | 39 |
 | `physique-chimie-2nde-cd.json` | Physique-Chimie 2nde CD | 17 | 58 |
 | `physique-chimie-3e.json` | Physique-Chimie 3e | 15 | 45 |
 | `physique-chimie-4e.json` | Physique-Chimie 4e | 16 | 48 |
 | `physique-chimie-5e.json` | Physique-Chimie 5e | 11 | 33 |
 | `physique-chimie-6e.json` | Physique-Chimie 6e | 10 | 30 |
+| `svt-1re-a4.json` | SVT 1re A4 | 9 | 27 |
+| `svt-1re-c.json` | SVT 1re C | 11 | 36 |
+| `svt-1re-d.json` | SVT 1re D | 13 | 42 |
 | `svt-2nde-a4.json` | SVT 2nde A4 | 7 | 21 |
 | `svt-2nde-cd.json` | SVT 2nde CD | 11 | 33 |
 | `svt-3e.json` | SVT 3e | 20 | 60 |

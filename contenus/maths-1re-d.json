@@ -1,0 +1,754 @@
+{
+  "course": {
+    "title": "Mathématiques 1re D",
+    "subjectCode": "MATH",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, série D, construit sur le programme officiel de mathématiques : 24 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Fonctions et applications",
+      "theme": "Calculs algébriques",
+      "summary": "Composer deux fonctions, reconnaître une bijection et trouver sa réciproque.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn marchand convertit des francs CFA en nairas, puis des nairas en dollars. Il enchaîne deux fonctions. Et pour revenir en arrière ? Il lui faut la fonction **réciproque**.\n\n## 1. Restriction et prolongement\n\n- La **restriction** de f à une partie A est la fonction g définie sur A par g(x) = f(x).\n- f est alors un **prolongement** de g.\n\n**Exemple.** f(x) = |x| sur ℝ. Sa restriction à [0 ; +∞[ est la fonction x ↦ x.\n\n## 2. Composée de deux fonctions\n\n**(g ∘ f)(x) = g(f(x))** : on applique d'abord **f**, puis g.\n\n**Ensemble de définition** : les x de D_f tels que f(x) ∈ D_g.\n\n**Exemple.** f(x) = x − 1 et g(x) = √x.\n\n- (g ∘ f)(x) = √(x − 1), définie si x − 1 ≥ 0 : [1 ; +∞[.\n- (f ∘ g)(x) = √x − 1, définie sur [0 ; +∞[.\n\nEn général, **g ∘ f ≠ f ∘ g**.\n\n**Décomposer.** h(x) = √(x² + 1) : on élève au carré et on ajoute 1, puis on prend la racine. h = g ∘ f avec f(x) = x² + 1 et g(x) = √x.\n\n## 3. Injection, surjection, bijection\n\nSoit f une **application** de E vers F.\n\n- **Injective** : tout élément de F a **au plus un** antécédent. Pour le prouver : f(a) = f(b) entraîne a = b.\n- **Surjective** : tout élément de F a **au moins un** antécédent.\n- **Bijective** : tout élément de F a **exactement un** antécédent.\n\n**Exemple.** f(x) = x².\n\n- de ℝ vers ℝ : ni injective (f(2) = f(−2)), ni surjective (−1 n'a pas d'antécédent) ;\n- de [0 ; +∞[ vers [0 ; +∞[ : bijective.\n\nChanger l'ensemble de départ ou d'arrivée peut donc tout changer.\n\n## 4. Bijection réciproque\n\nSi f est bijective de E vers F, sa **réciproque f⁻¹** va de F vers E :\n\n**y = f(x) équivaut à x = f⁻¹(y)**\n\n- f⁻¹ ∘ f est l'identité de E, et f ∘ f⁻¹ celle de F.\n- Dans un repère orthonormé, les courbes de f et f⁻¹ sont **symétriques** par rapport à la droite y = x.\n\n**Méthode.** On résout y = f(x) d'inconnue x. f(x) = 2x − 3 : x = (y + 3)/2. Donc f⁻¹(x) = (x + 3)/2.\n\n## À retenir\n\n- g ∘ f : d'abord f, ensuite g.\n- Bijective : une solution, et une seule, pour chaque y de F.",
+      "exercises": [
+        {
+          "title": "Composer",
+          "statement": "f(x) = 3x + 1 et g(x) = x². Calcule (g ∘ f)(x) et (f ∘ g)(x), puis leurs valeurs en 2.",
+          "hint": "Remplace x par l'autre expression.",
+          "solution": "(g ∘ f)(x) = (3x + 1)², soit 49 en 2. (f ∘ g)(x) = 3x² + 1, soit 13 en 2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ensemble de définition",
+          "statement": "f(x) = 1/x et g(x) = √(x − 2). Détermine l'ensemble de définition de g ∘ f et son expression.",
+          "hint": "Il faut x ≠ 0 et 1/x ≥ 2.",
+          "solution": "1/x ≥ 2 impose x > 0, puis x ≤ ½. D = ]0 ; ½]. (g ∘ f)(x) = √(1/x − 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une réciproque",
+          "statement": "f va de ℝ∖{2} vers ℝ∖{1}, f(x) = (x + 1)/(x − 2). Montre que f est bijective et donne f⁻¹.",
+          "hint": "Résous y(x − 2) = x + 1.",
+          "solution": "x(y − 1) = 2y + 1. Comme y ≠ 1, x = (2y + 1)/(y − 1), valeur unique. Elle est différente de 2, car 2y + 1 = 2y − 2 est impossible. f est donc bijective et f⁻¹(x) = (2x + 1)/(x − 1).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Le second degré",
+      "theme": "Calculs algébriques",
+      "summary": "Discriminant, factorisation, signe, somme et produit.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn terrain rectangulaire a 34 m de périmètre et 60 m² d'aire. Quelles sont ses dimensions ? Le problème mène à une équation du **second degré**.\n\n## 1. Le discriminant\n\nPour a ≠ 0, la forme canonique est :\n\nax² + bx + c = a[(x + b/(2a))² − Δ/(4a²)], avec **Δ = b² − 4ac**\n\n- **Δ > 0** : deux solutions, **x₁ = (−b − √Δ)/(2a)** et **x₂ = (−b + √Δ)/(2a)**. Factorisation : a(x − x₁)(x − x₂).\n- **Δ = 0** : une solution double, **x₀ = −b/(2a)**. Factorisation : a(x − x₀)².\n- **Δ < 0** : pas de solution réelle, pas de factorisation.\n\n**Exemple.** 2x² − 5x + 2 = 0. Δ = 25 − 16 = 9. x₁ = (5 − 3)/4 = ½ ; x₂ = 2. Donc 2x² − 5x + 2 = 2(x − ½)(x − 2).\n\n## 2. Le signe\n\n![Position de la parabole selon a et le discriminant](/cours/maths-1re-cd/paraboles.svg)\n\n- **Δ > 0** : le trinôme a le signe de **a** à l'extérieur des racines, le signe contraire entre elles.\n- **Δ = 0** : signe de a partout, sauf en x₀ où il est nul.\n- **Δ < 0** : signe de a partout.\n\n**Exemple.** 2x² − 5x + 2 < 0 : S = ]½ ; 2[. −x² + x − 3 > 0 : Δ = −11 et a < 0, donc S = ∅.\n\n## 3. Somme et produit des racines\n\nSi Δ ≥ 0 : **S = x₁ + x₂ = −b/a** et **P = x₁x₂ = c/a**.\n\n**Deux usages**\n\n- Trouver une racine quand on connaît l'autre. x² − 7x + 6 : 1 est racine, P = 6, donc l'autre est 6.\n- Trouver deux nombres de somme S et de produit P : ce sont les solutions de **X² − SX + P = 0**.\n\n**Le terrain.** S = 17 et P = 60. X² − 17X + 60 = 0, Δ = 49, X = 5 ou 12 : **12 m sur 5 m**.\n\n## 4. Signe des racines\n\nSans les calculer, quand Δ > 0 :\n\n- P < 0 : racines de signes contraires ;\n- P > 0 et S > 0 : deux racines positives ;\n- P > 0 et S < 0 : deux racines négatives.\n\n## À retenir\n\n- Δ = b² − 4ac décide de tout.\n- Signe de a à l'extérieur des racines.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) x² − x − 12 = 0 ; b) 4x² + 4x + 1 = 0 ; c) x² + 2x + 5 = 0.",
+          "hint": "Calcule Δ.",
+          "solution": "a) Δ = 49 : −3 et 4. b) Δ = 0 : −½. c) Δ = −16 : aucune solution réelle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Inéquations",
+          "statement": "Résous : a) x² − x − 12 ≤ 0 ; b) −2x² + 3x + 2 < 0.",
+          "hint": "Racines de b) : −½ et 2.",
+          "solution": "a) [−3 ; 4]. b) a = −2 < 0 : S = ]−∞ ; −½[ ∪ ]2 ; +∞[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Paramètre",
+          "statement": "Pour quelles valeurs de m l'équation x² − 4x + m = 0 a-t-elle deux solutions distinctes strictement positives ?",
+          "hint": "Δ > 0, S > 0, P > 0.",
+          "solution": "Δ = 16 − 4m > 0 donne m < 4. S = 4 > 0. P = m > 0. Réponse : 0 < m < 4.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Équations et inéquations se ramenant au second degré",
+      "theme": "Calculs algébriques",
+      "summary": "Bicarrées et irrationnelles.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n√(x + 3) = x + 1. En élevant au carré, on trouve 1 et −2. Pourtant, −2 ne marche pas ! Élever au carré peut créer de **fausses solutions**.\n\n## 1. Équations bicarrées\n\nax⁴ + bx² + c = 0. On pose **X = x²**, avec **X ≥ 0**.\n\n**Exemple.** x⁴ − 5x² + 4 = 0. X² − 5X + 4 = 0 : X = 1 ou X = 4. Donc **S = {−2 ; −1 ; 1 ; 2}**.\n\nUne valeur négative de X est rejetée.\n\n**Inéquation.** x⁴ − 5x² + 4 ≤ 0 : 1 ≤ x² ≤ 4, donc S = [−2 ; −1] ∪ [1 ; 2].\n\n## 2. Équations irrationnelles\n\n- **√f(x) = √g(x)** équivaut à f(x) = g(x) **et** g(x) ≥ 0.\n- **√f(x) = ax + b** équivaut à **ax + b ≥ 0** et f(x) = (ax + b)².\n\n**Exemple.** √(x + 3) = x + 1. Condition : x ≥ −1. x + 3 = x² + 2x + 1, soit x² + x − 2 = 0 : 1 ou −2. −2 est rejeté : **S = {1}**.\n\n## 3. Inéquations irrationnelles\n\n- **√f(x) ≤ √g(x)** équivaut à 0 ≤ f(x) ≤ g(x).\n- **√f(x) ≤ ax + b** équivaut au système : f(x) ≥ 0 ; ax + b ≥ 0 ; f(x) ≤ (ax + b)².\n- **√f(x) ≥ ax + b** : deux cas à réunir :\n  - f(x) ≥ 0 et ax + b < 0 (toujours vrai) ;\n  - ax + b ≥ 0 et f(x) ≥ (ax + b)².\n\n**Exemple 1.** √(x + 3) ≤ x + 1 : x ≥ −1 et x² + x − 2 ≥ 0. S = [1 ; +∞[.\n\n**Exemple 2.** √(x + 3) ≥ x + 1.\n\n- Cas 1 : x ≥ −3 et x < −1, soit [−3 ; −1[.\n- Cas 2 : x ≥ −1 et x² + x − 2 ≤ 0, soit [−1 ; 1].\n\nS = **[−3 ; 1]**.\n\n## 4. Vérifier avec un dessin\n\nLa courbe de √(x + 3) est au-dessus de la droite y = x + 1 exactement pour −3 ≤ x ≤ 1. Le dessin confirme le calcul.\n\n## À retenir\n\n- On pose la condition avant d'élever au carré.\n- X = x² impose X ≥ 0.",
+      "exercises": [
+        {
+          "title": "Bicarrée",
+          "statement": "Résous 2x⁴ − 3x² − 2 = 0.",
+          "hint": "X = x².",
+          "solution": "X = 2 ou X = −½ (rejeté). S = {−√2 ; √2}.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Irrationnelle",
+          "statement": "Résous √(2x + 1) = x − 1.",
+          "hint": "Condition x ≥ 1.",
+          "solution": "2x + 1 = x² − 2x + 1, x² = 4x, x = 0 (rejeté) ou 4. S = {4}.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inéquation",
+          "statement": "Résous √(x² − 3x) ≤ x − 1.",
+          "hint": "Trois conditions.",
+          "solution": "x² − 3x ≥ 0 : x ≤ 0 ou x ≥ 3. x ≥ 1. x² − 3x ≤ x² − 2x + 1 : x ≥ −1. S = [3 ; +∞[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Systèmes linéaires et programmation linéaire",
+      "theme": "Calculs algébriques",
+      "summary": "Méthode de Gauss et recherche d'un optimum.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn artisan veut gagner le plus possible, mais son temps et sa matière sont limités. Des mathématiciens ont créé pour cela la **programmation linéaire**.\n\n## 1. La méthode de Gauss\n\nOn transforme le système en un système **triangulaire**, en gardant l'équation L₁ et en éliminant x, puis y.\n\n**Exemple**\n\n- L₁ : x + y + z = 6\n- L₂ : 2x + y − z = 1\n- L₃ : x − y + 2z = 5\n\n**Étape 1.** On élimine x :\n\n- L₂ − 2L₁ : −y − 3z = −11\n- L₃ − L₁ : −2y + z = −1\n\n**Étape 2.** On élimine y : (−2y + z) − 2(−y − 3z) = −1 + 22, soit 7z = 21.\n\n**Étape 3.** On remonte : z = 3, puis y = 11 − 9 = 2, puis x = 1.\n\n**S = {(1 ; 2 ; 3)}**. On vérifie dans les trois équations.\n\n**Cas particuliers.** Une ligne 0 = 5 : aucune solution. Une ligne 0 = 0 : infinité de solutions, qu'on écrit avec un paramètre.\n\n## 2. Régions du plan\n\nax + by + c ≤ 0 représente un **demi-plan** de bord la droite ax + by + c = 0. On teste un point, on hachure ce qui ne convient pas.\n\n## 3. Programmation linéaire\n\n**Méthode**\n\n1. Choisir les inconnues x et y.\n2. Écrire les **contraintes** (inéquations, sans oublier x ≥ 0 et y ≥ 0).\n3. Dessiner la **région** des solutions possibles.\n4. Écrire la quantité à optimiser : G = px + qy. Les droites px + qy = k sont toutes parallèles.\n5. L'optimum est atteint en un **sommet** de la région.\n\n**Exemple.** Un agriculteur sème x ha de maïs et y ha de soja. Terre : x + y ≤ 8. Engrais : 2x + y ≤ 12 (sacs). Gain, en milliers de FCFA : G = 40x + 30y.\n\n![Région des contraintes et droites de gain constant](/cours/maths-1re-cd/programmation.svg)\n\nSommets : (0 ; 0), (6 ; 0), (4 ; 4), (0 ; 8). Gains : 0 ; 240 ; **280** ; 240.\n\nIl doit semer 4 ha de maïs et 4 ha de soja, pour 280 000 FCFA.\n\nSi les inconnues sont des nombres d'objets, on ne garde que les points à coordonnées **entières**.\n\n## À retenir\n\n- Gauss : éliminer, puis remonter.\n- L'optimum est en un sommet.",
+      "exercises": [
+        {
+          "title": "Remonter",
+          "statement": "Résous : z = 2 ; y − z = 1 ; x + y + z = 4.",
+          "hint": "Commence par z.",
+          "solution": "z = 2, y = 3, x = −1.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois achats",
+          "statement": "2 cahiers, 1 stylo, 1 gomme : 1 250 FCFA. 1 cahier, 2 stylos, 1 gomme : 950 FCFA. 1 de chaque : 800 FCFA. Trouve les prix.",
+          "hint": "Soustrais la troisième équation.",
+          "solution": "Cahier : 1 250 − 800 = 450. Stylo : 950 − 800 = 150. Gomme : 800 − 600 = 200 FCFA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Au moindre coût",
+          "statement": "Un aliment A coûte 200 FCFA/kg et apporte 2 unités de protéines et 1 de vitamines. B coûte 300 FCFA/kg et apporte 1 unité de protéines et 3 de vitamines. Il faut au moins 8 unités de protéines et 9 de vitamines. Quel mélange coûte le moins ?",
+          "hint": "2x + y ≥ 8 ; x + 3y ≥ 9.",
+          "solution": "Sommets : (0 ; 8), (3 ; 2), (9 ; 0). Coûts : 2 400 ; 1 200 ; 1 800. Il faut 3 kg de A et 2 kg de B, pour 1 200 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Barycentres",
+      "theme": "Géométrie du plan",
+      "summary": "Point d'équilibre, réduction et alignement.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nUn enfant de 20 kg et un adulte de 60 kg veulent équilibrer une balançoire. L'appui doit être plus près de l'adulte. Ce point d'équilibre est un **barycentre**.\n\n## 1. Barycentre de deux points\n\nSi **a + b ≠ 0**, il existe un unique point G tel que :\n\n**a vecteur GA + b vecteur GB = vecteur nul**\n\nG est le barycentre des **points pondérés** (A, a) et (B, b).\n\n- **Position** : **vecteur AG = b/(a + b) vecteur AB**. G est sur la droite (AB).\n- Si a = b, G est le milieu.\n- Si a et b ont le même signe, G est entre A et B.\n\n**Exemple.** (A, 1), (B, 3) : vecteur AG = ¾ vecteur AB.\n\n## 2. Trois points et plus\n\nG barycentre de (A, a), (B, b), (C, c), avec a + b + c ≠ 0 :\n\n- a vecteur GA + b vecteur GB + c vecteur GC = vecteur nul\n- **Réduction** : pour tout point M, a vecteur MA + b vecteur MB + c vecteur MC = **(a + b + c) vecteur MG**\n- **Coordonnées** : x_G = (a·x_A + b·x_B + c·x_C)/(a + b + c), et de même pour y_G\n\nSi la somme des coefficients est **nulle**, la somme a vecteur MA + … ne dépend pas de M.\n\n## 3. Propriétés\n\n- **Homogénéité** : on ne change pas G en multipliant tous les coefficients par un même nombre non nul.\n- **Barycentre partiel** : on peut remplacer (A, a) et (B, b) par (I, a + b), où I est leur barycentre, si a + b ≠ 0.\n\n**Construire.** G barycentre de (A, 1), (B, 2), (C, 3). Soit I le barycentre de (B, 2), (C, 3) : vecteur BI = 3/5 vecteur BC. Alors G est le barycentre de (A, 1), (I, 5) : vecteur AG = 5/6 vecteur AI.\n\n## 4. Démontrer\n\n- **Alignement** : A, B, G sont alignés si G est barycentre de A et B.\n- **Droites concourantes** : on montre que le même point G est sur chacune, par trois regroupements différents.\n\n**Exemple.** G isobarycentre de ABC, A' milieu de [BC] : G est le barycentre de (A, 1), (A', 2), donc G ∈ (AA'). De même pour les deux autres médianes : elles se coupent en **G**.\n\n## 5. Lieu géométrique\n\nEnsemble des M tels que ‖vecteur MA + 2 vecteur MB‖ = 6. On réduit : 3 vecteur MG, donc MG = 2. C'est le **cercle** de centre G et de rayon 2.\n\n## À retenir\n\n- Somme des coefficients non nulle : le barycentre existe.\n- Réduire une somme vectorielle est le geste clé.",
+      "exercises": [
+        {
+          "title": "Placer",
+          "statement": "Exprime vecteur AG en fonction de vecteur AB : a) (A, 3), (B, 1) ; b) (A, 2), (B, −1).",
+          "hint": "b/(a + b).",
+          "solution": "a) ¼ vecteur AB ; b) −vecteur AB.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coordonnées",
+          "statement": "A(0 ; 0), B(3 ; 0), C(0 ; 6). Calcule G, barycentre de (A, 1), (B, 2), (C, 3), et I, barycentre de (B, 2), (C, 3). Vérifie que A, G, I sont alignés.",
+          "hint": "Somme des coefficients : 6, puis 5.",
+          "solution": "G(1 ; 3), I(6/5 ; 18/5). vecteur AG = 5/6 vecteur AI : alignés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Droites concourantes",
+          "statement": "ABC est un triangle. vecteur AP = 1/3 vecteur AB ; vecteur BQ = 3/4 vecteur BC ; vecteur AR = 3/5 vecteur AC. Montre que (CP), (AQ) et (BR) sont concourantes.",
+          "hint": "Trouve des coefficients communs : A 2, B 1, C 3.",
+          "solution": "P est barycentre de (A, 2), (B, 1) ; Q de (B, 1), (C, 3) ; R de (A, 2), (C, 3). Soit G barycentre de (A, 2), (B, 1), (C, 3). En regroupant, G est sur (CP), sur (AQ) et sur (BR).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Lignes de niveau",
+      "theme": "Géométrie du plan",
+      "summary": "Ensembles de points définis par des distances ou un angle.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOù se placer pour être deux fois plus loin du marché que de l'école ? L'ensemble des réponses est… un cercle !\n\n## 1. Somme de carrés, a + b ≠ 0\n\nG barycentre de (A, a), (B, b). Pour tout M :\n\n**a MA² + b MB² = (a + b) MG² + a GA² + b GB²**\n\nL'ensemble a MA² + b MB² = k est donc un **cercle de centre G**, le point G, ou l'ensemble vide.\n\n**Exemple.** AB = 3, 2MA² + MB² = 18. G barycentre de (A, 2), (B, 1) : GA = 1, GB = 2. 3MG² + 2 + 4 = 18, MG = 2 : cercle de centre G et de rayon 2.\n\n## 2. Différence de carrés\n\n**MA² − MB² = k.** Avec I milieu de [AB] : MA² − MB² = 2 vecteur IM · vecteur AB.\n\nL'ensemble est une **droite perpendiculaire** à (AB), en H tel que 2 × IH × AB = k (en mesure algébrique).\n\nPour k = 0, on retrouve la **médiatrice**.\n\n## 3. Rapport de distances\n\n**MA/MB = k** (k > 0, k ≠ 1) équivaut à MA² − k²MB² = 0.\n\nC'est le **cercle de diamètre [GG']**, avec G barycentre de (A, 1), (B, k) et G' barycentre de (A, 1), (B, −k).\n\n**Exemple.** AB = 6, MA = 2MB. vecteur AG = 2/3 vecteur AB (AG = 4), vecteur AG' = 2 vecteur AB (AG' = 12). Cercle de diamètre [GG'], de rayon 4.\n\nPour k = 1 : médiatrice de [AB].\n\n## 4. Produit scalaire\n\n**vecteur MA · vecteur MB = k** : MI² − AB²/4 = k. Cercle de centre I, point ou ensemble vide.\n\n**vecteur AM · vecteur u = k** : droite perpendiculaire à u.\n\n## 5. Angle orienté\n\n**Ensemble des M tels que (vecteur MA, vecteur MB) = θ** (à 2π près), avec θ ≠ 0 et θ ≠ π : un **arc de cercle** d'extrémités A et B, privé de A et B.\n\n- θ = 0 : droite (AB) privée de [AB].\n- θ = π : segment [AB] privé de A et B.\n- θ = π/2 : un **demi-cercle** de diamètre [AB].\n\nAvec l'égalité à **π** près au lieu de 2π, on obtient le cercle entier privé de A et B.\n\n## À retenir\n\n- On fait apparaître G ou I, puis on lit une distance.\n- Rapport de distances : cercle de diamètre [GG'].",
+      "exercises": [
+        {
+          "title": "Produit scalaire",
+          "statement": "AB = 4. Détermine l'ensemble des M tels que vecteur MA · vecteur MB = 5.",
+          "hint": "MI² − 4 = 5.",
+          "solution": "MI = 3 : cercle de centre I (milieu de [AB]) et de rayon 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Différence",
+          "statement": "AB = 5. Détermine l'ensemble des M tels que MA² − MB² = 15.",
+          "hint": "2 × IH × 5 = 15.",
+          "solution": "IH = 1,5, du côté de B. C'est la perpendiculaire à (AB) passant par H.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Selon k",
+          "statement": "AB = 3. Discute selon k l'ensemble des M tels que 2MA² + MB² = k.",
+          "hint": "3MG² + 6 = k.",
+          "solution": "k < 6 : ensemble vide. k = 6 : le point G. k > 6 : cercle de centre G et de rayon √((k − 6)/3).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Fonctions : parité, périodicité et courbes associées",
+      "theme": "Analyse",
+      "summary": "Utiliser les symétries pour gagner du temps.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn tisserand répète le même motif tout le long du pagne. Il lui suffit de connaître **un** motif. Une fonction périodique, c'est pareil.\n\n## 1. Parité\n\nD_f doit être **symétrique** par rapport à 0.\n\n- **Paire** : f(−x) = f(x). Courbe symétrique par rapport à l'**axe des ordonnées** (repère orthogonal).\n- **Impaire** : f(−x) = −f(x). Courbe symétrique par rapport à l'**origine**.\n\nx² + 1, |x|, cos sont paires. x³, 1/x, sin sont impaires. x² + x n'est ni l'une ni l'autre.\n\n## 2. Périodicité\n\nf est **périodique** de période p > 0 si, pour tout x de D_f, x + p ∈ D_f et **f(x + p) = f(x)**. On trace la courbe sur un intervalle de longueur p, puis on **translate**.\n\ncos et sin : 2π. tan : π.\n\n## 3. Axe et centre de symétrie\n\n- La droite **x = a** est **axe de symétrie** si f(a + h) = f(a − h).\n- Le point **Ω(a ; b)** est **centre de symétrie** si f(a + h) + f(a − h) = 2b.\n\n**Exemple 1.** f(x) = x² − 4x + 1. f(2 + h) = h² − 3 = f(2 − h) : axe x = 2.\n\n**Exemple 2.** f(x) = (2x + 1)/(x − 1). f(1 + h) = 2 + 3/h et f(1 − h) = 2 − 3/h. Somme : 4 = 2 × 2. Centre **Ω(1 ; 2)**.\n\n## 4. Courbes associées\n\nÀ partir de la courbe (C) de f :\n\n- **−f(x)** : symétrie par rapport à l'axe des **abscisses**\n- **f(−x)** : symétrie par rapport à l'axe des **ordonnées**\n- **f(x − a) + b** : translation de vecteur **(a ; b)**\n- **|f(x)|** : on garde la partie au-dessus de l'axe des abscisses, on retourne la partie du dessous\n\n![La courbe de x² − 4 et celle de sa valeur absolue](/cours/maths-1re-cd/valeur-absolue.svg)\n\n## 5. Réduire l'ensemble d'étude\n\n- f paire ou impaire : on étudie f sur D_f ∩ [0 ; +∞[.\n- f périodique de période p : sur un intervalle de longueur p.\n- Les deux : sur [0 ; p/2].\n\n## À retenir\n\n- Paire : axe. Impaire : centre O.\n- f(x − a) décale vers la **droite** si a > 0.",
+      "exercises": [
+        {
+          "title": "Parité",
+          "statement": "Étudie la parité de : a) x³ − x ; b) x² + |x| ; c) x² + x.",
+          "hint": "Calcule f(−x).",
+          "solution": "a) Impaire ; b) paire ; c) ni paire ni impaire : f(1) = 2 et f(−1) = 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Explique comment tracer, à partir de y = x² : a) y = (x − 2)² + 3 ; b) y = −x² ; c) y = |x² − 4|.",
+          "hint": "Translation, symétrie, retournement.",
+          "solution": "a) Translation de vecteur (2 ; 3). b) Symétrie d'axe des abscisses. c) Translation de vecteur (0 ; −4), puis on retourne vers le haut la partie située entre −2 et 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Centre",
+          "statement": "Montre que Ω(1 ; −1) est centre de symétrie de la courbe de f(x) = x³ − 3x² + 1.",
+          "hint": "Développe f(1 + h).",
+          "solution": "f(1 + h) = h³ − 3h − 1. f(1 − h) = −h³ + 3h − 1. Somme : −2 = 2 × (−1).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Trigonométrie : formules d'addition",
+      "theme": "Trigonométrie",
+      "summary": "Addition, duplication et transformation de a cos x + b sin x.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\ncos(60° − 45°) vaut-il cos 60° − cos 45° ? Non : le premier vaut environ 0,97, le second environ −0,21. Il faut une vraie formule.\n\n## 1. Rappel\n\n- Mesures d'un angle orienté : α + 2kπ. Mesure principale : dans ]−π ; π].\n- **Chasles** : (u, v) + (v, w) = (u, w).\n- cos²x + sin²x = 1.\n\n## 2. Formules d'addition\n\n- **cos(a − b) = cos a cos b + sin a sin b**\n- **cos(a + b) = cos a cos b − sin a sin b**\n- **sin(a + b) = sin a cos b + cos a sin b**\n- **sin(a − b) = sin a cos b − cos a sin b**\n- **tan(a + b) = (tan a + tan b)/(1 − tan a tan b)**, quand tout est défini\n\n**D'où viennent-elles ?** On place sur le cercle trigonométrique A(cos a ; sin a) et B(cos b ; sin b). Le produit scalaire vecteur OA · vecteur OB vaut cos(a − b) d'après la définition, et cos a cos b + sin a sin b d'après les coordonnées.\n\n**Exemple.** cos(π/12) = cos(π/3 − π/4) = ½ × √2/2 + √3/2 × √2/2 = **(√2 + √6)/4**.\n\n## 3. Formules de duplication\n\n- **cos 2a = cos²a − sin²a = 2cos²a − 1 = 1 − 2sin²a**\n- **sin 2a = 2 sin a cos a**\n\nOn en tire les formules de **linéarisation** :\n\n- **cos²a = (1 + cos 2a)/2** et **sin²a = (1 − cos 2a)/2**\n\n**Exemple.** cos²(π/8) = (1 + √2/2)/2 = (2 + √2)/4. Comme cos(π/8) > 0 : cos(π/8) = √(2 + √2)/2.\n\n## 4. Transformer a cos x + b sin x\n\nPour (a ; b) ≠ (0 ; 0), on pose **r = √(a² + b²)** et φ tel que cos φ = a/r et sin φ = b/r :\n\n**a cos x + b sin x = r cos(x − φ)**\n\n**Exemple.** √3 cos x + sin x : r = 2, cos φ = √3/2, sin φ = ½, φ = π/6. Donc **2 cos(x − π/6)**.\n\nL'expression est donc toujours comprise entre −r et r.\n\n## À retenir\n\n- cos(a + b) : le signe change. sin(a + b) : le signe reste.\n- sin 2a = 2 sin a cos a.",
+      "exercises": [
+        {
+          "title": "Valeur exacte",
+          "statement": "Calcule sin(7π/12), en remarquant que 7π/12 = π/3 + π/4.",
+          "hint": "sin(a + b).",
+          "solution": "√3/2 × √2/2 + ½ × √2/2 = (√6 + √2)/4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Duplication",
+          "statement": "a ∈ ]0 ; π/2[ et sin a = 3/5. Calcule cos a, sin 2a et cos 2a.",
+          "hint": "cos a > 0.",
+          "solution": "cos a = 4/5 ; sin 2a = 24/25 ; cos 2a = 1 − 18/25 = 7/25.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Écris cos x − sin x sous la forme r cos(x − φ). Déduis-en le maximum de cette expression et une valeur de x où il est atteint.",
+          "hint": "a = 1, b = −1.",
+          "solution": "r = √2, cos φ = √2/2, sin φ = −√2/2, φ = −π/4. cos x − sin x = √2 cos(x + π/4). Maximum √2, atteint pour x = −π/4.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Équations et inéquations trigonométriques",
+      "theme": "Trigonométrie",
+      "summary": "Résoudre avec le cercle.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nÀ quelles heures la marée atteint-elle 2 mètres ? Comme elle est périodique, il y a une **infinité** de réponses, réparties régulièrement.\n\n## 1. Les trois équations de base\n\n- **cos x = cos a** : x = a + 2kπ **ou** x = −a + 2kπ\n- **sin x = sin a** : x = a + 2kπ **ou** x = π − a + 2kπ\n- **tan x = tan a** : x = a + **kπ**\n\navec k ∈ ℤ. Si |m| > 1, cos x = m et sin x = m n'ont **pas** de solution.\n\n**Exemple.** 2cos x − 1 = 0 : cos x = ½ = cos π/3. x = ±π/3 + 2kπ. Dans ]−π ; π] : −π/3 et π/3.\n\n## 2. Équations du type cos(ax + b) = m\n\ncos 2x = √2/2 : 2x = ±π/4 + 2kπ, donc x = ±π/8 + **kπ**. On divise **tout** par 2, y compris 2kπ.\n\n## 3. Inéquations\n\nOn dessine le cercle, on place la droite x = m (cosinus) ou y = m (sinus), et on lit l'arc.\n\n![Solutions de sin x ≥ 1/2 sur le cercle trigonométrique](/cours/maths-1re-cd/inequation-sin.svg)\n\nDans ]−π ; π] :\n\n- **sin x ≥ ½** : [π/6 ; 5π/6]\n- **cos x < ½** : ]−π ; −π/3[ ∪ ]π/3 ; π]\n- **tan x ≤ 1**, sur ]−π/2 ; π/2[ : ]−π/2 ; π/4]\n\nSur ℝ, on ajoute 2kπ (ou kπ pour la tangente) aux bornes.\n\n## 4. Se ramener à une équation de base\n\n- **Second degré** : 2cos²x − 3cos x + 1 = 0. On pose X = cos x, |X| ≤ 1 : X = 1 ou X = ½. x = 2kπ ou x = ±π/3 + 2kπ.\n- **a cos x + b sin x = c** : on transforme en r cos(x − φ) = c. Il y a des solutions si **|c| ≤ r**.\n- **cos x = sin x** : cos x = cos(π/2 − x), donc x = π/4 + kπ.\n\n## À retenir\n\n- Cosinus : ± a. Sinus : a et π − a. Tangente : modulo π.\n- Le cercle évite les oublis.",
+      "exercises": [
+        {
+          "title": "Sinus",
+          "statement": "Résous sin x = −√3/2 dans ]−π ; π].",
+          "hint": "sin(−π/3).",
+          "solution": "−π/3 et −2π/3 (car π + π/3 = 4π/3, de mesure principale −2π/3).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Cosinus de 2x",
+          "statement": "Donne les solutions de cos 2x = √2/2 dans ]−π ; π].",
+          "hint": "x = ±π/8 + kπ.",
+          "solution": "−7π/8 ; −π/8 ; π/8 ; 7π/8.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Combinaison",
+          "statement": "Résous dans ℝ : √3 cos x + sin x = 1.",
+          "hint": "2cos(x − π/6) = 1.",
+          "solution": "cos(x − π/6) = ½ : x − π/6 = ±π/3 + 2kπ. x = π/2 + 2kπ ou x = −π/6 + 2kπ.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Limites",
+      "theme": "Analyse",
+      "summary": "Limites de référence, opérations et formes indéterminées.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nCalcule 1/x pour x = 0,1 ; 0,01 ; 0,001. Le résultat grandit sans fin. On dit que 1/x **tend vers** +∞ quand x tend vers 0 par valeurs positives.\n\n## 1. L'idée\n\n**lim f(x) = ℓ quand x → a** signifie que f(x) est aussi proche de ℓ que l'on veut, pourvu que x soit assez proche de a.\n\n- **Limite à droite** : x → a⁺ (x > a). **À gauche** : x → a⁻.\n- Si f est définie des deux côtés de a, elle a une limite en a quand les deux limites sont égales.\n\n## 2. Limites de référence\n\n- xⁿ → 0 quand x → 0 (n ≥ 1) ; √|x| → 0 ; sin x → 0\n- 1/x → +∞ en 0⁺ et −∞ en 0⁻ ; 1/x² → +∞ en 0\n- quand x → +∞ : x, x², x³, √x → +∞ ; 1/xⁿ → 0\n- quand x → −∞ : x² → +∞ ; x³ → −∞ ; 1/xⁿ → 0\n- **sin x/x → 1** et **(cos x − 1)/x → 0** quand x → 0\n\n**1/(x − a)ⁿ** en a : n pair, +∞ des deux côtés ; n impair, +∞ à droite et −∞ à gauche.\n\n## 3. Opérations\n\nPour les limites finies, on additionne, on multiplie, on divise (si le dénominateur ne tend pas vers 0). De plus :\n\n- ℓ ≠ 0 sur 0 : limite infinie, dont on cherche le **signe** ;\n- ℓ sur ∞ : 0.\n\n**Formes indéterminées : ∞ − ∞ ; 0 × ∞ ; ∞/∞ ; 0/0.** Il faut transformer l'écriture.\n\n## 4. Lever une indétermination\n\n- **Polynôme à l'infini** : on garde le terme de plus haut degré. −2x³ + 5x² → −∞ en +∞.\n- **Fraction rationnelle à l'infini** : quotient des termes de plus haut degré. (3x² − 1)/(2x² + x) → 3/2.\n- **0/0 avec des polynômes** : on factorise. (x² − 4)/(x − 2) = x + 2 → **4** en 2.\n- **0/0 avec une racine** : expression conjuguée. (√(x + 1) − 1)/x = 1/(√(x + 1) + 1) → **½** en 0.\n- **Avec sinus** : sin 3x/x = 3 × sin 3x/(3x) → **3**.\n\n## 5. Comparaison\n\nSi |f(x) − ℓ| ≤ k|g(x)| près de a et g(x) → 0, alors f(x) → ℓ.\n\n**Exemple.** |x sin(1/x)| ≤ |x|, donc x sin(1/x) → 0 en 0.\n\n## À retenir\n\n- À l'infini : termes de plus haut degré.\n- 0/0 : factoriser ou conjuguer.",
+      "exercises": [
+        {
+          "title": "À l'infini",
+          "statement": "Limites en +∞ : a) −x² + 100x ; b) (5x − 1)/(2x + 3) ; c) (x + 1)/(x² + 4).",
+          "hint": "Plus haut degré.",
+          "solution": "a) −∞ ; b) 5/2 ; c) 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "En un point",
+          "statement": "Calcule la limite en 2 de (x² + x − 6)/(x − 2), et les limites à gauche et à droite en 1 de 3/(x − 1).",
+          "hint": "x² + x − 6 = (x − 2)(x + 3).",
+          "solution": "5. À gauche de 1 : −∞ ; à droite : +∞.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conjuguée",
+          "statement": "Calcule : a) la limite en 0 de (√(x + 4) − 2)/x ; b) la limite en +∞ de √(x² + x) − x.",
+          "hint": "Multiplie par l'expression conjuguée.",
+          "solution": "a) 1/(√(x + 4) + 2) → ¼. b) x/(√(x² + x) + x) = 1/(√(1 + 1/x) + 1) → ½.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Asymptotes et continuité",
+      "theme": "Analyse",
+      "summary": "Droites limites, continuité en un point et prolongement.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nPeut-on tracer la courbe sans lever le crayon ? Si oui, la fonction est **continue**.\n\n## 1. Asymptotes\n\n- **Verticale x = a** : f(x) → ±∞ quand x → a (d'un côté au moins).\n- **Horizontale y = b** : f(x) → b quand x → ±∞.\n- **Oblique y = ax + b** : **f(x) − (ax + b) → 0** quand x → ±∞.\n\n**Position.** Le signe de f(x) − (ax + b) dit si la courbe est au-dessus ou en dessous.\n\n**Exemple.** f(x) = (2x² − 3x + 2)/(x − 1). On vérifie : (2x − 1)(x − 1) + 1 = 2x² − 3x + 2, donc **f(x) = 2x − 1 + 1/(x − 1)**.\n\n- x = 1 est asymptote verticale.\n- f(x) − (2x − 1) = 1/(x − 1) → 0 : y = 2x − 1 est asymptote oblique.\n- Courbe au-dessus pour x > 1, en dessous pour x < 1.\n\n## 2. Continuité en un point\n\nf est **continue en a** si a ∈ D_f et **lim f(x) = f(a)** quand x → a.\n\n- **À droite** : limite à droite égale à f(a). **À gauche** : de même.\n- f est continue en a si elle l'est à gauche **et** à droite.\n\nLes polynômes, les fractions rationnelles, √x, |x|, cos et sin sont continus sur les intervalles où ils sont définis (√x l'est à droite en 0).\n\n**Exemple.** f(x) = x + 1 si x < 2 ; f(x) = x² − 1 si x ≥ 2. Limite à gauche : 3. f(2) = 3, limite à droite : 3. f est continue en 2.\n\n**Contre-exemple.** La partie entière E(x) n'est pas continue en 3 : limite à gauche 2, E(3) = 3. La courbe **saute**.\n\n## 3. Prolongement par continuité\n\nSi f n'est pas définie en a mais a une limite **finie** ℓ, on pose g(a) = ℓ et g(x) = f(x) ailleurs. g est le **prolongement par continuité** de f en a.\n\n**Exemple.** f(x) = (x² − 4)/(x − 2) n'est pas définie en 2, mais f(x) → 4. On pose g(2) = 4.\n\nsin x/x se prolonge en 0 par la valeur 1. 1/x ne se prolonge pas en 0.\n\n## À retenir\n\n- Oblique : la différence tend vers 0.\n- Continue en a : limite = valeur.",
+      "exercises": [
+        {
+          "title": "Asymptotes",
+          "statement": "Donne les asymptotes de la courbe de f(x) = (3x − 1)/(x + 2).",
+          "hint": "Une verticale et une horizontale.",
+          "solution": "x = −2 et y = 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver a",
+          "statement": "f(x) = ax + 1 si x ≤ 1 ; f(x) = x² + 2 si x > 1. Trouve a pour que f soit continue en 1.",
+          "hint": "a + 1 = 3.",
+          "solution": "a = 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Oblique",
+          "statement": "f(x) = (x² + x − 1)/(x + 2). Montre que y = x − 1 est asymptote à la courbe, et étudie la position relative.",
+          "hint": "Calcule f(x) − (x − 1).",
+          "solution": "f(x) − (x − 1) = [x² + x − 1 − (x² + x − 2)]/(x + 2) = 1/(x + 2) → 0 à l'infini. Courbe au-dessus si x > −2, en dessous si x < −2.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Nombre dérivé et tangente",
+      "theme": "Analyse",
+      "summary": "Du taux de variation à la tangente.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nLe compteur d'une moto donne la vitesse **à l'instant même**. Pourtant, une vitesse se calcule sur une durée. Comment passer de l'une à l'autre ? Avec une limite.\n\n## 1. Le nombre dérivé\n\n**Taux de variation** entre a et a + h : [f(a + h) − f(a)]/h. C'est la pente de la **sécante**.\n\nSi ce taux a une limite **finie** quand h → 0, f est **dérivable en a** et cette limite est le **nombre dérivé f'(a)**.\n\n**Exemple.** f(x) = x². [(a + h)² − a²]/h = 2a + h → **2a**. Donc f'(3) = 6.\n\n## 2. La tangente\n\nf'(a) est la **pente de la tangente** à la courbe au point d'abscisse a :\n\n**y = f'(a)(x − a) + f(a)**\n\n![Sécante et tangente à la courbe de x²](/cours/maths-1re-cd/tangente.svg)\n\n**Exemple.** f(x) = x² en 1 : y = 2(x − 1) + 1 = **2x − 1**.\n\n**Lire sur un graphique** : la pente de la tangente est « ce dont on monte quand on avance de 1 ». Tangente horizontale : f'(a) = 0.\n\n## 3. Dérivabilité à gauche et à droite\n\nf est dérivable en a si les limites à gauche et à droite du taux sont finies et **égales**.\n\n**|x| en 0.** À droite : h/h = 1. À gauche : −h/h = −1. f n'est **pas** dérivable en 0. La courbe a deux **demi-tangentes** : c'est un point **anguleux**.\n\n**√x en 0.** √h/h = 1/√h → +∞. Pas dérivable en 0 : demi-tangente **verticale**.\n\n## 4. Lien avec la continuité\n\nSi f est **dérivable** en a, alors f est **continue** en a. La réciproque est **fausse** : |x| est continue en 0, mais pas dérivable.\n\n## 5. Interprétation\n\nSi x(t) est la position, x'(t) est la **vitesse instantanée**. Pour x(t) = 5t², la vitesse à t = 3 s est 30 m/s.\n\n## À retenir\n\n- f'(a) : limite du taux, pente de la tangente.\n- Dérivable entraîne continue, pas l'inverse.",
+      "exercises": [
+        {
+          "title": "Tangente",
+          "statement": "f(x) = x² − 3x. Calcule f'(2) avec le taux de variation, puis l'équation de la tangente.",
+          "hint": "[f(2 + h) − f(2)]/h = 1 + h.",
+          "solution": "f'(2) = 1, f(2) = −2 : y = x − 4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Point anguleux",
+          "statement": "f(x) = |x − 2| + 1. Étudie la dérivabilité en 2 et donne les demi-tangentes.",
+          "hint": "À droite, f(x) = x − 1.",
+          "solution": "À droite : 1. À gauche : −1. Non dérivable. Demi-tangentes portées par y = x − 1 (x ≥ 2) et y = −x + 3 (x ≤ 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tangentes par un point",
+          "statement": "Trouve les tangentes à la courbe de x² qui passent par P(0 ; −4).",
+          "hint": "Tangente en a : y = 2ax − a².",
+          "solution": "−a² = −4, a = 2 ou a = −2. y = 4x − 4 et y = −4x − 4.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Calcul de dérivées et variations",
+      "theme": "Analyse",
+      "summary": "Formules, sens de variation et optimisation.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nDans un carton carré de 30 cm de côté, on découpe quatre petits carrés aux coins pour plier une boîte. Quelle découpe donne la plus grande boîte ?\n\n## 1. Dérivées usuelles\n\n- a (constante) → **0** ; x → **1**\n- xⁿ → **n xⁿ⁻¹**\n- 1/x → **−1/x²** ; 1/xⁿ → −n/xⁿ⁺¹\n- √x → **1/(2√x)**, sur ]0 ; +∞[\n- sin x → **cos x** ; cos x → **−sin x**\n- tan x → **1 + tan²x = 1/cos²x**\n\n## 2. Opérations\n\n- (u + v)' = u' + v' ; (αu)' = αu'\n- **(uv)' = u'v + uv'**\n- **(1/v)' = −v'/v²** ; **(u/v)' = (u'v − uv')/v²**\n- **(uⁿ)' = n u' uⁿ⁻¹**\n- **(√u)' = u'/(2√u)**, si u > 0\n- [u(ax + b)]' = **a u'(ax + b)**\n\n**Exemples**\n\n- (x³ − 4x + 1)' = 3x² − 4\n- [(2x + 1)/(x − 3)]' = [2(x − 3) − (2x + 1)]/(x − 3)² = −7/(x − 3)²\n- [(3x − 1)⁴]' = 12(3x − 1)³\n- [√(x² + 1)]' = x/√(x² + 1)\n- [sin(2x + 1)]' = 2cos(2x + 1)\n\n## 3. Dérivée et variations\n\nSur un **intervalle** I :\n\n- f' > 0 (sauf en quelques points où elle est nulle) : f **strictement croissante**\n- f' < 0 : strictement décroissante\n- f' = 0 partout : f constante\n\n**Extremum relatif** en x₀ : f' s'annule en x₀ **en changeant de signe**.\n\n**Attention.** Pour x³, f'(0) = 0, mais f' ne change pas de signe : pas d'extremum.\n\n## 4. Optimiser\n\n**La boîte.** Découpe x, avec 0 < x < 15. V(x) = x(30 − 2x)².\n\nV'(x) = (30 − 2x)² − 4x(30 − 2x) = (30 − 2x)(30 − 6x).\n\nSur ]0 ; 15[, V' s'annule en 5, en passant de + à −. Maximum pour **x = 5 cm** : V = 5 × 20² = **2 000 cm³**.\n\n**Méthode** : choisir l'inconnue et son intervalle, exprimer la quantité, dériver, dresser le tableau, conclure par une phrase.\n\n## À retenir\n\n- Quotient : u'v **moins** uv', sur v².\n- Signe de f' : sens de variation de f.",
+      "exercises": [
+        {
+          "title": "Dériver",
+          "statement": "a) 2x³ − 5x² + 7 ; b) 1/x + √x ; c) x sin x.",
+          "hint": "c) est un produit.",
+          "solution": "a) 6x² − 10x ; b) −1/x² + 1/(2√x) ; c) sin x + x cos x.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Variations",
+          "statement": "Étudie les variations de f(x) = x³ − 3x² + 1.",
+          "hint": "f'(x) = 3x(x − 2).",
+          "solution": "Croissante sur ]−∞ ; 0], décroissante sur [0 ; 2], croissante sur [2 ; +∞[. Maximum relatif 1 en 0, minimum relatif −3 en 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La boîte de conserve",
+          "statement": "Une boîte cylindrique doit contenir 1 000 cm³. Quel rayon r demande le moins de métal ? Compare alors la hauteur et le diamètre.",
+          "hint": "S(r) = 2πr² + 2 000/r.",
+          "solution": "S'(r) = 4πr − 2 000/r² = 0 donne r³ = 500/π, r ≈ 5,42 cm. S' est négative avant, positive après : minimum. h = 1 000/(πr²) ≈ 10,84 cm : la hauteur est égale au diamètre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Étude de fonctions polynômes et rationnelles",
+      "theme": "Analyse",
+      "summary": "Du calcul au tracé complet.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nÉtudier une fonction, c'est enquêter : où existe-t-elle, que fait-elle au bord, où monte-t-elle ? À la fin, on dresse son portrait : sa **courbe**.\n\n## 1. Le plan d'étude\n\n1. Ensemble de définition ; parité, période.\n2. **Limites** aux bornes ; asymptotes.\n3. **Dérivée** et son signe.\n4. **Tableau de variation**.\n5. Points particuliers : intersections avec les axes, tangentes.\n6. **Tracé** : asymptotes d'abord, puis les points, puis la courbe.\n\n## 2. Un polynôme : f(x) = x³ − 3x + 2\n\n- Définie sur ℝ. Limites : −∞ en −∞, +∞ en +∞.\n- f'(x) = 3(x − 1)(x + 1).\n- Croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante ensuite. f(−1) = 4, f(1) = 0.\n- f(x) = (x − 1)²(x + 2) : elle coupe l'axe en −2 et le touche en 1.\n- Centre de symétrie : (0 ; 2). Tangente en ce point : y = −3x + 2.\n\n## 3. Une fonction rationnelle : f(x) = (x² − x + 1)/(x − 1)\n\n- D = ℝ∖{1}. On vérifie : **f(x) = x + 1/(x − 1)**.\n- En 1 : −∞ à gauche, +∞ à droite. Asymptote **x = 1**.\n- À l'infini : f(x) − x → 0. Asymptote oblique **y = x**. Courbe au-dessus si x > 1.\n- f'(x) = 1 − 1/(x − 1)² = **x(x − 2)/(x − 1)²**\n- Croissante sur ]−∞ ; 0], décroissante sur [0 ; 1[ et sur ]1 ; 2], croissante sur [2 ; +∞[.\n- Maximum relatif −1 en 0, minimum relatif 3 en 2.\n- Centre de symétrie : **Ω(1 ; 1)**, point commun aux asymptotes.\n\n![Courbe de x + 1/(x − 1) avec ses asymptotes](/cours/maths-1re-cd/rationnelle.svg)\n\n## 4. Utiliser la courbe\n\n- **Nombre de solutions de f(x) = m** : on coupe la courbe par la droite horizontale y = m. Pour f(x) = x + 1/(x − 1) : aucune si −1 < m < 3 ; une si m = −1 ou m = 3 ; deux sinon.\n- **Intersection avec une droite** : on résout f(x) = ax + b.\n- **Position relative** : signe de f(x) − g(x).\n\n**Fonction définie par morceaux** : on étudie chaque morceau, puis la continuité et la dérivabilité au raccord.\n\n## À retenir\n\n- Toujours vérifier que le tableau et la courbe disent la même chose.\n- Les asymptotes se tracent en premier.",
+      "exercises": [
+        {
+          "title": "Homographique",
+          "statement": "Étudie f(x) = (2x − 1)/(x + 1) : définition, asymptotes, dérivée, variations.",
+          "hint": "f'(x) = 3/(x + 1)².",
+          "solution": "ℝ∖{−1} ; x = −1 et y = 2 ; f' > 0 : croissante sur ]−∞ ; −1[ et sur ]−1 ; +∞[.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Discuter",
+          "statement": "Discute, selon m, le nombre de solutions de x³ − 3x = m.",
+          "hint": "Maximum 2 en −1, minimum −2 en 1.",
+          "solution": "m < −2 ou m > 2 : une solution. m = 2 ou m = −2 : deux. −2 < m < 2 : trois.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude complète",
+          "statement": "f(x) = x + 4/x. Donne la parité, les asymptotes, les variations, puis les points communs avec la droite y = 2x − 3.",
+          "hint": "f'(x) = (x² − 4)/x².",
+          "solution": "Impaire. Asymptotes x = 0 et y = x. Croissante sur ]−∞ ; −2], décroissante sur [−2 ; 0[ et ]0 ; 2], croissante sur [2 ; +∞[ ; maximum relatif −4 en −2, minimum relatif 4 en 2. x + 4/x = 2x − 3 donne x² − 3x − 4 = 0 : points (4 ; 5) et (−1 ; −5).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Fonctions trigonométriques",
+      "theme": "Analyse",
+      "summary": "Courbes de sin, cos, tan et de leurs transformées.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nLe son d'un balafon, le courant de la maison, les marées : tous ces phénomènes ont des courbes en **vagues**.\n\n## 1. Les courbes de base\n\n![Courbes des fonctions sinus et cosinus](/cours/maths-1re-cd/sin-cos.svg)\n\n- **sin** : impaire, période 2π. Croissante sur [0 ; π/2], décroissante sur [π/2 ; π]. Dérivée : cos.\n- **cos** : paire, période 2π. Décroissante sur [0 ; π]. Dérivée : −sin.\n- **tan** : impaire, période π, définie pour x ≠ π/2 + kπ. Croissante sur ]−π/2 ; π/2[. Asymptotes verticales **x = π/2 + kπ**.\n\nLa courbe du cosinus est celle du sinus, translatée : cos x = sin(x + π/2).\n\n## 2. Fonctions α cos(ax + b) et α sin(ax + b)\n\n- **Période : T = 2π/|a|**\n- Valeurs comprises entre −|α| et |α| (**amplitude** |α|)\n- Dérivées : −aα sin(ax + b) et aα cos(ax + b)\n\n## 3. Exemple : f(x) = 2cos(2x − π/3)\n\n- Période **π**. On étudie sur un intervalle de longueur π.\n- f'(x) = −4 sin(2x − π/3).\n- Pour x ∈ [π/6 ; 2π/3], 2x − π/3 ∈ [0 ; π] : f' ≤ 0, f **décroît** de 2 à −2.\n- Pour x ∈ [2π/3 ; 7π/6], f croît de −2 à 2.\n- On répète par translations de vecteur π i.\n\n## 4. Modéliser\n\nHauteur d'eau dans un port : h(t) = 2 + 0,5 sin(πt/6), t en heures.\n\n- Période : 2π ÷ (π/6) = **12 h**.\n- Maximum 2,5 m quand sin = 1 : t = 3 h, puis 15 h.\n- Minimum 1,5 m : t = 9 h.\n\n## À retenir\n\n- Période : 2π/|a| ; π/|a| pour la tangente.\n- (cos)' = **−**sin.",
+      "exercises": [
+        {
+          "title": "Périodes",
+          "statement": "Donne la période de : a) sin 3x ; b) cos(x/2) ; c) tan 2x.",
+          "hint": "2π/|a| ou π/|a|.",
+          "solution": "a) 2π/3 ; b) 4π ; c) π/2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Étudier",
+          "statement": "Étudie f(x) = sin 2x sur [0 ; π/2], puis explique comment obtenir toute la courbe.",
+          "hint": "f'(x) = 2cos 2x.",
+          "solution": "Croissante sur [0 ; π/4] de 0 à 1, décroissante sur [π/4 ; π/2] de 1 à 0. f est impaire : symétrie de centre O, d'où [−π/2 ; π/2]. Période π : on translate.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le port",
+          "statement": "Avec h(t) = 2 + 0,5 sin(πt/6), un bateau a besoin de 2,25 m d'eau. Entre quelles heures peut-il entrer, pour t entre 0 et 12 ?",
+          "hint": "sin(πt/6) ≥ ½.",
+          "solution": "π/6 ≤ πt/6 ≤ 5π/6, donc 1 ≤ t ≤ 5 : entre 1 h et 5 h.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Droites et cercles",
+      "theme": "Géométrie du plan",
+      "summary": "Positions relatives, tangentes et représentation paramétrique.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nLe bras d'une fontaine tourne et arrose un disque. Un chemin droit traverse-t-il la zone, la frôle-t-il, passe-t-il à côté ?\n\n*Repère orthonormé.*\n\n## 1. Position d'une droite et d'un cercle\n\nCercle de centre Ω et de rayon r, droite (D), d = distance de Ω à (D).\n\n- **d > r** : aucun point commun.\n- **d = r** : un point, (D) est **tangente**.\n- **d < r** : deux points, (D) est **sécante**.\n\n**d = |ax₀ + by₀ + c|/√(a² + b²)**\n\n**Par le calcul** : on remplace y dans l'équation du cercle ; le discriminant donne le nombre de points.\n\n**Exemple.** x² + y² = 10 et x + y = 4. y = 4 − x : 2x² − 8x + 6 = 0, x = 1 ou 3. Points (1 ; 3) et (3 ; 1).\n\n## 2. Tangente en un point du cercle\n\nLa tangente en A est perpendiculaire au rayon : **vecteur AM · vecteur ΩA = 0**.\n\n**Exemple.** Ω(1 ; 2), A(4 ; 6), r = 5. vecteur ΩA (3 ; 4). 3(x − 4) + 4(y − 6) = 0 : **3x + 4y − 36 = 0**.\n\n## 3. Représentation paramétrique d'un cercle\n\nCentre Ω(α ; β), rayon r :\n\n**x = α + r cos θ ; y = β + r sin θ**, θ ∈ [0 ; 2π[\n\n**Retrouver l'équation.** x = 2 + 3cos θ et y = −1 + 3sin θ. Alors ((x − 2)/3)² + ((y + 1)/3)² = cos²θ + sin²θ = 1, soit (x − 2)² + (y + 1)² = 9.\n\nQuand θ = ωt, le point tourne à vitesse constante : c'est un mouvement circulaire uniforme.\n\n## 4. Cercle passant par trois points\n\nOn cherche x² + y² + ax + by + c = 0 et l'on remplace par les coordonnées des trois points : cela donne un système de trois équations.\n\n**Exemple.** O(0 ; 0), A(4 ; 0), B(0 ; 2). c = 0 ; 16 + 4a = 0 ; 4 + 2b = 0. a = −4, b = −2 : centre (2 ; 1), rayon √5.\n\n## À retenir\n\n- Comparer d et r.\n- Tangente perpendiculaire au rayon.",
+      "exercises": [
+        {
+          "title": "Paramétrer",
+          "statement": "Donne une représentation paramétrique du cercle (x + 1)² + (y − 3)² = 16.",
+          "hint": "Centre (−1 ; 3), rayon 4.",
+          "solution": "x = −1 + 4cos θ ; y = 3 + 4sin θ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Position",
+          "statement": "Étudie la position du cercle x² + y² − 2x − 3 = 0 et de la droite x − y + 5 = 0.",
+          "hint": "Centre (1 ; 0), rayon 2.",
+          "solution": "d = 6/√2 = 3√2 ≈ 4,24 > 2 : aucun point commun.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tangentes par un point",
+          "statement": "Trouve les tangentes au cercle x² + y² = 9 qui passent par P(5 ; 0).",
+          "hint": "y = m(x − 5), distance de O égale à 3.",
+          "solution": "|5m|/√(m² + 1) = 3, 25m² = 9m² + 9, m = ±¾. y = ¾(x − 5) et y = −¾(x − 5). La droite verticale x = 5 ne convient pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Homothéties : réciproque et composée",
+      "theme": "Applications du plan",
+      "summary": "Enchaîner des agrandissements.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn photocopie un plan à 200 %, puis la copie à 50 %. Retrouve-t-on l'original ? Oui pour la taille. Mais il a peut-être **bougé**.\n\n## 1. Rappel\n\nh(Ω, k) : vecteur ΩM' = k vecteur ΩM. Pour deux points : vecteur M'N' = k vecteur MN.\n\nExpression analytique : x' = kx + (1 − k)α ; y' = ky + (1 − k)β.\n\n**Reconnaître.** x' = kx + p ; y' = ky + q avec k ≠ 0 et k ≠ 1 est une homothétie de rapport k. Son centre est le point **invariant** : x = p/(1 − k), y = q/(1 − k).\n\n## 2. Réciproque\n\nLa réciproque de h(Ω, k) est l'homothétie de **même centre** et de rapport **1/k**.\n\n**Exemple.** x' = −2x + 6 ; y' = −2y + 3. Centre (2 ; 1), rapport −2. Réciproque : centre (2 ; 1), rapport −½.\n\n## 3. Composée de même centre\n\n**h(Ω, k') ∘ h(Ω, k) = h(Ω, kk')**\n\n- Si kk' = 1, c'est l'identité.\n- L'ordre n'a pas d'importance.\n\n**Exemple.** Centre Ω(1 ; 2), rapports 3 puis −2. Composée : rapport −6. x'' = −6x + 7 ; y'' = −6y + 14.\n\n## 4. Résoudre un problème\n\n**Deux cercles** de rayons différents r et r' sont toujours homothétiques : de rapport r'/r et de rapport −r'/r. Les centres de ces homothéties sont sur la droite des centres.\n\n**Trouver une homothétie** qui envoie A sur A' et B sur B' : le rapport est donné par vecteur A'B' = k vecteur AB.\n\n## À retenir\n\n- Réciproque : rapport 1/k.\n- Composer : on multiplie les rapports.",
+      "exercises": [
+        {
+          "title": "Même centre",
+          "statement": "Donne la composée des homothéties de centre O et de rapports −3 et ½, puis sa réciproque.",
+          "hint": "Multiplie.",
+          "solution": "Centre O, rapport −3/2. Réciproque : centre O, rapport −2/3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Reconnaître",
+          "statement": "Donne la nature et les éléments de : a) x' = 4x − 9 ; y' = 4y + 6 ; b) x' = x + 2 ; y' = y − 5.",
+          "hint": "Point invariant.",
+          "solution": "a) Homothétie de rapport 4, de centre (3 ; −2). b) Translation de vecteur (2 ; −5).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux cercles",
+          "statement": "Les cercles de centres O(0 ; 0) et O'(8 ; 0) ont pour rayons 2 et 6. Trouve les homothéties qui transforment le premier en le second.",
+          "hint": "Rapports 3 et −3.",
+          "solution": "k = 3 : 8 − x = 3(0 − x), x = −4 : centre (−4 ; 0). k = −3 : 8 − x = 3x, x = 2 : centre (2 ; 0).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Isométries",
+      "theme": "Applications du plan",
+      "summary": "Composées, classement et triangles isométriques.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nRegarde un pagne kente ou un carrelage : on y trouve des glissements, des tours et des reflets. Ce sont les trois familles de base des **isométries**.\n\n## 1. Définition\n\nUne **isométrie** conserve les **distances** : M'N' = MN. Elle conserve donc aussi l'alignement, le parallélisme, les angles géométriques et les aires.\n\n- **Déplacement** : conserve l'**orientation** des angles. Translations, rotations.\n- **Antidéplacement** (ou retournement) : la renverse. Symétries orthogonales.\n\n## 2. Réciproques\n\n- translation de vecteur u → translation de vecteur **−u**\n- rotation (Ω, α) → rotation (Ω, **−α**)\n- symétrie centrale ou orthogonale → **elle-même**\n\n## 3. Expression analytique d'une rotation de centre O\n\n**x' = x cos α − y sin α**\n\n**y' = x sin α + y cos α**\n\n**Exemple.** α = π/2 : (x ; y) → (−y ; x).\n\n## 4. Composées\n\n- **Deux translations** : translation de vecteur u + v.\n- **Deux rotations de même centre** : rotation d'angle α + α'.\n- **Deux symétries orthogonales** d'axes (D), puis (D') :\n  - axes **parallèles** : translation de vecteur **2 vecteur HH'**, où H ∈ (D) et (HH') est perpendiculaire aux axes, H' ∈ (D') ;\n  - axes **sécants** en Ω : rotation de centre Ω et d'angle **2(u, u')**, double de l'angle entre les axes.\n\n**Exemple.** Symétrie d'axe (Ox), puis d'axe y = x : (x ; y) → (x ; −y) → (−y ; x). C'est la rotation de centre O et d'angle π/2, le double de π/4.\n\n## 5. Triangles isométriques\n\nDeux triangles sont **isométriques** si leurs côtés ont les mêmes longueurs deux à deux. Il existe alors **une seule** isométrie qui transforme l'un en l'autre (sommet par sommet). **Critères** :\n\n1. trois côtés respectivement égaux ;\n2. un **angle** égal **compris** entre deux côtés égaux ;\n3. un **côté** égal compris entre deux angles égaux.\n\nTrois angles égaux ne suffisent pas : les triangles sont seulement semblables.\n\n## À retenir\n\n- Deux symétries : translation ou rotation.\n- Côté-angle-côté : l'angle doit être entre les côtés.",
+      "exercises": [
+        {
+          "title": "Rotation",
+          "statement": "Calcule l'image de A(2 ; 0), puis de B(0 ; 2), par la rotation de centre O et d'angle π/3.",
+          "hint": "cos π/3 = ½.",
+          "solution": "A'(1 ; √3) ; B'(−√3 ; 1).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux symétries",
+          "statement": "Détermine la composée des symétries d'axes x = 1, puis x = 4.",
+          "hint": "Axes parallèles, distants de 3.",
+          "solution": "x → 2 − x → 8 − (2 − x) = x + 6 : translation de vecteur (6 ; 0).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Triangle isocèle",
+          "statement": "ABC est isocèle en A. M ∈ [AB] et N ∈ [AC] avec AM = AN. Montre que BN = CM et que les angles ABN et ACM sont égaux.",
+          "hint": "Compare les triangles ABN et ACM.",
+          "solution": "AB = AC, AN = AM et l'angle A est commun : les triangles ABN et ACM sont isométriques (côté-angle-côté). Donc BN = CM et les angles ABN et ACM sont égaux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Suites : généralités et récurrence",
+      "theme": "Analyse",
+      "summary": "Définir, représenter, majorer et démontrer.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nDans un village, une rumeur double chaque jour. Le nombre de personnes informées forme une **suite** : 1, 2, 4, 8, 16…\n\n## 1. Définir une suite\n\nUne **suite** est une fonction de ℕ vers ℝ. Le terme d'indice n se note **uₙ**.\n\n- **Formule explicite** : uₙ = 3n − 1. On calcule directement u₁₀ = 29.\n- **Récurrence** : u₀ = 0 et uₙ₊₁ = 2uₙ + 1. On calcule de proche en proche : 0, 1, 3, 7, 15.\n\n**Représenter une suite récurrente uₙ₊₁ = f(uₙ).** On trace la courbe de f et la droite y = x. On part de u₀, on monte à la courbe, on va horizontalement à la droite, et on recommence.\n\n![Construction des termes d'une suite récurrente](/cours/maths-1re-cd/suite.svg)\n\n## 2. Sens de variation\n\n- **Croissante** : uₙ₊₁ ≥ uₙ pour tout n. **Décroissante** : uₙ₊₁ ≤ uₙ.\n\n**Méthodes**\n\n- signe de **uₙ₊₁ − uₙ** ;\n- si tous les termes sont strictement positifs, comparer **uₙ₊₁/uₙ** à 1 ;\n- si uₙ = f(n), utiliser les variations de f sur [0 ; +∞[.\n\n**Exemple.** uₙ = n/(n + 1) : uₙ₊₁ − uₙ = 1/[(n + 1)(n + 2)] > 0 : croissante.\n\n## 3. Majorant, minorant\n\n- **Majorée** par M : uₙ ≤ M pour tout n. **Minorée** par m : uₙ ≥ m.\n- **Bornée** : les deux.\n\nn/(n + 1) est minorée par 0 et majorée par 1.\n\n## 4. Raisonnement par récurrence\n\nPour prouver une propriété Pₙ pour tout n ≥ n₀ :\n\n1. **Initialisation** : on vérifie que P est vraie au rang n₀.\n2. **Hérédité** : on **suppose** Pₖ vraie pour un entier k, et l'on **démontre** Pₖ₊₁.\n3. **Conclusion**.\n\nC'est comme une file de dominos : le premier tombe, et chacun fait tomber le suivant. Les **deux** étapes sont indispensables.\n\n**Exemple.** u₀ = 0 et uₙ₊₁ = 2uₙ + 1. Montrons que uₙ = 2ⁿ − 1.\n\n- Initialisation : 2⁰ − 1 = 0 = u₀.\n- Hérédité : si uₖ = 2ᵏ − 1, alors uₖ₊₁ = 2(2ᵏ − 1) + 1 = 2ᵏ⁺¹ − 1.\n- Conclusion : uₙ = 2ⁿ − 1 pour tout n.\n\n## À retenir\n\n- Récurrence : on passe d'un terme au suivant.\n- Preuve par récurrence : initialisation **et** hérédité.",
+      "exercises": [
+        {
+          "title": "Premiers termes",
+          "statement": "Calcule les quatre premiers termes : a) uₙ = n² − n ; b) v₀ = 5, vₙ₊₁ = vₙ/2 + 1.",
+          "hint": "n = 0, 1, 2, 3.",
+          "solution": "a) 0 ; 0 ; 2 ; 6. b) 5 ; 3,5 ; 2,75 ; 2,375.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Variation",
+          "statement": "Étudie le sens de variation de uₙ = (2n + 1)/(n + 3) et montre qu'elle est majorée par 2.",
+          "hint": "2 − uₙ = 5/(n + 3).",
+          "solution": "uₙ = 2 − 5/(n + 3) < 2. Quand n augmente, 5/(n + 3) diminue : la suite est croissante et majorée par 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Récurrence",
+          "statement": "Démontre que, pour tout n ≥ 1, 1 + 2 + … + n = n(n + 1)/2.",
+          "hint": "Ajoute k + 1 aux deux membres.",
+          "solution": "n = 1 : 1 = 1 × 2/2. Si c'est vrai pour k : k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, formule au rang k + 1. Elle est donc vraie pour tout n ≥ 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Suites arithmétiques et géométriques, convergence",
+      "theme": "Analyse",
+      "summary": "Termes, sommes et limites.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nAfi met 2 000 FCFA de plus chaque mois dans sa tirelire. Kodjo voit son épargne augmenter de 5 % par an. L'une **ajoute**, l'autre **multiplie**.\n\n## 1. Suite arithmétique\n\n**uₙ₊₁ = uₙ + r** (r : raison)\n\n- **uₙ = u₀ + nr** et uₙ = uₚ + (n − p)r\n- r > 0 : croissante ; r < 0 : décroissante.\n- **Somme = nombre de termes × (premier + dernier)/2**\n\n**Démontrer** qu'une suite est arithmétique : uₙ₊₁ − uₙ est constant.\n\n**Exemple.** 1 + 2 + … + 100 = 100 × 101/2 = 5 050.\n\n## 2. Suite géométrique\n\n**uₙ₊₁ = q × uₙ** (q : raison)\n\n- **uₙ = u₀ × qⁿ** et uₙ = uₚ × qⁿ⁻ᵖ\n- **Somme = premier × (1 − q^N)/(1 − q)**, avec N le nombre de termes et q ≠ 1\n\n**Démontrer** : uₙ₊₁ = q × uₙ avec q constant (ou quotient constant si aucun terme n'est nul).\n\n**Exemple.** Épargne de 100 000 FCFA à 5 % par an, intérêts composés : uₙ = 100 000 × 1,05ⁿ. Après 10 ans : ≈ 162 889 FCFA.\n\n## 3. Convergence\n\nUne suite est **convergente** si uₙ a une limite **finie** quand n → +∞. Sinon, elle est **divergente**.\n\n- 1/n, 1/n², 1/√n → 0\n- arithmétique, r ≠ 0 : divergente\n- **qⁿ** :\n  - |q| < 1 : tend vers **0**\n  - q = 1 : constante\n  - q > 1 : tend vers +∞\n  - q ≤ −1 : pas de limite\n\n**Comparaison.** Si |uₙ − ℓ| ≤ vₙ et vₙ → 0, alors uₙ → ℓ.\n\n## 4. Suite uₙ₊₁ = auₙ + b (a ≠ 1)\n\n**Exemple.** u₀ = 10 et uₙ₊₁ = 0,5uₙ + 3.\n\n1. Point fixe : ℓ = 0,5ℓ + 3, donc ℓ = 6.\n2. On pose **vₙ = uₙ − 6**. vₙ₊₁ = 0,5uₙ + 3 − 6 = 0,5(uₙ − 6) = 0,5vₙ : géométrique de raison 0,5, v₀ = 4.\n3. uₙ = 6 + 4 × 0,5ⁿ, qui tend vers **6**.\n\n## 5. Application\n\nUn étang perd 20 % de ses poissons par an, et l'on en ajoute 300. pₙ₊₁ = 0,8pₙ + 300. Point fixe : 1 500. La population tend vers **1 500**, quel que soit le départ.\n\n## À retenir\n\n- Arithmétique : on ajoute r. Géométrique : on multiplie par q.\n- qⁿ → 0 si |q| < 1.",
+      "exercises": [
+        {
+          "title": "Arithmétique",
+          "statement": "u₀ = 5 et r = 3. Calcule u₁₀ et u₀ + u₁ + … + u₁₀.",
+          "hint": "11 termes.",
+          "solution": "u₁₀ = 35. Somme : 11 × 40/2 = 220.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Géométrique",
+          "statement": "u₁ = 2 et q = 3. Calcule u₅ et la somme u₁ + … + u₅. La suite converge-t-elle ?",
+          "hint": "u₅ = 2 × 3⁴.",
+          "solution": "u₅ = 162. Somme : 2 × (1 − 3⁵)/(1 − 3) = 242. Elle diverge (q > 1).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le médicament",
+          "statement": "Un corps élimine 40 % d'un médicament entre deux prises, et chaque prise en ajoute 100 mg. u₀ = 100. Écris uₙ₊₁, trouve la limite et interprète.",
+          "hint": "uₙ₊₁ = 0,6uₙ + 100.",
+          "solution": "Point fixe : 250. vₙ = uₙ − 250 est géométrique de raison 0,6, v₀ = −150. uₙ = 250 − 150 × 0,6ⁿ → 250. La quantité présente juste après une prise se stabilise à 250 mg, sans jamais les dépasser.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Orthogonalité dans l'espace",
+      "theme": "Géométrie de l'espace",
+      "summary": "Droites et plans perpendiculaires.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nComment un maçon vérifie-t-il qu'un poteau est bien vertical ? Il place son équerre dans **deux** directions différentes. Une seule ne suffit pas.\n\n## 1. Droites orthogonales\n\nDeux droites sont **orthogonales** si leurs parallèles menées par un même point sont perpendiculaires. Elles peuvent donc ne pas se couper.\n\n**Dans un cube ABCDEFGH** (E au-dessus de A, F de B, G de C, H de D) : (AE) et (BC) sont orthogonales, sans être sécantes.\n\n- Si deux droites sont parallèles, toute droite orthogonale à l'une l'est à l'autre.\n- **Attention** : dans l'espace, deux droites orthogonales à une même troisième ne sont pas forcément parallèles.\n\n## 2. Droite perpendiculaire à un plan\n\n(d) ⊥ (P) si (d) est orthogonale à **toutes** les droites de (P).\n\n**Théorème.** Il suffit que (d) soit orthogonale à **deux droites sécantes** de (P).\n\n- Par un point passe une seule perpendiculaire à un plan, et un seul plan perpendiculaire à une droite.\n- Deux droites perpendiculaires au même plan sont **parallèles**.\n- Deux plans perpendiculaires à la même droite sont **parallèles**.\n\n**Méthode clé.** Pour prouver que deux droites sont orthogonales, on montre que l'une est perpendiculaire à un plan qui **contient** l'autre.\n\n## 3. Plans perpendiculaires\n\n(P) ⊥ (Q) si l'un **contient une droite perpendiculaire** à l'autre.\n\n- Si deux plans **sécants** sont perpendiculaires à un troisième, leur droite commune l'est aussi.\n- **Attention** : deux plans perpendiculaires à un même troisième ne sont pas toujours parallèles (deux murs et le sol).\n\n## 4. Plan médiateur\n\nLe **plan médiateur** de [AB] est perpendiculaire à (AB) en son milieu. C'est l'ensemble des points à **égale distance** de A et de B.\n\n## 5. Exemple rédigé\n\nDans le cube, montrons que (BD) ⊥ (CE).\n\n1. (AE) ⊥ (ABC), donc (AE) est orthogonale à (BD).\n2. ABCD est un carré : (AC) ⊥ (BD).\n3. (AE) et (AC) sont deux droites sécantes du plan (ACE). Donc (BD) ⊥ (ACE).\n4. (CE) est contenue dans (ACE) : **(BD) et (CE) sont orthogonales**.\n\n## À retenir\n\n- Deux droites **sécantes** du plan suffisent.\n- Pour deux droites : passer par un plan.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Deux droites orthogonales sont sécantes. b) Deux droites perpendiculaires à un même plan sont parallèles. c) Deux plans perpendiculaires à un même plan sont parallèles.",
+          "hint": "Regarde les coins de la classe.",
+          "solution": "a) Faux ; b) vrai ; c) faux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le tétraèdre régulier",
+          "statement": "ABCD est un tétraèdre régulier et I est le milieu de [CD]. Montre que (CD) ⊥ (ABI), puis que (AB) et (CD) sont orthogonales.",
+          "hint": "ACD et BCD sont équilatéraux.",
+          "solution": "(AI) ⊥ (CD) et (BI) ⊥ (CD), médianes de triangles équilatéraux. (AI) et (BI) sont sécantes dans (ABI), donc (CD) ⊥ (ABI). (AB) est dans ce plan : (CD) est orthogonale à (AB).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quatre triangles rectangles",
+          "statement": "(SA) ⊥ (ABC) et ABC est rectangle en B. Montre que SBC est rectangle en B, puis que S, A, B, C sont sur une même sphère dont tu donneras le centre.",
+          "hint": "Montre que (BC) ⊥ (SAB).",
+          "solution": "(SA) ⊥ (ABC), donc (SA) est orthogonale à (BC). De plus (AB) ⊥ (BC). Donc (BC) ⊥ (SAB) et (BC) ⊥ (SB). SAC est rectangle en A et SBC en B, d'hypoténuse commune [SC] : A et B sont sur la sphère de diamètre [SC]. Le centre est le milieu de [SC].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "Séries statistiques doubles",
+      "theme": "Organisation des données",
+      "summary": "Nuage de points, ajustement et corrélation.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nQuand on révise plus, a-t-on de meilleures notes ? Pour chaque élève, on relève **deux** nombres. On obtient une **série double**.\n\n## 1. Tableau et nuage\n\n- Chaque individu a deux valeurs (xᵢ ; yᵢ). Le **nuage de points** les représente.\n- **Point moyen G(x̄ ; ȳ)**.\n- **Tableau à double entrée** : à la case (i, j), l'effectif des individus ayant xᵢ et yⱼ. Les totaux des lignes et des colonnes donnent les deux **séries marginales**.\n\n## 2. Exemple\n\nHeures de révision x : 1, 2, 3, 4, 5, 6. Notes y : 4, 5, 8, 9, 12, 13.\n\nx̄ = 3,5 ; ȳ = 8,5 : **G(3,5 ; 8,5)**.\n\n![Nuage de points et droite des moindres carrés](/cours/maths-1re-cd/nuage.svg)\n\n## 3. Méthode de Mayer\n\nOn range selon x, on coupe en deux groupes de même taille, on calcule leurs points moyens G₁ et G₂. La **droite (G₁G₂)** passe par G.\n\nG₁(2 ; 5,67) et G₂(5 ; 11,33) : y ≈ 1,89x + 1,89.\n\n## 4. Méthode des moindres carrés\n\n- **Variance** : V(x) = (1/n)Σxᵢ² − x̄²\n- **Covariance** : **cov(x, y) = (1/n)Σxᵢyᵢ − x̄ȳ**\n\n**Droite de régression de y en x : y = ax + b, avec a = cov(x, y)/V(x) et b = ȳ − a x̄**\n\nΣxy = 212, donc cov = 212/6 − 3,5 × 8,5 ≈ 5,58. V(x) = 91/6 − 12,25 ≈ 2,92. a ≈ 1,91 et b ≈ 1,80.\n\n**Prévoir.** Pour 8 h de révision : y ≈ 1,91 × 8 + 1,8 ≈ 17. Plus on s'éloigne des données, moins la prévision est sûre.\n\n## 5. Coefficient de corrélation\n\n**r = cov(x, y)/(σ(x) × σ(y))**, toujours entre −1 et 1.\n\n- |r| proche de 1 (souvent au-delà de 0,87) : forte corrélation, l'ajustement par une droite est justifié.\n- r > 0 : x et y varient dans le même sens ; r < 0 : en sens contraires.\n\nIci V(y) ≈ 10,92, donc r ≈ 5,58/√(2,92 × 10,92) ≈ **0,99**.\n\n**Attention.** Une corrélation n'est **pas** une preuve de cause.\n\n## À retenir\n\n- Toute droite d'ajustement de ce cours passe par G.\n- a = covariance ÷ variance de x.",
+      "exercises": [
+        {
+          "title": "Point moyen",
+          "statement": "x : 2, 4, 6, 8. y : 10, 14, 16, 20. Calcule G et la droite de Mayer.",
+          "hint": "Deux groupes de deux.",
+          "solution": "G(5 ; 15). G₁(3 ; 12), G₂(7 ; 18) : pente 1,5 ; y = 1,5x + 7,5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Moindres carrés",
+          "statement": "Avec les mêmes données, calcule cov(x, y), V(x), la droite de régression et r.",
+          "hint": "Σxy = 332 ; Σx² = 120 ; Σy² = 952.",
+          "solution": "cov = 83 − 75 = 8 ; V(x) = 5 ; a = 1,6 ; b = 7. V(y) = 238 − 225 = 13 ; r = 8/√65 ≈ 0,99.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Esprit critique",
+          "statement": "Sur dix ans, les ventes de glaces et les noyades ont un coefficient de corrélation de 0,95. Un journal conclut : « Les glaces provoquent des noyades. » Réponds-lui.",
+          "hint": "Cherche une troisième variable.",
+          "solution": "La corrélation montre que les deux varient ensemble, pas que l'une cause l'autre. Une cause commune est probable : la chaleur augmente à la fois les ventes de glaces et les baignades.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "Dénombrement",
+      "theme": "Organisation des données",
+      "summary": "p-uplets, arrangements, permutations et combinaisons.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\n12 équipes jouent un championnat. Combien de matchs s'il y a un seul match par paire ? L'ordre compte-t-il ? Tout est là.\n\n## 1. Ensembles\n\n- card(A ∪ B) = card A + card B − card(A ∩ B)\n- card(A × B) = card A × card B\n- card(complémentaire de A) = card E − card A\n\n## 2. Les modèles\n\nOn choisit p éléments parmi n.\n\n**p-uplets** : l'ordre compte, répétitions **permises**. **nᵖ**\n\n- Code à 4 chiffres : 10⁴ = 10 000.\n\n**Arrangements** : l'ordre compte, **sans** répétition. **Aₙᵖ = n(n − 1)…(n − p + 1) = n!/(n − p)!**\n\n- Podium de 3 parmi 8 coureurs : 8 × 7 × 6 = 336.\n\n**Permutations** : on range **tous** les éléments. **n! = n × (n − 1) × … × 1**, et 0! = 1\n\n- 5 livres sur une étagère : 120.\n\n**Combinaisons** : l'ordre **ne compte pas**, sans répétition. **Cₙᵖ = n!/[p!(n − p)!] = Aₙᵖ/p!**\n\n- Comité de 3 parmi 8 : 336/6 = 56.\n\n## 3. Choisir le bon modèle\n\n1. L'ordre compte-t-il ? Non : **combinaisons**.\n2. Oui : peut-on répéter ? Oui : **p-uplets**. Non : **arrangements**.\n\n**Tirages dans une urne** : successifs avec remise, p-uplets ; successifs sans remise, arrangements ; simultanés, combinaisons.\n\n## 4. Propriétés\n\n- Cₙ⁰ = Cₙⁿ = 1 ; Cₙ¹ = n\n- **Cₙᵖ = Cₙⁿ⁻ᵖ**\n- **Cₙᵖ = Cₙ₋₁ᵖ⁻¹ + Cₙ₋₁ᵖ** (triangle de Pascal)\n\n## 5. Stratégies\n\n- « **et** » : on multiplie. « **ou** » (cas séparés) : on additionne.\n- « **au moins un** » : total − « aucun ».\n\n**Exemple.** 7 garçons et 5 filles, comité de 4 personnes.\n\n- Total : C₁₂⁴ = 495.\n- Exactement 2 filles : C₅² × C₇² = 10 × 21 = 210.\n- Au moins une fille : 495 − C₇⁴ = 495 − 35 = **460**.\n\n**Mots avec lettres répétées.** Anagrammes de TOGO : 4!/2! = 12, car les deux O sont identiques.\n\n## À retenir\n\n- Ordre et répétition : les deux questions à poser.\n- « Au moins un » : passer par le contraire.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Calcule A₅², C₅², 4! et C₁₂².",
+          "hint": "C₁₂² = 12 × 11/2.",
+          "solution": "20 ; 10 ; 24 ; 66 (c'est le nombre de matchs du championnat).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mots de passe",
+          "statement": "Un code comporte 2 lettres puis 3 chiffres. Combien de codes ? Combien si toutes les lettres et tous les chiffres sont différents ?",
+          "hint": "p-uplets, puis arrangements.",
+          "solution": "26² × 10³ = 676 000. 26 × 25 × 10 × 9 × 8 = 468 000.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Anagrammes et cartes",
+          "statement": "a) Combien d'anagrammes a SOKODE ? b) On tire 5 cartes d'un jeu de 32. Combien de mains contiennent exactement 2 rois ?",
+          "hint": "b) 4 rois, 28 autres cartes.",
+          "solution": "a) 6!/2! = 360. b) C₄² × C₂₈³ = 6 × 3 276 = 19 656.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "title": "Probabilités : l'équiprobabilité",
+      "theme": "Organisation des données",
+      "summary": "Événements et calcul de probabilités.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nDans un jeu de dés, un ami te propose : « Si la somme fait 7, je gagne ; si elle fait 12, tu gagnes. » Acceptes-tu ? Compte d'abord !\n\n## 1. Vocabulaire\n\n- **Expérience aléatoire** : on ne peut pas prévoir le résultat.\n- **Univers Ω** : ensemble de tous les résultats possibles, les **éventualités**.\n- **Événement** : partie de Ω. **Élémentaire** : un seul résultat.\n- **Certain** : Ω. **Impossible** : ∅.\n- **A ∩ B** : A **et** B. **A ∪ B** : A **ou** B.\n- **Contraire de A** : A ne se réalise pas.\n- **Incompatibles** : A ∩ B = ∅.\n\n## 2. Équiprobabilité\n\nQuand tous les résultats ont la même chance (dé équilibré, boules identiques, tirage au hasard) :\n\n**P(A) = card A/card Ω = cas favorables ÷ cas possibles**\n\n## 3. Propriétés\n\n- 0 ≤ P(A) ≤ 1 ; P(Ω) = 1 ; P(∅) = 0\n- **P(contraire de A) = 1 − P(A)**\n- **P(A ∪ B) = P(A) + P(B) − P(A ∩ B)**\n- si A et B sont incompatibles : P(A ∪ B) = P(A) + P(B)\n\n## 4. Deux dés\n\nUnivers : 6 × 6 = 36 couples équiprobables.\n\n- Somme 7 : 6 couples, P = 6/36 = **1/6**.\n- Somme 12 : 1 couple, P = **1/36**.\n\nLe jeu proposé est très injuste. Les **sommes**, elles, ne sont pas équiprobables : c'est pourquoi on compte des couples.\n\n## 5. Tirage dans une urne\n\n5 boules rouges et 3 vertes. On tire 2 boules **simultanément** : C₈² = 28 tirages.\n\n- Deux rouges : C₅²/28 = 10/28 = 5/14.\n- Couleurs différentes : 5 × 3/28 = 15/28.\n- Au moins une verte : 1 − 5/14 = **9/14**.\n\n**Méthode.** Décrire Ω, vérifier l'équiprobabilité, compter les cas possibles et les cas favorables **avec le même modèle**.\n\n## À retenir\n\n- Favorables ÷ possibles, si tout est équiprobable.\n- « Au moins un » : 1 − P(aucun).",
+      "exercises": [
+        {
+          "title": "Un dé",
+          "statement": "On lance un dé équilibré. A : « pair », B : « supérieur ou égal à 5 ». Calcule P(A), P(B), P(A ∩ B) et P(A ∪ B).",
+          "hint": "A ∩ B = {6}.",
+          "solution": "½ ; 1/3 ; 1/6 ; ½ + 1/3 − 1/6 = 2/3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Délégués",
+          "statement": "Dans un groupe de 6 filles et 4 garçons, on tire au sort 3 délégués. Probabilité d'avoir : a) 3 filles ; b) au moins un garçon ?",
+          "hint": "C₁₀³ = 120.",
+          "solution": "a) C₆³/120 = 20/120 = 1/6. b) 5/6.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Code au hasard",
+          "statement": "On choisit au hasard un code à 4 chiffres. Probabilité que : a) les 4 chiffres soient différents ; b) le code contienne au moins un 7 ?",
+          "hint": "b) Contraire : aucun 7.",
+          "solution": "a) 5 040/10 000 = 0,504. b) 1 − 9⁴/10⁴ = 1 − 0,6561 = 0,3439.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

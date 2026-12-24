@@ -1,0 +1,320 @@
+{
+  "course": {
+    "title": "Mathématiques 1re A4",
+    "subjectCode": "MATH",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, série A4, construit sur le programme officiel de mathématiques : 10 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les équations du second degré",
+      "theme": "Calculs algébriques",
+      "summary": "Discriminant et factorisation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Je pense à un nombre. Son carré est égal à lui-même plus 6. » Ce nombre vérifie x² = x + 6. C'est une équation du **second degré**.\n\n## 1. Le discriminant\n\nPour ax² + bx + c = 0, avec a ≠ 0, on calcule :\n\n**Δ = b² − 4ac**\n\n- **Δ > 0** : deux solutions, **x₁ = (−b − √Δ)/(2a)** et **x₂ = (−b + √Δ)/(2a)**\n- **Δ = 0** : une seule solution, **x₀ = −b/(2a)**\n- **Δ < 0** : aucune solution dans ℝ\n\n## 2. Exemples\n\n**x² − x − 6 = 0.** a = 1, b = −1, c = −6. Δ = 1 + 24 = 25, √Δ = 5. x₁ = (1 − 5)/2 = −2 ; x₂ = 3. **S = {−2 ; 3}**.\n\n**x² − 6x + 9 = 0.** Δ = 36 − 36 = 0. x₀ = 3. **S = {3}**.\n\n**x² + x + 1 = 0.** Δ = 1 − 4 = −3 < 0. **S = ∅**.\n\n**Conseil.** Écris toujours a, b et c **avec leur signe** avant de calculer.\n\n## 3. Factoriser\n\n- Δ > 0 : ax² + bx + c = **a(x − x₁)(x − x₂)**\n- Δ = 0 : **a(x − x₀)²**\n- Δ < 0 : pas de factorisation\n\n2x² − 8x + 6 : Δ = 16, racines 1 et 3. Donc 2(x − 1)(x − 3).\n\n## 4. Équations du troisième degré\n\nOn cherche une solution simple (1, −1, 2, −2…), on met en facteur, puis on résout l'équation du second degré.\n\n**x³ − 2x² − 5x + 6 = 0.** Pour x = 1 : 1 − 2 − 5 + 6 = 0. Donc x³ − 2x² − 5x + 6 = (x − 1)(x² − x − 6).\n\nSolutions : 1, et celles de x² − x − 6 = 0. **S = {−2 ; 1 ; 3}**.\n\n## 5. Problème\n\nUn champ rectangulaire a une longueur qui dépasse la largeur de 7 m, et 60 m² d'aire. x(x + 7) = 60, soit x² + 7x − 60 = 0. Δ = 289 = 17². x = 5 ou x = −12 (rejeté : une longueur est positive). Le champ mesure **5 m sur 12 m**.\n\n## À retenir\n\n- Δ = b² − 4ac.\n- Dans un problème, on vérifie que la solution a un sens.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) x² − 5x + 4 = 0 ; b) x² + 4x + 4 = 0 ; c) 2x² + x + 3 = 0.",
+          "hint": "Calcule Δ.",
+          "solution": "a) Δ = 9 : 1 et 4. b) Δ = 0 : −2. c) Δ = −23 : aucune solution.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Factoriser",
+          "statement": "Factorise : a) x² + 2x − 15 ; b) 3x² − 12x + 12.",
+          "hint": "Cherche les racines.",
+          "solution": "a) (x + 5)(x − 3). b) 3(x − 2)².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Troisième degré",
+          "statement": "Vérifie que 2 est solution de x³ − 4x² + x + 6 = 0, puis résous.",
+          "hint": "(x − 2)(x² − 2x − 3).",
+          "solution": "8 − 16 + 2 + 6 = 0. x² − 2x − 3 = 0 donne −1 et 3. S = {−1 ; 2 ; 3}.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les inéquations",
+      "theme": "Calculs algébriques",
+      "summary": "Signe d'un trinôme et d'un quotient.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn vendeur de tissus gagne x² − x − 6 (en milliers de FCFA) s'il vend x mètres. À partir de combien de mètres gagne-t-il de l'argent ?\n\n## 1. Signe de ax² + bx + c\n\n- **Δ > 0** : signe de **a** à l'**extérieur** des racines, signe contraire **entre** les racines.\n- **Δ = 0** : signe de a partout, et nul en x₀.\n- **Δ < 0** : signe de a partout.\n\n**Exemple.** x² − x − 6 : racines −2 et 3, a = 1 > 0.\n\n- positif pour x < −2, négatif entre −2 et 3, positif pour x > 3.\n\nLe vendeur gagne de l'argent **au-delà de 3 mètres**.\n\n## 2. Résoudre une inéquation du second degré\n\n1. Tout mettre du même côté.\n2. Calculer Δ et les racines.\n3. Dresser le tableau de signes.\n4. Lire la réponse : attention aux crochets.\n\n**x² ≤ 9** : x² − 9 ≤ 0, racines −3 et 3. **S = [−3 ; 3]** (et non « x ≤ 3 » !).\n\n**−x² + 4x − 5 ≥ 0** : Δ = −4, a < 0 : toujours négatif. **S = ∅**.\n\n## 3. Troisième degré\n\nx³ − 2x² − 5x + 6 = (x − 1)(x + 2)(x − 3). On fait un tableau avec trois lignes.\n\n- Négatif sur ]−∞ ; −2[, positif sur ]−2 ; 1[, négatif sur ]1 ; 3[, positif sur ]3 ; +∞[.\n\n## 4. Quotients\n\n**(ax + b)/(cx + d) = 0** : numérateur nul, dénominateur non nul.\n\n(2x − 6)/(x + 1) = 0 : x = 3.\n\n**(2x − 6)/(x + 1) ≤ 0.** Valeurs : 3 et −1 (interdite).\n\n- x < −1 : (−)/(−) = +\n- −1 < x < 3 : (−)/(+) = −\n- x > 3 : (+)/(+) = +\n\n**S = ]−1 ; 3]**. Le crochet est **ouvert** en −1, valeur interdite.\n\n**(x + 5)/(x − 1) ≤ 2** : on passe 2 à gauche. (x + 5 − 2x + 2)/(x − 1) = (7 − x)/(x − 1) ≤ 0. S = ]−∞ ; 1[ ∪ [7 ; +∞[.\n\n## À retenir\n\n- À l'extérieur : signe de a.\n- Une valeur interdite est toujours exclue.",
+      "exercises": [
+        {
+          "title": "Trinômes",
+          "statement": "Résous : a) x² − 5x + 4 < 0 ; b) x² + 1 > 0.",
+          "hint": "Racines de a) : 1 et 4.",
+          "solution": "a) ]1 ; 4[ ; b) ℝ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quotient",
+          "statement": "Résous (x − 4)/(x + 3) ≥ 0.",
+          "hint": "−3 est interdit.",
+          "solution": "]−∞ ; −3[ ∪ [4 ; +∞[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bénéfice",
+          "statement": "Une coopérative vend x centaines de savons. Son bénéfice est B(x) = −x² + 12x − 20 (en milliers de FCFA). Pour quelles quantités gagne-t-elle de l'argent ? Pour laquelle gagne-t-elle le plus ?",
+          "hint": "Racines 2 et 10.",
+          "solution": "B(x) > 0 pour 2 < x < 10 : entre 200 et 1 000 savons. Le maximum est au milieu, x = 6 : 600 savons, bénéfice 16 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Généralités sur les fonctions",
+      "theme": "Analyse",
+      "summary": "Fonctions polynômes, homographiques et symétries.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn masque, un papillon, une feuille : la nature et l'art aiment la **symétrie**. Certaines courbes aussi.\n\n## 1. Deux familles\n\n- **Fonction polynôme** : f(x) = 2x³ − x + 4. Définie sur **ℝ**.\n- **Fonction homographique** : f(x) = (ax + b)/(cx + d), avec c ≠ 0 (et ad − bc ≠ 0). Définie sur ℝ sauf **−d/c**.\n\nf(x) = (2x + 1)/(x − 3) : D = ℝ∖{3}, que l'on écrit aussi ]−∞ ; 3[ ∪ ]3 ; +∞[.\n\nSi l'énoncé donne un intervalle de départ, comme [−2 ; 5], on en tient compte.\n\n## 2. Fonction paire, fonction impaire\n\nD doit être symétrique par rapport à 0.\n\n- **Paire** : **f(−x) = f(x)**. Courbe symétrique par rapport à l'**axe des ordonnées**. Exemple : x² + 1.\n- **Impaire** : **f(−x) = −f(x)**. Courbe symétrique par rapport à l'**origine O**. Exemples : x³ ; 2/x.\n\n**Vérifier par le calcul.** f(x) = x³ − 4x. f(−x) = −x³ + 4x = −f(x) : impaire.\n\nBeaucoup de fonctions ne sont ni paires ni impaires : f(x) = x + 1.\n\n## 3. Axe de symétrie\n\nPour f(x) = **a(x − p)² + q**, la courbe est une parabole d'axe **x = p** et de sommet (p ; q).\n\nf(x) = (x − 2)² + 1 : axe x = 2, sommet (2 ; 1).\n\n**Vérification** : f(2 + h) = h² + 1 et f(2 − h) = h² + 1. C'est pareil.\n\n## 4. Centre de symétrie\n\nLa courbe d'une fonction homographique a pour **centre de symétrie** le point **Ω(−d/c ; a/c)**.\n\nf(x) = (2x + 1)/(x − 3) : Ω(3 ; 2).\n\n**Vérification** : f(3 + h) + f(3 − h) = (7 + 2h)/h + (7 − 2h)/(−h) = 4 = 2 × 2.\n\n## 5. À quoi cela sert-il ?\n\nSi f est paire ou impaire, on trace la moitié de la courbe et l'on complète par symétrie. C'est deux fois moins de travail, et un bon moyen de vérifier.\n\n## À retenir\n\n- Paire : axe. Impaire : centre O.\n- Homographique : une valeur interdite.",
+      "exercises": [
+        {
+          "title": "Définition",
+          "statement": "Donne l'ensemble de définition : a) x² − 7x ; b) (x + 1)/(2x − 8) ; c) 3/x.",
+          "hint": "Dénominateur nul ?",
+          "solution": "a) ℝ ; b) ℝ∖{4} ; c) ℝ∖{0}.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parité",
+          "statement": "Étudie la parité de : a) x² − 5 ; b) x³ + x ; c) x² + 2x.",
+          "hint": "f(−x).",
+          "solution": "a) Paire ; b) impaire ; c) ni l'une ni l'autre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Symétries",
+          "statement": "a) Donne l'axe et le sommet de f(x) = −2(x + 1)² + 5. b) Donne le centre de symétrie de g(x) = (3x − 1)/(x + 2) et vérifie avec h.",
+          "hint": "x + 1 = x − (−1).",
+          "solution": "a) x = −1, sommet (−1 ; 5). b) Ω(−2 ; 3). g(−2 + h) = (3h − 7)/h = 3 − 7/h et g(−2 − h) = 3 + 7/h : somme 6 = 2 × 3.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Limites et asymptotes",
+      "theme": "Analyse",
+      "summary": "Ce que devient f(x) quand x devient très grand.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPartage 1 000 000 FCFA entre 10, puis 1 000, puis 1 000 000 personnes. La part de chacun se rapproche de… **0**. C'est l'idée de limite.\n\n## 1. Limites de référence\n\n**Quand x → +∞** : x² → +∞ ; x³ → +∞ ; 1/x → 0 ; |x| → +∞.\n\n**Quand x → −∞** : x² → +∞ ; **x³ → −∞** ; 1/x → 0 ; |x| → +∞.\n\n**Quand x → 0** : 1/x → **+∞ à droite** (x > 0) et **−∞ à gauche** (x < 0).\n\nPlus généralement, 1/(x − a) → +∞ à droite de a, et −∞ à gauche.\n\n## 2. Polynômes\n\nEn un point, on remplace : quand x → 2, x² − 3x → −2.\n\nÀ l'infini, la limite est celle du **terme de plus haut degré**.\n\n- −2x³ + 50x² + 1 en +∞ : comme −2x³, donc −∞.\n- x² − 100x en −∞ : +∞.\n\n## 3. Fonctions homographiques\n\nf(x) = (ax + b)/(cx + d).\n\n**À l'infini** : f(x) → **a/c**. (6x − 1)/(2x + 5) → 3.\n\n**En −d/c** : le dénominateur tend vers 0. La limite est infinie ; on étudie son **signe** de chaque côté.\n\n**Exemple.** f(x) = (2x + 1)/(x − 3) en 3. Le numérateur tend vers 7 > 0.\n\n- x > 3 : x − 3 > 0, donc f(x) → **+∞**.\n- x < 3 : x − 3 < 0, donc f(x) → **−∞**.\n\n## 4. Asymptotes\n\nUne **asymptote** est une droite dont la courbe se rapproche de plus en plus.\n\n- **Verticale** : **x = −d/c**\n- **Horizontale** : **y = a/c**\n\nPour f(x) = (2x + 1)/(x − 3) : x = 3 et y = 2.\n\n![Courbe d'une fonction homographique et ses asymptotes](/cours/maths-1re-a4/homographique.svg)\n\nLes deux asymptotes se coupent au **centre de symétrie**.\n\n## 5. Lire sur un graphique\n\n- La courbe monte sans fin quand on va à droite : limite +∞ en +∞.\n- Elle s'aplatit le long de y = 2 : limite 2.\n- Elle longe une droite verticale : limite infinie en ce point.\n\n## À retenir\n\n- Polynôme à l'infini : terme de plus haut degré.\n- Homographique : asymptotes x = −d/c et y = a/c.",
+      "exercises": [
+        {
+          "title": "À l'infini",
+          "statement": "Limites en +∞ : a) 3x² − x ; b) −x³ + 8 ; c) (4x + 1)/(x − 2).",
+          "hint": "Plus haut degré.",
+          "solution": "a) +∞ ; b) −∞ ; c) 4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Asymptotes",
+          "statement": "Donne les asymptotes de f(x) = (5 − x)/(2x + 4).",
+          "hint": "a = −1, c = 2.",
+          "solution": "x = −2 et y = −½.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Des deux côtés",
+          "statement": "Calcule les limites à gauche et à droite en 1 de f(x) = (x − 4)/(x − 1).",
+          "hint": "Le numérateur tend vers −3.",
+          "solution": "À droite : −3 sur 0⁺, donc −∞. À gauche : −3 sur 0⁻, donc +∞.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La dérivée",
+      "theme": "Analyse",
+      "summary": "Formules, tangente et sens de variation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nSur une route de montagne vers Atakpamé, la pente change à chaque virage. La **dérivée** donne la pente d'une courbe en chaque point.\n\n## 1. Fonction dérivée\n\nLa dérivée **f'** de f donne, pour chaque x, la **pente de la tangente** à la courbe.\n\n**Dérivées usuelles**\n\n- constante a → **0**\n- x → **1**\n- x² → **2x**\n- x³ → **3x²**\n- 1/x → **−1/x²**\n\n## 2. Opérations\n\n- (u + v)' = u' + v'\n- (αu)' = αu'\n- **(uv)' = u'v + uv'**\n- **(1/v)' = −v'/v²**\n- **(u/v)' = (u'v − uv')/v²**\n\n**Exemples**\n\n- f(x) = x³ − 6x² + 9x + 1 : f'(x) = 3x² − 12x + 9\n- f(x) = (2x + 1)/(x − 3) : f'(x) = [2(x − 3) − (2x + 1) × 1]/(x − 3)² = **−7/(x − 3)²**\n\nPour une fonction homographique : f'(x) = (ad − bc)/(cx + d)². Son signe est donc **constant**.\n\n## 3. Équation de la tangente\n\nAu point d'abscisse a :\n\n**y = f'(a)(x − a) + f(a)**\n\n**Exemple.** f(x) = x² en a = 3. f(3) = 9, f'(3) = 6. y = 6(x − 3) + 9 = **6x − 9**.\n\n## 4. Sens de variation\n\n- **f' > 0** sur un intervalle : f est **croissante**.\n- **f' < 0** : f est **décroissante**.\n- f' s'annule **en changeant de signe** : **maximum** (de + à −) ou **minimum** (de − à +).\n\n**Exemple.** f(x) = x² − 4x + 1. f'(x) = 2x − 4. Négative avant 2, positive après. Minimum en 2 : f(2) = **−3**.\n\n## 5. Application\n\nLe coût de production de x objets est C(x) = x² − 40x + 600 (en milliers). C'(x) = 2x − 40 s'annule en 20. Le coût est le plus bas pour **20 objets** : 200 000 FCFA.\n\n## À retenir\n\n- La dérivée donne la pente.\n- Signe de f' : sens de variation de f.",
+      "exercises": [
+        {
+          "title": "Dériver",
+          "statement": "a) 5x² − 3x + 2 ; b) x³ + 1/x ; c) −4x + 7.",
+          "hint": "Terme par terme.",
+          "solution": "a) 10x − 3 ; b) 3x² − 1/x² ; c) −4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Tangente",
+          "statement": "Trouve la tangente à la courbe de f(x) = x³ − 2x au point d'abscisse 1.",
+          "hint": "f(1) = −1 ; f'(1) = 1.",
+          "solution": "y = (x − 1) − 1 = x − 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quotient et variations",
+          "statement": "f(x) = (3x − 1)/(x + 2). Calcule f'(x) et donne les variations.",
+          "hint": "3(x + 2) − (3x − 1) = 7.",
+          "solution": "f'(x) = 7/(x + 2)² > 0 : f est croissante sur ]−∞ ; −2[ et sur ]−2 ; +∞[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Étudier et tracer une fonction",
+      "theme": "Analyse",
+      "summary": "Du tableau de variation à la courbe.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nFaire le portrait d'une fonction, c'est comme dessiner un visage : d'abord les grandes lignes, ensuite les détails.\n\n## 1. Le plan\n\n1. Ensemble de définition\n2. Limites aux bornes, asymptotes\n3. Dérivée et son signe\n4. Tableau de variation\n5. Quelques points, puis la courbe\n\n## 2. Un polynôme de degré 2 : f(x) = x² − 4x + 3\n\n- D = ℝ. Limites : +∞ des deux côtés.\n- f'(x) = 2x − 4 : nulle en 2.\n- Décroissante sur ]−∞ ; 2], croissante sur [2 ; +∞[. Minimum f(2) = −1.\n- Coupe l'axe des abscisses en 1 et 3, celui des ordonnées en 3.\n- Parabole d'axe x = 2.\n\n## 3. Un polynôme de degré 3 : f(x) = x³ − 3x\n\n- D = ℝ, fonction **impaire**. Limites : −∞ en −∞ ; +∞ en +∞.\n- f'(x) = 3x² − 3 = 3(x − 1)(x + 1).\n- Croissante sur ]−∞ ; −1], décroissante sur [−1 ; 1], croissante sur [1 ; +∞[.\n- Maximum relatif **2** en −1 ; minimum relatif **−2** en 1.\n- Points : (−2 ; −2), (0 ; 0), (2 ; 2).\n\n![Courbe de x³ − 3x avec ses tangentes horizontales](/cours/maths-1re-a4/cubique.svg)\n\n## 4. Une fonction homographique : f(x) = (2x + 1)/(x − 3)\n\n- D = ℝ∖{3}. Asymptotes x = 3 et y = 2.\n- f'(x) = −7/(x − 3)² < 0 : décroissante sur ]−∞ ; 3[ et sur ]3 ; +∞[.\n- Points : (0 ; −1/3), (−½ ; 0), (4 ; 9), (10 ; 3).\n- Deux branches, symétriques par rapport à Ω(3 ; 2).\n\n**Piège.** On ne dit pas « décroissante sur ℝ∖{3} » : f(0) < f(4), alors que 0 < 4.\n\n## 5. Bien tracer\n\n- Trace d'abord les **asymptotes**, en pointillés.\n- Marque les extremums avec une petite **tangente horizontale**.\n- Relie les points par une ligne souple, jamais à la règle.\n- Vérifie : la courbe dit-elle la même chose que le tableau ?\n\n## À retenir\n\n- Limites, dérivée, tableau, courbe : toujours dans cet ordre.\n- Une courbe homographique a deux branches.",
+      "exercises": [
+        {
+          "title": "Parabole",
+          "statement": "Étudie f(x) = −x² + 6x − 5 et donne son maximum.",
+          "hint": "f'(x) = −2x + 6.",
+          "solution": "Croissante sur ]−∞ ; 3], décroissante sur [3 ; +∞[. Maximum f(3) = 4. Elle coupe l'axe en 1 et 5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Homographique",
+          "statement": "Étudie f(x) = (x + 1)/(x − 1) : asymptotes, dérivée, variations, trois points.",
+          "hint": "f'(x) = −2/(x − 1)².",
+          "solution": "x = 1 et y = 1 ; décroissante sur ]−∞ ; 1[ et sur ]1 ; +∞[ ; (−1 ; 0), (0 ; −1), (2 ; 3).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Degré 3",
+          "statement": "Étudie f(x) = x³ − 6x² + 9x + 1, puis donne le nombre de solutions de f(x) = 3.",
+          "hint": "f'(x) = 3(x − 1)(x − 3).",
+          "solution": "Croissante sur ]−∞ ; 1], décroissante sur [1 ; 3], croissante sur [3 ; +∞[. f(1) = 5, f(3) = 1. Comme 1 < 3 < 5, la droite y = 3 coupe la courbe trois fois : trois solutions.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les suites numériques",
+      "theme": "Analyse",
+      "summary": "Formule explicite, récurrence et représentation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n2, 5, 8, 11… Quel est le nombre suivant ? Et le centième ? Une **suite** est une liste de nombres rangés, souvent selon une règle.\n\n## 1. Notation\n\nLe terme de rang n s'écrit **uₙ**. u₀ est le premier terme (parfois u₁).\n\n## 2. Deux façons de définir une suite\n\n**Formule explicite** : on calcule directement n'importe quel terme.\n\n- uₙ = 3n + 2 : u₀ = 2 ; u₁ = 5 ; u₁₀₀ = 302.\n\n**Récurrence** : on donne le premier terme et la règle pour passer au suivant.\n\n- u₀ = 1 et uₙ₊₁ = 2uₙ + 1 : 1 ; 3 ; 7 ; 15 ; 31. Pour u₁₀₀, il faudrait calculer tous les termes précédents.\n\n## 3. Représenter une suite récurrente\n\nuₙ₊₁ = f(uₙ). On trace la courbe de f et la droite **y = x**.\n\n1. On place u₀ sur l'axe des abscisses.\n2. On monte jusqu'à la courbe de f : on lit u₁ en ordonnée.\n3. On va horizontalement jusqu'à la droite y = x, puis on descend sur l'axe : u₁ est maintenant en abscisse.\n4. On recommence.\n\n![Construction des termes d'une suite récurrente](/cours/maths-1re-cd/suite.svg)\n\nLe dessin permet de **deviner** si la suite monte, descend, ou se rapproche d'un nombre.\n\n## 4. Sens de variation\n\n- **Croissante** : chaque terme est plus grand ou égal au précédent.\n- **Décroissante** : plus petit ou égal.\n\n**Méthode** : calculer **uₙ₊₁ − uₙ** et étudier son signe.\n\n- uₙ = n² + n : uₙ₊₁ − uₙ = 2n + 2 > 0 : croissante.\n- uₙ = 5 − 2n : différence −2 < 0 : décroissante.\n\nSi uₙ = f(n) et si f est croissante sur [0 ; +∞[, alors la suite est croissante.\n\n## 5. Exemple concret\n\nUne tontine compte 10 membres. Chaque mois, 3 personnes rejoignent le groupe. u₀ = 10, uₙ₊₁ = uₙ + 3, donc uₙ = 10 + 3n. Après 12 mois : 46 membres.\n\n## À retenir\n\n- Explicite : calcul direct. Récurrence : pas à pas.\n- Signe de uₙ₊₁ − uₙ : sens de variation.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Donne les quatre premiers termes : a) uₙ = n² − 1 ; b) v₀ = 3, vₙ₊₁ = 2vₙ − 1.",
+          "hint": "Commence à n = 0.",
+          "solution": "a) −1 ; 0 ; 3 ; 8. b) 3 ; 5 ; 9 ; 17.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Sens",
+          "statement": "Étudie le sens de variation de uₙ = 4n − 7 et de vₙ = 1/(n + 1).",
+          "hint": "Compare deux termes voisins.",
+          "solution": "uₙ₊₁ − uₙ = 4 > 0 : croissante. vₙ₊₁ < vₙ, car le dénominateur augmente : décroissante.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Allumettes",
+          "statement": "On fait des carrés côte à côte avec des allumettes : 4 pour un carré, 7 pour deux, 10 pour trois. Écris la suite des deux façons. Combien de carrés avec 100 allumettes ?",
+          "hint": "On ajoute 3 à chaque fois.",
+          "solution": "u₁ = 4, uₙ₊₁ = uₙ + 3 ; uₙ = 3n + 1. 3n + 1 = 100 donne n = 33 carrés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Suites arithmétiques et géométriques",
+      "theme": "Analyse",
+      "summary": "Ajouter toujours, ou multiplier toujours.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nOn te propose : 1 000 FCFA de plus chaque jour pendant un mois, ou 1 FCFA qui **double** chaque jour. Que choisis-tu ? Réponds avant de lire la suite…\n\n## 1. Suite arithmétique\n\nOn **ajoute** toujours le même nombre r, la **raison**.\n\n- **uₙ₊₁ = uₙ + r**\n- **uₙ = u₀ + nr** (ou uₙ = u₁ + (n − 1)r)\n- r > 0 : croissante ; r < 0 : décroissante ; r = 0 : constante\n\n**Somme** de termes consécutifs :\n\n**S = nombre de termes × (premier + dernier)/2**\n\n**Exemple.** Loyer de 20 000 FCFA qui augmente de 1 000 FCFA par an. 10e année (rang 9 si u₀ = 20 000) : 29 000 FCFA.\n\n## 2. Suite géométrique\n\nOn **multiplie** toujours par le même nombre q, la **raison**.\n\n- **uₙ₊₁ = q × uₙ**\n- **uₙ = u₀ × qⁿ** (ou uₙ = u₁ × qⁿ⁻¹)\n\n**Somme**, si q ≠ 1 :\n\n**S = premier × (1 − qᴺ)/(1 − q)**, où N est le nombre de termes\n\n**Augmenter de 5 %**, c'est multiplier par **1,05**. Diminuer de 20 %, c'est multiplier par 0,80.\n\n**Exemple.** 50 000 FCFA placés à 4 % par an : uₙ = 50 000 × 1,04ⁿ. Après 5 ans : ≈ 60 833 FCFA.\n\n## 3. Trouver la raison\n\n- Arithmétique : u₃ = 11 et u₇ = 27. 4r = 16, r = 4.\n- Géométrique : u₁ = 6 et u₃ = 54, termes positifs. q² = 9, q = 3.\n\n## 4. Reconnaître\n\n- 7 ; 12 ; 17 ; 22 : on ajoute 5, arithmétique.\n- 3 ; 6 ; 12 ; 24 : on multiplie par 2, géométrique.\n- 1 ; 4 ; 9 ; 16 : ni l'une ni l'autre (ce sont des carrés).\n\n## 5. La réponse au défi\n\n- 1 000 FCFA de plus chaque jour (1 000, 2 000, …, 30 000) : S = 30 × 31 000/2 = **465 000 FCFA**.\n- 1 FCFA qui double : S = 1 × (2³⁰ − 1)/(2 − 1) = **1 073 741 823 FCFA** !\n\nLa croissance géométrique commence lentement, puis devient **immense**. C'est vrai pour les dettes, les microbes et les rumeurs.\n\n## À retenir\n\n- + r : arithmétique. × q : géométrique.\n- Compter les termes : de u₀ à uₙ, il y en a **n + 1**.",
+      "exercises": [
+        {
+          "title": "Terme général",
+          "statement": "a) Arithmétique, u₀ = 4, r = 6 : u₁₅ ? b) Géométrique, u₀ = 5, q = 2 : u₆ ?",
+          "hint": "u₀ + nr ; u₀qⁿ.",
+          "solution": "a) 94. b) 320.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Sommes",
+          "statement": "a) 1 + 2 + … + 50. b) 3 + 6 + 12 + … + 192.",
+          "hint": "b) 192 = 3 × 2⁶, donc 7 termes.",
+          "solution": "a) 1 275. b) 3 × (2⁷ − 1) = 381.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux salaires",
+          "statement": "Emploi A : 80 000 FCFA, plus 5 000 FCFA par an. Emploi B : 80 000 FCFA, plus 5 % par an. Compare les salaires après 5 ans et après 10 ans (1,05⁵ ≈ 1,276 ; 1,05¹⁰ ≈ 1,629).",
+          "hint": "A : 80 000 + 5 000n.",
+          "solution": "Après 5 ans : A 105 000, B ≈ 102 100. Après 10 ans : A 130 000, B ≈ 130 300. B rattrape A vers la dixième année, puis le dépasse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Dénombrement",
+      "theme": "Organisation des données",
+      "summary": "Compter sans tout écrire.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLe lycée organise un concours de poésie avec 8 candidats. Combien de podiums possibles ? Combien de groupes de 3 finalistes ? Ce ne sont **pas** les mêmes questions !\n\n## 1. Rappel\n\n**Arbre de choix** : une branche par possibilité. Pour des étapes successives, on **multiplie**.\n\n## 2. Les p-uplets : l'ordre compte, on peut répéter\n\n**nᵖ**\n\nCode de téléphone à 4 chiffres : 10 × 10 × 10 × 10 = **10 000**.\n\n## 3. Les arrangements : l'ordre compte, on ne répète pas\n\n**Aₙᵖ = n × (n − 1) × … ** (p facteurs)\n\nPodium parmi 8 candidats : 8 × 7 × 6 = **336**.\n\n## 4. Les permutations : on range tout le monde\n\n**n! = n × (n − 1) × … × 2 × 1** (« factorielle n »)\n\nRanger 5 livres : 5! = **120**.\n\n## 5. Les combinaisons : l'ordre ne compte pas\n\n**Cₙᵖ = Aₙᵖ/p!**\n\nGroupe de 3 finalistes parmi 8 : 336/6 = **56**.\n\nPourquoi diviser par 6 ? Parce que chaque groupe de 3 personnes a été compté 3! = 6 fois, une fois par ordre.\n\n## 6. Choisir\n\n1. **L'ordre compte-t-il ?** Non : combinaisons.\n2. Oui. **Peut-on répéter ?** Oui : p-uplets. Non : arrangements.\n\n**Mots qui aident**\n\n- code, mot de passe, plaque : p-uplets\n- président et secrétaire, podium, classement : arrangements\n- équipe, comité, main de cartes, tirage simultané : combinaisons\n\n## 7. Exemple plus complexe\n\n6 filles et 4 garçons. On forme un groupe de 2 filles et 1 garçon : C₆² × C₄¹ = 15 × 4 = **60**.\n\n« Au moins un garçon » dans un groupe de 3 : total C₁₀³ = 120, sans garçon C₆³ = 20. Donc **100**.\n\n## À retenir\n\n- Ordre ? Répétition ? Deux questions suffisent.\n- C₈³ : 56 groupes ; A₈³ : 336 podiums.",
+      "exercises": [
+        {
+          "title": "Quel modèle ?",
+          "statement": "a) Choisir 4 élèves pour nettoyer. b) Élire un président et un trésorier. c) Créer un code à 5 chiffres.",
+          "hint": "Ordre, répétition.",
+          "solution": "a) Combinaisons ; b) arrangements ; c) p-uplets.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Dans un club de 10 personnes : a) combien d'équipes de 4 ? b) combien de bureaux président-secrétaire ?",
+          "hint": "C₁₀⁴ et A₁₀².",
+          "solution": "a) 210 ; b) 90.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La troupe",
+          "statement": "Une troupe compte 5 comédiennes et 6 comédiens. Une pièce demande 2 femmes et 3 hommes. a) Combien de distributions sans préciser les rôles ? b) Et si les 5 rôles sont tous différents (2 rôles de femme, 3 d'homme) ?",
+          "hint": "Combinaisons, puis arrangements.",
+          "solution": "a) C₅² × C₆³ = 10 × 20 = 200. b) A₅² × A₆³ = 20 × 120 = 2 400.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Statistiques à une variable",
+      "theme": "Organisation des données",
+      "summary": "Tableaux, diagrammes, position et dispersion.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Le salaire moyen du quartier est de 200 000 FCFA. » Cela veut-il dire que tout le monde vit bien ? Un chiffre seul peut tromper.\n\n## 1. Tableau\n\nNombre de livres lus dans l'année par 40 élèves :\n\n- 0 livre : 6 élèves ; 1 : 10 ; 2 : 12 ; 3 : 8 ; 4 : 4\n\n**Fréquence** = effectif ÷ total. Pour 2 livres : 12/40 = 30 %.\n\n**Effectifs cumulés croissants** : 6 ; 16 ; 28 ; 36 ; 40. **Décroissants** : 40 ; 34 ; 24 ; 12 ; 4.\n\n16 élèves ont lu **au plus** 1 livre. 24 en ont lu **au moins** 2.\n\n## 2. Diagrammes\n\n- **Bâtons** : valeurs isolées. **Polygone des effectifs** : on relie les sommets.\n- **Bandes, circulaire** : catégories. Angle = fréquence × 360°.\n- **Histogramme** : classes ; l'**aire** des rectangles est proportionnelle à l'effectif.\n- **Diagramme cumulatif** : il sert à lire la médiane.\n\n## 3. Position\n\n- **Mode** : la valeur la plus fréquente. Ici, 2 livres.\n- **Moyenne** : x̄ = (0×6 + 1×10 + 2×12 + 3×8 + 4×4)/40 = 74/40 = **1,85**.\n- **Médiane** : elle partage le groupe en deux. Ici, la 20e et la 21e valeur sont 2 : médiane **2**.\n\n**Classes** : on utilise les centres pour la moyenne. La **classe modale** est celle qui a le plus grand effectif (à amplitudes égales). La médiane se lit à la hauteur N/2 sur le diagramme cumulatif.\n\n## 4. Dispersion\n\nElle mesure l'**étalement** autour de la moyenne.\n\n- **Écart moyen** : moyenne des distances à x̄\n- **Variance** : **V = (1/N) Σ nᵢxᵢ² − x̄²**\n- **Écart-type** : **σ = √V**\n\nIci : Σ nᵢxᵢ² = 0 + 10 + 48 + 72 + 64 = 194. V = 4,85 − 3,4225 ≈ 1,43. σ ≈ **1,2 livre**.\n\n## 5. Interpréter\n\nDeux classes ont 11 de moyenne. Écart-type 1,5 pour la première, 4,5 pour la seconde. La première est **homogène** ; dans la seconde, certains élèves sont très à l'aise et d'autres en grande difficulté.\n\nLa moyenne est sensible aux valeurs extrêmes : un seul très gros salaire la fait monter. La **médiane** résiste mieux.\n\n## À retenir\n\n- Position : mode, moyenne, médiane. Dispersion : écart-type.\n- Une moyenne sans dispersion ne dit pas tout.",
+      "exercises": [
+        {
+          "title": "Petite série",
+          "statement": "Notes : 7 ; 9 ; 9 ; 12 ; 13. Donne le mode, la médiane et la moyenne.",
+          "hint": "Somme : 50.",
+          "solution": "9 ; 9 ; 10.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dispersion",
+          "statement": "Pour la même série, calcule l'écart moyen, la variance et l'écart-type.",
+          "hint": "Σx² = 524.",
+          "solution": "Écarts : 3, 1, 1, 2, 3 : e = 2. V = 524/5 − 100 = 4,8. σ ≈ 2,2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "En classes",
+          "statement": "Temps de trajet (min) : [0 ; 10[ : 8 ; [10 ; 20[ : 14 ; [20 ; 30[ : 12 ; [30 ; 40[ : 6. Donne la classe modale, la moyenne et la médiane (par interpolation).",
+          "hint": "N = 40 ; 20e valeur.",
+          "solution": "Classe modale [10 ; 20[. Moyenne : (40 + 210 + 300 + 210)/40 = 19 min. Médiane : 10 + 10 × 12/14 ≈ 18,6 min.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

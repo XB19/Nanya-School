@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "SVT 1re A4",
+    "subjectCode": "SVT",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, série A4, construit sur le programme officiel de SVT : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les constituants de la matière vivante",
+      "theme": "La matière des êtres vivants",
+      "summary": "Eau, sels minéraux, glucides, protides et lipides.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne tomate, un poisson et toi avez un point commun : vous êtes faits surtout… d'**eau**.\n\n## 1. Deux grands groupes\n\n- **Constituants minéraux** : **eau** et **sels minéraux** (sodium, potassium, calcium, fer, chlorures…).\n- **Constituants organiques**, qui contiennent toujours du carbone : **glucides**, **lipides**, **protides**. Il y a aussi les vitamines et les acides nucléiques.\n\nQuand on brûle un aliment, il noircit : c'est le **carbone** de la matière organique. Les **cendres** qui restent sont minérales.\n\n## 2. Les rôles de l'eau\n\n- **Solvant** : elle dissout de nombreuses substances, et les réactions chimiques s'y déroulent.\n- **Plastique** : elle entre dans la constitution des cellules et leur donne leur forme.\n- **Transport** : nutriments, sels minéraux, déchets (sang, sève, urine).\n- **Thermorégulation** : la sueur refroidit le corps en s'évaporant.\n- **Osmorégulation** : elle équilibre les concentrations entre la cellule et son milieu.\n\n## 3. Les glucides\n\n- **Oses** (sucres simples) : glucose, fructose, galactose. Solubles dans l'eau, goût sucré.\n- **Diholosides** : saccharose = glucose + fructose ; maltose ; lactose.\n- **Polyosides** : amidon, glycogène, cellulose. L'amidon est insoluble dans l'eau froide.\n\n**Propriété** : certains, comme le glucose, sont **fermentescibles** : des levures les transforment en alcool.\n\n**Rôle** : surtout l'**énergie** (17 kJ/g).\n\n## 4. Les protides\n\n- Formés d'**acides aminés**. Deux acides aminés : dipeptide. Une longue chaîne : **protéine**.\n- **Coagulables** par la chaleur ou un acide : blanc d'œuf cuit, lait caillé.\n- Beaucoup sont insolubles dans l'eau ; d'autres, comme l'ovalbumine, y forment une solution colloïdale.\n\n**Rôle** : **construction**, enzymes, défense, transport.\n\n## 5. Les lipides\n\n- Souvent formés de **glycérol** (un alcool) et d'**acides gras**.\n- Insolubles dans l'eau, solubles dans les solvants organiques. Tache **translucide** sur le papier. Onctueux au toucher.\n\n**Rôle** : **réserve d'énergie** (38 kJ/g), membranes, isolation.\n\n**Application : le savon.** Corps gras + soude → savon + glycérol. C'est la **saponification**. Le savon noir traditionnel utilise la potasse des cendres.\n\n## 6. Les mélanges avec l'eau\n\n- **Solution vraie** : sel, glucose. Limpide, grains invisibles.\n- **Solution colloïdale** : blanc d'œuf, empois d'amidon. Trouble ou gélatineuse.\n- **Suspension** : amidon cru dans l'eau froide. Il se dépose.\n- **Émulsion** : huile et eau agitées, lait. Gouttelettes dispersées.\n\n## À retenir\n\n- Glucides et lipides : énergie. Protides : construction.\n- L'eau transporte, dissout et refroidit.",
+      "exercises": [
+        {
+          "title": "De quoi s'agit-il ?",
+          "statement": "a) Tache translucide sur le papier. b) Coagule à la chaleur. c) Soluble et sucré. d) Reste dans les cendres.",
+          "hint": "Une famille par ligne.",
+          "solution": "a) Lipide ; b) protide ; c) glucide simple ; d) sels minéraux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel mélange ?",
+          "statement": "Classe : a) eau salée ; b) lait ; c) farine de manioc agitée dans l'eau froide ; d) blanc d'œuf battu dans l'eau.",
+          "hint": "Limpide ? Se dépose ?",
+          "solution": "a) Solution vraie ; b) émulsion (il contient aussi des colloïdes) ; c) suspension ; d) solution colloïdale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Un marathonien boit seulement de l'eau pure, en très grande quantité, et se sent mal. Explique avec deux rôles de l'eau et des sels minéraux.",
+          "hint": "Que perd-on dans la sueur ?",
+          "solution": "La sueur refroidit le corps mais fait perdre de l'eau ET des sels, surtout du sodium. En ne remplaçant que l'eau, il dilue le sodium du sang : l'équilibre osmotique est rompu et l'eau entre dans les cellules. Il faut boire régulièrement, sans excès, avec un apport de sels.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La cellule, unité du vivant",
+      "theme": "La cellule",
+      "summary": "Microscopes, cellules eucaryotes et procaryotes.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nEn 1665, Robert Hooke regarde du liège au microscope et voit de petites cases. Il les appelle **cellules**, comme les chambres des moines.\n\n## 1. La théorie cellulaire\n\n- Tout être vivant est fait d'une ou de plusieurs **cellules**.\n- Toute cellule vient d'une autre cellule.\n\n**Unicellulaire** : bactérie, levure, paramécie. **Pluricellulaire** : humain, manguier.\n\n## 2. Deux instruments\n\n- **Microscope optique (photonique)** : lumière. Grossissement jusqu'à environ × 1 500. On voit la forme, le noyau, la paroi, les grandes vacuoles, les chloroplastes : c'est la **structure**.\n- **Microscope électronique** : électrons. Grossissement de plus de × 100 000. On voit les détails des organites : c'est l'**ultrastructure**.\n\n**Taille réelle = taille mesurée ÷ grossissement.**\n\nUne cellule mesure 3 cm sur une photo × 600 : 30 mm ÷ 600 = 0,05 mm = **50 µm**.\n\n(1 mm = 1 000 µm ; 1 µm = 1 000 nm.)\n\n## 3. Les trois parties de base\n\n- **Membrane plasmique** : limite la cellule et contrôle les échanges.\n- **Cytoplasme** : liquide (**hyaloplasme** ou cytosol) et **organites**.\n- **Noyau** : contient les chromosomes.\n\n## 4. Eucaryote ou procaryote ?\n\n- **Eucaryote** : le matériel génétique est enfermé dans un vrai **noyau**, entouré d'une enveloppe. Organites nombreux. 10 à 100 µm. Animaux, plantes, champignons, protistes.\n- **Procaryote** : **pas de noyau** ; l'information génétique est libre dans le cytoplasme. Pas de mitochondries. 1 à 10 µm. **Bactéries**.\n\nLes bactéries ont une membrane, une paroi, des ribosomes et souvent des flagelles.\n\n**Et les virus ?** Ils n'ont pas de cellule. Ils doivent entrer dans une cellule pour se multiplier. Voilà pourquoi les **antibiotiques**, qui visent les bactéries, sont inefficaces contre la grippe.\n\n## 5. Préparer une observation\n\n**Épiderme d'oignon** : détacher une fine peau, la poser dans une goutte d'eau iodée, couvrir d'une lamelle inclinée pour chasser les bulles, observer d'abord au **faible** grossissement.\n\n**Un bon dessin d'observation** : au crayon, grand, traits nets, légendes à droite alignées, titre et grossissement.\n\n## À retenir\n\n- Eucaryote : vrai noyau. Procaryote : pas de noyau.\n- Optique : structure. Électronique : ultrastructure.",
+      "exercises": [
+        {
+          "title": "Eucaryote ou procaryote ?",
+          "statement": "a) Levure ; b) bactérie du choléra ; c) globule blanc ; d) cellule de manioc.",
+          "hint": "Une seule n'a pas de noyau.",
+          "solution": "Eucaryotes : a), c), d). Procaryote : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Taille réelle",
+          "statement": "Sur une photo au microscope électronique (× 20 000), une mitochondrie mesure 4 cm. Quelle est sa taille réelle ?",
+          "hint": "40 mm ÷ 20 000.",
+          "solution": "0,002 mm = 2 µm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le globule rouge",
+          "statement": "Le globule rouge humain n'a pas de noyau. Est-ce un procaryote ?",
+          "hint": "D'où vient-il ?",
+          "solution": "Non. Il provient d'une cellule de la moelle osseuse qui avait un noyau et l'a perdu en se spécialisant, ce qui laisse plus de place à l'hémoglobine. C'est une cellule eucaryote très spécialisée, qui ne peut plus se diviser et vit environ 120 jours.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les organites et leurs rôles",
+      "theme": "La cellule",
+      "summary": "L'usine cellulaire et la comparaison entre animal et végétal.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nImagine une ville : une mairie, des centrales électriques, des usines, des routes, un service d'expédition. Une cellule fonctionne ainsi !\n\n## 1. Tour de l'usine\n\n- **Noyau** (la mairie) : contient les **chromosomes** et dirige la cellule. Enveloppe percée de pores, nucléole.\n- **Mitochondries** (les centrales) : siège de la **respiration cellulaire**, elles produisent l'**ATP**.\n- **Réticulum endoplasmique granuleux (REG)** : porte des ribosomes et fabrique des **protéines**.\n- **Réticulum lisse (REL)** : fabrique des **lipides**, détoxifie.\n- **Appareil de Golgi** (l'expédition) : trie, transforme et emballe les produits dans des vésicules.\n- **Ribosomes** (les ouvriers) : assemblent les acides aminés.\n- **Centrosome** : intervient dans la **division** des cellules animales.\n- **Vacuoles** : réserves d'eau, de sels, de pigments ou de déchets.\n- **Chloroplastes** (panneaux solaires) : **photosynthèse**, chez les plantes vertes.\n- **Hyaloplasme** : lieu de nombreuses réactions.\n- **Membrane plasmique** : échanges et reconnaissance.\n- **Paroi pecto-cellulosique** : rigidité et protection de la cellule végétale.\n\n## 2. Comparer\n\n![Cellule animale et cellule végétale](/cours/svt-1re/cellules.svg)\n\n**Points communs** : membrane, cytoplasme, noyau, mitochondries, réticulums, Golgi, ribosomes.\n\n**Cellule végétale**\n\n- paroi pecto-cellulosique (squelettique)\n- **plastes** : chloroplastes, amyloplastes\n- une **grande** vacuole\n- réserves d'**amidon**\n- pas de centrioles chez les plantes à fleurs\n\n**Cellule animale**\n\n- pas de paroi, pas de plastes\n- petites vacuoles\n- réserves de **glycogène**\n- centrosome avec centrioles\n- parfois des **microvillosités**, qui augmentent la surface d'échange\n\n## 3. La membrane plasmique\n\nElle est très fine (environ 7,5 nm). C'est une **double couche de lipides** dans laquelle sont insérées des **protéines**. On l'appelle « **mosaïque fluide** », car ses molécules peuvent se déplacer.\n\n## 4. La structure révèle la fonction\n\n- Muscle : beaucoup de **mitochondries**, car il dépense beaucoup d'énergie.\n- Cellule du pancréas : **REG** et **Golgi** très développés, car elle fabrique des enzymes.\n- Cellule de feuille : nombreux **chloroplastes**.\n\n**Trajet d'une protéine exportée** : noyau (instructions) → REG (fabrication) → Golgi (finition) → vésicule → membrane → extérieur.\n\n## À retenir\n\n- Mitochondrie : énergie. Chloroplaste : photosynthèse. REG : protéines.\n- Paroi, plastes et grande vacuole : végétal.",
+      "exercises": [
+        {
+          "title": "Quel organite ?",
+          "statement": "a) Produit l'ATP. b) Contient les chromosomes. c) Réalise la photosynthèse. d) Emballe les protéines.",
+          "hint": "Pense à la ville.",
+          "solution": "a) Mitochondrie ; b) noyau ; c) chloroplaste ; d) appareil de Golgi.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Animale ou végétale ?",
+          "statement": "Une cellule a un noyau, des mitochondries, une paroi et une grande vacuole, mais pas de chloroplaste. Identifie-la et propose son origine.",
+          "hint": "Où n'y a-t-il pas de lumière ?",
+          "solution": "C'est une cellule végétale (paroi, grande vacuole). L'absence de chloroplastes indique une partie non verte : racine ou épiderme d'oignon, par exemple.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un poison",
+          "statement": "Une substance bloque les mitochondries. Quelles cellules souffrent en premier ? Explique.",
+          "hint": "Qui dépense le plus d'ATP ?",
+          "solution": "Les cellules du cœur, du cerveau et des muscles, car elles consomment beaucoup d'ATP et en ont peu en réserve. Privées d'énergie, elles cessent vite de fonctionner : c'est pourquoi le cyanure, par exemple, est mortel.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les échanges d'eau : l'osmose",
+      "theme": "La cellule",
+      "summary": "Turgescence, plasmolyse et pression osmotique.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nSale des rondelles de concombre : au bout de dix minutes, elles baignent dans l'eau. D'où vient cette eau ? Des **cellules** !\n\n## 1. Trois milieux\n\nOn compare la concentration du milieu à celle de la cellule.\n\n- **Isotonique** : même concentration.\n- **Hypotonique** : milieu **moins** concentré.\n- **Hypertonique** : milieu **plus** concentré.\n\n## 2. Les globules rouges\n\n- **Isotonique** (NaCl à 9 g/L) : aspect **normal**.\n- **Hypotonique** : l'eau entre, ils gonflent (**turgescence**), puis éclatent : c'est l'**hémolyse**. L'hémoglobine se répand.\n- **Hypertonique** : l'eau sort, ils se rétractent et deviennent **crénelés**.\n\n## 3. Les cellules d'oignon\n\n![Cellule végétale turgescente et cellule plasmolysée](/cours/svt-1re/osmose.svg)\n\n- **Hypotonique** : l'eau entre, la vacuole gonfle : cellule **turgescente**. La **paroi** l'empêche d'éclater.\n- **Hypertonique** : l'eau sort, la vacuole se réduit, la membrane se décolle de la paroi : cellule **plasmolysée**.\n\nUne plante fanée a perdu sa turgescence. On l'arrose : elle se redresse.\n\n## 4. L'expérience de Dutrochet\n\nUn entonnoir fermé par une membrane **hémiperméable** (elle laisse passer l'eau, pas le sucre) contient de l'eau sucrée et trempe dans l'eau pure. Le niveau **monte** dans le tube : l'eau est entrée.\n\n**Osmose** : passage de l'eau, à travers une membrane hémiperméable, du milieu **le moins concentré** vers le **plus concentré** en solutés.\n\n**Avec une membrane perméable**, le niveau monte d'abord, puis redescend : le sucre passe aussi, et les concentrations finissent par s'égaliser. C'est la **dialyse**.\n\n## 5. Des usages quotidiens\n\n- **Saler ou sucrer** pour conserver : l'eau sort des microbes, qui ne peuvent plus se développer. Poisson salé, confiture.\n- **Perfusions** : elles doivent être **isotoniques** au sang.\n- **Excès d'engrais** : le sol devient hypertonique et la plante se dessèche (« brûle »).\n\n## À retenir\n\n- L'eau va vers le milieu le plus concentré.\n- Turgescente : gonflée. Plasmolysée : rétractée.",
+      "exercises": [
+        {
+          "title": "Quel milieu ?",
+          "statement": "a) Globules rouges éclatés. b) Globules crénelés. c) Aspect normal.",
+          "hint": "Entrée ou sortie d'eau ?",
+          "solution": "a) Hypotonique ; b) hypertonique ; c) isotonique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Perfusion d'eau pure",
+          "statement": "Pourquoi ne perfuse-t-on jamais de l'eau pure dans une veine ?",
+          "hint": "Le milieu devient…",
+          "solution": "Le plasma deviendrait hypotonique : l'eau entrerait dans les globules rouges, qui gonfleraient et éclateraient (hémolyse). C'est mortel. On utilise une solution isotonique, comme NaCl à 9 g/L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver la concentration",
+          "statement": "On place des fragments d'oignon dans des solutions de saccharose de 0,1 à 0,6 mol/L. À 0,3 mol/L, la moitié des cellules commence à se plasmolyser. Que peut-on conclure ?",
+          "hint": "Quand la plasmolyse débute à peine…",
+          "solution": "Au début de la plasmolyse, la concentration du milieu est proche de celle du suc vacuolaire. La concentration globale des vacuoles est donc d'environ 0,3 mol/L. La moitié seulement réagit, car toutes les cellules ne sont pas identiques.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les échanges de substances dissoutes et de particules",
+      "theme": "La cellule",
+      "summary": "Diffusion, transport actif, endocytose et applications.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nOuvre un flacon de parfum dans un coin de la classe. Bientôt, tout le monde le sent. Les molécules se dispersent **toutes seules**. C'est la **diffusion**.\n\n## 1. Des échanges partout\n\n- Racines : absorption d'eau et de sels minéraux.\n- Feuilles : dioxyde de carbone et dioxygène.\n- Poumons : dioxygène et dioxyde de carbone.\n- Intestin : nutriments.\n\n## 2. Le transport passif : sans énergie\n\nIl va du milieu **le plus** concentré vers le **moins** concentré (dans le sens du gradient).\n\n- **Diffusion libre** (simple) : la substance traverse directement la membrane. O₂, CO₂, substances liposolubles.\n- **Diffusion facilitée** : elle passe grâce à des **protéines** membranaires, les **perméases**. Glucose dans le globule rouge. Plus rapide, spécifique, et limitée par le nombre de perméases.\n\n## 3. Le transport actif : avec énergie\n\nIl va **contre** le gradient, du moins vers le plus concentré. Il consomme de l'**ATP** et utilise des « **pompes** ».\n\n**La pompe sodium-potassium** fait sortir Na⁺ et entrer K⁺. Le globule rouge contient ainsi environ 30 fois plus de K⁺ que le plasma.\n\n**Preuve** : si l'on bloque la production d'ATP (froid, poison), les concentrations s'égalisent peu à peu.\n\n## 4. Les grosses particules\n\nLa membrane se déforme.\n\n- **Endocytose** (entrée)\n  - **Phagocytose** : particules solides. Un globule blanc avale une bactérie.\n  - **Pinocytose** : gouttelettes de liquide.\n- **Exocytose** (sortie) : une vésicule fusionne avec la membrane et libère son contenu. Hormones, enzymes, déchets.\n\n## 5. L'importance\n\nLes échanges apportent **matière et énergie**, éliminent les **déchets** et maintiennent un milieu intérieur stable. Sans échanges, la cellule meurt.\n\n## 6. Des applications\n\n**En médecine**\n\n- **Hémodialyse** : quand les reins ne fonctionnent plus, le sang circule dans un appareil, le long d'une membrane. L'**urée** diffuse vers un liquide renouvelé. Les protéines et les cellules, trop grosses, restent dans le sang.\n- **Sérums et solutions injectables**, isotoniques au plasma.\n\n**En agriculture**\n\n- **Engrais** : ions absorbés par les racines.\n- **Pesticides** (herbicides, insecticides, fongicides) : ils pénètrent dans les cellules visées… mais aussi dans celles de l'agriculteur, par la **peau** et les poumons. Gants, masque, vent dans le dos, bonne dose, bidons jamais réutilisés pour l'eau.\n\n## À retenir\n\n- Passif : dans le sens du gradient, gratuit. Actif : contre le gradient, avec ATP.\n- Phagocytose : la cellule « mange ».",
+      "exercises": [
+        {
+          "title": "Passif ou actif ?",
+          "statement": "a) O₂ entre dans une cellule. b) Na⁺ sort contre son gradient. c) Le glucose entre par une perméase, dans le sens du gradient.",
+          "hint": "Avec ou sans ATP ?",
+          "solution": "a) Passif, diffusion libre ; b) actif ; c) passif, diffusion facilitée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'algue",
+          "statement": "Une algue d'eau de mer contient 500 mmol/L de K⁺, l'eau de mer 10. Du cyanure bloque la respiration : le K⁺ de l'algue baisse. Interprète.",
+          "hint": "Qui fournissait l'ATP ?",
+          "solution": "Le K⁺ était accumulé contre son gradient : transport actif, qui consomme l'ATP de la respiration. Sans ATP, la pompe s'arrête et le K⁺ sort par diffusion.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La dialyse",
+          "statement": "Pourquoi le liquide de dialyse contient-il du glucose et des sels à la concentration du plasma, mais pas d'urée ? Pourquoi le renouvelle-t-on ?",
+          "hint": "Que se passerait-il sinon ?",
+          "solution": "Sans glucose ni sels, le sang perdrait ces substances utiles par diffusion. L'absence d'urée crée un gradient : l'urée passe du sang vers le liquide. Si l'on ne renouvelait pas le liquide, les concentrations d'urée s'égaliseraient et l'épuration s'arrêterait.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La mitose et le cycle cellulaire",
+      "theme": "La cellule",
+      "summary": "Se diviser à l'identique.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nTu as commencé ta vie avec **une** cellule. Tu en as aujourd'hui des dizaines de milliers de milliards. Toutes viennent de **divisions**.\n\n## 1. Les chromosomes\n\nIls sont dans le **noyau**. On les voit bien pendant la division.\n\n- Un chromosome peut avoir une ou deux **chromatides**, réunies au **centromère**.\n- **Caryotype** : photo des chromosomes, classés par paires. Humain : **2n = 46**, soit 22 paires d'autosomes et une paire de chromosomes sexuels (XX ou XY).\n- **2n** : cellule **diploïde**. **n** : cellule **haploïde** (gamètes).\n\n## 2. La mitose\n\nC'est la division d'une cellule mère en **deux cellules filles identiques**, avec le même nombre de chromosomes.\n\n![Les quatre phases de la mitose pour 2n = 4](/cours/svt-1re/mitose.svg)\n\n1. **Prophase** : les chromosomes, à deux chromatides, se condensent. L'enveloppe du noyau disparaît. Le **fuseau** se forme.\n2. **Métaphase** : les chromosomes s'alignent sur le plan de l'équateur (**plaque équatoriale**). C'est le meilleur moment pour faire un caryotype.\n3. **Anaphase** : les centromères se séparent ; chaque chromatide migre vers un pôle.\n4. **Télophase** : deux noyaux se reforment, le cytoplasme se partage.\n\n**Cellule animale** : étranglement au milieu. **Cellule végétale** : une nouvelle paroi se construit au centre.\n\n## 3. Le cycle cellulaire\n\n**Interphase + mitose.** L'interphase occupe la plus grande partie du temps.\n\n- **G1** : croissance. Chromosomes à une chromatide.\n- **S** : **duplication**. Chaque chromosome passe à deux chromatides.\n- **G2** : préparation à la division.\n- **M** : mitose.\n\n## 4. L'importance\n\n- **Croissance** de l'embryon et de l'enfant.\n- **Renouvellement** : peau, sang, intestin. **Réparation** des blessures.\n- **Multiplication végétative** : bouture de manioc.\n- Conservation de l'**information génétique** : c'est une reproduction **conforme**.\n\n## À retenir\n\n- Mitose : 2n → deux cellules à 2n, identiques.\n- Prophase, métaphase, anaphase, télophase.",
+      "exercises": [
+        {
+          "title": "Quelle phase ?",
+          "statement": "a) Alignement à l'équateur. b) Séparation des chromatides. c) Condensation. d) Deux noyaux se reforment.",
+          "hint": "P, M, A, T.",
+          "solution": "a) Métaphase ; b) anaphase ; c) prophase ; d) télophase.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compter",
+          "statement": "Pour une cellule à 2n = 8 : nombre de chromosomes et de chromatides en métaphase, puis chromosomes par cellule fille ?",
+          "hint": "Deux chromatides par chromosome.",
+          "solution": "Métaphase : 8 chromosomes, 16 chromatides. Cellule fille : 8 chromosomes à une chromatide.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Durée des phases",
+          "statement": "Sur 200 cellules d'une racine d'ail, 180 sont en interphase, 12 en prophase, 3 en métaphase, 2 en anaphase, 3 en télophase. Le cycle dure 20 h. Estime la durée de la mitose et de la métaphase.",
+          "hint": "Proportion × 20 h.",
+          "solution": "Mitose : 20/200 × 20 h = 2 h. Métaphase : 3/200 × 20 h = 0,3 h = 18 min. On suppose que les cellules se divisent sans être synchronisées.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La méiose et les anomalies de division",
+      "theme": "La cellule",
+      "summary": "Former les gamètes et comprendre les risques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nSi un spermatozoïde et un ovule avaient chacun 46 chromosomes, l'enfant en aurait 92, puis ses enfants 184… La nature a trouvé une solution : la **méiose**.\n\n## 1. Définition\n\nUne cellule **diploïde (2n)** donne **quatre** cellules **haploïdes (n)**, par **deux divisions** successives, après **une seule** duplication. Elle se déroule dans les organes reproducteurs.\n\n## 2. Première division : réductionnelle\n\n- **Prophase I** : les chromosomes **homologues** s'apparient en **bivalents** (tétrades : quatre chromatides). Ils peuvent échanger des morceaux : **enjambement**.\n- **Métaphase I** : les paires se placent de part et d'autre du plan équatorial.\n- **Anaphase I** : les homologues se séparent. Les centromères **ne** se clivent **pas** : chaque pôle reçoit n chromosomes à deux chromatides.\n- **Télophase I** : deux cellules à n chromosomes.\n\n## 3. Deuxième division : équationnelle\n\nProphase II, métaphase II, anaphase II (séparation des **chromatides**), télophase II. Elle ressemble à une mitose. Résultat : **quatre cellules** à n chromosomes à une chromatide.\n\n## 4. Mitose et méiose\n\n**Points communs** : condensation des chromosomes, disparition de l'enveloppe nucléaire, fuseau.\n\n**Différences**\n\n- Mitose : une division, 2 cellules à 2n, **identiques**, dans tout le corps.\n- Méiose : deux divisions, 4 cellules à n, **différentes**, dans les organes reproducteurs.\n\n## 5. Le brassage\n\n- **Interchromosomique** : les homologues se répartissent au hasard en anaphase I. Humain : 2²³, soit plus de 8 millions de combinaisons.\n- **Intrachromosomique** : enjambements en prophase I.\n\nAvec la **fécondation**, qui rétablit 2n, chaque enfant est **unique**.\n\n## 6. Quand la division se dérègle\n\n**Cancer** : des cellules se divisent de façon anarchique et forment une tumeur.\n\n- **Facteurs modifiables** : tabac, alcool, surpoids, sédentarité, pesticides, certaines infections (papillomavirus, hépatite B).\n- **Facteurs non modifiables** : âge, sexe, prédisposition familiale.\n\nAvoir un facteur de risque ne veut pas dire qu'on aura un cancer. Mais on peut réduire le risque : ne pas fumer, se faire **vacciner**, se faire **dépister**.\n\n**Anomalies chromosomiques** : mauvaise répartition lors de la méiose. **Trisomie 21** : trois chromosomes 21. Rayonnements et certains produits chimiques (formol, produits de dépigmentation) augmentent le risque de lésions des chromosomes.\n\n## À retenir\n\n- Méiose : 2n → quatre cellules à n.\n- Méiose et fécondation créent la diversité.",
+      "exercises": [
+        {
+          "title": "Mitose ou méiose ?",
+          "statement": "a) Fabrication des spermatozoïdes. b) Cicatrisation. c) Quatre cellules. d) Cellules identiques.",
+          "hint": "Relis la partie 4.",
+          "solution": "Méiose : a), c). Mitose : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compter",
+          "statement": "Une cellule a 2n = 20. Donne le nombre de chromosomes et de chromatides par cellule à la fin de la première, puis de la deuxième division de méiose.",
+          "hint": "n = 10.",
+          "solution": "Après la première : 10 chromosomes à deux chromatides (20 chromatides). Après la deuxième : 10 chromosomes à une chromatide.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trisomie",
+          "statement": "Explique, avec la méiose, comment peut naître un enfant qui a trois chromosomes 21.",
+          "hint": "Une paire ne se sépare pas.",
+          "solution": "Lors de l'anaphase I (les homologues) ou de l'anaphase II (les chromatides), les deux chromosomes 21 vont au même pôle. Un gamète en contient deux. Fécondé par un gamète normal (un chromosome 21), il donne une cellule-œuf avec trois chromosomes 21. Ce risque augmente avec l'âge de la mère ; ce n'est la faute de personne.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La respiration : échanges et transport des gaz",
+      "theme": "La nutrition",
+      "summary": "Du poumon à la cellule.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nSouffle dans de l'eau de chaux : elle se trouble. L'air que tu rejettes est plus riche en **dioxyde de carbone**.\n\n## 1. Mettre en évidence les échanges\n\n- **CO₂ rejeté** : l'eau de chaux se trouble.\n- **O₂ absorbé** : dans un bocal fermé contenant un petit animal ou des graines germées, une flamme s'éteint. Avec un **respiromètre**, où la potasse absorbe le CO₂, un index coloré se déplace vers l'animal : le volume de gaz diminue, car O₂ est consommé.\n\nOn prépare toujours un **témoin** : graines tuées par ébullition.\n\n**Air inspiré** : 21 % de O₂ ; 0,04 % de CO₂. **Air expiré** : environ 16 % et 4,5 %. Le diazote ne change presque pas.\n\n## 2. L'hémoglobine\n\nElle remplit les globules rouges. C'est une protéine formée de **quatre chaînes** (la **globine**), portant chacune un **hème** qui contient un atome de **fer**.\n\n## 3. Le transport du dioxygène\n\n- Environ **98 %** : fixé à l'hémoglobine. **Hb + 4 O₂ ⇌ Hb(O₂)₄** (oxyhémoglobine, rouge vif)\n- Environ 2 % : dissous dans le plasma.\n\nDans les poumons, riches en O₂, l'hémoglobine se charge. Dans les tissus, pauvres en O₂, elle le **libère**. La réaction est **réversible**.\n\n## 4. Le transport du dioxyde de carbone\n\n- Environ **70 %** : ions **hydrogénocarbonate** HCO₃⁻ dans le plasma\n- 20 à 25 % : fixé à l'hémoglobine (**carbhémoglobine**), sur la globine\n- 5 à 10 % : dissous\n\n## 5. Un gaz mortel : le monoxyde de carbone\n\nLe **CO** se fixe sur l'hème plus de 200 fois mieux que O₂. Il prend sa place. Il est invisible et sans odeur. **Jamais de groupe électrogène ni de brasero à charbon dans une pièce fermée.** Maux de tête, vertiges : on sort tout le monde à l'air libre et l'on appelle les secours.\n\n## À retenir\n\n- O₂ : surtout sur l'hémoglobine. CO₂ : surtout en ions HCO₃⁻.\n- Les échanges se font par diffusion.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "L'hémoglobine contient un métal, le … Elle fixe le dioxygène dans les … et le libère dans les …",
+          "hint": "Relis les parties sur l'hémoglobine.",
+          "solution": "Fer ; poumons ; tissus (organes).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer deux airs",
+          "statement": "L'air inspiré contient 21 % de O₂ et l'air expiré 16 %. Une personne respire 8 L d'air par minute. Quel volume de O₂ consomme-t-elle par minute ?",
+          "hint": "Différence : 5 %.",
+          "solution": "8 × 0,05 = 0,4 L par minute.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "En altitude",
+          "statement": "En haute montagne, l'air contient toujours 21 % de O₂, mais la pression est plus faible. Pourquoi s'essouffle-t-on ? Pourquoi les habitants des Andes ont-ils plus de globules rouges ?",
+          "hint": "Pense à la diffusion.",
+          "solution": "La pression du O₂ est plus faible : le gradient entre l'air et le sang diminue, donc moins de O₂ diffuse et l'hémoglobine se charge moins. Le corps respire plus vite. À long terme, il fabrique plus de globules rouges, ce qui augmente le transport.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Protéger sa respiration",
+      "theme": "La nutrition",
+      "summary": "Maladies respiratoires et facteurs de risque.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTu respires environ 20 000 fois par jour. Chaque fois, tes poumons rencontrent des poussières, des microbes, de la fumée. Comment les protéger ?\n\n## 1. Des maladies fréquentes\n\n**Infections**\n\n- **Tuberculose** : bactérie (bacille de Koch). Toux de plus de deux semaines, amaigrissement, sueurs la nuit. Elle se transmet par l'air. Elle **se guérit** avec des médicaments pris jusqu'au bout, pendant plusieurs mois.\n- **Pneumonie** : infection des alvéoles. Très dangereuse chez les jeunes enfants.\n- **Bronchite** : inflammation des bronches.\n- **Covid-19** : virus.\n\n**Autres maladies**\n\n- **Asthme** : les bronches se resserrent par crises. Allergènes, poussières ou effort peuvent les déclencher.\n- **Cancer du poumon** : lié surtout au **tabac**.\n- **Bronchopneumopathie chronique** : destruction lente des poumons, due au tabac et aux fumées.\n- **Mucoviscidose** : maladie **génétique**. Le mucus est trop épais.\n\n## 2. Les facteurs de risque\n\n- **Tabac** : goudrons, monoxyde de carbone, nicotine. La fumée des autres est aussi dangereuse. La chicha n'est pas moins nocive.\n- **Alcool** : il affaiblit les défenses.\n- **Pesticides** respirés.\n- **Pollution** : poussière, gaz d'échappement, **fumée de cuisine** au bois ou au charbon.\n- **Allergènes** : acariens, pollens, moisissures.\n- **Virus et bactéries**, surtout dans les lieux fermés et bondés.\n\n## 3. Prévenir\n\n- Ne pas commencer à fumer. Arrêter fait du bien à tout âge.\n- **Aérer** la maison et la classe. Cuisiner dehors ou avec un foyer amélioré.\n- Tousser dans son coude, se laver les mains.\n- **Vaccins** : le BCG protège surtout les jeunes enfants des formes graves de tuberculose ; il y a aussi des vaccins contre le pneumocoque et la covid-19.\n- Porter un **masque** adapté pour les pesticides et les poussières.\n- Bouger, manger varié.\n\n## 4. Quand consulter vite ?\n\nDifficulté à respirer, lèvres bleues, sang dans les crachats, forte fièvre, toux de plus de deux semaines : il faut aller au centre de santé. Un enfant qui respire très vite ou dont les côtes se creusent est en **danger**.\n\n## 5. Contre les idées fausses\n\n- La tuberculose et l'asthme ne sont **pas** des sorts.\n- L'asthme et la mucoviscidose ne sont **pas contagieux**.\n- Les antibiotiques n'agissent **pas** sur les virus.\n- Une personne traitée ne doit pas être rejetée.\n\n## À retenir\n\n- Tabac et fumées : premiers ennemis évitables des poumons.\n- Une toux qui dure se fait examiner.",
+      "exercises": [
+        {
+          "title": "Contagieux ou non ?",
+          "statement": "a) Tuberculose ; b) asthme ; c) covid-19 ; d) cancer du poumon.",
+          "hint": "Y a-t-il un microbe qui se transmet ?",
+          "solution": "Contagieux : a), c). Non contagieux : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La cuisine",
+          "statement": "Une maman cuisine trois heures par jour au bois dans une pièce fermée. Donne deux risques et trois solutions, dont une gratuite.",
+          "hint": "Fumée et monoxyde de carbone.",
+          "solution": "Risques : infections et maladies chroniques des bronches, intoxication au CO. Solutions : cuisiner dehors ou ouvrir (gratuit), éloigner les bébés, foyer amélioré avec cheminée, gaz.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lire des chiffres",
+          "statement": "Sur 100 cancers du poumon, environ 85 sont liés au tabac. Un ami dit : « Mon grand-père a fumé toute sa vie et va bien, donc le tabac n'est pas dangereux. » Réponds-lui.",
+          "hint": "Un cas ne fait pas une règle.",
+          "solution": "Un exemple ne prouve rien : le tabac augmente fortement le risque, sans rendre malade chaque fumeur. On compare de grands groupes : les fumeurs sont bien plus touchés que les non-fumeurs. De plus, le tabac provoque aussi des maladies du cœur et des bronches.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
