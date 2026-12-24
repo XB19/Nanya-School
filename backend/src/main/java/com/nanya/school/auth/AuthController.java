@@ -38,7 +38,7 @@ public class AuthController {
         long schoolId = schoolService.activeByCode(req.schoolCode()).getId();
         User user = TenantContext.callAs(schoolId, () -> userService.create(new CreateUserRequest(req.firstName(),
                 req.lastName(), req.email(), req.password(), req.phone(), Role.valueOf(req.role()), req.birthDate(),
-                req.levelId())));
+                req.levelId(), req.series())));
         return toResponse(user);
     }
 

@@ -69,11 +69,12 @@ public class UserController {
         return UserResponse.from(userService.setEnabled(id, value));
     }
 
-    @Operation(summary = "Affecter un élève à un niveau")
+    @Operation(summary = "Affecter un élève à un niveau (et à une série au lycée)")
     @PatchMapping("/{studentId}/level/{levelId}")
     @PreAuthorize("hasAnyRole('ADMIN','TEACHER')")
-    public UserResponse assignLevel(@PathVariable Long studentId, @PathVariable Long levelId) {
-        return UserResponse.from(userService.assignLevel(studentId, levelId));
+    public UserResponse assignLevel(@PathVariable Long studentId, @PathVariable Long levelId,
+                                    @RequestParam(required = false) String series) {
+        return UserResponse.from(userService.assignLevel(studentId, levelId, series));
     }
 
     @Operation(summary = "Rattacher un élève à un parent")

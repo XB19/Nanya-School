@@ -44,7 +44,7 @@ for (const file of files) {
   }
 
   const created = await call('POST', '/courses', {
-    title: course.title, description: course.description, subjectId, levelId, published: false,
+    title: course.title, description: course.description, subjectId, levelId, series: course.series, published: false,
   });
   try {
     for (const { exercises, theme, ...lesson } of lessons) {

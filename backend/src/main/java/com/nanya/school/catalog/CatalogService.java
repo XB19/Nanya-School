@@ -91,6 +91,7 @@ public class CatalogService {
         boolean publishedOnly = !canManageContent(viewer);
         String query = (q == null || q.isBlank()) ? null : q.trim();
         return courseRepository.search(levelId, subjectId, publishedOnly, query).stream()
+                .filter(c -> viewer.getRole() != Role.STUDENT || Series.concerns(c, viewer))
                 .map(CourseSummary::from).toList();
     }
 
@@ -144,11 +145,13 @@ public class CatalogService {
         c.setCoverImageUrl(req.coverImageUrl());
         c.setSubject(getSubject(req.subjectId()));
         c.setLevel(getLevel(req.levelId()));
+        c.setSeries(Series.check(req.series(), c.getLevel()));
         if (req.published() != null) c.setPublished(req.published());
     }
 
     private void notifyNewCourse(Course c) {
-        userRepository.findByRoleAndLevelId(Role.STUDENT, c.getLevel().getId()).forEach(student ->
+        userRepository.findByRoleAndLevelId(Role.STUDENT, c.getLevel().getId()).stream()
+                .filter(student -> Series.concerns(c, student)).forEach(student ->
                 notificationService.notify(student, NotificationType.NEW_CONTENT, "Nouveau cours disponible",
                         "Le cours « " + c.getTitle() + " » (" + c.getSubject().getName() + ") est disponible.",
                         "/courses/" + c.getId()));

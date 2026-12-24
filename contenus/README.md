@@ -50,7 +50,7 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `technologie-6e.json` | Technologie 6e | 9 | 27 |
 
 `importer-cours.mjs` importe les cours par l'API, en **brouillon**. Un cours qui existe déjà est ignoré.
-Au lycée, il y a un cours par série (A4, CD…) ; la série est écrite dans le titre du cours.
+Au lycée, il y a un cours par série (A4, CD…). Un élève dont la série est renseignée ne voit que les cours de sa série et les cours communs.
 Les figures sont dans `frontend/public/cours/` et doivent être déployées avec le frontend.
 
 ```bash

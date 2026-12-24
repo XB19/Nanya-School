@@ -3,6 +3,7 @@
     "title": "Mathématiques 1re C",
     "subjectCode": "MATH",
     "levelCode": "1ER",
+    "series": "C",
     "description": "Cours complet de 1re, série C, construit sur le programme officiel de mathématiques : 28 leçons avec exercices et solutions."
   },
   "lessons": [

@@ -7,6 +7,7 @@ import { Avatar, Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader 
 import { roleLabel } from '../../utils/format';
 import { options } from '../../utils/filters';
 import { matches } from '../../utils/search';
+import { seriesOf } from '../../utils/series';
 import { useFetch } from '../../utils/useFetch';
 
 export default function AdminUsers() {
@@ -32,8 +33,8 @@ export default function AdminUsers() {
     const updated = await api.patch<User>(`/api/users/${u.id}/enabled?value=${!u.enabled}`);
     setData(data?.map((x) => (x.id === u.id ? updated : x)));
   };
-  const setLevel = async (u: User, levelId: string) => {
-    const updated = await api.patch<User>(`/api/users/${u.id}/level/${levelId}`);
+  const setLevel = async (u: User, levelId: string, series = '') => {
+    const updated = await api.patch<User>(`/api/users/${u.id}/level/${levelId}${qs({ series })}`);
     setData(data?.map((x) => (x.id === u.id ? updated : x)));
   };
 
@@ -59,7 +60,7 @@ export default function AdminUsers() {
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title={q ? 'Aucun compte ne correspond' : 'Aucun utilisateur'} /> : (
-          <table className="table">
+          <div style={{ overflowX: 'auto' }}><table className="table">
             <thead><tr><th>Utilisateur</th><th>Rôle</th><th>Niveau · classe</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {list.map((u) => (
@@ -68,9 +69,16 @@ export default function AdminUsers() {
                   <td><Badge tone="info">{roleLabel[u.role]}</Badge></td>
                   <td>
                     {u.role === 'STUDENT' ? (
-                      <select className="select" style={{ width: 140, padding: '6px 10px' }} value={u.levelId ?? ''} onChange={(e) => setLevel(u, e.target.value)}>
-                        <option value="" disabled>—</option>{levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
-                      </select>
+                      <div className="row" style={{ gap: 6 }}>
+                        <select className="select" aria-label="Niveau" style={{ width: 140, padding: '6px 10px' }} value={u.levelId ?? ''} onChange={(e) => setLevel(u, e.target.value)}>
+                          <option value="" disabled>—</option>{levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
+                        </select>
+                        {seriesOf(levels, u.levelId).length > 0 && (
+                          <select className="select" aria-label="Série" style={{ width: 96, padding: '6px 10px' }} value={u.series ?? ''} onChange={(e) => setLevel(u, String(u.levelId), e.target.value)}>
+                            <option value="">Série…</option>{seriesOf(levels, u.levelId).map((s) => <option key={s} value={s}>{s}</option>)}
+                          </select>
+                        )}
+                      </div>
                     ) : <span className="muted">—</span>}
                     {u.schoolClassName && <div className="tiny muted mt-1">{u.schoolClassName}</div>}
                   </td>
@@ -79,7 +87,7 @@ export default function AdminUsers() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </table></div>
         )}
       </Card>
       {creating && <CreateUserModal levels={levels} onClose={() => setCreating(false)} onCreated={() => { setCreating(false); reload(); }} />}
@@ -89,13 +97,14 @@ export default function AdminUsers() {
 }
 
 function CreateUserModal({ levels, onClose, onCreated }: { levels: Level[]; onClose: () => void; onCreated: () => void }) {
-  const [form, setForm] = useState({ firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT' as Role, levelId: '' });
+  const [form, setForm] = useState({ firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT' as Role, levelId: '', series: '' });
+  const series = form.role === 'STUDENT' ? seriesOf(levels, form.levelId) : [];
   const [error, setError] = useState<string | null>(null);
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const save = async () => {
     setError(null);
     try {
-      await api.post('/api/users', { ...form, phone: form.phone || undefined, levelId: form.role === 'STUDENT' && form.levelId ? Number(form.levelId) : undefined });
+      await api.post('/api/users', { ...form, phone: form.phone || undefined, levelId: form.role === 'STUDENT' && form.levelId ? Number(form.levelId) : undefined, series: (series.length && form.series) || undefined });
       onCreated();
     } catch (e) {
       if (e instanceof HttpError && e.fieldErrors) setFieldErrors(e.fieldErrors);
@@ -118,11 +127,18 @@ function CreateUserModal({ levels, onClose, onCreated }: { levels: Level[]; onCl
         </Field>
         {form.role === 'STUDENT' ? (
           <Field label="Niveau">
-            <select className="select" value={form.levelId} onChange={(e) => setForm({ ...form, levelId: e.target.value })}>
+            <select className="select" value={form.levelId} onChange={(e) => setForm({ ...form, levelId: e.target.value, series: '' })}>
               <option value="">Choisir…</option>{levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
             </select>
           </Field>
         ) : <Field label="Téléphone"><input className="input" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} /></Field>}
+        {series.length > 0 && (
+          <Field label="Série">
+            <select className="select" value={form.series} onChange={(e) => setForm({ ...form, series: e.target.value })}>
+              <option value="">Choisir…</option>{series.map((s) => <option key={s} value={s}>{s}</option>)}
+            </select>
+          </Field>
+        )}
       </div>
     </Modal>
   );

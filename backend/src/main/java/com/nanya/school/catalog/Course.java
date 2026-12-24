@@ -33,6 +33,9 @@ public class Course extends TenantEntity {
     @JoinColumn(name = "level_id")
     private Level level;
 
+    /** Lycée uniquement : A4, C, D ou CD. Vide : cours commun à toutes les séries. */
+    private String series;
+
     @ManyToOne
     @JoinColumn(name = "teacher_id")
     private User teacher;

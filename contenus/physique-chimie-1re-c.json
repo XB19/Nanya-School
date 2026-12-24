@@ -3,6 +3,7 @@
     "title": "Physique-Chimie 1re C",
     "subjectCode": "PC",
     "levelCode": "1ER",
+    "series": "C",
     "description": "Cours complet de 1re, série C, construit sur le programme officiel de physique-chimie : 24 leçons avec exercices et solutions."
   },
   "lessons": [

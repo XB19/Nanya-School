@@ -6,6 +6,7 @@ import type {
   CourseDetail, CourseSummary, Difficulty, Exercise, LessonDetail, LessonSummary, Level, ResourceType, Subject,
 } from '../../api/types';
 import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
+import { seriesOf } from '../../utils/series';
 
 export default function CourseEditor() {
   const { id } = useParams();
@@ -17,7 +18,7 @@ export default function CourseEditor() {
   const [loading, setLoading] = useState(!!id);
   const [error, setError] = useState<string | null>(null);
   const [msg, setMsg] = useState<string | null>(null);
-  const [form, setForm] = useState({ title: '', description: '', coverImageUrl: '', subjectId: '', levelId: '', published: false });
+  const [form, setForm] = useState({ title: '', description: '', coverImageUrl: '', subjectId: '', levelId: '', series: '', published: false });
   const [lessonModal, setLessonModal] = useState<LessonSummary | 'new' | null>(null);
   const [exerciseLesson, setExerciseLesson] = useState<LessonSummary | null>(null);
   const [resForm, setResForm] = useState({ title: '', type: 'LINK' as ResourceType, url: '' });
@@ -28,7 +29,7 @@ export default function CourseEditor() {
     setDetail(d);
     const c = d.course;
     setForm({ title: c.title, description: c.description ?? '', coverImageUrl: c.coverImageUrl ?? '',
-      subjectId: String(c.subject.id), levelId: String(c.level.id), published: c.published });
+      subjectId: String(c.subject.id), levelId: String(c.level.id), series: c.series ?? '', published: c.published });
   };
 
   useEffect(() => {
@@ -42,7 +43,7 @@ export default function CourseEditor() {
     e.preventDefault();
     setError(null);
     try {
-      const body = { ...form, subjectId: Number(form.subjectId), levelId: Number(form.levelId), coverImageUrl: form.coverImageUrl || undefined };
+      const body = { ...form, subjectId: Number(form.subjectId), levelId: Number(form.levelId), series: form.series || undefined, coverImageUrl: form.coverImageUrl || undefined };
       if (id) {
         await api.put<CourseSummary>(`/api/courses/${id}`, body);
         await load();
@@ -73,6 +74,8 @@ export default function CourseEditor() {
 
   if (loading) return <Loader />;
 
+  const series = seriesOf(levels, form.levelId);
+
   return (
     <>
       <Link to={back} className="link row mb-2"><ArrowLeft size={16} /> Gérer les cours</Link>
@@ -93,10 +96,17 @@ export default function CourseEditor() {
                   </select>
                 </Field>
                 <Field label="Niveau">
-                  <select className="select" required value={form.levelId} onChange={(e) => setForm({ ...form, levelId: e.target.value })}>
+                  <select className="select" required value={form.levelId} onChange={(e) => setForm({ ...form, levelId: e.target.value, series: '' })}>
                     <option value="">Choisir…</option>{levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
                   </select>
                 </Field>
+                {series.length > 0 && (
+                  <Field label="Série">
+                    <select className="select" value={form.series} onChange={(e) => setForm({ ...form, series: e.target.value })}>
+                      <option value="">Toutes les séries</option>{series.map((s) => <option key={s} value={s}>{s}</option>)}
+                    </select>
+                  </Field>
+                )}
                 <Field label="Description" full><textarea className="textarea" value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} /></Field>
                 <Field label="Image de couverture (URL, facultatif)" full><input className="input" value={form.coverImageUrl} onChange={(e) => setForm({ ...form, coverImageUrl: e.target.value })} /></Field>
               </div>

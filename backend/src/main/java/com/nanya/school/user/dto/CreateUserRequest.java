@@ -16,5 +16,7 @@ public record CreateUserRequest(
         String phone,
         @NotNull Role role,
         LocalDate birthDate,
-        Long levelId) {
+        Long levelId,
+        /** Lycéen uniquement. */
+        String series) {
 }

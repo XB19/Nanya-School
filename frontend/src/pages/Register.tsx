@@ -6,6 +6,7 @@ import type { Level } from '../api/types';
 import { useAuth } from '../auth/AuthContext';
 import SchoolSelect from '../components/SchoolSelect';
 import { ErrorBox, Field } from '../components/ui';
+import { seriesOf } from '../utils/series';
 import AuthHero from './AuthHero';
 
 export default function Register() {
@@ -13,7 +14,7 @@ export default function Register() {
   const navigate = useNavigate();
   const [levels, setLevels] = useState<Level[]>([]);
   const [form, setForm] = useState({
-    firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT', levelId: '', birthDate: '', schoolCode: '',
+    firstName: '', lastName: '', email: '', password: '', phone: '', role: 'STUDENT', levelId: '', series: '', birthDate: '', schoolCode: '',
   });
   const [error, setError] = useState<string | null>(null);
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
@@ -34,6 +35,7 @@ export default function Register() {
         phone: form.phone || undefined,
         birthDate: form.birthDate || undefined,
         levelId: form.role === 'STUDENT' && form.levelId ? Number(form.levelId) : undefined,
+        series: (form.role === 'STUDENT' && form.series) || undefined,
       });
       navigate('/', { replace: true });
     } catch (err) {
@@ -43,6 +45,8 @@ export default function Register() {
       setBusy(false);
     }
   };
+
+  const series = seriesOf(levels, form.levelId);
 
   return (
     <div className="auth">
@@ -68,11 +72,19 @@ export default function Register() {
             {form.role === 'STUDENT' && (
               <>
                 <Field label="Niveau">
-                  <select className="select" required value={form.levelId} onChange={set('levelId')}>
+                  <select className="select" required value={form.levelId} onChange={(e) => setForm({ ...form, levelId: e.target.value, series: '' })}>
                     <option value="">Choisir…</option>
                     {levels.map((l) => <option key={l.id} value={l.id}>{l.name}</option>)}
                   </select>
                 </Field>
+                {series.length > 0 && (
+                  <Field label="Série" error={fieldErrors.series}>
+                    <select className="select" required value={form.series} onChange={set('series')}>
+                      <option value="">Choisir…</option>
+                      {series.map((s) => <option key={s} value={s}>{s}</option>)}
+                    </select>
+                  </Field>
+                )}
                 <Field label="Date de naissance"><input className="input" type="date" value={form.birthDate} onChange={set('birthDate')} /></Field>
               </>
             )}

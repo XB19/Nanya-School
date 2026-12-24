@@ -1,6 +1,7 @@
 package com.nanya.school.user;
 
 import com.nanya.school.catalog.LevelRepository;
+import com.nanya.school.catalog.Series;
 import com.nanya.school.common.exception.BadRequestException;
 import com.nanya.school.common.exception.ResourceNotFoundException;
 import com.nanya.school.user.dto.CreateUserRequest;
@@ -40,6 +41,7 @@ public class UserService {
         if (req.levelId() != null) {
             user.setLevel(levelRepository.findById(req.levelId())
                     .orElseThrow(() -> new ResourceNotFoundException("Niveau", req.levelId())));
+            user.setSeries(Series.check(req.series(), user.getLevel()));
         }
         return userRepository.save(user);
     }
@@ -81,13 +83,14 @@ public class UserService {
     }
 
     @Transactional
-    public User assignLevel(Long studentId, Long levelId) {
+    public User assignLevel(Long studentId, Long levelId, String series) {
         User student = getById(studentId);
         if (student.getRole() != Role.STUDENT) {
             throw new BadRequestException("Seul un élève peut être rattaché à un niveau");
         }
         student.setLevel(levelRepository.findById(levelId)
                 .orElseThrow(() -> new ResourceNotFoundException("Niveau", levelId)));
+        student.setSeries(Series.check(series, student.getLevel()));
         return student;
     }
 

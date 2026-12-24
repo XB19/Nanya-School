@@ -15,6 +15,8 @@ export interface User {
   levelName?: string;
   schoolClassId?: number;
   schoolClassName?: string;
+  /** Lycéen : A4, C, D ou CD. */
+  series?: string;
 }
 
 export interface AuthResponse {
@@ -32,7 +34,7 @@ export interface Subject {
 export interface CourseSummary {
   id: number; title: string; description?: string; coverImageUrl?: string;
   subject: Subject; level: Level; teacherId?: number; teacherName?: string;
-  published: boolean; lessonCount: number;
+  published: boolean; lessonCount: number; series?: string;
 }
 export interface LessonSummary { id: number; title: string; summary?: string; durationMinutes?: number; position: number }
 export type ResourceType = 'PDF' | 'VIDEO' | 'AUDIO' | 'IMAGE' | 'LINK' | 'DOCUMENT';

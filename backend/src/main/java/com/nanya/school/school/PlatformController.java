@@ -49,7 +49,7 @@ public class PlatformController {
         // Les comptes et paramètres de la nouvelle école sont créés « dans » cette école.
         TenantContext.runAs(school.getId(), () -> {
             userService.create(new CreateUserRequest(req.adminFirstName(), req.adminLastName(), req.adminEmail(),
-                    req.adminPassword(), null, Role.ADMIN, null, null));
+                    req.adminPassword(), null, Role.ADMIN, null, null, null));
             admissionService.createDefaultDocuments();
         });
         return schoolService.toDto(school);

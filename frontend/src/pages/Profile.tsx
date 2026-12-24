@@ -42,7 +42,7 @@ export default function Profile() {
             <Avatar first={user.firstName} last={user.lastName} size="lg" />
             <div className="section-title">{user.firstName} {user.lastName}</div>
             <div className="muted small">{user.email}</div>
-            <div className="row"><Badge tone="info">{roleLabel[user.role]}</Badge>{user.levelName && <Badge tone="cyan">{user.levelName}</Badge>}</div>
+            <div className="row"><Badge tone="info">{roleLabel[user.role]}</Badge>{user.levelName && <Badge tone="cyan">{user.levelName}{user.series && ` · série ${user.series}`}</Badge>}</div>
           </div>
         </Card>
       </div>

@@ -52,6 +52,9 @@ public class User extends TenantEntity implements UserDetails {
     @JoinColumn(name = "level_id")
     private Level level;
 
+    /** Lycéen uniquement : A4, C, D ou CD (voir {@link com.nanya.school.catalog.Series}). */
+    private String series;
+
     /** Élève uniquement : classe (ex. « 6e A ») de l'année en cours. */
     @ManyToOne
     @JoinColumn(name = "school_class_id")
@@ -69,6 +72,14 @@ public class User extends TenantEntity implements UserDetails {
     @ManyToMany(mappedBy = "children")
     @Builder.Default
     private Set<User> parents = new HashSet<>();
+
+    /** Un changement de niveau efface une série qui n'existe pas dans le nouveau niveau. */
+    public void setLevel(Level level) {
+        this.level = level;
+        if (series != null && !com.nanya.school.catalog.Series.of(level).contains(series)) {
+            series = null;
+        }
+    }
 
     public String getFullName() {
         return firstName + " " + lastName;

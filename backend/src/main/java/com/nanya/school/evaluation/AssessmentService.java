@@ -4,6 +4,7 @@ import com.nanya.school.common.Scores;
 
 import com.nanya.school.catalog.CatalogService;
 import com.nanya.school.catalog.Course;
+import com.nanya.school.catalog.Series;
 import com.nanya.school.common.AcademicYear;
 import com.nanya.school.common.exception.BadRequestException;
 import com.nanya.school.common.exception.ForbiddenException;
@@ -137,7 +138,8 @@ public class AssessmentService {
     }
 
     private void notifyAvailable(Assessment a) {
-        userRepository.findByRoleAndLevelId(Role.STUDENT, a.getCourse().getLevel().getId()).forEach(s ->
+        userRepository.findByRoleAndLevelId(Role.STUDENT, a.getCourse().getLevel().getId()).stream()
+                .filter(s -> Series.concerns(a.getCourse(), s)).forEach(s ->
                 notificationService.notify(s, NotificationType.ASSESSMENT_AVAILABLE, "Nouvelle évaluation",
                         "« " + a.getTitle() + " » en " + a.getCourse().getSubject().getName()
                                 + (a.getDueAt() != null ? " — à rendre avant le " + a.getDueAt() : ""),
@@ -152,7 +154,8 @@ public class AssessmentService {
         if (courseId != null) {
             list = assessmentRepository.findByCourseIdOrderByCreatedAtDesc(courseId);
         } else if (viewer.getRole() == Role.STUDENT && viewer.getLevel() != null) {
-            list = assessmentRepository.findByCourseLevelIdAndPublishedTrueOrderByCreatedAtDesc(viewer.getLevel().getId());
+            list = assessmentRepository.findByCourseLevelIdAndPublishedTrueOrderByCreatedAtDesc(viewer.getLevel().getId())
+                    .stream().filter(a -> Series.concerns(a.getCourse(), viewer)).toList();
         } else if (CatalogService.canManageContent(viewer)) {
             list = assessmentRepository.findAll();
         } else {

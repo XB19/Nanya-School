@@ -66,13 +66,13 @@ class TenantIsolationTest {
     @Test
     void newDataBelongsToTheCurrentSchoolAndEmailsStayUniqueAcrossSchools() {
         User created = TenantContext.callAs(espoir(), () -> userService.create(new CreateUserRequest("Test", "Isolation",
-                "test.isolation@espoir.school", "password123", null, Role.TEACHER, null, null)));
+                "test.isolation@espoir.school", "password123", null, Role.TEACHER, null, null, null)));
         assertThat(created.getSchoolId()).isEqualTo(espoir());
         assertThat(TenantContext.callAs(nanya(), () -> users.findById(created.getId()))).isEmpty();
 
         // Un email déjà pris dans une autre école est refusé (il sert d'identifiant de connexion).
         assertThatThrownBy(() -> TenantContext.callAs(espoir(), () -> userService.create(new CreateUserRequest("X", "Y",
-                "eleve@nanya.school", "password123", null, Role.STUDENT, null, null))))
+                "eleve@nanya.school", "password123", null, Role.STUDENT, null, null, null))))
                 .isInstanceOf(BadRequestException.class);
     }
 
