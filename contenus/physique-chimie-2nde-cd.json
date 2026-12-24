@@ -1,0 +1,586 @@
+{
+  "course": {
+    "title": "Physique-Chimie 2nde CD",
+    "subjectCode": "PC",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde, série CD, construit sur le programme officiel de physique-chimie : 17 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Le courant électrique continu",
+      "theme": "Électricité",
+      "summary": "Porteurs de charge, intensité et loi des nœuds.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nDans un fil de cuivre, ce sont des électrons qui bougent. Dans l'eau salée d'une batterie, ce sont des ions. Pourtant, on parle du même courant.\n\n## 1. La nature du courant\n\n- **Dans un métal** : déplacement d'ensemble des **électrons libres**, de la borne − vers la borne + à l'extérieur du générateur.\n- **Dans un électrolyte** : double déplacement d'**ions**. Les cations vont vers la **cathode**, dans le sens du courant ; les anions vers l'**anode**.\n\n**Sens conventionnel** : de la borne **+** vers la borne **−**, à l'extérieur du générateur. C'est le sens contraire des électrons.\n\n**Charge élémentaire** : e = 1,6 × 10⁻¹⁹ C. L'électron porte −e.\n\n## 2. L'intensité\n\nC'est la charge électrique qui traverse une section du conducteur par seconde :\n\n**I = Q/t** — I en **ampères (A)**, Q en **coulombs (C)**, t en secondes. Et Q = n × e, où n est le nombre d'électrons.\n\n**Exemple.** I = 0,5 A pendant 2 min : Q = 0,5 × 120 = 60 C, soit n = 60 ÷ (1,6 × 10⁻¹⁹) = 3,75 × 10²⁰ électrons.\n\n1 A·h = 3 600 C.\n\n## 3. La mesure\n\nL'**ampèremètre** se branche **en série** ; le courant entre par A (ou mA) et sort par COM. On commence par le plus **grand calibre**.\n\n**Appareil à aiguille** : **I = calibre × lecture ÷ nombre total de divisions**. Calibre 0,5 A, lecture 64 sur 100 : I = 0,32 A.\n\n## 4. Les incertitudes\n\nAucune mesure n'est exacte.\n\n- **Incertitude absolue** ΔI. Pour un appareil à aiguille : **ΔI = classe × calibre ÷ 100**.\n- **Incertitude relative** : **ΔI/I**, en %. Plus elle est petite, plus la mesure est **précise**.\n\n**Exemple.** Classe 2, calibre 0,5 A : ΔI = 0,01 A. I = (0,32 ± 0,01) A. ΔI/I ≈ 3 %.\n\nOn choisit le calibre juste au-dessus de la valeur : l'aiguille dévie beaucoup et la précision est meilleure.\n\n## 5. Les lois\n\n- **Unicité** : dans un circuit en série, l'intensité est la **même partout**.\n- **Loi des nœuds** : la somme des intensités qui **arrivent** à un nœud est égale à la somme de celles qui en **partent**.\n\n**Exemple.** I₁ = 0,8 A et I₂ = 0,3 A arrivent, I₃ = 0,5 A et I₄ partent : I₄ = 0,6 A.\n\n## À retenir\n\n- I = Q/t.\n- Série : même intensité. Nœud : arrivées = départs.",
+      "exercises": [
+        {
+          "title": "Charge",
+          "statement": "Une lampe est parcourue par 0,25 A pendant 4 minutes. Quelle charge la traverse ?",
+          "hint": "t en secondes.",
+          "solution": "Q = 0,25 × 240 = 60 C.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nœud",
+          "statement": "À un nœud, I₁ = 1,2 A arrive. I₂ = 450 mA et I₃ partent, et I₄ = 0,1 A arrive. Calcule I₃.",
+          "hint": "Mêmes unités.",
+          "solution": "1,2 + 0,1 = 0,45 + I₃, donc I₃ = 0,85 A.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Batterie",
+          "statement": "Une batterie de téléphone indique 4 000 mA·h. Elle débite 250 mA. Combien de temps dure-t-elle ? Quelle charge totale, en coulombs, contient-elle ?",
+          "hint": "t = Q/I.",
+          "solution": "4 000 ÷ 250 = 16 h. Q = 4 × 3 600 = 14 400 C.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Précision",
+          "statement": "Avec un appareil de classe 1,5 à 100 divisions, on lit 30 sur le calibre 1 A, ou 60 sur le calibre 0,5 A. Compare les incertitudes relatives.",
+          "hint": "ΔI = classe × calibre ÷ 100.",
+          "solution": "I = 0,30 A dans les deux cas. Calibre 1 A : ΔI = 0,015 A, 5 %. Calibre 0,5 A : ΔI = 0,0075 A, 2,5 %. Le second est deux fois plus précis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La tension électrique",
+      "theme": "Électricité",
+      "summary": "Différence de potentiel, mesures et lois des tensions.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nL'eau descend parce qu'il y a une différence de hauteur. Le courant circule parce qu'il y a une différence… de **potentiel**.\n\n## 1. Définition\n\nLa **tension** entre deux points A et B est la **différence de potentiel (ddp)** :\n\n**U_AB = V_A − V_B**, en **volts (V)**\n\nC'est une grandeur **algébrique** : **U_BA = −U_AB**.\n\nOn la représente par une **flèche** dirigée de B vers A : la pointe est du côté de A.\n\n## 2. Mesurer\n\n- Le **voltmètre** se branche **en dérivation**. Borne V du côté de A, COM du côté de B : il affiche U_AB.\n- **Masse** : point du circuit choisi comme référence, de potentiel **0 V**.\n- L'**oscilloscope** affiche la tension selon le temps. Une tension continue donne une **droite horizontale** : U = déviation × sensibilité. 2,5 divisions avec 2 V/div : 5 V.\n\n## 3. Les lois des tensions\n\n- **Additivité (série)** : **U_AC = U_AB + U_BC**. Les tensions aux bornes des récepteurs s'ajoutent.\n- **Unicité (dérivation)** : la tension est la **même** aux bornes de deux dipôles branchés en parallèle.\n- **Loi des mailles** : en parcourant une maille complète, la somme algébrique des tensions est **nulle**.\n\n**Exemple.** Une pile de 9 V alimente deux lampes en série. U₁ = 3,5 V, donc U₂ = 5,5 V.\n\n## 4. Les tensions variables\n\nUne tension **variable** change au cours du temps. Une tension **alternative sinusoïdale** est périodique et change de sens.\n\n![Tension sinusoïdale : valeur maximale et période](/cours/physique-chimie-4e/oscillogramme.svg)\n\n- **Um** : valeur maximale.\n- **Période T** (s) : plus petite durée après laquelle elle se répète.\n- **Fréquence** : **f = 1/T**, en hertz (Hz).\n- **Valeur efficace** : **U = Um/√2**, indiquée par le voltmètre en position AC.\n\n**Exemple.** Um = 3 div × 2 V/div = 6 V. T = 4 div × 5 ms/div = 20 ms. f = 50 Hz. U = 6 ÷ 1,41 ≈ 4,2 V.\n\nPour le secteur : U = 220 V, Um ≈ 311 V. **On ne branche jamais un oscilloscope sur le secteur.**\n\n## À retenir\n\n- U_AB = V_A − V_B = −U_BA.\n- Série : les tensions s'ajoutent. Dérivation : elles sont égales.",
+      "exercises": [
+        {
+          "title": "Potentiels",
+          "statement": "V_A = 6 V, V_B = 1,5 V, V_C = −2 V. Calcule U_AB, U_BC et U_CA.",
+          "hint": "Premier moins second.",
+          "solution": "4,5 V ; 3,5 V ; −8 V.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Additivité",
+          "statement": "Un circuit en série comporte une pile (U_PN = 12 V), une lampe L et deux dipôles D₁ et D₂. U₁ = 4 V et U₂ = 2,5 V. Calcule U_L.",
+          "hint": "12 = 4 + 2,5 + U_L.",
+          "solution": "5,5 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La masse change",
+          "statement": "Trois points A, B, C sont en série avec U_AB = 3 V et U_BC = 5 V. Donne les potentiels si la masse est en C, puis en B.",
+          "hint": "V_masse = 0.",
+          "solution": "Masse en C : V_C = 0, V_B = 5 V, V_A = 8 V. Masse en B : V_B = 0, V_A = 3 V, V_C = −5 V. Les tensions, elles, ne changent pas.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Oscillogramme",
+          "statement": "Une sinusoïde a une amplitude de 2,5 divisions (sensibilité 4 V/div) et une période de 5 divisions (1 ms/div). Calcule Um, U, T et f.",
+          "hint": "f = 1/T.",
+          "solution": "Um = 10 V ; U ≈ 7,1 V ; T = 5 ms ; f = 200 Hz.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Quelques dipôles passifs",
+      "theme": "Électricité",
+      "summary": "Conducteur ohmique, diode et associations.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nUn conducteur ohmique laisse passer le courant dans les deux sens. Une diode, dans un seul. On le découvre en traçant leur **caractéristique**.\n\n## 1. Tracer une caractéristique\n\nOn fait varier la tension U aux bornes du dipôle et l'on mesure I. La courbe U = f(I) ou I = g(U) est la **caractéristique**.\n\nUn **dipôle passif** a une caractéristique qui passe par l'**origine** : U = 0 quand I = 0.\n\n## 2. Le conducteur ohmique\n\nLa caractéristique est une **droite** passant par l'origine : **U = R × I** (loi d'Ohm). R en ohms (Ω).\n\nOn calcule R avec la pente : R = ΔU/ΔI.\n\n**Trois façons de connaître R**\n\n- la loi d'Ohm ;\n- l'**ohmmètre**, composant débranché ;\n- le **code des couleurs** : noir 0, marron 1, rouge 2, orange 3, jaune 4, vert 5, bleu 6, violet 7, gris 8, blanc 9. Deux chiffres, puis un multiplicateur 10ⁿ. Le dernier anneau donne la tolérance (or : 5 %).\n\n**Exemple.** Jaune, violet, rouge : 47 × 10² = 4 700 Ω.\n\n**Résistance d'un fil** : **R = ρ × L/S**. ρ est la résistivité (Ω·m), L la longueur (m), S la section (m²). Un fil long et fin résiste plus.\n\n## 3. La diode à jonction\n\n![Caractéristiques d'un conducteur ohmique et d'une diode](/cours/physique-chimie-2nde-cd/caracteristiques.svg)\n\n- **Sens passant** : elle conduit si U dépasse la **tension de seuil**, environ **0,6 V** pour le silicium.\n- **Sens bloqué** : I ≈ 0.\n\nElle n'est ni linéaire, ni symétrique. On la protège toujours par une résistance en série.\n\n**Diode Zener.** Dans le sens passant, elle se comporte comme une diode simple. En **inverse**, elle conduit à partir de la **tension Zener U_Z** et maintient cette tension presque constante. Elle sert à **stabiliser** une tension.\n\n## 4. Les associations\n\n- **Série** : **R = R₁ + R₂ + …**\n- **Parallèle** : **1/R = 1/R₁ + 1/R₂ + …**\n\nPour n résistances identiques r : série n × r ; parallèle r/n.\n\n## 5. Le diviseur de tension\n\nR₁ et R₂ sont en série sous la tension U. Aux bornes de R₂ :\n\n**U₂ = U × R₂/(R₁ + R₂)**\n\n**Exemple.** U = 12 V, R₁ = 100 Ω, R₂ = 200 Ω : U₂ = 8 V. La formule est vraie si l'on ne branche rien, ou presque rien, sur R₂.\n\n## 6. D'autres montages\n\n- **Potentiomètre** : diviseur réglable grâce à un curseur. Bouton de volume.\n- **Redressement simple alternance** : une diode ne garde que les alternances positives.\n- **Pont de diodes** : quatre diodes redressent les **deux** alternances. Il équipe les chargeurs.\n\n## À retenir\n\n- Ohmique : droite par l'origine. Diode : un seul sens.\n- Parallèle : la résistance équivalente est plus petite que la plus petite.",
+      "exercises": [
+        {
+          "title": "Couleurs",
+          "statement": "Donne la résistance : a) marron, noir, rouge ; b) orange, orange, marron ; c) vert, bleu, orange.",
+          "hint": "Deux chiffres, puis 10ⁿ.",
+          "solution": "a) 1 000 Ω ; b) 330 Ω ; c) 56 000 Ω.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Associations",
+          "statement": "R₁ = 60 Ω, R₂ = 40 Ω, R₃ = 24 Ω. R₁ et R₂ sont en parallèle, le tout en série avec R₃. Calcule la résistance équivalente et l'intensité sous 12 V.",
+          "hint": "2 400 ÷ 100.",
+          "solution": "R₁//R₂ = 24 Ω. R = 48 Ω. I = 0,25 A.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Protéger une diode",
+          "statement": "Une DEL fonctionne sous 2 V et 20 mA. On l'alimente avec 9 V. Quelle résistance faut-il en série ? On dispose de 330 Ω et 390 Ω : laquelle choisir ?",
+          "hint": "U_R = 9 − 2.",
+          "solution": "R = 7 ÷ 0,02 = 350 Ω. On choisit 390 Ω : I ≈ 18 mA, inférieure à la limite.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Le fil",
+          "statement": "Un fil de cuivre (ρ = 1,7 × 10⁻⁸ Ω·m) a une longueur de 50 m et une section de 2,5 mm². Calcule sa résistance.",
+          "hint": "2,5 mm² = 2,5 × 10⁻⁶ m².",
+          "solution": "R = 1,7 × 10⁻⁸ × 50 ÷ (2,5 × 10⁻⁶) = 0,34 Ω.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Générateur et point de fonctionnement",
+      "theme": "Électricité",
+      "summary": "Force électromotrice, résistance interne et rencontre de deux courbes.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nUne pile de 4,5 V ne donne plus que 3,9 V quand on allume une lampe. Où sont passés 0,6 V ?\n\n## 1. Caractéristique d'un générateur\n\nOn branche une pile sur un rhéostat et on mesure U et I :\n\n- I = 0 : U = 4,5 V\n- I = 0,2 A : U = 4,2 V\n- I = 0,4 A : U = 3,9 V\n- I = 0,6 A : U = 3,6 V\n\nLes points sont alignés sur une droite **décroissante** qui ne passe **pas** par l'origine : c'est un dipôle **actif**.\n\n**U = E − r × I**\n\n- **E** : **force électromotrice (f.é.m.)**, tension à vide, en volts. Ici 4,5 V.\n- **r** : **résistance interne**, en ohms. r = −ΔU/ΔI = 0,3 ÷ 0,2 = 1,5 Ω.\n\nLe produit r × I est la « chute de tension » dans la pile. C'est elle qui a pris les 0,6 V.\n\n## 2. Court-circuit\n\nSi U = 0 : **I_cc = E/r** = 3 A. C'est dangereux : la pile chauffe, un accumulateur peut prendre feu.\n\n## 3. Le point de fonctionnement\n\nOn branche un conducteur ohmique R sur la pile. U et I doivent vérifier **les deux** lois :\n\n- pile : U = E − rI\n- conducteur : U = RI\n\n**Graphiquement** : on trace les deux caractéristiques sur le même repère. Le **point de fonctionnement P** est leur **intersection**.\n\n![Point de fonctionnement d'une pile et d'un conducteur ohmique](/cours/physique-chimie-2nde-cd/fonctionnement.svg)\n\n**Par le calcul** : E − rI = RI, donc\n\n**I = E/(R + r)** (loi de **Pouillet**)\n\n**Exemple.** E = 4,5 V, r = 1,5 Ω, R = 7,5 Ω : I = 0,5 A et U = 3,75 V.\n\n## 4. À quoi sert ce point ?\n\nIl permet de **prévoir** l'intensité et la tension avant de brancher, et de vérifier que l'appareil est bien **adapté** : on compare avec ses valeurs nominales.\n\n## 5. Associer des générateurs en série\n\nDes piles branchées + à − : **E = E₁ + E₂ + …** et **r = r₁ + r₂ + …**. Si l'une est montée à l'envers (en opposition), sa f.é.m. se retranche.\n\n**Circuit série général** : I = (somme algébrique des f.é.m.) ÷ (somme des résistances).\n\n## À retenir\n\n- U = E − rI ; à vide, U = E.\n- Point de fonctionnement : intersection des caractéristiques.",
+      "exercises": [
+        {
+          "title": "Lire",
+          "statement": "Une pile a pour équation U = 9 − 2I. Donne E, r, l'intensité de court-circuit et U pour I = 0,5 A.",
+          "hint": "U = E − rI.",
+          "solution": "E = 9 V ; r = 2 Ω ; I_cc = 4,5 A ; U = 8 V.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Retrouver E et r",
+          "statement": "Pour une pile, U = 5,6 V quand I = 0,2 A, et U = 5,0 V quand I = 0,5 A. Calcule r et E.",
+          "hint": "r = ΔU/ΔI en valeur absolue.",
+          "solution": "r = 0,6 ÷ 0,3 = 2 Ω. E = 5,6 + 2 × 0,2 = 6 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bien adapter",
+          "statement": "Cette pile (6 V ; 2 Ω) alimente une lampe assimilée à une résistance de 10 Ω, prévue pour 4 V. Trouve le point de fonctionnement. Que va-t-il se passer ? Que proposer ?",
+          "hint": "I = E/(R + r).",
+          "solution": "I = 0,5 A et U = 5 V > 4 V : la lampe est sous une tension trop forte et risque de griller. On ajoute une résistance en série : il faut I = 0,4 A, donc une résistance totale de 15 Ω, soit 3 Ω de plus.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Le transistor",
+      "theme": "Électricité",
+      "summary": "Amplifier un courant et commander un circuit.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nUn téléphone contient des milliards de transistors. Ce composant minuscule sait faire deux choses : **amplifier** et **commuter**.\n\n## 1. Description\n\nTrois bornes : **base (B)**, **collecteur (C)**, **émetteur (E)**. L'émetteur est repéré par la flèche du symbole.\n\n- **NPN** : la flèche **sort**. Le courant entre par C et B, sort par E.\n- **PNP** : la flèche **entre**. Sens contraires.\n\n**Loi des nœuds** : **I_E = I_B + I_C**.\n\nLa jonction base-émetteur se comporte comme une diode : elle conduit à partir d'environ **0,6 V**.\n\n## 2. La caractéristique de transfert I_C = f(I_B)\n\n![Caractéristique de transfert d'un transistor](/cours/physique-chimie-2nde-cd/transfert.svg)\n\nTrois régimes :\n\n- **Bloqué** : I_B = 0, donc I_C = 0. Interrupteur **ouvert**.\n- **Linéaire** : **I_C = β × I_B**. β est le **coefficient d'amplification** (ou gain), souvent entre 50 et 300.\n- **Saturé** : I_B augmente encore, mais I_C reste à sa valeur maximale, limitée par le circuit. U_CE ≈ 0. Interrupteur **fermé**.\n\n**Exemple.** I_B = 0,1 mA et I_C = 15 mA : β = 150. I_E = 15,1 mA.\n\n**Courant de saturation** : I_Csat ≈ E ÷ R_C, si R_C est la résistance du circuit de collecteur.\n\n## 3. La chaîne électronique\n\n**Capteur → amplificateur (transistor) → récepteur (actionneur)**, avec une **alimentation**.\n\n- Capteurs : photorésistance, thermistance, fils humides, microphone.\n- Récepteurs : DEL, sonnerie, relais, haut-parleur.\n\n## 4. Un détecteur d'obscurité\n\nAlimentation 9 V. Un diviseur de tension formé d'une résistance de 10 kΩ, côté +, et d'une **photorésistance**, côté −, commande la base.\n\n- **Jour** : photorésistance faible (≈ 300 Ω). U_BE ≈ 9 × 300 ÷ 10 300 ≈ 0,26 V < 0,6 V : transistor **bloqué**, lampe éteinte.\n- **Nuit** : elle vaut plus de 100 kΩ. La base reçoit du courant : transistor **saturé**, lampe allumée.\n\n## 5. Réaliser un montage\n\n1. Repérer E, B, C sur la fiche. 2. Protéger la base par une résistance. 3. Vérifier la **masse commune**. 4. Contrôler avant de brancher. 5. Mesurer U_BE et U_CE pour trouver le régime.\n\n## À retenir\n\n- I_C = β I_B, en régime linéaire seulement.\n- Bloqué : ouvert. Saturé : fermé.",
+      "exercises": [
+        {
+          "title": "Gain",
+          "statement": "I_B = 80 µA et β = 120. Calcule I_C et I_E en régime linéaire.",
+          "hint": "80 µA = 0,08 mA.",
+          "solution": "I_C = 9,6 mA ; I_E ≈ 9,68 mA.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Linéaire ou saturé ?",
+          "statement": "E = 9 V, R_C = 450 Ω, β = 100, I_B = 0,5 mA. Le transistor est-il saturé ?",
+          "hint": "Compare β I_B et E/R_C.",
+          "solution": "β I_B = 50 mA. Mais I_C ne peut dépasser 9 ÷ 450 = 20 mA. Il est saturé et I_C ≈ 20 mA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Concevoir",
+          "statement": "Modifie le détecteur d'obscurité pour qu'il s'allume au contraire quand il y a de la lumière. Justifie.",
+          "hint": "Échange deux composants.",
+          "solution": "On échange la photorésistance et la résistance de 10 kΩ : la photorésistance est côté +. À la lumière, elle est faible, la base reçoit un courant suffisant et le transistor conduit. Dans l'obscurité, elle est très grande : il est bloqué.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Élément chimique et structure de l'atome",
+      "theme": "La matière et ses transformations",
+      "summary": "Le cycle du cuivre, le noyau, les isotopes et les électrons.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nLe cuivre rouge devient noir quand on le chauffe, bleu dans l'acide, puis rouge à nouveau. Pendant tout ce voyage, **quelque chose** s'est conservé.\n\n## 1. L'élément chimique\n\n**Le cycle du cuivre** (acide nitrique et soude réservés au professeur) :\n\ncuivre métal → ions Cu²⁺ (solution bleue) → hydroxyde de cuivre (précipité bleu) → oxyde de cuivre (noir) → cuivre métal\n\nL'**élément cuivre**, de symbole **Cu**, est présent partout. Un élément chimique se **conserve** au cours des réactions.\n\n**Symboles** : H, He, C, N, O, F, Ne, Na, Mg, Al, Si, P, S, Cl, Ar, K, Ca, Fe, Cu, Zn, Ag, Au.\n\n## 2. L'atome\n\n**Noyau** : nucléons, c'est-à-dire **protons** (charge +e) et **neutrons** (charge nulle). Autour : **électrons** (charge −e).\n\n**Notation ᴬ_Z X** :\n\n- **Z**, numéro atomique : nombre de protons. Il **définit** l'élément.\n- **A**, nombre de masse : protons + neutrons. Neutrons : **N = A − Z**.\n- Atome neutre : Z électrons.\n\n**Exemple.** Sodium : Z = 11, A = 23. 11 protons, 12 neutrons, 11 électrons.\n\n**Isotopes** : même Z, A différents. Carbone 12 et carbone 14. Chlore 35 et 37.\n\n## 3. Une structure lacunaire\n\nDiamètre de l'atome ≈ 10⁻¹⁰ m ; du noyau ≈ 10⁻¹⁵ m : **100 000 fois** plus petit. L'atome est surtout fait de **vide**. Presque toute sa masse est dans le noyau (un proton est environ 1 836 fois plus lourd qu'un électron).\n\n## 4. Les couches électroniques\n\n- Couche **K** : 2 électrons au maximum. **L** : 8. **M** : 18 au maximum, mais 8 pour les 18 premiers éléments.\n- On remplit **K, puis L, puis M**.\n\n**Formule électronique.** O (Z = 8) : (K)²(L)⁶. Cl (Z = 17) : (K)²(L)⁸(M)⁷.\n\n**Électrons de valence** : ceux de la dernière couche. **Schéma de Lewis** : symbole entouré de points (électrons célibataires) et de tirets (doublets).\n\n## À retenir\n\n- Z définit l'élément ; A − Z donne les neutrons.\n- Remplissage : K (2), L (8), M.",
+      "exercises": [
+        {
+          "title": "Composition",
+          "statement": "Donne protons, neutrons et électrons : a) aluminium Z = 13, A = 27 ; b) chlore Z = 17, A = 37.",
+          "hint": "N = A − Z.",
+          "solution": "a) 13, 14, 13 ; b) 17, 20, 17.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Formule électronique",
+          "statement": "Écris la formule électronique et le nombre d'électrons de valence de C (6), Mg (12), S (16), Ar (18).",
+          "hint": "2, 8, puis le reste.",
+          "solution": "C : K²L⁴, 4. Mg : K²L⁸M², 2. S : K²L⁸M⁶, 6. Ar : K²L⁸M⁸, 8.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Masse moyenne",
+          "statement": "Le chlore naturel contient 75 % de chlore 35 et 25 % de chlore 37. Calcule la masse molaire moyenne. Les deux isotopes ont-ils les mêmes propriétés chimiques ?",
+          "hint": "Moyenne pondérée.",
+          "solution": "0,75 × 35 + 0,25 × 37 = 35,5 g/mol. Oui : ils ont le même nombre d'électrons, donc la même chimie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Classification périodique et familles",
+      "theme": "La matière et ses transformations",
+      "summary": "Lire le tableau et prévoir les ions.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nEn 1869, **Mendeleïev** range les éléments connus et laisse des cases vides. Il prévoit même les propriétés des éléments manquants. On les a découverts plus tard !\n\n## 1. Le principe\n\nLes éléments sont rangés par **Z croissant**.\n\n- **Ligne (période)** : même nombre de couches occupées.\n- **Colonne (famille)** : même nombre d'électrons de valence, donc propriétés semblables.\n\n![Classification simplifiée des 18 premiers éléments](/cours/physique-chimie-2nde-cd/tableau.svg)\n\n**Exemple.** Phosphore, K²L⁸M⁵ : 3e ligne, colonne à 5 électrons de valence.\n\n## 2. Quatre familles\n\n- **Alcalins** (Li, Na, K) : 1 électron de valence. Métaux mous, réagissent vivement avec l'eau.\n- **Alcalino-terreux** (Be, Mg, Ca) : 2 électrons de valence.\n- **Halogènes** (F, Cl, Br, I) : 7 électrons de valence. Très réactifs, toxiques à l'état libre.\n- **Gaz rares ou nobles** (He, Ne, Ar) : dernière couche saturée (2 ou 8). Presque **inertes**.\n\nL'hydrogène est dans la première colonne, mais ce n'est **pas** un alcalin.\n\n## 3. La formation des ions\n\nUn atome tend à acquérir la structure du **gaz rare** le plus proche.\n\n- **Métaux** : ils **perdent** 1, 2 ou 3 électrons. Na → **Na⁺** ; Mg → **Mg²⁺** ; Al → **Al³⁺**.\n- **Non-métaux** : ils en **gagnent**. Cl → **Cl⁻** ; O → **O²⁻** ; S → S²⁻ ; F → F⁻.\n\n**Exemple.** Mg : K²L⁸M². Il perd les 2 électrons de M : Mg²⁺ a la structure K²L⁸, comme le néon.\n\n## 4. Prévoir\n\nCalcium : Z = 20, colonne des alcalino-terreux. Il donne **Ca²⁺**. Brome : halogène, il donne **Br⁻**.\n\n## À retenir\n\n- Même colonne : mêmes propriétés.\n- Colonne 1 : ion 1+. Colonne 2 : 2+. Halogènes : 1−.",
+      "exercises": [
+        {
+          "title": "Quelle famille ?",
+          "statement": "a) Potassium ; b) argon ; c) fluor ; d) magnésium.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Alcalin ; b) gaz rare ; c) halogène ; d) alcalino-terreux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel ion ?",
+          "statement": "Donne l'ion formé par les atomes de Z = 3, 9, 13 et 16, avec leur formule électronique.",
+          "hint": "Vers le gaz rare le plus proche.",
+          "solution": "Li⁺ : K². F⁻ : K²L⁸. Al³⁺ : K²L⁸. S²⁻ : K²L⁸M⁸.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Devinette",
+          "statement": "Un élément est dans la 3e ligne. Son ion a 10 électrons et porte 2 charges positives. Qui est-ce ? Donne la formule de son oxyde.",
+          "hint": "10 + 2.",
+          "solution": "Z = 12 : magnésium. Mg²⁺ et O²⁻ : MgO.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Ions et molécules",
+      "theme": "La matière et ses transformations",
+      "summary": "Règles du duet et de l'octet, liaison covalente et composés ioniques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nL'oxygène que tu respires s'appelle O₂, pas O. Pourquoi les atomes vont-ils par deux ?\n\n## 1. Duet et octet\n\nPour être plus **stables**, les atomes tendent à avoir la structure externe d'un gaz rare :\n\n- **règle du duet** : 2 électrons (H, Li) ;\n- **règle de l'octet** : 8 électrons.\n\nIls y arrivent en formant des **ions** ou en **partageant** des électrons.\n\n## 2. Quelques ions\n\n- **Monoatomiques** : H⁺, Na⁺, K⁺, Ca²⁺, Mg²⁺, Al³⁺, Fe²⁺, Fe³⁺, Cu²⁺, Cl⁻, O²⁻\n- **Polyatomiques** : NH₄⁺ (ammonium), H₃O⁺ (hydronium), OH⁻ (hydroxyde), NO₃⁻ (nitrate), SO₄²⁻ (sulfate), CO₃²⁻ (carbonate), HCO₃⁻ (hydrogénocarbonate), PO₄³⁻ (phosphate)\n\n## 3. La liaison covalente\n\nC'est la mise en commun d'un **doublet d'électrons** entre deux atomes, chacun en apportant un.\n\n**Nombre de liaisons** : H 1 ; Cl 1 ; O 2 ; N 3 ; C 4.\n\n- **Simple** : H–H, Cl–Cl\n- **Double** : O=O\n- **Triple** : N≡N\n\n**Représentation de Lewis** : on dessine les doublets **liants** (entre les atomes) et les doublets **non liants** (sur l'atome). Dans H₂O, l'oxygène a 2 doublets liants et 2 non liants.\n\n## 4. Formules développées\n\n- Eau : H–O–H\n- Ammoniac : N lié à 3 H\n- Méthane : C lié à 4 H\n- Dioxyde de carbone : O=C=O\n- Éthylène : H₂C=CH₂\n\n## 5. La géométrie des molécules\n\nLes doublets se repoussent et s'écartent au maximum.\n\n- H₂, Cl₂, O₂, **CO₂**, C₂H₂ (acétylène) : **linéaires**\n- **H₂O** : **coudée**, angle d'environ 105°\n- **NH₃** : **pyramidale**\n- **CH₄** : **tétraédrique**, angles de 109,5°\n- **C₂H₄** : **plane**, angles d'environ 120°\n- **C₂H₆** : deux tétraèdres accolés, avec rotation possible autour de C–C\n\n## 6. Les composés ioniques\n\nIls sont formés d'anions et de cations qui s'attirent. L'ensemble est **neutre**. On écrit une **formule statistique**.\n\n- Na⁺ et Cl⁻ : **NaCl** ; K⁺ et Cl⁻ : KCl ; Ca²⁺ et Cl⁻ : **CaCl₂** ; Al³⁺ et SO₄²⁻ : Al₂(SO₄)₃\n\n**Moléculaire ou ionique ?** Non-métaux entre eux : moléculaire. Métal et non-métal : ionique.\n\n## À retenir\n\n- C 4, N 3, O 2, H 1.\n- La somme des charges d'un composé ionique est nulle.",
+      "exercises": [
+        {
+          "title": "Moléculaire ou ionique ?",
+          "statement": "a) KCl ; b) NH₃ ; c) CaCl₂ ; d) CO₂.",
+          "hint": "Y a-t-il un métal ?",
+          "solution": "Ioniques : a), c). Moléculaires : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Formules statistiques",
+          "statement": "Écris la formule de : a) hydroxyde de calcium ; b) nitrate de magnésium ; c) phosphate de sodium ; d) carbonate d'ammonium.",
+          "hint": "Équilibre les charges.",
+          "solution": "a) Ca(OH)₂ ; b) Mg(NO₃)₂ ; c) Na₃PO₄ ; d) (NH₄)₂CO₃.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Développer",
+          "statement": "Donne la formule développée de C₂H₆O où O est lié à un C et à un H (alcool). Compte les doublets liants et non liants.",
+          "hint": "C fait 4 liaisons.",
+          "solution": "CH₃–CH₂–O–H. Doublets liants : 5 C–H, 1 C–C, 1 C–O, 1 O–H, soit 8. Non liants : 2 sur l'oxygène.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Mole et grandeurs molaires",
+      "theme": "La matière et ses transformations",
+      "summary": "Compter les atomes en pesant.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nOn ne compte pas les grains de riz un par un : on les vend au bol. Les chimistes comptent les atomes par « paquets » : la **mole**.\n\n## 1. La mole\n\nUne **mole** contient **6,02 × 10²³** entités (atomes, molécules, ions). C'est le **nombre d'Avogadro**, N_A.\n\n**n = N/N_A** — n : quantité de matière, en **mol**.\n\n## 2. Les masses molaires\n\n- **Masse molaire atomique** : masse d'une mole d'atomes, en g/mol. H 1 ; C 12 ; N 14 ; O 16 ; Na 23 ; Mg 24 ; Al 27 ; S 32 ; Cl 35,5 ; Ca 40 ; Fe 56 ; Cu 64 (63,5) ; Zn 65.\n- **Masse molaire moléculaire** : on additionne.\n  - H₂O : 2 + 16 = **18 g/mol**\n  - CO₂ : 12 + 32 = **44 g/mol**\n  - C₆H₁₂O₆ : 72 + 12 + 96 = **180 g/mol**\n  - CaCO₃ : 40 + 12 + 48 = **100 g/mol**\n\n**n = m/M**\n\n**Exemple.** 36 g d'eau : n = 2 mol, soit 1,2 × 10²⁴ molécules.\n\n## 3. Les gaz\n\n**Loi d'Avogadro-Ampère.** Dans les mêmes conditions de température et de pression, des volumes **égaux** de gaz différents contiennent le **même nombre** de molécules.\n\n**Volume molaire V_m** : volume d'une mole de gaz. **22,4 L/mol** à 0 °C sous 1 atm ; environ **24 L/mol** à 20 °C.\n\n**n = V/V_m**\n\n**Exemple.** 4,8 L de CO₂ à 20 °C : n = 0,2 mol, m = 0,2 × 44 = 8,8 g.\n\n## 4. Densité d'un gaz\n\n**d = M/29**, soit M = 29d. L'air a une masse molaire moyenne de 29 g/mol.\n\n- CO₂ : d = 44/29 ≈ 1,52. Plus **lourd** que l'air : il s'accumule en bas des puits. **Danger d'asphyxie.**\n- Butane : 58/29 = 2. Une fuite reste au sol.\n- H₂ : 0,07. Il monte.\n\n## 5. Composition en masse\n\nDans CO₂ : % C = 12/44 ≈ 27 % ; % O = 32/44 ≈ 73 %.\n\n## À retenir\n\n- n = m/M = V/V_m (gaz) = N/N_A.\n- d > 1 : le gaz descend.",
+      "exercises": [
+        {
+          "title": "Masses molaires",
+          "statement": "Calcule M de : a) O₂ ; b) NaCl ; c) H₂SO₄ ; d) Ca(OH)₂.",
+          "hint": "Additionne.",
+          "solution": "a) 32 ; b) 58,5 ; c) 98 ; d) 74 g/mol.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Convertir",
+          "statement": "a) Quantité de matière dans 11,2 g de fer ? b) Masse de 0,25 mol de glucose ? c) Volume, à 0 °C, de 6,4 g de dioxygène ?",
+          "hint": "n = m/M, V = n V_m.",
+          "solution": "a) 0,2 mol. b) 45 g. c) n = 0,2 mol, V = 4,48 L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Gaz inconnu",
+          "statement": "Un gaz de densité 0,55 ne contient que du carbone et de l'hydrogène. Trouve sa masse molaire et sa formule. Où se place-t-il dans une pièce en cas de fuite ?",
+          "hint": "M = 29d.",
+          "solution": "M ≈ 16 g/mol : CH₄, le méthane. Plus léger que l'air, il monte vers le plafond.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Équation-bilan et bilan molaire",
+      "theme": "La matière et ses transformations",
+      "summary": "Conservation, proportions et réactif limitant.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nPour un sandwich, il faut 2 tranches de pain et 1 omelette. Avec 10 tranches et 3 omelettes, combien de sandwichs ? Une réaction chimique suit la même logique.\n\n## 1. L'équation-bilan\n\n- **Réactifs** → **Produits**\n- **Loi de Lavoisier** : la masse des réactifs consommés est égale à la masse des produits formés.\n- On équilibre pour conserver chaque **élément** et la **charge**.\n\n**Quelques réactions**\n\n- Combustion : CH₄ + 2 O₂ → CO₂ + 2 H₂O\n- Synthèse : Fe + S → FeS\n- Décomposition : CaCO₃ → CaO + CO₂\n- Précipitation : Ag⁺ + Cl⁻ → AgCl\n- Oxydoréduction : Zn + Cu²⁺ → Zn²⁺ + Cu\n\nUne réaction est **exothermique** si elle dégage de la chaleur, **endothermique** si elle en absorbe.\n\n## 2. Équilibrer\n\nC₃H₈ + O₂ → CO₂ + H₂O. C : 3 CO₂. H : 4 H₂O. O : 6 + 4 = 10, donc 5 O₂.\n\n**C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O**\n\n## 3. Le bilan molaire\n\nLes coefficients donnent les **proportions en moles**. Pour aA + bB → cC + dD :\n\n**n(A)/a = n(B)/b = n(C)/c = n(D)/d** (quantités qui ont réagi ou se sont formées)\n\n**Exemple.** Quelle masse de CO₂ donne la combustion de 22 g de propane (M = 44) ?\n\n1. n(C₃H₈) = 0,5 mol. 2. n(CO₂) = 3 × 0,5 = 1,5 mol. 3. m = 1,5 × 44 = **66 g**.\n\n**Proportions stœchiométriques** : les réactifs sont mélangés exactement dans ces proportions. Il ne reste rien.\n\n## 4. Réactif en excès\n\nOn compare **n/coefficient** pour chaque réactif. Le plus petit quotient indique le réactif **limitant**.\n\n**Exemple.** 5,6 g de fer (0,1 mol) et 6,4 g de soufre (0,2 mol) : Fe + S → FeS. Le fer est limitant. On forme 0,1 mol de FeS, soit 8,8 g, et il reste 0,1 mol de soufre (3,2 g). Vérification : 8,8 + 3,2 = 12 g = 5,6 + 6,4.\n\n## 5. L'avancement x\n\n2 Al + 3 S → Al₂S₃, avec 0,2 mol de Al et 0,4 mol de S.\n\n- Al : 0,2 − 2x ; S : 0,4 − 3x ; Al₂S₃ : x\n- Al s'annule pour x = 0,1 ; S pour x ≈ 0,133. **x_max = 0,1 mol** : l'aluminium est limitant.\n- État final : 0 mol de Al ; 0,1 mol de S ; 0,1 mol de Al₂S₃.\n\n## 6. Le rendement\n\n**r = quantité obtenue ÷ quantité théorique**, en %. Si l'on attend 20 g et que l'on obtient 17 g, r = 85 %.\n\n## À retenir\n\n- La masse et les éléments se conservent ; le nombre total de moles, pas toujours.\n- Toujours passer par les **moles**.",
+      "exercises": [
+        {
+          "title": "Équilibrer",
+          "statement": "a) Al + O₂ → Al₂O₃ ; b) C₂H₆O + O₂ → CO₂ + H₂O ; c) Fe₂O₃ + C → Fe + CO₂.",
+          "hint": "O en dernier.",
+          "solution": "a) 4 Al + 3 O₂ → 2 Al₂O₃ ; b) C₂H₆O + 3 O₂ → 2 CO₂ + 3 H₂O ; c) 2 Fe₂O₃ + 3 C → 4 Fe + 3 CO₂.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chaux",
+          "statement": "CaCO₃ → CaO + CO₂. Quelle masse de chaux vive CaO (M = 56) obtient-on avec 250 kg de calcaire pur (M = 100) ? Quelle masse de CO₂ ?",
+          "hint": "100 g donnent 56 g.",
+          "solution": "140 kg de CaO et 110 kg de CO₂.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Combustion",
+          "statement": "On brûle complètement 6 g d'éthane C₂H₆ (M = 30). Calcule le volume de O₂ nécessaire et de CO₂ formé (V_m = 24 L/mol).",
+          "hint": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O.",
+          "solution": "n = 0,2 mol. O₂ : 0,2 × 7/2 = 0,7 mol, 16,8 L. CO₂ : 0,4 mol, 9,6 L.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Limitant et rendement",
+          "statement": "On chauffe 16 g de CuO (M = 80) avec 1,8 g de carbone : 2 CuO + C → 2 Cu + CO₂. On recueille 11,5 g de cuivre (M = 64). Trouve le réactif limitant, la masse théorique de cuivre et le rendement.",
+          "hint": "Compare n(CuO)/2 et n(C)/1.",
+          "solution": "n(CuO) = 0,2, soit 0,2/2 = 0,1. n(C) = 0,15. CuO est limitant. Cuivre théorique : 0,2 mol = 12,8 g. Rendement : 11,5/12,8 ≈ 90 %.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le mouvement",
+      "theme": "Mécanique",
+      "summary": "Référentiel, vitesse, mouvements rectiligne et circulaire uniformes.",
+      "durationMinutes": 540,
+      "content": "## Pour commencer\n\nAssis dans un car, tu es immobile… et tu roules à 80 km/h. Tout dépend de **par rapport à quoi**.\n\n## 1. Mouvement et référentiel\n\nUn corps est en **mouvement** si sa position change au cours du temps par rapport à un corps de référence, le **référentiel**.\n\n- **Terrestre** : le sol, la salle.\n- **Géocentrique** : le centre de la Terre. Satellites.\n- **Héliocentrique** : le centre du Soleil. Planètes.\n\nLe mouvement est **relatif** : il dépend du référentiel choisi.\n\n**Se repérer** : un **repère d'espace** (axe avec origine : abscisse x) et un **repère de temps** (origine des dates, horloge).\n\n**Trajectoire** : ensemble des positions successives. **Rectiligne**, **circulaire** ou **curviligne**.\n\n## 2. La vitesse\n\n**Vitesse moyenne** : v = d/Δt, en **m/s**. **1 m/s = 3,6 km/h**.\n\n**Vitesse instantanée** : celle du compteur à un instant. On l'approche par la vitesse moyenne sur une durée très courte autour de cet instant.\n\n**Exemple.** Lomé-Kara, environ 410 km en 6 h 30 : v ≈ 63 km/h. À certains moments, le car roulait à 100, à d'autres à 20.\n\n## 3. Mouvement rectiligne uniforme (MRU)\n\nTrajectoire droite, vitesse **constante**.\n\n**Loi horaire : x = v × t + x₀** (x₀ : abscisse à t = 0)\n\n**Problème de rencontre.** Un car part de A à 60 km/h. Une moto part de A une heure après, à 90 km/h.\n\n- Car : x = 60t. Moto : x = 90(t − 1).\n- 60t = 90t − 90, t = 3 h, x = 180 km.\n\n## 4. Mouvement circulaire uniforme (MCU)\n\nTrajectoire circulaire de rayon R, vitesse de valeur constante.\n\n- **Vitesse angulaire** ω = α/Δt, en **rad/s**\n- **Loi horaire** : α = ωt + α₀\n- **Période** T : durée d'un tour. **T = 2π/ω**\n- **Fréquence** f = 1/T, en hertz (tours par seconde)\n- **v = R × ω**\n\n**Exemple.** Un ventilateur fait 300 tours/min. f = 5 Hz, T = 0,2 s, ω = 2π × 5 ≈ 31,4 rad/s. Au bout d'une pale de 0,40 m : v ≈ 12,6 m/s.\n\n## 5. Mouvements d'un solide\n\n- **Translation** : tout segment du solide reste **parallèle à lui-même**. Tous les points ont la même vitesse. Tiroir ; nacelle de grande roue (translation circulaire).\n- **Rotation autour d'un axe fixe** : tous les points décrivent des cercles centrés sur l'axe. Ils ont la même **vitesse angulaire**, mais des vitesses différentes. Porte, roue.\n\n## 6. Sécurité\n\nDistance d'arrêt = distance de **réaction** (v × 1 s environ) + distance de **freinage**. À 90 km/h, on parcourt déjà 25 m avant de freiner.\n\n## À retenir\n\n- Préciser toujours le référentiel.\n- MRU : x = vt + x₀. MCU : v = Rω.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 72 km/h en m/s ; b) 15 m/s en km/h ; c) 120 tours/min en Hz et en rad/s.",
+          "hint": "3,6 et 2π.",
+          "solution": "a) 20 m/s ; b) 54 km/h ; c) 2 Hz et 12,6 rad/s.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Loi horaire",
+          "statement": "Un mobile a pour loi x = −4t + 20 (m, s). Donne sa vitesse, sa position initiale, son sens et l'instant où il passe à l'origine.",
+          "hint": "x = vt + x₀.",
+          "solution": "Valeur de la vitesse 4 m/s, position initiale 20 m, il se déplace dans le sens des x décroissants. x = 0 pour t = 5 s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Croisement",
+          "statement": "Deux villes sont distantes de 240 km. Un car part de la première à 8 h à 70 km/h. Un camion part de la seconde vers la première à 9 h à 50 km/h. Où et quand se croisent-ils ?",
+          "hint": "x₁ = 70t ; x₂ = 240 − 50(t − 1).",
+          "solution": "70t = 290 − 50t, t = 29/12 ≈ 2,42 h = 2 h 25 min. Il est 10 h 25. x ≈ 169 km de la première ville.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "La roue",
+          "statement": "Une roue de vélo de rayon 35 cm roule sans glisser à 18 km/h. Calcule sa vitesse angulaire et le nombre de tours par seconde.",
+          "hint": "v = 5 m/s.",
+          "solution": "ω = 5 ÷ 0,35 ≈ 14,3 rad/s. f = ω/2π ≈ 2,3 tours par seconde.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La force",
+      "theme": "Mécanique",
+      "summary": "Modéliser une action et appliquer le principe des actions réciproques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nQuand tu pousses un mur, le mur te pousse aussi. La preuve : sur des patins, tu pars en arrière !\n\n## 1. Modéliser\n\nUne **force** modélise l'action d'un corps sur un autre. Effets : mettre en mouvement, modifier un mouvement, déformer, maintenir en équilibre.\n\n**Vecteur force** : point d'application, direction, sens, valeur en **newtons (N)**, mesurée au **dynamomètre**.\n\nOn note F(A/B) la force exercée par A sur B.\n\n## 2. Le ressort\n\nL'**allongement** est proportionnel à la force :\n\n**T = k × Δℓ**, avec Δℓ = ℓ − ℓ₀\n\n**k** est la **raideur**, en N/m.\n\n**Étalonner un ressort** : on suspend des masses connues, on mesure les allongements, on trace T en fonction de Δℓ. On obtient une droite de pente k.\n\n**Exemple.** 200 g (P = 2 N) allongent un ressort de 4 cm : k = 2 ÷ 0,04 = 50 N/m.\n\n## 3. Les catégories\n\n**De contact**\n\n- **Réaction du support** R. Sans frottement, perpendiculaire au support. Avec frottement, elle s'incline du côté opposé au glissement.\n- **Tension** d'un fil ou d'un ressort.\n- **Force pressante** d'un fluide : **F = p × S** (p en pascals, S en m²).\n\n**À distance**\n\n- **Poids** : P = m × g, vertical, vers le bas, appliqué au centre d'inertie G.\n- **Forces électriques** : charges de même signe se repoussent, de signes contraires s'attirent.\n- **Forces magnétiques** : entre aimants.\n\n## 4. Le principe des actions réciproques\n\n**Quand A exerce une force sur B, B exerce sur A une force de même droite d'action, de même valeur et de sens contraire.**\n\n**F(A/B) = −F(B/A)** (en vecteurs)\n\n**Exemples.** Marcher : le pied pousse le sol en arrière, le sol pousse le pied en avant. Fusée : elle pousse les gaz vers le bas, ils la poussent vers le haut.\n\n**Piège.** Ces deux forces s'appliquent à **deux corps différents** : elles ne s'annulent donc pas.\n\n## 5. La force gravitationnelle\n\nDeux corps de masses m et m', dont les centres sont distants de d, s'attirent avec :\n\n**F = G × m × m'/d²**, G = 6,67 × 10⁻¹¹ N·m²/kg²\n\nC'est elle qui explique le poids : près du sol, g = G × M_T/R_T² ≈ 9,8 N/kg.\n\nSi la distance double, la force est divisée par **4**.\n\n**Force constante** : direction, sens et valeur ne changent pas. Le poids d'un corps est constant dans un petit espace, comme une salle.\n\n## À retenir\n\n- T = kΔℓ ; P = mg.\n- Actions réciproques : même valeur, sens contraires, corps différents.",
+      "exercises": [
+        {
+          "title": "Contact ou distance ?",
+          "statement": "a) Vent sur une voile ; b) Terre sur la Lune ; c) aimant sur un clou ; d) sol sur une chaise.",
+          "hint": "Faut-il se toucher ?",
+          "solution": "Contact : a), d). Distance : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ressort",
+          "statement": "Un ressort de longueur à vide 12 cm et de raideur 40 N/m porte une masse de 300 g (g = 10 N/kg). Quelle est sa longueur ?",
+          "hint": "T = P = 3 N.",
+          "solution": "Δℓ = 3 ÷ 40 = 0,075 m = 7,5 cm. Longueur : 19,5 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Livre et table",
+          "statement": "Un livre est posé sur une table. Le poids du livre et la réaction de la table sont-ils des « actions réciproques » ? Quelle est la réaction réciproque du poids ?",
+          "hint": "Sur quel corps agissent-elles ?",
+          "solution": "Non : elles s'appliquent toutes deux au livre. Elles se compensent, car il est en équilibre. La réciproque du poids (Terre sur livre) est l'attraction du livre sur la Terre. Celle de la réaction (table sur livre) est la force du livre sur la table.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Gravitation",
+          "statement": "Calcule la force entre deux personnes de 70 kg à 1 m l'une de l'autre. Compare avec le poids de l'une (g = 9,8).",
+          "hint": "F = G m²/d².",
+          "solution": "F ≈ 3,3 × 10⁻⁷ N, contre 686 N : environ deux milliards de fois plus petit. On ne la sent pas.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Équilibre d'un solide soumis à des forces concourantes",
+      "theme": "Mécanique",
+      "summary": "Fil, plan incliné et méthode de projection.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne lampe est tenue par deux fils obliques. Plus les fils sont tendus à l'horizontale, plus ils risquent de casser. Pourquoi ?\n\n## 1. Conditions générales\n\nUn solide est en équilibre si :\n\n1. la **somme vectorielle** des forces est **nulle** (il ne se déplace pas) ;\n2. les forces ne le font pas **tourner**.\n\n**Deux forces** : même droite d'action, même valeur, sens contraires.\n\n**Trois forces non parallèles** : **coplanaires**, **concourantes** et de somme nulle.\n\n## 2. Méthode\n\n1. Choisir le **système**. 2. Faire le **bilan des forces**. 3. Faire un **schéma**. 4. Écrire la condition vectorielle. 5. **Projeter** sur deux axes, ou construire le triangle des forces. 6. Calculer.\n\n## 3. Solide suspendu\n\n**Un fil.** P + T = 0 : le fil est vertical et **T = mg**.\n\n**Deux fils symétriques**, faisant chacun un angle α avec la verticale : 2T cos α = P, donc **T = P/(2 cos α)**.\n\n- α = 0° : T = P/2.\n- α = 60° : T = P.\n- α = 80° : T ≈ 2,9 P !\n\nQuand les fils se rapprochent de l'horizontale, cos α tend vers 0 : la tension devient énorme.\n\n## 4. Plan incliné\n\nAngle α avec l'horizontale. Axes : (x) parallèle au plan, vers le bas ; (y) perpendiculaire.\n\n![Forces sur un solide retenu sur un plan incliné](/cours/physique-chimie-3e/plan-incline.svg)\n\n**Sans frottement, retenu par un fil parallèle au plan**\n\n- sur (x) : P sin α − T = 0, donc **T = P sin α**\n- sur (y) : R − P cos α = 0, donc **R = P cos α**\n\n**Avec frottement, sans fil** : la réaction R compense tout le poids. On la décompose : R_N = P cos α (normale) et **f = P sin α** (frottement).\n\nLe solide glisse quand l'angle dépasse une valeur limite, qui dépend des surfaces.\n\n## 5. Exemple\n\nm = 20 kg, g = 10 N/kg, α = 30°. P = 200 N. T = 200 × 0,5 = 100 N. R = 200 × 0,866 ≈ 173 N.\n\n## À retenir\n\n- Somme des forces nulle, projetée sur deux axes.\n- Attention à l'angle : avec la verticale ou l'horizontale ?",
+      "exercises": [
+        {
+          "title": "Fil vertical",
+          "statement": "Un lustre de 3,5 kg pend à un fil (g = 9,8 N/kg). Calcule la tension.",
+          "hint": "T = mg.",
+          "solution": "34,3 N.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Plan incliné",
+          "statement": "Une caisse de 50 kg est retenue sur une pente de 20° sans frottement (g = 10). Calcule T et R.",
+          "hint": "sin 20° ≈ 0,342 ; cos 20° ≈ 0,940.",
+          "solution": "T ≈ 171 N ; R ≈ 470 N.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Fil écarté",
+          "statement": "Une boule de 2 kg pend à un fil. On l'écarte avec une force horizontale F jusqu'à ce que le fil fasse 30° avec la verticale (g = 10). Calcule F et T.",
+          "hint": "T cos α = P et T sin α = F.",
+          "solution": "T = 20 ÷ 0,866 ≈ 23,1 N. F = P tan 30° ≈ 11,5 N.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Équilibre d'un solide mobile autour d'un axe",
+      "theme": "Mécanique",
+      "summary": "Moment d'une force et leviers.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPousse une porte près des gonds, puis près de la poignée. Même force, mais pas le même effet !\n\n## 1. Le moment d'une force\n\nL'effet de rotation d'une force F par rapport à un axe (Δ) dépend de sa valeur et de sa **distance** à l'axe.\n\n**M(F/Δ) = F × d** — en **N·m**\n\n**d** est le **bras de levier** : distance entre l'axe et la **droite d'action** de la force.\n\n- On choisit un **sens positif** de rotation. Le moment est positif ou négatif.\n- Si la droite d'action **coupe l'axe** ou lui est parallèle, le moment est **nul**.\n\n## 2. Théorème des moments\n\nUn solide mobile autour d'un axe fixe est en équilibre si la **somme algébrique des moments est nulle**.\n\nAutrement dit : moments qui font tourner dans un sens = moments qui font tourner dans l'autre.\n\nLa réaction de l'axe a un moment nul : on n'a pas besoin de la connaître.\n\n## 3. Exemples\n\n**Balançoire.** Un enfant de 30 kg est à 2 m de l'axe. Où doit s'asseoir un enfant de 40 kg ? 300 × 2 = 400 × d : **d = 1,5 m**.\n\n**Brouette.** Charge de 800 N à 0,5 m de la roue, poignées à 1,6 m. F × 1,6 = 800 × 0,5 : **F = 250 N**.\n\n**Clé.** 60 N au bout d'une clé de 25 cm : M = 15 N·m. Avec un tube de 50 cm, on double le moment.\n\n## 4. Force oblique\n\nSi F fait un angle θ avec la barre, à une distance OA de l'axe : **d = OA × sin θ**.\n\n## 5. Équilibre complet\n\nSi l'on cherche la réaction de l'axe, on écrit aussi que la **somme des forces est nulle**. Pour la balançoire : R = 300 + 400 + poids de la planche.\n\n**Couple de forces** : deux forces parallèles, de sens contraires et de même valeur F, distantes de D. Somme nulle, mais moment **F × D** : elles font tourner. Volant, robinet.\n\n## À retenir\n\n- M = F × bras de levier.\n- Équilibre : les moments se compensent **et** les forces aussi.",
+      "exercises": [
+        {
+          "title": "Moment",
+          "statement": "On exerce 40 N perpendiculairement à une porte, à 0,80 m des gonds, puis à 0,20 m. Calcule les moments. Quelle force faut-il dans le second cas pour le même effet ?",
+          "hint": "F × d.",
+          "solution": "32 N·m et 8 N·m. Il faudrait 160 N.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La balance romaine",
+          "statement": "Une barre légère est suspendue en O. Un sac est à 5 cm de O. Un poids de 10 N placé à 40 cm l'équilibre. Quelle est la masse du sac (g = 10) ?",
+          "hint": "P × 5 = 10 × 40.",
+          "solution": "P = 80 N, donc 8 kg.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Planche pesante",
+          "statement": "Une planche homogène de 4 m et de 200 N est posée sur un appui à 1 m de son extrémité gauche A. Quel poids faut-il placer en A pour l'équilibrer ? Quelle est la réaction de l'appui ?",
+          "hint": "Le centre de la planche est à 1 m de l'appui.",
+          "solution": "F × 1 = 200 × 1, donc F = 200 N. R = 200 + 200 = 400 N.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le chlorure de sodium",
+      "theme": "Solutions aqueuses ioniques et qualité de l'eau",
+      "summary": "Du cristal à la solution et à l'électrolyse.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nUn grain de sel regardé à la loupe est un petit **cube**. Cette forme révèle l'ordre caché de ses ions.\n\n## 1. Le cristal\n\n- Le solide est un empilement régulier d'ions **Na⁺** et **Cl⁻**, alternés dans les trois directions.\n- La **maille** est un **cube**. Chaque ion est entouré de **6** ions de signe contraire.\n- **Formule statistique** : NaCl. Il n'existe pas de « molécule » de NaCl.\n- **Cohésion** : les attractions entre ions de signes contraires l'emportent sur les répulsions. C'est pourquoi il ne fond qu'à **801 °C**.\n- Il est **électriquement neutre**.\n- **Isolant** à l'état solide : les ions sont bloqués. **Conducteur** fondu ou dissous : ils sont mobiles.\n\n## 2. La dissolution\n\nL'eau sépare les ions et les entoure : ils sont **hydratés**.\n\nNaCl (solide) → Na⁺ + Cl⁻\n\n- **Soluté** : sel. **Solvant** : eau. **Solution** : le mélange homogène.\n- **Solution saturée** : elle ne peut plus dissoudre. Solubilité du sel : environ **360 g/L** à 25 °C.\n\n## 3. Les concentrations\n\n- **Massique** : **C_m = m/V**, en g/L\n- **Molaire** : **C = n/V**, en mol/L ; **C_m = C × M**\n- Concentration d'un **ion** : on regarde la formule.\n\n**Exemples.** 0,1 mol/L de NaCl : [Na⁺] = [Cl⁻] = 0,1 mol/L. 0,1 mol/L de **CaCl₂** : [Ca²⁺] = 0,1 mol/L et [Cl⁻] = **0,2 mol/L**.\n\n**Préparer 250 mL de NaCl à 0,2 mol/L** : n = 0,05 mol, m = 0,05 × 58,5 = **2,93 g**. On pèse, on dissout dans une **fiole jaugée**, on complète jusqu'au trait.\n\n**Dilution** : n se conserve, donc **C₁V₁ = C₂V₂**.\n\n## 4. L'électrolyse d'une solution concentrée\n\n*Réservée au professeur : le dichlore est très toxique.*\n\n- **Anode (+)** : **dichlore**. 2 Cl⁻ → Cl₂ + 2 e⁻. Il décolore l'indigo.\n- **Cathode (−)** : **dihydrogène** et ions OH⁻. 2 H₂O + 2 e⁻ → H₂ + 2 OH⁻. La phénolphtaléine rosit.\n\n**Bilan : 2 Na⁺ + 2 Cl⁻ + 2 H₂O → Cl₂ + H₂ + 2 (Na⁺ + OH⁻)**\n\n## 5. L'importance\n\n- **Dichlore** : eau de Javel, désinfection de l'eau, plastiques (PVC).\n- **Soude** : savon, papier.\n- **Dihydrogène** : engrais, carburant.\n- **Sel** : alimentation, conservation. Avec **iode**, contre le goitre. L'OMS conseille moins de **5 g** par jour : l'excès favorise l'hypertension.\n\n## À retenir\n\n- Solide : isolant. Dissous : conducteur.\n- C = n/V ; attention aux indices de la formule.",
+      "exercises": [
+        {
+          "title": "Concentration",
+          "statement": "On dissout 11,7 g de NaCl dans 500 mL d'eau (volume final). Calcule C_m et C.",
+          "hint": "M = 58,5 g/mol.",
+          "solution": "C_m = 23,4 g/L. C = 0,4 mol/L.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ions",
+          "statement": "Une solution de CaCl₂ (M = 111 g/mol) contient 5,55 g pour 250 mL. Calcule C, [Ca²⁺] et [Cl⁻].",
+          "hint": "n = 0,05 mol.",
+          "solution": "C = 0,2 mol/L ; [Ca²⁺] = 0,2 ; [Cl⁻] = 0,4 mol/L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Diluer",
+          "statement": "On dispose de NaCl à 2 mol/L. Comment préparer 100 mL à 0,5 mol/L ? Décris les gestes.",
+          "hint": "C₁V₁ = C₂V₂.",
+          "solution": "V₁ = 0,5 × 100 ÷ 2 = 25 mL. On prélève 25 mL avec une pipette jaugée, on les verse dans une fiole de 100 mL, on complète avec de l'eau distillée jusqu'au trait, on bouche et on agite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Solutions acides et solutions basiques",
+      "theme": "Solutions aqueuses ioniques et qualité de l'eau",
+      "summary": "Acide chlorhydrique, soude, pH et dosage.",
+      "durationMinutes": 360,
+      "content": "**Sécurité.** Gants, lunettes. **L'acide dans l'eau**, jamais l'inverse. En cas de projection : rincer à l'eau 15 minutes et consulter.\n\n## Pour commencer\n\nCombien d'acide contient un flacon sans étiquette ? Le **dosage** permet de le savoir, goutte à goutte.\n\n## 1. L'acide chlorhydrique\n\nLe **chlorure d'hydrogène HCl** est un gaz plus dense que l'air (d = 36,5/29 ≈ 1,26), très soluble dans l'eau (environ 500 L par litre d'eau) : c'est l'expérience du **jet d'eau**.\n\n**HCl + H₂O → H₃O⁺ + Cl⁻**\n\n**Action sur les métaux.** Il attaque le fer, le zinc, l'aluminium, avec dégagement de dihydrogène ; pas le cuivre.\n\n- Zn + 2 H₃O⁺ → Zn²⁺ + H₂ + 2 H₂O\n- Fe + 2 H₃O⁺ → Fe²⁺ + H₂ + 2 H₂O\n\n## 2. La solution de soude\n\nL'**hydroxyde de sodium NaOH** est un solide blanc, très avide d'eau. Sa dissolution dégage beaucoup de chaleur.\n\nNaOH → Na⁺ + **OH⁻**\n\n**Action sur les ions métalliques** : précipités d'hydroxydes. Cu²⁺ bleu, Fe²⁺ vert, Fe³⁺ rouille, Zn²⁺ blanc, Al³⁺ blanc. Les deux derniers se redissolvent dans un excès de soude.\n\n## 3. Le pH\n\n**[H₃O⁺] = 10⁻ᵖᴴ** mol/L. À 25 °C : **[H₃O⁺] × [OH⁻] = 10⁻¹⁴**.\n\n- Acide : pH < 7. Neutre : 7. Basique : pH > 7.\n- Acide chlorhydrique de concentration C = 10⁻ⁿ : pH = n (si C n'est pas trop faible).\n- Soude de concentration C = 10⁻ⁿ : pH = 14 − n.\n\n**Exemple.** HCl à 0,01 mol/L : pH = 2. NaOH à 0,001 mol/L : pH = 11.\n\nQuand on dilue 10 fois, le pH varie d'une unité vers 7.\n\n## 4. Le dosage acide-base\n\n**Réaction** : **H₃O⁺ + OH⁻ → 2 H₂O**, rapide, totale et exothermique.\n\nOn verse la soude (burette) dans l'acide (bécher) avec du **BBT**. Au changement de couleur, on est à l'**équivalence** :\n\n**n(H₃O⁺) = n(OH⁻), donc C_A × V_A = C_B × V_B**\n\n**Exemple.** V_A = 20 mL d'acide dosés par 16 mL de soude à 0,1 mol/L : C_A = 0,1 × 16 ÷ 20 = **0,08 mol/L**.\n\n![Courbe de pH lors d'un dosage](/cours/physique-chimie-2nde-cd/dosage.svg)\n\nÀ l'équivalence, la solution contient Na⁺ et Cl⁻ : c'est de l'eau salée, de **pH 7**.\n\n## À retenir\n\n- Acide : H₃O⁺. Base : OH⁻.\n- Équivalence : C_A V_A = C_B V_B.",
+      "exercises": [
+        {
+          "title": "pH",
+          "statement": "Calcule le pH : a) HCl à 0,1 mol/L ; b) NaOH à 0,01 mol/L ; c) HCl à 10⁻³ mol/L dilué 10 fois.",
+          "hint": "10⁻ⁿ.",
+          "solution": "a) 1 ; b) 12 ; c) 4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Zinc",
+          "statement": "On verse un excès d'acide chlorhydrique sur 1,3 g de zinc (M = 65). Quel volume de dihydrogène obtient-on (V_m = 24 L/mol) ?",
+          "hint": "1 mole de Zn donne 1 mole de H₂.",
+          "solution": "n = 0,02 mol, V = 0,48 L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Doser un détartrant",
+          "statement": "On dilue 100 fois un détartrant (HCl). 10 mL de la solution diluée sont dosés par 12,5 mL de soude à 0,025 mol/L. Quelle est la concentration du détartrant ? Quelle masse de HCl contient 1 L ?",
+          "hint": "N'oublie pas la dilution.",
+          "solution": "C = 0,025 × 12,5 ÷ 10 = 0,03125 mol/L. Détartrant : 3,125 mol/L. Masse : 3,125 × 36,5 ≈ 114 g.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "La qualité de l'eau",
+      "theme": "Solutions aqueuses ioniques et qualité de l'eau",
+      "summary": "Critères de potabilité et traitements.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDeux verres d'eau sont limpides. L'un vient d'un forage, l'autre d'un marigot filtré. Lequel boire ? L'œil ne suffit pas.\n\n## 1. Les paramètres\n\n- **Organoleptiques** : couleur, odeur, goût, turbidité (trouble).\n- **Physico-chimiques** : température, **pH** (6,5 à 8,5 en général), conductivité, minéralisation, dureté.\n- **Substances indésirables** : gênantes au-delà d'une dose. Fer, manganèse, zinc, chlorures en excès.\n- **Substances toxiques** : dangereuses même en faible quantité. Plomb, mercure, arsenic, cadmium, pesticides.\n- **Microbiologiques** : l'eau ne doit contenir **aucun** *Escherichia coli* dans 100 mL.\n\n**Quelques repères de l'OMS** : nitrates 50 mg/L ; fluorures 1,5 mg/L ; arsenic 0,01 mg/L.\n\n## 2. L'eau potable\n\nUne eau **potable** peut être bue toute la vie sans danger. Elle n'est pas pure : elle contient des ions utiles.\n\n**Identifier les ions**\n\n- **Ca²⁺** + oxalate d'ammonium → précipité blanc\n- **SO₄²⁻** + chlorure de baryum → précipité blanc\n- **Cl⁻** + nitrate d'argent → précipité blanc qui noircit à la lumière\n\n## 3. La dureté\n\nLa **dureté**, ou titre hydrotimétrique (**TH**), mesure la quantité d'ions **Ca²⁺ et Mg²⁺**.\n\n**1 °f (degré français) correspond à 10⁻⁴ mol/L d'ions Ca²⁺ et Mg²⁺ réunis.**\n\n**TH = ([Ca²⁺] + [Mg²⁺]) × 10⁴**, avec les concentrations en mol/L\n\n- TH < 15 : eau **douce** ; 15 à 30 : moyennement dure ; > 30 : **dure**.\n\n**Exemple.** 80 mg/L de Ca²⁺ (M = 40) : 2 × 10⁻³ mol/L. 24 mg/L de Mg²⁺ (M = 24) : 10⁻³ mol/L. TH = 30 °f.\n\nUne eau dure entartre les bouilloires et fait mal mousser le savon. Elle n'est pas dangereuse pour la santé.\n\n## 4. Des ions utiles, des microbes dangereux\n\n- **Ca²⁺** : os et dents. **Mg²⁺** : muscles. **Na⁺, K⁺** : nerfs. **F⁻** : dents, en petite quantité ; en excès, il les tache et fragilise les os. **I⁻** : thyroïde.\n- **Nitrates** en excès : dangereux pour les nourrissons.\n- **Infections** : choléra, typhoïde, dysenterie, hépatite A, giardiase.\n\n## 5. Traiter l'eau\n\n1. **Dégrillage, tamisage** : gros déchets.\n2. **Coagulation-floculation** : du sulfate d'aluminium rassemble les particules.\n3. **Décantation** : elles tombent.\n4. **Filtration** sur **sable**.\n5. **Charbon actif** : il retient pesticides, odeurs et goûts.\n6. **Désinfection** : chlore, ozone ou ultraviolets.\n\n**Résines échangeuses d'ions** : elles remplacent Ca²⁺ et Mg²⁺ par Na⁺ (adoucisseur), ou éliminent les nitrates. Le **chlore** laisse une protection dans les tuyaux ; l'**ozone** est plus puissant, mais ne laisse pas de protection durable.\n\n**À la maison** : laisser reposer, filtrer sur un tissu propre, puis **bouillir** à gros bouillons une minute, ou ajouter la dose de chlore indiquée sur le produit et attendre 30 minutes. Garder dans un récipient propre et fermé.\n\nL'ébullition tue les microbes, mais **n'enlève pas** les produits chimiques.\n\n## À retenir\n\n- Potable : sans danger, pas « pure ».\n- Clarifier **puis** désinfecter.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Indésirable, toxique ou microbiologique ? a) Plomb. b) Fer en excès. c) E. coli.",
+          "hint": "Trois catégories.",
+          "solution": "a) Toxique ; b) indésirable ; c) microbiologique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Analyse d'un puits : pH 7,1 ; nitrates 85 mg/L ; fluorures 0,6 mg/L ; E. coli 12 dans 100 mL. L'eau est-elle potable ? D'où peut venir la pollution ? Faire bouillir suffit-il ?",
+          "hint": "Compare aux repères.",
+          "solution": "Non : trop de nitrates et présence de bactéries fécales. Origine possible : latrine ou fumier trop proche. L'ébullition tue les bactéries, mais ne retire pas les nitrates : il faut protéger le puits et trouver une autre source pour les bébés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quantité de chlore",
+          "statement": "Pour désinfecter, on veut 2 mg de chlore actif par litre. La solution de Javel disponible contient 10 g/L de chlore actif. Quel volume faut-il pour un fût de 200 L ?",
+          "hint": "Masse totale, puis volume.",
+          "solution": "400 mg = 0,4 g. V = 0,4 ÷ 10 = 0,04 L = 40 mL. On vérifie toujours la concentration écrite sur le flacon, car elle varie d'un produit à l'autre.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Dureté",
+          "statement": "Une eau contient 120 mg/L de Ca²⁺ et 12 mg/L de Mg²⁺. Calcule son TH et classe-la.",
+          "hint": "40 et 24 g/mol.",
+          "solution": "3 × 10⁻³ + 0,5 × 10⁻³ = 3,5 × 10⁻³ mol/L. TH = 35 °f : eau dure.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    }
+  ]
+}

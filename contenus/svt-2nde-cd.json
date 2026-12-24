@@ -1,0 +1,351 @@
+{
+  "course": {
+    "title": "SVT 2nde CD",
+    "subjectCode": "SVT",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde, série CD, construit sur le programme officiel de SVT : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'écosystème et la sortie écologique",
+      "theme": "Gestion durable de l'environnement",
+      "summary": "Observer un milieu et définir les mots de l'écologie.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nRetourne une vieille souche : fourmis, mille-pattes, champignons, racines. Un monde entier vit là. Comment l'étudier avec méthode ?\n\n## 1. Préparer une sortie\n\n**Matériel** : carnet et crayon, loupe, filet à insectes, bocaux aérés, pinces, sachets, thermomètre, mètre ruban et ficelle (quadrat), appareil photo, gants, eau, trousse de secours.\n\n**Règles** : ne pas toucher un serpent ni une plante inconnue, relâcher les animaux, ne rien détruire, rester en groupe.\n\n**Le quadrat** : on délimite un carré, par exemple de 1 m de côté, et l'on compte les espèces et les individus.\n\n## 2. Le vocabulaire\n\n- **Écologie** : science qui étudie les relations entre les êtres vivants et leur milieu.\n- **Biotope** : milieu physique (sol, eau, lumière, température).\n- **Biocénose** : ensemble des êtres vivants de ce milieu.\n- **Écosystème = biotope + biocénose**, avec toutes leurs relations.\n- **Biomasse** : masse de matière vivante présente sur une surface ou dans un volume donné.\n- **Environnement** : tout ce qui entoure un être vivant et agit sur lui.\n\n**Facteurs abiotiques** : lumière, eau, température, sol. **Facteurs biotiques** : actions des autres êtres vivants.\n\n## 3. Les écosystèmes du Togo\n\n- **Forêt** : ouest des Plateaux. Humide, plusieurs étages d'arbres, grande diversité.\n- **Savane** : la plus répandue. Hautes herbes et arbres résistants au feu.\n- **Mangrove** : près de l'embouchure du Mono. Palétuviers aux racines échasses, crabes, poissons jeunes.\n- **Milieux aquatiques** : mer, lagunes, lac Togo, rivières. Nénuphar, jacinthe d'eau.\n\n## 4. Des êtres adaptés\n\n- Nénuphar : feuilles flottantes, tiges pleines d'air.\n- Palétuvier : racines aériennes qui respirent dans la vase.\n- Ver de terre : corps allongé et humide, sans pattes.\n- Graminées de savane : souches qui repoussent après le feu.\n\n## 5. Exploiter les résultats\n\n- **Densité** = nombre d'individus ÷ surface.\n- **Fréquence** = nombre de quadrats où l'espèce est présente ÷ nombre total de quadrats.\n\n## À retenir\n\n- Écosystème = biotope + biocénose.\n- On observe, on compte, on relâche.",
+      "exercises": [
+        {
+          "title": "Biotope ou biocénose ?",
+          "statement": "a) L'eau d'une mare. b) Les grenouilles. c) La température. d) Les algues.",
+          "hint": "Vivant ou non ?",
+          "solution": "Biotope : a), c). Biocénose : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quadrats",
+          "statement": "Sur 20 quadrats de 1 m², une plante est présente dans 14, avec 70 pieds au total. Calcule sa fréquence et sa densité.",
+          "hint": "14/20 et 70/20.",
+          "solution": "Fréquence : 70 %. Densité : 3,5 pieds par m².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La mangrove",
+          "statement": "Un promoteur veut remplacer une mangrove par des hôtels. Donne trois services rendus par cet écosystème et une conséquence de sa destruction.",
+          "hint": "Poissons, côte, carbone.",
+          "solution": "Elle abrite les jeunes poissons, freine l'érosion et les tempêtes, stocke du carbone et filtre l'eau. Sa destruction ferait baisser la pêche et exposerait la côte à la mer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les relations entre les êtres vivants",
+      "theme": "Gestion durable de l'environnement",
+      "summary": "Chaînes alimentaires, relations intraspécifiques et interspécifiques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne seule sauterelle est inoffensive. Des millions ensemble détruisent un champ en une heure. Le **groupe** change tout.\n\n## 1. Relations intraspécifiques\n\nEntre individus de la **même** espèce : reproduction, coopération (fourmis, abeilles), compétition pour la nourriture ou l'espace.\n\n- **Effet de groupe** : vivre ensemble est **favorable**. Défense, chasse, chaleur. Il peut aussi modifier l'animal : le criquet solitaire devient **grégaire** et migrateur.\n- **Effet de masse** : la population est **trop nombreuse**. Nourriture insuffisante, maladies, baisse de la fécondité.\n\n## 2. Relations interspécifiques\n\nEntre espèces **différentes** :\n\n- **Prédation** : le chat mange la souris. (+/−)\n- **Parasitisme** : la tique sur le bœuf, le striga sur le mil. (+/−)\n- **Compétition** : le maïs et les mauvaises herbes. (−/−)\n- **Symbiose** : association durable, utile aux deux. **Rhizobium** et racines du haricot. (+/+)\n- **Mutualisme** : utile aux deux, sans être obligatoire. Abeille et fleur. (+/+)\n- **Commensalisme** : utile à l'un, indifférent à l'autre. Le héron garde-bœufs mange les insectes dérangés par le bétail. (+/0)\n\n## 3. Chaînes et réseaux\n\n**Chaîne alimentaire** : herbe → criquet → lézard → serpent → rapace.\n\n- Chaque être est un **maillon**.\n- **Producteurs** : plantes vertes.\n- **Consommateurs** d'ordre 1 (herbivores), 2, 3…\n- **Décomposeurs** : bactéries, champignons.\n\nPlusieurs chaînes qui se croisent forment un **réseau trophique**.\n\n**Pyramide des biomasses** : à chaque niveau, une grande partie de l'énergie est perdue (respiration, déchets). On retient qu'environ **10 %** seulement passe au niveau suivant. C'est pourquoi les grands prédateurs sont rares.\n\n## 4. Applications\n\n- **Lutte biologique** : utiliser un ennemi naturel. Petites guêpes contre la cochenille du manioc, coccinelles contre les pucerons.\n- **Fertilisation** : les légumineuses enrichissent le sol en azote grâce au Rhizobium ; les vers de terre l'aèrent.\n\n## À retenir\n\n- Groupe : favorable. Masse : défavorable.\n- Supprimer un maillon déséquilibre tout le réseau.",
+      "exercises": [
+        {
+          "title": "Quelle relation ?",
+          "statement": "a) Puce et chien. b) Rhizobium et arachide. c) Lion et gazelle. d) Deux plants serrés de tomate et de mauvaise herbe.",
+          "hint": "Qui gagne, qui perd ?",
+          "solution": "a) Parasitisme ; b) symbiose ; c) prédation ; d) compétition.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Énergie",
+          "statement": "Des herbes contiennent 50 000 kJ. Avec 10 % transmis à chaque étape, quelle énergie arrive au consommateur d'ordre 3 ?",
+          "hint": "Divise trois fois par 10.",
+          "solution": "Ordre 1 : 5 000. Ordre 2 : 500. Ordre 3 : 50 kJ.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trop de rats",
+          "statement": "Des villageois tuent tous les serpents. Deux ans après, les récoltes sont ravagées par les rats. Explique et propose une solution durable.",
+          "hint": "Qui mangeait les rats ?",
+          "solution": "Les serpents étaient les prédateurs des rats. Sans eux, les rats se multiplient. Il faut laisser vivre les serpents loin des maisons, protéger les rapaces, employer des greniers fermés et des pièges, plutôt que du poison qui tuerait aussi les prédateurs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les déséquilibres de la nature",
+      "theme": "Gestion durable de l'environnement",
+      "summary": "Identifier les grands problèmes environnementaux et leurs causes.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLa nature est comme une balance : elle se rééquilibre seule après un petit choc. Mais si le choc est trop fort, elle bascule.\n\n## 1. L'équilibre naturel\n\nUn écosystème est en **équilibre** quand les populations varient peu autour d'une moyenne. Prédateurs et proies se limitent. Cet équilibre est **dynamique** et peut être rompu.\n\n## 2. Effet de serre et réchauffement\n\nL'**effet de serre** est naturel : sans lui, la Terre aurait une moyenne d'environ −18 °C au lieu de 15 °C. Le problème est son **renforcement** par le CO₂ (énergies fossiles, déforestation), le méthane (rizières, élevage, décharges) et d'autres gaz.\n\n**Conséquences** : température moyenne en hausse de plus de 1 °C depuis 1900, montée des mers, sécheresses, inondations, maladies qui se déplacent.\n\n## 3. Pollutions et érosion\n\n- **Eaux** : eaux usées, pesticides, engrais (eutrophisation), hydrocarbures, plastiques.\n- **Érosion côtière** : la mer avance à l'est de Lomé. Causes : ports et barrages qui retiennent le sable, extraction de sable, montée de la mer.\n\n## 4. Atteintes au vivant\n\n- **Déforestation** : bois, charbon, cultures.\n- **Dégradation des sols** : mise à nu, surpâturage, monoculture.\n- **Surpâturage** : trop d'animaux sur une même terre.\n- **Pêche anarchique** : mailles fines, poison, dynamite.\n- **Braconnage** : disparition d'espèces.\n- **Feux de brousse** tardifs, très destructeurs.\n- **Espèces envahissantes** : jacinthe d'eau.\n\nRésultat : **perte de biodiversité**.\n\n## 5. Des effets sur la santé\n\nEau sale : choléra, typhoïde. Air pollué : asthme. Pesticides : intoxications. Déforestation : contacts plus fréquents avec des animaux porteurs de virus.\n\n## 6. Tout est lié\n\nDéforestation → sol nu → érosion → rivière boueuse → moins de poissons → pauvreté → plus de charbon coupé. C'est un **cercle vicieux**.\n\n## À retenir\n\n- L'effet de serre est naturel ; son renforcement est dû à l'Homme.\n- Les problèmes s'enchaînent, les solutions aussi.",
+      "exercises": [
+        {
+          "title": "Cause ou conséquence ?",
+          "statement": "a) Extraction de sable. b) Recul de la plage. c) Feu tardif. d) Sol nu.",
+          "hint": "Qui provoque quoi ?",
+          "solution": "Causes : a), c). Conséquences : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "En un lieu, la côte recule de 6 m par an. Une école est à 90 m de la mer. Dans combien de temps est-elle menacée ? Pourquoi ce calcul est-il incertain ?",
+          "hint": "90 ÷ 6.",
+          "solution": "15 ans. La vitesse n'est pas constante : elle dépend des tempêtes, des ouvrages et de l'extraction de sable.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Raisonner",
+          "statement": "« L'effet de serre est mauvais, il faut le supprimer. » Corrige cette phrase.",
+          "hint": "Que serait la Terre sans lui ?",
+          "solution": "Sans effet de serre naturel, la Terre serait gelée. Il faut limiter son renforcement, en réduisant les gaz rejetés par l'Homme et en protégeant les forêts et les océans qui absorbent le CO₂.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Maintenir l'équilibre : le développement durable",
+      "theme": "Gestion durable de l'environnement",
+      "summary": "Mesures pratiques et sensibilisation.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« Nous n'héritons pas de la Terre de nos parents, nous l'empruntons à nos enfants », dit un proverbe souvent cité. Comment rendre ce que nous empruntons ?\n\n## 1. Le développement durable\n\nRépondre aux besoins du **présent** sans compromettre ceux des **générations futures**. Il repose sur trois piliers : **économie**, **société**, **environnement**.\n\n## 2. Protéger les forêts et les sols\n\n- **Reboisement** et reforestation avec des espèces locales ; **suivi** des jeunes plants.\n- **Pare-feux** : bandes sans herbes ; feux précoces et surveillés.\n- **Agroforesterie** : arbres et cultures ensemble.\n- **Assolement et rotation** ; **jachère** ; cultures en terrasses et en lignes de niveau.\n- **Plantes fourragères** pour limiter le surpâturage.\n\n## 3. Protéger l'eau et l'air\n\n- Stations d'épuration, **latrines**, fosses étanches.\n- Filtres sur les cheminées d'usines.\n- Énergies renouvelables, foyers améliorés, transports collectifs.\n- **Usage raisonné** des pesticides : bon produit, bonne dose, bon moment, équipement, délai avant récolte.\n\n## 4. Protéger les espèces\n\n- Aires protégées : **Fazao-Malfakassa**, Kéran, Togodo.\n- Lois sur la chasse et la pêche, périodes de repos.\n- Éducation des populations et emplois liés à la protection.\n\n## 5. Gérer les déchets\n\n**Réduire, réutiliser, recycler, composter.** Plastiques en pavés ou en objets, ordures en compost ou en biogaz.\n\n## 6. Faire une affiche qui marche\n\n1. **Un seul message**, court : « Un arbre coupé, trois plantés ».\n2. Une image forte, visible de loin.\n3. Des lettres grandes, peu de couleurs.\n4. Un geste **précis** à faire.\n5. Le lieu, la date, le contact.\n\nMontre-la à quelqu'un trois secondes : a-t-il compris ?\n\n## À retenir\n\n- Économie, société et environnement vont ensemble.\n- Une solution durable est acceptée par ceux qui la vivent.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Problème : a) surpâturage ; b) feu de brousse ; c) choléra ; d) érosion en pente. Solution : latrines, terrasses, plantes fourragères, pare-feu.",
+          "hint": "Une solution par problème.",
+          "solution": "a) Plantes fourragères ; b) pare-feu ; c) latrines ; d) terrasses.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Suivi",
+          "statement": "On plante 2 500 arbres. Après deux ans, 1 750 sont vivants. Calcule le taux de survie. Combien aurait-il fallu en planter pour en garder 2 500 ?",
+          "hint": "1 750 ÷ 2 500.",
+          "solution": "70 %. 2 500 ÷ 0,70 ≈ 3 572.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projet",
+          "statement": "Rédige un projet pour ton lycée : problème, objectif chiffré, trois actions, responsable, moyen de vérifier le résultat.",
+          "hint": "Choisis un problème que tu vois.",
+          "solution": "Exemple : cour couverte de sachets. Objectif : 80 % de moins en trois mois. Actions : poubelles de tri, gourdes et gobelets lavables, vente des plastiques à un recycleur. Responsable : club environnement. Vérification : compter les sachets chaque lundi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La nutrition minérale des plantes vertes",
+      "theme": "Nutrition des plantes vertes",
+      "summary": "De la graine à la récolte : rôle des sels minéraux.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn haricot germe dans du coton humide, sans terre. Quelques semaines plus tard, il jaunit et meurt. Que lui a-t-il manqué ?\n\n## 1. Deux étapes de la vie\n\n- **Germination** : la jeune plante utilise les **réserves de la graine**. Elle est **hétérotrophe** : elle a besoin de matière organique toute faite. Conditions : eau, air, température convenable, graine vivante.\n- **Croissance** : la plante a des feuilles vertes et des racines. Elle devient **autotrophe** : elle fabrique sa matière organique avec de l'eau, des sels minéraux, du CO₂ et de la lumière.\n\n## 2. L'absorption\n\nL'eau et les sels entrent par les **poils absorbants** des racines. Ils forment la **sève brute**, qui monte dans les vaisseaux du bois, tirée par la **transpiration** des feuilles.\n\n## 3. Le rôle des éléments\n\n**Expérience.** On cultive des plants dans des solutions. Le milieu complet sert de **témoin**. Dans chaque autre, il manque **un seul** élément.\n\n- **Azote (N)** : croissance des **feuilles** et des tiges, synthèse des protéines et de la chlorophylle. Carence : feuilles jaunes, plante petite.\n- **Phosphore (P)** : **racines**, fleurs, fruits. Carence : croissance lente, feuilles violacées.\n- **Potassium (K)** : **réserves**, fruits et tubercules, résistance aux maladies et à la sécheresse. Carence : bords des feuilles brûlés.\n\nIl faut aussi du calcium, du magnésium (chlorophylle), du soufre, et des **oligoéléments** en très petite quantité : fer, zinc, bore.\n\n**Loi du minimum** : la récolte est limitée par l'élément le plus **insuffisant**.\n\n## 4. La concentration optimale\n\n![Rendement selon la quantité d'engrais](/cours/svt-2nde-cd/optimum.svg)\n\n- Trop peu : carence.\n- Zone **optimale** : meilleur rendement.\n- Trop : effet **toxique**, argent perdu, eaux polluées.\n\n## 5. Applications\n\n- **Engrais minéraux** : NPK 15-15-15 signifie 15 % de chaque (l'azote en N, le phosphore exprimé en P₂O₅, le potassium en K₂O). **Engrais organiques** : fumier, compost.\n- **Culture sous serre** : température et eau contrôlées.\n- **Culture hors-sol (hydroponie)** : racines dans une solution nutritive. **Aquaponie** : avec un élevage de poissons.\n\n## 6. Réussir un potager de tomates\n\nPépinière ombragée, repiquage à 3-4 semaines, 50 cm entre les plants, tuteurs, compost, arrosage au pied le matin ou le soir, paillage, rotation.\n\n## À retenir\n\n- N : feuilles. P : racines et fleurs. K : réserves.\n- Trop d'engrais nuit autant que pas assez.",
+      "exercises": [
+        {
+          "title": "Quel élément ?",
+          "statement": "a) Feuilles jaunes et plante chétive. b) Racines peu développées, peu de fleurs. c) Tubercules petits.",
+          "hint": "N, P ou K.",
+          "solution": "a) Azote ; b) phosphore ; c) potassium.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'engrais",
+          "statement": "Un sac de 50 kg de NPK 15-15-15 est répandu sur 500 m². Quelle masse d'azote reçoit chaque m² ?",
+          "hint": "15 % de 50 kg.",
+          "solution": "7,5 kg d'azote, soit 7 500 g ÷ 500 = 15 g/m².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Rendements du maïs (t/ha) selon l'azote (kg/ha) : 0 → 1,2 ; 40 → 2,4 ; 80 → 3,2 ; 120 → 3,3 ; 160 → 2,9. Quelle dose conseilles-tu ? Pourquoi pas 120 ?",
+          "hint": "Compare le gain et la dépense.",
+          "solution": "Environ 80 kg/ha. Passer de 80 à 120 ne rapporte que 0,1 t/ha pour 40 kg de plus : cela coûte cher et pollue. À 160, le rendement baisse : excès toxique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La photosynthèse : échanges gazeux et amidon",
+      "theme": "Nutrition des plantes vertes",
+      "summary": "Mettre en évidence et mesurer la photosynthèse.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nMets une feuille verte dans l'eau, au soleil : de petites bulles apparaissent. À l'ombre, plus rien. Quel est ce gaz ?\n\n## 1. Les échanges gazeux chlorophylliens (EGC)\n\nÀ la **lumière**, la plante verte **absorbe du CO₂** et **rejette du O₂**.\n\n**Expérience.** Un rameau d'élodée dans de l'eau enrichie en CO₂, sous un entonnoir et un tube. À la lumière, des bulles se rassemblent. Le gaz **rallume** une bûchette incandescente : c'est du dioxygène. À l'obscurité : pas de bulles.\n\n**Rouge de crésol** : rose-rouge à l'air, jaune si le CO₂ augmente, violet s'il diminue. Avec une feuille éclairée, il devient violet : le CO₂ a été absorbé.\n\n**La respiration** existe **jour et nuit** : la plante absorbe du O₂ et rejette du CO₂. À la lumière, la photosynthèse est en général plus forte et la **masque**.\n\n## 2. Mesurer\n\n**Intensité de l'assimilation chlorophyllienne** :\n\n**IAC = volume de CO₂ absorbé (ou de O₂ rejeté) ÷ (masse ou surface de feuille × durée)**\n\n**Exemple.** 20 g de feuilles absorbent 60 cm³ de CO₂ en 2 h : IAC = 60 ÷ (20 × 2) = 1,5 cm³·g⁻¹·h⁻¹.\n\nL'intensité mesurée est **apparente (nette)**. Photosynthèse **réelle (brute)** = nette + respiration.\n\n**Quotient d'assimilation chlorophyllien** : **QAC = volume de O₂ rejeté ÷ volume de CO₂ absorbé**. Il est proche de **1** quand la plante fabrique des glucides.\n\n## 3. Mettre en évidence l'amidon\n\n1. Place la plante 48 h à l'**obscurité** pour vider ses réserves.\n2. Cache une partie d'une feuille avec du papier noir, puis éclaire plusieurs heures.\n3. Plonge la feuille dans l'eau **bouillante**, puis dans l'alcool chaud au **bain-marie**, loin de toute flamme, pour enlever la chlorophylle.\n4. Rince et ajoute de l'**eau iodée**.\n\n**Résultat** : la partie éclairée devient **bleu foncé** (amidon), la partie cachée reste jaune-brun.\n\n## 4. Les facteurs indispensables\n\n- **Lumière** : cache noir.\n- **Chlorophylle** : sur une feuille panachée, seules les parties vertes bleuissent.\n- **CO₂** : dans un flacon avec de la potasse, qui absorbe le CO₂, pas d'amidon.\n- **Température** : optimum vers 25-35 °C pour beaucoup de plantes tropicales.\n\nL'intensité augmente avec la lumière, puis se **stabilise** : un autre facteur, comme le CO₂, devient **limitant**.\n\n## À retenir\n\n- Lumière : CO₂ absorbé, O₂ rejeté. Respiration : jour et nuit.\n- Eau iodée : bleu foncé, donc amidon.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) La plante ne respire que la nuit. b) L'amidon se forme à la lumière. c) L'alcool chaud enlève la chlorophylle.",
+          "hint": "La respiration ne s'arrête jamais.",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "En 3 h, 40 g de feuilles absorbent 240 cm³ de CO₂ et rejettent 235 cm³ de O₂. Calcule l'IAC et le QAC.",
+          "hint": "240 ÷ (40 × 3).",
+          "solution": "IAC = 2 cm³·g⁻¹·h⁻¹. QAC = 235/240 ≈ 0,98.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Brute ou nette",
+          "statement": "À la lumière, une plante rejette 12 mL de O₂ par heure. À l'obscurité, elle en absorbe 3 mL par heure. Calcule la photosynthèse brute. Que se passe-t-il si elle est éclairée 6 h sur 24 ?",
+          "hint": "Fais le bilan de O₂ sur 24 h.",
+          "solution": "Brute : 12 + 3 = 15 mL/h. Bilan : 6 × 12 − 18 × 3 = 72 − 54 = +18 mL. Il reste positif : la plante produit encore un peu plus de matière qu'elle n'en consomme.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Le mécanisme et l'importance de la photosynthèse",
+      "theme": "Nutrition des plantes vertes",
+      "summary": "Chloroplaste, phase claire et phase sombre.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn panneau solaire produit de l'électricité. Une feuille fait mieux : elle fabrique du **sucre** avec de l'air, de l'eau et de la lumière.\n\n## 1. L'usine : le chloroplaste\n\n![Ultrastructure simplifiée d'un chloroplaste](/cours/svt-2nde-cd/chloroplaste.svg)\n\n- **Double membrane**.\n- **Thylakoïdes** : petits sacs aplatis, empilés en **grana**. Ils portent la **chlorophylle**.\n- **Stroma** : liquide qui contient les enzymes et des grains d'amidon.\n\nLa chlorophylle absorbe surtout le **bleu** et le **rouge**, et renvoie le **vert**.\n\n## 2. La phase claire (photochimique)\n\nLieu : **thylakoïdes**. Condition : **lumière**.\n\n1. La chlorophylle capte l'énergie lumineuse et libère des électrons.\n2. **Photolyse de l'eau** : 2 H₂O → O₂ + 4 H⁺ + 4 e⁻. Le **O₂ rejeté vient donc de l'eau**.\n3. La plante forme de l'**ATP** (énergie) et un transporteur d'hydrogène, le **NADPH, H⁺**.\n\nL'énergie lumineuse est devenue énergie **chimique**.\n\n## 3. La phase sombre (chimique)\n\nLieu : **stroma**. Elle n'utilise pas directement la lumière, mais elle a besoin des produits de la phase claire. En général, elle a lieu le jour.\n\n1. Le CO₂ se fixe sur une molécule à 5 carbones.\n2. Il est **réduit** grâce à l'ATP et au NADPH, H⁺ : c'est le cycle de **Calvin**.\n3. Des **sucres** se forment, puis de l'amidon, des lipides et, avec l'azote, des protéines.\n\n## 4. Le bilan\n\n**6 CO₂ + 12 H₂O → C₆H₁₂O₆ + 6 O₂ + 6 H₂O** (lumière, chlorophylle)\n\nSouvent simplifié : 6 CO₂ + 6 H₂O → C₆H₁₂O₆ + 6 O₂.\n\n## 5. L'importance\n\n- **Alimentation** : base de toutes les chaînes alimentaires.\n- **Air** : production du dioxygène, absorption du CO₂.\n- **Économie** : bois, fibres, huiles, combustibles.\n- **Santé et agriculture** : plantes médicinales (artémisinine de l'armoise, quinine du quinquina), **biopesticides** comme l'huile de **neem**.\n\nReboiser, jardiner, cultiver : c'est utiliser la photosynthèse.\n\n## À retenir\n\n- Phase claire : thylakoïdes, O₂, ATP. Phase sombre : stroma, sucres.\n- Le dioxygène vient de l'eau.",
+      "exercises": [
+        {
+          "title": "Claire ou sombre ?",
+          "statement": "a) Photolyse de l'eau. b) Fixation du CO₂. c) Production de sucres. d) Rejet de O₂.",
+          "hint": "Thylakoïdes ou stroma.",
+          "solution": "Claire : a), d). Sombre : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "D'où vient l'oxygène ?",
+          "statement": "On fournit à une plante de l'eau contenant de l'oxygène marqué ¹⁸O et du CO₂ ordinaire. Le O₂ rejeté contient ¹⁸O. Conclus.",
+          "hint": "Quelle molécule était marquée ?",
+          "solution": "Le dioxygène rejeté provient de l'eau, et non du dioxyde de carbone. C'est la photolyse de l'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Calcul de masse",
+          "statement": "D'après le bilan simplifié, quelle masse de CO₂ (M = 44 g/mol) faut-il pour former 90 g de glucose (M = 180 g/mol) ?",
+          "hint": "6 moles de CO₂ pour 1 mole de glucose.",
+          "solution": "90 g = 0,5 mol de glucose, donc 3 mol de CO₂, soit 132 g.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Les sols : types et caractéristiques",
+      "theme": "Sols et géologie historique",
+      "summary": "Étudier un profil et mesurer les propriétés d'un sol.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nCreuse un trou d'un mètre : la terre change de couleur en descendant. Tu lis le **profil** d'un sol.\n\n## 1. Étudier un sol sur le terrain\n\n**Matériel** : pioche, pelle, mètre, couteau, sachets étiquetés, papier pH, eau, loupe, acide dilué.\n\n**Les horizons**, de haut en bas :\n\n- **O** : litière (feuilles mortes)\n- **A** : terre riche en **humus**, sombre\n- **B** : horizon d'accumulation (argile, fer)\n- **C** : roche mère altérée\n- **R** : **roche mère**\n\n## 2. Les caractéristiques\n\n- **Texture** : proportions de **sable** (2 à 0,05 mm), **limon** (0,05 à 0,002 mm) et **argile** (moins de 0,002 mm).\n- **Structure** : façon dont les grains s'assemblent (grumeleuse, compacte, particulaire).\n- **Porosité** : part des vides, en % du volume.\n- **Perméabilité** : vitesse de passage de l'eau.\n- **pH** : la plupart des plantes préfèrent 6 à 7.\n\n**Test du boudin.** Avec de la terre humide : un sable ne tient pas ; une argile forme un anneau sans se casser.\n\n**Mesurer la perméabilité.** On verse 100 mL d'eau sur la même masse de chaque sol dans un entonnoir. Volume recueilli ÷ temps.\n\n**Capacité de rétention** = eau versée − eau recueillie.\n\n## 3. Les types de sols\n\n- **Sableux** : très perméable, pauvre, facile à travailler.\n- **Argileux** : retient l'eau, lourd, collant puis dur.\n- **Brun** : humifère et fertile, plutôt des régions tempérées.\n- **Brun-rouge** : régions semi-arides.\n- **Ferrugineux tropical** : riche en oxydes de fer, climat à saison sèche marquée. Peut former une **cuirasse**.\n- **Ferralitique** : climat chaud et humide, très altéré, profond et rouge.\n\n## 4. Au Togo\n\n- **Ferrugineux** : la plus grande partie du pays, surtout au nord et au centre.\n- **Ferralitiques** : terre de barre au sud, monts humides de l'ouest.\n- **Hydromorphes** : vallées et bas-fonds.\n- **Vertisols** : dépressions argileuses.\n- **Sols minéraux peu évolués** : littoral sableux, pentes rocheuses.\n\n## À retenir\n\n- Texture : taille des grains. Structure : assemblage.\n- Le profil raconte l'histoire du sol.",
+      "exercises": [
+        {
+          "title": "Le bon horizon",
+          "statement": "a) Riche en humus. b) Roche intacte. c) Accumulation d'argile et de fer.",
+          "hint": "A, B, R.",
+          "solution": "a) A ; b) R ; c) B.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rétention",
+          "statement": "On verse 100 mL sur 100 g de trois sols. On recueille : sol 1, 82 mL en 1 min ; sol 2, 30 mL en 20 min ; sol 3, 55 mL en 5 min. Identifie sable, argile, terre de jardin. Lequel conseilles-tu pour un potager ?",
+          "hint": "Rapide = sable.",
+          "solution": "Sol 1 : sable. Sol 2 : argile. Sol 3 : terre de jardin. Elle est la meilleure : elle retient de l'eau (45 mL) tout en laissant l'air circuler.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Porosité",
+          "statement": "Un cylindre de 200 cm³ de sol sec absorbe 90 cm³ d'eau jusqu'à saturation. Calcule la porosité. Après le passage d'un tracteur, elle tombe à 30 %. Conséquences ?",
+          "hint": "90 ÷ 200.",
+          "solution": "45 %. Le sol est tassé : moins d'air pour les racines et les vers, eau qui ruisselle au lieu de s'infiltrer, donc érosion et baisse de récolte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Formation, dégradation et protection des sols",
+      "theme": "Sols et géologie historique",
+      "summary": "Un milieu vivant qui naît, s'use et se soigne.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nIl faut environ 100 à 1 000 ans pour former quelques centimètres de sol, selon le climat et la roche. Une seule pluie peut les emporter.\n\n## 1. La formation (pédogenèse)\n\n1. **Altération** de la roche mère : désagrégation physique et décomposition chimique.\n2. **Installation des êtres vivants** : lichens, mousses, puis herbes et arbres.\n3. **Accumulation de matière organique**, transformée en **humus** par les décomposeurs.\n4. **Organisation en horizons** : l'eau entraîne l'argile et les sels vers le bas (**lessivage**).\n\n**Complexe argilo-humique** : l'argile et l'humus s'associent, retiennent l'eau et les ions minéraux et les cèdent aux racines.\n\n**Facteurs** : climat, roche mère, relief, êtres vivants, temps.\n\n## 2. La dégradation\n\n**Processus** : mise à nu → érosion → **lessivage** des sels → **acidification** → perte de fertilité, parfois cuirasse.\n\n**Causes naturelles** : sécheresse, pluies violentes, vent, salinisation, avancée du désert.\n\n**Causes humaines** : déforestation, feux de brousse, surpâturage, monoculture intensive, excès d'engrais et de pesticides, irrigation mal drainée (salinisation).\n\n**Mesurer l'érosion.** 1 mm de sol sur 1 ha représente 10 m³, soit environ **13 tonnes** (densité 1,3).\n\n## 3. Protéger et reconstituer\n\n- **Couvrir** : paillage, plantes de couverture, reboisement.\n- **Freiner l'eau** : terrasses, cordons pierreux, labour en travers de la pente, haies.\n- **Nourrir** : compost, fumier, engrais verts, légumineuses.\n- **Alterner** : rotation, jachère améliorée.\n- **Corriger** : chaulage d'un sol trop acide.\n- **Zaï** : trous garnis de fumier, qui retiennent l'eau en zone sèche.\n\n## 4. Faire un compost\n\nCouches de matières **vertes** (épluchures, herbes) et **brunes** (feuilles sèches, paille), un peu de terre, humidité d'une éponge essorée, retournement toutes les deux semaines. Prêt en 2 à 4 mois : sombre et odeur de forêt.\n\n## À retenir\n\n- Un sol est une ressource presque non renouvelable.\n- Sol couvert, sol sauvé.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Humus, roche mère, horizons, altération, plantes pionnières.",
+          "hint": "De la roche au sol.",
+          "solution": "Roche mère, altération, plantes pionnières, humus, horizons.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Perte de sol",
+          "statement": "Un champ de 2 ha perd 3 mm de sol en une saison. Quelle masse est partie ?",
+          "hint": "13 t par mm et par hectare.",
+          "solution": "3 × 2 × 13 = 78 tonnes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Diagnostiquer",
+          "statement": "Un champ en pente : sol nu entre les rangs, pH 4,8, rendement en baisse, croûte dure en surface. Propose un plan sur trois ans.",
+          "hint": "Urgence, correction, entretien.",
+          "solution": "Année 1 : cordons pierreux et labour en travers, paillage. Année 2 : chaulage léger, compost, légumineuses de couverture. Année 3 : rotation maïs-niébé, haies et arbres. On suit le pH et le rendement chaque année.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La stratigraphie",
+      "theme": "Sols et géologie historique",
+      "summary": "Principes, discordances et chronologie.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nUn tas de journaux : le plus vieux est en dessous. Les couches de roches se lisent de la même façon.\n\n## 1. Les principes\n\n- **Actualisme** : les phénomènes passés obéissaient aux mêmes lois que ceux d'aujourd'hui.\n- **Superposition** : une couche est plus **récente** que celle qu'elle recouvre.\n- **Horizontalité** : les sédiments se déposent à l'horizontale. Une couche inclinée a été déformée **après** son dépôt.\n- **Continuité** : une même couche a le même âge sur toute son étendue.\n- **Identité paléontologique** : deux couches qui ont les mêmes fossiles stratigraphiques ont le même âge.\n- **Recoupement** : ce qui recoupe (faille, filon) est plus récent que ce qui est recoupé.\n- **Inclusion** : un morceau inclus est plus ancien que la roche qui le contient.\n\n**Limites** : la superposition ne s'applique pas aux séries **renversées** par un pli, aux failles inverses, aux terrasses de rivières, aux filons et aux roches formées en profondeur.\n\n## 2. Concordance et discordance\n\n![Discordance angulaire, faille et filon](/cours/svt-2nde-cd/discordance.svg)\n\n- **Concordance** : couches parallèles, dépôt continu.\n- **Discordance** : il manque du temps entre deux ensembles.\n  - **Angulaire** : couches horizontales sur des couches **plissées ou inclinées**, puis érodées.\n  - **Fondamentale** : couches sédimentaires sur un **socle** magmatique ou métamorphique.\n  - **De ravinement** : la surface érodée est irrégulière, les couches restent parallèles.\n\n**Lire une discordance angulaire** : dépôt, plissement, érosion, nouveau dépôt.\n\n## 3. La mer avance et recule\n\n- **Transgression** : la mer avance. De bas en haut, les grains deviennent plus **fins** : galets, sables, argiles, calcaires.\n- **Régression** : la mer recule. L'ordre s'inverse.\n\n## 4. Dater\n\n- **Géochronologie relative** : on classe les événements, sans donner d'âge, grâce aux principes.\n- **Géochronologie absolue** : on calcule un âge avec des éléments **radioactifs**. La **période** (demi-vie) est le temps au bout duquel la moitié s'est désintégrée. Carbone 14 : 5 730 ans, utile jusqu'à environ 50 000 ans. Pour les roches anciennes : uranium-plomb, potassium-argon.\n\n**Grandes ères** : Précambrien (avant 540 millions d'années), Paléozoïque, Mésozoïque, Cénozoïque (depuis 66 millions d'années).\n\n## À retenir\n\n- En dessous : plus ancien. Ce qui recoupe : plus récent.\n- Relative : ordre. Absolue : âge.",
+      "exercises": [
+        {
+          "title": "Quel principe ?",
+          "statement": "a) La couche du haut est la plus jeune. b) Le filon coupe les couches : il est plus récent. c) Un galet est plus ancien que le conglomérat.",
+          "hint": "Trois principes.",
+          "solution": "a) Superposition ; b) recoupement ; c) inclusion.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Reconstituer",
+          "statement": "Des couches 1, 2, 3 plissées sont recouvertes par des couches 4 et 5 horizontales. Une faille F coupe tout sauf 5. Donne l'ordre des événements.",
+          "hint": "F coupe la couche 4.",
+          "solution": "Dépôt de 1, 2, 3 ; plissement ; érosion ; dépôt de 4 ; faille F ; (érosion) ; dépôt de 5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Carbone 14",
+          "statement": "Un morceau de charbon ne contient plus que 1/8 de son carbone 14 initial. Quel est son âge ? Peut-on dater ainsi le phosphate de Hahotoé, vieux de dizaines de millions d'années ?",
+          "hint": "1/8 = (1/2)³.",
+          "solution": "3 × 5 730 = 17 190 ans. Non : après 50 000 ans environ, il ne reste presque plus de carbone 14 à mesurer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Les fossiles et leur intérêt",
+      "theme": "Sols et géologie historique",
+      "summary": "Fossilisation, fossiles de datation et histoire de la vie.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nDans la mine de phosphate d'Hahotoé, les ouvriers trouvent des **dents de requin**. Dans le calcaire de Tabligbo, des **coquillages**. La mer est passée par là.\n\n## 1. Définition\n\nUn **fossile** est un reste (os, dent, coquille) ou une **trace d'activité** (empreinte de pas, terrier) d'un être vivant ancien, conservé dans une roche ou un sédiment.\n\n**Paléontologie** : science qui étudie les fossiles.\n\n## 2. Les conditions\n\n- **Enfouissement rapide**, à l'abri de l'air et des décomposeurs.\n- Sédiments **fins**.\n- Parties **dures**.\n- Substances minérales capables de remplacer la matière organique.\n- Milieux exceptionnels : **glace**, **résine** (ambre), bitume.\n\nTrès peu d'êtres vivants deviennent des fossiles : notre image du passé est donc incomplète.\n\n## 3. Les formes de fossilisation\n\n- **Conservation totale** : mammouth dans la glace, insecte dans l'ambre.\n- **Conservation partielle** : dents, os, coquilles.\n- **Substitution (épigénisation)** : la matière est remplacée par un minéral. Bois transformé en silice.\n- **Moule externe** : empreinte de l'extérieur. **Moule interne** : remplissage de l'intérieur.\n- **Incrustation** : une croûte de calcaire recouvre l'organisme.\n\n## 4. Deux sortes de fossiles utiles\n\n**Fossiles stratigraphiques** : ils **datent** les couches. Il leur faut : une existence **courte**, une **grande répartition**, une abondance, une évolution rapide. Trilobites (Paléozoïque), ammonites (surtout Mésozoïque), nummulites (début du Cénozoïque).\n\n**Fossiles de faciès** : ils renseignent sur le **milieu**. Condition : espèce exigeante. Les coraux constructeurs indiquent une mer chaude, claire et peu profonde.\n\n## 5. L'intérêt biologique\n\n- Reconstituer l'**évolution** des êtres vivants. *Archaeopteryx* associe des caractères de reptile (dents, longue queue) et d'oiseau (plumes).\n- **Formes panchroniques** (« fossiles vivants ») : le **cœlacanthe** ressemble beaucoup à ses ancêtres.\n- Comprendre les **extinctions** : dinosaures non aviens, il y a 66 millions d'années.\n- **Histoire humaine** : l'Afrique a livré les plus anciens fossiles connus de la lignée humaine, comme *Toumaï* au Tchad et *Lucy* en Éthiopie.\n\n## 6. Protéger\n\nUn fossile sorti sans noter la **couche** perd une grande partie de sa valeur. On photographie, on note, on prévient un spécialiste. C'est un **patrimoine**.\n\n## À retenir\n\n- Bon fossile de datation : vie courte, vaste répartition.\n- Bon fossile de faciès : espèce exigeante.",
+      "exercises": [
+        {
+          "title": "Dater ou décrire ?",
+          "statement": "a) Ammonite. b) Corail. c) Trilobite.",
+          "hint": "Temps ou milieu.",
+          "solution": "Datation : a), c). Milieu : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Hahotoé",
+          "statement": "On trouve des dents de requin, mais pas de squelette entier. Explique. Que dit ce fossile sur le milieu ?",
+          "hint": "De quoi est fait le squelette du requin ?",
+          "solution": "Le squelette du requin est en cartilage, qui se conserve mal. Les dents, très dures, résistent. La région était recouverte par la mer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bon ou mauvais ?",
+          "statement": "Une espèce a vécu 200 millions d'années, dans un seul lac. Est-ce un bon fossile stratigraphique ? De faciès ?",
+          "hint": "Durée et répartition.",
+          "solution": "Mauvais pour dater : existence trop longue et répartition trop petite. Elle peut être un bon fossile de faciès, car elle indique un milieu lacustre précis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

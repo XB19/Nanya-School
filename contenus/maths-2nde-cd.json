@@ -1,0 +1,661 @@
+{
+  "course": {
+    "title": "Mathématiques 2nde CD",
+    "subjectCode": "MATH",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde, série CD, construit sur le programme officiel de mathématiques : 21 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Ensembles de nombres et intervalles",
+      "theme": "Calculs algébriques",
+      "summary": "Classer les nombres, démontrer qu'un nombre est irrationnel, borner un ensemble.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n√2 est la longueur de la diagonale d'un carré de côté 1. Peut-on l'écrire comme une fraction ? La réponse a bouleversé les savants grecs.\n\n## 1. Les ensembles\n\n**ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ**\n\n- **ℕ** : entiers naturels. **ℤ** : entiers relatifs.\n- **𝔻** : décimaux, de la forme a/10ⁿ avec a ∈ ℤ et n ∈ ℕ.\n- **ℚ** : rationnels, de la forme p/q avec p ∈ ℤ et q ∈ ℕ*. Leur écriture décimale est finie ou **périodique**.\n- **ℝ** : réels. Un réel qui n'est pas rationnel est **irrationnel** : √2, π.\n\n**Passer d'une écriture périodique à une fraction.** x = 0,272727… Alors 100x = 27,2727…, donc 99x = 27 et x = 3/11.\n\n## 2. √2 est irrationnel\n\nOn raisonne **par l'absurde**. Supposons √2 = p/q, fraction irréductible.\n\n1. Alors p² = 2q² : p² est pair, donc p est pair, p = 2k.\n2. 4k² = 2q², donc q² = 2k² : q est pair aussi.\n3. p et q sont tous deux pairs : la fraction n'est pas irréductible. **Contradiction.**\n\nDonc √2 ∉ ℚ.\n\n## 3. Intervalles bornés\n\nPour [a ; b] avec a < b :\n\n- **amplitude** : b − a\n- **centre** : (a + b)/2\n- **rayon** : (b − a)/2\n\n[2 ; 9] a pour amplitude 7, pour centre 5,5 et pour rayon 3,5.\n\n## 4. Majorant, minorant\n\nSoit A une partie de ℝ.\n\n- M est un **majorant** de A si, pour tout x de A, x ≤ M.\n- m est un **minorant** de A si, pour tout x de A, m ≤ x.\n- Un majorant qui **appartient** à A est son **maximum**. Un minorant qui appartient à A est son **minimum**.\n\n**Exemple.** A = [−1 ; 3[. Les minorants sont les réels inférieurs ou égaux à −1, et −1 est le minimum. 3 ; 3,5 ; 10 sont des majorants, mais A n'a **pas** de maximum, car 3 ∉ A.\n\n## À retenir\n\n- Écriture décimale périodique : rationnel.\n- Un maximum est un majorant qui appartient à l'ensemble.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Donne le plus petit ensemble contenant : a) −√49 ; b) 7/8 ; c) 5/3 ; d) √5.",
+          "hint": "Simplifie d'abord.",
+          "solution": "a) −7 : ℤ ; b) 0,875 : 𝔻 ; c) ℚ ; d) ℝ (irrationnel).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bornes",
+          "statement": "Pour B = ]−2 ; 5], donne deux majorants, deux minorants, le maximum et le minimum s'ils existent. Calcule le centre et le rayon.",
+          "hint": "5 ∈ B, −2 ∉ B.",
+          "solution": "Majorants : 5 et 6. Minorants : −2 et −3. Maximum : 5. Pas de minimum. Centre : 1,5 ; rayon : 3,5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démontrer",
+          "statement": "Montre que 3 + √2 est irrationnel, en admettant que √2 l'est.",
+          "hint": "Raisonne par l'absurde.",
+          "solution": "Supposons 3 + √2 = r avec r rationnel. Alors √2 = r − 3 est la différence de deux rationnels, donc un rationnel. C'est faux. Donc 3 + √2 est irrationnel.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Ordre dans ℝ et identités remarquables",
+      "theme": "Calculs algébriques",
+      "summary": "Comparer, encadrer et transformer des expressions.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLequel est le plus grand : 2√3 ou 3√2 − 1 ? Sans calculatrice, il faut une méthode.\n\n## 1. Règles de comparaison\n\n- a < b équivaut à a − b < 0.\n- Ajouter un même nombre conserve l'ordre. Multiplier par un **positif** le conserve, par un **négatif** l'inverse.\n- Si 0 ≤ a < b, alors a² < b² et √a < √b.\n- Si a < b ≤ 0, alors a² > b².\n- Si 0 < a < b **ou** a < b < 0, alors 1/a > 1/b.\n\n## 2. Encadrer\n\nAvec 1 ≤ x ≤ 2 et 3 ≤ y ≤ 5 :\n\n- x + y ∈ [4 ; 7]\n- −5 ≤ −y ≤ −3, donc x − y ∈ [−4 ; −1]\n- xy ∈ [3 ; 10] (nombres positifs)\n- 1/5 ≤ 1/y ≤ 1/3, donc x/y ∈ [1/5 ; 2/3]\n\nOn ne soustrait et on ne divise **jamais** deux encadrements membre à membre.\n\n## 3. Puissances et racines\n\n- aᵐ × aⁿ = aᵐ⁺ⁿ ; aᵐ/aⁿ = aᵐ⁻ⁿ ; (aᵐ)ⁿ = aᵐⁿ ; a⁻ⁿ = 1/aⁿ\n- √(ab) = √a√b, √(a/b) = √a/√b, √(a²) = |a|\n\n**Rendre rationnel un dénominateur.** 4/(√5 − 1) = 4(√5 + 1)/(5 − 1) = √5 + 1.\n\n## 4. Identités remarquables\n\n- (a + b)² = a² + 2ab + b² ; (a − b)² = a² − 2ab + b² ; a² − b² = (a − b)(a + b)\n- **(a + b)³ = a³ + 3a²b + 3ab² + b³**\n- **(a − b)³ = a³ − 3a²b + 3ab² − b³**\n- **a³ + b³ = (a + b)(a² − ab + b²)**\n- **a³ − b³ = (a − b)(a² + ab + b²)**\n- **(a + b + c)² = a² + b² + c² + 2ab + 2ac + 2bc**\n\n**Exemples.** (x + 2)³ = x³ + 6x² + 12x + 8. x³ − 27 = (x − 3)(x² + 3x + 9).\n\n## 5. Signe de ax + b\n\nax + b s'annule en −b/a. À **droite** de cette valeur, il a le signe de **a** ; à gauche, le signe contraire.\n\n## À retenir\n\n- Pour comparer : signe de la différence, ou carrés de nombres positifs.\n- Inverser change l'ordre, si les nombres sont de même signe.",
+      "exercises": [
+        {
+          "title": "Développer, factoriser",
+          "statement": "a) (2x − 1)³ ; b) x³ + 8 ; c) (x + y + 1)².",
+          "hint": "Identités du cours.",
+          "solution": "a) 8x³ − 12x² + 6x − 1 ; b) (x + 2)(x² − 2x + 4) ; c) x² + y² + 1 + 2xy + 2x + 2y.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare 5√2 et 4√3, puis 1/(5√2) et 1/(4√3).",
+          "hint": "Compare les carrés.",
+          "solution": "50 > 48, donc 5√2 > 4√3. Les inverses sont rangés dans l'ordre contraire : 1/(5√2) < 1/(4√3).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Encadrer un quotient",
+          "statement": "On donne 1,7 < √3 < 1,8 et 2,2 < √5 < 2,3. Encadre A = (√3 + 1)/(√5 − 1).",
+          "hint": "Encadre numérateur, dénominateur, puis inverse.",
+          "solution": "2,7 < √3 + 1 < 2,8 et 1,2 < √5 − 1 < 1,3, donc 1/1,3 < 1/(√5 − 1) < 1/1,2. Par produit de positifs : 2,7/1,3 < A < 2,8/1,2, soit 2,07 < A < 2,34.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Valeur absolue et calcul approché",
+      "theme": "Calculs algébriques",
+      "summary": "Relier distance, intervalle et valeur absolue ; arrondir et tronquer.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Le diamètre de cette pièce est de 20 mm, à 0,1 mm près. » En maths : |d − 20| ≤ 0,1.\n\n## 1. Valeur absolue\n\n|x| = x si x ≥ 0 ; |x| = −x si x < 0. **|a − b| est la distance** entre a et b.\n\n**Propriétés.** |ab| = |a||b| ; |a/b| = |a|/|b| ; |a + b| ≤ |a| + |b| (**inégalité triangulaire**).\n\n**Écrire sans valeur absolue.** |2x − 6| = 2x − 6 si x ≥ 3 ; −2x + 6 si x ≤ 3.\n\n## 2. Équations et inéquations (r > 0)\n\n- |x − a| = r : x = a − r ou x = a + r\n- **|x − a| < r** : x ∈ **]a − r ; a + r[**, intervalle de centre a et de rayon r\n- |x − a| ≥ r : x ∈ ]−∞ ; a − r] ∪ [a + r ; +∞[\n- |x − a| = |x − b| : x = (a + b)/2, point à égale distance de a et b\n- |x − a| ≤ |x − b| : les points plus proches de a que de b\n\n**Exemples.** |x − 3| ≤ 2 : [1 ; 5]. |2x − 1| = 5 : 2x − 1 = 5 ou −5, donc x = 3 ou x = −2. |x + 4| < |x − 2| : le milieu de −4 et 2 est −1, donc x < −1.\n\n**Dans l'autre sens.** 4 < x < 10 : centre 7, rayon 3, donc |x − 7| < 3.\n\n## 3. Valeur approchée\n\na est une **valeur approchée** de x à ε près si |x − a| ≤ ε.\n\n**Approximations décimales d'ordre n.** Si d ≤ x < d + 10⁻ⁿ, avec d décimal d'ordre n, alors d est l'approximation **par défaut** et d + 10⁻ⁿ **par excès**.\n\n**Arrondi d'ordre n** : celle des deux qui est la plus proche.\n\n√7 = 2,6457… À l'ordre 2 : défaut 2,64, excès 2,65, arrondi 2,65.\n\n**Retrouver un encadrement.** Si l'arrondi d'ordre 1 de x est 3,4, alors 3,35 ≤ x < 3,45.\n\n## 4. Partie entière\n\n**E(x)** est l'entier n tel que **n ≤ x < n + 1**.\n\nE(3,7) = 3 ; E(5) = 5 ; **E(−2,3) = −3**.\n\n## 5. Ordre de grandeur\n\nOn écrit x = a × 10ᵖ, puis on arrondit a à l'entier. 0,000 482 = 4,82 × 10⁻⁴ : ordre de grandeur 5 × 10⁻⁴.\n\n## À retenir\n\n- |x − a| < r : la distance de x à a est inférieure à r.\n- La partie entière d'un négatif non entier est « en dessous ».",
+      "exercises": [
+        {
+          "title": "Traduire",
+          "statement": "Résous : a) |x − 5| = 2 ; b) |x + 1| ≤ 3 ; c) |x| > 4.",
+          "hint": "Pense à la distance.",
+          "solution": "a) {3 ; 7} ; b) [−4 ; 2] ; c) ]−∞ ; −4[ ∪ ]4 ; +∞[.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parties entières et arrondis",
+          "statement": "Donne E(x) et l'arrondi d'ordre 1 de : a) 12,86 ; b) −0,37 ; c) −5,04.",
+          "hint": "E(x) ≤ x.",
+          "solution": "a) 12 et 12,9 ; b) −1 et −0,4 ; c) −6 et −5,0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux valeurs absolues",
+          "statement": "Résous |2x − 3| = |2x + 5|, puis |2x − 3| ≤ |2x + 5|.",
+          "hint": "Divise par 2 et utilise les distances.",
+          "solution": "|x − 1,5| = |x + 2,5| : milieu de 1,5 et −2,5, soit x = −0,5. L'inéquation demande d'être plus proche de 1,5 que de −2,5 : x ≥ −0,5.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Polynômes",
+      "theme": "Calculs algébriques",
+      "summary": "Forme canonique, zéros et factorisation.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nx³ − 3x + 2 vaut 0 pour x = 1. Ce simple calcul permet de le factoriser !\n\n## 1. Vocabulaire\n\nUn **polynôme** est une somme de monômes : P(x) = 2x³ − 5x + 1. Son **degré** est 3.\n\n- Deux polynômes réduits sont **égaux** si, et seulement si, leurs coefficients de même degré sont égaux.\n- Le degré d'un produit est la **somme** des degrés.\n\n## 2. Forme canonique\n\nPour ax² + bx + c, on fait apparaître un carré.\n\nx² + 6x + 5 = (x + 3)² − 9 + 5 = **(x + 3)² − 4**\n\nOn factorise ensuite : (x + 3 − 2)(x + 3 + 2) = (x + 1)(x + 5).\n\n2x² − 8x + 11 = 2(x² − 4x) + 11 = 2[(x − 2)² − 4] + 11 = 2(x − 2)² + 3. C'est toujours positif : pas de factorisation dans ℝ.\n\n## 3. Zéros\n\na est un **zéro** (ou une racine) de P si **P(a) = 0**.\n\n**Théorème.** P(a) = 0 si, et seulement si, il existe un polynôme Q tel que **P(x) = (x − a)Q(x)**.\n\n## 4. Trouver Q\n\nP(x) = x³ − 3x + 2, avec P(1) = 0.\n\n**Coefficients indéterminés.** (x − 1)(ax² + bx + c) = ax³ + (b − a)x² + (c − b)x − c. On identifie : a = 1 ; b − a = 0 ; c − b = −3 ; −c = 2. Donc a = 1, b = 1, c = −2.\n\n**Division euclidienne.** On divise P(x) par x − 1 comme des nombres :\n\n- x³ ÷ x = x² ; reste x² − 3x + 2\n- x² ÷ x = x ; reste −2x + 2\n- −2x ÷ x = −2 ; reste 0\n\nQ(x) = x² + x − 2 = (x − 1)(x + 2). Donc **P(x) = (x − 1)²(x + 2)**.\n\n## 5. Où chercher un zéro ?\n\nEssaie les petits entiers 1, −1, 2, −2, 3… En particulier, si les coefficients sont entiers, un zéro entier divise le terme constant.\n\n## À retenir\n\n- Zéro a : on met x − a en facteur.\n- La forme canonique dit si l'on peut factoriser un trinôme.",
+      "exercises": [
+        {
+          "title": "Forme canonique",
+          "statement": "Écris sous forme canonique : a) x² − 4x + 1 ; b) x² + 5x.",
+          "hint": "La moitié du coefficient de x.",
+          "solution": "a) (x − 2)² − 3 ; b) (x + 5/2)² − 25/4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Factoriser",
+          "statement": "P(x) = 2x³ − 3x² − 11x + 6. Vérifie que 3 est un zéro, puis factorise P(x).",
+          "hint": "P(x) = (x − 3)(2x² + …).",
+          "solution": "P(3) = 54 − 27 − 33 + 6 = 0. P(x) = (x − 3)(2x² + 3x − 2) = (x − 3)(2x − 1)(x + 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Avec un paramètre",
+          "statement": "P(x) = x³ + mx² − 5x + 6. Trouve m pour que 1 soit un zéro, puis factorise.",
+          "hint": "P(1) = 0.",
+          "solution": "1 + m − 5 + 6 = 0, m = −2. P(x) = (x − 1)(x² − x − 6) = (x − 1)(x − 3)(x + 2).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Fractions rationnelles et étude de signe",
+      "theme": "Calculs algébriques",
+      "summary": "Domaine de validité, simplification et tableau de signes.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nPour quels prix un commerçant gagne-t-il de l'argent ? C'est une question de **signe**.\n\n## 1. Fraction rationnelle\n\nF(x) = P(x)/Q(x), où P et Q sont des polynômes. F(x) existe si **Q(x) ≠ 0**.\n\n**Simplifier.** F(x) = (x² − 1)/(x² + 3x + 2) = (x − 1)(x + 1)/[(x + 1)(x + 2)].\n\n- Condition : x ≠ −1 et x ≠ −2.\n- Pour ces x : F(x) = (x − 1)/(x + 2).\n\n## 2. Décomposer\n\n(2x + 5)/(x + 1) = [2(x + 1) + 3]/(x + 1) = **2 + 3/(x + 1)**. Cette écriture servira pour tracer la courbe.\n\n## 3. Tableau de signes\n\n**Méthode**\n\n1. Factoriser.\n2. Chercher les valeurs qui annulent chaque facteur.\n3. Les ranger dans l'ordre croissant.\n4. Écrire le signe de chaque facteur, puis appliquer la règle des signes.\n5. Mettre une **double barre** où le dénominateur s'annule.\n\n**Exemple.** F(x) = (x − 1)/(x + 2). Valeurs : −2 et 1.\n\n- Sur ]−∞ ; −2[ : (−)/(−) = **+**\n- Sur ]−2 ; 1[ : (−)/(+) = **−**\n- Sur ]1 ; +∞[ : (+)/(+) = **+**\n- F(1) = 0 ; F(−2) n'existe pas.\n\n**Polynôme.** P(x) = (x − 1)²(x + 2) : le carré est positif ou nul, donc P(x) a le signe de x + 2, et s'annule en 1 et −2.\n\n## 4. Piège\n\n(x − 1)/(x + 2) > 0 n'équivaut **pas** à x − 1 > 0. On ne supprime jamais un dénominateur de signe inconnu.\n\n## À retenir\n\n- Condition d'existence d'abord.\n- Le signe d'un quotient suit la même règle que celui d'un produit.",
+      "exercises": [
+        {
+          "title": "Existence",
+          "statement": "Donne la condition d'existence de : a) 3/(2x − 8) ; b) (x + 1)/(x² − 9) ; c) 5/(x² + 1).",
+          "hint": "x² + 1 s'annule-t-il ?",
+          "solution": "a) x ≠ 4 ; b) x ≠ 3 et x ≠ −3 ; c) toujours définie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Signe",
+          "statement": "Étudie le signe de P(x) = (3 − x)(2x + 1).",
+          "hint": "Zéros : −1/2 et 3.",
+          "solution": "Négatif sur ]−∞ ; −1/2[, positif sur ]−1/2 ; 3[, négatif sur ]3 ; +∞[, nul en −1/2 et 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Signe d'une fraction",
+          "statement": "F(x) = (x² − 4x + 3)/(x² − 9). Donne la condition d'existence, simplifie et étudie le signe.",
+          "hint": "Factorise en haut et en bas.",
+          "solution": "x ≠ 3 et x ≠ −3. F(x) = (x − 1)(x − 3)/[(x − 3)(x + 3)] = (x − 1)/(x + 3). Positif sur ]−∞ ; −3[ et sur ]1 ; 3[ ∪ ]3 ; +∞[ ; négatif sur ]−3 ; 1[ ; nul en 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Équations et inéquations dans ℝ",
+      "theme": "Calculs algébriques",
+      "summary": "Résoudre par le calcul et par le graphique.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\n« J'ai trouvé x = 2, mais mon professeur dit qu'il n'y a pas de solution. » Souvent, on a oublié l'**ensemble de validité**.\n\n## 1. Équations équivalentes\n\nDeux équations sont **équivalentes** si elles ont les mêmes solutions. On cherche d'abord l'**ensemble de validité V**.\n\n## 2. Produit et quotient nuls\n\n- A × B = 0 équivaut à A = 0 **ou** B = 0.\n- A/B = 0 équivaut à A = 0 **et** B ≠ 0.\n\n**Exemple.** (x² − 4)/(x − 2) = 0. V = ℝ∖{2}. x² = 4 donne 2 ou −2. Or 2 ∉ V. S = {−2}.\n\n**Exemple.** 3/(x − 1) = 2/(x + 1). V = ℝ∖{1 ; −1}. 3(x + 1) = 2(x − 1), donc x = −5. S = {−5}.\n\n## 3. Inéquations\n\nOn met tout d'un côté, on factorise, on dresse un **tableau de signes**.\n\n**Exemple.** (2x + 1)/(x − 3) ≤ 1 devient (2x + 1 − x + 3)/(x − 3) ≤ 0, soit (x + 4)/(x − 3) ≤ 0.\n\nSigne négatif entre −4 et 3 : **S = [−4 ; 3[**. 3 est exclu.\n\n## 4. Fonction affine par intervalles\n\nf(x) = |x − 2| − 3. f(x) = 0 donne |x − 2| = 3 : S = {−1 ; 5}. f(x) ≤ 0 : S = [−1 ; 5].\n\n## 5. Résolution graphique\n\n- **f(x) = k** : abscisses des points de la courbe de f situés sur la droite y = k.\n- **f(x) = g(x)** : abscisses des points communs aux deux courbes.\n- **f(x) < g(x)** : abscisses où la courbe de f est **en dessous** de celle de g.\n\nLe graphique donne une valeur approchée ou un encadrement. Le calcul donne la valeur exacte.\n\n## 6. Mettre en équation\n\nUn car part avec 60 000 FCFA de frais. Chaque place coûte 2 500 FCFA. À partir de combien de voyageurs y a-t-il un bénéfice ? 2 500x − 60 000 > 0, donc x > 24 : à partir de **25** voyageurs.\n\n## À retenir\n\n- Validité, résolution, vérification.\n- Une inéquation avec un quotient se résout par un tableau de signes.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) (x + 3)(2 − 5x) = 0 ; b) (x − 1)/(x + 4) = 0 ; c) (x² − 9)/(x + 3) = 0.",
+          "hint": "Attention à la validité dans c).",
+          "solution": "a) {−3 ; 2/5} ; b) {1} ; c) {3}.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Inéquation",
+          "statement": "Résous (x − 5)(x + 1) ≤ 0 et (3x − 6)/(x + 1) > 0.",
+          "hint": "Deux tableaux.",
+          "solution": "[−1 ; 5] ; ]−∞ ; −1[ ∪ ]2 ; +∞[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inéquation avec quotient",
+          "statement": "Résous x + 1 ≥ 6/x.",
+          "hint": "Tout du même côté, même dénominateur.",
+          "solution": "(x² + x − 6)/x ≥ 0, soit (x − 2)(x + 3)/x ≥ 0. S = [−3 ; 0[ ∪ [2 ; +∞[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Systèmes linéaires dans ℝ² et ℝ³",
+      "theme": "Calculs algébriques",
+      "summary": "Déterminant, substitution et programmation graphique.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nTrois amis comparent leurs achats de cahiers, stylos et gommes. Trois achats, trois totaux : on peut trouver les trois prix.\n\n## 1. Système 2 × 2 et déterminant\n\n(S) : ax + by = c et a'x + b'y = c'\n\n**Déterminant : D = ab' − a'b.**\n\n- **D ≠ 0** : une solution unique (**Cramer**) :\n  - x = Dx/D avec Dx = cb' − c'b\n  - y = Dy/D avec Dy = ac' − a'c\n- **D = 0** : aucune solution, ou une infinité.\n\n**Exemple.** 2x + 3y = 7 et 5x − y = 9. D = −2 − 15 = −17. Dx = −7 − 27 = −34. Dy = 18 − 35 = −17. x = 2, y = 1. **S = {(2 ; 1)}**.\n\n**Interprétation.** Deux droites sécantes (D ≠ 0), strictement parallèles ou confondues (D = 0).\n\nOn utilise aussi la **substitution** et les **combinaisons linéaires**.\n\n## 2. Système 3 × 3\n\n**Substitution.** (1) x + y + z = 6 ; (2) 2x − y + z = 3 ; (3) x + 2y − z = 2\n\n- (1) : z = 6 − x − y\n- Dans (2) : x − 2y = −3\n- Dans (3) : 2x + 3y = 8\n- On résout : x = 1, y = 2, puis z = 3.\n\n**S = {(1 ; 2 ; 3)}**. On vérifie dans les trois équations.\n\n## 3. Système d'inéquations\n\nOn trace chaque droite, on teste un point, on **hachure** la partie qui ne convient pas. La région restante est l'ensemble des solutions.\n\n## 4. Problème d'optimisation\n\nUn artisan fabrique x sacs et y ceintures : x ≥ 0 ; y ≥ 0 ; x + y ≤ 10 (jours) ; 2x + y ≤ 16 (cuir). Il gagne 3 000x + 2 000y FCFA.\n\nLes sommets de la région sont (0 ; 0), (8 ; 0), (6 ; 4) et (0 ; 10). On calcule : 0 ; 24 000 ; **26 000** ; 20 000. Le gain maximal est obtenu avec 6 sacs et 4 ceintures.\n\n## À retenir\n\n- D ≠ 0 : solution unique.\n- Un optimum se trouve à un sommet de la région.",
+      "exercises": [
+        {
+          "title": "Déterminant",
+          "statement": "Calcule D et dis si le système a une solution unique : a) 3x − y = 1 et 2x + 4y = 5 ; b) x − 2y = 3 et −2x + 4y = 1.",
+          "hint": "ab' − a'b.",
+          "solution": "a) 12 + 2 = 14 : oui. b) 4 − 4 = 0 : non. Ici −2 × (1re) donne −2x + 4y = −6 ≠ 1 : aucune solution.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois inconnues",
+          "statement": "Résous : x + y = 5 ; y + z = 7 ; x + z = 6.",
+          "hint": "Additionne les trois.",
+          "solution": "x + y + z = 9, donc z = 4, x = 2, y = 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Avec un paramètre",
+          "statement": "Discute selon m : mx + y = 2 et x + my = 2.",
+          "hint": "D = m² − 1.",
+          "solution": "Si m ≠ 1 et m ≠ −1 : x = y = (2m − 2)/(m² − 1) = 2/(m + 1). Si m = 1 : les deux équations sont x + y = 2, infinité de solutions (x ; 2 − x). Si m = −1 : −x + y = 2 et x − y = 2, aucune solution.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Généralités sur les fonctions",
+      "theme": "Analyse",
+      "summary": "Ensemble de définition, images, antécédents et courbe.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nÀ chaque heure correspond une température. À chaque quantité d'essence, un prix. Une **fonction** décrit ce genre de lien.\n\n## 1. Fonction et application\n\nUne **fonction** f de E vers F associe à chaque élément de E **au plus un** élément de F.\n\n- y = f(x) : y est l'**image** de x, x est un **antécédent** de y.\n- **Ensemble de définition D_f** : les éléments de E qui ont une image.\n- Une **application** est une fonction où **tout** élément de E a une image.\n\n## 2. Déterminer D_f\n\n- **Polynôme** : ℝ.\n- **Quotient** : dénominateur ≠ 0.\n- **Racine carrée** : expression sous la racine ≥ 0.\n\n**Exemple.** f(x) = √(x + 2)/(x − 1) : x ≥ −2 et x ≠ 1. D_f = [−2 ; 1[ ∪ ]1 ; +∞[.\n\n## 3. Image et antécédents\n\nf(x) = x² − 4x. f(5) = 5. Antécédents de 0 : x(x − 4) = 0, donc 0 et 4. Antécédents de −5 : (x − 2)² = −1, aucun.\n\n## 4. La courbe\n\n(C_f) est l'ensemble des points **M(x ; f(x))** avec x ∈ D_f. Un point (a ; b) est sur (C_f) si a ∈ D_f et **f(a) = b**.\n\n**Reconnaître** : une courbe représente une fonction si toute droite verticale la coupe en un point **au plus**.\n\n**Lire sur un graphique** : D_f est la projection de la courbe sur l'axe des abscisses.\n\n## 5. Image directe, image réciproque\n\n- **f(A)** : ensemble des images des éléments de A.\n- **f⁻¹(B)** : ensemble des éléments de D_f dont l'image est dans B.\n\n**Exemple.** f(x) = 2x + 1. f([0 ; 3]) = [1 ; 7]. f⁻¹([1 ; 5]) : 1 ≤ 2x + 1 ≤ 5, donc [0 ; 2].\n\n**Attention.** Pour f(x) = x², f([−1 ; 2]) = [0 ; 4] et non [1 ; 4].\n\n## 6. Égalité et coïncidence\n\n- f = g si elles ont le **même ensemble de départ, d'arrivée et de définition** et f(x) = g(x) pour tout x.\n- f et g **coïncident** sur A si f(x) = g(x) pour tout x de A.\n\nf(x) = |x| et g(x) = x coïncident sur [0 ; +∞[, mais ne sont pas égales.\n\n## À retenir\n\n- Définition : pas de division par 0, pas de racine d'un négatif.\n- Image : on lit en ordonnée. Antécédent : en abscisse.",
+      "exercises": [
+        {
+          "title": "Ensemble de définition",
+          "statement": "a) f(x) = 1/(x² − 4) ; b) g(x) = √(3 − x) ; c) h(x) = x³ − 1.",
+          "hint": "Une condition par fonction.",
+          "solution": "a) ℝ∖{−2 ; 2} ; b) ]−∞ ; 3] ; c) ℝ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Images et antécédents",
+          "statement": "f(x) = (2x − 1)/(x + 3). Calcule f(0) et f(−2). Trouve les antécédents de 1 et de 2.",
+          "hint": "Résous f(x) = 1, puis f(x) = 2.",
+          "solution": "f(0) = −1/3 ; f(−2) = −5. f(x) = 1 : 2x − 1 = x + 3, x = 4. f(x) = 2 : −1 = 6, impossible : 2 n'a pas d'antécédent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Images d'ensembles",
+          "statement": "f(x) = x² − 2x. Écris f(x) sous forme canonique, puis détermine f([0 ; 3]) et f⁻¹([0 ; 3]).",
+          "hint": "(x − 1)² − 1.",
+          "solution": "f(x) = (x − 1)² − 1. Si x ∈ [0 ; 3], x − 1 ∈ [−1 ; 2], (x − 1)² ∈ [0 ; 4], donc f([0 ; 3]) = [−1 ; 3]. 0 ≤ f(x) ≤ 3 équivaut à 1 ≤ (x − 1)² ≤ 4, soit x ∈ [−1 ; 0] ∪ [2 ; 3].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Variations et fonctions usuelles",
+      "theme": "Analyse",
+      "summary": "Sens de variation, extremums et courbes de référence.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn maçon dispose de 20 m de grillage pour un enclos rectangulaire. Quelle forme donne la plus grande surface ?\n\n## 1. Sens de variation\n\nSur un intervalle I :\n\n- f est **croissante** si, pour tous a < b, f(a) ≤ f(b) ;\n- f est **décroissante** si, pour tous a < b, f(a) ≥ f(b).\n\n**Maximum** de f sur I en x₀ : f(x) ≤ f(x₀) pour tout x de I. **Minimum** : f(x) ≥ f(x₀).\n\nOn résume dans un **tableau de variation**.\n\n## 2. Courbes de référence\n\n![Courbes des fonctions carré, cube, racine carrée et inverse](/cours/maths-2nde-cd/usuelles.svg)\n\n- **x²** : décroissante sur ]−∞ ; 0], croissante sur [0 ; +∞[. Minimum 0 en 0. **Parabole**.\n- **x³** : croissante sur ℝ.\n- **√x** : définie et croissante sur [0 ; +∞[.\n- **1/x** : définie sur ℝ*, décroissante sur ]−∞ ; 0[ et sur ]0 ; +∞[. **Hyperbole**.\n\n**Démontrer** (x² sur [0 ; +∞[). Si 0 ≤ a < b : b² − a² = (b − a)(b + a) > 0.\n\n## 3. Fonctions affines par intervalles\n\n- **|x|** = −x sur ]−∞ ; 0], x sur [0 ; +∞[.\n- **Partie entière** : E(x) = n sur [n ; n + 1[. Courbe en **escalier**.\n\n## 4. Fonctions associées\n\n**f(x) = a(x + α)² + β** : parabole de **sommet S(−α ; β)**, d'axe x = −α.\n\n- a > 0 : tournée vers le haut, **minimum** β.\n- a < 0 : tournée vers le bas, **maximum** β.\n\n**f(x) = α + β/(x + c)** : hyperbole de **centre (−c ; α)**, d'asymptotes x = −c et y = α. Sur chaque intervalle : décroissante si β > 0, croissante si β < 0.\n\n## 5. Min et max de deux fonctions\n\n**min(f, g)** prend en chaque x la plus petite des deux valeurs : on garde la partie la plus **basse** des deux courbes. **max(f, g)** : la plus haute.\n\n## 6. L'enclos\n\nLargeur x, longueur 10 − x. Aire : A(x) = 10x − x² = −(x − 5)² + 25. Maximum **25 m²** pour x = 5 : c'est un **carré**.\n\n## À retenir\n\n- Forme canonique : on lit le sommet.\n- 1/x est décroissante sur chaque intervalle, mais pas sur ℝ*.",
+      "exercises": [
+        {
+          "title": "Lire",
+          "statement": "Pour f(x) = −2(x − 3)² + 5, donne le sommet, l'axe, l'extremum et les variations.",
+          "hint": "a = −2 < 0.",
+          "solution": "S(3 ; 5), axe x = 3, maximum 5 en 3. Croissante sur ]−∞ ; 3], décroissante sur [3 ; +∞[.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Hyperbole",
+          "statement": "f(x) = (2x + 5)/(x + 1). Écris f(x) = α + β/(x + c). Donne le centre, les asymptotes et les variations.",
+          "hint": "2x + 5 = 2(x + 1) + 3.",
+          "solution": "f(x) = 2 + 3/(x + 1). Centre (−1 ; 2), asymptotes x = −1 et y = 2. Décroissante sur ]−∞ ; −1[ et sur ]−1 ; +∞[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bénéfice",
+          "statement": "Un vendeur fixe un prix de x centaines de FCFA et vend 60 − 2x articles. Chaque article lui coûte 10 centaines. Exprime le bénéfice et trouve le meilleur prix.",
+          "hint": "(x − 10)(60 − 2x).",
+          "solution": "B(x) = −2x² + 80x − 600 = −2(x − 20)² + 200. Maximum pour x = 20 : prix 2 000 FCFA, bénéfice 200 centaines, soit 20 000 FCFA.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Angles orientés",
+      "theme": "Trigonométrie",
+      "summary": "Radian, mesure principale et relation de Chasles.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nTourner un robinet à droite ou à gauche n'a pas le même effet. Il faut donc donner un **sens** aux angles.\n\n## 1. Orientation et radian\n\nLe **sens direct** (ou positif) est le sens contraire des aiguilles d'une montre.\n\n**Cercle trigonométrique** : centre O, rayon **1**, orienté dans le sens direct.\n\nLe **radian** est la mesure de l'angle au centre qui intercepte un arc de longueur égale au rayon. **180° = π rad**.\n\n- degrés → radians : × π/180. 30° = π/6 ; 45° = π/4 ; 60° = π/3 ; 90° = π/2.\n- radians → degrés : × 180/π. 2π/5 = 72°.\n\n**Longueur d'un arc** : L = R × α, avec α en radians.\n\n## 2. Mesures d'un angle orienté\n\nSi α est une mesure de l'angle (u, v), les autres sont **α + 2kπ**, k ∈ ℤ.\n\nLa **mesure principale** est celle qui appartient à **]−π ; π]**.\n\n**Exemple.** 17π/4 = 4π + π/4 : mesure principale **π/4**. 7π/5 = 2π − 3π/5 : mesure principale **−3π/5**.\n\n**Méthode.** On enlève ou on ajoute des multiples de **2π** (et non de π).\n\n## 3. Propriétés\n\n- **Chasles** : (u, v) + (v, w) = (u, w)\n- (v, u) = −(u, v)\n- (−u, −v) = (u, v)\n- (−u, v) = (u, v) + π\n- u et v **colinéaires** : (u, v) = 0 ou π. **Orthogonaux** : ± π/2.\n\nToutes ces égalités sont vraies **à 2π près**.\n\n## 4. Exemple\n\n(u, v) = π/3 et (v, w) = 5π/6. (u, w) = 7π/6, de mesure principale −5π/6.\n\n## 5. Dans un triangle direct\n\n(AB, AC) + (BC, BA) + (CA, CB) = **π** (à 2π près).\n\n## À retenir\n\n- Mesure principale : dans ]−π ; π].\n- On ajoute des tours entiers : 2kπ.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "a) 150° ; b) 225° ; c) 3π/10 ; d) 5π/12.",
+          "hint": "× π/180 ou × 180/π.",
+          "solution": "a) 5π/6 ; b) 5π/4 ; c) 54° ; d) 75°.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mesure principale",
+          "statement": "Donne la mesure principale de : a) 13π/3 ; b) −9π/4 ; c) 25π/6 ; d) 11π.",
+          "hint": "Enlève des 2π.",
+          "solution": "a) π/3 ; b) −π/4 ; c) π/6 ; d) π.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Chasles",
+          "statement": "(u, v) = 3π/4 et (u, w) = −π/6. Calcule la mesure principale de (v, w), puis de (−v, w).",
+          "hint": "(v, w) = (v, u) + (u, w).",
+          "solution": "(v, w) = −3π/4 − π/6 = −11π/12. (−v, w) = −11π/12 + π = π/12.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Trigonométrie",
+      "theme": "Trigonométrie",
+      "summary": "Cosinus, sinus, tangente et angles associés.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn point tourne sur un cercle. Son abscisse et son ordonnée portent un nom : **cosinus** et **sinus**.\n\n## 1. Définitions\n\n![Cercle trigonométrique et angles associés](/cours/maths-2nde-cd/cercle-trigo.svg)\n\nM est le point du cercle trigonométrique tel que (OI, OM) = x. Alors **M(cos x ; sin x)**.\n\n- −1 ≤ cos x ≤ 1 et −1 ≤ sin x ≤ 1\n- **cos²x + sin²x = 1**\n- cos(x + 2kπ) = cos x et sin(x + 2kπ) = sin x\n- **tan x = sin x/cos x**, pour x ≠ π/2 + kπ\n\n## 2. Valeurs remarquables\n\n- 0 : cos 1, sin 0, tan 0\n- π/6 : cos √3/2, sin 1/2, tan √3/3\n- π/4 : cos √2/2, sin √2/2, tan 1\n- π/3 : cos 1/2, sin √3/2, tan √3\n- π/2 : cos 0, sin 1, tan non définie\n\n## 3. Angles associés\n\n- **−x** : cos(−x) = cos x ; sin(−x) = −sin x\n- **π − x** : cos = −cos x ; sin = sin x\n- **π + x** : cos = −cos x ; sin = −sin x\n- **π/2 − x** : cos = sin x ; sin = cos x\n- **π/2 + x** : cos = −sin x ; sin = cos x\n\nIl est inutile de tout apprendre : on place le point sur le cercle et on **lit**.\n\n**Exemple.** cos(2π/3) = cos(π − π/3) = −1/2. sin(7π/6) = sin(π + π/6) = −1/2.\n\n## 4. Simplifier\n\nA = cos(π + x) + sin(π/2 − x) + cos(−x) = −cos x + cos x + cos x = **cos x**.\n\n## 5. Calculer\n\nsin x = 3/5 et x ∈ [π/2 ; π]. cos²x = 1 − 9/25 = 16/25. Sur cet intervalle, le cosinus est négatif : cos x = **−4/5**, tan x = −3/4.\n\nOn démontre aussi : **1 + tan²x = 1/cos²x**.\n\n## À retenir\n\n- Cosinus : abscisse. Sinus : ordonnée.\n- Le quart de cercle donne le signe.",
+      "exercises": [
+        {
+          "title": "Valeurs exactes",
+          "statement": "a) cos(5π/6) ; b) sin(−π/3) ; c) tan(3π/4) ; d) cos(4π/3).",
+          "hint": "Utilise les angles associés.",
+          "solution": "a) −√3/2 ; b) −√3/2 ; c) −1 ; d) −1/2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Simplifier",
+          "statement": "B = sin(π − x) + cos(π/2 + x) + sin(π + x) + sin(x + 4π).",
+          "hint": "Remplace chaque terme.",
+          "solution": "sin x − sin x − sin x + sin x = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Du signe",
+          "statement": "cos x = −1/3 et x ∈ ]−π ; −π/2[. Calcule sin x et tan x.",
+          "hint": "Dans quel quart est le point ?",
+          "solution": "sin²x = 8/9. Le point est en bas à gauche : sin x = −2√2/3. tan x = 2√2.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Vecteurs du plan",
+      "theme": "Géométrie du plan",
+      "summary": "Base, coordonnées, déterminant et centre de gravité.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nDeux personnes tirent un canot, chacune dans sa direction. Le canot avance selon la **somme** des deux vecteurs.\n\n*Dans ce cours, les vecteurs sont écrits « vecteur AB » ou en minuscules (u, v). Dans ton cahier, mets la flèche.*\n\n## 1. Combinaison linéaire et base\n\nUne **combinaison linéaire** de u et v est un vecteur au + bv.\n\nu et v **non colinéaires** forment une **base** du plan : tout vecteur w s'écrit de façon **unique** w = xu + yv. (x ; y) sont ses **coordonnées**.\n\nUn **repère** (O, i, j) est formé d'un point et d'une base. Il est **orthonormé** si i ⊥ j et ‖i‖ = ‖j‖ = 1.\n\n## 2. Déterminant\n\nPour u(x ; y) et v(x' ; y') : **det(u, v) = xy' − x'y**.\n\n- **u et v colinéaires** équivaut à det(u, v) = **0**.\n- **(u, v) est une base** équivaut à det(u, v) ≠ 0.\n\n## 3. Milieu et centre de gravité\n\n- I milieu de [AB] : **vecteur IA + vecteur IB = 0**. Pour tout point M : vecteur MA + vecteur MB = 2 vecteur MI.\n- G centre de gravité de ABC : **vecteur GA + vecteur GB + vecteur GC = 0**. Pour tout M : somme = 3 vecteur MG.\n- Coordonnées de G : ((xA + xB + xC)/3 ; (yA + yB + yC)/3).\n\n## 4. Changer de repère par le calcul\n\nABC est un triangle. (A, vecteur AB, vecteur AC) est un repère : A(0 ; 0), B(1 ; 0), C(0 ; 1). Le milieu I de [BC] a pour coordonnées (½ ; ½). C'est très utile pour démontrer sans mesurer.\n\n## 5. Démontrer un alignement\n\nABC est un triangle. vecteur AD = 1/3 vecteur AB, I est le milieu de [CD] et vecteur BE = 3/4 vecteur BC. Montrons que A, I et E sont alignés.\n\nDans le repère (A, AB, AC) : D(1/3 ; 0), C(0 ; 1), donc I(1/6 ; 1/2). E = (1 − 3/4 ; 3/4) = (1/4 ; 3/4).\n\ndet(vecteur AI, vecteur AE) = 1/6 × 3/4 − 1/4 × 1/2 = 1/8 − 1/8 = **0**. Les points A, I et E sont alignés.\n\n## 6. Exemple complet\n\nRepère (A, AB, AC). vecteur AM = 2/3 vecteur AB, vecteur AN = 2/3 vecteur AC. M(2/3 ; 0), N(0 ; 2/3). vecteur MN (−2/3 ; 2/3) = 2/3 vecteur BC. Donc (MN) // (BC).\n\n## À retenir\n\n- Déterminant nul : colinéaires.\n- Choisir un bon repère simplifie la démonstration.",
+      "exercises": [
+        {
+          "title": "Base ou non ?",
+          "statement": "a) u(2 ; −3), v(−4 ; 6) ; b) u(1 ; 5), v(2 ; 7).",
+          "hint": "Calcule le déterminant.",
+          "solution": "a) 12 − 12 = 0 : colinéaires, pas une base. b) 7 − 10 = −3 ≠ 0 : base.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coordonnées dans une base",
+          "statement": "Dans la base de b), écris w(4 ; 17) comme combinaison linéaire de u et v.",
+          "hint": "a + 2b = 4 et 5a + 7b = 17.",
+          "solution": "a = 2, b = 1 : w = 2u + v.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Alignement",
+          "statement": "ABC est un triangle. vecteur AP = ½ vecteur AB, vecteur AQ = −vecteur AC, R est tel que vecteur BR = 1/3 vecteur BC. Montre que P, Q et R sont alignés.",
+          "hint": "Repère (A, AB, AC).",
+          "solution": "P(½ ; 0), Q(0 ; −1), R = B + 1/3 BC = (2/3 ; 1/3). vecteur PQ (−½ ; −1), vecteur PR (1/6 ; 1/3). det = −½ × 1/3 − 1/6 × (−1) = −1/6 + 1/6 = 0. Les points sont alignés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Droites et cercles",
+      "theme": "Géométrie du plan",
+      "summary": "Équation cartésienne, représentation paramétrique et équation d'un cercle.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn réseau couvre un rayon de 5 km autour d'une antenne. Une route traverse-t-elle la zone ? On répond par le calcul.\n\n*Repère orthonormé.*\n\n## 1. Droite : équation cartésienne\n\nax + by + c = 0 : **vecteur directeur** u(−b ; a), **vecteur normal** n(a ; b).\n\n**Droite passant par A(1 ; 2), de vecteur normal n(3 ; −1).** 3x − y + c = 0 ; 3 − 2 + c = 0 donne c = −1. **3x − y − 1 = 0**.\n\n## 2. Représentation paramétrique\n\nDroite passant par A(xA ; yA), de vecteur directeur u(a ; b) :\n\n**x = xA + ta et y = yA + tb**, t ∈ ℝ\n\nChaque valeur de t donne un point.\n\n**Passer à l'équation cartésienne.** x = 1 + 2t ; y = 3 − t. t = 3 − y, donc x = 1 + 6 − 2y : **x + 2y − 7 = 0**.\n\n**Point sur la droite ?** M(5 ; 1) : 5 = 1 + 2t donne t = 2, et 3 − 2 = 1 : oui.\n\n## 3. Positions de deux droites\n\nAvec les vecteurs directeurs u et u' :\n\n- det(u, u') ≠ 0 : **sécantes** ;\n- det = 0 : **parallèles** ;\n- xx' + yy' = 0 : **perpendiculaires**.\n\n**Distance d'un point à une droite** : d = |ax₀ + by₀ + c|/√(a² + b²).\n\n## 4. Cercle\n\n**Centre Ω(α ; β), rayon r** : (x − α)² + (y − β)² = r².\n\n**Diamètre [AB]** : M est sur le cercle équivaut à vecteur AM · vecteur BM = 0 : (x − xA)(x − xB) + (y − yA)(y − yB) = 0.\n\n## 5. Reconnaître x² + y² + ax + by + c = 0\n\nOn met sous forme canonique.\n\nx² + y² − 4x + 6y − 3 = 0 devient (x − 2)² + (y + 3)² = 16 : cercle de centre (2 ; −3) et de rayon 4.\n\nSelon le second membre k : k > 0, cercle ; k = 0, un point ; k < 0, **ensemble vide**.\n\n## À retenir\n\n- Normal (a ; b), directeur (−b ; a).\n- Cercle : on complète les carrés.",
+      "exercises": [
+        {
+          "title": "Caractériser",
+          "statement": "Pour (D) : 2x − 5y + 1 = 0, donne un vecteur directeur, un vecteur normal et une représentation paramétrique.",
+          "hint": "Cherche un point : x = 2.",
+          "solution": "u(5 ; 2), n(2 ; −5). A(2 ; 1) convient : x = 2 + 5t, y = 1 + 2t.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel ensemble ?",
+          "statement": "a) x² + y² + 2x − 8y + 8 = 0 ; b) x² + y² − 6x + 10 = 0.",
+          "hint": "Complète les carrés.",
+          "solution": "a) (x + 1)² + (y − 4)² = 9 : cercle de centre (−1 ; 4), rayon 3. b) (x − 3)² + y² = −1 : ensemble vide.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'antenne",
+          "statement": "Antenne en A(1 ; 2), rayon 5. Route (D) : 3x + 4y − 36 = 0. La route traverse-t-elle la zone ?",
+          "hint": "Distance de A à (D).",
+          "solution": "d = |3 + 8 − 36|/5 = 25/5 = 5. d = r : la route est tangente au cercle, elle touche la zone en un seul point.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Produit scalaire",
+      "theme": "Géométrie du plan",
+      "summary": "Définitions, propriétés, Al-Kashi et théorèmes de la médiane.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nPousser une voiture de côté ne sert à rien : seule compte la force **dans le sens du déplacement**. Le produit scalaire mesure cela.\n\n## 1. Définitions\n\nPour deux vecteurs non nuls :\n\n- **u · v = ‖u‖ × ‖v‖ × cos(u, v)**\n- **Projection** : vecteur AB · vecteur AC = AB × AH si H, projeté orthogonal de C sur (AB), est du côté de B ; −AB × AH sinon.\n- **Analytique** (base orthonormée) : **u · v = xx' + yy'**\n\nC'est un **nombre**, pas un vecteur.\n\n## 2. Propriétés\n\n- u · v = v · u ; u · (v + w) = u · v + u · w ; (ku) · v = k(u · v)\n- u · u = ‖u‖²\n- **u ⊥ v équivaut à u · v = 0**\n- ‖u + v‖² = ‖u‖² + 2u · v + ‖v‖²\n- (u + v) · (u − v) = ‖u‖² − ‖v‖²\n\n## 3. Calculer un angle\n\nA(1 ; 1), B(4 ; 1), C(3 ; 3). vecteur AB (3 ; 0), vecteur AC (2 ; 2). AB · AC = 6. cos A = 6/(3 × 2√2) = √2/2, donc A = 45°.\n\n## 4. Théorème d'Al-Kashi\n\nDans un triangle ABC, avec a = BC, b = AC, c = AB :\n\n**a² = b² + c² − 2bc cos A**\n\nSi A = 90°, on retrouve Pythagore.\n\n**Exemple.** b = 5, c = 8, A = 60° : a² = 25 + 64 − 40 = 49, a = 7.\n\n**Trouver un angle.** cos A = (b² + c² − a²)/(2bc).\n\n## 5. Théorèmes de la médiane\n\nI est le milieu de [AB]. Pour tout point M :\n\n- **MA² + MB² = 2MI² + AB²/2**\n- **MA² − MB² = 2 vecteur IM · vecteur AB**\n- **vecteur MA · vecteur MB = MI² − AB²/4**\n\n## 6. Lignes de niveau\n\nEnsemble des points M tels que MA² + MB² = k : on obtient MI² = (k − AB²/2)/2. C'est un cercle de centre I, un point ou l'ensemble vide.\n\n**vecteur MA · vecteur MB = 0** : cercle de diamètre [AB].\n\n## À retenir\n\n- Produit scalaire nul : orthogonaux.\n- Al-Kashi : trois côtés, ou deux côtés et l'angle entre eux.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "a) u(3 ; −2), v(4 ; 6) : u · v ? Conclusion ? b) ‖u‖ = 4, ‖v‖ = 5, angle 120° : u · v ?",
+          "hint": "cos 120° = −1/2.",
+          "solution": "a) 12 − 12 = 0 : orthogonaux. b) −10.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Al-Kashi",
+          "statement": "ABC : AB = 6, AC = 4, BC = 2√7. Calcule l'angle A.",
+          "hint": "BC² = 28.",
+          "solution": "cos A = (16 + 36 − 28)/48 = 24/48 = ½ : A = 60°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ligne de niveau",
+          "statement": "AB = 6 et I est le milieu de [AB]. Détermine l'ensemble des points M tels que MA² + MB² = 50.",
+          "hint": "Premier théorème de la médiane.",
+          "solution": "2MI² + 18 = 50, MI² = 16, MI = 4 : cercle de centre I et de rayon 4.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Angles inscrits et polygones réguliers",
+      "theme": "Géométrie du plan",
+      "summary": "Arc capable, points cocycliques et loi des sinus.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nD'où voit-on une scène de 10 m sous un angle de 30° ? L'ensemble des bonnes places dessine… deux arcs de cercle.\n\n## 1. Angle inscrit\n\n- L'**angle inscrit** vaut la **moitié** de l'angle au centre qui intercepte le même arc.\n- Deux angles inscrits qui interceptent le même arc sont **égaux**.\n- L'angle entre une **corde** [AB] et la **demi-tangente** en A est égal à l'angle inscrit qui intercepte l'arc situé dans cet angle.\n\n## 2. Ensemble des points M tels que AMB = θ\n\nPour 0° < θ < 180° : **deux arcs de cercle** d'extrémités A et B (exclues), symétriques par rapport à (AB). Chacun est un **arc capable**.\n\n- θ = 90° : cercle de diamètre [AB], privé de A et B.\n\n**Construction.** 1. Trace [AT) tel que BAT = θ. 2. Trace la perpendiculaire à (AT) en A. 3. Trace la médiatrice de [AB]. 4. Leur intersection O est le centre. On garde l'arc situé de l'autre côté de T.\n\n## 3. Points cocycliques\n\nQuatre points sont **cocycliques** s'ils sont sur un même cercle. Soit M et N deux points distincts de A et B, non alignés avec eux :\n\n- M et N du **même côté** de (AB) : cocycliques équivaut à **AMB = ANB**.\n- M et N de **part et d'autre** : cocycliques équivaut à **AMB + ANB = 180°**.\n\n## 4. Relations dans le triangle\n\n**Aire** : S = ½ bc sin A = ½ ac sin B = ½ ab sin C\n\n**Loi des sinus** : **a/sin A = b/sin B = c/sin C = 2R**, où R est le rayon du cercle circonscrit.\n\nD'où aussi **S = abc/(4R)**.\n\n**Exemple.** a = 6, A = 30° : 2R = 6 ÷ ½ = 12, R = 6.\n\n## 5. Polygones réguliers\n\nPolygone régulier à n côtés inscrit dans un cercle de rayon R :\n\n- angle au centre : **360°/n**\n- côté : **c = 2R sin(180°/n)**\n- apothème : a = R cos(180°/n)\n- aire : ½ × périmètre × apothème\n\n**Pentagone régulier.** On démontre : **cos 72° = (√5 − 1)/4** et **cos 36° = (√5 + 1)/4**.\n\n## À retenir\n\n- Même côté : angles égaux. Côtés opposés : somme 180°.\n- Deux angles et un côté : loi des sinus.",
+      "exercises": [
+        {
+          "title": "Sinus",
+          "statement": "ABC : A = 45°, B = 60°, a = 4. Calcule b.",
+          "hint": "b = a sin B/sin A.",
+          "solution": "b = 4 × (√3/2)/(√2/2) = 4√3/√2 = 2√6.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Aire",
+          "statement": "ABC : AB = 5, AC = 8, A = 60°. Calcule l'aire, BC et R.",
+          "hint": "Al-Kashi, puis loi des sinus.",
+          "solution": "S = ½ × 40 × √3/2 = 10√3. BC² = 25 + 64 − 40 = 49, BC = 7. 2R = 7/(√3/2), donc R = 7/√3 = 7√3/3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Cocycliques",
+          "statement": "ABC est un triangle dont les angles sont aigus. H et K sont les pieds des hauteurs issues de B et C. Montre que B, C, H, K sont cocycliques et donne le centre du cercle.",
+          "hint": "Regarde les angles BHC et BKC.",
+          "solution": "BHC = 90° et BKC = 90°. H et K sont donc sur le cercle de diamètre [BC], dont le centre est le milieu de [BC].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Espace : positions relatives",
+      "theme": "Géométrie de l'espace",
+      "summary": "Droites, plans et sections planes.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn tabouret à trois pieds ne boite jamais, un tabouret à quatre pieds parfois. Pourquoi ? Par trois points non alignés passe **un seul plan**.\n\n## 1. Règles de base\n\n- Par deux points distincts passe une seule droite.\n- Par trois points **non alignés** passe un seul plan.\n- Si un plan contient deux points d'une droite, il contient **toute** la droite.\n- Si deux plans distincts ont un point commun, ils ont une **droite** commune.\n- Dans chaque plan, les résultats de géométrie plane restent vrais.\n\n## 2. Déterminer un plan\n\nTrois points non alignés ; une droite et un point hors d'elle ; deux droites **sécantes** ; deux droites strictement **parallèles**.\n\n## 3. Positions relatives\n\n**Deux droites** : coplanaires (sécantes, parallèles, confondues) ou **non coplanaires**.\n\n**Droite et plan** : sécants (un point), droite contenue dans le plan, ou strictement parallèles.\n\n**Deux plans** : sécants (une droite), confondus ou strictement parallèles.\n\n## 4. Démontrer que deux droites ne sont pas coplanaires\n\nABCD est un tétraèdre. (AB) et (CD) sont non coplanaires : sinon A, B, C, D seraient dans un même plan, ce qui est faux.\n\n## 5. Section d'un solide par un plan\n\nOn trace, face par face, l'intersection du plan avec chaque face.\n\n![Section d'un cube par le plan IJK](/cours/maths-2nde-cd/section.svg)\n\n**Méthode**\n\n1. Deux points du plan dans une **même face** : on trace le segment.\n2. Sinon, on prolonge deux droites d'une même face pour trouver un point commun.\n3. Sur deux faces **parallèles**, les segments obtenus sont parallèles.\n\n**Exemple.** Cube ABCDEFGH, I sur [EF], J sur [FG], K sur [FB]. Les trois points sont deux à deux dans une même face : la section est le **triangle IJK**.\n\n## À retenir\n\n- Non sécantes ne veut pas dire parallèles.\n- Deux plans sécants se coupent selon une droite.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Deux droites sans point commun sont parallèles. b) Deux plans peuvent avoir un seul point commun. c) Deux droites sécantes déterminent un plan.",
+          "hint": "Pense au cube.",
+          "solution": "a) Faux ; b) faux ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Intersection",
+          "statement": "ABCD est un tétraèdre, I le milieu de [AB]. Détermine l'intersection des plans (ICD) et (ABC).",
+          "hint": "Cherche deux points communs.",
+          "solution": "C est dans les deux plans. I est sur (AB), donc dans (ABC), et dans (ICD). L'intersection est la droite (IC).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Point commun",
+          "statement": "ABCD est un tétraèdre. M ∈ [AB], N ∈ [AC], (MN) non parallèle à (BC). (MN) coupe (BC) en P. Détermine l'intersection des plans (DMN) et (BCD).",
+          "hint": "D et P.",
+          "solution": "D appartient aux deux plans. P est sur (MN), donc dans (DMN), et sur (BC), donc dans (BCD). L'intersection est la droite (DP).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Espace : le parallélisme",
+      "theme": "Géométrie de l'espace",
+      "summary": "Théorèmes et démonstrations.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nLes étages d'un immeuble sont parallèles. Un mur les coupe selon des lignes… parallèles. C'est un théorème.\n\n## 1. Droites parallèles\n\n- Par un point passe une seule parallèle à une droite.\n- Si deux droites sont parallèles, tout plan qui coupe l'une coupe l'autre.\n- Deux droites parallèles à une **même troisième** sont parallèles entre elles.\n\n## 2. Droite parallèle à un plan\n\n**(d) // (P) équivaut à : (P) contient une droite parallèle à (d).**\n\n**Méthode.** Pour prouver (d) // (P), on cherche dans (P) une droite parallèle à (d).\n\n**Théorème du toit.** (P) et (Q) se coupent selon (Δ). (P) contient (d), (Q) contient (d') et (d) // (d'). Alors **(Δ) // (d) // (d')**.\n\n## 3. Plans parallèles\n\n**Si un plan (P) contient deux droites sécantes parallèles à un plan (Q), alors (P) // (Q).**\n\n- Deux plans parallèles à un même troisième sont parallèles.\n- Si deux plans sont parallèles, tout plan qui coupe l'un coupe l'autre, et les deux droites d'intersection sont **parallèles**.\n\n## 4. Exemple 1\n\nABCD est un tétraèdre ; I, J, K sont les milieux de [AB], [AC], [AD].\n\n- Dans ABC, droite des milieux : (IJ) // (BC), donc (IJ) // (BCD).\n- Dans ACD : (JK) // (CD), donc (JK) // (BCD).\n- (IJ) et (JK) sont sécantes dans (IJK). Donc **(IJK) // (BCD)**.\n\n## 5. Exemple 2 : le toit\n\nSABCD est une pyramide dont la base ABCD est un parallélogramme. Les plans (SAB) et (SCD) ont S en commun. (SAB) contient (AB), (SCD) contient (CD) et (AB) // (CD). Leur intersection est donc la **parallèle à (AB) passant par S**.\n\n## À retenir\n\n- Deux droites **sécantes** sont nécessaires pour deux plans parallèles.\n- Théorème du toit : trois droites parallèles.",
+      "exercises": [
+        {
+          "title": "Citer le théorème",
+          "statement": "Un plan coupe deux plans parallèles (P) et (Q) selon (d) et (d'). Que peut-on dire de (d) et (d') ?",
+          "hint": "Pense à l'immeuble.",
+          "solution": "Elles sont parallèles.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dans la pyramide",
+          "statement": "SABCD est une pyramide de base ABCD, parallélogramme. M est le milieu de [SA], N celui de [SB]. Montre que (MN) // (SCD).",
+          "hint": "Deux parallèles à (AB).",
+          "solution": "Dans SAB, (MN) // (AB). ABCD est un parallélogramme : (AB) // (CD). Donc (MN) // (CD), et (CD) est contenue dans (SCD) : (MN) // (SCD).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Section",
+          "statement": "Dans la même pyramide, on coupe par le plan (MCD). Montre que l'intersection de ce plan avec (SAB) est (MN), et donne la nature de la section CDMN.",
+          "hint": "Théorème du toit.",
+          "solution": "(MCD) contient (CD), (SAB) contient (AB) et (AB) // (CD). Leur intersection est parallèle à (AB) et passe par M : c'est (MN). La section CDMN a (MN) // (CD) avec MN = ½ AB = ½ CD : c'est un trapèze.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Symétries et translations",
+      "theme": "Applications du plan",
+      "summary": "Caractérisation, expression analytique et composition.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nOù construire un pont pour que le trajet entre deux villages, de part et d'autre d'une rivière, soit le plus court ? Une **translation** donne la réponse.\n\n## 1. Définitions vectorielles\n\n- **Translation** de vecteur u : M' = t(M) équivaut à **vecteur MM' = u**.\n- **Symétrie centrale** de centre Ω : **vecteur ΩM' = −vecteur ΩM**.\n- **Symétrie orthogonale** d'axe (D) : (D) est la médiatrice de [MM'].\n\nCe sont des **isométries** : elles conservent les distances.\n\n## 2. Reconnaître\n\n- t est une translation équivaut à : pour tous M, N, **vecteur M'N' = vecteur MN**.\n- Symétrie centrale : vecteur M'N' = −vecteur MN.\n\n## 3. Expressions analytiques\n\nM(x ; y) → M'(x' ; y') :\n\n- **translation** u(a ; b) : x' = x + a ; y' = y + b\n- **symétrie de centre Ω(α ; β)** : x' = 2α − x ; y' = 2β − y\n- **symétrie orthogonale** (repère orthonormé), d'axe :\n  - y = 0 : (x ; −y)\n  - x = 0 : (−x ; y)\n  - y = x : (y ; x)\n  - y = −x : (−y ; −x)\n\n## 4. Image d'une droite\n\n(D) : 2x − y + 1 = 0, translation u(3 ; 1). x = x' − 3, y = y' − 1 : 2x' − 6 − y' + 1 + 1 = 0. Image : **2x − y − 4 = 0**, parallèle à (D).\n\n## 5. Rechercher un lieu géométrique\n\nA est fixe, u est un vecteur fixe, B parcourt un cercle (C), et ABCD est un parallélogramme avec vecteur AD fixe. vecteur BC = vecteur AD : C est l'image de B par la translation de vecteur AD. Le **lieu** de C est donc l'image de (C) par cette translation.\n\n## 6. Le plus court chemin\n\nA et B sont du même côté de (D). On cherche M sur (D) tel que AM + MB soit minimal. Soit A' le symétrique de A : AM + MB = A'M + MB ≥ A'B. M est l'**intersection de (A'B) et (D)**.\n\n## À retenir\n\n- Lieu géométrique : trouver l'application qui fait passer du point connu au point cherché.\n- Droite → droite, cercle → cercle de même rayon.",
+      "exercises": [
+        {
+          "title": "Images",
+          "statement": "A(2 ; −5). Donne son image par : a) la translation u(−1 ; 3) ; b) la symétrie de centre Ω(1 ; 1) ; c) la symétrie d'axe y = x.",
+          "hint": "Applique les formules.",
+          "solution": "a) (1 ; −2) ; b) (0 ; 7) ; c) (−5 ; 2).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Image d'un cercle",
+          "statement": "Donne une équation de l'image du cercle x² + y² − 2x = 0 par la symétrie de centre O.",
+          "hint": "Image du centre.",
+          "solution": "Centre (1 ; 0), rayon 1. Image : centre (−1 ; 0), rayon 1 : x² + y² + 2x = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lieu",
+          "statement": "[AB] est un segment fixe de milieu I. M parcourt un cercle (C). N est tel que AMBN soit un parallélogramme. Quel est le lieu de N ?",
+          "hint": "I est aussi le milieu de [MN].",
+          "solution": "I est le milieu de [MN], donc N est l'image de M par la symétrie de centre I. Le lieu de N est le cercle symétrique de (C) par rapport à I.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Homothéties",
+      "theme": "Applications du plan",
+      "summary": "Rapport positif ou négatif, constructions et expression analytique.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nDans une chambre noire, l'image est plus petite **et renversée**. C'est une homothétie de rapport **négatif**.\n\n## 1. Définition\n\nHomothétie h de centre Ω et de rapport k ≠ 0 : M' = h(M) équivaut à **vecteur ΩM' = k vecteur ΩM**.\n\n- k > 0 : M et M' du même côté de Ω. k < 0 : de part et d'autre.\n- k = 1 : identité. k = −1 : symétrie de centre Ω.\n\n## 2. Propriétés\n\n- **vecteur M'N' = k vecteur MN** ; longueurs × |k| ; aires × k².\n- Une droite a pour image une droite **parallèle**. Une droite qui passe par Ω est globalement invariante.\n- Un cercle de centre I et de rayon r a pour image le cercle de centre I' et de rayon |k|r.\n- Les angles et les milieux sont conservés.\n\n## 3. Construire\n\n**Centre Ω, A et son image A'.** Pour l'image de M : la parallèle à (AM) passant par A' coupe (ΩM) en M'.\n\n**Deux points et leurs images** A → A', B → B', avec (A'B') // (AB) et AB ≠ A'B' : le centre est l'intersection de (AA') et (BB').\n\n**Rapport et un point** : Ω est tel que vecteur ΩA' = k vecteur ΩA, donc vecteur AΩ = 1/(1 − k) vecteur AA'.\n\n## 4. Expression analytique\n\nCentre Ω(α ; β), rapport k :\n\n**x' = kx + (1 − k)α ; y' = ky + (1 − k)β**\n\n**Exemple.** Ω(1 ; 2), k = 3 : x' = 3x − 2 ; y' = 3y − 4.\n\n**Retrouver le centre.** On résout x' = x et y' = y. Pour x' = −2x + 6 ; y' = −2y + 3 : k = −2, 3x = 6, 3y = 3. Centre (2 ; 1).\n\n## 5. Lieu géométrique\n\n[AB] est fixe, C parcourt un cercle (C) et G est le centre de gravité de ABC. I étant le milieu de [AB], **vecteur IG = 1/3 vecteur IC**. Le lieu de G est l'image de (C) par l'homothétie de centre I et de rapport 1/3 : un cercle de rayon trois fois plus petit.\n\n## À retenir\n\n- Centre, point et image sont toujours alignés.\n- Rapport négatif : figure « retournée ».",
+      "exercises": [
+        {
+          "title": "Effets",
+          "statement": "h a pour rapport −2. AB = 3 cm et un triangle a une aire de 5 cm². Donne A'B' et l'aire de l'image.",
+          "hint": "|k| et k².",
+          "solution": "6 cm et 20 cm².",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analytique",
+          "statement": "Donne l'expression de l'homothétie de centre Ω(−1 ; 4) et de rapport ½, puis l'image de A(3 ; 0).",
+          "hint": "(1 − k) = ½.",
+          "solution": "x' = ½x − ½ ; y' = ½y + 2. A'(1 ; 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inscrire un carré",
+          "statement": "ABC est un triangle aux angles B et C aigus. On veut un carré ayant un côté sur [BC] et les deux autres sommets sur [AB] et [AC]. Donne une construction.",
+          "hint": "Trace d'abord un petit carré, puis agrandis.",
+          "solution": "Construis un petit carré MNPQ avec M et N sur [BC], Q sur [AB]. Trace (BP) : elle coupe [AC] en P'. L'homothétie de centre B qui transforme P en P' transforme le petit carré en carré cherché, car B, (BC) et (AB) sont globalement invariants.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Rotations",
+      "theme": "Applications du plan",
+      "summary": "Définition, propriétés et démonstrations.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nLes pales d'un ventilateur se superposent en tournant de 120°. Chaque pale est l'image d'une autre par une **rotation**.\n\n## 1. Définition\n\nRotation r de centre Ω et d'angle α : r(Ω) = Ω et, pour M ≠ Ω, M' = r(M) équivaut à :\n\n**ΩM' = ΩM et (vecteur ΩM, vecteur ΩM') = α** (à 2π près)\n\n- α = π : symétrie centrale. α = 0 : identité.\n- α = π/2 : quart de tour direct.\n\n## 2. Propriétés\n\n- C'est une **isométrie** : elle conserve distances, angles orientés, aires, alignement, parallélisme.\n- **(vecteur AB, vecteur A'B') = α** pour A ≠ B. Une droite et son image font donc un angle α.\n- Un cercle de centre I a pour image le cercle de centre I' et de même rayon.\n\n## 3. Reconnaître\n\n- **ABC est équilatéral direct** : C est l'image de B par la rotation de centre A et d'angle π/3.\n- **ABC est rectangle isocèle en A, direct** : C est l'image de B par la rotation de centre A et d'angle π/2.\n- **Carré ABCD direct de centre O** : la rotation de centre O et d'angle π/2 transforme A en B, B en C, C en D, D en A.\n\n## 4. Trouver le centre\n\nSi A → A' et B → B', le centre est l'intersection des **médiatrices** de [AA'] et [BB'], quand elles sont sécantes.\n\n## 5. Démontrer\n\n**Deux triangles équilatéraux.** ABC et ADE sont équilatéraux directs. Montrons que BD = CE.\n\nRotation de centre A, d'angle π/3 : **B → C et D → E**. Une rotation conserve les distances : **BD = CE**. De plus, l'angle entre (BD) et (CE) est π/3, soit 60°.\n\n## 6. Lieu\n\nA est fixe, B parcourt une droite (D), et ABC est équilatéral direct. C est l'image de B par la rotation de centre A et d'angle π/3. Le lieu de C est la droite **(D')**, image de (D).\n\n## À retenir\n\n- Triangle équilatéral : ± π/3. Carré et triangle rectangle isocèle : ± π/2.\n- Écris toujours le tableau de correspondance.",
+      "exercises": [
+        {
+          "title": "Dans un hexagone",
+          "statement": "ABCDEF est un hexagone régulier direct de centre O. Donne l'image de A, puis du segment [BC], par la rotation de centre O et d'angle 2π/3.",
+          "hint": "Deux sommets plus loin.",
+          "solution": "A → C ; [BC] → [DE].",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Coordonnées",
+          "statement": "Repère orthonormé direct. A(3 ; 1). Donne son image par la rotation de centre O et d'angle π/2.",
+          "hint": "(x ; y) → (−y ; x).",
+          "solution": "A'(−1 ; 3). On vérifie : OA = OA' et OA · OA' = −3 + 3 = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux carrés",
+          "statement": "ABCD et AEFG sont deux carrés directs. Montre que BE = DG et que (BE) ⊥ (DG).",
+          "hint": "Rotation de centre A, d'angle π/2.",
+          "solution": "Par cette rotation, B → D et E → G. Donc BE = DG et l'angle entre (BE) et son image (DG) est π/2 : les droites sont perpendiculaires.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Statistiques",
+      "theme": "Organisation des données",
+      "summary": "Position et dispersion d'une série.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDeux classes ont 10 de moyenne. Dans l'une, toutes les notes sont entre 8 et 12. Dans l'autre, elles vont de 1 à 19. La moyenne ne suffit pas : il faut mesurer la **dispersion**.\n\n## 1. Tableau\n\nModalités xᵢ, effectifs nᵢ, effectif total N, fréquences fᵢ = nᵢ/N, effectifs cumulés **croissants** (ECC : « moins de ») et **décroissants** (ECD : « au moins »).\n\n## 2. Position\n\n- **Mode** : modalité de plus grand effectif ; **classe modale** pour des classes.\n- **Moyenne** : x̄ = (1/N) Σ nᵢxᵢ. Pour des classes, on prend les **centres**.\n- **Médiane** : valeur qui partage la série ordonnée en deux moitiés. Graphiquement, c'est l'abscisse du point d'ordonnée **N/2** sur le polygone des effectifs cumulés, ou l'abscisse du point commun aux polygones ECC et ECD.\n\n## 3. Dispersion\n\n- **Écart moyen** : e = (1/N) Σ nᵢ|xᵢ − x̄|\n- **Variance** : V = (1/N) Σ nᵢ(xᵢ − x̄)² = **(1/N) Σ nᵢxᵢ² − x̄²**\n- **Écart-type** : **σ = √V**, dans la même unité que la série\n\nPlus σ est petit, plus les valeurs sont regroupées autour de la moyenne.\n\n## 4. Exemple\n\nNotes : 8 (4 élèves), 10 (6), 12 (5), 15 (5). N = 20.\n\n- Σ nᵢxᵢ = 32 + 60 + 60 + 75 = 227, x̄ = 11,35\n- Σ nᵢxᵢ² = 256 + 600 + 720 + 1 125 = 2 701\n- V = 135,05 − 128,82 = 6,23 ; σ ≈ 2,5\n- Médiane : entre la 10e et la 11e note, soit (10 + 12)/2 = 11\n\n## 5. Diagrammes\n\n- **Bâtons** : caractère discret. **Bandes** ou **circulaire** : caractère qualitatif.\n- **Histogramme** : classes. L'**aire** de chaque rectangle est proportionnelle à l'effectif. Si les amplitudes sont différentes, on calcule la **densité** : effectif ÷ amplitude.\n\n## 6. Interpréter\n\nLa moyenne est sensible aux valeurs extrêmes, la médiane beaucoup moins. Si un patron gagne 5 millions et neuf employés 100 000 FCFA, la moyenne (590 000 FCFA) ne décrit personne ; la médiane (100 000 FCFA) dit mieux la réalité.\n\n## À retenir\n\n- Variance : moyenne des carrés moins carré de la moyenne.\n- Écart-type : dispersion autour de la moyenne.",
+      "exercises": [
+        {
+          "title": "Moyenne et médiane",
+          "statement": "Série : 3 ; 5 ; 5 ; 8 ; 9. Donne le mode, la médiane et la moyenne.",
+          "hint": "La série est déjà ordonnée.",
+          "solution": "Mode 5 ; médiane 5 ; moyenne 30/5 = 6.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Écart-type",
+          "statement": "Pour la même série, calcule l'écart moyen, la variance et l'écart-type.",
+          "hint": "Σx² = 204.",
+          "solution": "Écarts : 3, 1, 1, 2, 3 : e = 10/5 = 2. V = 204/5 − 36 = 4,8. σ ≈ 2,19.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Classes",
+          "statement": "Tailles : [150 ; 160[ : 10 ; [160 ; 170[ : 24 ; [170 ; 190[ : 16. Calcule la moyenne, la médiane (par interpolation) et les hauteurs de l'histogramme (densités).",
+          "hint": "N = 50 ; la 25e valeur est dans la 2e classe.",
+          "solution": "Moyenne : (1 550 + 3 960 + 2 880)/50 = 167,8. Médiane : 160 + 10 × 15/24 = 166,25. Densités : 1 ; 2,4 ; 0,8.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

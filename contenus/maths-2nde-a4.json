@@ -1,0 +1,320 @@
+{
+  "course": {
+    "title": "Mathématiques 2nde A4",
+    "subjectCode": "MATH",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde, série A4, construit sur le programme officiel de mathématiques : 10 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les nombres réels et le calcul",
+      "theme": "Calculs algébriques",
+      "summary": "Reconnaître les nombres et calculer sans erreur.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nUn nombre peut avoir plusieurs visages : 0,5 ; 1/2 ; 5 × 10⁻¹ ; √0,25. C'est toujours le même !\n\n## 1. Les ensembles de nombres\n\n- **ℕ** : entiers naturels. 0, 1, 2…\n- **ℤ** : entiers relatifs. −3, 0, 7\n- **𝔻** : décimaux. 2,75 ; −0,4\n- **ℚ** : rationnels, qui s'écrivent en fraction. 1/3 ; −5/7\n- **ℝ** : tous les réels, dont les **irrationnels** : √2, π\n\nChaque ensemble est contenu dans le suivant : ℕ ⊂ ℤ ⊂ 𝔻 ⊂ ℚ ⊂ ℝ.\n\n## 2. Fractions\n\n- **Additionner** : même dénominateur. 1/6 + 3/4 = 2/12 + 9/12 = 11/12\n- **Multiplier** : 2/3 × 9/4 = 18/12 = 3/2\n- **Diviser** : on multiplie par l'inverse. 2/5 ÷ 4/3 = 2/5 × 3/4 = 3/10\n\nOn termine par une fraction **irréductible**.\n\n## 3. Puissances\n\naᵐ × aⁿ = aᵐ⁺ⁿ ; aᵐ ÷ aⁿ = aᵐ⁻ⁿ ; (aᵐ)ⁿ = aᵐⁿ ; a⁻ⁿ = 1/aⁿ\n\n**Exemple.** (2³ × 2⁵) ÷ 2⁶ = 2² = 4.\n\n## 4. Racines carrées\n\n√(ab) = √a × √b et √(a/b) = √a/√b. Mais √(a + b) n'est **pas** √a + √b.\n\n- √50 = √(25 × 2) = 5√2\n- 3√2 + √50 = 8√2\n- 6/√3 = 6√3/3 = 2√3\n\n## 5. Écriture scientifique et ordre de grandeur\n\n**a × 10ᵖ**, avec un seul chiffre non nul avant la virgule.\n\n- 8 095 498 habitants = 8,095 498 × 10⁶ : ordre de grandeur **8 millions**\n- 0,000 32 = 3,2 × 10⁻⁴\n\nL'ordre de grandeur sert à **vérifier** un résultat. 398 × 21 est proche de 400 × 20 = 8 000. Si ta calculatrice affiche 83 580, tu as fait une faute de frappe : le résultat est 8 358.\n\n## À retenir\n\n- Fraction : dénominateur commun pour additionner.\n- Un ordre de grandeur évite les grosses erreurs.",
+      "exercises": [
+        {
+          "title": "Le bon ensemble",
+          "statement": "Donne le plus petit ensemble contenant : a) 12/4 ; b) −8 ; c) 2/3 ; d) 1,25 ; e) √3.",
+          "hint": "Calcule d'abord 12/4.",
+          "solution": "a) ℕ ; b) ℤ ; c) ℚ ; d) 𝔻 ; e) ℝ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) 5/6 − 3/8 ; b) (3/4) ÷ (9/2) ; c) √75 − 2√3 ; d) (10⁵ × 10⁻²) ÷ 10⁴.",
+          "hint": "Un à la fois.",
+          "solution": "a) 11/24 ; b) 1/6 ; c) 3√3 ; d) 10⁻¹ = 0,1.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Densité",
+          "statement": "Le Togo a environ 8,1 × 10⁶ habitants pour 5,68 × 10⁴ km². Calcule la densité et donne son ordre de grandeur.",
+          "hint": "Divise les nombres, puis les puissances.",
+          "solution": "(8,1 ÷ 5,68) × 10² ≈ 1,43 × 10² = 143 hab./km². Ordre de grandeur : 100 (ou 10²).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Intervalles et valeur absolue",
+      "theme": "Calculs algébriques",
+      "summary": "Décrire une partie de la droite et mesurer une distance.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\n« Prix entre 1 000 et 5 000 FCFA. » « Au moins 18 ans. » Ces phrases décrivent des **intervalles**.\n\n## 1. Intervalles bornés\n\n- [a ; b] : a ≤ x ≤ b\n- ]a ; b[ : a < x < b\n- [a ; b[ : a ≤ x < b\n\n**Amplitude** : b − a. **Centre** : (a + b)/2. **Rayon** : (b − a)/2.\n\n[1 ; 7] : amplitude 6, centre 4, rayon 3.\n\n## 2. Intervalles non bornés\n\n- [18 ; +∞[ : x ≥ 18\n- ]−∞ ; 5[ : x < 5\n\nLe crochet est toujours **ouvert** du côté de l'infini.\n\n## 3. Valeur absolue\n\n|x| est la distance de x à 0. |7| = 7 ; |−7| = 7. **|a − b|** est la distance entre a et b.\n\nLa distance entre −2 et 5 est |−2 − 5| = 7.\n\n## 4. Lire une égalité comme une distance\n\n- **|x − 3| = 2** : x est à la distance 2 de 3. x = 1 ou x = 5.\n- **|x − 1| = |x − 7|** : x est à égale distance de 1 et de 7. C'est le milieu : x = 4.\n\n## 5. Lire une inégalité\n\n- **|x − 3| < 2** : x est à moins de 2 de 3. x ∈ ]1 ; 5[.\n- **|x − 1| ≤ |x − 7|** : x est plus proche de 1 que de 7. x ≤ 4.\n\n**Attention.** |x + 2| = |x − (−2)| : distance entre x et **−2**.\n\n## 6. Dans l'autre sens\n\n2 ≤ x ≤ 8 : centre 5, rayon 3. On écrit |x − 5| ≤ 3.\n\n**Exemple.** Un sachet « 500 g ± 10 g » : |m − 500| ≤ 10, donc m ∈ [490 ; 510].\n\n## À retenir\n\n- |x − a| se lit « distance entre x et a ».\n- |x − a| < r : intervalle de centre a et de rayon r.",
+      "exercises": [
+        {
+          "title": "Traduire",
+          "statement": "Écris sous forme d'intervalle : a) x ≥ −1 ; b) 2 < x ≤ 9 ; c) x < 0.",
+          "hint": "Attention aux crochets.",
+          "solution": "a) [−1 ; +∞[ ; b) ]2 ; 9] ; c) ]−∞ ; 0[.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "a) |x − 6| = 4 ; b) |x + 3| ≤ 1 ; c) |x − 2| = |x − 10|.",
+          "hint": "Dessine une droite graduée.",
+          "solution": "a) 2 ou 10 ; b) [−4 ; −2] ; c) 6.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La température",
+          "statement": "Un vaccin se conserve entre 2 °C et 8 °C. Écris cette condition avec une valeur absolue. Le vaccin reste-t-il bon à 8,4 °C ? Justifie avec ta formule.",
+          "hint": "Centre 5, rayon 3.",
+          "solution": "|T − 5| ≤ 3. |8,4 − 5| = 3,4 > 3 : non.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Comparer et arrondir",
+      "theme": "Calculs algébriques",
+      "summary": "Règles d'ordre, encadrements et approximations.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\n3,14 n'est pas π. C'est une valeur **approchée**. Quand peut-on s'en contenter ?\n\n## 1. Comparer\n\n- Étudier le signe de la **différence** : a − b > 0 donc a > b.\n- **Carrés** de nombres positifs : 3√2 et 4. 18 > 16, donc 3√2 > 4.\n- **Inverses** de positifs : 2 < 5 donc 1/2 > 1/5. L'ordre change.\n- **Fractions** : même dénominateur. 5/7 et 2/3 : 15/21 > 14/21.\n\n## 2. Encadrer une somme et une différence\n\n1 < a < 2 et 4 < b < 6.\n\n- **a + b** : on additionne. 5 < a + b < 8\n- **a − b** : on encadre d'abord −b. −6 < −b < −4, puis on additionne : −5 < a − b < −2\n\nOn ne soustrait **jamais** directement deux encadrements.\n\n## 3. Approximations décimales\n\n√3 = 1,732 05…\n\n- d'ordre 2 par **défaut** : 1,73\n- d'ordre 2 par **excès** : 1,74\n- **arrondi** d'ordre 2 : la plus proche, 1,73\n\n**Règle** : si le chiffre suivant est 0, 1, 2, 3, 4, on garde ; si c'est 5, 6, 7, 8, 9, on augmente.\n\n## 4. Valeur approchée et incertitude\n\na est une valeur approchée de x **à e près** si |x − a| ≤ e. 1,7 est une valeur approchée de √3 à 0,1 près.\n\n## 5. Retrouver un encadrement\n\n« Il y a 4,2 km », arrondi d'ordre 1. La distance d vérifie **4,15 ≤ d < 4,25**.\n\n## À retenir\n\n- L'inverse renverse l'ordre des nombres de même signe.\n- Un arrondi d'ordre n est exact à une demi-unité près du dernier chiffre.",
+      "exercises": [
+        {
+          "title": "Arrondir",
+          "statement": "Donne l'arrondi d'ordre 1 et d'ordre 2 de : a) 7,486 ; b) 0,953 ; c) 12,995.",
+          "hint": "Regarde le chiffre suivant.",
+          "solution": "a) 7,5 et 7,49 ; b) 1,0 et 0,95 ; c) 13,0 et 13,00.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Range dans l'ordre croissant : 2√5 ; 4,5 ; 3√2.",
+          "hint": "Compare les carrés.",
+          "solution": "Carrés : 20 ; 20,25 ; 18. Donc 3√2 < 2√5 < 4,5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le terrain",
+          "statement": "Un terrain mesure environ 25,3 m sur 14,8 m (arrondis d'ordre 1). Encadre son périmètre.",
+          "hint": "25,25 ≤ L < 25,35.",
+          "solution": "25,25 ≤ L < 25,35 et 14,75 ≤ l < 14,85. L + l entre 40 et 40,2, donc le périmètre est entre 80 m et 80,4 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Polynômes : développer et factoriser",
+      "theme": "Calculs algébriques",
+      "summary": "Forme canonique, forme de Hörner et zéros.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn même polynôme peut s'écrire de quatre façons. Chacune a son avantage !\n\n## 1. Quatre visages de x² + 4x − 5\n\n- **Développée** : x² + 4x − 5\n- **Canonique** : (x + 2)² − 9\n- **Factorisée** : (x − 1)(x + 5)\n- **De Hörner** : (x + 4)x − 5, pratique pour calculer vite\n\n**Calculer P(3)** avec Hörner : (3 + 4) × 3 − 5 = 16.\n\n## 2. Identités remarquables\n\n- (a + b)² = a² + 2ab + b²\n- (a − b)² = a² − 2ab + b²\n- (a − b)(a + b) = a² − b²\n\n## 3. Forme canonique de x² + ax + b\n\nOn prend la **moitié** du coefficient de x.\n\nx² − 6x + 5 = (x − 3)² − 9 + 5 = **(x − 3)² − 4**\n\nPuis on factorise : (x − 3 − 2)(x − 3 + 2) = **(x − 5)(x − 1)**.\n\n## 4. Zéro d'un polynôme\n\na est un **zéro** de P si **P(a) = 0**.\n\n**Théorème.** P(a) = 0 si, et seulement si, on peut écrire P(x) = (x − a) Q(x).\n\n## 5. Factoriser un polynôme de degré 3\n\nP(x) = x³ − 3x + 2. P(1) = 1 − 3 + 2 = 0, donc P(x) = (x − 1)(ax² + bx + c).\n\nOn développe et on compare : a = 1 ; b − a = 0 ; c − b = −3 ; −c = 2. Donc a = 1, b = 1, c = −2.\n\nP(x) = (x − 1)(x² + x − 2) = (x − 1)(x − 1)(x + 2) = **(x − 1)²(x + 2)**.\n\n## À retenir\n\n- Zéro trouvé : un facteur trouvé.\n- Hörner : calcul rapide des valeurs.",
+      "exercises": [
+        {
+          "title": "Développer",
+          "statement": "a) (x + 4)² ; b) (2x − 3)(x + 1) ; c) (x − 7)(x + 7).",
+          "hint": "Deux identités remarquables.",
+          "solution": "a) x² + 8x + 16 ; b) 2x² − x − 3 ; c) x² − 49.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois formes",
+          "statement": "Pour x² + 2x − 8, donne la forme canonique, la forme factorisée et la forme de Hörner.",
+          "hint": "(x + 1)² − …",
+          "solution": "(x + 1)² − 9 ; (x − 2)(x + 4) ; (x + 2)x − 8.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Degré 3",
+          "statement": "P(x) = x³ + 2x² − 5x − 6. Vérifie que −1 est un zéro, puis factorise P(x).",
+          "hint": "P(x) = (x + 1)(x² + bx − 6).",
+          "solution": "P(−1) = −1 + 2 + 5 − 6 = 0. P(x) = (x + 1)(x² + x − 6) = (x + 1)(x − 2)(x + 3).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Fractions rationnelles et signe",
+      "theme": "Calculs algébriques",
+      "summary": "Condition d'existence, simplification et tableau de signes.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« On ne divise jamais par zéro. » Cette règle simple explique tout ce chapitre.\n\n## 1. Condition d'existence\n\nUne **fraction rationnelle** est un quotient de deux polynômes. Elle existe si son **dénominateur** n'est pas nul.\n\nF(x) = (x + 1)/(x − 3) existe pour **x ≠ 3**.\n\n## 2. Simplifier\n\nF(x) = (x² − 4)/(x² − 2x) = (x − 2)(x + 2)/[x(x − 2)]\n\n- Condition : x ≠ 0 et x ≠ 2.\n- F(x) = (x + 2)/x.\n\nOn simplifie des **facteurs**, jamais des termes.\n\n## 3. Signe de ax + b\n\nax + b est nul pour x = −b/a. À droite de cette valeur, il a le **signe de a**.\n\n- 2x − 6 : nul en 3, négatif avant, positif après.\n- −x + 4 : nul en 4, positif avant, négatif après.\n\n## 4. Signe d'un produit\n\nP(x) = (x − 1)(x + 2). Zéros : −2 et 1.\n\n- x < −2 : (−)(−) = **+**\n- −2 < x < 1 : (−)(+) = **−**\n- x > 1 : (+)(+) = **+**\n\n## 5. Signe d'un quotient\n\nF(x) = (3 − x)/(x + 1). Zéros : 3 et −1 (valeur **interdite**, double barre).\n\n- x < −1 : (+)/(−) = **−**\n- −1 < x < 3 : (+)/(+) = **+**\n- x > 3 : (−)/(+) = **−**\n\n## À retenir\n\n- Même signe : positif. Signes contraires : négatif.\n- Au dénominateur, un zéro devient une valeur interdite.",
+      "exercises": [
+        {
+          "title": "Valeurs interdites",
+          "statement": "a) 5/(x + 2) ; b) x/(x² − 1) ; c) (x − 3)/(2x).",
+          "hint": "Dénominateur = 0.",
+          "solution": "a) −2 ; b) 1 et −1 ; c) 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Signe d'un produit",
+          "statement": "Étudie le signe de (2x − 8)(x + 3).",
+          "hint": "Zéros : 4 et −3.",
+          "solution": "Positif pour x < −3, négatif entre −3 et 4, positif pour x > 4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Simplifier et étudier",
+          "statement": "F(x) = (x² − 9)/(x² + 3x). Condition, simplification, signe.",
+          "hint": "x² + 3x = x(x + 3).",
+          "solution": "x ≠ 0 et x ≠ −3. F(x) = (x − 3)/x. Positif sur ]−∞ ; −3[ ∪ ]−3 ; 0[, négatif sur ]0 ; 3[, nul en 3, positif sur ]3 ; +∞[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Équations et inéquations dans ℝ",
+      "theme": "Calculs algébriques",
+      "summary": "Résoudre par le calcul et mettre un problème en équation.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\n« J'ai acheté 3 livres et il me reste 500 FCFA sur 5 000. » Quel est le prix d'un livre ? Tu résous déjà des équations sans le savoir.\n\n## 1. Ensemble de validité\n\nC'est l'ensemble des nombres pour lesquels l'équation a un sens. Avec un dénominateur, on exclut les valeurs interdites.\n\n## 2. Équations\n\n**ax + b = 0.** 5x − 3 = 2x + 9 : 3x = 12, x = 4.\n\n**Produit nul.** (2x − 1)(x + 5) = 0 : x = ½ ou x = −5.\n\n**Quotient nul.** (x − 4)/(x + 1) = 0. Validité : x ≠ −1. x = 4 convient.\n\n**Piège.** (x² − 1)/(x − 1) = 0. Validité : x ≠ 1. x² = 1 donne 1 ou −1. On rejette 1. **S = {−1}**.\n\n## 3. Inéquations\n\n**ax + b < 0.** −2x + 6 < 0 : −2x < −6, donc x > 3 (on divise par un négatif).\n\n**Produit.** (x − 2)(x + 4) < 0 : le tableau de signes donne −4 < x < 2. S = ]−4 ; 2[.\n\n**Quotient.** (x + 1)/(x − 5) ≥ 0 : S = ]−∞ ; −1] ∪ ]5 ; +∞[. 5 est exclu.\n\n## 4. Résolution graphique\n\n- f(x) = a : abscisses des points de la courbe à la hauteur a.\n- f(x) = g(x) : abscisses des points d'intersection des deux courbes.\n\n## 5. Problème\n\nUne troupe de théâtre a dépensé 90 000 FCFA. Le billet coûte 1 500 FCFA.\n\n- Équilibre : 1 500x = 90 000, x = 60 billets.\n- Bénéfice d'au moins 30 000 FCFA : 1 500x − 90 000 ≥ 30 000, x ≥ 80.\n\n## À retenir\n\n- Vérifie que les solutions sont permises.\n- Diviser par un négatif change le sens de l'inégalité.",
+      "exercises": [
+        {
+          "title": "Équations",
+          "statement": "a) 7x − 2 = 3x + 10 ; b) (x − 6)(3x + 3) = 0 ; c) (2x + 8)/(x − 1) = 0.",
+          "hint": "Une solution ou deux.",
+          "solution": "a) 3 ; b) 6 et −1 ; c) −4.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Inéquations",
+          "statement": "a) 4x − 5 ≤ 7 ; b) (x − 3)(x − 7) > 0 ; c) (x + 2)/(x − 4) < 0.",
+          "hint": "Tableau de signes pour b) et c).",
+          "solution": "a) ]−∞ ; 3] ; b) ]−∞ ; 3[ ∪ ]7 ; +∞[ ; c) ]−2 ; 4[.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux forfaits",
+          "statement": "Forfait A : 3 000 FCFA plus 25 FCFA la minute. Forfait B : 60 FCFA la minute. À partir de combien de minutes A est-il moins cher ?",
+          "hint": "3 000 + 25x < 60x.",
+          "solution": "35x > 3 000, x > 85,7 : à partir de 86 minutes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Équations et inéquations dans ℝ²",
+      "theme": "Calculs algébriques",
+      "summary": "Systèmes, droites et régions du plan.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nDeux places adultes et trois places enfants coûtent 7 000 FCFA. Une place adulte et une place enfant coûtent 3 000 FCFA. Combien coûte chacune ?\n\n## 1. Équation à deux inconnues\n\nax + by + c = 0 a une infinité de solutions (x ; y). Elles forment une **droite**.\n\nPour tracer x + 2y − 6 = 0 : x = 0 donne y = 3 ; y = 0 donne x = 6. On joint (0 ; 3) et (6 ; 0).\n\n## 2. Système : substitution\n\na + e = 3 000 et 2a + 3e = 7 000.\n\na = 3 000 − e. 6 000 − 2e + 3e = 7 000, donc **e = 1 000** et **a = 2 000**.\n\n## 3. Système : combinaison\n\n3x + 2y = 12 et 5x − 2y = 4. On additionne : 8x = 16, x = 2, puis y = 3. **S = {(2 ; 3)}**.\n\nSi besoin, on multiplie d'abord une équation pour faire apparaître des termes opposés.\n\n## 4. Graphiquement\n\n- Droites sécantes : une solution.\n- Droites parallèles : aucune.\n- Droites confondues : une infinité.\n\n## 5. Inéquation\n\nx + 2y − 6 < 0. On trace la droite, puis on teste (0 ; 0) : −6 < 0, vrai. Les solutions sont du côté de l'origine. On **hachure** l'autre côté.\n\n## 6. Système de deux inéquations\n\nOn hachure pour chacune. Les solutions sont dans la partie **sans hachures**.\n\n**Exemple.** Budget de 6 000 FCFA, livres à 1 000 FCFA (x) et cahiers à 500 FCFA (y) : 1 000x + 500y ≤ 6 000, soit 2x + y ≤ 12. (3 ; 5) convient, car 11 ≤ 12. (5 ; 4) ne convient pas.\n\n## À retenir\n\n- Une solution est un couple.\n- On vérifie dans les deux équations.",
+      "exercises": [
+        {
+          "title": "Substitution",
+          "statement": "Résous : y = 2x − 1 et 3x + y = 14.",
+          "hint": "Remplace y.",
+          "solution": "5x = 15, x = 3, y = 5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Combinaison",
+          "statement": "Résous : 2x + 5y = 16 et 3x − 2y = 5.",
+          "hint": "Multiplie par 2 et par 5.",
+          "solution": "4x + 10y = 32 et 15x − 10y = 25 : 19x = 57, x = 3, y = 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le journal",
+          "statement": "Un club vend 150 exemplaires d'un journal, à 200 FCFA pour les élèves et 500 FCFA pour les adultes. Recette : 45 000 FCFA. Combien d'exemplaires de chaque sorte ?",
+          "hint": "e + a = 150 et 200e + 500a = 45 000.",
+          "solution": "2e + 5a = 450 et 2e + 2a = 300 : 3a = 150, a = 50, e = 100.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Généralités sur les fonctions",
+      "theme": "Analyse",
+      "summary": "Lire et calculer : image, antécédent, ensemble de définition.",
+      "durationMinutes": 540,
+      "content": "## Pour commencer\n\nLe journal publie la courbe des températures d'une journée. En un coup d'œil, tu sais quand il a fait le plus chaud. Tu lis une **fonction**.\n\n## 1. Définition\n\nUne **fonction** f associe à un nombre x **au plus un** nombre, noté **f(x)**.\n\n- f(x) est l'**image** de x.\n- x est un **antécédent** de f(x).\n\nOn peut la donner par une **formule**, un **tableau de valeurs**, une **courbe** ou un **programme de calcul** : « Choisis un nombre, multiplie-le par 3, ajoute 2 » : f(x) = 3x + 2.\n\n## 2. Ensemble de définition\n\nC'est l'ensemble des x qui ont une image.\n\n- Polynôme : ℝ.\n- Fraction : on enlève les valeurs interdites. f(x) = 1/(x − 2) : ℝ∖{2}.\n\n## 3. Calculer\n\nf(x) = x² − 3.\n\n- Image de 4 : f(4) = 13.\n- Antécédents de 6 : x² = 9, donc 3 et −3.\n\n## 4. Lire sur une courbe\n\n![Lecture d'une courbe : image, antécédents et signe](/cours/maths-2nde-a4/lecture.svg)\n\n- **Image de a** : pars de a sur l'axe horizontal, rejoins la courbe, lis à gauche.\n- **Antécédents de b** : pars de b sur l'axe vertical, repère **tous** les points de la courbe à cette hauteur, lis en bas.\n- **Ensemble de définition** : la partie de l'axe horizontal « couverte » par la courbe.\n- **Signe** : f(x) > 0 quand la courbe est **au-dessus** de l'axe horizontal.\n- **f(x) = g(x)** : là où les courbes se croisent.\n\n## 5. Tracer point par point\n\nOn fait un tableau de valeurs, on place les points, on les relie par une ligne **régulière**. Plus il y a de points, plus le tracé est sûr.\n\n## À retenir\n\n- Un nombre a une seule image, mais peut avoir plusieurs antécédents.\n- Image : verticale. Antécédent : horizontale.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "f(x) = −2x + 7. Calcule f(0), f(5) et l'antécédent de 1.",
+          "hint": "−2x + 7 = 1.",
+          "solution": "7 ; −3 ; 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Définition",
+          "statement": "Donne l'ensemble de définition de : a) f(x) = x³ + x ; b) g(x) = (x + 1)/(3x − 6) ; c) h(x) = 2/(x² − 16).",
+          "hint": "Valeurs interdites.",
+          "solution": "a) ℝ ; b) ℝ∖{2} ; c) ℝ∖{−4 ; 4}.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Programme de calcul",
+          "statement": "« Choisis un nombre, retire 1, élève au carré, retire 4. » Écris f(x). Quels nombres donnent 0 ? Quel est le plus petit résultat possible ?",
+          "hint": "(x − 1)² − 4.",
+          "solution": "f(x) = (x − 1)² − 4. f(x) = 0 : x − 1 = 2 ou −2, x = 3 ou −1. Un carré est au moins 0, donc le plus petit résultat est −4, pour x = 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Fonctions usuelles",
+      "theme": "Analyse",
+      "summary": "Variations, extremums et courbes de référence.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nLa courbe d'un ballon lancé monte, atteint un sommet, redescend. Son **sommet** est un maximum.\n\n## 1. Sens de variation\n\n- **Croissante** : quand x augmente, f(x) augmente. La courbe monte.\n- **Décroissante** : quand x augmente, f(x) diminue. La courbe descend.\n- **Maximum** : la plus grande valeur. **Minimum** : la plus petite.\n\nOn résume avec des flèches dans un **tableau de variation**.\n\n## 2. Fonction affine\n\nf(x) = ax + b. Droite. Croissante si a > 0, décroissante si a < 0.\n\n**Trouver f avec deux images.** f(1) = 5 et f(4) = 11 : a = (11 − 5)/(4 − 1) = 2 ; b = 5 − 2 = 3. **f(x) = 2x + 3**.\n\n**Affine par intervalles.** La formule change selon l'intervalle. Exemple, un parking : 200 FCFA jusqu'à 2 h, puis 100 FCFA par heure en plus. f(x) = 200 si 0 < x ≤ 2 ; f(x) = 100x si x > 2. La courbe est formée de morceaux de droites.\n\n## 3. Fonction ax²\n\n**Parabole** de sommet O, symétrique par rapport à l'axe des ordonnées.\n\n- a > 0 : décroissante puis croissante, **minimum** 0.\n- a < 0 : croissante puis décroissante, **maximum** 0.\n\nx² : (−2 ; 4), (−1 ; 1), (0 ; 0), (1 ; 1), (2 ; 4).\n\n## 4. Fonction a/x\n\nDéfinie pour x ≠ 0. **Hyperbole** en deux branches, symétrique par rapport à O.\n\n- a > 0 : **décroissante** sur chaque branche.\n- a < 0 : croissante sur chaque branche.\n\n**Exemple.** Un trajet de 60 km : durée t = 60/v. Plus on va vite, plus la durée est courte.\n\n## 5. Lire un tableau de variation\n\nf croît de −2 à 5 sur [−3 ; 1], puis décroît de 5 à 0 sur [1 ; 4]. Maximum : 5 en x = 1. Minimum : −2 en x = −3. On peut comparer : f(2) > f(3), car f est décroissante.\n\n## À retenir\n\n- ax² : parabole. a/x : hyperbole.\n- Le signe de a commande la forme.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "Droite, parabole ou hyperbole ? Croissante ou non sur ]0 ; +∞[ ? a) −3x + 1 ; b) 2x² ; c) −4/x.",
+          "hint": "Regarde a.",
+          "solution": "a) Droite, décroissante ; b) parabole, croissante ; c) hyperbole, croissante.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Affine",
+          "statement": "f est affine, f(2) = 1 et f(−1) = 10. Trouve f(x) et son sens de variation.",
+          "hint": "a = (1 − 10)/(2 + 1).",
+          "solution": "a = −3, b = 7 : f(x) = −3x + 7, décroissante.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Partager les frais",
+          "statement": "Un car coûte 120 000 FCFA, partagés entre x élèves. Écris le prix p(x) par élève. Calcule p(30) et p(40). Combien d'élèves faut-il pour payer moins de 2 500 FCFA ?",
+          "hint": "p(x) = 120 000/x.",
+          "solution": "p(30) = 4 000 ; p(40) = 3 000. 120 000/x < 2 500 donne x > 48 : au moins 49 élèves.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Dénombrement",
+      "theme": "Organisation des données",
+      "summary": "Ensembles, tableaux et arbres de choix.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nTrois chemises, deux pantalons : combien de tenues différentes ? Pas besoin de tout essayer.\n\n## 1. Les ensembles\n\nA et B sont deux parties d'un ensemble E.\n\n- **Intersection A ∩ B** : éléments qui sont dans A **et** dans B.\n- **Réunion A ∪ B** : éléments qui sont dans A **ou** dans B (ou les deux).\n- **Complémentaire de A** : éléments de E qui ne sont **pas** dans A.\n- **Cardinal** : nombre d'éléments.\n\n**card(A ∪ B) = card A + card B − card(A ∩ B)**\n\nOn retire l'intersection, car elle a été comptée deux fois.\n\n## 2. Exemple\n\nDans une classe de 50 élèves, 30 aiment le football, 25 la musique, 12 les deux.\n\n- Au moins l'un des deux : 30 + 25 − 12 = **43**.\n- Aucun des deux : 50 − 43 = **7**.\n- Football seulement : 30 − 12 = **18**.\n\nOn peut aussi remplir un **tableau à double entrée** ou un **diagramme** en ronds.\n\n## 3. Produit cartésien\n\n**A × B** est l'ensemble des **couples** (a ; b) avec a ∈ A et b ∈ B.\n\n**card(A × B) = card A × card B**\n\n3 chemises et 2 pantalons : 3 × 2 = **6 tenues**.\n\n## 4. Arbre de choix\n\n![Arbre des tenues possibles](/cours/maths-2nde-a4/arbre.svg)\n\nOn trace une branche par possibilité, étape par étape. On compte les bouts de branches.\n\n**Principe multiplicatif** : si un choix se fait en plusieurs étapes, on **multiplie** le nombre de possibilités de chaque étape.\n\n## 5. Avec ou sans répétition\n\n**Code à 3 chiffres** (0 à 9) :\n\n- répétitions permises : 10 × 10 × 10 = 1 000 ;\n- chiffres tous différents : 10 × 9 × 8 = 720.\n\n**Bureau de club** : président puis secrétaire parmi 12 personnes : 12 × 11 = 132.\n\n## À retenir\n\n- « Et » : intersection. « Ou » : réunion.\n- Étapes successives : on multiplie.",
+      "exercises": [
+        {
+          "title": "Ensembles",
+          "statement": "A = {1 ; 2 ; 3 ; 4} et B = {3 ; 4 ; 5}. Donne A ∩ B, A ∪ B et card(A × B).",
+          "hint": "4 × 3.",
+          "solution": "{3 ; 4} ; {1 ; 2 ; 3 ; 4 ; 5} ; 12.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Langues",
+          "statement": "Sur 80 élèves, 45 parlent éwé, 38 kabyè et 15 les deux. Combien parlent au moins une de ces langues ? Aucune ? Seulement l'éwé ?",
+          "hint": "Formule de la réunion.",
+          "solution": "68 ; 12 ; 30.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plaques",
+          "statement": "Une plaque comporte 2 lettres (26 possibles) suivies de 3 chiffres. Combien de plaques peut-on faire ? Et si les deux lettres doivent être différentes ?",
+          "hint": "26 × 26 × 10³.",
+          "solution": "676 000. Avec des lettres différentes : 26 × 25 × 1 000 = 650 000.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
