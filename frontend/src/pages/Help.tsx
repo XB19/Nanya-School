@@ -5,6 +5,7 @@ const FAQ = [
   ['Comment passer une évaluation ?', 'Dans « Évaluations », clique sur « Commencer », réponds aux questions puis « Rendre ma copie ». Les QCM sont corrigés immédiatement.'],
   ['Quand mon bulletin est-il disponible ?', 'Dès que l\'établissement le publie : tu reçois une notification, tout comme tes parents.'],
   ['Je suis parent, je ne vois pas mon enfant.', 'L\'établissement doit rattacher le compte de votre enfant au vôtre. Contactez l\'administration.'],
+  ['Je suis parent, à quoi sert « Cours de mes enfants » ?', 'À lire les leçons et les exercices de la classe de votre enfant, pour l\'aider à réviser. Pour ses notes et sa progression, ouvrez « Mes enfants ».'],
   ['Comment utiliser le tuteur ?', 'Clique sur « Demander au tuteur » depuis n\'importe quelle page, ou sur « Aide du tuteur » sous un exercice.'],
 ];
 

@@ -14,6 +14,7 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
+import java.util.function.Predicate;
 
 @Service
 @RequiredArgsConstructor
@@ -90,9 +91,19 @@ public class CatalogService {
     public List<CourseSummary> searchCourses(User viewer, Long levelId, Long subjectId, String q) {
         boolean publishedOnly = !canManageContent(viewer);
         String query = (q == null || q.isBlank()) ? null : q.trim();
+        Predicate<Course> visible = visibleTo(viewer);
         return courseRepository.search(levelId, subjectId, publishedOnly, query).stream()
-                .filter(c -> viewer.getRole() != Role.STUDENT || Series.concerns(c, viewer))
-                .map(CourseSummary::from).toList();
+                .filter(visible).map(CourseSummary::from).toList();
+    }
+
+    /** L'élève voit les cours de sa série, le parent ceux de la classe de ses enfants, les autres voient tout. */
+    private Predicate<Course> visibleTo(User viewer) {
+        if (viewer.getRole() == Role.STUDENT) return c -> Series.concerns(c, viewer);
+        if (viewer.getRole() == Role.PARENT) {
+            var children = userRepository.findById(viewer.getId()).orElseThrow().getChildren();
+            return c -> children.stream().anyMatch(child -> Series.inProgramOf(c, child));
+        }
+        return c -> true;
     }
 
     @Transactional(readOnly = true)

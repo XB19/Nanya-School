@@ -9,8 +9,13 @@ import { Card, Empty, ErrorBox, Loader, PageHeader } from '../components/ui';
 import { groupBy } from '../utils/filters';
 import { searchCourses } from '../utils/search';
 import { useFetch } from '../utils/useFetch';
+import ParentCourses from './parent/ParentCourses';
 
 export default function Courses() {
+  return useUser().role === 'PARENT' ? <ParentCourses /> : <Catalogue />;
+}
+
+function Catalogue() {
   const user = useUser();
   const [params, setParams] = useSearchParams();
   const [levels, setLevels] = useState<Level[]>([]);

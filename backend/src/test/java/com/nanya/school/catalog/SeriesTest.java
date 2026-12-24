@@ -44,6 +44,16 @@ class SeriesTest {
     }
 
     @Test
+    void programIsLimitedToTheLevelAndSeries() {
+        User c = student(PREMIERE, "C");
+        assertThat(Series.inProgramOf(course(PREMIERE, "C"), c)).isTrue();
+        assertThat(Series.inProgramOf(course(PREMIERE, null), c)).isTrue();
+        assertThat(Series.inProgramOf(course(PREMIERE, "A4"), c)).isFalse();
+        assertThat(Series.inProgramOf(course(SECONDE, "CD"), c)).isFalse();
+        assertThat(Series.inProgramOf(course(PREMIERE, "C"), student(null, null))).isFalse();
+    }
+
+    @Test
     void seriesIsCheckedAgainstTheLevel() {
         assertThat(Series.check(" cd ", SECONDE)).isEqualTo("CD");
         assertThat(Series.check("", SECONDE)).isNull();

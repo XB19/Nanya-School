@@ -20,7 +20,8 @@ interface NavItem { to: string; label: string; icon: ReactNode; roles: Role[]; e
 const NAV: NavItem[] = [
   { to: '/', label: 'Accueil', icon: <Home />, roles: ['STUDENT', 'PARENT', 'TEACHER', 'ADMIN', 'ACCOUNTANT'], end: true },
   { to: '/', label: 'Écoles', icon: <Building2 />, roles: ['SUPER_ADMIN'], end: true },
-  { to: '/courses', label: 'Cours', icon: <BookOpen />, roles: ['STUDENT', 'TEACHER', 'ADMIN', 'PARENT'] },
+  { to: '/courses', label: 'Cours', icon: <BookOpen />, roles: ['STUDENT', 'TEACHER', 'ADMIN'] },
+  { to: '/courses', label: 'Cours de mes enfants', icon: <BookOpen />, roles: ['PARENT'] },
   { to: '/assessments', label: 'Évaluations', icon: <ClipboardList />, roles: ['STUDENT', 'TEACHER', 'ADMIN'] },
   { to: '/progress', label: 'Ma progression', icon: <TrendingUp />, roles: ['STUDENT'] },
   { to: '/grades', label: 'Notes & bulletins', icon: <GraduationCap />, roles: ['STUDENT'] },

@@ -36,4 +36,11 @@ public final class Series {
         if (!student.getLevel().getId().equals(course.getLevel().getId())) return true;
         return course.getSeries().equals(student.getSeries());
     }
+
+    /** Vrai si le cours est au programme de cet élève : son niveau, et sa série ou un cours commun. */
+    public static boolean inProgramOf(Course course, User student) {
+        return student.getLevel() != null
+                && student.getLevel().getId().equals(course.getLevel().getId())
+                && concerns(course, student);
+    }
 }
