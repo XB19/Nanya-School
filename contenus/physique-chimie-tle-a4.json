@@ -1,0 +1,290 @@
+{
+  "course": {
+    "title": "Physique-Chimie Terminale A4",
+    "subjectCode": "PC",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Cours complet de Terminale, série A4, construit sur le programme officiel de physique-chimie : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La gravitation et les satellites",
+      "theme": "Mécanique",
+      "summary": "Pourquoi la Lune ne tombe pas.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUne histoire raconte que Newton vit tomber une pomme et leva les yeux vers la Lune : et si c'était la **même force** qui agissait sur les deux ?\n\n## 1. La loi de gravitation universelle\n\n**Deux corps s'attirent toujours**, parce qu'ils ont une masse.\n\n**F = G × m × m' ÷ d²**\n\n- m et m' en kg ; d : distance entre les **centres**, en m ; F en newtons\n- G = 6,67 × 10⁻¹¹\n\nSi la distance double, la force est divisée par **4**. Les deux forces sont égales et opposées : la Terre attire la Lune, et la Lune attire la Terre. Cette attraction crée les **marées**.\n\n**Entre deux personnes** de 60 kg à 1 m : 2,4 × 10⁻⁷ N. Imperceptible ! Il faut une masse énorme, comme celle d'un astre.\n\n## 2. Le champ de gravitation\n\nAutour de la Terre, tout corps de masse m subit **P = m × g**.\n\n- au sol : g₀ ≈ 9,8 N/kg\n- à l'altitude h : **g = g₀ × R² ÷ (R + h)²**, R = 6 400 km\n\nÀ 6 400 km d'altitude : g₀/4 ≈ 2,45 N/kg.\n\n## 3. Le mouvement d'un satellite\n\nUn **satellite** tourne autour d'un astre. **Naturel** : la Lune. **Artificiel** : Spoutnik (1957, le premier), Station spatiale.\n\nLancé assez vite, il **tombe autour** de la Terre sans la toucher.\n\n**v = √(g₀R² ÷ r)**, avec **r = R + h**\n\n**Période de révolution** (durée d'un tour) : **T = 2πr ÷ v**\n\n**Exemple.** h = 400 km : r = 6,8 × 10⁶ m. v = √(9,8 × (6,4 × 10⁶)² ÷ 6,8 × 10⁶) ≈ **7 700 m/s**. T ≈ 5 550 s ≈ **93 min**.\n\nPlus le satellite est haut, plus il est **lent** et plus sa période est longue. Sa masse ne compte pas.\n\n## 4. La troisième loi de Kepler\n\nPour tous les satellites d'un même astre :\n\n**T² ÷ r³ = constante**\n\nSi l'on connaît un satellite, on peut prévoir les autres.\n\n## 5. Le satellite géostationnaire\n\nIl paraît **immobile** dans le ciel : il tourne en même temps que la Terre.\n\n- dans le plan de l'**équateur**\n- même sens que la Terre, en **un jour**\n- altitude : environ **36 000 km**\n\n**Usages** : télévision par satellite (l'antenne reste fixe), météo, téléphone.\n\nD'autres satellites, plus bas, servent au **GPS**, à la surveillance des forêts et des récoltes, à l'Internet.\n\n## 6. Dans la culture\n\nPour beaucoup de peuples, le ciel raconte des histoires et rythme les travaux des champs. La science explique le mouvement des astres ; elle n'enlève rien à leur poésie.\n\n## À retenir\n\n- F = Gmm'/d².\n- Géostationnaire : équateur, 36 000 km, un jour.",
+      "exercises": [
+        {
+          "title": "Distance",
+          "statement": "La force entre deux astres est F. Que devient-elle si : a) la distance triple ; b) l'une des masses double ?",
+          "hint": "1/d².",
+          "solution": "a) F/9 ; b) 2F.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un satellite d'observation",
+          "statement": "h = 800 km. Calcule r, v et T (g₀ = 9,8 ; R = 6 400 km).",
+          "hint": "r = 7,2 × 10⁶ m.",
+          "solution": "v ≈ 7 470 m/s ; T ≈ 6 060 s, soit environ 1 h 41 min.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Kepler",
+          "statement": "La Lune est à 384 000 km et tourne en 27,3 jours. Avec T²/r³, retrouve la période d'un satellite à 42 200 km du centre de la Terre. Conclus.",
+          "hint": "T = 27,3 × (42 200/384 000)^(3/2).",
+          "solution": "(0,1099)^(1,5) ≈ 0,0364. T ≈ 0,995 jour : à peu près un jour. C'est un satellite géostationnaire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les sources d'énergie",
+      "theme": "Énergie",
+      "summary": "Choisir l'énergie de demain.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUne coupure de courant, et tout s'arrête : lumière, ventilateur, téléphone, froid du congélateur. D'où vient cette énergie, et en aurons-nous toujours ?\n\n## 1. Deux familles\n\n**Renouvelables** : la nature les reconstitue à l'échelle d'une vie.\n\n**Non renouvelables** : leurs réserves s'épuisent, car il a fallu des millions d'années pour les former.\n\n## 2. Les énergies renouvelables\n\n- **Hydroélectrique** : l'eau d'un barrage fait tourner une **turbine**. **Nangbéto**, sur le Mono, partagé avec le Bénin.\n- **Éolienne** : le vent fait tourner des pales. Le Sénégal possède un grand parc à Taïba Ndiaye (158 MW). Au Togo, un projet près de Lomé n'a pas abouti ; la côte reste la zone la plus ventée.\n- **Solaire** : **photovoltaïque** (électricité) ou thermique (chaleur). La centrale de **Blitta** alimente des milliers de foyers.\n- **Géothermique** : chaleur du sous-sol. Kenya, Islande.\n- **Marine** : marées, vagues, courants.\n- **Bioénergie** : bois, charbon de bois, **biogaz**, biocarburants. Renouvelable **à condition** de replanter.\n\n## 3. Les énergies non renouvelables\n\n- **Fossiles** : **charbon, pétrole, gaz naturel**. Faciles à utiliser, mais elles rejettent du **CO₂** et des polluants.\n- **Nucléaire** : fission de l'**uranium**. Très puissante, peu de CO₂, mais **déchets** radioactifs, risque d'accident et coût élevé.\n\n## 4. L'énergie se conserve\n\n**L'énergie ne se crée pas et ne se perd pas : elle se transforme ou se transfère.**\n\nÉnergie reçue = énergie utile + énergie « perdue » (souvent en chaleur).\n\n**Rendement = énergie utile ÷ énergie reçue**, toujours inférieur à 1\n\n**Trois conversions**\n\n- **Solaire** : rayonnement → cellule → **électricité** + chaleur. Rendement 15 à 22 %.\n- **Éolienne** : énergie cinétique du vent → pales → alternateur → électricité. Rendement 30 à 45 %.\n- **Nucléaire** : fission → chaleur → vapeur → turbine → alternateur → électricité. Rendement environ 33 %.\n\n![Chaînes de conversion : solaire, éolienne et nucléaire](/cours/physique-chimie-tle-a4/conversions.svg)\n\n## 5. Calculer\n\nUne école veut un panneau de 2 m², rendement 18 %, éclairement 1 000 W/m² pendant l'équivalent de 5 h par jour.\n\n- puissance reçue : 2 000 W ; puissance électrique : **360 W**\n- énergie par jour : 360 × 5 = 1 800 Wh = **1,8 kWh**\n\nElle alimente dix lampes LED de 9 W pendant 5 h (0,45 kWh), un ventilateur de 50 W pendant 8 h (0,4 kWh) et plusieurs téléphones.\n\n## 6. Choisir\n\nAucune source n'est parfaite. On compare : **coût**, disponibilité, pollution, emplois, stockage. Le soleil et le vent sont **intermittents** : il faut des batteries, ou plusieurs sources ensemble (**mix énergétique**).\n\n**La moins chère et la plus propre est celle qu'on ne gaspille pas.**\n\n## À retenir\n\n- Renouvelable : se reconstitue à l'échelle humaine.\n- L'énergie se conserve ; le rendement est toujours < 100 %.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Renouvelable ou non ? a) Gaz naturel ; b) vent ; c) uranium ; d) biogaz ; e) marées.",
+          "hint": "Se reconstitue-t-elle ?",
+          "solution": "Renouvelables : b), d), e). Non renouvelables : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rendement",
+          "statement": "Une centrale thermique reçoit 900 MJ de gaz et fournit 100 kWh. Calcule son rendement. Où est passé le reste ?",
+          "hint": "1 kWh = 3,6 MJ.",
+          "solution": "360 MJ/900 MJ = 40 %. Le reste est de la chaleur, évacuée dans l'air ou l'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Groupe ou soleil ?",
+          "statement": "Un atelier consomme 4 kWh par jour. Groupe électrogène : 0,4 L d'essence par kWh, à 700 FCFA le litre. Installation solaire : 1 200 000 FCFA. Au bout de combien de temps le solaire est-il rentable (sans compter l'entretien) ? Cite un avantage et un inconvénient.",
+          "hint": "Coût journalier du groupe.",
+          "solution": "4 × 0,4 × 700 = 1 120 FCFA par jour. 1 200 000/1 120 ≈ 1 071 jours, soit environ 2,9 ans. Avantage : ni bruit ni fumée. Inconvénient : dépense de départ élevée, batteries à remplacer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les ondes et la nature de la lumière",
+      "theme": "Vibrations et ondes",
+      "summary": "Vagues, sons, lumière et photons.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nLa lumière est-elle une **vague** ou une pluie de **grains** ? Newton et Huygens se sont opposés sur cette question. La réponse, trois siècles plus tard, est étonnante : **les deux**.\n\n## 1. La propagation d'un signal\n\n- **Phénomène vibratoire** : mouvement de va-et-vient qui se répète. Corde de guitare.\n- **Signal** : perturbation qui se déplace.\n- **Milieu de propagation** : ce qui la transmet. Air, eau, corde.\n- **Onde** : propagation d'une perturbation. Elle transporte de l'**énergie**, **pas de matière**.\n\n## 2. Les types d'ondes\n\n**Mécaniques** : elles ont besoin de **matière**.\n\n- **Transversales** : la perturbation est perpendiculaire à la propagation. Corde, vague.\n- **Longitudinales** : elle est parallèle. **Son**, ressort.\n\n**Électromagnétiques** : elles se propagent aussi dans le **vide**. **Lumière**, radio, wifi, micro-ondes, rayons X.\n\nDans l'espace, personne ne t'entendrait crier, mais on te verrait.\n\n## 3. Les grandeurs\n\n- **Célérité c** : c = d ÷ t. Son dans l'air : **340 m/s**. Lumière dans le vide : **300 000 km/s**.\n- **Période T** (s) et **fréquence N = 1/T** (Hz)\n- **Longueur d'onde λ** (m) : distance parcourue pendant une période, distance entre deux crêtes.\n\n**λ = c × T = c ÷ N**\n\n![Aspect d'une corde à un instant donné](/cours/physique-chimie-1re-cd/onde.svg)\n\n**Exemple.** Une note de 440 Hz : λ = 340/440 ≈ **0,77 m**. Radio FM à 100 MHz : λ = 3 × 10⁸/10⁸ = **3 m**.\n\n## 4. La lumière est une onde\n\n**Expérience de Young (1801)** : la lumière qui passe par deux fentes donne, sur un écran, des bandes claires **et sombres**. De la lumière ajoutée à de la lumière donne de l'obscurité : c'est une **interférence**, propre aux ondes.\n\nLa **diffraction** (la lumière s'étale après un petit trou) le confirme.\n\n**Spectre** : rayons γ, X, ultraviolets, **visible (400 à 800 nm)**, infrarouges, micro-ondes, radio.\n\n## 5. La lumière est faite de grains\n\n**Effet photoélectrique** : une lumière ultraviolette arrache des électrons à une plaque de zinc. Une lumière rouge, même très forte, n'arrache **rien**. Une onde ne peut pas expliquer cela.\n\nEn 1905, **Einstein** propose : la lumière est faite de **photons**, des grains d'énergie\n\n**E = h × N**, avec h = 6,63 × 10⁻³⁴ J·s\n\nUn photon ultraviolet a assez d'énergie pour arracher un électron ; un photon rouge, non.\n\n**Applications** : panneaux solaires, appareils photo, portes automatiques.\n\n## 6. La dualité\n\n**La lumière se comporte comme une onde ou comme un flux de photons, selon l'expérience.** Les deux descriptions sont utiles et se complètent. Les électrons aussi ont cette double nature !\n\n## À retenir\n\n- λ = c/N ; une onde ne transporte pas de matière.\n- Interférences : onde. Effet photoélectrique : photons.",
+      "exercises": [
+        {
+          "title": "Quel type ?",
+          "statement": "Mécanique ou électromagnétique ? a) Tam-tam ; b) wifi ; c) vague ; d) rayons X.",
+          "hint": "Traverse-t-elle le vide ?",
+          "solution": "Mécaniques : a), c). Électromagnétiques : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) L'éclair est vu, et le tonnerre entendu 6 s après : à quelle distance est l'orage ? b) Quelle est la fréquence d'une lumière verte de 550 nm ?",
+          "hint": "d = ct ; N = c/λ.",
+          "solution": "a) 2 040 m. b) 3 × 10⁸/5,5 × 10⁻⁷ ≈ 5,5 × 10¹⁴ Hz.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Photons",
+          "statement": "Calcule l'énergie d'un photon rouge (700 nm) et d'un photon ultraviolet (250 nm). Il faut 6,9 × 10⁻¹⁹ J pour arracher un électron au zinc : lequel y parvient ? Pourquoi les UV sont-ils dangereux pour la peau ?",
+          "hint": "E = hc/λ.",
+          "solution": "Rouge : 2,8 × 10⁻¹⁹ J ; UV : 8,0 × 10⁻¹⁹ J : seul l'UV y parvient. Ces photons très énergétiques peuvent aussi abîmer les molécules de nos cellules, comme l'ADN.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le noyau et la radioactivité",
+      "theme": "Physique nucléaire",
+      "summary": "Des noyaux qui se transforment.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nMarie Curie, deux prix Nobel, a travaillé toute sa vie sur la **radioactivité**. Ses carnets sont encore radioactifs aujourd'hui, et on les garde dans des boîtes en plomb.\n\n## 1. Le noyau\n\n**ᴬ_Z X** : Z **protons**, A − Z **neutrons**. A : nombre de **nucléons**.\n\n**Isotopes** : même Z, A différents. Carbone 12, carbone 14.\n\n**Une force très intense**, l'interaction forte, tient les nucléons ensemble.\n\n## 2. Un défaut de masse\n\nUn noyau est plus **léger** que ses nucléons séparés. La masse manquante est devenue de l'énergie :\n\n**E = Δm × c²** (Einstein)\n\nC'est l'**énergie de liaison**, celle qu'il faut fournir pour casser le noyau. 1 u (1,66 × 10⁻²⁷ kg) correspond à **931,5 MeV**.\n\n**Hélium 4** : Δm = 0,0304 u, E ≈ 28,3 MeV, soit 7,1 MeV **par nucléon**. Plus cette valeur est grande, plus le noyau est **stable**. Le fer est parmi les plus stables : 8,8 MeV.\n\n## 3. La radioactivité\n\nCertains noyaux, trop gros ou mal équilibrés, sont **instables**. Ils se transforment **spontanément**, au hasard, en émettant des rayonnements. Rien ne peut l'accélérer ou l'arrêter.\n\n- **α** : noyau d'hélium ⁴₂He. Arrêté par une feuille de papier.\n- **β⁻** : électron ⁰₋₁e. Arrêté par une mince plaque d'aluminium.\n- **β⁺** : positon ⁰₁e.\n- **γ** : rayonnement très pénétrant. Il faut du plomb ou un béton épais.\n\n**Lois de conservation** : la somme des **A** et la somme des **Z** sont les mêmes avant et après.\n\n- ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He\n- ¹⁴₆C → ¹⁴₇N + ⁰₋₁e\n\n## 4. La décroissance\n\n**Période (demi-vie) T** : temps au bout duquel la **moitié** des noyaux a disparu.\n\nAprès n périodes : **N = N₀ ÷ 2ⁿ**. Formule générale : **N = N₀ e^(−λt)**, avec λ = ln 2/T.\n\n![Courbe de décroissance radioactive](/cours/physique-chimie-tle-cd/decroissance.svg)\n\n**Activité** : nombre de désintégrations par seconde, en **becquerels (Bq)**. Elle diminue de la même façon.\n\n**Quelques périodes** : iode 131, 8 jours ; carbone 14, 5 730 ans ; uranium 238, 4,5 milliards d'années.\n\n## 5. Dater le passé\n\nUn être vivant absorbe du carbone 14. À sa mort, il n'en reçoit plus : le carbone 14 diminue.\n\n**Exemple.** Une statuette en bois ne contient plus que le **quart** du carbone 14 d'un bois vivant : 2 périodes, soit environ **11 500 ans**.\n\nLes archéologues utilisent cette méthode pour dater charbons, os et tissus.\n\n## 6. Usages et dangers\n\n**Santé** : imagerie, radiothérapie. **Industrie** : contrôle des soudures. **Agriculture** : conservation, amélioration des plantes.\n\n**Dangers** : brûlures, cancers. Se protéger : **distance, durée, écran**. ☢ est le symbole à connaître : on ne touche pas, on prévient.\n\n## À retenir\n\n- A et Z se conservent.\n- Après une période, il reste la moitié ; après deux, le quart.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "a) ²³⁸₉₂U → … + ⁴₂He ; b) ¹³¹₅₃I → … + ⁰₋₁e. (Z : Th 90, Xe 54)",
+          "hint": "A, puis Z.",
+          "solution": "a) ²³⁴₉₀Th ; b) ¹³¹₅₄Xe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Iode 131",
+          "statement": "Un hôpital reçoit 80 mg d'iode 131 (T = 8 jours). Combien en reste-t-il après 8, 16 et 32 jours ?",
+          "hint": "Divise par 2.",
+          "solution": "40 mg ; 20 mg ; 5 mg.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La fraude",
+          "statement": "Un antiquaire vend un masque « vieux de 3 000 ans ». L'analyse montre qu'il contient 99 % du carbone 14 d'un bois récent. Conclus (T = 5 730 ans, ln 0,99 ≈ −0,01).",
+          "hint": "t = −T ln(0,99)/ln 2.",
+          "solution": "t ≈ 5 730 × 0,01/0,693 ≈ 83 ans : le bois a moins d'un siècle. À 3 000 ans, il n'en resterait qu'environ 70 %. La date annoncée est fausse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Fission et fusion nucléaires",
+      "theme": "Physique nucléaire",
+      "summary": "L'énergie des étoiles et des centrales.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe Soleil brille depuis 4,6 milliards d'années. S'il brûlait du charbon, il se serait éteint en quelques milliers d'années. Son secret : la **fusion**.\n\n## 1. Deux façons de libérer l'énergie du noyau\n\n- **Fission** : un gros noyau se **casse** en deux.\n- **Fusion** : deux petits noyaux s'**unissent**.\n\nDans les deux cas, la masse totale **diminue** un peu : elle devient de l'énergie, **E = Δm × c²**. Comme c² est immense (9 × 10¹⁶), une petite masse donne une énergie énorme.\n\n## 2. La fission\n\nUn **neutron** frappe un noyau d'uranium 235 :\n\n²³⁵₉₂U + ¹₀n → ¹³⁹₅₄Xe + ⁹⁴₃₈Sr + 3 ¹₀n\n\nOn vérifie : A : 236 = 139 + 94 + 3 ; Z : 92 = 54 + 38.\n\n**Énergie** : environ 200 MeV par noyau. **1 g** d'uranium 235 libère autant d'énergie que **2 tonnes** de pétrole environ.\n\n**Réaction en chaîne** : les 3 neutrons peuvent casser 3 autres noyaux, qui en libèrent 9…\n\n- **contrôlée** : des barres absorbent les neutrons en trop. **Centrale** électrique.\n- **non contrôlée** : **bombe**.\n\n![Réaction en chaîne de fission](/cours/physique-chimie-tle-a4/chaine.svg)\n\n## 3. La centrale nucléaire\n\nfission → chaleur → vapeur d'eau → turbine → alternateur → électricité\n\nEn Afrique, l'Afrique du Sud possède une centrale (Koeberg), et l'Égypte en construit une.\n\n## 4. La fusion\n\n²₁H + ³₁H → ⁴₂He + ¹₀n + 17,6 MeV\n\nLes noyaux, tous deux positifs, se repoussent. Pour les unir, il faut plus de **100 millions de degrés** sur Terre. Le Soleil y parvient grâce à sa masse immense.\n\n**Avantages** : combustible abondant, peu de déchets à longue vie. **Difficulté** : contenir un gaz aussi chaud. Le projet international **ITER**, en France, cherche à le faire. On ne produit pas encore d'électricité ainsi.\n\n## 5. Comparer\n\n- **Fission** : noyaux lourds, maîtrisée, déchets dangereux pendant très longtemps\n- **Fusion** : noyaux légers, pas encore maîtrisée, étoiles\n\n## 6. Un débat de société\n\n**Pour** : beaucoup d'électricité, peu de CO₂, indépendance vis-à-vis du pétrole.\n\n**Contre** : accidents (**Tchernobyl** 1986, **Fukushima** 2011), déchets, coût, risque d'armes.\n\n**Hiroshima et Nagasaki**, en août 1945 : deux bombes tuent plus de 100 000 personnes. Le **traité de Pelindaba** fait de l'Afrique une zone **sans armes nucléaires**.\n\nUne même découverte peut soigner, éclairer ou détruire : la science donne un pouvoir, la société décide de son usage.\n\n## À retenir\n\n- Fission : on casse un gros noyau. Fusion : on unit deux petits.\n- E = Δm c².",
+      "exercises": [
+        {
+          "title": "Fission ou fusion ?",
+          "statement": "a) Soleil ; b) centrale de Koeberg ; c) ²H + ³H ; d) uranium 235 frappé par un neutron.",
+          "hint": "Lourd ou léger ?",
+          "solution": "Fusion : a), c). Fission : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équilibrer",
+          "statement": "Complète : ²³⁵₉₂U + ¹₀n → ¹⁴⁰₅₄Xe + …Sr + 2 ¹₀n (Z du strontium : 38).",
+          "hint": "A : 236 = 140 + A + 2.",
+          "solution": "⁹⁴₃₈Sr.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Masse et énergie",
+          "statement": "Dans la fusion ci-dessus, la masse diminue de 0,0189 u. Retrouve l'énergie libérée en MeV. Le Soleil perd 4 millions de tonnes par seconde : quelle est sa puissance ?",
+          "hint": "931,5 MeV par u ; P = Δm c²/t.",
+          "solution": "0,0189 × 931,5 ≈ 17,6 MeV. P = 4 × 10⁹ × 9 × 10¹⁶ = 3,6 × 10²⁶ W.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La cinétique chimique",
+      "theme": "Chimie générale",
+      "summary": "Accélérer, ralentir, contrôler une réaction.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn œuf cuit en 10 minutes, une viande au réfrigérateur se garde 3 jours, une statue de bronze verdit en 50 ans. La **cinétique** étudie la **vitesse** des transformations.\n\n## 1. Trois sortes de réactions\n\n- **Rapides** : elles semblent instantanées. Explosion, précipitation, acide + base.\n- **Lentes** : on peut les suivre. Rouille, cuisson, fermentation.\n- **Infiniment lentes** : possibles, mais invisibles à notre échelle. Le papier d'un livre à l'air, sans flamme.\n\n## 2. Mesurer une vitesse\n\n**Vitesse moyenne de formation d'un produit** :\n\n**v = (n₂ − n₁) ÷ (t₂ − t₁)**, en mol/s ou mol/min\n\n**Vitesse moyenne de disparition d'un réactif** : v = (n₁ − n₂) ÷ (t₂ − t₁).\n\n**Exemple.** Un comprimé effervescent dégage du CO₂ : 0 mmol au départ, 6 mmol à 1 min, 9 à 2 min, 10 à 3 min.\n\n- 1re minute : **6 mmol/min** ; 2e : **3** ; 3e : **1**\n\nLa réaction **ralentit**, car les réactifs s'épuisent.\n\n![Quantité de gaz formé en fonction du temps](/cours/physique-chimie-tle-a4/vitesse.svg)\n\n**Avec l'équation** : pour 2 H₂O₂ → 2 H₂O + O₂, H₂O₂ disparaît **deux fois** plus vite que O₂ ne se forme.\n\n## 3. La température\n\nPlus il fait **chaud**, plus la réaction est rapide : les molécules bougent plus vite et se heurtent plus fort.\n\n- **Accélérer** : marmite à pression, étuve.\n- **Ralentir** : réfrigérateur, congélateur. Les vaccins sont gardés au froid.\n- **Arrêter** : plonger dans l'eau glacée (trempe).\n\n## 4. La concentration\n\nPlus les réactifs sont **concentrés**, plus les rencontres sont fréquentes. Une braise rougit vivement dans du dioxygène pur.\n\nLa **surface de contact** joue aussi : le petit bois brûle plus vite qu'une bûche, le sucre en poudre fond plus vite qu'un morceau.\n\n## 5. Le catalyseur\n\nIl **accélère** la réaction et se retrouve **intact** à la fin. Une petite quantité suffit. Il ne change pas la quantité de produit obtenue.\n\n- **Enzymes** : amylase de la salive, levures du pain et de la bière. Dans notre corps, des milliers de réactions en dépendent.\n- **Industrie** : fer pour fabriquer l'ammoniac des engrais.\n- **Pot catalytique** : platine et palladium transforment des gaz toxiques.\n\n**Expérience.** L'eau oxygénée se conserve des mois. Ajoute un morceau de foie cru : elle mousse aussitôt. L'enzyme du foie, la **catalase**, libère le dioxygène.\n\n## 6. Utile en restauration d'art\n\nPour protéger une peinture, un masque ou un manuscrit, on **ralentit** sa dégradation : peu de lumière, air sec, température stable, vitrine sans dioxygène. La cinétique sauve la mémoire !\n\n## À retenir\n\n- La vitesse diminue quand les réactifs s'épuisent.\n- Température, concentration, catalyseur : les trois leviers.",
+      "exercises": [
+        {
+          "title": "Quel levier ?",
+          "statement": "a) Souffler sur le charbon ; b) mettre le poisson dans la glace ; c) ajouter de la levure ; d) râper le gari finement avant de le tremper.",
+          "hint": "Un levier chacun.",
+          "solution": "a) Concentration en O₂ ; b) température ; c) catalyseur ; d) surface de contact.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "On dose un produit : 0,02 mol à 5 min, 0,05 mol à 15 min, 0,06 mol à 25 min. Calcule les vitesses moyennes. Comment évoluent-elles ?",
+          "hint": "Différences.",
+          "solution": "Entre 5 et 15 min : 0,003 mol/min. Entre 15 et 25 min : 0,001 mol/min. La réaction ralentit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trois expériences",
+          "statement": "Même réaction : A à 20 °C ; B à 40 °C ; C à 20 °C avec catalyseur. A finit en 60 min, B en 15, C en 5. Les trois donnent 0,1 mol de produit. Compare les vitesses moyennes et explique pourquoi la quantité finale est la même.",
+          "hint": "0,1 mol ÷ durée.",
+          "solution": "A : 1,7 × 10⁻³ ; B : 6,7 × 10⁻³ ; C : 0,02 mol/min. Température et catalyseur accélèrent, mais la quantité finale ne dépend que des réactifs mis au départ.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Hydrocarbures : substitution et addition",
+      "theme": "Chimie organique",
+      "summary": "Reconnaître et prévoir les réactions.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nGaz de cuisine, sac en plastique, essence, parfum de synthèse : tout part des **hydrocarbures**, des molécules faites seulement de carbone et d'hydrogène.\n\n## 1. Saturés ou insaturés\n\n- **Alcanes** CₙH₂ₙ₊₂ : liaisons **simples**. **Saturés**. Méthane CH₄, éthane, propane, butane.\n- **Alcènes** CₙH₂ₙ : une **double** liaison. Éthylène CH₂=CH₂.\n- **Alcynes** CₙH₂ₙ₋₂ : une **triple** liaison. Acétylène HC≡CH.\n- **Benzène** C₆H₆ : anneau de six carbones, très stable.\n\n**Test** : un alcène ou un alcyne **décolore** l'eau de brome ; un alcane, non.\n\n## 2. La substitution\n\n**Un atome (ou un groupe) en remplace un autre.** Le squelette ne change pas. Il se forme deux produits.\n\n**Halogénation d'un alcane**, à la **lumière** :\n\n- CH₄ + Cl₂ → CH₃Cl + HCl (chlorométhane)\n- C₂H₆ + Br₂ → C₂H₅Br + HBr (bromoéthane)\n- on peut continuer : CH₂Cl₂, **CHCl₃** (chloroforme), CCl₄\n\n**Sur le benzène**, avec un catalyseur :\n\n- **chloration** : C₆H₆ + Cl₂ → C₆H₅Cl + HCl\n- **bromation** : C₆H₆ + Br₂ → C₆H₅Br + HBr\n- **nitration** : C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (nitrobenzène)\n\n## 3. L'addition\n\n**Une double ou une triple liaison s'ouvre et des atomes s'y fixent.** Il se forme **un seul** produit.\n\n**Hydrogénation** (catalyseur)\n\n- CH₂=CH₂ + H₂ → CH₃–CH₃\n- HC≡CH + H₂ → CH₂=CH₂, puis CH₃–CH₃\n- C₆H₆ + 3 H₂ → C₆H₁₂ (cyclohexane)\n\nC'est ainsi qu'on durcit des huiles en **margarine**.\n\n**Hydratation** (addition d'eau)\n\n- CH₂=CH₂ + H₂O → **CH₃–CH₂OH** (éthanol)\n- HC≡CH + H₂O → **CH₃–CHO** (éthanal)\n\n**Hydrochloration de l'acétylène**\n\n- HC≡CH + HCl → **CH₂=CHCl** (chlorure de vinyle, base du **PVC**)\n\n**Chloration**\n\n- CH₂=CH₂ + Cl₂ → CH₂Cl–CH₂Cl (1,2-dichloroéthane)\n- C₆H₆ + 3 Cl₂ → C₆H₆Cl₆, à la **lumière**\n\n## 4. Comment choisir ?\n\n- alcane : **substitution**, jamais d'addition\n- alcène, alcyne : **addition**\n- benzène : surtout **substitution** ; addition dans des conditions difficiles\n\n**Compter les produits** : deux (dont HCl, HBr ou H₂O) : substitution. Un seul : addition.\n\n![Substitution et addition comparées](/cours/physique-chimie-tle-a4/subst-add.svg)\n\n## 5. Attention\n\nBenzène **cancérogène**, chloroforme et solvants chlorés **toxiques** : on les manipule en laboratoire, sous hotte. L'insecticide **lindane**, issu du benzène et du chlore, a été interdit, car il reste longtemps dans les sols et les corps.\n\n## À retenir\n\n- Substitution : on remplace. Addition : on ouvre une liaison multiple.\n- L'eau de brome repère les liaisons multiples.",
+      "exercises": [
+        {
+          "title": "Substitution ou addition ?",
+          "statement": "a) CH₄ + Br₂ → CH₃Br + HBr ; b) C₃H₆ + H₂ → C₃H₈ ; c) C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O ; d) C₂H₄ + Br₂ → C₂H₄Br₂.",
+          "hint": "Compte les produits.",
+          "solution": "Substitution : a), c). Addition : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter",
+          "statement": "a) CH₂=CH₂ + HCl → … ; b) C₃H₈ + Cl₂ → C₃H₇Cl + … ; c) HC≡CH + 2 H₂ → …",
+          "hint": "Addition, substitution, addition.",
+          "solution": "a) CH₃–CH₂Cl ; b) HCl ; c) CH₃–CH₃.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver l'hydrocarbure",
+          "statement": "Un hydrocarbure A décolore l'eau de brome et a une masse molaire de 42 g/mol. Est-ce un alcane, un alcène ou un alcyne ? Donne sa formule, son nom, et l'équation avec le dibrome.",
+          "hint": "14n = 42.",
+          "solution": "Il est insaturé. Alcène : 14n = 42, n = 3 : C₃H₆, propène (un alcyne aurait 14n − 2, impossible). CH₃–CH=CH₂ + Br₂ → CH₃–CHBr–CH₂Br.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Oxydation ménagée, élimination et condensation",
+      "theme": "Chimie organique",
+      "summary": "Trois autres réactions de l'éthanol et de ses cousins.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn vin de palme oublié devient aigre : son **alcool** s'est changé en **acide**. Sans le vouloir, tu as réalisé une **oxydation ménagée**.\n\n## 1. L'oxydation ménagée\n\nUne oxydation **ménagée** ne casse pas la chaîne de carbone (contrairement à une combustion).\n\n**La lampe sans flamme.** On chauffe une spirale de cuivre ou de platine et on la suspend au-dessus d'éthanol tiède : elle reste **rouge** sans flamme. Des vapeurs piquantes se dégagent.\n\n- **CH₃–CH₂OH + ½ O₂ → CH₃–CHO + H₂O** — **éthanal**\n- **CH₃–CHO + ½ O₂ → CH₃–COOH** — **acide éthanoïque**\n\n**Tests** : l'éthanal rosit le **réactif de Schiff** ; l'acide rougit le papier **pH**.\n\nLa réaction **dégage** de la chaleur : c'est elle qui garde le fil rouge.\n\n**Dans le corps**, le foie fait la même chose : éthanol → éthanal, toxique, responsable d'une partie de la « gueule de bois » → acide.\n\n## 2. L'élimination\n\n**Une petite molécule quitte la molécule de départ ; une liaison double (ou triple) apparaît.** C'est l'**inverse** de l'addition.\n\n- **Déshydrogénation** (départ de H₂) : C₂H₆ → CH₂=CH₂ + H₂ ; CH₃–CH₂OH → CH₃–CHO + H₂ (cuivre, 300 °C)\n- **Déshydratation** (départ de H₂O) : CH₃–CH₂OH → CH₂=CH₂ + H₂O (alumine, environ 400 °C)\n- **Élimination de HCl** : CH₂Cl–CH₂Cl → CH₂=CHCl + HCl\n\nLa dernière réaction sert à fabriquer le chlorure de vinyle, donc le PVC.\n\n## 3. La condensation\n\n**Deux molécules s'unissent en éliminant une petite molécule**, souvent de l'eau.\n\n**Estérification**\n\n**CH₃–COOH + C₂H₅OH ⇌ CH₃–COO–C₂H₅ + H₂O**\n\nacide éthanoïque + éthanol ⇌ **éthanoate d'éthyle** + eau\n\n- **lente** : il faut chauffer, avec un catalyseur acide\n- **limitée** : la réaction inverse (**hydrolyse**) existe. Avec 1 mol de chaque réactif, on obtient environ **0,67 mol** d'ester\n- **athermique**\n\n![L'estérification : une réaction lente et limitée](/cours/physique-chimie-tle-cd/esterification.svg)\n\n**Les esters sentent bon** : banane, poire, ananas, rhum. On les emploie dans les parfums, les bonbons et comme solvants (vernis à ongles).\n\n**Polycondensation** : la condensation se répète des milliers de fois. On obtient un **polymère** (leçon suivante).\n\n## 4. Résumé\n\n- **Substitution** : A–B + C → A–C + B\n- **Addition** : liaison multiple + X → 1 produit\n- **Élimination** : 1 molécule → liaison multiple + petite molécule\n- **Condensation** : 2 molécules → 1 grande + petite molécule\n- **Oxydation ménagée** : alcool → aldéhyde → acide\n\n## 5. L'esprit du chimiste\n\nAvec de l'éthylène, on prépare de l'éthanol, puis de l'éthanal, de l'acide éthanoïque et un parfum. C'est une **chaîne de synthèse** : comme un écrivain avec 26 lettres, le chimiste combine quelques réactions pour créer des millions de molécules.\n\n## À retenir\n\n- Éthanol → éthanal → acide éthanoïque.\n- Acide + alcool ⇌ ester + eau.",
+      "exercises": [
+        {
+          "title": "Quelle réaction ?",
+          "statement": "a) C₂H₅OH → C₂H₄ + H₂O ; b) acide + alcool → ester + eau ; c) CH₃CHO + ½ O₂ → CH₃COOH.",
+          "hint": "Trois familles.",
+          "solution": "a) Élimination (déshydratation) ; b) condensation (estérification) ; c) oxydation ménagée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ester",
+          "statement": "Écris l'équation entre l'acide méthanoïque H–COOH et le méthanol CH₃OH. Nomme l'ester. Avec 1 mol de chaque, combien d'ester obtient-on environ ?",
+          "hint": "Même modèle.",
+          "solution": "H–COOH + CH₃OH ⇌ H–COO–CH₃ + H₂O : méthanoate de méthyle. Environ 0,67 mol.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Chaîne de synthèse",
+          "statement": "Propose les étapes pour fabriquer de l'éthanoate d'éthyle en partant seulement d'éthylène, d'eau et de dioxygène.",
+          "hint": "Il faut un alcool et un acide.",
+          "solution": "1) CH₂=CH₂ + H₂O → C₂H₅OH. 2) Une partie de l'éthanol est oxydée : C₂H₅OH + O₂ → CH₃COOH + H₂O. 3) CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les polymères",
+      "theme": "Chimie organique",
+      "summary": "Plastiques et textiles : utiles et encombrants.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nRegarde autour de toi : seau, sachet, stylo, chemise, colle, chaise… Enlève tout ce qui est en **polymère** : que reste-t-il ?\n\n## 1. Vocabulaire\n\n- **Polymère** : très longue molécule, faite d'un **motif** répété. Du grec : poly, plusieurs ; méros, partie.\n- **Monomère** : la petite molécule de départ.\n- **Degré de polymérisation n** : nombre de motifs. **M(polymère) = n × M(motif)**.\n\n**Naturels** : cellulose (coton, bois), amidon, caoutchouc de l'hévéa, laine, soie. **Synthétiques** : plastiques, nylon.\n\n## 2. La polyaddition\n\nDes monomères à **double liaison** s'ajoutent les uns aux autres. **Rien n'est éliminé.**\n\n**n CH₂=CH₂ → –(CH₂–CH₂)–ₙ**\n\n- éthylène → **polyéthylène (PE)** : sachets, bidons, tuyaux\n- propène → **polypropylène (PP)** : chaises, cordes, seaux\n- chlorure de vinyle CH₂=CHCl → **PVC** : tuyaux, sols, câbles\n- styrène → **polystyrène (PS)** : emballages, isolation\n- tétrafluoroéthylène → **PTFE (Téflon)** : poêles\n\n![Du monomère au polymère](/cours/physique-chimie-tle-a4/polymere.svg)\n\n## 3. La polycondensation\n\nDes monomères à **deux fonctions** s'unissent en éliminant une petite molécule (**eau** ou HCl).\n\n- **Polyesters** : diacide + diol. **Tergal** (tissus), **PET** (bouteilles)\n- **Polyamides** : diacide + diamine. **Nylon 6-6** : bas, cordes, filets de pêche, brosses à dents\n- **Bakélite** : phénol + méthanal. Prises, poignées. Elle ne fond pas quand on la chauffe.\n\n**Fabriquer du nylon** (démonstration du professeur) : deux liquides non miscibles, l'un avec la diamine, l'autre avec un dichlorure d'acide, sont superposés. Un film se forme à leur frontière ; on le tire comme un fil sans fin !\n\n## 4. Deux comportements\n\n- **Thermoplastiques** : fondent quand on les chauffe. On peut les remouler, donc les **recycler**. PE, PP, PET, PVC.\n- **Thermodurcissables** : durcissent définitivement. Bakélite.\n\n## 5. Les avantages\n\nLégers, solides, bon marché, imperméables, isolants, faciles à mouler. En médecine : seringues, poches de sang, prothèses, valves du cœur.\n\n## 6. Les inconvénients\n\n- **Très lents à se dégrader** : des dizaines, voire des centaines d'années.\n- **Pollution** : caniveaux bouchés et **inondations**, animaux étouffés, **microplastiques** dans les mers et les poissons.\n- **Fumées toxiques** quand on les brûle à l'air libre : le PVC libère du **HCl** et parfois des dioxines.\n- Fabriqués à partir du **pétrole**.\n\n## 7. Agir\n\n1. **Refuser** le sachet inutile. 2. **Réduire**. 3. **Réutiliser**. 4. **Recycler** : pavés, sacs, œuvres d'art en plastique récupéré. 5. **Remplacer** : feuilles, calebasse, coton, papier, plastiques biodégradables.\n\nBeaucoup de pays africains limitent ou interdisent les sachets plastiques non biodégradables. Les lois comptent, nos gestes aussi.\n\n## À retenir\n\n- Polyaddition : rien n'est perdu. Polycondensation : départ d'eau ou de HCl.\n- Ne jamais brûler les plastiques.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Quel polymère pour : a) tuyau d'eau ; b) bouteille ; c) filet de pêche ; d) sachet noir ; e) prise électrique ?",
+          "hint": "PVC, PET, nylon, PE, bakélite.",
+          "solution": "a) PVC ; b) PET ; c) nylon ; d) polyéthylène ; e) bakélite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Degré de polymérisation",
+          "statement": "Un polypropylène a une masse molaire de 84 000 g/mol. Écris l'équation de polymérisation et calcule n (M du motif : 42).",
+          "hint": "CH₃–CH=CH₂.",
+          "solution": "n CH₂=CH(CH₃) → –(CH₂–CH(CH₃))–ₙ. n = 2 000.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le débat",
+          "statement": "Ta commune veut interdire les sachets plastiques. Rédige deux arguments pour, deux contre, et une proposition équilibrée.",
+          "hint": "Environnement, coût, emplois, solutions.",
+          "solution": "Pour : moins d'inondations dues aux caniveaux bouchés ; protection des animaux et des sols. Contre : les vendeuses n'ont pas toujours d'autre emballage bon marché ; des emplois en dépendent. Proposition : interdiction progressive, avec production locale de sacs en papier ou en tissu, consigne et collecte rémunérée des plastiques.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

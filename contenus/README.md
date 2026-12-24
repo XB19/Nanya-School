@@ -26,6 +26,9 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `maths-4e.json` | Mathématiques 4e | 21 | 63 |
 | `maths-5e.json` | Mathématiques 5e | 17 | 51 |
 | `maths-6e.json` | Mathématiques 6e | 16 | 64 |
+| `maths-tle-a4.json` | Mathématiques Terminale A4 | 10 | 30 |
+| `maths-tle-c.json` | Mathématiques Terminale C | 31 | 94 |
+| `maths-tle-d.json` | Mathématiques Terminale D | 23 | 69 |
 | `physique-chimie-1re-a4.json` | Physique-Chimie 1re A4 | 9 | 27 |
 | `physique-chimie-1re-c.json` | Physique-Chimie 1re C | 24 | 73 |
 | `physique-chimie-1re-d.json` | Physique-Chimie 1re D | 21 | 63 |
@@ -35,6 +38,9 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `physique-chimie-4e.json` | Physique-Chimie 4e | 16 | 48 |
 | `physique-chimie-5e.json` | Physique-Chimie 5e | 11 | 33 |
 | `physique-chimie-6e.json` | Physique-Chimie 6e | 10 | 30 |
+| `physique-chimie-tle-a4.json` | Physique-Chimie Terminale A4 | 9 | 27 |
+| `physique-chimie-tle-c.json` | Physique-Chimie Terminale C | 25 | 76 |
+| `physique-chimie-tle-d.json` | Physique-Chimie Terminale D | 23 | 69 |
 | `svt-1re-a4.json` | SVT 1re A4 | 9 | 27 |
 | `svt-1re-c.json` | SVT 1re C | 11 | 36 |
 | `svt-1re-d.json` | SVT 1re D | 13 | 42 |
@@ -44,6 +50,9 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `svt-4e.json` | SVT 4e | 19 | 57 |
 | `svt-5e.json` | SVT 5e | 14 | 42 |
 | `svt-6e.json` | SVT 6e | 12 | 36 |
+| `svt-tle-a4.json` | SVT Terminale A4 | 10 | 30 |
+| `svt-tle-c.json` | SVT Terminale C | 14 | 42 |
+| `svt-tle-d.json` | SVT Terminale D | 25 | 75 |
 | `technologie-3e.json` | Technologie 3e | 7 | 21 |
 | `technologie-4e.json` | Technologie 4e | 7 | 21 |
 | `technologie-5e.json` | Technologie 5e | 7 | 21 |

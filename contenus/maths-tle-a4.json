@@ -1,0 +1,321 @@
+{
+  "course": {
+    "title": "Mathématiques Terminale A4",
+    "subjectCode": "MATH",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Cours complet de Terminale, série A4, construit sur le programme officiel de mathématiques : 10 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Étudier une fonction polynôme",
+      "theme": "Analyse",
+      "summary": "Réviser le plan d'étude sur des exemples.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUne troupe de théâtre veut savoir à quel prix vendre ses billets pour gagner le plus possible. Trop cher : personne ne vient. Trop bon marché : elle perd de l'argent. Le meilleur prix se lit au **sommet** d'une courbe.\n\n## 1. Le plan\n\n1. Ensemble de définition.\n2. Limites aux bornes.\n3. Dérivée et son signe.\n4. Tableau de variation.\n5. Points de rencontre avec les axes, tangentes.\n6. Courbe.\n\n## 2. Rappels\n\n- À l'infini, un polynôme se comporte comme son **terme de plus haut degré**.\n- (xⁿ)' = n xⁿ⁻¹.\n- Tangente au point d'abscisse a : **y = f'(a)(x − a) + f(a)**.\n\n## 3. Degré 2 : le prix du billet\n\nAu prix x (en centaines de FCFA), le bénéfice est B(x) = −x² + 30x − 125 (en milliers de FCFA).\n\n- B'(x) = −2x + 30, nulle en 15.\n- Croissante jusqu'à 15, décroissante ensuite.\n- Maximum B(15) = −225 + 450 − 125 = **100**.\n\nLe meilleur prix est **1 500 FCFA**, pour un bénéfice de 100 000 FCFA. B(x) = 0 pour x = 5 et x = 25 : hors de ces prix, la troupe perd de l'argent.\n\n## 4. Degré 3 : f(x) = x³ − 3x² + 4\n\n- D = ℝ. Limites : −∞ en −∞, +∞ en +∞.\n- f'(x) = 3x² − 6x = **3x(x − 2)**.\n- Croissante sur ]−∞ ; 0], décroissante sur [0 ; 2], croissante sur [2 ; +∞[.\n- Maximum relatif f(0) = 4 ; minimum relatif f(2) = 0.\n- Avec l'axe des ordonnées : (0 ; 4). Avec l'axe des abscisses : f(x) = (x + 1)(x − 2)², donc −1 et 2.\n- Tangente en 1 : f(1) = 2, f'(1) = −3, y = −3x + 5.\n\n![Courbe de x³ − 3x² + 4](/cours/maths-tle-a4/cubique.svg)\n\n## 5. Utiliser la courbe\n\n**Combien de solutions a f(x) = 3 ?** La droite y = 3 coupe la courbe en trois points, car 0 < 3 < 4 : trois solutions.\n\n## À retenir\n\n- Dérivée, signe, tableau, courbe.\n- Le maximum d'un bénéfice est un sommet.",
+      "exercises": [
+        {
+          "title": "Dérivée et variations",
+          "statement": "Étudie les variations de f(x) = x² − 8x + 7. Où la courbe coupe-t-elle les axes ?",
+          "hint": "f'(x) = 2x − 8.",
+          "solution": "Décroissante jusqu'à 4, croissante ensuite, minimum −9. Axes : (0 ; 7), (1 ; 0), (7 ; 0).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Degré 3",
+          "statement": "Étudie f(x) = −x³ + 3x + 2 (limites, dérivée, tableau).",
+          "hint": "f'(x) = −3(x − 1)(x + 1).",
+          "solution": "+∞ en −∞, −∞ en +∞. Décroissante sur ]−∞ ; −1], croissante sur [−1 ; 1], décroissante ensuite. f(−1) = 0 ; f(1) = 4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une boîte",
+          "statement": "Une boîte a un volume V(x) = x(12 − 2x)² (en cm³), pour x entre 0 et 6. Trouve x pour que le volume soit le plus grand.",
+          "hint": "V(x) = 4x³ − 48x² + 144x.",
+          "solution": "V'(x) = 12(x² − 8x + 12) = 12(x − 2)(x − 6). Croissante sur [0 ; 2], décroissante sur [2 ; 6]. Maximum en x = 2 : 128 cm³.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Étudier une fonction rationnelle",
+      "theme": "Analyse",
+      "summary": "Asymptotes verticale, horizontale et oblique.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nImprimer un livre coûte 200 000 FCFA au départ, plus 500 FCFA par exemplaire. Plus on imprime, plus le coût d'**un** livre diminue… sans jamais descendre sous 500 FCFA. Cette limite est une **asymptote**.\n\n## 1. Rappel : (ax + b)/(cx + d)\n\n- Asymptote verticale x = −d/c, horizontale y = a/c.\n- f'(x) = (ad − bc)/(cx + d)² : signe constant.\n\n**Le livre.** C(x) = (200 000 + 500x)/x = 500 + 200 000/x. Pour 100 livres : 2 500 FCFA l'un ; pour 1 000 : 700 FCFA.\n\n## 2. L'asymptote oblique\n\nLa droite **y = ax + b** (a ≠ 0) est **asymptote oblique** à la courbe si\n\n**f(x) − (ax + b) → 0** quand x → +∞ (ou −∞).\n\nL'énoncé donne la droite, ou l'écriture f(x) = ax + b + k/(dx + e).\n\n## 3. Exemple : f(x) = (x² − 3x + 6)/(x − 2)\n\n**Une autre écriture.** On vérifie que f(x) = x − 1 + 4/(x − 2) :\n\n(x − 1)(x − 2) + 4 = x² − 3x + 2 + 4 = x² − 3x + 6. C'est juste.\n\n**Définition** : ℝ∖{2}.\n\n**Limites**\n\n- en 2⁻ : −∞ ; en 2⁺ : +∞. Asymptote verticale **x = 2**.\n- en ±∞ : ±∞. f(x) − (x − 1) = 4/(x − 2) → 0 : asymptote oblique **y = x − 1**.\n\n**Dérivée**\n\nf'(x) = 1 − 4/(x − 2)² = [(x − 2)² − 4]/(x − 2)² = **x(x − 4)/(x − 2)²**\n\n- positive avant 0 et après 4, négative entre 0 et 4 (sauf en 2).\n- Maximum relatif f(0) = **−3** ; minimum relatif f(4) = **5**.\n\n**Axes** : (0 ; −3). f(x) = 0 : Δ = 9 − 24 < 0, la courbe ne coupe pas l'axe des abscisses.\n\n![Courbe de (x² − 3x + 6)/(x − 2) et ses asymptotes](/cours/maths-tle-a4/rationnelle.svg)\n\n## 4. Trouver a, b et c\n\nÉcrire (2x² + x − 1)/(x + 2) sous la forme ax + b + c/(x + 2).\n\nOn développe (ax + b)(x + 2) + c = ax² + (2a + b)x + 2b + c, puis on compare : a = 2 ; 2a + b = 1, b = −3 ; 2b + c = −1, c = 5.\n\nDonc **2x − 3 + 5/(x + 2)**.\n\n## 5. Tracer\n\n1. Les **deux asymptotes** en pointillés.\n2. Les extremums, avec leur tangente horizontale.\n3. Quelques points.\n4. Les deux branches, qui se rapprochent des asymptotes.\n\n## À retenir\n\n- Oblique : la différence tend vers 0.\n- Les asymptotes se tracent avant la courbe.",
+      "exercises": [
+        {
+          "title": "Lire les asymptotes",
+          "statement": "Donne les asymptotes de f(x) = 3x + 2 − 5/(x + 1).",
+          "hint": "Quand 5/(x + 1) tend-il vers 0 ?",
+          "solution": "x = −1 (verticale) et y = 3x + 2 (oblique).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Décomposer",
+          "statement": "Trouve a, b, c tels que (x² + 2x − 2)/(x − 1) = ax + b + c/(x − 1). Donne les asymptotes.",
+          "hint": "(ax + b)(x − 1) + c.",
+          "solution": "a = 1, b = 3, c = 1. Asymptotes x = 1 et y = x + 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude complète",
+          "statement": "Étudie f(x) = (x² + 3)/(x + 1), sachant que f(x) = x − 1 + 4/(x + 1).",
+          "hint": "f'(x) = (x + 3)(x − 1)/(x + 1)².",
+          "solution": "D = ℝ∖{−1}, asymptotes x = −1 et y = x − 1. Croissante sur ]−∞ ; −3], décroissante sur [−3 ; −1[ et ]−1 ; 1], croissante sur [1 ; +∞[. Maximum relatif −6 en −3, minimum relatif 2 en 1. Coupe l'axe des ordonnées en 3.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le logarithme népérien : propriétés et équations",
+      "theme": "Analyse",
+      "summary": "Une fonction qui transforme les produits en sommes.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nAvant les calculatrices, les astronomes passaient des mois à multiplier. En 1614, John Napier publie une table magique : pour **multiplier**, il suffit d'**additionner**. Un savant dira que les logarithmes ont doublé la vie des astronomes.\n\n## 1. Définition\n\nLa fonction **logarithme népérien**, notée **ln**, est définie sur **]0 ; +∞[**. Sa dérivée est **1/x** et **ln 1 = 0**.\n\n- La touche **ln** de ta calculatrice : ln 2 ≈ 0,693 ; ln 10 ≈ 2,303.\n- ln(−3) et ln 0 **n'existent pas**.\n- **e ≈ 2,718** est le nombre tel que **ln e = 1**. Et ln(eⁿ) = n.\n- ln x < 0 si 0 < x < 1 ; ln x > 0 si x > 1.\n\n## 2. Propriétés (a et b strictement positifs)\n\n- **ln(ab) = ln a + ln b**\n- **ln(a/b) = ln a − ln b** ; ln(1/b) = −ln b\n- **ln(aⁿ) = n ln a**\n- ln √a = ½ ln a\n\n**Exemples**\n\n- ln 6 = ln 2 + ln 3\n- ln 8 = 3 ln 2\n- ln 50 − ln 5 = ln 10\n\n**Attention.** ln(a + b) n'est **pas** ln a + ln b.\n\n## 3. Ensemble de définition de ln(u(x))\n\nIl faut **u(x) > 0**.\n\n- ln(2x − 6) : x > 3, soit ]3 ; +∞[\n- ln[(x − 1)/(x + 2)] : tableau de signes, ]−∞ ; −2[ ∪ ]1 ; +∞[\n- ln(x² − 4) : ]−∞ ; −2[ ∪ ]2 ; +∞[\n\n## 4. Équations\n\n**Méthode.** 1. Ensemble de validité. 2. Se ramener à ln A = ln B, qui équivaut à **A = B**. 3. Garder les solutions permises.\n\n- **ln(2x − 6) = ln x.** Validité : x > 3. 2x − 6 = x, x = 6. S = {6}.\n- **ln x = 3** : ln x = ln e³, donc x = e³.\n- **ln x + ln(x − 3) = ln 4.** Validité : x > 3. x(x − 3) = 4, x² − 3x − 4 = 0 : 4 ou −1. S = {4}.\n\n## 5. Inéquations\n\nln est croissante : **ln A < ln B équivaut à A < B** (avec A et B positifs).\n\n**ln(x − 1) < 2.** Validité : x > 1. x − 1 < e², x < 1 + e². **S = ]1 ; 1 + e²[**.\n\n## 6. Système\n\nln x + ln y = ln 6 et x + y = 5, avec x > 0, y > 0. xy = 6 : (2 ; 3) et (3 ; 2).\n\n## À retenir\n\n- Ce qui est dans ln doit être strictement positif.\n- ln(ab) = ln a + ln b ; ln eᶜ = c.",
+      "exercises": [
+        {
+          "title": "Simplifier",
+          "statement": "Exprime avec ln 2 et ln 5 : a) ln 10 ; b) ln 40 ; c) ln(25/2).",
+          "hint": "40 = 8 × 5.",
+          "solution": "a) ln 2 + ln 5 ; b) 3 ln 2 + ln 5 ; c) 2 ln 5 − ln 2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équations",
+          "statement": "Résous : a) ln(3x − 2) = 0 ; b) ln(x + 1) = ln(2x − 5) ; c) ln x = −1.",
+          "hint": "0 = ln 1.",
+          "solution": "a) 1 ; b) validité x > 5/2, S = {6} ; c) e^(−1) = 1/e.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inéquation",
+          "statement": "Résous ln(x² − 3) ≤ ln(2x).",
+          "hint": "Validité : x > √3.",
+          "solution": "x² − 2x − 3 ≤ 0 : −1 ≤ x ≤ 3. Avec x > √3 : S = ]√3 ; 3].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Études de fonctions avec ln",
+      "theme": "Analyse",
+      "summary": "Limites, dérivées et courbes.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nNotre oreille ne perçoit pas l'intensité d'un son, mais plutôt son **logarithme**. C'est pour cela qu'on mesure le bruit en décibels : multiplier la puissance par 10 n'ajoute que 10 dB.\n\n## 1. La fonction ln\n\n- Croissante sur ]0 ; +∞[.\n- **ln x → −∞** quand x → 0⁺ : asymptote verticale x = 0.\n- **ln x → +∞** quand x → +∞, mais très lentement.\n- Tangente en 1 : y = x − 1.\n\nTableau : ln 0,5 ≈ −0,7 ; ln 1 = 0 ; ln 2 ≈ 0,7 ; ln e = 1 ; ln 5 ≈ 1,6 ; ln 10 ≈ 2,3.\n\n![Courbes de ln et de exp](/cours/maths-tle-cd/ln-exp.svg)\n\n**Limites de référence** : **ln x/x → 0** en +∞ ; **x ln x → 0** en 0⁺.\n\n## 2. Dérivée de ln(u)\n\n**(ln u)' = u'/u**\n\n- ln(2x − 6) → 2/(2x − 6) = 1/(x − 3)\n- ln(x² + 1) → 2x/(x² + 1)\n- ln[(x − 1)/(x + 2)] = ln(x − 1) − ln(x + 2) pour x > 1 → 1/(x − 1) − 1/(x + 2) = 3/[(x − 1)(x + 2)]\n\n## 3. Exemple 1 : f(x) = x − 1 − ln x\n\n- D = ]0 ; +∞[. En 0⁺ : +∞. En +∞ : f(x) = x(1 − 1/x − ln x/x) → +∞.\n- f'(x) = 1 − 1/x = **(x − 1)/x** : négative avant 1, positive après.\n- Minimum **f(1) = 0**. Donc ln x ≤ x − 1 toujours.\n\n## 4. Exemple 2 : f(x) = x ln x\n\n- D = ]0 ; +∞[. En 0⁺ : 0. En +∞ : +∞.\n- f'(x) = ln x + x × 1/x = **ln x + 1**, nulle pour ln x = −1, x = 1/e.\n- Minimum f(1/e) = −1/e ≈ −0,37. Coupe l'axe en 1.\n\n## 5. Exemple 3 : f(x) = ln[(x − 1)/(x + 2)] sur ]1 ; +∞[\n\n- En 1⁺ : (x − 1)/(x + 2) → 0⁺, donc f → −∞ : asymptote x = 1.\n- En +∞ : (x − 1)/(x + 2) → 1, donc f → ln 1 = 0 : asymptote y = 0.\n- f'(x) > 0 : croissante.\n\n## 6. Application : l'échelle de Richter\n\nUne magnitude de plus sur l'échelle des séismes correspond à des vibrations **10 fois** plus grandes, et à environ 30 fois plus d'énergie. Un séisme de magnitude 7 n'est donc pas « un peu » plus fort qu'un séisme de 5.\n\n## À retenir\n\n- (ln u)' = u'/u.\n- x l'emporte toujours sur ln x à l'infini.",
+      "exercises": [
+        {
+          "title": "Dériver",
+          "statement": "a) ln(5x + 1) ; b) 3x − 2 ln x ; c) ln(x² − x + 1).",
+          "hint": "u'/u.",
+          "solution": "a) 5/(5x + 1) ; b) 3 − 2/x ; c) (2x − 1)/(x² − x + 1).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Étudier",
+          "statement": "Étudie f(x) = 2x + 1 − 2 ln x sur ]0 ; +∞[ : limites, dérivée, minimum.",
+          "hint": "f'(x) = (2x − 2)/x.",
+          "solution": "+∞ en 0⁺ et en +∞. Décroissante sur ]0 ; 1], croissante sur [1 ; +∞[. Minimum f(1) = 3.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Polynôme dans le ln",
+          "statement": "f(x) = ln(x² − 2x + 2). Montre que D = ℝ, étudie les limites et les variations.",
+          "hint": "x² − 2x + 2 = (x − 1)² + 1.",
+          "solution": "(x − 1)² + 1 ≥ 1 > 0 : D = ℝ et f(x) ≥ 0. Limites +∞ en ±∞. f'(x) = (2x − 2)/(x² − 2x + 2) : décroissante jusqu'à 1, croissante ensuite. Minimum f(1) = 0. Axe de symétrie x = 1.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "L'exponentielle : propriétés et équations",
+      "theme": "Analyse",
+      "summary": "La fonction réciproque du logarithme.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nUn mot tendance est partagé par 2 personnes, qui le partagent chacune à 2 autres… Après 20 étapes : plus d'un **million**. Cette croissance a un nom : **exponentielle**.\n\n## 1. Définition\n\nLa fonction **exponentielle népérienne**, notée **exp** ou **eˣ**, est définie sur **ℝ**. Elle fait le chemin inverse de ln :\n\n**y = eˣ équivaut à x = ln y** (avec y > 0)\n\n- **eˣ > 0** pour tout x, même négatif\n- e⁰ = 1 ; e¹ = e ≈ 2,718\n- **ln(eˣ) = x** ; **e^(ln x) = x** si x > 0\n\ne^(ln 5) = 5 ; ln(e^(−2)) = −2.\n\n## 2. Propriétés\n\n- **e^(a + b) = eᵃ × eᵇ**\n- **e^(−a) = 1/eᵃ** ; e^(a − b) = eᵃ/eᵇ\n- **(eᵃ)ⁿ = e^(na)**\n\n**Exemples** : e³ × e² = e⁵ ; e^(x + 1)/e = eˣ ; (e^(−x))² = e^(−2x).\n\n**Attention.** eᵃ + eᵇ ne se simplifie pas.\n\n## 3. Équations\n\n- **eᴬ = eᴮ équivaut à A = B**\n- **eᴬ = c** : si c > 0, A = ln c ; si c ≤ 0, **aucune solution**\n\n**Exemples**\n\n- e^(2x − 1) = e^(x + 3) : 2x − 1 = x + 3, x = 4.\n- eˣ = 7 : x = ln 7 ≈ 1,95.\n- eˣ = −2 : impossible.\n- e^(x²) = e^(3x − 2) : x² − 3x + 2 = 0, x = 1 ou 2.\n\n**Changement d'inconnue.** e^(2x) − 5eˣ + 6 = 0. On pose X = eˣ > 0 : X² − 5X + 6 = 0, X = 2 ou 3. S = {ln 2 ; ln 3}.\n\n## 4. Inéquations\n\nL'exponentielle est croissante : **eᴬ < eᴮ équivaut à A < B**.\n\n- e^(x − 2) ≤ 1 : x − 2 ≤ 0, S = ]−∞ ; 2].\n- e^(3x) > 5 : x > (ln 5)/3.\n- eˣ > −1 : toujours vrai, S = ℝ.\n\n## 5. Système\n\neˣ × eʸ = e⁵ et x − y = 1. Donc x + y = 5 : **(3 ; 2)**.\n\n## 6. Exemple concret\n\nUne somme S₀ placée à un taux continu de 6 % par an devient S(t) = S₀e^(0,06t). Pour doubler : e^(0,06t) = 2, t = ln 2/0,06 ≈ **11,6 ans**.\n\n## À retenir\n\n- eˣ est toujours positif.\n- On passe de eᴬ = c à A = ln c, si c > 0.",
+      "exercises": [
+        {
+          "title": "Simplifier",
+          "statement": "a) e⁵ × e^(−3) ; b) (e²)³/e⁴ ; c) e^(ln 9) ; d) ln(e^(3x)).",
+          "hint": "Règles des puissances.",
+          "solution": "a) e² ; b) e² ; c) 9 ; d) 3x.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Équations",
+          "statement": "Résous : a) e^(3x + 1) = e^(x − 5) ; b) e^(2x) = 10 ; c) eˣ + 4 = 0.",
+          "hint": "Une est impossible.",
+          "solution": "a) −3 ; b) (ln 10)/2 ≈ 1,15 ; c) aucune solution.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inconnue auxiliaire",
+          "statement": "Résous e^(2x) − eˣ − 6 = 0, puis e^(2x) − eˣ − 6 < 0.",
+          "hint": "X = eˣ.",
+          "solution": "X = 3 ou −2 (rejeté) : x = ln 3. Inéquation : −2 < eˣ < 3, soit eˣ < 3 : S = ]−∞ ; ln 3[.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Études de fonctions avec exp",
+      "theme": "Analyse",
+      "summary": "Limites, dérivées, courbes et modèles.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nUn cours appris hier s'oublie vite, puis plus lentement. Un psychologue allemand, Ebbinghaus, a dessiné cette « courbe de l'oubli » : elle ressemble à **e^(−t)**. Le remède ? Réviser plusieurs fois.\n\n## 1. La fonction exp\n\n- **(eˣ)' = eˣ** : strictement croissante sur ℝ.\n- **eˣ → 0** en −∞ : asymptote horizontale y = 0.\n- **eˣ → +∞** en +∞, très rapidement.\n- Tangente en 0 : y = x + 1.\n\nTableau : e^(−1) ≈ 0,37 ; e⁰ = 1 ; e¹ ≈ 2,72 ; e² ≈ 7,39 ; e³ ≈ 20,1.\n\n**Limites de référence** : **eˣ/x → +∞** en +∞ ; **x eˣ → 0** en −∞.\n\nLes courbes de ln et exp sont symétriques par rapport à la droite y = x.\n\n## 2. Dérivée de eᵘ\n\n**(eᵘ)' = u' × eᵘ**\n\n- e^(3x − 1) → 3e^(3x − 1)\n- e^(−x) → −e^(−x)\n- e^(x²) → 2x e^(x²)\n\n## 3. Exemple 1 : f(x) = x eˣ\n\n- En −∞ : 0, asymptote y = 0. En +∞ : +∞.\n- f'(x) = eˣ + x eˣ = **(x + 1)eˣ** : signe de x + 1.\n- Minimum **f(−1) = −1/e** ≈ −0,37. Passe par O.\n\n![Courbe de x exp(x)](/cours/maths-tle-a4/xexp.svg)\n\n## 4. Exemple 2 : f(x) = x + 1 + e^(−x)\n\n- En +∞ : e^(−x) → 0, donc **y = x + 1** est asymptote oblique.\n- En −∞ : f(x) → +∞ (admis : e^(−x) l'emporte sur x).\n- f'(x) = 1 − e^(−x), nulle en 0. Négative avant, positive après.\n- Minimum f(0) = **2**.\n\n## 5. Exemple 3 : f(x) = e^(1 − x²)\n\n- 1 − x² → −∞ en ±∞, donc f → 0.\n- f'(x) = −2x e^(1 − x²) : croissante jusqu'à 0, décroissante après.\n- Maximum f(0) = e. Fonction paire : courbe « en cloche ».\n\n## 6. Modéliser\n\n**Croissance** : N(t) = N₀e^(kt), k > 0. Une ville de 100 000 habitants qui croît selon k = 0,03 (par an) : après 10 ans, 100 000e^(0,3) ≈ **135 000**.\n\n**Décroissance** : k < 0. Un médicament : Q(t) = 200e^(−0,2t) mg. Après 5 h : 200e^(−1) ≈ 74 mg. Il en reste la moitié quand e^(−0,2t) = ½, t = ln 2/0,2 ≈ 3,5 h.\n\nAucune croissance réelle n'est exponentielle pour toujours : la place, l'eau ou la nourriture finissent par manquer.\n\n## À retenir\n\n- (eᵘ)' = u'eᵘ.\n- À l'infini, eˣ l'emporte sur x.",
+      "exercises": [
+        {
+          "title": "Dériver",
+          "statement": "a) e^(5x) ; b) x² + e^(−2x) ; c) (x − 2)eˣ.",
+          "hint": "c) est un produit.",
+          "solution": "a) 5e^(5x) ; b) 2x − 2e^(−2x) ; c) (x − 1)eˣ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Étudier",
+          "statement": "Étudie f(x) = eˣ − x : limites, dérivée, minimum.",
+          "hint": "f'(x) = eˣ − 1.",
+          "solution": "En −∞ : +∞ (asymptote y = −x). En +∞ : x(eˣ/x − 1) → +∞. Décroissante jusqu'à 0, croissante ensuite. Minimum f(0) = 1.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La rumeur",
+          "statement": "Le nombre de personnes informées après t jours est N(t) = 1 000/(1 + 99e^(−t)). Calcule N(0), la limite en +∞, et le jour où la moitié des 1 000 habitants est informée.",
+          "hint": "N(t) = 500 : 99e^(−t) = 1.",
+          "solution": "N(0) = 10. Limite : 1 000. e^t = 99, t = ln 99 ≈ 4,6 : au cours du 5e jour.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Suites : récurrence et limites",
+      "theme": "Analyse",
+      "summary": "Démontrer pour tout n et trouver une limite.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nDes dominos sont debout, bien rangés. Tu pousses le premier. Si chaque domino fait tomber le suivant, tous tombent. C'est toute l'idée de la **démonstration par récurrence**.\n\n## 1. Rappels\n\n- **Arithmétique** : uₙ₊₁ = uₙ + r ; uₙ = u₀ + nr\n- **Géométrique** : uₙ₊₁ = q uₙ ; uₙ = u₀qⁿ\n- Somme géométrique : premier × (1 − q^N)/(1 − q), avec N termes, q ≠ 1\n\n## 2. Le raisonnement par récurrence\n\n1. **Initialisation** : la propriété est vraie au premier rang.\n2. **Hérédité** : on **suppose** qu'elle est vraie au rang k ; on **démontre** qu'elle l'est au rang k + 1.\n3. **Conclusion** : elle est vraie pour tout n.\n\n**Exemple.** u₀ = 3 et uₙ₊₁ = 2uₙ − 1. Montrons que uₙ = 2ⁿ⁺¹ + 1.\n\n- Rang 0 : 2¹ + 1 = 3. Vrai.\n- Si uₖ = 2ᵏ⁺¹ + 1, alors uₖ₊₁ = 2(2ᵏ⁺¹ + 1) − 1 = 2ᵏ⁺² + 1. Vrai au rang k + 1.\n- Donc uₙ = 2ⁿ⁺¹ + 1 pour tout n.\n\n## 3. Limite d'une suite\n\nuₙ a pour limite ℓ si uₙ se rapproche autant qu'on veut de ℓ quand n devient très grand.\n\n- **Convergente** : la limite est un **nombre fini**. Sinon : **divergente**.\n- 1/n → 0 ; 3 + 1/n → 3 ; n² → +∞ ; (−1)ⁿ n'a pas de limite.\n\n**Quotient** : (2n + 1)/(n + 3) = (2 + 1/n)/(1 + 3/n) → **2**.\n\n## 4. Limite de qⁿ\n\n- **−1 < q < 1** : qⁿ → **0**\n- q = 1 : constante, 1\n- **q > 1** : qⁿ → **+∞**\n- q ≤ −1 : pas de limite\n\n0,9ⁿ → 0 ; 1,02ⁿ → +∞ ; (−½)ⁿ → 0.\n\nUne suite **arithmétique** de raison non nulle diverge.\n\n## 5. Suite uₙ₊₁ = auₙ + b\n\n**Exemple.** Une bibliothèque a 1 000 livres. Chaque année, 10 % sont perdus ou abîmés, et l'on en achète 150.\n\nuₙ₊₁ = **0,9uₙ + 150**, u₀ = 1 000.\n\n1. On cherche ℓ : ℓ = 0,9ℓ + 150, ℓ = 1 500.\n2. On pose vₙ = uₙ − 1 500. vₙ₊₁ = 0,9uₙ + 150 − 1 500 = 0,9(uₙ − 1 500) = **0,9vₙ** : géométrique, v₀ = −500.\n3. uₙ = **1 500 − 500 × 0,9ⁿ**.\n4. 0,9ⁿ → 0 : uₙ → **1 500** livres.\n\n**Quand dépasse-t-on 1 400 ?** 500 × 0,9ⁿ < 100, 0,9ⁿ < 0,2, n > ln 0,2/ln 0,9 ≈ 15,3 : au bout de **16 ans**.\n\n(On change le sens, car ln 0,9 < 0.)\n\n## 6. Sens de variation\n\nuₙ₊₁ − uₙ, ou l'expression de uₙ. Ici, 0,9ⁿ diminue, donc uₙ est **croissante**.\n\n## À retenir\n\n- Récurrence : initialisation, hérédité, conclusion.\n- qⁿ → 0 si −1 < q < 1.",
+      "exercises": [
+        {
+          "title": "Limites",
+          "statement": "Calcule la limite : a) 5 − 3/n ; b) 4 × 0,7ⁿ ; c) (3n − 2)/(n + 1) ; d) 1,5ⁿ.",
+          "hint": "b) 0,7 < 1.",
+          "solution": "a) 5 ; b) 0 ; c) 3 ; d) +∞.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Récurrence",
+          "statement": "u₀ = 1 et uₙ₊₁ = uₙ + 2n + 3. Calcule u₁, u₂, u₃, puis montre que uₙ = (n + 1)².",
+          "hint": "(k + 1)² + 2k + 3 = (k + 2)².",
+          "solution": "4, 9, 16. Rang 0 : 1² = 1. Si uₖ = (k + 1)², uₖ₊₁ = k² + 2k + 1 + 2k + 3 = k² + 4k + 4 = (k + 2)². Vrai pour tout n.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux quartiers",
+          "statement": "Chaque année, 20 % des habitants du quartier A partent vers B, et 10 % de ceux de B vont en A. Il y a 9 000 habitants en tout, dont 3 000 en A au départ. Montre que aₙ₊₁ = 0,7aₙ + 900 et trouve la limite.",
+          "hint": "bₙ = 9 000 − aₙ.",
+          "solution": "aₙ₊₁ = 0,8aₙ + 0,1(9 000 − aₙ) = 0,7aₙ + 900. ℓ = 900/0,3 = 3 000. Comme a₀ = 3 000, la suite est constante : l'équilibre est déjà atteint. Avec un autre départ, elle tendrait aussi vers 3 000.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Statistiques à deux variables",
+      "theme": "Organisation des données",
+      "summary": "Nuage de points et droite d'ajustement.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPlus une ville est grande, plus elle a de librairies ? Plus on lit, meilleure est l'orthographe ? Pour étudier un **lien** entre deux grandeurs, on les relève **ensemble**.\n\n## 1. Série double\n\nChaque individu a deux valeurs (xᵢ ; yᵢ).\n\n**Tableau à double entrée.** 100 élèves, selon la langue parlée à la maison et le genre de lecture préféré.\n\n- Éwé : roman 25, BD 20, poésie 5. Total 50\n- Kabyè : roman 15, BD 12, poésie 3. Total 30\n- Français : roman 12, BD 5, poésie 3. Total 20\n- Totaux : roman **52**, BD **37**, poésie **11**\n\nLes totaux des lignes et des colonnes forment les **séries marginales**.\n\n## 2. Nuage de points et point moyen\n\nLivres lus dans l'année (x) et note de français (y) de six élèves :\n\n- x : 1, 2, 4, 5, 7, 11\n- y : 6, 8, 9, 11, 12, 14\n\nOn place les six points. **Point moyen G(x̄ ; ȳ)** :\n\nx̄ = 30/6 = 5 ; ȳ = 60/6 = 10. **G(5 ; 10)**.\n\n![Nuage de points et droite de Mayer](/cours/maths-tle-a4/nuage.svg)\n\n## 3. Ajuster\n\nQuand les points sont presque alignés, on trace une droite **y = ax + b** qui passe au plus près d'eux.\n\n**Méthode graphique** : à la règle, en laissant autant de points de chaque côté, en passant par G. On lit deux points de la droite et l'on calcule a et b.\n\n**Méthode de Mayer**\n\n1. Ranger les points selon x et former **deux groupes** égaux.\n2. Calculer le point moyen de chaque groupe.\n3. Tracer la droite qui les joint. Elle passe par G.\n\nGroupe 1 : x̄₁ = 7/3 ≈ 2,33 ; ȳ₁ = 23/3 ≈ 7,67. Groupe 2 : x̄₂ = 23/3 ≈ 7,67 ; ȳ₂ = 37/3 ≈ 12,33.\n\na = (12,33 − 7,67)/(7,67 − 2,33) = 4,67/5,33 = **0,875**. b = 10 − 0,875 × 5 = **5,625**.\n\n**y = 0,875x + 5,625**\n\n## 4. Prévoir\n\n- Un élève lit 8 livres : y ≈ 0,875 × 8 + 5,625 ≈ **12,6**.\n- Pour 13 de moyenne : x = (13 − 5,625)/0,875 ≈ 8,4 livres.\n\n**Prudence.** Pour 20 livres, la formule donne 23,1 : impossible ! La droite n'est valable que **près des données**.\n\n## 5. Corrélation n'est pas cause\n\nLe lien peut venir d'une troisième raison : un élève qui a des livres à la maison lit plus et a peut-être aussi plus d'aide. La droite **décrit** ; elle n'**explique** pas.\n\n## À retenir\n\n- G : moyenne des x et moyenne des y.\n- Mayer : deux groupes, deux points moyens, une droite.",
+      "exercises": [
+        {
+          "title": "Point moyen",
+          "statement": "x : 10, 20, 30, 40. y : 12, 15, 21, 24. Calcule G.",
+          "hint": "Deux moyennes.",
+          "solution": "G(25 ; 18).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mayer",
+          "statement": "Avec ces données, trouve la droite de Mayer et prévois y pour x = 50.",
+          "hint": "G₁(15 ; 13,5), G₂(35 ; 22,5).",
+          "solution": "a = 9/20 = 0,45 ; b = 18 − 11,25 = 6,75. y = 0,45x + 6,75 ; pour 50 : 29,25.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lire le tableau",
+          "statement": "Dans le tableau des 100 élèves : a) quelle part des élèves qui parlent éwé préfère le roman ? b) quelle part des amateurs de poésie parle français ? c) Pourquoi ne faut-il pas conclure « les francophones préfèrent la poésie » ?",
+          "hint": "Choisis le bon total.",
+          "solution": "a) 25/50 = 50 %. b) 3/11 ≈ 27 %. c) Seuls 3 francophones sur 20 (15 %) préfèrent la poésie : le roman domine (60 %). Et 3 personnes, c'est trop peu pour généraliser.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Probabilités",
+      "theme": "Organisation des données",
+      "summary": "Mesurer le hasard quand tout est équiprobable.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« J'ai perdu cinq fois à pile ou face, la sixième sera forcément bonne ! » **Faux** : la pièce n'a pas de mémoire. Les probabilités aident à éviter ce genre de piège.\n\n## 1. Vocabulaire\n\n- **Expérience aléatoire** : on connaît les résultats possibles, mais pas celui qui sortira.\n- **Éventualité** : un résultat possible.\n- **Univers Ω** : ensemble de toutes les éventualités.\n- **Événement** : partie de l'univers. « Obtenir un nombre pair » = {2 ; 4 ; 6}.\n- **Certain** : Ω. **Impossible** : ∅.\n- **Contraire** : l'événement ne se réalise pas.\n- **Incompatibles** : ne peuvent pas arriver ensemble.\n\n## 2. Équiprobabilité\n\nQuand toutes les éventualités ont la même chance :\n\n**P(A) = nombre de cas favorables ÷ nombre de cas possibles**\n\n- Dé, « nombre pair » : 3/6 = ½.\n- Lettre au hasard dans KPALIMÉ (7 lettres), « voyelle » (A, I, É) : 3/7.\n\n## 3. Propriétés\n\n- **0 ≤ P(A) ≤ 1**\n- **P(contraire de A) = 1 − P(A)**\n- **P(A ou B) = P(A) + P(B) − P(A et B)**\n\n## 4. Compter avec un arbre ou un tableau\n\n**Deux pièces** : PP, PF, FP, FF. P(« un seul pile ») = 2/4 = ½.\n\n**Deux dés** : 36 couples. Somme 7 : 6 couples, P = 1/6. Somme 2 : 1/36.\n\n## 5. Compter avec les combinaisons\n\nUn club a 6 filles et 4 garçons. On tire au sort **3** personnes.\n\n- Cas possibles : C₁₀³ = **120**.\n- « 3 filles » : C₆³ = 20, P = 20/120 = **1/6**.\n- « 2 filles et 1 garçon » : C₆² × C₄¹ = 15 × 4 = 60, P = **½**.\n- « Au moins un garçon » : 1 − 1/6 = **5/6**.\n\n**Bien choisir** : tirage simultané, combinaisons ; l'un après l'autre sans remise, arrangements ; avec remise, p-uplets.\n\n## 6. Jeux de hasard\n\nUn loto demande de trouver 5 numéros parmi 90. C₉₀⁵ = **43 949 268** grilles possibles : une chance sur 44 millions de tout trouver. En moyenne, l'organisateur gagne et les joueurs perdent. Plus on joue, plus on perd.\n\n## 7. Dans la réalité\n\nLa fréquence observée se rapproche de la probabilité quand on répète **beaucoup** l'expérience. Sur 10 lancers, 7 piles n'ont rien d'étrange. Sur 10 000 lancers, 7 000 piles prouvent que la pièce est truquée.\n\n## À retenir\n\n- Favorables sur possibles, si tout est équiprobable.\n- « Au moins un » : passer par le contraire.",
+      "exercises": [
+        {
+          "title": "Le sac",
+          "statement": "Un sac contient 5 livres de poésie, 8 romans et 7 BD. On en tire un au hasard. Probabilité d'avoir : a) un roman ; b) pas une BD ?",
+          "hint": "20 livres.",
+          "solution": "a) 8/20 = 0,4 ; b) 13/20 = 0,65.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux dés",
+          "statement": "On lance deux dés. Probabilité : a) d'un double ; b) d'une somme supérieure ou égale à 10 ; c) d'au moins un 6 ?",
+          "hint": "36 couples.",
+          "solution": "a) 6/36 = 1/6. b) (4,6), (5,5), (6,4), (5,6), (6,5), (6,6) : 1/6. c) 1 − 25/36 = 11/36.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le jury",
+          "statement": "Un jury de 4 personnes est tiré au sort parmi 5 professeurs et 7 élèves. Probabilité d'avoir : a) 2 de chaque ; b) au moins un professeur ?",
+          "hint": "C₁₂⁴ = 495.",
+          "solution": "a) 10 × 21/495 = 210/495 = 14/33 ≈ 0,42. b) 1 − 35/495 = 460/495 = 92/99 ≈ 0,93.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "L'échantillonnage",
+      "theme": "Organisation des données",
+      "summary": "Interroger quelques personnes pour connaître toutes les autres.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPour savoir si la sauce est assez salée, tu goûtes **une cuillère**, pas toute la marmite. Mais il faut d'abord bien **remuer** ! Voilà tout l'art de l'échantillonnage.\n\n## 1. Vocabulaire\n\n- **Population** : l'ensemble étudié (tous les élèves du lycée).\n- **Échantillon** : la partie que l'on interroge. **Taille** : n.\n- **Représentatif** : il ressemble à la population. On peut généraliser.\n- **Biaisé** : il n'y ressemble pas. Interroger seulement les élèves de la bibliothèque sur la lecture, c'est un biais.\n- **Taux de sondage** : n/N.\n\n## 2. Méthodes probabilistes\n\nChacun a une chance **connue** d'être choisi, par tirage au sort.\n\n- **Aléatoire simple** : on tire n noms dans la liste complète.\n- **Systématique** : on calcule le pas k = N/n, on tire un départ au hasard entre 1 et k, puis on prend un nom tous les k.\n- **Stratifié** : on divise la population en groupes homogènes (**strates**), et l'on tire dans chacun, en **proportion**.\n- **Par grappes** : on tire au sort des groupes entiers (des classes) et l'on interroge tout le monde dedans.\n\n**Exemple stratifié.** Lycée de 1 200 élèves : 540 en 2nde, 360 en 1re, 300 en Tle. Échantillon de 100. 2nde : 100 × 540/1 200 = **45** ; 1re : **30** ; Tle : **25**.\n\n**Exemple systématique.** 1 200 élèves, n = 60 : k = 20. Départ tiré : 7. On prend 7, 27, 47…\n\n## 3. Méthodes non probabilistes\n\n- **À l'aveuglette** : les premiers venus. Rapide, mais souvent biaisé.\n- **Volontaires** : seuls répondent ceux que le sujet intéresse.\n- **Par quotas** : on respecte les proportions de la population (sexe, âge), mais l'enquêteur choisit les personnes.\n- **Boule de neige** : chaque personne en indique d'autres. Utile pour des groupes difficiles à trouver.\n\nOn ne peut pas mesurer l'erreur avec ces méthodes.\n\n## 4. Quelle taille ?\n\nPour estimer une proportion p, avec une marge d'erreur e et une confiance de 95 % :\n\n**n ≥ 1,96² × p(1 − p) ÷ e²**\n\nSi l'on ne connaît pas p, on prend **p = 0,5**, le cas le plus défavorable.\n\n**Exemple.** e = 5 % : n ≥ 3,84 × 0,25 ÷ 0,0025 ≈ 384,2, soit **385** personnes.\n\nPour diviser la marge par 2, il faut **4 fois** plus de personnes. Et la taille nécessaire dépend très peu de la taille de la population, quand celle-ci est grande.\n\n## 5. Paramètres de l'échantillon\n\nFréquence f, moyenne m, variance V, écart-type σ : on les calcule comme en statistique, puis on **estime** ceux de la population.\n\n**Marge d'erreur** sur une fréquence, à 95 % : environ **1/√n**. Sur 400 personnes, 52 % sont « pour » : l'intervalle est 52 % ± 5 %, soit [47 % ; 57 %]. On **ne peut pas** affirmer que la majorité est pour !\n\n## 6. Lire un sondage\n\nDemande toujours : qui a été interrogé ? Combien ? Comment ? Quelle question exacte ? Qui a payé ? Un vote en ligne ouvert à tous n'est **pas** un sondage.\n\n## À retenir\n\n- Représentatif : le tirage au sort est la meilleure garantie.\n- Marge d'erreur ≈ 1/√n.",
+      "exercises": [
+        {
+          "title": "Quelle méthode ?",
+          "statement": "a) Tirer 5 classes et interroger tous leurs élèves. b) Interroger les 30 premiers arrivés. c) Prendre un nom sur 15 dans la liste. d) Lien envoyé sur WhatsApp, répond qui veut.",
+          "hint": "Quatre réponses différentes.",
+          "solution": "a) Par grappes ; b) à l'aveuglette ; c) systématique ; d) volontaires.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Strates",
+          "statement": "Un village compte 600 femmes, 500 hommes et 900 enfants. On veut un échantillon stratifié de 80 personnes. Donne l'effectif de chaque strate.",
+          "hint": "80/2 000 = 4 %.",
+          "solution": "24 femmes, 20 hommes, 36 enfants.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le journal du lycée",
+          "statement": "Le journal du lycée interroge 100 élèves devant la bibliothèque : 70 % disent lire plus d'un livre par mois. Titre : « 70 % des lycéens sont de grands lecteurs. » Critique cette enquête, propose une meilleure méthode et calcule la taille nécessaire pour une marge de 4 %.",
+          "hint": "Biais, puis formule avec p = 0,5.",
+          "solution": "Le lieu biaise l'échantillon : on y trouve surtout des lecteurs. Il faut tirer au sort dans la liste du lycée, par exemple avec des strates par niveau. n ≥ 3,8416 × 0,25/0,0016 ≈ 600,3 : 601 élèves.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

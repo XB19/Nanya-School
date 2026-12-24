@@ -1,0 +1,445 @@
+{
+  "course": {
+    "title": "SVT Terminale C",
+    "subjectCode": "SVT",
+    "levelCode": "TLE",
+    "series": "C",
+    "description": "Cours complet de Terminale, série C, construit sur le programme officiel de SVT : 14 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'ADN et l'ARN",
+      "theme": "Génétique",
+      "summary": "Structure et duplication du matériel génétique.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nDans chacune de tes cellules, un fil de près de **deux mètres** est enroulé dans un noyau de quelques millièmes de millimètre. Il contient le plan de fabrication de ton corps : l'**ADN**.\n\n## 1. Le nucléotide, brique de base\n\nUn **nucléotide** = un **acide phosphorique** + un **sucre** + une **base azotée**.\n\n- Dans l'ADN, le sucre est le **désoxyribose**. Bases : **adénine (A), thymine (T), cytosine (C), guanine (G)**.\n\n## 2. La double hélice\n\nEn 1953, **Watson et Crick**, grâce notamment aux clichés de **Rosalind Franklin**, décrivent la molécule :\n\n- **deux brins** enroulés en hélice, **antiparallèles** (orientés en sens inverse, 5'→3' et 3'→5') ;\n- bases **complémentaires** : **A avec T** (2 liaisons hydrogène), **C avec G** (3 liaisons).\n\nDonc **A = T** et **C = G** en quantité. Si un ADN contient 30 % de A : 30 % de T, 20 % de C, 20 % de G.\n\n![Double hélice déroulée et duplication de l'ADN](/cours/svt-tle/adn.svg)\n\nL'ordre des bases forme un **message**. Un **gène** est un segment d'ADN qui porte une information, en général pour fabriquer une protéine. Les différentes versions d'un gène sont ses **allèles**.\n\n## 3. La duplication\n\nElle a lieu pendant la phase **S** de l'interphase.\n\n1. La double hélice s'**ouvre** : œil de réplication.\n2. L'**ADN polymérase** place en face de chaque brin les nucléotides complémentaires.\n3. On obtient deux molécules **identiques**.\n\nChaque molécule garde **un brin ancien** et contient **un brin nouveau** : la duplication est **semi-conservative**. Meselson et Stahl l'ont prouvé en 1958 avec de l'azote lourd.\n\n## 4. L'ARN\n\n- **Un seul** brin, plus court.\n- Sucre : **ribose**.\n- L'**uracile (U)** remplace la thymine.\n\n**Trois types**\n\n- **ARNm** (messager) : copie de l'information d'un gène, qui sort du noyau.\n- **ARNt** (de transfert) : apporte les acides aminés.\n- **ARNr** (ribosomique) : entre dans la constitution des ribosomes.\n\n## 5. Comparer\n\n**Points communs** : nucléotides, acide phosphorique, bases A, C, G.\n\n**Différences**\n\n- brins : 2 pour l'ADN, 1 pour l'ARN\n- sucre : désoxyribose ou ribose\n- base : T ou U\n- lieu : noyau surtout (et un peu dans les mitochondries et les chloroplastes) ; noyau **et** cytoplasme pour l'ARN\n- durée : très stable ; l'ARN est détruit rapidement\n\n## À retenir\n\n- A-T et C-G. Dans l'ARN, U remplace T.\n- Duplication semi-conservative : un brin ancien, un brin nouveau.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Un brin d'ADN porte ATG CCA TTG. Écris le brin complémentaire.",
+          "hint": "A-T, C-G.",
+          "solution": "TAC GGT AAC.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourcentages",
+          "statement": "Un ADN contient 22 % de guanine. Calcule les pourcentages des autres bases. Peut-on faire ce calcul pour un ARN ?",
+          "hint": "G = C.",
+          "solution": "C 22 % ; A et T : (100 − 44)/2 = 28 % chacun. Non : l'ARN n'a qu'un brin, ses bases ne sont pas appariées deux à deux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Meselson et Stahl",
+          "statement": "Des bactéries dont l'ADN est « lourd » sont placées dans un milieu « léger ». Quelle est la composition des molécules d'ADN après une, puis deux divisions ?",
+          "hint": "Suis les brins anciens.",
+          "solution": "Après une division : 100 % de molécules hybrides (un brin lourd, un brin léger). Après deux : 50 % hybrides, 50 % légères. Cela confirme le modèle semi-conservatif.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La synthèse des protéines",
+      "theme": "Génétique",
+      "summary": "Transcription, code génétique et traduction.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nL'ADN est comme un livre précieux qu'on ne sort pas de la bibliothèque. Pour travailler à l'atelier, on en fait une **photocopie**. Cette copie, c'est l'**ARN messager**.\n\n## 1. Du gène à la protéine\n\n**Gène (ADN) → transcription → ARNm → traduction → protéine → caractère**\n\n## 2. La transcription, dans le noyau\n\n1. L'ADN s'ouvre au niveau du gène.\n2. L'**ARN polymérase** lit **un seul** brin, le brin **transcrit**.\n3. Elle assemble l'ARNm **complémentaire** : A→U, T→A, C→G, G→C.\n4. L'ARNm mûrit, puis passe dans le cytoplasme par les pores nucléaires.\n\n**Exemple.** Brin transcrit : TAC CGA TTT ATT. ARNm : **AUG GCU AAA UAA**.\n\n## 3. Le code génétique\n\nTrois nucléotides forment un **codon**, qui désigne un **acide aminé**. Il y a 4³ = **64 codons** pour 20 acides aminés.\n\n- **AUG** : codon **initiateur** (méthionine)\n- **UAA, UAG, UGA** : codons **stop**\n\n**Le code est**\n\n- **universel** : le même chez presque tous les êtres vivants ;\n- **redondant** : plusieurs codons pour un même acide aminé ;\n- **non ambigu** : un codon désigne un seul acide aminé.\n\nQuelques codons : GCU alanine ; AAA lysine ; UUU phénylalanine ; GAA et GAG acide glutamique ; GUG valine ; UGG tryptophane ; GGC glycine.\n\n## 4. La traduction, dans le cytoplasme\n\nElle se fait sur les **ribosomes**. L'**ARNt** porte d'un côté un acide aminé, de l'autre un **anticodon**, complémentaire du codon.\n\n![Traduction d'un ARN messager par un ribosome](/cours/svt-tle/traduction.svg)\n\n1. **Initiation** : le ribosome se fixe sur l'ARNm, au codon AUG. Le premier ARNt apporte la méthionine.\n2. **Élongation** : le ribosome avance d'un codon à la fois. Une **liaison peptidique** unit chaque nouvel acide aminé au précédent.\n3. **Terminaison** : au codon stop, la chaîne est libérée, le ribosome se sépare. La méthionine du début est souvent enlevée.\n\nPlusieurs ribosomes lisent le même ARNm en même temps : c'est un **polysome**.\n\n**Énergie** : ATP (et GTP).\n\n## 5. Résultat\n\nLa chaîne se replie et devient une protéine fonctionnelle : enzyme, hormone, anticorps, hémoglobine. Une protéine à exporter passe par le réticulum granuleux et l'appareil de Golgi.\n\n## 6. Calculer\n\nUn ARNm codant de 450 nucléotides, codon stop compris, contient 150 codons, dont 1 stop : **149 acides aminés**.\n\n## À retenir\n\n- Transcription : noyau. Traduction : ribosomes.\n- Trois nucléotides, un acide aminé.",
+      "exercises": [
+        {
+          "title": "Transcrire et traduire",
+          "statement": "Brin transcrit : TAC TTT CCG ACT. Écris l'ARNm, puis la chaîne d'acides aminés.",
+          "hint": "Le dernier codon est un stop.",
+          "solution": "AUG AAA GGC UGA : méthionine – lysine – glycine, stop.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Anticodon",
+          "statement": "Donne l'anticodon de l'ARNt qui reconnaît le codon GUG, et l'acide aminé transporté.",
+          "hint": "Complémentaire.",
+          "solution": "CAC ; valine.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Antibiotique",
+          "statement": "Certains antibiotiques bloquent les ribosomes des bactéries, mais pas les nôtres. Explique leur effet et pourquoi ils ne nous détruisent pas.",
+          "hint": "Que fait un ribosome ?",
+          "solution": "Sans ribosome actif, la bactérie ne fabrique plus de protéines : elle cesse de se multiplier ou meurt. Les ribosomes de nos cellules ont une structure différente et ne fixent pas l'antibiotique. Cela n'a aucun effet sur un virus, qui utilise les ribosomes de nos cellules.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le monohybridisme",
+      "theme": "Génétique",
+      "summary": "Un seul caractère, les deux premières lois de Mendel.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn moine jardinier, **Gregor Mendel**, a compté des milliers de petits pois. En 1866, il publie des lois que personne ne remarque. On les redécouvre 34 ans plus tard : la **génétique** est née.\n\n## 1. Vocabulaire\n\n- **Gène** : il détermine un caractère. **Locus** : sa place sur le chromosome.\n- **Allèles** : versions d'un gène. On en reçoit un de chaque parent.\n- **Homozygote** : deux allèles identiques (**race pure**). **Hétérozygote** : deux allèles différents.\n- **Dominant** : s'exprime même en un seul exemplaire (majuscule). **Récessif** : s'exprime seulement en double (minuscule).\n- **Génotype** : les allèles, notés par exemple L//l. **Phénotype** : ce que l'on observe, noté [L].\n\n## 2. Un croisement\n\nSouris grises [G] × souris blanches [b], de races pures. **F1 : 100 % grises.**\n\n**Première loi de Mendel** : uniformité des hybrides de première génération.\n\nDonc **gris domine blanc**. Parents : G//G et b//b. F1 : **G//b**.\n\n**F1 × F1.** Chaque F1 donne ½ de gamètes G et ½ de b.\n\n**Échiquier**\n\n- G × G : G//G ; G × b : G//b ; b × G : G//b ; b × b : b//b\n- Phénotypes : **¾ [G] et ¼ [b]**\n\n**Deuxième loi** : **pureté des gamètes**. Un gamète ne contient qu'un seul allèle de chaque gène.\n\n## 3. La codominance\n\nSi l'hétérozygote a un phénotype **différent** des deux parents : volailles noires × blanches → F1 « bleues ». En F2 : **¼, ½, ¼**.\n\n## 4. Le test-cross\n\nPour savoir si un individu de phénotype dominant est homozygote, on le croise avec un **récessif**.\n\n- 100 % dominant : il est homozygote.\n- **½ et ½** : il est hétérozygote.\n\n## 5. L'hérédité liée au sexe\n\nLe gène est sur le chromosome **X**. Chez l'Homme et la drosophile, la femelle est XX, le mâle XY.\n\n**Indices** : les croisements réciproques donnent des résultats **différents** ; les phénotypes se répartissent **inégalement** entre mâles et femelles.\n\n**Exemple** (drosophile). Femelle aux yeux **blancs** × mâle aux yeux **rouges** : F1 : femelles rouges, mâles blancs. Rouge R domine blanc b.\n\n- X^b//X^b × X^R//Y → X^R//X^b (femelles [R]) et X^b//Y (mâles [b])\n\nUn mâle reçoit son X de sa **mère** : c'est une exception à la première loi.\n\n## 6. Méthode\n\n1. Un seul caractère : monohybridisme. 2. Dominance (d'après la F1). 3. Autosome ou X ? 4. Génotypes. 5. Gamètes et échiquier. 6. Comparer aux résultats.\n\n## À retenir\n\n- F2 : ¾ – ¼ avec dominance ; ¼ – ½ – ¼ en codominance.\n- Test-cross ½ – ½ : individu hétérozygote.",
+      "exercises": [
+        {
+          "title": "Prévoir",
+          "statement": "Chez le maïs, grain jaune J domine blanc b. On croise J//b × b//b. Quels sont les résultats ?",
+          "hint": "Test-cross.",
+          "solution": "½ J//b [jaune] et ½ b//b [blanc].",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Des chèvres noires croisées entre elles donnent 29 chevreaux noirs et 11 bruns. Interprète.",
+          "hint": "29/40 ≈ ¾.",
+          "solution": "Proportions ¾ – ¼ : les parents sont hétérozygotes, noir N domine brun b. N//b × N//b → ¾ [N], ¼ [b].",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lié au sexe ?",
+          "statement": "Drosophiles : femelle aux yeux rouges de race pure × mâle blanc. F1 : 100 % rouges. F1 × F1 : 50 % de femelles rouges, 25 % de mâles rouges, 25 % de mâles blancs. Explique.",
+          "hint": "Les blancs sont tous mâles.",
+          "solution": "Le gène est sur X. F1 : X^R//X^b et X^R//Y. Descendants : X^R//X^R et X^R//X^b (femelles rouges, 50 %), X^R//Y (mâles rouges, 25 %), X^b//Y (mâles blancs, 25 %).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le dihybridisme : gènes indépendants",
+      "theme": "Génétique",
+      "summary": "Deux caractères et la troisième loi de Mendel.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn éleveur a des poules à belles plumes et d'autres à bonne chair. Peut-il réunir les deux qualités ? Oui, car certains gènes se **mélangent librement**.\n\n## 1. Le croisement\n\nPois lisses et jaunes [L, J] × ridés et verts [r, v], de races pures.\n\n**F1 : 100 % lisses et jaunes.** Donc L domine r, J domine v.\n\n**F1 × F1** : sur 556 graines, Mendel compte :\n\n- 315 lisses jaunes ; 108 lisses vertes ; 101 ridées jaunes ; 32 ridées vertes\n\nsoit environ **9/16, 3/16, 3/16, 1/16**.\n\n## 2. L'explication\n\nLes deux gènes sont sur **deux paires** de chromosomes **différentes** : ils sont **indépendants**.\n\nGénotype de la F1 : **L//r J//v**. À la méiose, les paires se séparent au hasard : **quatre** types de gamètes, en proportions **égales** :\n\n**¼ LJ ; ¼ Lv ; ¼ rJ ; ¼ rv**\n\n**Troisième loi de Mendel : disjonction indépendante des caractères.**\n\nL'échiquier a 4 × 4 = 16 cases :\n\n- [L, J] : 9 ; [L, v] : 3 ; [r, J] : 3 ; [r, v] : 1\n\n![Échiquier de croisement de deux hybrides pour des gènes indépendants](/cours/svt-tle/echiquier.svg)\n\n**Raccourci** : ¾ × ¾ = 9/16 ; ¾ × ¼ = 3/16 ; ¼ × ¼ = 1/16.\n\n## 3. Le test-cross\n\nF1 (L//r J//v) × double récessif (r//r v//v).\n\nLe parent récessif donne un seul type de gamète, rv. Les phénotypes des descendants révèlent donc **directement** les gamètes de la F1 :\n\n**¼ [L, J] ; ¼ [L, v] ; ¼ [r, J] ; ¼ [r, v]**\n\n**Quatre phénotypes en quantités égales : gènes indépendants.**\n\n## 4. Parentaux et recombinés\n\n- **Parentaux** : [L, J] et [r, v], comme les grands-parents.\n- **Recombinés** : [L, v] et [r, J], combinaisons **nouvelles**.\n\nGènes indépendants : **50 %** de recombinés.\n\n## 5. Fixer une race pure\n\nL'éleveur veut des animaux [L, v] de race pure. Parmi les 3/16 [L, v] de F2, **un sur trois** est homozygote (L//L v//v). On les repère par un **test-cross** : s'il ne donne que du [L], l'individu est pur.\n\n## 6. Méthode\n\n1. Étudier **chaque caractère séparément** : dominance, proportions.\n2. Regarder les **proportions** des deux ensemble.\n3. 9-3-3-1 en F2, ou ¼-¼-¼-¼ en test-cross : **indépendants**.\n4. Écrire génotypes, gamètes, échiquier.\n\n## À retenir\n\n- Indépendants : 9/16, 3/16, 3/16, 1/16.\n- Test-cross : quatre quarts.",
+      "exercises": [
+        {
+          "title": "Gamètes",
+          "statement": "Donne les gamètes, avec leurs proportions, d'un individu : a) A//a B//b (indépendants) ; b) A//A B//b.",
+          "hint": "Un allèle de chaque gène.",
+          "solution": "a) ¼ AB, ¼ Ab, ¼ aB, ¼ ab. b) ½ AB, ½ Ab.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Un test-cross donne 98 [A, B], 103 [A, b], 101 [a, B], 98 [a, b]. Conclus et donne les génotypes.",
+          "hint": "Environ 25 % chacun.",
+          "solution": "Quatre phénotypes égaux : gènes indépendants. A//a B//b × a//a b//b.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une nouvelle race",
+          "statement": "Mouton : laine blanche B domine noire n ; sans cornes S domine cornes c ; gènes indépendants. On part de races pures [B, c] et [n, S]. Comment obtenir une race pure noire et cornue ? Quelle part en F2 ?",
+          "hint": "n//n c//c.",
+          "solution": "F1 : B//n S//c. F2 : 1/16 de [n, c]. Ils sont tous de race pure, car les deux caractères sont récessifs : il suffit de les garder et de les croiser entre eux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Le génie génétique",
+      "theme": "Génétique",
+      "summary": "Modifier le vivant : promesses et questions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nL'**insuline** des diabétiques venait autrefois du pancréas de porcs. Aujourd'hui, ce sont des **bactéries** qui la fabriquent, avec un gène **humain** !\n\n## 1. Le principe : la transgénèse\n\nComme le code génétique est **universel**, une bactérie peut lire un gène humain.\n\n1. **Isoler** le gène, avec des « ciseaux » : les **enzymes de restriction**.\n2. **L'insérer** dans un **vecteur**, souvent un **plasmide** (petit ADN circulaire de bactérie), avec une enzyme « colle », la **ligase**.\n3. **Introduire** le vecteur dans la cellule hôte.\n4. **Repérer** les cellules qui ont reçu le gène, et les **multiplier**.\n5. **Récolter** la protéine.\n\nUn organisme ainsi modifié est un **OGM**.\n\nDepuis 2012, l'outil **CRISPR-Cas9** permet de couper l'ADN à un endroit choisi, plus facilement.\n\n## 2. En santé\n\n- **Médicaments** : insuline, hormone de croissance, facteurs de coagulation.\n- **Vaccins** : hépatite B, produit par des levures.\n- **Diagnostic** : tests PCR, tests génétiques.\n- **Thérapie génique** : apporter un gène fonctionnel aux cellules d'un malade. Des traitements de la drépanocytose ont été autorisés dans plusieurs pays ; ils restent très chers.\n- **Identification** : empreintes génétiques.\n\n## 3. En agriculture et alimentation\n\n- Plantes résistantes à des **insectes** (coton Bt, niébé Bt au Nigeria), à des virus, à la sécheresse.\n- Plantes tolérantes à un **herbicide**.\n- Plantes enrichies, comme un riz riche en provitamine A.\n- Enzymes pour fabriquer fromages, jus et pains.\n\n## 4. Des avantages possibles\n\nMeilleurs rendements, moins d'insecticides pour certaines cultures, aliments plus nourrissants, médicaments plus sûrs.\n\n## 5. Des questions à débattre\n\n- **Environnement** : le gène peut-il passer à des plantes sauvages ? Les insectes deviennent-ils résistants ?\n- **Santé** : chaque OGM doit être évalué. Les grandes académies des sciences jugent que les OGM alimentaires autorisés ne sont pas plus risqués que les aliments classiques, ce qui n'empêche pas de continuer la surveillance.\n- **Économie** : semences brevetées, dépendance des paysans.\n- **Éthique** : jusqu'où modifier le vivant ? La modification d'embryons humains destinés à naître est interdite ou très encadrée dans de nombreux pays.\n\n**Pour bien débattre** : distinguer les **faits** vérifiés, les **incertitudes** et les **valeurs** de chacun.\n\n## À retenir\n\n- Transgénèse : transférer un gène d'une espèce à une autre.\n- Chaque application se juge sur ses bénéfices, ses risques et son contrôle.",
+      "exercises": [
+        {
+          "title": "L'ordre des étapes",
+          "statement": "Range : multiplier les bactéries, isoler le gène, récolter la protéine, insérer le gène dans un plasmide, introduire le plasmide dans la bactérie.",
+          "hint": "Du gène à la protéine.",
+          "solution": "Isoler, insérer, introduire, multiplier, récolter.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi ça marche ?",
+          "statement": "Pourquoi une bactérie peut-elle fabriquer de l'insuline humaine identique à la nôtre ?",
+          "hint": "Propriété du code.",
+          "solution": "Le code génétique est universel : un même codon désigne le même acide aminé chez la bactérie et chez l'Homme. La bactérie traduit donc le gène humain en la même suite d'acides aminés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Débat",
+          "statement": "Un village hésite à cultiver un niébé résistant à un insecte. Donne deux arguments pour, deux contre, et deux questions à poser avant de décider.",
+          "hint": "Rendement, semences, insectes…",
+          "solution": "Pour : moins de pertes, moins d'insecticide (santé, argent). Contre : achat des semences, risque de résistance de l'insecte. Questions : a-t-il été évalué et autorisé au Togo ? Peut-on ressemer sa récolte, et trouvera-t-on à vendre ?",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "L'hérédité humaine",
+      "theme": "Génétique",
+      "summary": "Lire un arbre généalogique et conseiller un couple.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\n« Pourquoi notre enfant est-il malade, alors que nous sommes tous deux en bonne santé ? » Beaucoup de couples posent cette question. L'**arbre généalogique** donne la réponse.\n\n## 1. Le pédigrée\n\n- Carré : homme. Rond : femme. **Noirci** : malade.\n- Trait horizontal : union. Générations : I, II, III. Individus : 1, 2, 3…\n\n![Arbre généalogique d'une maladie récessive](/cours/svt-tle/pedigree.svg)\n\n## 2. La méthode\n\n**Dominant ou récessif ?**\n\n- Deux parents **sains** ont un enfant **malade** : l'allèle malade est **récessif**. Les parents sont porteurs.\n- Deux parents **malades** ont un enfant **sain** : l'allèle malade est **dominant**.\n\n**Autosome ou X ?** On teste chaque hypothèse.\n\n- Allèle récessif sur X : une fille malade a **forcément** un père malade ; une mère malade a **tous** ses fils malades. Si l'arbre contredit cela, le gène est sur un **autosome**.\n\n## 3. Drépanocytose : autosomale\n\nAllèles A (normal) et S. Deux parents AS :\n\n- **¼ AA**, **½ AS** (porteur sain), **¼ SS** (malade)\n\nLe risque de 1/4 vaut pour **chaque** grossesse, quels que soient les enfants précédents.\n\n## 4. Groupes sanguins ABO\n\nTrois allèles : **A et B codominants**, **O récessif**.\n\n- [A] : A//A ou A//O ; [B] : B//B ou B//O ; **[AB]** : A//B ; **[O]** : O//O\n\nUn couple [A] × [B] peut avoir des enfants des quatre groupes, si chacun porte O.\n\n## 5. Maladies liées à X\n\n**Daltonisme** et **hémophilie** : allèles **récessifs** portés par X.\n\n- Homme : un seul X. Un seul allèle malade suffit : X^d//Y.\n- Femme X^D//X^d : **conductrice**, saine.\n\n**Mère conductrice × père sain** : la moitié des **garçons** sont malades ; aucune fille ne l'est, mais la moitié est conductrice.\n\n**Polydactylie** (doigt en plus) : le plus souvent **autosomale dominante**. **Albinisme** : autosomal récessif.\n\n## 6. Prévenir\n\n- **Électrophorèse de l'hémoglobine** : une prise de sang dit si l'on est AA, AS ou SS. Il est utile de la faire **avant** de fonder une famille.\n- **Enquête familiale** : se renseigner sur les maladies présentes dans les deux familles.\n- Entre **parents proches**, le risque de porter le même allèle récessif est plus grand : c'est une des raisons pour lesquelles beaucoup de lois et de coutumes interdisent ces mariages.\n\nLe **conseil génétique** informe, il ne décide pas à la place du couple. Une personne albinos, drépanocytaire ou daltonienne a les **mêmes droits** que toute autre.\n\n## À retenir\n\n- Parents sains, enfant malade : récessif.\n- Deux parents AS : 1 risque sur 4 à chaque grossesse.",
+      "exercises": [
+        {
+          "title": "Groupes sanguins",
+          "statement": "Une mère [O] et un père [AB] : quels groupes sont possibles pour leurs enfants ?",
+          "hint": "O//O × A//B.",
+          "solution": "[A] (A//O) et [B] (B//O), une chance sur deux chacun.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Daltonisme",
+          "statement": "Un homme daltonien épouse une femme sans allèle daltonien. Que seront leurs garçons et leurs filles ? Et si une de ces filles épouse un homme sain ?",
+          "hint": "Le père donne son X à ses filles.",
+          "solution": "Garçons sains ; filles toutes conductrices. Une fille conductrice et un homme sain : la moitié des garçons daltoniens, aucune fille daltonienne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Calcul de risque",
+          "statement": "Awa et Komi sont sains. Chacun a un frère drépanocytaire SS et des parents sains. Quelle est la probabilité que leur premier enfant soit malade ? Que leur conseilles-tu ?",
+          "hint": "Un enfant sain de parents AS est AS avec la probabilité 2/3.",
+          "solution": "2/3 × 2/3 × 1/4 = 1/9. On leur conseille une électrophorèse : si l'un des deux est AA, le risque est nul ; si les deux sont AS, il est de 1/4 à chaque grossesse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La formation des gamètes",
+      "theme": "Reproduction",
+      "summary": "Spermatogenèse et ovogenèse.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn homme produit environ **mille** spermatozoïdes à chaque seconde. Une femme libère environ **400** ovocytes dans toute sa vie. Pourquoi une telle différence ?\n\n## 1. Les gonades\n\n**Testicule** : contient des centaines de **tubes séminifères**. Leur paroi fabrique les spermatozoïdes. Entre les tubes, les **cellules de Leydig** produisent la **testostérone**. Les **cellules de Sertoli** nourrissent les cellules en formation.\n\n**Ovaire** : contient des **follicules**, à différents stades. Chacun renferme un **ovocyte**.\n\n## 2. Les étapes de la gamétogenèse\n\n1. **Multiplication** : mitoses. Cellules à 2n.\n2. **Accroissement** : la cellule grossit et duplique son ADN.\n3. **Maturation** : la **méiose**. On passe de 2n à n.\n4. **Différenciation** : chez l'homme seulement, la cellule ronde devient spermatozoïde.\n\n## 3. La spermatogenèse\n\nSpermatogonie (2n) → spermatocyte I (2n) → 2 spermatocytes II (n) → **4 spermatides (n)** → **4 spermatozoïdes**.\n\n- De la puberté à la fin de la vie, en continu. Environ 74 jours.\n- Dans les tubes séminifères, à une température un peu plus basse que celle du corps.\n\n**Spermatozoïde** : **tête** (noyau, acrosome qui contient des enzymes), **pièce intermédiaire** (mitochondries), **flagelle**.\n\n## 4. L'ovogenèse\n\nOvogonie (2n) → ovocyte I (2n) → **ovocyte II (n) + 1er globule polaire** → ovule + 2e globule polaire.\n\n- La multiplication a lieu **avant la naissance**.\n- L'ovocyte I est **bloqué** en prophase I jusqu'à la puberté.\n- À chaque cycle, un ovocyte I reprend sa méiose peu avant l'ovulation. L'**ovocyte II** est libéré, bloqué en **métaphase II**.\n- La méiose ne se termine que s'il y a **fécondation**.\n- Le cytoplasme est partagé **inégalement** : une seule grosse cellule garde les réserves.\n- S'arrête à la **ménopause**, vers 50 ans.\n\n![Comparaison de la spermatogenèse et de l'ovogenèse](/cours/svt-tle/gametogenese.svg)\n\n## 5. Comparer\n\n**Points communs** : mêmes phases, méiose, gamètes haploïdes.\n\n**Différences** : 4 gamètes contre 1 ; continue contre cyclique ; différenciation contre réserves ; gamète petit et mobile contre gros et immobile (0,1 mm).\n\n## 6. La quantité d'ADN\n\nSoit **q** la quantité d'ADN d'un gamète.\n\n- cellule à 2n avant la phase S : **2q**\n- après la phase S : **4q**\n- après la première division : **2q**\n- après la deuxième : **q**\n- après la fécondation : **2q**\n\nLa courbe monte pendant S, puis descend **deux fois** de moitié : c'est la signature de la méiose.\n\n## À retenir\n\n- Homme : 4 spermatozoïdes par spermatocyte I. Femme : 1 ovule.\n- ADN : 2q → 4q → 2q → q.",
+      "exercises": [
+        {
+          "title": "n ou 2n ?",
+          "statement": "a) Spermatogonie ; b) spermatide ; c) ovocyte I ; d) ovocyte II.",
+          "hint": "Avant ou après la première division ?",
+          "solution": "2n : a), c). n : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compter",
+          "statement": "Combien de spermatozoïdes donnent 50 spermatocytes I ? Combien d'ovules donnent 50 ovocytes I ? Que deviennent les autres cellules ?",
+          "hint": "× 4 ou × 1.",
+          "solution": "200 spermatozoïdes ; 50 ovules au plus. Les globules polaires dégénèrent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Fièvre et fertilité",
+          "statement": "Un homme a eu une forte fièvre prolongée. Deux mois plus tard, son sperme contient peu de spermatozoïdes. Explique le délai et dis si c'est définitif.",
+          "hint": "Durée de la spermatogenèse.",
+          "solution": "La chaleur a abîmé les cellules en cours de formation. Comme la spermatogenèse dure environ 74 jours, l'effet se voit des semaines plus tard. Si les spermatogonies sont intactes, la production redevient normale après deux à trois mois.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "De la fécondation à l'implantation",
+      "theme": "Reproduction",
+      "summary": "Les sept premiers jours.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nSur 200 millions de spermatozoïdes, quelques centaines arrivent près de l'ovocyte, et **un seul** entre. Tu es le résultat de cette course.\n\n## 1. Les conditions de la fécondation\n\n- Des spermatozoïdes **nombreux, mobiles et normaux**. Ils deviennent fécondants dans les voies féminines : c'est la **capacitation**.\n- Un ovocyte II vivant : il ne survit qu'environ **24 heures**.\n- Des **trompes** ouvertes.\n- Un rapport proche de l'**ovulation**. Les spermatozoïdes peuvent survivre **3 à 5 jours**.\n\nLa fécondation a lieu dans le **tiers supérieur de la trompe**.\n\n## 2. Les étapes\n\n1. **Rencontre** : les spermatozoïdes traversent les cellules folliculaires.\n2. **Pénétration** : l'**acrosome** libère des enzymes qui percent la **zone pellucide**. Un seul entre.\n3. **Activation** : les granules corticaux durcissent la zone pellucide : les autres ne peuvent plus passer (**blocage de la polyspermie**). L'ovocyte **achève sa méiose** et expulse le 2e globule polaire.\n4. **Formation des pronucléus**, mâle et femelle. Chacun duplique son ADN.\n5. **Caryogamie** (amphimixie) : les chromosomes se réunissent. C'est la **cellule-œuf**, ou **zygote**.\n\n## 3. L'importance\n\n- Elle **rétablit la diploïdie** : n + n = 2n = 46.\n- Elle détermine le **sexe** : X du spermatozoïde → XX, fille ; Y → XY, garçon. C'est donc le **père** qui apporte le chromosome qui décide, au hasard.\n- Elle crée un individu **unique**.\n- Elle **active** le développement.\n\n## 4. La segmentation et la migration\n\nL'œuf se divise par **mitoses**, sans grossir, tout en avançant vers l'utérus, poussé par les cils et les contractions de la trompe.\n\n- 30 h : 2 cellules ; jour 2 : 4 ; jour 3 : 8\n- jour 4 : **morula** (petite mûre, 16 à 32 cellules), arrivée dans l'utérus\n- jour 5-6 : **blastocyste**. Une couche externe, le **trophoblaste**, donnera une partie du placenta ; un amas interne, le **bouton embryonnaire**, donnera l'embryon.\n\n![De l'ovulation à l'implantation](/cours/svt-tle/implantation.svg)\n\n## 5. L'implantation (nidation)\n\nVers le **7e jour**, le blastocyste se fixe dans l'**endomètre** et s'y enfonce. Il faut une muqueuse bien préparée par la **progestérone**.\n\nLe trophoblaste sécrète alors l'hormone **hCG**. Elle maintient le **corps jaune** : les règles ne viennent pas. C'est la hCG que détecte le **test de grossesse**, dans l'urine ou le sang.\n\n## 6. Quand ça se passe mal\n\n**Grossesse extra-utérine** : l'œuf s'implante dans la trompe. Douleurs vives au bas-ventre, saignements, malaise : c'est une **urgence**, il faut aller tout de suite à l'hôpital. Une cause fréquente est une infection sexuellement transmissible mal soignée, qui abîme les trompes.\n\n## 7. Les jumeaux\n\n- **Faux jumeaux** : deux ovocytes, deux spermatozoïdes. Ils se ressemblent comme des frères et sœurs.\n- **Vrais jumeaux** : un seul œuf, qui se sépare en deux. Même patrimoine génétique, même sexe.\n\n## À retenir\n\n- Fécondation dans la trompe, implantation dans l'utérus vers J7.\n- hCG : signal de grossesse.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range : morula, zygote, implantation, blastocyste, fécondation.",
+          "hint": "Du premier au septième jour.",
+          "solution": "Fécondation, zygote, morula, blastocyste, implantation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trompes bouchées",
+          "statement": "Une femme a des ovulations normales, mais ses deux trompes sont bouchées. Pourquoi ne peut-elle pas avoir d'enfant naturellement ? Quelle solution médicale existe ?",
+          "hint": "Lieu de la fécondation.",
+          "solution": "Les spermatozoïdes ne rencontrent pas l'ovocyte. On peut réaliser une fécondation in vitro : l'ovocyte est prélevé, fécondé au laboratoire, et l'embryon est placé dans l'utérus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une injustice",
+          "statement": "Dans une famille, on reproche à une femme de n'avoir que des filles. Réponds avec un argument scientifique.",
+          "hint": "Quels chromosomes portent les gamètes ?",
+          "solution": "Tous les ovocytes portent un X. Le spermatozoïde porte X ou Y : c'est lui qui détermine le sexe, au hasard, une chance sur deux à chaque fois. Ni la mère ni le père n'est responsable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le tissu nerveux et l'influx",
+      "theme": "Relations avec le milieu",
+      "summary": "Neurone, nerf et potentiel d'action.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nTu touches une marmite brûlante : ta main se retire en quelques centièmes de seconde. Un message **électrique** a couru le long de tes nerfs.\n\n## 1. L'organisation du système nerveux\n\n- **Système nerveux central** : **encéphale** (cerveau, cervelet, bulbe) et **moelle épinière**.\n- **Système nerveux périphérique** : nerfs crâniens et rachidiens.\n- **Système neurovégétatif** : règle les organes sans la volonté. **Sympathique** (« accélérateur ») et **parasympathique** (« frein »).\n\n**Moelle épinière, en coupe** : au centre, la **substance grise**, en forme de papillon, contient les corps cellulaires ; autour, la **substance blanche** contient les fibres. Racine **postérieure (dorsale)** : sensitive, avec un ganglion. Racine **antérieure (ventrale)** : motrice.\n\n## 2. Le neurone\n\n- **Corps cellulaire** : noyau, corps de Nissl.\n- **Dendrites** : reçoivent les messages.\n- **Axone** : les conduit au loin, jusqu'aux **boutons terminaux**.\n- **Gaine de myéline**, interrompue par les **nœuds de Ranvier**.\n\n![Neurone et sens de propagation du message](/cours/svt-tle/neurone.svg)\n\nUn **nerf** est un faisceau de fibres, groupées et entourées de tissu conjonctif, avec des vaisseaux sanguins.\n\n## 3. Le potentiel de repos\n\nAu repos, l'intérieur de la fibre est **négatif** par rapport à l'extérieur : environ **−70 mV**.\n\nCause : une répartition inégale des ions. Beaucoup de **K⁺** dedans, beaucoup de **Na⁺** dehors. La **pompe Na⁺/K⁺** entretient cette différence, avec de l'ATP.\n\n## 4. L'excitabilité\n\nUn stimulus est efficace s'il atteint une **intensité minimale** (**seuil**, ou rhéobase) pendant une **durée minimale**. La **chronaxie** est la durée nécessaire pour une intensité double de la rhéobase.\n\n## 5. Le potentiel d'action\n\n![Enregistrement d'un potentiel d'action](/cours/svt-tle/potentiel.svg)\n\n1. **Dépolarisation** : Na⁺ **entre**. La tension passe de −70 à environ **+30 mV**.\n2. **Repolarisation** : K⁺ **sort**.\n3. **Hyperpolarisation** brève, puis retour au repos.\n\nDurée : environ 1 à 2 ms.\n\n**Loi du tout ou rien** : une fibre répond au maximum, ou pas du tout. Un **nerf**, lui, a une réponse **graduée** : plus le stimulus est fort, plus de fibres sont recrutées, jusqu'à un maximum.\n\n**Période réfractaire** : juste après, la fibre ne répond plus.\n\nL'intensité d'une sensation est codée par la **fréquence** des potentiels d'action.\n\n## 6. La conduction\n\n- Dans une fibre isolée stimulée au milieu, elle va dans les **deux sens** ; dans l'organisme, dans **un seul**, à cause des synapses.\n- **Fibre sans myéline** : de proche en proche, lentement (environ 1 m/s).\n- **Fibre myélinisée** : **conduction saltatoire**, d'un nœud de Ranvier à l'autre, jusqu'à **100 m/s**.\n- Elle augmente aussi avec le **diamètre** et, dans certaines limites, la température.\n\n**Calculer** : v = distance entre deux électrodes ÷ différence de temps. 4 cm en 1 ms : **40 m/s**.\n\n## À retenir\n\n- Na⁺ entre, puis K⁺ sort.\n- Fibre : tout ou rien. Nerf : réponse graduée.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) L'intérieur de la fibre est positif au repos. b) La myéline accélère la conduction. c) Une fibre donne une réponse plus grande si le stimulus est plus fort.",
+          "hint": "Tout ou rien.",
+          "solution": "a) Faux ; b) vrai ; c) faux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vitesse",
+          "statement": "On stimule un nerf. Le potentiel apparaît après 1,2 ms à 3 cm, et après 2,2 ms à 7 cm. Calcule la vitesse de conduction.",
+          "hint": "4 cm en 1 ms.",
+          "solution": "0,04/0,001 = 40 m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Anesthésie locale",
+          "statement": "Un anesthésique local bloque l'entrée de Na⁺ dans les fibres. Explique pourquoi on ne sent plus la douleur, alors que la blessure existe toujours.",
+          "hint": "Quelle phase est supprimée ?",
+          "solution": "Sans entrée de Na⁺, pas de dépolarisation, donc pas de potentiel d'action. Le message ne part pas vers le cerveau, qui n'est pas informé. La lésion n'est pas soignée pour autant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Les drogues et le système nerveux",
+      "theme": "Relations avec le milieu",
+      "summary": "Comprendre la dépendance pour s'en protéger.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« J'arrête quand je veux. » Presque tous les dépendants l'ont dit. Pourquoi est-ce si difficile ? Parce que la drogue a **modifié le cerveau**.\n\n## 1. Qu'est-ce qu'une drogue ?\n\nUne substance qui agit sur le cerveau, modifie l'humeur, la perception ou le comportement, et peut créer une **dépendance**. Certaines sont légales (alcool, tabac), d'autres non.\n\n## 2. Trois familles\n\n- **Dépresseurs** : ralentissent. Alcool, opiacés (héroïne, **tramadol** détourné), somnifères.\n- **Stimulants** : accélèrent. Nicotine, cocaïne, amphétamines, caféine à dose élevée.\n- **Perturbateurs** : déforment la réalité. Cannabis, colle et solvants respirés, hallucinogènes.\n\n## 3. Leur action sur les synapses\n\nLe cerveau a un **circuit de la récompense**, qui utilise la **dopamine**. Il nous donne du plaisir quand on mange ou qu'on réussit.\n\nLes drogues le stimulent de façon **anormale**. Le cerveau s'adapte : il devient moins sensible.\n\n- **Tolérance** : il faut une dose plus forte pour le même effet.\n- **Dépendance** : besoin irrésistible, malgré les dégâts.\n- **Manque** : malaise, douleurs, angoisse à l'arrêt.\n\n## 4. Les dangers\n\n- **Cerveau** : troubles de la mémoire et de l'attention, crises d'angoisse, troubles psychiatriques. Le cerveau se développe jusque vers 25 ans : commencer jeune est plus dangereux.\n- **Corps** : cancers (tabac), maladies du foie et du cœur (alcool), arrêt respiratoire (opiacés).\n- **Seringues partagées** : VIH, hépatites.\n- **Vie sociale** : école, argent, famille, violence, accidents de la route.\n\n**Mélanger** alcool, tramadol, somnifères ou autres dépresseurs peut arrêter la respiration, même si l'on espace les prises.\n\n## 5. En cas d'urgence\n\nUne personne qu'on ne peut pas réveiller, qui respire mal ou dont les lèvres bleuissent est en **danger de mort**. On appelle les secours, on la place sur le côté si elle respire, on ne la laisse pas seule et l'on dit ce qu'elle a pris : cela aide à la sauver.\n\n## 6. Dire non, aider\n\n- Préparer sa réponse : « Non merci, ça ne m'intéresse pas », puis s'éloigner.\n- Choisir ses amis, garder un sport, un projet.\n- Un proche dépendant est **malade**, pas « mauvais ». Il a besoin de soins : infirmier scolaire, centre de santé, psychologue, adulte de confiance.\n\nLa guérison est **possible**, souvent en plusieurs essais.\n\n## À retenir\n\n- La drogue détourne le circuit de la récompense.\n- La dépendance est une maladie qui se soigne.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Dépresseur, stimulant ou perturbateur ? a) Alcool ; b) nicotine ; c) cannabis ; d) tramadol détourné.",
+          "hint": "Ralentit, accélère, déforme.",
+          "solution": "Dépresseurs : a), d). Stimulant : b). Perturbateur : c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Tolérance",
+          "statement": "Explique pourquoi un fumeur passe souvent de deux à dix cigarettes par jour.",
+          "hint": "Le cerveau s'adapte.",
+          "solution": "À force de stimulation par la nicotine, le cerveau devient moins sensible : l'effet diminue. Pour le retrouver et éviter le manque, le fumeur augmente la dose. C'est la tolérance, qui installe la dépendance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aider un ami",
+          "statement": "Un ami prend du tramadol pour « tenir » pendant les examens. Que lui expliques-tu ? Que fais-tu ?",
+          "hint": "Effet réel, risques, relais.",
+          "solution": "Le tramadol est un antidouleur puissant, pas un stimulant sûr : il peut causer somnolence, convulsions, dépendance et arrêt respiratoire, surtout avec l'alcool. Je l'écoute sans le juger, je l'encourage à en parler à l'infirmier ou à un adulte de confiance, et je lui propose de réviser ensemble avec un vrai temps de sommeil. S'il est en danger, j'alerte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Les défenses de l'organisme",
+      "theme": "Homéostasie",
+      "summary": "Le soi, le non-soi et les réponses immunitaires.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nÀ cet instant, des milliards de microbes vivent sur toi. Pourtant, tu n'es pas malade. Une armée silencieuse veille : ton **système immunitaire**.\n\n## 1. Le soi et le non-soi\n\n- **Soi** : ensemble des molécules propres à l'individu. Nos cellules portent des marqueurs, le **CMH** (HLA chez l'Homme) ; les globules rouges, les marqueurs **ABO** et **Rhésus**.\n- **Non-soi** : microbes, greffons, cellules étrangères, mais aussi **soi modifié** : cellules cancéreuses ou infectées.\n- **Antigène** : toute substance capable de déclencher une réponse immunitaire.\n\n## 2. Le système immunitaire\n\n- **Organes centraux** : **moelle osseuse** (naissance des cellules, maturation des lymphocytes B), **thymus** (maturation des lymphocytes T).\n- **Organes périphériques** : ganglions lymphatiques, rate, amygdales.\n- **Cellules** : **phagocytes** (granulocytes neutrophiles, macrophages), **lymphocytes B et T**, cellules NK.\n- **Molécules** : **anticorps**, interleukines, complément.\n\n## 3. La réponse innée (non spécifique)\n\nImmédiate, la même pour tous les microbes.\n\n- **Barrières** : peau, muqueuses, mucus, larmes, acidité de l'estomac.\n- **Réaction inflammatoire** : rougeur, chaleur, gonflement, douleur. Les vaisseaux se dilatent, les phagocytes arrivent.\n- **Phagocytose** : adhésion → absorption → digestion → rejet des débris.\n\n## 4. La réponse adaptative (spécifique)\n\nPlus lente (quelques jours), dirigée contre **un** antigène, et dotée d'une **mémoire**.\n\n**Reconnaissance.** Le macrophage **présente** l'antigène aux lymphocytes **T4** (auxiliaires). Seuls les lymphocytes qui portent le bon récepteur sont activés : **sélection clonale**. Les T4 sécrètent des **interleukines** : ce sont les **chefs d'orchestre**.\n\n**À médiation humorale (anticorps)**\n\nLymphocyte **B** → multiplication → **plasmocytes** → **anticorps**.\n\nL'anticorps, en forme de **Y**, a deux sites qui reconnaissent l'antigène. Il le **neutralise** en formant un **complexe immun**, que les phagocytes éliminent.\n\n**À médiation cellulaire**\n\nLymphocyte **T8** → multiplication → **T cytotoxiques** : ils tuent les cellules **infectées** ou cancéreuses, par contact (« baiser de la mort »).\n\n![Vue d'ensemble de la réponse immunitaire adaptative](/cours/svt-tle/immunite.svg)\n\n## 5. La mémoire\n\nDes lymphocytes B et T **mémoire** persistent des années. À la deuxième rencontre, la réponse est **plus rapide, plus forte et plus longue**. C'est le principe du **vaccin**.\n\n## 6. Quand le chef d'orchestre disparaît : le VIH\n\nLe **VIH** détruit les lymphocytes **T4**. Sans eux, ni les B ni les T8 ne sont bien activés : l'organisme ne se défend plus contre les **maladies opportunistes**. C'est le **sida**.\n\nTransmission : rapports sexuels non protégés, sang, de la mère à l'enfant. **Pas** par la salive, une poignée de main ou un moustique. Les traitements actuels bloquent le virus : une personne bien traitée vit longtemps et ne transmet plus le virus par voie sexuelle quand sa charge virale est indétectable. Se faire **dépister**, c'est se protéger et protéger les autres.\n\n## À retenir\n\n- Innée : immédiate. Adaptative : spécifique, avec mémoire.\n- B → anticorps ; T8 → tuent ; T4 → coordonnent.",
+      "exercises": [
+        {
+          "title": "Qui fait quoi ?",
+          "statement": "Associe : a) phagocyte ; b) plasmocyte ; c) T cytotoxique ; d) T4.",
+          "hint": "Mange, fabrique, tue, coordonne.",
+          "solution": "a) Avale et digère les microbes ; b) sécrète des anticorps ; c) tue les cellules infectées ; d) coordonne la réponse.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux injections",
+          "statement": "Une souris reçoit un antigène X au jour 0, puis X et Y au jour 30. Les anticorps anti-X montent alors très vite et très haut, les anti-Y lentement. Explique.",
+          "hint": "Mémoire et spécificité.",
+          "solution": "Pour X, des cellules mémoire existent : réponse secondaire, rapide et forte. Pour Y, c'est la première rencontre : réponse primaire. La réponse est donc spécifique et garde une mémoire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expérience de transfert",
+          "statement": "On injecte à une souris B du sérum d'une souris A immunisée contre le tétanos : B survit à la toxine. On injecte à une souris C du sérum de D, immunisée contre le bacille de Koch : C meurt du bacille. Avec des lymphocytes T de D, C survit. Conclus.",
+          "hint": "Sérum : anticorps.",
+          "solution": "Contre la toxine tétanique, les anticorps du sérum suffisent : immunité humorale. Contre le bacille de Koch, qui vit dans les cellules, il faut des lymphocytes T : immunité cellulaire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Les applications de l'immunologie",
+      "theme": "Homéostasie",
+      "summary": "Vaccins, sérums, groupes sanguins et dépistage.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nEn 1980, la **variole**, qui tuait des millions de personnes par an, a disparu de la planète. L'arme de cette victoire : un **vaccin**.\n\n## 1. Le vaccin\n\nOn injecte un antigène **inoffensif** : microbe tué ou affaibli, toxine inactivée (anatoxine), fragment de microbe, ou instructions pour le fabriquer (ARN messager).\n\nL'organisme fabrique des anticorps et des **cellules mémoire**. Quand le vrai microbe arrive, la réponse est immédiate.\n\n- **Préventif**, **actif**, durable, mais **lent** (2 à 3 semaines). Il faut parfois des **rappels**.\n- **Immunité collective** : si presque tout le monde est vacciné, le microbe ne circule plus, et les plus fragiles sont protégés.\n\nAu Togo, le programme de vaccination protège les enfants contre la tuberculose, la polio, le tétanos, la diphtérie, la coqueluche, l'hépatite B, la rougeole, la fièvre jaune…\n\nFièvre légère ou douleur au bras sont fréquentes et passagères. Les effets graves sont très rares et surveillés.\n\n## 2. Le sérum\n\nOn injecte directement des **anticorps** déjà prêts, venus d'une personne ou d'un animal immunisé.\n\n- **Curatif**, **immédiat**, mais **passif** et **temporaire** (quelques semaines).\n\nMorsure de **serpent** (sérum antivenimeux), plaie à risque de **tétanos**, **rage** (avec le vaccin).\n\n**Devant une morsure de serpent** : rester calme, immobiliser le membre, aller vite à l'hôpital. Ni garrot, ni incision, ni succion.\n\n## 3. Les groupes sanguins\n\n- [A] : antigène A, anticorps anti-B\n- [B] : antigène B, anticorps anti-A\n- [AB] : antigènes A et B, aucun de ces anticorps : **receveur universel**\n- [O] : aucun antigène, anti-A et anti-B : **donneur universel** (surtout O−)\n\n**Règle** : le receveur ne doit pas avoir d'anticorps contre les globules **donnés**, sinon ils s'**agglutinent** : accident mortel.\n\n**Tester** : on mélange une goutte de sang à des sérums anti-A et anti-B. Agglutination avec anti-A seul : groupe A.\n\n**Rhésus** : Rh+ si l'antigène D est présent. Une mère **Rh−** enceinte d'un bébé **Rh+** peut fabriquer des anticorps dangereux pour les grossesses **suivantes**. Une injection d'anticorps anti-D dans les délais fixés par le médecin l'évite.\n\n## 4. Le test de grossesse\n\nDes **anticorps anti-hCG** fixés sur une bandelette reconnaissent l'hormone hCG dans l'urine. Une ligne colorée apparaît. Le même principe sert aux tests rapides du **paludisme**, du VIH, de la covid-19.\n\n![Principe d'un test de grossesse à bandelette](/cours/svt-tle/bandelette.svg)\n\nUn résultat négatif trop tôt peut être faux : on refait le test quelques jours plus tard.\n\n## 5. Dépister des cancers\n\nDes anticorps détectent des **marqueurs tumoraux** (PSA pour la prostate, par exemple). Un marqueur élevé n'est pas une preuve : d'autres examens confirment.\n\nL'**immunothérapie** aide les lymphocytes à attaquer les tumeurs. Et des vaccins **préviennent** des cancers : hépatite B (foie), **papillomavirus** (col de l'utérus).\n\n## 6. Greffes\n\nLe greffon est du non-soi : il peut être **rejeté**. On cherche un donneur au CMH proche, et l'on donne des médicaments qui freinent l'immunité.\n\n## À retenir\n\n- Vaccin : préventif, actif, durable. Sérum : curatif, passif, temporaire.\n- Transfusion : regarder les antigènes du donneur et les anticorps du receveur.",
+      "exercises": [
+        {
+          "title": "Vaccin ou sérum ?",
+          "statement": "a) Protéger un nourrisson contre la rougeole. b) Soigner une morsure de vipère. c) Préparer un voyage en zone de fièvre jaune.",
+          "hint": "Avant ou après ?",
+          "solution": "Vaccin : a), c). Sérum : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transfusion",
+          "statement": "Kossi est du groupe B. De quels groupes peut-il recevoir des globules rouges ? À qui peut-il en donner ?",
+          "hint": "Il a des anti-A.",
+          "solution": "Recevoir : B et O. Donner : B et AB. On tient compte en plus du Rhésus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sérovaccination",
+          "statement": "Après une morsure de chien enragé, on injecte à la fois du sérum et le vaccin contre la rage. Pourquoi les deux ? Que faire avant d'arriver au centre de santé ?",
+          "hint": "Immédiat et durable.",
+          "solution": "Le sérum apporte des anticorps tout de suite ; le vaccin fait fabriquer au corps ses propres anticorps, qui prendront le relais. En attendant, laver longuement la plaie à l'eau et au savon (15 minutes), puis désinfecter. Une fois les signes déclarés, la rage est presque toujours mortelle : il faut agir tout de suite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Le cœur et son automatisme",
+      "theme": "Homéostasie",
+      "summary": "Tissu nodal, cycle et commande nerveuse.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nSors le cœur d'une grenouille et place-le dans un liquide nutritif : il continue de battre ! Le cœur porte **en lui-même** son propre chef d'orchestre.\n\n## 1. Les tissus du cœur\n\n**Le myocarde** : muscle strié particulier. Ses cellules, ramifiées et reliées entre elles, se contractent **ensemble**, sans fatigue et sans la volonté.\n\n**Le tissu nodal** : cellules spécialisées, capables de produire **spontanément** des potentiels d'action.\n\n1. **Nœud sinusal**, dans l'oreillette droite : le « **pacemaker** », 70 à 80 battements par minute au repos.\n2. **Nœud auriculo-ventriculaire** : il relaie, avec un petit retard.\n3. **Faisceau de His** et **réseau de Purkinje** : distribuent aux ventricules.\n\n![Le tissu nodal dans le cœur](/cours/svt-tle/coeur.svg)\n\n## 2. L'automatisme : les preuves\n\n- Un cœur isolé, bien irrigué, bat.\n- **Ligatures de Stannius** (grenouille) : on isole par un fil les parties du cœur. La partie qui garde le nœud principal bat à son rythme normal ; les autres s'arrêtent ou battent plus lentement.\n- Si le nœud sinusal est lésé, un autre nœud prend le relais, plus **lentement**. On peut poser un stimulateur artificiel.\n\n## 3. La révolution cardiaque\n\nAu repos, environ 0,8 s :\n\n1. **Systole auriculaire** (0,1 s) : les oreillettes se contractent.\n2. **Systole ventriculaire** (0,3 s) : les ventricules éjectent le sang.\n3. **Diastole générale** (0,4 s) : repos, remplissage.\n\nLes **valvules** empêchent le retour du sang ; leur fermeture produit les deux bruits « toum-ta ».\n\n**Loi d'inexcitabilité périodique** : pendant la systole, le cœur ne répond à aucun stimulus. Il ne peut donc pas se tétaniser.\n\n**Débit cardiaque** = volume d'éjection × fréquence. 70 mL × 70 = **4,9 L/min**. À l'effort : jusqu'à 20 L/min et plus.\n\nL'**électrocardiogramme (ECG)** enregistre l'activité électrique : onde P (oreillettes), complexe QRS (ventricules), onde T (repolarisation).\n\n## 4. La commande nerveuse\n\nLe cœur bat seul, mais le système nerveux **règle** son rythme.\n\n- **Parasympathique** (nerf **pneumogastrique**, ou nerf X) : il **ralentit**. Médiateur : **acétylcholine**.\n- **Sympathique** (orthosympathique) : il **accélère** et renforce. Médiateur : **noradrénaline**.\n\n**Expériences** : couper les nerfs X accélère le cœur ; les stimuler le ralentit, voire l'arrête. Au repos, le frein domine donc.\n\n**Expérience de Loewi (1921).** Il stimule le nerf X d'un cœur de grenouille ; le liquide qui en sort ralentit un **second** cœur. Il y a donc un messager **chimique**.\n\n## 5. Substances chimiques\n\n- **Accélèrent** : adrénaline, caféine, nicotine, cocaïne, calcium (il renforce la contraction).\n- **Ralentissent** : acétylcholine, certains médicaments (bêtabloquants), excès de potassium, qui peut arrêter le cœur.\n\nBoissons énergisantes et effort intense ne font pas bon ménage.\n\n## À retenir\n\n- Nœud sinusal : pacemaker.\n- Pneumogastrique : frein. Sympathique : accélérateur.",
+      "exercises": [
+        {
+          "title": "Débit",
+          "statement": "Un sportif a un volume d'éjection de 120 mL et un pouls de 150. Calcule son débit cardiaque.",
+          "hint": "Volume × fréquence.",
+          "solution": "18 000 mL/min = 18 L/min.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "On coupe tous les nerfs du cœur d'un chien. Son cœur bat à 110 au lieu de 80. Que prouve cette expérience ?",
+          "hint": "Deux conclusions.",
+          "solution": "Le cœur est automatique : il bat sans nerfs. Au repos, les nerfs le ralentissent : le frein parasympathique domine.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux cœurs",
+          "statement": "Le liquide d'un cœur A, dont on stimule le nerf sympathique, est envoyé vers un cœur B. Que devient B ? Quel est l'intérêt de cette expérience ?",
+          "hint": "Expérience de Loewi.",
+          "solution": "B accélère, bien que ses nerfs ne soient pas stimulés. Le nerf de A a donc libéré une substance dans le liquide, la noradrénaline : la transmission du message nerveux au cœur est chimique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "La pression artérielle",
+      "theme": "Homéostasie",
+      "summary": "La comprendre, la mesurer, la protéger.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« 14/9, il faut surveiller. » Que veulent dire ces deux nombres que l'infirmier annonce après avoir gonflé le brassard ?\n\n## 1. Définition\n\nLa **pression artérielle** est la force que le sang exerce sur les parois des artères. On parle aussi de **tension** artérielle, celle de la paroi qui résiste.\n\n- **Maximale (systolique)** : quand le cœur se contracte.\n- **Minimale (diastolique)** : quand il se relâche.\n\n**12/8** signifie 12 et 8 cm de mercure, soit 120/80 mm Hg.\n\nElle dépend du **débit cardiaque**, de la **résistance** des vaisseaux (leur diamètre) et du **volume** de sang.\n\n## 2. Mesurer\n\nAssis, au repos depuis 5 minutes, bras à la hauteur du cœur, sans avoir fumé ni bu de café. On fait **plusieurs** mesures, à des jours différents.\n\n## 3. Hypertension et hypotension\n\n**Hypertension (HTA)** : **14/9 ou plus**, de façon répétée. Souvent **sans aucun signe** : on l'appelle le « tueur silencieux ».\n\n**Conséquences** : accident vasculaire cérébral (**AVC**), infarctus, insuffisance cardiaque, insuffisance rénale, cécité.\n\n**Hypotension** : souvent au-dessous de 10/6. Vertiges, malaise en se levant. Après une hémorragie ou une grande déshydratation, c'est une **urgence**.\n\n## 4. Les facteurs de risque\n\n- **Non modifiables** : âge, hérédité.\n- **Modifiables** : excès de **sel** (attention aux bouillons cubes), surpoids, sédentarité, alcool, tabac, stress, manque de sommeil.\n\n## 5. Prévenir l'hypertension\n\n- Moins de **5 g de sel** par jour en tout.\n- Fruits, légumes, moins de graisses et de fritures.\n- 30 minutes de marche par jour. Ni tabac ni excès d'alcool.\n- Faire **mesurer** sa tension au moins une fois par an à l'âge adulte.\n- Prendre son traitement **tous les jours**, même quand on se sent bien.\n\n**Reconnaître un AVC** : visage qui tombe d'un côté, bras faible, difficulté à parler. **Appeler les secours immédiatement** : chaque minute compte.\n\n**Prévenir l'hypotension** : boire assez, se lever lentement, ne pas sauter de repas. En cas de malaise : allonger la personne et lever ses jambes.\n\n## À retenir\n\n- 14/9 ou plus, plusieurs fois : hypertension.\n- Moins de sel, plus de mouvement, contrôle régulier.",
+      "exercises": [
+        {
+          "title": "Interpréter",
+          "statement": "Classe : a) 12/8 ; b) 17/10 (trois mesures) ; c) 8/5 avec vertiges.",
+          "hint": "Seuils 14/9 et 10/6.",
+          "solution": "a) Normale ; b) hypertension ; c) hypotension.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le sel",
+          "statement": "Une soupe pour 5 personnes contient 4 cubes de bouillon de 10 g, à 50 % de sel. Quelle quantité de sel reçoit chacun ? Compare aux 5 g par jour.",
+          "hint": "20 g en tout.",
+          "solution": "4 g par personne, presque toute la quantité maximale de la journée, avec un seul plat. Il vaut mieux parfumer avec oignon, ail, gingembre ou poisson fumé peu salé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "« Je suis guéri »",
+          "statement": "Un homme hypertendu arrête son traitement : « Ma tension est redevenue normale, je suis guéri. » Que lui expliques-tu ?",
+          "hint": "Pourquoi est-elle normale ?",
+          "solution": "Sa tension est normale grâce au traitement. S'il l'arrête, elle remontera, le plus souvent sans qu'il le sente, avec un risque d'AVC ou d'infarctus. Toute modification se décide avec le médecin ; l'hygiène de vie aide, mais ne remplace pas forcément les médicaments.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

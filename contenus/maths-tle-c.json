@@ -1,0 +1,979 @@
+{
+  "course": {
+    "title": "Mathématiques Terminale C",
+    "subjectCode": "MATH",
+    "levelCode": "TLE",
+    "series": "C",
+    "description": "Cours complet de Terminale, série C, construit sur le programme officiel de mathématiques : 31 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Limites : comparaison et branches infinies",
+      "theme": "Analyse",
+      "summary": "Encadrer pour trouver une limite, puis décrire la courbe à l'infini.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nsin x oscille sans fin entre −1 et 1. Pourtant, sin x/x se calme peu à peu et tend vers 0. Il est **coincé** entre −1/x et 1/x.\n\n## 1. Théorèmes de comparaison\n\nAu voisinage de a (réel, +∞ ou −∞) :\n\n- **Gendarmes** : si g ≤ f ≤ h et si g et h tendent vers le même réel ℓ, alors f → ℓ.\n- Si f ≥ g et g → +∞, alors f → **+∞**.\n- Si f ≤ g et g → −∞, alors f → **−∞**.\n- Si |f(x) − ℓ| ≤ g(x) et g → 0, alors f → ℓ.\n\n**Exemples**\n\n- −1/x ≤ sin x/x ≤ 1/x pour x > 0 : limite **0** en +∞.\n- x + sin x ≥ x − 1 : limite **+∞**.\n\n## 2. Limite d'une composée\n\nSi f → b quand x → a, et g → c quand X → b, alors **g(f(x)) → c**.\n\n**Exemple.** (4x + 1)/(x + 2) → 4, donc √[(4x + 1)/(x + 2)] → **2** en +∞.\n\n## 3. Changer l'écriture\n\n- **Facteur dominant** : √(x² + 2x) = |x|√(1 + 2/x).\n- **Conjuguée** : √(x² + 2x) − x = 2x/(√(x² + 2x) + x) → **1** en +∞.\n- **Nombre dérivé** : [f(x) − f(a)]/(x − a) → f'(a). Ainsi (cos x − 1)/x → −sin 0 = 0.\n\n## 4. Branches infinies\n\nSi f(x) → ±∞ quand x → +∞, on étudie **f(x)/x**.\n\n- f(x)/x → **±∞** : branche parabolique de direction (Oy). Exemple : x².\n- f(x)/x → **0** : branche parabolique de direction (Ox). Exemple : √x.\n- f(x)/x → **a ≠ 0** : on étudie f(x) − ax.\n  - f(x) − ax → **b** : asymptote **y = ax + b**.\n  - f(x) − ax → ±∞ : branche parabolique de direction y = ax.\n\n![Asymptote oblique et branches paraboliques](/cours/maths-tle-cd/branches.svg)\n\n**Exemple.** f(x) = √(x² + 2x). En +∞ : f(x)/x → 1 et f(x) − x → 1, asymptote **y = x + 1**. En −∞ : f(x)/x → −1 et f(x) + x → −1, asymptote **y = −x − 1**.\n\n## À retenir\n\n- Encadrer : la bonne idée avec sin, cos et E(x).\n- f(x)/x d'abord, puis f(x) − ax.",
+      "exercises": [
+        {
+          "title": "Encadrer",
+          "statement": "Calcule la limite en +∞ de : a) cos x/(x² + 1) ; b) 2x − 3 sin x.",
+          "hint": "−1 ≤ cos x ≤ 1.",
+          "solution": "a) |f(x)| ≤ 1/(x² + 1) : 0. b) f(x) ≥ 2x − 3 : +∞.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Asymptote",
+          "statement": "Montre que la courbe de f(x) = √(x² + 4x) admet une asymptote en +∞.",
+          "hint": "f(x) − x = 4x/(√(x² + 4x) + x).",
+          "solution": "f(x)/x → 1 et f(x) − x → 2 : asymptote y = x + 2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Quelle branche ?",
+          "statement": "Étudie la branche infinie en +∞ de f(x) = x − 2√x.",
+          "hint": "f(x)/x = 1 − 2/√x.",
+          "solution": "f(x) = √x(√x − 2) → +∞. f(x)/x → 1, mais f(x) − x = −2√x → −∞ : branche parabolique de direction la droite y = x.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Continuité, valeurs intermédiaires et bijection",
+      "theme": "Analyse",
+      "summary": "Prouver qu'une équation a une solution et l'encadrer.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nÀ 6 h il fait 22 °C, à 14 h il fait 34 °C. A-t-il fait exactement 28 °C à un moment ? Oui, car la température ne **saute** pas : elle est continue.\n\n## 1. Continuité sur un intervalle\n\nf est continue sur I si elle l'est en tout point de I. Sommes, produits, quotients (dénominateur non nul) et composées de fonctions continues sont continus.\n\n**Image d'un intervalle** : l'image d'un intervalle par une fonction continue est un **intervalle**.\n\nSi f est continue et **strictement croissante** :\n\n- f([a ; b]) = [f(a) ; f(b)]\n- f(]a ; b[) = ]lim en a ; lim en b[\n\nSi elle est strictement décroissante, on échange les bornes.\n\n## 2. Théorème des valeurs intermédiaires\n\nSi f est **continue** sur [a ; b], alors pour tout k compris entre f(a) et f(b), l'équation f(x) = k a **au moins une** solution dans [a ; b].\n\n**Corollaire.** Si f est continue et **strictement monotone** sur [a ; b], et si k est entre f(a) et f(b), la solution est **unique**.\n\nEn particulier, f(a) × f(b) < 0 donne une solution de f(x) = 0.\n\n## 3. Rédiger\n\n**Montrer que x³ + x − 1 = 0 a une solution unique α dans ]0 ; 1[.**\n\n1. f(x) = x³ + x − 1 est **continue** (polynôme).\n2. f'(x) = 3x² + 1 > 0 : f est **strictement croissante**.\n3. f(0) = −1 < 0 et f(1) = 1 > 0.\n4. Donc f(x) = 0 a une solution unique α ∈ ]0 ; 1[.\n\n## 4. Encadrer α\n\n- **Balayage** : f(0,6) < 0 et f(0,7) > 0, donc 0,6 < α < 0,7. On recommence avec un pas plus petit : 0,682 < α < 0,683.\n- **Dichotomie** : on coupe l'intervalle en deux et l'on garde la moitié où f change de signe. En 10 étapes, la longueur est divisée par 1 024.\n\n## 5. Bijection réciproque\n\nSi f est continue et strictement monotone sur I, elle réalise une **bijection** de I sur J = f(I). Sa réciproque **f⁻¹**, de J sur I, est continue et de **même sens de variation**. Les courbes sont symétriques par rapport à y = x.\n\n**Exemple.** x ↦ xⁿ, sur [0 ; +∞[, a pour réciproque la **racine n-ième** : ⁿ√x.\n\n## À retenir\n\n- Continue + strictement monotone + changement de signe = solution unique.\n- Une bijection et sa réciproque varient dans le même sens.",
+      "exercises": [
+        {
+          "title": "Image d'un intervalle",
+          "statement": "f(x) = x² − 4x. Donne f([2 ; 5]) et f([0 ; 3]).",
+          "hint": "Minimum en 2.",
+          "solution": "f est croissante sur [2 ; 5] : [−4 ; 5]. Sur [0 ; 3], le minimum est −4 et le maximum 0 : [−4 ; 0].",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois solutions",
+          "statement": "Montre que x³ − 3x + 1 = 0 a exactement trois solutions réelles.",
+          "hint": "Variations, f(−2), f(−1), f(1), f(2).",
+          "solution": "f croît sur ]−∞ ; −1], décroît sur [−1 ; 1], croît ensuite. f(−2) = −1, f(−1) = 3, f(1) = −1, f(2) = 3. Une solution unique dans ]−2 ; −1[, une dans ]−1 ; 1[, une dans ]1 ; 2[, et aucune ailleurs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Point fixe",
+          "statement": "f est continue de [0 ; 1] vers [0 ; 1]. Montre qu'il existe c tel que f(c) = c.",
+          "hint": "Étudie g(x) = f(x) − x.",
+          "solution": "g est continue, g(0) = f(0) ≥ 0 et g(1) = f(1) − 1 ≤ 0. D'après le théorème des valeurs intermédiaires, g s'annule en un c de [0 ; 1] : f(c) = c.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Convergence des suites",
+      "theme": "Analyse",
+      "summary": "Suites monotones, comparaison et point fixe.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nTape 2 sur ta calculatrice, ajoute 2, prends la racine. Recommence. Tu restes sur 2. Et si tu pars de 0 ? Tu te rapproches de… 2 !\n\n## 1. Limites et comparaison\n\nLes théorèmes sur les fonctions s'appliquent aux suites.\n\n- Si uₙ = f(n) et f → ℓ en +∞, alors uₙ → ℓ.\n- Gendarmes : vₙ ≤ uₙ ≤ wₙ avec v et w de même limite ℓ.\n- **|uₙ − ℓ| ≤ k × qⁿ** avec 0 < q < 1 : uₙ → ℓ.\n\n**Unicité** : une suite a au plus une limite. Si uₙ → ℓ, alors uₙ₊₁ → ℓ aussi.\n\n## 2. Convergence monotone\n\n- Toute suite **croissante et majorée** converge.\n- Toute suite **décroissante et minorée** converge.\n- Une suite croissante non majorée tend vers +∞.\n\n**Attention.** Majorée par 5 ne veut pas dire que la limite est 5 : elle est seulement ≤ 5.\n\n## 3. Suite uₙ₊₁ = f(uₙ)\n\n**Théorème du point fixe.** Si uₙ → ℓ et si f est **continue** en ℓ, alors **f(ℓ) = ℓ**.\n\n**Exemple.** u₀ = 0 et uₙ₊₁ = √(uₙ + 2).\n\n1. **Récurrence** : 0 ≤ uₙ ≤ 2. Vrai pour u₀. Si 0 ≤ uₖ ≤ 2, alors √2 ≤ uₖ₊₁ ≤ 2.\n2. **Croissante** : uₙ₊₁² − uₙ² = −uₙ² + uₙ + 2 = (2 − uₙ)(1 + uₙ) ≥ 0.\n3. Croissante et majorée : elle **converge** vers ℓ ∈ [0 ; 2].\n4. ℓ = √(ℓ + 2) : ℓ² − ℓ − 2 = 0, donc ℓ = 2 (−1 est rejeté).\n\n## 4. Vitesse de convergence\n\nSi |f'(x)| ≤ k < 1 sur un intervalle qui contient ℓ et tous les termes, l'**inégalité des accroissements finis** (leçon suivante) donne :\n\n**|uₙ₊₁ − ℓ| ≤ k|uₙ − ℓ|**, puis par récurrence **|uₙ − ℓ| ≤ kⁿ|u₀ − ℓ|**\n\nIci f'(x) = 1/(2√(x + 2)) ≤ ½ sur [0 ; 2], donc |uₙ − 2| ≤ 2 × (½)ⁿ.\n\nPour une précision de 10⁻³ : 2 × (½)ⁿ ≤ 10⁻³, soit 2ⁿ⁻¹ ≥ 1 000. **n = 11** suffit.\n\n## 5. Le plan classique\n\nEncadrement par récurrence → variation → convergence → équation du point fixe → choix de la bonne solution.\n\n## À retenir\n\n- Croissante + majorée = convergente.\n- f(ℓ) = ℓ : seulement après avoir prouvé la convergence.",
+      "exercises": [
+        {
+          "title": "Gendarmes",
+          "statement": "Calcule la limite de uₙ = (3n + (−1)ⁿ)/n.",
+          "hint": "Sépare la fraction.",
+          "solution": "uₙ = 3 + (−1)ⁿ/n et |(−1)ⁿ/n| = 1/n → 0. Limite : 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un plan complet",
+          "statement": "u₀ = 1 et uₙ₊₁ = √(3uₙ + 4). Montre que 1 ≤ uₙ ≤ 4, que la suite est croissante, puis trouve sa limite.",
+          "hint": "uₙ₊₁² − uₙ² = (4 − uₙ)(1 + uₙ).",
+          "solution": "Si 1 ≤ uₖ ≤ 4, alors √7 ≤ uₖ₊₁ ≤ 4. La différence des carrés est positive : croissante. Elle converge, et ℓ² = 3ℓ + 4 donne ℓ = 4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Approcher √2",
+          "statement": "u₀ = 2 et uₙ₊₁ = ½(uₙ + 2/uₙ). Montre que uₙ ≥ √2, que la suite décroît, puis trouve sa limite. Calcule u₃.",
+          "hint": "uₙ₊₁ − √2 = (uₙ − √2)²/(2uₙ).",
+          "solution": "Cette égalité donne uₙ ≥ √2. uₙ₊₁ − uₙ = (2 − uₙ²)/(2uₙ) ≤ 0 : décroissante, minorée, donc convergente. ℓ = ½(ℓ + 2/ℓ) donne ℓ = √2. u₁ = 1,5 ; u₂ ≈ 1,41667 ; u₃ ≈ 1,414216.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Compléments de dérivation",
+      "theme": "Analyse",
+      "summary": "Fonctions composées et réciproques, accroissements finis.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn car roule entre 60 et 90 km/h pendant 2 heures. Il a parcouru entre 120 et 180 km. Tu viens d'appliquer l'**inégalité des accroissements finis** !\n\n## 1. Dérivée d'une composée\n\n**(g ∘ f)'(x) = f'(x) × g'(f(x))**\n\n- (uⁿ)' = n u' uⁿ⁻¹ ; (√u)' = u'/(2√u)\n- (cos u)' = −u' sin u ; (sin u)' = u' cos u ; (tan u)' = u'(1 + tan²u)\n\n**Exemple.** f(x) = cos³(2x) : f'(x) = 3cos²(2x) × (−2 sin 2x) = **−6 sin 2x cos² 2x**.\n\n## 2. Dérivée d'une réciproque\n\nf est une bijection dérivable de I sur J. Si f'(a) ≠ 0, alors f⁻¹ est dérivable en b = f(a) et :\n\n**(f⁻¹)'(b) = 1/f'(a)**, c'est-à-dire **(f⁻¹)' = 1/(f' ∘ f⁻¹)**\n\nSi f'(a) = 0, la courbe de f⁻¹ a une tangente **verticale** au point d'abscisse f(a).\n\n**Exemple.** f = tan sur ]−π/2 ; π/2[. Avec y = tan x : (f⁻¹)'(y) = 1/(1 + tan²x) = **1/(1 + y²)**.\n\n## 3. Dérivées successives, inflexion\n\nf'' est la dérivée de f'.\n\n- f'' > 0 : la courbe est **au-dessus** de ses tangentes (convexe).\n- f'' < 0 : elle est **en dessous** (concave).\n- f'' s'annule **en changeant de signe** : **point d'inflexion**. La tangente traverse la courbe.\n\n**Exemple.** f(x) = x³ : f''(x) = 6x, inflexion en 0.\n\n## 4. Inégalité des accroissements finis\n\nf dérivable sur I.\n\n- Si **m ≤ f'(x) ≤ M** sur I, alors pour a ≤ b dans I : **m(b − a) ≤ f(b) − f(a) ≤ M(b − a)**.\n- Si **|f'(x)| ≤ k** sur I, alors **|f(b) − f(a)| ≤ k|b − a|**.\n\n**Exemple : encadrer √26.** f(x) = √x sur [25 ; 26]. f'(x) = 1/(2√x), donc 1/(2√26) ≤ f'(x) ≤ 1/10. Comme √26 < 5,1 : 1/10,2 ≤ f'(x) ≤ 0,1. D'où **5,098 ≤ √26 ≤ 5,1**.\n\n## 5. Dérivabilité sur un intervalle\n\n**Raccordement.** Pour une fonction définie par morceaux, on calcule les nombres dérivés à gauche et à droite au point de raccord. Il faut d'abord vérifier la **continuité**.\n\n## À retenir\n\n- Composée : dérivée de l'intérieur × dérivée de l'extérieur.\n- |f'| ≤ k donne |f(b) − f(a)| ≤ k|b − a|.",
+      "exercises": [
+        {
+          "title": "Composées",
+          "statement": "Dérive : a) (3x² + 1)⁵ ; b) √(x² + x + 1) ; c) sin²x.",
+          "hint": "u' est à ne pas oublier.",
+          "solution": "a) 30x(3x² + 1)⁴ ; b) (2x + 1)/(2√(x² + x + 1)) ; c) 2 sin x cos x = sin 2x.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réciproque",
+          "statement": "Montre que f(x) = x³ + x + 1 est une bijection de ℝ sur ℝ et calcule (f⁻¹)'(3).",
+          "hint": "f(1) = 3.",
+          "solution": "f'(x) = 3x² + 1 > 0, f est continue, de limites −∞ et +∞ : bijection. (f⁻¹)'(3) = 1/f'(1) = ¼.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une inégalité utile",
+          "statement": "Montre que |sin b − sin a| ≤ |b − a| pour tous réels a et b. Déduis-en que |sin x| ≤ |x|.",
+          "hint": "|cos x| ≤ 1.",
+          "solution": "f(x) = sin x a pour dérivée cos x, avec |cos x| ≤ 1. L'inégalité des accroissements finis donne le résultat avec k = 1. Avec a = 0 et b = x : |sin x| ≤ |x|.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Études de fonctions irrationnelles et trigonométriques",
+      "theme": "Analyse",
+      "summary": "Racines, valeurs absolues, sinus et cosinus.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nPlus la formule est compliquée, plus le **plan d'étude** est précieux. Ici, deux pièges : la racine demande un positif, la valeur absolue demande des cas.\n\n## 1. Le plan\n\n1. Ensemble de définition ; parité, période : on **réduit** l'étude.\n2. Continuité, dérivabilité (aux points à problème).\n3. Limites, branches infinies.\n4. Dérivée, signe, tableau.\n5. Tangentes ou demi-tangentes remarquables, tracé.\n\n## 2. Avec une racine : f(x) = x√(4 − x²)\n\n- D = [−2 ; 2]. **Impaire** : étude sur [0 ; 2].\n- Dérivable sur ]−2 ; 2[ : f'(x) = √(4 − x²) − x²/√(4 − x²) = **(4 − 2x²)/√(4 − x²)**.\n- f' s'annule en √2. Maximum **f(√2) = 2**.\n- En 2 : [f(x) − f(2)]/(x − 2) = −x√[(2 + x)/(2 − x)] → −∞ : demi-tangente **verticale**.\n- Tangente en 0 : y = 2x.\n\n## 3. Avec une valeur absolue : f(x) = x|x − 2|\n\n- x ≥ 2 : f(x) = x² − 2x ; x ≤ 2 : f(x) = −x² + 2x.\n- En 2 : nombre dérivé à droite 2, à gauche −2. **Point anguleux**.\n- Croissante sur ]−∞ ; 1], décroissante sur [1 ; 2], croissante sur [2 ; +∞[. f(1) = 1 ; f(2) = 0.\n\n## 4. Trigonométrique : f(x) = sin x (1 + cos x)\n\n- Période 2π, **impaire** : étude sur [0 ; π].\n- f'(x) = cos x + cos²x − sin²x = 2cos²x + cos x − 1 = **(2cos x − 1)(cos x + 1)**.\n- Sur [0 ; π], cos x + 1 ≥ 0 : f' a le signe de 2cos x − 1. Croissante sur [0 ; π/3], décroissante sur [π/3 ; π].\n- Maximum f(π/3) = **3√3/4** ≈ 1,30. f'(π) = 0 : tangente horizontale en π.\n\n![Courbe de sin x (1 + cos x) sur une période](/cours/maths-tle-cd/trigo.svg)\n\n## 5. Avec une partie entière : f(x) = x − E(x)\n\n- f(x + 1) = f(x) : période 1. Sur [0 ; 1[, f(x) = x.\n- f n'est pas continue aux entiers : limite à gauche 1, valeur 0. Courbe en **dents de scie**.\n\n## 6. Discuter avec une droite\n\nNombre de solutions de f(x) = m : on coupe la courbe par y = m. Avec x|x − 2| = m : une solution si m < 0 ou m > 1 ; deux si m = 0 ou m = 1 ; trois si 0 < m < 1.\n\n## À retenir\n\n- Racine : attention à la dérivabilité aux bornes.\n- Valeur absolue : un morceau par signe.",
+      "exercises": [
+        {
+          "title": "Sans valeur absolue",
+          "statement": "Écris f(x) = |x − 1| + |x + 1| sans valeur absolue. f est-elle paire ?",
+          "hint": "Trois intervalles.",
+          "solution": "−2x si x ≤ −1 ; 2 si −1 ≤ x ≤ 1 ; 2x si x ≥ 1. Elle est paire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une racine",
+          "statement": "Étudie f(x) = x + √(x² + 1) : variations, limites, branches infinies.",
+          "hint": "f(x) = 1/(√(x² + 1) − x).",
+          "solution": "f'(x) = 1 + x/√(x² + 1) > 0 : croissante. En −∞ : 0, asymptote y = 0. En +∞ : +∞, f(x) − 2x → 0, asymptote y = 2x.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux asymptotes",
+          "statement": "f(x) = √(x² − 4x + 3). Donne D, la dérivabilité en 1 et 3, les variations et les asymptotes.",
+          "hint": "x² − 4x + 3 = (x − 2)² − 1.",
+          "solution": "D = ]−∞ ; 1] ∪ [3 ; +∞[. Demi-tangentes verticales en 1 et 3. Décroissante sur ]−∞ ; 1], croissante sur [3 ; +∞[. Asymptotes : y = x − 2 en +∞ et y = −x + 2 en −∞. La droite x = 2 est axe de symétrie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Primitives",
+      "theme": "Analyse",
+      "summary": "Remonter de la dérivée à la fonction.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nTu connais la vitesse à chaque instant. Peux-tu retrouver la position ? Oui, à condition de savoir **d'où** l'on est parti.\n\n## 1. Définition\n\nF est une **primitive** de f sur l'intervalle I si **F' = f** sur I.\n\n- Toute fonction **continue** sur I a des primitives.\n- Si F en est une, toutes les autres sont **F + c**, c constante.\n- Une seule vérifie F(x₀) = y₀.\n\n## 2. Tableau\n\n- a → ax\n- xⁿ → xⁿ⁺¹/(n + 1), n entier, n ≠ −1\n- 1/x² → −1/x\n- 1/√x → 2√x\n- cos x → sin x ; sin x → −cos x\n- 1 + tan²x = 1/cos²x → tan x\n- cos(ax + b) → (1/a) sin(ax + b) ; sin(ax + b) → −(1/a) cos(ax + b), a ≠ 0\n\n## 3. Formes composées\n\n- **u' uⁿ → uⁿ⁺¹/(n + 1)**, n ≠ −1\n- **u'/u² → −1/u**\n- **u'/√u → 2√u**\n- **u' cos u → sin u** ; u' sin u → −cos u\n- u' (v' ∘ u) → v ∘ u\n\n(u'/u et u'eᵘ viendront avec le logarithme et l'exponentielle.)\n\n**Exemples**\n\n- 2x(x² + 1)³ → (x² + 1)⁴/4\n- x/√(x² + 1) = ½ × 2x/√(x² + 1) → √(x² + 1)\n- cos x sin⁴x → sin⁵x/5\n\n**Méthode** : reconnaître u, calculer u', ajuster par une **constante multiplicative**. On ne peut jamais ajuster avec un x.\n\n## 4. Linéariser\n\ncos²x n'est pas de la forme u'uⁿ. On écrit cos²x = (1 + cos 2x)/2, de primitive **x/2 + sin 2x/4**.\n\n## 5. Opérations\n\nPrimitive de f + g : F + G. De kf : kF. **Mais** la primitive d'un produit n'est **pas** le produit des primitives.\n\n## 6. Vérifier\n\nOn **dérive** le résultat. Dix secondes, et plus aucune erreur.\n\n## À retenir\n\n- Primitives : égales à une constante près.\n- Toujours vérifier en dérivant.",
+      "exercises": [
+        {
+          "title": "Condition initiale",
+          "statement": "Trouve la primitive F de f(x) = 3x² − 4x + 1 telle que F(1) = 2.",
+          "hint": "F(x) = x³ − 2x² + x + c.",
+          "solution": "1 − 2 + 1 + c = 2, c = 2 : F(x) = x³ − 2x² + x + 2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Reconnaître u",
+          "statement": "Donne une primitive de : a) (2x + 3)/(x² + 3x + 1)² ; b) sin x cos²x ; c) x²√(x³ + 1).",
+          "hint": "c) √u = u^(1/2).",
+          "solution": "a) −1/(x² + 3x + 1) ; b) −cos³x/3 ; c) (2/9)(x³ + 1)√(x³ + 1).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Puissance impaire",
+          "statement": "Trouve une primitive de sin³x, puis de cos⁴x.",
+          "hint": "sin³x = sin x(1 − cos²x) ; linéarise cos⁴x.",
+          "solution": "−cos x + cos³x/3. cos⁴x = 3/8 + cos 2x/2 + cos 4x/8 : 3x/8 + sin 2x/4 + sin 4x/32.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Nombres complexes : forme algébrique",
+      "theme": "Calculs algébriques",
+      "summary": "Calculer avec i, conjugué et module.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nx² = −1 n'a pas de solution réelle. Au XVIe siècle, des savants italiens ont osé faire « comme si ». Ce nombre impossible, **i**, sert aujourd'hui dans tous les téléphones.\n\n## 1. Définition\n\n**i² = −1.** Tout nombre complexe s'écrit de façon unique **z = a + ib**, avec a et b réels.\n\n- **a = Re(z)** : partie réelle. **b = Im(z)** : partie imaginaire (c'est un réel).\n- b = 0 : z est réel. a = 0 : z est **imaginaire pur**.\n- **Égalité** : a + ib = a' + ib' équivaut à a = a' **et** b = b'.\n\nL'ensemble des complexes se note **ℂ**. On n'y compare pas les nombres avec < ou >.\n\n## 2. Calculer\n\nOn calcule comme avec des lettres, en remplaçant i² par −1.\n\n- (2 + 3i)(1 − i) = 2 − 2i + 3i − 3i² = **5 + i**\n- i³ = −i ; i⁴ = 1\n\n## 3. Conjugué\n\n**z̄ = a − ib.**\n\n- z z̄ = a² + b² ; z + z̄ = 2Re(z) ; z − z̄ = 2i Im(z)\n- conjugué d'une somme, d'un produit, d'un quotient : somme, produit, quotient des conjugués\n- z réel équivaut à z = z̄ ; imaginaire pur, à z = −z̄\n\n**Diviser** : on multiplie en haut et en bas par le conjugué du dénominateur.\n\n(3 + 2i)/(1 − i) = (3 + 2i)(1 + i)/2 = **(1 + 5i)/2**\n\n## 4. Module\n\n**|z| = √(a² + b²) = √(z z̄)**\n\n- |zz'| = |z||z'| ; |z/z'| = |z|/|z'| ; |zⁿ| = |z|ⁿ ; |z̄| = |z|\n- |z + z'| ≤ |z| + |z'|\n\n## 5. Plan complexe\n\nÀ z = a + ib, on associe le point **M(a ; b)**, d'**affixe** z.\n\n- vecteur AB : affixe **z_B − z_A** ; **AB = |z_B − z_A|**\n- milieu : (z_A + z_B)/2 ; centre de gravité : (z_A + z_B + z_C)/3\n- barycentre de (A, α), (B, β) : (αz_A + βz_B)/(α + β)\n- z̄ : symétrique par rapport à l'axe réel ; −z : par rapport à O\n\n![Affixe, conjugué, module et argument](/cours/maths-tle-cd/complexe.svg)\n\n**Ensembles.** |z − z_A| = r : cercle de centre A. |z − z_A| = |z − z_B| : médiatrice de [AB].\n\n## À retenir\n\n- i² = −1 ; z z̄ = |z|².\n- Distance : module de la différence.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Mets sous forme algébrique : a) (1 + i)² ; b) (2 − i)(2 + i) ; c) 1/(3 + 4i) ; d) (1 + i)⁸.",
+          "hint": "(1 + i)⁸ = ((1 + i)²)⁴.",
+          "solution": "a) 2i ; b) 5 ; c) (3 − 4i)/25 ; d) (2i)⁴ = 16.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avec le conjugué",
+          "statement": "Résous z + 2z̄ = 6 + i.",
+          "hint": "z = x + iy.",
+          "solution": "3x − iy = 6 + i : x = 2, y = −1. z = 2 − i.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un ensemble de points",
+          "statement": "Détermine l'ensemble des M d'affixe z tels que : a) |z − 1| = |z + i| ; b) (z − 2)/(z + 2i) est réel.",
+          "hint": "b) Un nombre est réel si son argument est nul modulo π.",
+          "solution": "a) Médiatrice de A(1) et B(−i) : droite y = −x. b) z = 2, ou (vecteur BM, vecteur AM) = 0 modulo π, avec A(2) et B(−2i) : droite (AB) privée de B. On vérifie : y = x − 2.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Formes trigonométrique et exponentielle",
+      "theme": "Calculs algébriques",
+      "summary": "Argument, formules de Moivre et d'Euler.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nCalculer (1 + i√3)⁶ en développant ? Très long. Avec la forme exponentielle, c'est **une ligne**.\n\n## 1. Argument\n\nPour z ≠ 0, d'image M, **arg(z)** est une mesure de l'angle (axe réel, vecteur OM), à 2π près.\n\nAvec r = |z| et θ = arg(z) : **cos θ = a/r** et **sin θ = b/r**.\n\n- **Forme trigonométrique** : z = r(cos θ + i sin θ)\n- **Forme exponentielle** : **z = r e^(iθ)**, avec e^(iθ) = cos θ + i sin θ\n\n**Exemple.** z = 1 + i√3 : r = 2, cos θ = ½, sin θ = √3/2. **z = 2e^(iπ/3)**.\n\n## 2. Règles\n\n- r e^(iθ) × r' e^(iθ') = **rr' e^(i(θ + θ'))**\n- quotient : (r/r') e^(i(θ − θ'))\n- (r e^(iθ))ⁿ = rⁿ e^(inθ)\n- conjugué : r e^(−iθ)\n\nDonc : arg(zz') = arg z + arg z' ; arg(z/z') = arg z − arg z' ; arg(zⁿ) = n arg z.\n\n**Exemple.** (1 + i√3)⁶ = 2⁶ e^(2iπ) = **64**.\n\nÀ savoir : e^(iπ) = −1 ; e^(iπ/2) = i.\n\n**Piège.** −2e^(iπ/4) n'est pas une forme exponentielle : r doit être positif. On écrit 2e^(i5π/4).\n\n## 3. Formule de Moivre\n\n**(cos θ + i sin θ)ⁿ = cos nθ + i sin nθ**\n\n**Développer cos 3θ.** (cos θ + i sin θ)³ a pour partie réelle cos³θ − 3cos θ sin²θ. Donc **cos 3θ = 4cos³θ − 3cos θ**.\n\n## 4. Formules d'Euler\n\n**cos θ = (e^(iθ) + e^(−iθ))/2** et **sin θ = (e^(iθ) − e^(−iθ))/(2i)**\n\n**Linéariser cos³x.** cos³x = (e^(ix) + e^(−ix))³/8 = (e^(3ix) + 3e^(ix) + 3e^(−ix) + e^(−3ix))/8 = **(cos 3x + 3cos x)/4**.\n\nLa linéarisation sert à trouver des primitives.\n\n## 5. Trouver des valeurs exactes\n\n(1 + i)/(√3 + i) = √2e^(iπ/4)/(2e^(iπ/6)) = (√2/2)e^(iπ/12). Sous forme algébrique : (√3 + 1)/4 + i(√3 − 1)/4. On identifie : **cos(π/12) = (√6 + √2)/4**.\n\n## À retenir\n\n- On multiplie les modules, on ajoute les arguments.\n- Moivre : développer. Euler : linéariser.",
+      "exercises": [
+        {
+          "title": "Forme exponentielle",
+          "statement": "Donne la forme exponentielle de : a) 1 − i ; b) −3 ; c) 2i ; d) −√3 + i.",
+          "hint": "Place le point.",
+          "solution": "a) √2e^(−iπ/4) ; b) 3e^(iπ) ; c) 2e^(iπ/2) ; d) 2e^(i5π/6).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Linéariser",
+          "statement": "Linéarise sin³x, puis donne une primitive.",
+          "hint": "(2i)³ = −8i.",
+          "solution": "sin³x = (3 sin x − sin 3x)/4. Primitive : −(3/4)cos x + (1/12)cos 3x.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Factoriser",
+          "statement": "Montre que 1 + e^(iθ) = 2cos(θ/2) e^(iθ/2). Donne le module et un argument pour θ ∈ ]−π ; π[.",
+          "hint": "Mets e^(iθ/2) en facteur.",
+          "solution": "1 + e^(iθ) = e^(iθ/2)(e^(−iθ/2) + e^(iθ/2)) = 2cos(θ/2)e^(iθ/2). cos(θ/2) > 0 : module 2cos(θ/2), argument θ/2.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Équations dans ℂ et racines n-ièmes",
+      "theme": "Calculs algébriques",
+      "summary": "Second degré à coefficients complexes et polygones réguliers.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nDans ℝ, x³ = 8 a une seule solution : 2. Dans ℂ, elle en a **trois**, qui forment un triangle équilatéral !\n\n## 1. Racines carrées d'un complexe\n\nOn cherche z = x + iy tel que z² = A + iB. On écrit :\n\n- x² − y² = A ; 2xy = B ; **x² + y² = |A + iB|**\n\n**Exemple.** z² = 3 + 4i. x² − y² = 3, x² + y² = 5 : x² = 4, y² = 1. 2xy = 4 > 0, donc x et y sont de même signe : **2 + i et −2 − i**.\n\n## 2. Équation du second degré\n\naz² + bz + c = 0, a ≠ 0. **Δ = b² − 4ac**. Soit δ une racine carrée de Δ :\n\n**z₁ = (−b − δ)/(2a) et z₂ = (−b + δ)/(2a)**\n\nSomme : −b/a ; produit : c/a.\n\n**Coefficients réels, Δ < 0** : δ = i√(−Δ). Les solutions sont **conjuguées**.\n\n- z² − 2z + 5 = 0 : Δ = −16. **1 − 2i et 1 + 2i**.\n\n**Coefficients complexes**\n\n- z² − 3z + 3 − i = 0 : Δ = 9 − 12 + 4i = −3 + 4i = (1 + 2i)². **1 − i et 2 + i**.\n\n## 3. Équation du troisième degré\n\nL'énoncé donne souvent une racine réelle ou imaginaire pure. On la trouve, puis on factorise.\n\n**z³ − 3z² + 4z − 2 = 0.** 1 est racine : (z − 1)(z² − 2z + 2) = 0. **S = {1 ; 1 + i ; 1 − i}**.\n\n## 4. Racines n-ièmes\n\nSoit Z = R e^(iα), non nul. zⁿ = Z a exactement **n solutions** :\n\n**zₖ = ⁿ√R × e^(i(α + 2kπ)/n)**, k = 0, 1, …, n − 1\n\nLeurs images sont les sommets d'un **polygone régulier** (n ≥ 3), inscrit dans le cercle de centre O et de rayon ⁿ√R.\n\n![Les trois racines cubiques de 8i](/cours/maths-tle-cd/racines.svg)\n\n**Racines cubiques de 8i = 8e^(iπ/2)** : 2e^(iπ/6) = √3 + i ; 2e^(i5π/6) = −√3 + i ; 2e^(i3π/2) = −2i.\n\n## 5. Racines n-ièmes de l'unité\n\nzⁿ = 1 : **e^(2ikπ/n)**. Leur **somme est nulle** (n ≥ 2).\n\nPour n = 3 : 1, j et j², avec **j = e^(2iπ/3) = −½ + i√3/2**. On a **1 + j + j² = 0** et j³ = 1.\n\nSi l'on connaît une racine n-ième de Z, on obtient les autres en la multipliant par les racines n-ièmes de l'unité.\n\n## À retenir\n\n- Racine carrée : trois équations, dont celle du module.\n- n racines n-ièmes : un polygone régulier.",
+      "exercises": [
+        {
+          "title": "Coefficients réels",
+          "statement": "Résous dans ℂ : a) z² + 9 = 0 ; b) z² − 4z + 13 = 0.",
+          "hint": "Δ = −36 pour b).",
+          "solution": "a) 3i et −3i ; b) 2 + 3i et 2 − 3i.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quatrième degré",
+          "statement": "Résous z⁴ = −4 et donne les solutions sous forme algébrique. Quelle figure forment-elles ?",
+          "hint": "−4 = 4e^(iπ).",
+          "solution": "√2e^(iπ/4 + ikπ/2) : 1 + i, −1 + i, −1 − i, 1 − i. Un carré de centre O.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Coefficients complexes",
+          "statement": "Résous z² − (5 + i)z + 8 + i = 0.",
+          "hint": "Δ = 24 + 10i − 32 − 4i.",
+          "solution": "Δ = −8 + 6i. x² − y² = −8, x² + y² = 10 : x² = 1, y² = 9, xy > 0 : δ = 1 + 3i. z₁ = (4 − 2i)/2 = 2 − i ; z₂ = (6 + 4i)/2 = 3 + 2i.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Complexes et géométrie",
+      "theme": "Calculs algébriques",
+      "summary": "Triangles, alignement et lieux de points.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUn seul quotient de nombres complexes te dit, d'un coup, si un triangle est rectangle, isocèle ou équilatéral.\n\n## 1. Le quotient clé\n\nPour A, B, C distincts deux à deux, soit **Z = (z_C − z_A)/(z_B − z_A)**.\n\n- **|Z| = AC/AB**\n- **arg Z = (vecteur AB, vecteur AC)**\n\n## 2. Lire la nature du triangle ABC\n\n- **|Z| = 1** : isocèle en A\n- **Z imaginaire pur** : rectangle en A\n- **Z = i ou −i** : rectangle **isocèle** en A\n- **Z = e^(iπ/3) ou e^(−iπ/3)** : **équilatéral**\n- **Z réel** : A, B, C **alignés**\n\n**Exemple.** A(1), B(4 + i), C(3i). Z = (−1 + 3i)/(3 + i) = (−1 + 3i)(3 − i)/10 = 10i/10 = **i**. ABC est rectangle isocèle en A, de sens direct.\n\n## 3. Parallèles et perpendiculaires\n\n- (AB) // (CD) équivaut à (z_D − z_C)/(z_B − z_A) **réel**.\n- (AB) ⊥ (CD) équivaut à ce quotient **imaginaire pur**.\n\n## 4. Points cocycliques\n\nA, B, C, D distincts sont **alignés ou cocycliques** si et seulement si\n\n[(z_C − z_A)/(z_C − z_B)] ÷ [(z_D − z_A)/(z_D − z_B)] est **réel**.\n\nUne autre méthode : trouver un point équidistant des quatre.\n\n## 5. Lieux de points\n\nSoit Z = (z − z_A)/(z − z_B), z ≠ z_B.\n\n- **|Z| = 1** : médiatrice de [AB]\n- **|Z| = k**, k ≠ 1 : cercle\n- **Z réel** : droite (AB) privée de B\n- **Z imaginaire pur** (ou nul) : cercle de diamètre [AB] privé de B\n\nOn peut aussi poser z = x + iy et calculer Re(Z) et Im(Z).\n\n## 6. Premières transformations\n\n- z' = z + b : **translation** de vecteur d'affixe b\n- z' − ω = k(z − ω), k réel : **homothétie** de centre Ω(ω), de rapport k\n- **z' − ω = e^(iθ)(z − ω)** : **rotation** de centre Ω et d'angle θ\n- z' = z̄ : symétrie d'axe réel\n\n**Exemple.** Image de B(3 + i) par la rotation de centre A(1) et d'angle π/2 : z' = 1 + i(2 + i) = **2i**.\n\n## 7. Démontrer\n\nABCD est un parallélogramme si z_B − z_A = z_C − z_D. C'est un carré direct si, de plus, z_D − z_A = i(z_B − z_A).\n\n## À retenir\n\n- Module du quotient : rapport des longueurs. Argument : angle.\n- Z = ±i : rectangle isocèle ; Z = e^(±iπ/3) : équilatéral.",
+      "exercises": [
+        {
+          "title": "Nature",
+          "statement": "A(0), B(2), C(1 + i√3). Quelle est la nature de ABC ?",
+          "hint": "Z = (1 + i√3)/2.",
+          "solution": "Z = e^(iπ/3) : équilatéral, de sens direct.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter un carré",
+          "statement": "A(1 + i) et B(4 + 2i). Trouve C et D pour que ABCD soit un carré direct.",
+          "hint": "z_D − z_A = i(z_B − z_A).",
+          "solution": "z_B − z_A = 3 + i ; i(3 + i) = −1 + 3i. D(4i), C = B + (−1 + 3i) = 3 + 5i.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lieu",
+          "statement": "A(i), B(1). Détermine l'ensemble des M(z) tels que (z − i)/(z − 1) soit : a) réel ; b) imaginaire pur.",
+          "hint": "Argument 0 ou ±π/2.",
+          "solution": "a) Droite (AB) privée de B. b) Cercle de diamètre [AB], de centre (1 + i)/2 et de rayon √2/2, privé de B (en A, le quotient vaut 0).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La fonction logarithme népérien",
+      "theme": "Analyse",
+      "summary": "Propriétés, limites, dérivées et équations.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nxⁿ a une primitive simple… sauf 1/x. Il a fallu **inventer** une fonction. En 1614, l'Écossais John Napier (Neper) en publie des tables : elles transforment les multiplications en additions !\n\n## 1. Définition\n\n**ln** est la primitive de 1/x sur ]0 ; +∞[ qui s'annule en 1.\n\n- Définie sur **]0 ; +∞[** ; ln 1 = 0 ; **(ln x)' = 1/x** > 0 : strictement **croissante**\n- ln x < 0 sur ]0 ; 1[ ; ln x > 0 sur ]1 ; +∞[\n- **e** est le nombre tel que **ln e = 1** ; e ≈ 2,718\n\n![Courbes de ln et de exp, symétriques par rapport à y = x](/cours/maths-tle-cd/ln-exp.svg)\n\n## 2. Propriétés (a > 0, b > 0)\n\n- **ln(ab) = ln a + ln b**\n- ln(1/a) = −ln a ; ln(a/b) = ln a − ln b\n- **ln(aⁿ) = n ln a** ; ln √a = ½ ln a\n\n**Attention.** ln(a + b) n'est pas ln a + ln b.\n\n## 3. Limites\n\n- ln x → **+∞** en +∞ ; ln x → **−∞** en 0⁺ (asymptote x = 0)\n- **ln x/x → 0** en +∞ ; **x ln x → 0** en 0⁺\n- **ln(1 + x)/x → 1** en 0 ; ln x/(x − 1) → 1 en 1\n\nLa courbe a une branche parabolique de direction (Ox).\n\n## 4. Équations et inéquations\n\n1. **Ensemble de validité** : tout ce qui est dans un ln doit être > 0.\n2. ln A = ln B équivaut à A = B ; ln A < ln B équivaut à A < B ; ln A = k équivaut à **A = eᵏ**.\n\n**Exemple.** ln(x − 1) + ln(x + 1) = ln 3. Validité : x > 1. x² − 1 = 3, x = 2 ou −2. **S = {2}**.\n\n## 5. Dérivées et primitives\n\n- **(ln u)' = u'/u** (u > 0) ; (ln|u|)' = u'/u\n- primitive de **u'/u** : **ln|u|**\n\n**Exemples.** 2x/(x² + 1) → ln(x² + 1). tan x = −(−sin x)/cos x → −ln|cos x|.\n\n## 6. Étude : f(x) = ln x/x\n\n- D = ]0 ; +∞[. En 0⁺ : −∞ ; en +∞ : 0.\n- f'(x) = **(1 − ln x)/x²** : positive avant e, négative après.\n- Maximum **f(e) = 1/e** ≈ 0,37.\n- Application : comme f(e) > f(π), on obtient e^π > π^e.\n\n## À retenir\n\n- ln transforme les produits en sommes.\n- Validité d'abord : l'intérieur du ln est > 0.",
+      "exercises": [
+        {
+          "title": "Simplifier",
+          "statement": "Exprime avec ln 2 et ln 3 : a) ln 72 ; b) ln(27/4) ; c) ln √6.",
+          "hint": "72 = 2³ × 3².",
+          "solution": "a) 3 ln 2 + 2 ln 3 ; b) 3 ln 3 − 2 ln 2 ; c) ½(ln 2 + ln 3).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Inéquation",
+          "statement": "Résous ln(x + 2) ≤ ln(5 − x), puis (ln x)² − 3 ln x + 2 = 0.",
+          "hint": "Pose X = ln x.",
+          "solution": "Validité ]−2 ; 5[ ; x ≤ 3/2 : S = ]−2 ; 3/2]. X = 1 ou 2 : S = {e ; e²}.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude",
+          "statement": "f(x) = x − 1 − ln x. Étudie ses variations, et déduis-en que ln x ≤ x − 1 pour tout x > 0. Montre que ln(1 + 1/n) ≤ 1/n.",
+          "hint": "f'(x) = (x − 1)/x.",
+          "solution": "f décroît sur ]0 ; 1], croît sur [1 ; +∞[, minimum f(1) = 0. Donc f(x) ≥ 0, soit ln x ≤ x − 1. Avec x = 1 + 1/n : ln(1 + 1/n) ≤ 1/n.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La fonction exponentielle",
+      "theme": "Analyse",
+      "summary": "Réciproque du logarithme, croissance et études.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nBactéries, dettes, rumeurs : plus il y en a, plus ça augmente vite. La fonction qui est **égale à sa propre dérivée** décrit tout cela.\n\n## 1. Définition\n\n**exp** est la bijection réciproque de ln, de ℝ sur ]0 ; +∞[. On note **exp(x) = eˣ**.\n\n- **y = eˣ équivaut à x = ln y** (y > 0)\n- eˣ > 0 pour tout x ; e⁰ = 1 ; ln(eˣ) = x ; e^(ln x) = x si x > 0\n- **(eˣ)' = eˣ** : strictement **croissante**\n\n## 2. Propriétés\n\n- **e^(a + b) = eᵃ × eᵇ** ; e^(−a) = 1/eᵃ ; e^(a − b) = eᵃ/eᵇ ; (eᵃ)ⁿ = e^(na)\n\n## 3. Limites\n\n- eˣ → **+∞** en +∞ ; eˣ → **0** en −∞ (asymptote y = 0)\n- **eˣ/x → +∞** en +∞ ; **x eˣ → 0** en −∞\n- **(eˣ − 1)/x → 1** en 0\n\nBranche parabolique de direction (Oy) en +∞.\n\n## 4. Équations\n\n- eᴬ = eᴮ équivaut à A = B ; eᴬ < eᴮ équivaut à A < B\n- eᴬ = k : A = ln k si k > 0 ; **aucune solution** si k ≤ 0\n\n**Exemple.** e^(2x) − 3eˣ + 2 = 0. X = eˣ > 0 : X = 1 ou 2. **S = {0 ; ln 2}**.\n\n## 5. Dérivées et primitives\n\n**(eᵘ)' = u' eᵘ** ; primitive de u'eᵘ : **eᵘ**.\n\ne^(3x + 1) → e^(3x + 1)/3 ; x e^(x²) → e^(x²)/2.\n\n## 6. Étude : f(x) = x e^(−x)\n\n- En −∞ : −∞, et f(x)/x → +∞. En +∞ : f(x) = x/eˣ → **0**.\n- f'(x) = **(1 − x)e^(−x)** : maximum **f(1) = 1/e**.\n- f''(x) = (x − 2)e^(−x) : point d'inflexion en 2.\n\nC'est la forme de la courbe d'un médicament dans le sang.\n\n## 7. Modèle\n\nUne population double toutes les 3 heures : N(t) = N₀e^(kt), avec e^(3k) = 2, donc **k = ln 2/3**. Pour passer de 100 à 10 000 : t = ln 100/k ≈ **19,9 h**.\n\n## À retenir\n\n- eˣ est toujours strictement positif.\n- À l'infini, eˣ l'emporte sur x, et x sur ln x.",
+      "exercises": [
+        {
+          "title": "Équations",
+          "statement": "Résous : a) e^(2x − 1) = 1 ; b) eˣ = 5 ; c) eˣ + 3 = 0 ; d) e^(−x) > 2.",
+          "hint": "1 = e⁰.",
+          "solution": "a) ½ ; b) ln 5 ; c) aucune ; d) x < −ln 2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Centre de symétrie",
+          "statement": "f(x) = eˣ/(eˣ + 1). Calcule les limites, f'(x), et montre que f(x) + f(−x) = 1. Conclus.",
+          "hint": "Divise par eˣ en +∞.",
+          "solution": "0 en −∞, 1 en +∞. f'(x) = eˣ/(eˣ + 1)² > 0. f(−x) = 1/(1 + eˣ), somme 1 : centre de symétrie (0 ; ½).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude complète",
+          "statement": "f(x) = x + 1 + 2e^(−x). Étudie limites, asymptote, variations et position par rapport à l'asymptote.",
+          "hint": "f'(x) = 1 − 2e^(−x).",
+          "solution": "En −∞ : +∞ (e^(−x) l'emporte, f(x)/x → −∞, direction (Oy)). En +∞ : asymptote y = x + 1, courbe au-dessus. f' s'annule en ln 2 : minimum f(ln 2) = ln 2 + 2 ≈ 2,69.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Fonctions puissances et croissances comparées",
+      "theme": "Analyse",
+      "summary": "Donner un sens à a puissance b.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\n2³ = 2 × 2 × 2. Mais que veut dire 2^(0,5) ou 2^π ? Avec ln et exp, tout s'éclaire.\n\n## 1. Puissance d'exposant réel\n\nPour **a > 0** et b réel : **aᵇ = e^(b ln a)**.\n\nLes règles connues restent vraies : aᵇaᶜ = aᵇ⁺ᶜ ; (aᵇ)ᶜ = aᵇᶜ ; (ab)ᶜ = aᶜbᶜ ; **ln(aᵇ) = b ln a**.\n\n**Racine n-ième** : ⁿ√a = a^(1/n), pour a > 0.\n\n**Équation.** 2ˣ = 5 : x ln 2 = ln 5, x = ln 5/ln 2 ≈ **2,32**.\n\n## 2. Fonctions x ↦ x^α, sur ]0 ; +∞[\n\nDérivée : **α x^(α − 1)**.\n\n- **α > 0** : croissante, de 0 à +∞. Prolongeable en 0 par 0.\n  - α > 1 : branche parabolique (Oy) ; 0 < α < 1 : direction (Ox)\n- **α < 0** : décroissante, de +∞ à 0\n\n**Primitives** : x^(α + 1)/(α + 1) si α ≠ −1 ; et pour u > 0 : u'u^α → u^(α + 1)/(α + 1).\n\n## 3. Croissances comparées\n\nPour tout **α > 0** :\n\n- en +∞ : **ln x/x^α → 0** ; **eˣ/x^α → +∞**\n- en 0⁺ : **x^α ln x → 0**\n- en −∞ : **|x|^α eˣ → 0**\n\n« L'exponentielle l'emporte sur les puissances, les puissances sur le logarithme. »\n\n**Exemple.** x³e^(−x) → 0 en +∞. x² − ln x = x²(1 − ln x/x²) → +∞.\n\n## 4. Exponentielle et logarithme de base a\n\nPour a > 0, a ≠ 1.\n\n- **aˣ = e^(x ln a)**, dérivée **ln a × aˣ**. Croissante si a > 1, décroissante si 0 < a < 1. Primitive : aˣ/ln a.\n- **logₐ x = ln x/ln a**, réciproque de aˣ. Dérivée 1/(x ln a).\n- **Logarithme décimal** : log x = ln x/ln 10. log 10ⁿ = n.\n\n**Usages** : pH = −log[H₃O⁺] ; décibels ; magnitude d'un séisme. Une unité de pH de moins : 10 fois plus acide.\n\n**Exemple.** Nombre de chiffres de 2¹⁰⁰ : log 2¹⁰⁰ = 100 × 0,30103 = 30,1 : **31 chiffres**.\n\n## 5. Étudier u(x)^v(x)\n\nOn passe à l'exponentielle : u^v = e^(v ln u), avec u > 0.\n\n**(1 + 1/n)ⁿ = e^(n ln(1 + 1/n))** : comme ln(1 + X)/X → 1, la limite est **e**.\n\n## 6. Application : doubler un capital\n\nÀ 5 % par an : 1,05ⁿ ≥ 2, n ≥ ln 2/ln 1,05 ≈ 14,2 : **15 ans**.\n\n## À retenir\n\n- aᵇ = e^(b ln a), avec a > 0.\n- eˣ bat x^α, qui bat ln x.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) 3ˣ = 7 ; b) x^(1/3) = 4 ; c) 0,8ⁿ < 0,1 (n entier).",
+          "hint": "ln 0,8 est négatif.",
+          "solution": "a) ln 7/ln 3 ≈ 1,77 ; b) 64 ; c) n > ln 0,1/ln 0,8 ≈ 10,3 : n ≥ 11.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Limites",
+          "statement": "Calcule les limites : a) x²e^(−x) en +∞ ; b) √x ln x en 0⁺ ; c) (eˣ − x³) en +∞.",
+          "hint": "c) Mets eˣ en facteur.",
+          "solution": "a) 0 ; b) 0 ; c) eˣ(1 − x³/eˣ) → +∞.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "x puissance x",
+          "statement": "Étudie f(x) = xˣ sur ]0 ; +∞[ : limites, dérivée, minimum.",
+          "hint": "f(x) = e^(x ln x).",
+          "solution": "En 0⁺ : x ln x → 0, limite 1. En +∞ : +∞. f'(x) = (1 + ln x)xˣ, nulle en 1/e. Minimum e^(−1/e) ≈ 0,69.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "L'intégrale",
+      "theme": "Analyse",
+      "summary": "Aire sous une courbe, propriétés et valeur moyenne.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nComment calculer l'aire d'un champ bordé par une rivière courbe ? On le découpe en fines bandes. L'**intégrale** fait cela… avec une infinité de bandes.\n\n## 1. Définition\n\nf continue sur un intervalle contenant a et b, F une primitive de f :\n\n**∫ₐᵇ f(x) dx = [F(x)]ₐᵇ = F(b) − F(a)**\n\nLe résultat ne dépend pas de la primitive choisie, ni du nom de la variable.\n\n**Exemple.** ∫₀¹ (x² + 1) dx = [x³/3 + x]₀¹ = **4/3**.\n\n## 2. Interprétation\n\nSi **f ≥ 0** et a ≤ b, c'est l'**aire** du domaine limité par la courbe, l'axe des abscisses et les droites x = a, x = b, en **unités d'aire** (u.a.).\n\n1 u.a. = aire du rectangle construit sur les unités des axes. Avec 2 cm en abscisse et 3 cm en ordonnée : 1 u.a. = 6 cm².\n\nSi f ≤ 0, l'aire est **−∫**. Si f change de signe, on découpe.\n\n![Aire entre deux courbes](/cours/maths-tle-cd/aire.svg)\n\n**Entre deux courbes**, si f ≥ g : **aire = ∫ₐᵇ (f(x) − g(x)) dx**.\n\nEntre y = x et y = x² sur [0 ; 1] : ∫₀¹ (x − x²) dx = ½ − 1/3 = **1/6**.\n\n## 3. Propriétés\n\n- **Chasles** : ∫ₐᵇ + ∫ᵇᶜ = ∫ₐᶜ ; ∫ᵇₐ = −∫ₐᵇ (bornes échangées)\n- **Linéarité** : ∫(αf + βg) = α∫f + β∫g\n- **Positivité** (a ≤ b) : f ≥ 0 entraîne ∫ ≥ 0\n- **Ordre** : f ≤ g entraîne ∫f ≤ ∫g\n- |∫ₐᵇ f| ≤ ∫ₐᵇ |f|\n- f **paire** : ∫ de −a à a = 2∫₀ᵃ ; f **impaire** : 0 ; f de période T : ∫ sur une période est constante\n\n## 4. Valeur moyenne\n\n**µ = [1/(b − a)] × ∫ₐᵇ f(x) dx**\n\nC'est la hauteur du rectangle de même aire et de même base.\n\n**Inégalité de la moyenne** : si m ≤ f ≤ M sur [a ; b], alors **m(b − a) ≤ ∫ₐᵇ f ≤ M(b − a)**.\n\nEn physique, si v est la vitesse, ∫v dt est le déplacement, et µ la vitesse moyenne.\n\n## 5. Encadrer sans calculer\n\nPour x ∈ [0 ; 1] : 1/e ≤ e^(−x²) ≤ 1. Donc 0,36 ≤ ∫₀¹ e^(−x²) dx ≤ 1, alors qu'on ne sait pas écrire de primitive de e^(−x²) avec les fonctions usuelles.\n\n## À retenir\n\n- ∫ₐᵇ f = F(b) − F(a).\n- Aire : positive, en u.a., et l'on vérifie le signe de f.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "a) ∫₁² (3x² − 2x) dx ; b) ∫₀^π sin x dx ; c) ∫₁ᵉ (1/x) dx ; d) ∫₀¹ e^(2x) dx.",
+          "hint": "Primitives usuelles.",
+          "solution": "a) [x³ − x²] = 4 ; b) 2 ; c) 1 ; d) (e² − 1)/2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Formes composées",
+          "statement": "Calcule : a) ∫₁ᵉ (ln x)/x dx ; b) ∫₀¹ x/(x² + 1) dx ; puis la valeur moyenne de sin sur [0 ; π].",
+          "hint": "u'u ; u'/u.",
+          "solution": "a) ½ ; b) ½ ln 2 ; moyenne : 2/π ≈ 0,64.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aire",
+          "statement": "Calcule l'aire du domaine compris entre les courbes de f(x) = 4 − x² et g(x) = x + 2 (unités : 2 cm sur chaque axe).",
+          "hint": "Points communs : −2 et 1.",
+          "solution": "∫₋₂¹ (2 − x − x²) dx = [2x − x²/2 − x³/3] = 7/6 + 10/3 = 9/2 u.a., soit 18 cm².",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Intégration par parties et calcul approché",
+      "theme": "Analyse",
+      "summary": "Deux outils quand la primitive ne saute pas aux yeux.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nQuelle est la primitive de ln x ? Aucune formule du tableau ne marche. Une astuce, venue de la dérivée d'un **produit**, donne la réponse.\n\n## 1. Intégration par parties\n\nDe (uv)' = u'v + uv', on tire, pour u' et v' continues :\n\n**∫ₐᵇ u'(x)v(x) dx = [u(x)v(x)]ₐᵇ − ∫ₐᵇ u(x)v'(x) dx**\n\n**Quel choix pour v ?** Celui qui se **simplifie** en dérivant :\n\n- polynôme × eˣ, sin ou cos : v = **polynôme**\n- polynôme × ln : v = **ln**\n\n**Exemple 1.** ∫₀¹ x eˣ dx. v = x, u' = eˣ. [xeˣ]₀¹ − ∫₀¹ eˣ dx = e − (e − 1) = **1**.\n\n**Exemple 2.** ∫₁ᵉ ln x dx = ∫₁ᵉ 1 × ln x dx. v = ln x, u' = 1. [x ln x]₁ᵉ − ∫₁ᵉ 1 dx = e − (e − 1) = **1**.\n\nUne primitive de ln x est donc **x ln x − x**.\n\nParfois, il faut **deux** intégrations par parties : x²eˣ, eˣ cos x.\n\n## 2. Changement de variable affine\n\nAvec t = αx + β (α ≠ 0) :\n\n**∫ₐᵇ f(αx + β) dx = (1/α) ∫ f(t) dt, de αa + β à αb + β**\n\n**Exemple.** ∫₀¹ (2x + 1)³ dx = ½ ∫₁³ t³ dt = ½ × 20 = **10**.\n\n## 3. Fonction définie par une intégrale\n\nSi f est continue sur I et a ∈ I, **F(x) = ∫ₐˣ f(t) dt** est **la primitive** de f qui s'annule en a. Donc **F' = f**.\n\nOn étudie F sans la calculer : le signe de f donne ses variations. Par exemple ln x = ∫₁ˣ dt/t.\n\nSi u et v sont dérivables, G(x) = ∫ de u(x) à v(x) de f(t) dt a pour dérivée v'(x)f(v(x)) − u'(x)f(u(x)).\n\n## 4. Méthode des rectangles\n\nOn partage [a ; b] en n parties de largeur **h = (b − a)/n**. Si f est **croissante** :\n\n**h × (somme des f à gauche) ≤ ∫ₐᵇ f ≤ h × (somme des f à droite)**\n\nSi f est décroissante, les sommes s'échangent. L'écart entre les deux vaut h × |f(b) − f(a)|.\n\n![Méthode des rectangles](/cours/maths-tle-cd/rectangles.svg)\n\n**Exemple.** ∫₀¹ dx/(1 + x), n = 4, h = 0,25. f est décroissante.\n\n- à gauche : 0,25 × (1 + 0,8 + 0,667 + 0,571) ≈ **0,760**\n- à droite : 0,25 × (0,8 + 0,667 + 0,571 + 0,5) ≈ **0,635**\n\nValeur exacte : ln 2 ≈ 0,693. Avec n = 100, l'écart est de 0,005.\n\n## 5. Suite d'intégrales\n\nIₙ = ∫₀¹ xⁿeˣ dx. Par parties : **Iₙ₊₁ = e − (n + 1)Iₙ**. I₀ = e − 1 ; I₁ = 1 ; I₂ = e − 2. Comme 0 ≤ Iₙ ≤ e/(n + 1), Iₙ → 0.\n\n## À retenir\n\n- Par parties : v est ce qui se simplifie en dérivant.\n- Rectangles : encadrement entre deux sommes.",
+      "exercises": [
+        {
+          "title": "Par parties",
+          "statement": "Calcule ∫₀^π x sin x dx.",
+          "hint": "v = x, u' = sin x.",
+          "solution": "[−x cos x]₀^π + ∫₀^π cos x dx = π + 0 = π.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avec un logarithme",
+          "statement": "Calcule ∫₁ᵉ x ln x dx.",
+          "hint": "v = ln x, u = x²/2.",
+          "solution": "[x² ln x/2]₁ᵉ − ∫₁ᵉ x/2 dx = e²/2 − (e² − 1)/4 = (e² + 1)/4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux fois",
+          "statement": "Calcule J = ∫₀^(π/2) eˣ cos x dx.",
+          "hint": "Deux intégrations par parties ramènent à J.",
+          "solution": "J = [eˣ cos x] + ∫eˣ sin x = −1 + [eˣ sin x] − J = −1 + e^(π/2) − J. J = (e^(π/2) − 1)/2 ≈ 1,91.",
+          "difficulty": "DIFFICILE"
+        },
+        {
+          "title": "Sans calculer F",
+          "statement": "F(x) = ∫₀ˣ e^(−t²) dt. Donne F(0), F'(x), les variations et la parité de F.",
+          "hint": "F' = f.",
+          "solution": "F(0) = 0 ; F'(x) = e^(−x²) > 0 : F est croissante. L'intégrande est paire, donc F est impaire.",
+          "difficulty": "MOYEN"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Équations différentielles du premier ordre",
+      "theme": "Analyse",
+      "summary": "y' + ay = 0 et modèles d'évolution.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nUne tasse de café refroidit vite au début, puis lentement. Sa vitesse de refroidissement dépend… de sa propre température. L'inconnue n'est plus un nombre : c'est une **fonction**.\n\n## 1. Vocabulaire\n\nUne **équation différentielle** relie une fonction inconnue y et ses dérivées. La **résoudre**, c'est trouver toutes les fonctions qui la vérifient. La courbe d'une solution est une **courbe intégrale**.\n\n## 2. y' + ay = 0\n\n**Solutions sur ℝ : y = C e^(−ax)**, C réel.\n\n**Preuve.** Si y est solution, posons z = y e^(ax). z' = (y' + ay)e^(ax) = 0, donc z est constante.\n\n**Condition initiale** : y(x₀) = y₀ donne une solution **unique**.\n\n**Exemple.** y' + 3y = 0, y(0) = 5 : y = 5e^(−3x).\n\n**Attention.** y' = 2y s'écrit y' − 2y = 0 : y = Ce^(2x). 2y' + 5y = 0 : on divise par 2, y = Ce^(−5x/2).\n\n## 3. Avec second membre : y' + ay = f(x)\n\n**Solution générale = solution générale sans second membre + une solution particulière**\n\nL'énoncé guide la recherche de la solution particulière.\n\n- f constante, f(x) = b (a ≠ 0) : particulière **b/a**. y' + 2y = 4 : y = 2 + Ce^(−2x).\n- f polynôme : on cherche un polynôme. y' + y = x : on essaie αx + β. α + αx + β = x : α = 1, β = −1. **y = x − 1 + Ce^(−x)**.\n- f(x) = ke^(mx) avec m ≠ −a : on cherche λe^(mx).\n\n## 4. Modèles\n\n**Radioactivité** : N' = −λN, N = N₀e^(−λt). **Demi-vie** T : e^(−λT) = ½, donc **T = ln 2/λ**.\n\n**Refroidissement** (Newton) : T' = −k(T − T_a). T = T_a + (T₀ − T_a)e^(−kt).\n\nCafé à 90 °C, air à 25 °C, k = 0,1 min⁻¹. Après 10 min : 25 + 65e^(−1) ≈ **49 °C**.\n\n**Circuit électrique, chute avec frottement, population** : la même équation y' + ay = b, et le même comportement : un **régime transitoire**, puis une valeur limite b/a.\n\n![Trois solutions de y' + 2y = 4](/cours/maths-tle-cd/ediff.svg)\n\n## 5. Vérifier\n\nOn calcule y', on remplace, on contrôle la condition initiale.\n\n## À retenir\n\n- y' + ay = 0 : Ce^(−ax). Le signe **moins** vient de a.\n- Avec second membre : homogène + particulière.",
+      "exercises": [
+        {
+          "title": "Résoudre",
+          "statement": "a) y' + 4y = 0 ; b) y' = 5y avec y(0) = 3 ; c) 3y' − y = 0.",
+          "hint": "Mets sous la forme y' + ay = 0.",
+          "solution": "a) Ce^(−4x) ; b) 3e^(5x) ; c) Ce^(x/3).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Second membre",
+          "statement": "Résous y' + 2y = 6x + 1 avec y(0) = 3.",
+          "hint": "Cherche αx + β.",
+          "solution": "2α = 6, α + 2β = 1 : 3x − 1. y = 3x − 1 + Ce^(−2x) ; −1 + C = 3, C = 4.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'heure de cuisson",
+          "statement": "Un pain sort du four à 200 °C dans une pièce à 30 °C. Après 5 minutes, il est à 115 °C. Quand sera-t-il à 40 °C ?",
+          "hint": "T = 30 + 170e^(−kt).",
+          "solution": "85 = 170e^(−5k) : k = ln 2/5. 10 = 170e^(−kt) : t = ln 17/k = 5 ln 17/ln 2 ≈ 20,4 minutes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Équations différentielles du second ordre",
+      "theme": "Analyse",
+      "summary": "Équation caractéristique et oscillations.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nUne balançoire, une corde de guitare, un amortisseur de moto : leur mouvement obéit à une équation où apparaît l'**accélération**, y''.\n\n## 1. L'équation caractéristique\n\nPour **ay'' + by' + cy = 0** (a ≠ 0), on cherche des solutions e^(rx). On obtient :\n\n**ar² + br + c = 0**\n\n**Δ > 0**, racines r₁ et r₂ : **y = A e^(r₁x) + B e^(r₂x)**\n\n**Δ = 0**, racine double r : **y = (Ax + B) e^(rx)**\n\n**Δ < 0**, racines α ± iβ : **y = e^(αx)(A cos βx + B sin βx)**\n\nA et B sont des constantes réelles.\n\n## 2. Exemples\n\n- y'' − 3y' + 2y = 0 : r = 1 ou 2. y = Aeˣ + Be^(2x).\n- y'' + 2y' + y = 0 : r = −1 double. y = (Ax + B)e^(−x).\n- y'' + 2y' + 5y = 0 : r = −1 ± 2i. y = e^(−x)(A cos 2x + B sin 2x).\n\n## 3. Cas particuliers fréquents\n\n- **y'' + ω²y = 0** : **y = A cos ωx + B sin ωx** — oscillations\n- y'' − ω²y = 0 : y = Ae^(ωx) + Be^(−ωx)\n- y'' = 0 : y = Ax + B\n\nOn peut écrire A cos ωx + B sin ωx = **R cos(ωx − φ)**, avec R = √(A² + B²).\n\n## 4. Conditions initiales\n\nIl en faut **deux**, en général y(x₀) et y'(x₀).\n\n**Exemple.** y'' + 4y = 0, y(0) = 1, y'(0) = 2. y = A cos 2x + B sin 2x. A = 1 ; y'(0) = 2B = 2, B = 1. **y = cos 2x + sin 2x = √2 cos(2x − π/4)**.\n\n## 5. Avec second membre\n\n**Générale = homogène + particulière.** La recherche est guidée.\n\n- y'' − 3y' + 2y = 4 : particulière 2. y = Aeˣ + Be^(2x) + 2.\n- y'' + 4y = 3cos x : on essaie λcos x. −λ + 4λ = 3, λ = 1. y = A cos 2x + B sin 2x + cos x.\n\n## 6. Interprétation physique\n\nm x'' + f x' + k x = 0, avec m la masse, f le frottement, k la raideur :\n\n- pas de frottement : oscillations **entretenues**\n- petit frottement (Δ < 0) : oscillations **amorties**\n- grand frottement (Δ > 0) : retour sans osciller\n- Δ = 0 : régime **critique**, retour le plus rapide sans osciller. C'est ce que l'on cherche pour un amortisseur.\n\n## À retenir\n\n- On passe par ar² + br + c = 0.\n- Deux constantes, donc deux conditions.",
+      "exercises": [
+        {
+          "title": "Homogènes",
+          "statement": "Résous : a) y'' − 4y = 0 ; b) y'' + 9y = 0 ; c) y'' − 6y' + 9y = 0.",
+          "hint": "Équation caractéristique.",
+          "solution": "a) Ae^(2x) + Be^(−2x) ; b) A cos 3x + B sin 3x ; c) (Ax + B)e^(3x).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conditions initiales",
+          "statement": "Résous y'' + y' − 2y = 0 avec y(0) = 3 et y'(0) = 0.",
+          "hint": "r = 1 ou −2.",
+          "solution": "A + B = 3 ; A − 2B = 0 : B = 1, A = 2. y = 2eˣ + e^(−2x).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Second membre",
+          "statement": "Vérifie que y₀ = x² − 2 est solution de y'' + y = x², puis trouve la solution telle que y(0) = 0 et y'(0) = 1.",
+          "hint": "Homogène : A cos x + B sin x.",
+          "solution": "y₀'' + y₀ = 2 + x² − 2 = x². y = x² − 2 + A cos x + B sin x. A = 2, B = 1 : y = x² − 2 + 2cos x + sin x.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Isométries du plan et symétrie glissée",
+      "theme": "Applications du plan",
+      "summary": "Classer toutes les isométries.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nRegarde tes traces de pas dans le sable : gauche, droite, gauche… Chacune est l'image de la précédente par une **symétrie glissée**.\n\n## 1. Rappels\n\nUne isométrie conserve les distances. Toute isométrie du plan est la composée d'**au plus trois** symétries orthogonales.\n\n- **Déplacements** (nombre pair de symétries) : translations, rotations. Ils conservent les angles orientés.\n- **Antidéplacements** (nombre impair) : ils changent les angles orientés en leurs opposés.\n\n## 2. Décomposer\n\n- **Translation** de vecteur u : s₂ ∘ s₁, axes parallèles, perpendiculaires à u, distants de ‖u‖/2.\n- **Rotation** (Ω, θ) : s₂ ∘ s₁, axes sécants en Ω, tels que l'angle (axe 1, axe 2) vaut θ/2.\n\nUn des deux axes se choisit **librement**. C'est la clé pour composer.\n\n## 3. La symétrie glissée\n\n**f = t ∘ s = s ∘ t**, où s est la symétrie d'axe (D) et t une translation de vecteur **u non nul, dirigé par (D)**.\n\n- Aucun point invariant.\n- **f ∘ f** est la translation de vecteur **2u**.\n- Le **milieu** de [MM'] est toujours sur (D).\n\n**Trouver ses éléments** : f ∘ f donne u ; les milieux de [MM'] et [NN'] donnent (D).\n\n## 4. Classement selon les points invariants\n\n- tous les points : **identité**\n- une droite : **symétrie orthogonale**\n- un seul point : **rotation** (angle non nul)\n- aucun : **translation** (vecteur non nul) ou **symétrie glissée**\n\nUn déplacement sans point fixe est une translation ; un antidéplacement sans point fixe est une symétrie glissée.\n\n## 5. Avec les complexes\n\n- **Déplacement** : **z' = az + b**, avec |a| = 1.\n  - a = 1 : translation. a ≠ 1 : rotation d'angle arg a, de centre ω = b/(1 − a).\n- **Antidéplacement** : **z' = a z̄ + b**, avec |a| = 1.\n  - **a b̄ + b = 0** : symétrie orthogonale.\n  - sinon : symétrie glissée, de vecteur d'affixe **(a b̄ + b)/2**.\n\n**Exemple.** z' = i z̄ + 1 + i. a b̄ + b = i(1 − i) + 1 + i = 2 + 2i ≠ 0 : symétrie glissée de vecteur **1 + i**. L'image de O est 1 + i, le milieu (1 + i)/2 est sur l'axe : axe **y = x**.\n\n## 6. Déterminer une isométrie\n\n- Si AB = A'B' ≠ 0, il existe **un seul déplacement** et **un seul antidéplacement** qui envoient A sur A' et B sur B'.\n- Une isométrie est connue par l'image de **trois points non alignés**.\n\n## À retenir\n\n- Glissée : symétrie + translation le long de l'axe.\n- Points invariants et orientation suffisent pour classer.",
+      "exercises": [
+        {
+          "title": "Déplacement",
+          "statement": "Donne la nature et les éléments de z' = iz + 2.",
+          "hint": "ω = 2/(1 − i).",
+          "solution": "|i| = 1, i ≠ 1 : rotation d'angle π/2, de centre d'affixe 1 + i.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Antidéplacement",
+          "statement": "Même question pour z' = z̄ + 3 + 2i.",
+          "hint": "a = 1.",
+          "solution": "b̄ + b = 6 ≠ 0 : symétrie glissée de vecteur 3 (parallèle à l'axe réel). Image de O : 3 + 2i, milieu 3/2 + i : axe y = 1.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Composer deux rotations",
+          "statement": "r est la rotation de centre A et d'angle π/2, r' celle de centre B et d'angle π/2. Détermine r' ∘ r et construis son centre.",
+          "hint": "Utilise l'axe (AB) dans les deux décompositions.",
+          "solution": "Angles : π/2 + π/2 = π : symétrie centrale. r = s(AB) ∘ s(D₁), avec D₁ passant par A et (D₁, AB) = π/4 ; r' = s(D₂) ∘ s(AB), avec D₂ passant par B et (AB, D₂) = π/4. r' ∘ r = s(D₂) ∘ s(D₁) : le centre est le point commun à D₁ et D₂, sommet d'un triangle rectangle isocèle de base [AB].",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Applications affines",
+      "theme": "Applications du plan",
+      "summary": "Barycentres, expression analytique et affinités.",
+      "durationMinutes": 600,
+      "content": "## Pour commencer\n\nLe Soleil couchant étire ton ombre : les longueurs changent, mais les droites restent droites et les milieux restent des milieux. C'est une transformation **affine**.\n\n## 1. Définition\n\nUne application f du plan est **affine** si elle conserve les **barycentres** : si G est barycentre de (A, α), (B, β), alors G' est barycentre de (A', α), (B', β).\n\n**Conséquences** : f conserve l'alignement, les milieux, le parallélisme et les rapports de longueurs sur une même droite. Elle ne conserve en général **ni** les distances **ni** les angles.\n\nTranslations, homothéties, rotations, symétries, **projections** sont affines.\n\n## 2. Application linéaire associée\n\nÀ f, on associe **φ**, sur les vecteurs : **φ(vecteur MN) = vecteur M'N'**.\n\nφ est linéaire : φ(u + v) = φ(u) + φ(v) et φ(ku) = kφ(u).\n\n- translation : φ = identité\n- homothétie de rapport k : φ(u) = ku\n\nf est connue par l'image d'**un point** et par φ, ou par l'image de **trois points non alignés**.\n\n## 3. Expression analytique\n\n**x' = ax + by + p ; y' = cx + dy + q**\n\nDéterminant : **δ = ad − bc**.\n\n- **δ ≠ 0** : f est **bijective** (transformation affine). Elle multiplie les aires par |δ|.\n- **δ = 0** : f n'est pas bijective. L'image du plan est une droite ou un point.\n\n**Exemple.** O(0 ; 0) → (1 ; 2), I(1 ; 0) → (3 ; 2), J(0 ; 1) → (1 ; 5). φ(i) = (2 ; 0), φ(j) = (0 ; 3). **x' = 2x + 1 ; y' = 3y + 2**.\n\n## 4. Points invariants\n\nOn résout x' = x et y' = y. On trouve le vide, un point, une droite ou tout le plan.\n\nIci : x = −1 ; y = −1. Un seul point invariant : (−1 ; −1).\n\n## 5. Affinités\n\nL'**affinité** d'axe (D), de direction (Δ) (non parallèle à (D)) et de rapport k : si H est le projeté de M sur (D) parallèlement à (Δ), alors **vecteur HM' = k vecteur HM**.\n\n- k = 1 : identité ; **k = 0 : projection** ; **k = −1 : symétrie** d'axe (D) parallèlement à (Δ)\n- **orthogonale** si (Δ) ⊥ (D)\n- Points invariants (k ≠ 1) : la droite **(D)**\n\nAxe (Ox), direction (Oy) : **x' = x ; y' = ky**. Le cercle x² + y² = a² devient l'**ellipse** x²/a² + y²/(ka)² = 1.\n\n## 6. Reconnaître une affinité\n\n1. Les points invariants forment une droite (D).\n2. vecteur MM' garde une direction fixe (Δ).\n3. On calcule H, puis k.\n\n**Exemple.** x' = x + y ; y' = 2y. Invariants : y = 0, axe (Ox). vecteur MM' = (y ; y) : direction (1 ; 1). H(x − y ; 0), vecteur HM (y ; y), vecteur HM' (2y ; 2y) : **k = 2**.\n\n## 7. Images\n\nUne droite a pour image une droite, ou un point si φ annule son vecteur directeur. Pour trouver l'image d'une droite, on prend les images de deux points.\n\n## À retenir\n\n- Affine : conserve les barycentres.\n- Affinité : on étire selon une direction à partir d'un axe.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "Identifie : a) x' = x ; y' = 0 ; b) x' = x ; y' = −y ; c) x' = 3x ; y' = 3y.",
+          "hint": "Rapport 0, −1…",
+          "solution": "a) Projection orthogonale sur (Ox) ; b) symétrie orthogonale d'axe (Ox) ; c) homothétie de centre O, de rapport 3.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois points",
+          "statement": "f envoie O sur (2 ; 1), I(1 ; 0) sur (3 ; 0), J(0 ; 1) sur (1 ; 3). Donne l'expression de f, son déterminant et ses points invariants.",
+          "hint": "φ(i) = (1 ; −1), φ(j) = (−1 ; 2).",
+          "solution": "x' = x − y + 2 ; y' = −x + 2y + 1. δ = 1. x' = x donne y = 2 ; y' = y donne −x + y + 1 = 0, x = 3 : un point invariant, (3 ; 2).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une projection",
+          "statement": "f : x' = (x + 2y)/5 ; y' = (2x + 4y)/5. Calcule δ, les points invariants, f ∘ f, et conclus.",
+          "hint": "δ = (4 − 4)/25.",
+          "solution": "δ = 0 : non bijective. Invariants : 4x = 2y et y = 2x, droite y = 2x. f ∘ f = f, et vecteur MM' = ((−4x + 2y)/5 ; (2x − y)/5) est colinéaire à (−2 ; 1), orthogonal à (1 ; 2) : projection orthogonale sur la droite y = 2x.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Similitudes directes",
+      "theme": "Applications du plan",
+      "summary": "Agrandir et tourner en même temps.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nSur ton téléphone, deux doigts suffisent pour agrandir **et** tourner une photo. Tu réalises une **similitude directe**.\n\n## 1. Définition\n\nUne **similitude** multiplie toutes les distances par un réel **k > 0**, son **rapport** : M'N' = k MN. Elle est **directe** si elle conserve les angles orientés.\n\nIsométries (k = 1) et homothéties (rapport |k|) sont des similitudes.\n\n**Propriétés** : elle conserve les angles géométriques, l'alignement, le parallélisme, les barycentres. Elle multiplie les aires par **k²**. Un cercle de rayon r devient un cercle de rayon kr.\n\n## 2. Forme réduite\n\nUne similitude directe qui n'est pas une translation a un unique point invariant, son **centre Ω**. Elle est caractérisée par Ω, k et l'angle θ :\n\n- **ΩM' = k ΩM** et **(vecteur ΩM, vecteur ΩM') = θ**\n\n**s = h ∘ r = r ∘ h**, avec h = homothétie (Ω, k) et r = rotation (Ω, θ).\n\n## 3. Écriture complexe\n\n**z' = az + b, a ≠ 0** — rapport **|a|**, angle **arg(a)**.\n\n- a = 1 : translation\n- a ≠ 1 : centre **ω = b/(1 − a)**\n\nForme centrée : **z' − ω = k e^(iθ)(z − ω)**.\n\n**Exemple.** z' = (1 + i)z − i. |a| = √2, arg a = π/4, ω = −i/(−i) = **1**. Similitude de centre d'affixe 1, de rapport √2 et d'angle π/4.\n\n![Triangle et son image par une similitude directe](/cours/maths-tle-cd/similitude.svg)\n\n## 4. Trouver une similitude\n\nSi A ≠ B et A' ≠ B', il existe une **unique** similitude directe qui envoie A sur A' et B sur B' :\n\n**a = (z_B' − z_A')/(z_B − z_A)**, puis b = z_A' − a z_A.\n\n**Rapport** : A'B'/AB ; **angle** : (vecteur AB, vecteur A'B').\n\n## 5. Expression analytique\n\nAvec a = α + iβ et b = p + iq :\n\n**x' = αx − βy + p ; y' = βx + αy + q**\n\n## 6. Composée et réciproque\n\n- composée : rapports **multipliés**, angles **ajoutés**\n- réciproque : même centre, rapport 1/k, angle −θ\n\n## 7. Triangles semblables\n\nDeux triangles sont **semblables** s'ils ont les mêmes angles, ou des côtés proportionnels. Il existe alors une similitude qui transforme l'un en l'autre.\n\n## À retenir\n\n- z' = az + b : rapport |a|, angle arg a, centre b/(1 − a).\n- Deux points et leurs images suffisent.",
+      "exercises": [
+        {
+          "title": "Éléments",
+          "statement": "Donne les éléments de : a) z' = 2iz + 3 ; b) z' = −3z + 8 ; c) z' = z + 1 − i.",
+          "hint": "ω = b/(1 − a).",
+          "solution": "a) Rapport 2, angle π/2, centre (3 + 6i)/5. b) Rapport 3, angle π, centre 2 : c'est l'homothétie de rapport −3. c) Translation de vecteur 1 − i.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux points",
+          "statement": "s envoie A(1) sur A'(2 + i) et B(2 + i) sur B'(2 + 3i). Trouve l'écriture de s et ses éléments.",
+          "hint": "a = 2i/(1 + i).",
+          "solution": "a = 1 + i ; b = 2 + i − (1 + i) = 1. z' = (1 + i)z + 1. Rapport √2, angle π/4, centre 1/(−i) = i.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une spirale",
+          "statement": "z₀ = 8 et zₙ₊₁ = [(1 + i)/2]zₙ. Donne la nature de la transformation, le module de zₙ et sa limite. Calcule z₄.",
+          "hint": "|a| = √2/2.",
+          "solution": "Similitude de centre O, de rapport √2/2 et d'angle π/4. |zₙ| = 8(√2/2)ⁿ → 0 : les points tournent en se rapprochant de O. a⁴ = −¼, donc z₄ = −2.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Similitudes indirectes",
+      "theme": "Applications du plan",
+      "summary": "Agrandir et retourner.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nTa photo dans un miroir grossissant : elle est plus grande **et** inversée. C'est une similitude **indirecte**.\n\n## 1. Définition\n\nUne similitude est **indirecte** si elle change les angles orientés en leurs **opposés**.\n\n**Écriture complexe : z' = a z̄ + b, a ≠ 0.** Rapport **k = |a|**.\n\n## 2. Le cas k = 1\n\nC'est un antidéplacement : symétrie orthogonale ou symétrie glissée.\n\n## 3. Le cas k ≠ 1\n\nIl existe un unique point invariant, le **centre Ω**, et :\n\n**s = h ∘ σ = σ ∘ h**\n\n- h : homothétie de centre Ω et de rapport k\n- σ : symétrie orthogonale d'**axe (D)** passant par Ω\n\nCette écriture est la **forme réduite**. s est caractérisée par Ω, k et (D).\n\n**Propriétés**\n\n- **s ∘ s** est l'homothétie de centre Ω et de rapport **k²**.\n- (D) est la bissectrice de l'angle (vecteur ΩM, vecteur ΩM').\n\n## 4. Trouver les éléments\n\n**Centre.** On résout ω = a ω̄ + b. On obtient :\n\n**ω = (a b̄ + b)/(1 − |a|²)**\n\n**Axe.** C'est l'ensemble des points M tels que vecteur ΩM' = k vecteur ΩM. Il passe par Ω et sa direction fait l'angle **arg(a)/2** avec l'axe réel.\n\n**Exemple.** z' = 2i z̄ + 3.\n\n- k = 2 ≠ 1.\n- ω = (2i × 3 + 3)/(1 − 4) = **−1 − 2i**. Vérification : 2i(−1 + 2i) + 3 = −2i − 4 + 3 = −1 − 2i.\n- arg(2i)/2 = π/4 : axe de pente 1 passant par (−1 ; −2) : **y = x − 1**.\n\n## 5. Expression analytique\n\nAvec a = α + iβ, b = p + iq :\n\n**x' = αx + βy + p ; y' = βx − αy + q**\n\nCompare avec la similitude directe : les signes sont placés autrement.\n\n## 6. Déterminer une similitude indirecte\n\nSi A ≠ B et A' ≠ B', il existe une **unique** similitude indirecte qui envoie A sur A' et B sur B'. On résout :\n\nz_A' = a z̄_A + b et z_B' = a z̄_B + b.\n\n## 7. Composer\n\n- directe ∘ directe = directe ; indirecte ∘ indirecte = **directe** ; directe ∘ indirecte = indirecte\n- les rapports se multiplient toujours\n\n## 8. Figures semblables\n\nDeux figures sont semblables s'il existe une similitude, directe ou indirecte, qui transforme l'une en l'autre. Une feuille A4 pliée en deux donne une feuille A5 **semblable** : le rapport longueur/largeur vaut √2.\n\n## À retenir\n\n- z' = a z̄ + b : rapport |a|, axe d'angle arg(a)/2.\n- s ∘ s : homothétie de rapport k².",
+      "exercises": [
+        {
+          "title": "Directe ou indirecte ?",
+          "statement": "Donne le type et le rapport de : a) z' = 3i z̄ ; b) z' = (3 − 4i)z + 1 ; c) z' = −z̄ + 2.",
+          "hint": "z ou z̄ ?",
+          "solution": "a) Indirecte, 3 ; b) directe, 5 ; c) indirecte, 1 (symétrie d'axe x = 1).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Éléments",
+          "statement": "Donne le centre, le rapport et l'axe de z' = −2z̄ + 3i.",
+          "hint": "ω = (a b̄ + b)/(1 − 4).",
+          "solution": "a b̄ + b = 6i + 3i = 9i, ω = −3i. Rapport 2. arg(−2)/2 = π/2 : axe vertical passant par −3i, soit x = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Déterminer",
+          "statement": "Trouve la similitude indirecte qui envoie O sur A(2) et I(1) sur B(2 + 2i). Donne ses éléments.",
+          "hint": "b = 2.",
+          "solution": "a + 2 = 2 + 2i : a = 2i. z' = 2i z̄ + 2. Rapport 2. ω = (4i + 2)/(−3) = −2/3 − 4i/3. Axe de pente 1 passant par Ω : y = x − 2/3.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "La parabole",
+      "theme": "Géométrie du plan",
+      "summary": "Foyer, directrice et équation réduite.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPourquoi une antenne satellite est-elle creuse, avec un petit boîtier devant ? Parce que la **parabole** renvoie tous les signaux vers un seul point : son **foyer**.\n\n## 1. Définition par foyer et directrice\n\nSoit un point **F** (foyer), une droite **(D)** (directrice) ne passant pas par F, et un réel e > 0. L'ensemble des M tels que\n\n**MF = e × MH**, avec H projeté orthogonal de M sur (D),\n\nest une **conique** d'**excentricité e**.\n\n- **e = 1 : parabole** ; e < 1 : ellipse ; e > 1 : hyperbole\n\nLa perpendiculaire à (D) passant par F est l'**axe focal**, axe de symétrie.\n\n## 2. Construire point par point\n\nPour une parabole : on choisit H sur (D), on trace la médiatrice de [FH] et la perpendiculaire à (D) en H. Leur intersection M vérifie MF = MH. La médiatrice est même la **tangente** en M.\n\n## 3. Équation réduite\n\nOrigine au **sommet S**, milieu de [FK] (K projeté de F sur (D)), axe focal (Ox) :\n\n**y² = 2px**, avec **p = FK > 0** (paramètre)\n\n- **F(p/2 ; 0)** ; **(D) : x = −p/2**\n\n![Parabole, foyer et directrice](/cours/maths-tle-cd/parabole.svg)\n\n**Les autres positions** : y² = −2px (tournée à gauche) ; x² = 2py (vers le haut) ; x² = −2py (vers le bas).\n\n**Exemple.** y² = 8x : p = 4, F(2 ; 0), (D) : x = −2.\n\ny = x² s'écrit x² = 2 × ½ × y : p = ½, F(0 ; ¼).\n\n## 4. Tangente en M₀(x₀ ; y₀)\n\n**y₀ y = p(x + x₀)**\n\nRègle : on « dédouble ». y² devient y₀y, 2x devient x + x₀.\n\nPour y² = 8x en (2 ; 4) : 4y = 4(x + 2), soit **y = x + 2**.\n\n## 5. Représentation paramétrique\n\n**x = t²/(2p) ; y = t**, t ∈ ℝ.\n\n## 6. Parabole déplacée\n\nOn met sous forme canonique.\n\n**y² − 4y − 4x + 8 = 0.** (y − 2)² = 4x − 4 = 4(x − 1). Avec X = x − 1 et Y = y − 2 : Y² = 4X, p = 2. **Sommet S(1 ; 2)**, F(2 ; 2), (D) : x = 0.\n\n## 7. La propriété optique\n\nUn rayon parallèle à l'axe se réfléchit en passant par **F**. Inversement, une ampoule placée en F donne un faisceau parallèle : phares, lampes torches. Un four solaire parabolique concentre la chaleur en F.\n\n## À retenir\n\n- Parabole : MF = MH.\n- y² = 2px : F(p/2 ; 0), directrice x = −p/2.",
+      "exercises": [
+        {
+          "title": "Éléments",
+          "statement": "Donne p, le foyer et la directrice : a) y² = 12x ; b) x² = 4y ; c) y² = −2x.",
+          "hint": "Compare à y² = 2px.",
+          "solution": "a) p = 6, F(3 ; 0), x = −3 ; b) p = 2, F(0 ; 1), y = −1 ; c) p = 1, F(−½ ; 0), x = ½.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Parabole déplacée",
+          "statement": "Étudie x² − 2x − 8y + 17 = 0.",
+          "hint": "(x − 1)² = 8y − 16.",
+          "solution": "(x − 1)² = 8(y − 2) : sommet (1 ; 2), p = 4, axe x = 1, F(1 ; 4), directrice y = 0.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'antenne",
+          "statement": "Une antenne parabolique a 2 m de diamètre et 25 cm de profondeur. À quelle distance du fond placer le récepteur ?",
+          "hint": "Le point (0,25 ; 1) est sur y² = 2px.",
+          "solution": "1 = 2p × 0,25 : p = 2 m. Le foyer est à p/2 = 1 m du fond.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "L'ellipse et l'hyperbole",
+      "theme": "Géométrie du plan",
+      "summary": "Équations réduites, asymptotes et tangentes.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLa Terre tourne autour du Soleil en suivant une **ellipse**, dont le Soleil occupe un **foyer**. Kepler l'a découvert en 1609, après des années de calculs.\n\n## 1. L'ellipse (0 < e < 1)\n\n**Équation réduite : x²/a² + y²/b² = 1**, avec **a > b > 0**\n\n- **c² = a² − b²** ; **e = c/a**\n- sommets (±a ; 0) et (0 ; ±b) ; grand axe 2a, petit axe 2b\n- foyers **F(c ; 0) et F'(−c ; 0)** ; distance focale 2c\n- directrices **x = a²/c et x = −a²/c**\n\n![Ellipse, foyers et sommets](/cours/maths-tle-cd/ellipse.svg)\n\n**Définition bifocale : MF + MF' = 2a.** C'est la méthode du jardinier : deux piquets, une corde tendue, et l'on tourne.\n\nSi b > a, l'axe focal est (Oy) et c² = b² − a².\n\n**Exemple.** x²/25 + y²/9 = 1 : a = 5, b = 3, c = 4, e = 0,8. Foyers (±4 ; 0), directrices x = ±25/4.\n\n## 2. L'hyperbole (e > 1)\n\n**Équation réduite : x²/a² − y²/b² = 1**\n\n- **c² = a² + b²** ; e = c/a\n- sommets (±a ; 0) ; foyers (±c ; 0) ; directrices x = ±a²/c\n- **asymptotes : y = (b/a)x et y = −(b/a)x**\n- deux branches ; **|MF − MF'| = 2a**\n\n**Exemple.** x²/9 − y²/16 = 1 : a = 3, b = 4, c = 5, e = 5/3. Asymptotes y = ±(4/3)x.\n\nSi l'équation est y²/b² − x²/a² = 1, l'axe focal est (Oy).\n\n**Hyperbole équilatère** : a = b, asymptotes perpendiculaires, e = √2. La courbe **xy = k** en est une, dans un autre repère : c'est celle de k/x.\n\n## 3. Tangentes en M₀(x₀ ; y₀)\n\n- ellipse : **x₀x/a² + y₀y/b² = 1**\n- hyperbole : **x₀x/a² − y₀y/b² = 1**\n\n## 4. Représentations paramétriques\n\n- ellipse : **x = a cos t ; y = b sin t**\n- hyperbole : x = a/cos t ; y = b tan t\n\nL'ellipse est l'image du cercle de rayon a par l'affinité orthogonale d'axe (Ox) et de rapport b/a. Son **aire** vaut **πab**.\n\n## 5. Reconnaître Ax² + By² + Cx + Dy + E = 0\n\nOn met sous forme canonique.\n\n- A et B de même signe : ellipse (ou cercle, point, vide)\n- signes contraires : hyperbole (ou deux droites)\n- un seul nul : parabole (ou droites, vide)\n\n**4x² + 9y² − 8x + 36y + 4 = 0.** 4(x − 1)² + 9(y + 2)² = 36, soit (x − 1)²/9 + (y + 2)²/4 = 1. Ellipse de centre (1 ; −2), a = 3, b = 2, c = √5.\n\n## À retenir\n\n- Ellipse : c² = a² − b². Hyperbole : c² = a² + b².\n- MF + MF' = 2a ou |MF − MF'| = 2a.",
+      "exercises": [
+        {
+          "title": "Éléments",
+          "statement": "Donne a, b, c, e et les foyers : a) x²/16 + y²/7 = 1 ; b) x² − y²/3 = 1.",
+          "hint": "c² = a² ∓ b².",
+          "solution": "a) 4, √7, 3, ¾, (±3 ; 0). b) 1, √3, 2, 2, (±2 ; 0).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Hyperbole déplacée",
+          "statement": "Étudie x² − 4y² − 2x − 16y − 19 = 0.",
+          "hint": "(x − 1)² − 4(y + 2)².",
+          "solution": "(x − 1)² − 1 − 4(y + 2)² + 16 − 19 = 0 : (x − 1)²/4 − (y + 2)² = 1. Centre (1 ; −2), a = 2, b = 1, c = √5. Asymptotes y + 2 = ±½(x − 1).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'orbite de la Terre",
+          "statement": "a = 149,6 millions de km et e = 0,0167. Calcule les distances minimale et maximale au Soleil. Est-ce cela qui fait les saisons ?",
+          "hint": "a − c et a + c.",
+          "solution": "c = ea ≈ 2,5 millions de km : 147,1 et 152,1 millions de km. Non : la Terre est au plus près du Soleil début janvier. Les saisons viennent de l'inclinaison de son axe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "title": "Produit vectoriel",
+      "theme": "Géométrie de l'espace",
+      "summary": "Aires, plans et distances.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nPour dévisser un boulon, tu tournes dans un plan… et le boulon avance **perpendiculairement** à ce plan. Le produit vectoriel fait pareil.\n\n## 1. Orientation\n\nUn repère (O, i, j, k) est **direct** si un bonhomme placé le long de k, les pieds en O, regardant vers i, a j à sa **gauche**. On peut utiliser la main droite : pouce i, index j, majeur k.\n\n## 2. Définition\n\nSi u et v ne sont pas colinéaires, **w = u ∧ v** est le vecteur :\n\n- **orthogonal** à u et à v ;\n- tel que (u, v, w) soit une base **directe** ;\n- de norme **‖u‖ × ‖v‖ × sin(angle)**.\n\nSi u et v sont colinéaires, u ∧ v = vecteur nul.\n\n## 3. Propriétés\n\n- **v ∧ u = −(u ∧ v)**\n- u ∧ (v + w) = u ∧ v + u ∧ w ; (ku) ∧ v = k(u ∧ v)\n- u ∧ v = 0 équivaut à : u et v **colinéaires**\n- repère orthonormé direct : i ∧ j = k ; j ∧ k = i ; k ∧ i = j\n\n## 4. Coordonnées (repère orthonormé direct)\n\nu(x ; y ; z), v(x' ; y' ; z') :\n\n**u ∧ v (yz' − zy' ; zx' − xz' ; xy' − yx')**\n\n**Exemple.** u(1 ; 2 ; 0), v(0 ; 1 ; 3) : **(6 ; −3 ; 1)**. On vérifie : (6 ; −3 ; 1) · u = 6 − 6 = 0 et (6 ; −3 ; 1) · v = −3 + 3 = 0.\n\n## 5. Applications\n\n- **Aire du triangle ABC = ½‖vecteur AB ∧ vecteur AC‖** ; du parallélogramme : sans le ½\n- **Plan (ABC)** : vecteur AB ∧ vecteur AC est **normal** au plan\n- **Alignement** : A, B, C alignés équivaut à vecteur AB ∧ vecteur AC = 0\n- **Distance de M à la droite (A, u)** : **‖vecteur AM ∧ u‖ ÷ ‖u‖**\n- **Distance de M au plan (A, u, v)** : **|vecteur AM · (u ∧ v)| ÷ ‖u ∧ v‖**\n- **Volume du tétraèdre ABCD** = (1/6)|(vecteur AB ∧ vecteur AC) · vecteur AD|\n\n## 6. Positions relatives\n\n- **Deux plans** de normaux n et n' : sécants si n ∧ n' ≠ 0, et n ∧ n' **dirige** leur intersection ; sinon, parallèles.\n- **Sphère** de centre Ω et de rayon R, **plan** à la distance d :\n  - d > R : vide ; d = R : plan **tangent** ; d < R : **cercle** de rayon √(R² − d²)\n\n## 7. Exemple complet\n\nA(1 ; 0 ; 0), B(0 ; 2 ; 0), C(0 ; 0 ; 3). vecteur AB (−1 ; 2 ; 0), vecteur AC (−1 ; 0 ; 3). Produit vectoriel : **(6 ; 3 ; 2)**, de norme 7. **Aire : 3,5**. Plan : **6x + 3y + 2z − 6 = 0**. Distance de O : 6/7.\n\n## À retenir\n\n- u ∧ v est orthogonal aux deux vecteurs.\n- Sa norme est l'aire du parallélogramme.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "u(2 ; −1 ; 1) et v(1 ; 3 ; 0). Calcule u ∧ v et vérifie l'orthogonalité.",
+          "hint": "(yz' − zy' ; …)",
+          "solution": "(−3 ; 1 ; 7). Avec u : −6 − 1 + 7 = 0. Avec v : −3 + 3 = 0.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Distance à une droite",
+          "statement": "(D) passe par A(1 ; 1 ; 0), de vecteur directeur u(0 ; 0 ; 1). Calcule la distance de M(4 ; 5 ; 7) à (D).",
+          "hint": "vecteur AM (3 ; 4 ; 7).",
+          "solution": "vecteur AM ∧ u = (4 ; −3 ; 0), norme 5, ‖u‖ = 1 : distance 5.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sphère et plan",
+          "statement": "Sphère de centre O et de rayon 3 ; plan x + 2y + 2z − 6 = 0. Détermine leur intersection.",
+          "hint": "d = 6/3.",
+          "solution": "d = 2 < 3 : cercle de rayon √5. Son centre est le projeté de O : t(1 ; 2 ; 2) avec 9t = 6, t = 2/3 : (2/3 ; 4/3 ; 4/3).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 25,
+      "title": "Applications de l'espace",
+      "theme": "Géométrie de l'espace",
+      "summary": "Translations, homothéties, projections, réflexions et demi-tours.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nLe reflet d'une montagne dans un lac, l'ombre d'un poteau, une statue et sa maquette : trois **transformations** de l'espace.\n\n## 1. Translation et homothétie\n\nComme dans le plan :\n\n- **Translation** de vecteur u(a ; b ; c) : x' = x + a ; y' = y + b ; z' = z + c\n- **Homothétie** de centre Ω et de rapport k ≠ 0 : vecteur ΩM' = k vecteur ΩM. x' = kx + (1 − k)α, et de même pour y', z'.\n\nUne homothétie multiplie les longueurs par |k|, les aires par k², les **volumes par |k|³**. Un plan a pour image un plan parallèle.\n\n## 2. Projections\n\n**Sur un plan (P), parallèlement à une droite (Δ)** (sécante à (P)) : M' est l'intersection de (P) et de la parallèle à (Δ) passant par M.\n\n**Sur une droite (Δ), parallèlement à un plan (P)** : M' est l'intersection de (Δ) et du plan parallèle à (P) passant par M.\n\n- **Orthogonale** si (Δ) ⊥ (P).\n- Points invariants : tous ceux du plan (ou de la droite) d'arrivée. p ∘ p = p.\n- Une projection conserve les barycentres, mais pas les distances.\n\n**Méthode.** M' = M + t u, où u dirige (Δ). On trouve t en écrivant que M' ∈ (P).\n\n**Exemple.** (P) : x + y + z = 3, M(4 ; 1 ; 1), projection orthogonale. u = (1 ; 1 ; 1) : 6 + 3t = 3, t = −1. **M'(3 ; 0 ; 0)**.\n\n## 3. Réflexion de plan (P)\n\n**(P) est le plan médiateur de [MM']** (si M ∉ (P)). C'est la symétrie **orthogonale par rapport à un plan** : le miroir.\n\n- Points invariants : (P). Isométrie, égale à sa réciproque.\n- **M' = M + 2t u**, avec t le nombre trouvé pour la projection orthogonale.\n\nDans l'exemple : M'(2 ; −1 ; −1).\n\nPlan (xOy) : (x ; y ; z) → (x ; y ; −z).\n\n## 4. Demi-tour d'axe (Δ)\n\nC'est la symétrie **orthogonale par rapport à une droite** : (Δ) est perpendiculaire à (MM') et passe par le milieu de [MM'].\n\nC'est aussi la rotation d'angle π autour de (Δ). Points invariants : (Δ).\n\n- axe (Oz) : (x ; y ; z) → **(−x ; −y ; z)**\n\n**Méthode.** On cherche le projeté H de M sur (Δ), puis M' = 2H − M.\n\n**Exemple.** (Δ) : x = t ; y = t ; z = 0. M(3 ; 1 ; 2). H(t ; t ; 0) avec vecteur MH · (1 ; 1 ; 0) = 0 : 2t − 4 = 0, H(2 ; 2 ; 0). **M'(1 ; 3 ; −2)**.\n\n## 5. Symétrie centrale\n\nvecteur ΩM' = −vecteur ΩM : x' = 2α − x, etc. Un seul point invariant.\n\n## 6. Reconnaître une application\n\n1. Chercher les **points invariants** : un point, une droite, un plan, rien.\n2. Regarder le **vecteur MM'** et le **milieu** de [MM'].\n3. Conclure.\n\n## À retenir\n\n- Réflexion : miroir plan. Demi-tour : rotation d'un demi-tour autour d'une droite.\n- Points invariants : la première chose à chercher.",
+      "exercises": [
+        {
+          "title": "Reconnaître",
+          "statement": "Identifie : a) (x ; y ; z) → (x ; −y ; z) ; b) → (x ; −y ; −z) ; c) → (−x ; −y ; −z) ; d) → (x ; y ; 0).",
+          "hint": "Points invariants.",
+          "solution": "a) Réflexion de plan (xOz) ; b) demi-tour d'axe (Ox) ; c) symétrie de centre O ; d) projection orthogonale sur (xOy).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réflexion",
+          "statement": "Trouve l'image de M(1 ; 2 ; 3) par la réflexion de plan (P) : 2x − y + 2z − 15 = 0.",
+          "hint": "u(2 ; −1 ; 2).",
+          "solution": "2 − 2 + 6 − 15 + 9t = 0 : t = 1. Projeté (3 ; 1 ; 5). Image : (5 ; 0 ; 7).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projection oblique",
+          "statement": "Donne l'expression analytique de la projection sur (P) : x + y + z = 0, parallèlement à la droite dirigée par u(1 ; 0 ; 0). Vérifie que p ∘ p = p.",
+          "hint": "M' = (x + t ; y ; z).",
+          "solution": "x + t + y + z = 0 : x' = −y − z ; y' = y ; z' = z. En appliquant p à M' : (−y − z ; y ; z) = M'.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 26,
+      "title": "Probabilités conditionnelles et indépendance",
+      "theme": "Organisation des données",
+      "summary": "Arbres pondérés et probabilités totales.",
+      "durationMinutes": 330,
+      "content": "## Pour commencer\n\nUn test de dépistage fiable à 95 % est positif. Es-tu malade à 95 % ? **Non**, et l'écart peut être énorme. Voyons pourquoi.\n\n## 1. Probabilité\n\nSur un univers fini Ω, une **probabilité** associe à chaque éventualité un nombre positif, de somme **1**. P(A) est la somme des probabilités des éventualités de A. L'**équiprobabilité** est un cas particulier.\n\n- P(contraire) = 1 − P(A) ; P(A ∪ B) = P(A) + P(B) − P(A ∩ B)\n\n**Dé truqué.** Si 6 sort deux fois plus que chacun des autres : 5p + 2p = 1, p = 1/7, P(6) = 2/7.\n\n## 2. Probabilité conditionnelle\n\nProbabilité de A **sachant que** B est réalisé (P(B) ≠ 0) :\n\n**P_B(A) = P(A ∩ B)/P(B)**\n\nD'où **P(A ∩ B) = P(B) × P_B(A)**.\n\n## 3. Arbre pondéré\n\n- La somme des probabilités des branches issues d'un nœud vaut **1**.\n- La probabilité d'un **chemin** est le **produit** des probabilités de ses branches.\n- La probabilité d'un événement est la **somme** des probabilités de ses chemins.\n\n**Probabilités totales** : si B₁, …, Bₙ forment une partition de Ω : **P(A) = Σ P(Bᵢ) × P_Bᵢ(A)**.\n\n## 4. L'exemple du test\n\n2 % d'une population est malade. Le test est positif chez 95 % des malades, et négatif chez 90 % des personnes saines.\n\n![Arbre pondéré d'un test de dépistage](/cours/maths-tle-cd/arbre.svg)\n\n- P(+) = 0,02 × 0,95 + 0,98 × 0,10 = 0,019 + 0,098 = **0,117**\n- P₊(M) = 0,019/0,117 ≈ **0,16**\n\nUne personne positive n'a que **16 %** de risque d'être malade, car la maladie est rare : la plupart des positifs sont des personnes saines. Voilà pourquoi on fait un **second test**.\n\n## 5. Indépendance\n\nA et B sont **indépendants** si **P(A ∩ B) = P(A) × P(B)**, c'est-à-dire P_B(A) = P(A).\n\nNe confonds pas avec **incompatibles** (A ∩ B = ∅).\n\n**Épreuves répétées.** Si l'on répète n fois, de façon indépendante, une épreuve de probabilité de succès p : **P(au moins un succès) = 1 − (1 − p)ⁿ**.\n\n**Exemple.** p = 0,3 ; on veut au moins 95 %. 0,7ⁿ ≤ 0,05 : n ≥ ln 0,05/ln 0,7 ≈ 8,4, donc **9** essais.\n\n## À retenir\n\n- P_B(A) = P(A ∩ B)/P(B).\n- Le long d'un chemin : on multiplie. Entre chemins : on additionne.",
+      "exercises": [
+        {
+          "title": "Sachant que",
+          "statement": "On lance un dé équilibré. A : « 6 », B : « pair ». Calcule P_B(A). A et B sont-ils indépendants ?",
+          "hint": "Univers réduit à {2 ; 4 ; 6}.",
+          "solution": "1/3. P(A) = 1/6 ≠ 1/3 : non indépendants.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux machines",
+          "statement": "La machine M₁ fabrique 60 % des pièces, avec 2 % de défauts ; M₂, 40 %, avec 5 % de défauts. Une pièce est défectueuse : quelle est la probabilité qu'elle vienne de M₂ ?",
+          "hint": "P(D) d'abord.",
+          "solution": "P(D) = 0,012 + 0,020 = 0,032. P = 0,020/0,032 = 0,625.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une suite de probabilités",
+          "statement": "Si Kofi est à l'heure un jour, il l'est le lendemain avec la probabilité 0,9. S'il est en retard, il est à l'heure le lendemain avec la probabilité 0,6. pₙ est la probabilité qu'il soit à l'heure le n-ième jour. Trouve une relation de récurrence et la limite.",
+          "hint": "pₙ₊₁ = 0,9pₙ + 0,6(1 − pₙ).",
+          "solution": "pₙ₊₁ = 0,3pₙ + 0,6. Point fixe : 0,6/0,7 = 6/7. pₙ − 6/7 est géométrique de raison 0,3, donc pₙ → 6/7 ≈ 0,86, quel que soit le premier jour.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 27,
+      "title": "Variables aléatoires",
+      "theme": "Organisation des données",
+      "summary": "Loi, espérance et écart-type.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nUn jeu de foire promet 500 FCFA si le dé donne 6. Est-il honnête ? Il faut calculer ce qu'on gagne **en moyenne**.\n\n## 1. Définition\n\nUne **variable aléatoire** X associe un nombre à chaque résultat d'une expérience. **X(Ω)** est l'ensemble de ses valeurs (univers image).\n\n**Loi de probabilité** : pour chaque valeur xᵢ, on donne **pᵢ = P(X = xᵢ)**. On vérifie que **Σpᵢ = 1**.\n\n## 2. Exemple\n\nOn mise 200 FCFA et on lance un dé. 6 : on reçoit 700. 4 ou 5 : on reçoit 300. Sinon : rien. X est le gain net.\n\n- X = 500 : 1/6\n- X = 100 : 2/6\n- X = −200 : 3/6\n\n## 3. Espérance\n\n**E(X) = Σ xᵢpᵢ** — gain moyen par partie, sur un grand nombre de parties\n\nE(X) = (500 + 200 − 600)/6 = 100/6 ≈ **16,7 FCFA**.\n\n- E > 0 : jeu favorable au joueur ; E < 0 : défavorable ; **E = 0 : équitable**\n\n**Linéarité** : E(aX + b) = aE(X) + b.\n\n## 4. Variance et écart-type\n\n- **V(X) = Σ pᵢ(xᵢ − E(X))² = E(X²) − [E(X)]²**\n- **σ(X) = √V(X)**\n- V(aX + b) = a²V(X)\n\nE(X²) = (250 000 + 2 × 10 000 + 3 × 40 000)/6 = 65 000. V ≈ 65 000 − 278 = 64 722. σ ≈ **254 FCFA**.\n\nUn σ élevé signifie un jeu **risqué**.\n\n## 5. Fonction de répartition\n\n**F(x) = P(X ≤ x)**, définie sur ℝ.\n\n- x < −200 : F = 0\n- −200 ≤ x < 100 : F = 1/2\n- 100 ≤ x < 500 : F = 5/6\n- x ≥ 500 : F = 1\n\n![Fonction de répartition en escalier](/cours/maths-tle-cd/repartition.svg)\n\nF est **croissante**, en **escalier**, de 0 à 1. Chaque saut a pour hauteur pᵢ. P(a < X ≤ b) = F(b) − F(a).\n\n## 6. Décider\n\nUn commerçant hésite entre deux placements de même espérance. Il préfère souvent celui dont l'écart-type est le plus **petit** : le résultat est moins incertain.\n\nLes jeux d'argent ont **toujours** une espérance négative pour le joueur, sinon l'organisateur ferait faillite. Jouer longtemps, c'est perdre presque sûrement.\n\n## À retenir\n\n- Loi : valeurs et probabilités, de somme 1.\n- E : moyenne attendue ; σ : risque.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "X prend les valeurs −1, 0, 2 avec les probabilités 0,3 ; a ; 0,2. Trouve a, E(X) et V(X).",
+          "hint": "Somme 1.",
+          "solution": "a = 0,5. E = −0,3 + 0,4 = 0,1. E(X²) = 0,3 + 0,8 = 1,1 ; V = 1,09.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'urne",
+          "statement": "Une urne contient 3 boules rouges et 2 vertes. On en tire 2 simultanément. X est le nombre de rouges. Donne la loi, E(X) et σ(X).",
+          "hint": "10 tirages.",
+          "solution": "P(0) = 1/10, P(1) = 6/10, P(2) = 3/10. E = 1,2. E(X²) = 0,6 + 1,2 = 1,8 ; V = 0,36 ; σ = 0,6.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'assurance",
+          "statement": "Dans l'année, un commerçant a 1 % de risque de perdre 500 000 FCFA et 5 % de perdre 100 000 FCFA. L'assureur demande 12 000 FCFA. Calcule la perte moyenne et le bénéfice moyen de l'assureur. Le commerçant a-t-il intérêt à s'assurer ?",
+          "hint": "E(perte).",
+          "solution": "E = 5 000 + 5 000 = 10 000 FCFA. Bénéfice moyen de l'assureur : 2 000 FCFA. En moyenne, il paie 2 000 FCFA de trop, mais il supprime le risque d'une perte qu'il ne pourrait peut-être pas supporter : c'est le prix de la sécurité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 28,
+      "title": "Théorie des graphes",
+      "theme": "Organisation des données",
+      "summary": "Degrés, chaînes eulériennes et coloriage.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nÀ Königsberg, au XVIIIe siècle, les habitants se demandaient s'ils pouvaient traverser les **sept ponts** de la ville une seule fois chacun. Euler répond non en 1736, et invente les graphes.\n\n## 1. Vocabulaire\n\nUn **graphe** (non orienté) est formé de **sommets**, reliés par des **arêtes**.\n\n- **Ordre** : nombre de sommets.\n- Deux sommets reliés sont **adjacents**.\n- **Degré** d'un sommet : nombre d'arêtes qui en partent.\n- **Complet** : tous les sommets sont adjacents deux à deux. Kₙ a n(n − 1)/2 arêtes.\n- **Sous-graphe** : on garde certains sommets et les arêtes qui les joignent.\n\n**Théorème.** La **somme des degrés** est égale au **double** du nombre d'arêtes. Le nombre de sommets de degré **impair** est donc toujours **pair**.\n\n## 2. Chaînes et cycles\n\n- **Chaîne** : suite d'arêtes qui se suivent. **Longueur** : nombre d'arêtes.\n- **Cycle** : chaîne fermée dont les arêtes sont distinctes.\n- **Connexe** : on peut aller de tout sommet à tout autre.\n\n**Chaîne eulérienne** : elle passe **une fois et une seule** par **chaque arête**. **Cycle eulérien** : de plus, elle revient au départ.\n\n**Théorème d'Euler.** Un graphe connexe admet :\n\n- un **cycle eulérien** si et seulement si **tous** les degrés sont pairs ;\n- une **chaîne eulérienne** (non fermée) si et seulement si exactement **deux** sommets sont de degré impair. Elle part de l'un et arrive à l'autre.\n\nKönigsberg : quatre sommets de degré impair. C'est impossible.\n\n**Application** : facteur, ramassage des ordures, dessin sans lever le crayon.\n\n## 3. Coloriage\n\n**Colorier** un graphe, c'est donner une couleur à chaque sommet, de sorte que deux sommets **adjacents** aient des couleurs **différentes**.\n\n**Nombre chromatique χ** : nombre minimal de couleurs.\n\n- χ ≥ ordre du plus grand sous-graphe **complet**\n- χ ≤ **degré maximal + 1**\n\n## 4. Algorithme de Welsh-Powell\n\n1. Ranger les sommets par **degré décroissant**.\n2. Prendre une couleur, colorier le premier sommet non colorié.\n3. Colorier avec la même couleur, dans l'ordre de la liste, tous les sommets **non adjacents** aux sommets déjà coloriés de cette couleur.\n4. Changer de couleur, recommencer.\n\nL'algorithme donne un coloriage correct, pas toujours le meilleur.\n\n## 5. Exemple : organiser des examens\n\nUne arête relie deux matières qui ont des candidats communs : elles ne peuvent pas avoir lieu en même temps.\n\n![Graphe d'incompatibilité entre six examens, colorié avec trois couleurs](/cours/maths-tle-cd/graphe.svg)\n\nArêtes : M-P, M-S, P-S, M-F, F-A, A-H, S-H, P-A. Degrés : M 3, P 3, S 3, A 3, F 2, H 2. Somme : 16 = 2 × 8.\n\n- couleur 1 : **M, A** ; couleur 2 : **P, F, H** ; couleur 3 : **S**\n\nM, P, S forment un triangle, donc χ ≥ 3. **χ = 3** : trois créneaux suffisent.\n\n## À retenir\n\n- Somme des degrés = 2 × nombre d'arêtes.\n- 0 sommet impair : cycle eulérien ; 2 : chaîne ; plus : rien.",
+      "exercises": [
+        {
+          "title": "Poignées de main",
+          "statement": "Cinq amis se serrent tous la main. Combien de poignées ? Donne le degré de chaque sommet. Peut-on dessiner ce graphe sans lever le crayon ?",
+          "hint": "K₅.",
+          "solution": "10 arêtes, degrés 4, tous pairs : oui, et l'on revient au point de départ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Possible ?",
+          "statement": "Existe-t-il un groupe de 7 personnes où chacune en connaît exactement 3 ?",
+          "hint": "Somme des degrés.",
+          "solution": "7 × 3 = 21 est impair, alors que la somme des degrés doit être paire : impossible.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les produits chimiques",
+          "statement": "Six produits A à F. Ne doivent pas être rangés ensemble : A-B, A-C, B-C, C-D, D-E, E-F, D-F. Combien d'armoires faut-il au minimum ?",
+          "hint": "Degrés : C 3, D 3.",
+          "solution": "Ordre : C, D, A, B, E, F. Couleur 1 : C, E. Couleur 2 : D, A. Couleur 3 : B, F. Trois couleurs suffisent, et A, B, C forment un triangle : trois armoires.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 29,
+      "title": "PGCD, Bézout et Gauss",
+      "theme": "Arithmétique",
+      "summary": "L'algorithme d'Euclide et ses conséquences.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nAvec un seau de 5 L et un seau de 3 L, peux-tu mesurer exactement 1 L ? Oui : 2 × 3 − 5 = 1. C'est le **théorème de Bézout** à la pompe du village.\n\n## 1. PGCD et algorithme d'Euclide\n\nSi a = bq + r, alors **PGCD(a, b) = PGCD(b, r)**. On recommence ; le PGCD est le **dernier reste non nul**.\n\n**PGCD(252, 198)**\n\n- 252 = 198 × 1 + 54\n- 198 = 54 × 3 + 36\n- 54 = 36 × 1 + **18**\n- 36 = 18 × 2 + 0\n\nPGCD = **18**.\n\n**PPCM** : **PGCD(a, b) × PPCM(a, b) = |ab|**. Ici : 252 × 198/18 = 2 772.\n\nSi d = PGCD(a, b), on écrit a = da' et b = db' avec a' et b' **premiers entre eux**.\n\n## 2. Théorème de Bézout\n\n- Il existe des entiers u et v tels que **au + bv = PGCD(a, b)**.\n- **a et b sont premiers entre eux si et seulement si il existe u et v tels que au + bv = 1.**\n\n**Trouver u et v** : on remonte l'algorithme.\n\n18 = 54 − 36 = 54 − (198 − 3 × 54) = 4 × 54 − 198 = 4 × (252 − 198) − 198 = **4 × 252 − 5 × 198**.\n\n## 3. Théorème de Gauss\n\n**Si a divise bc et si a est premier avec b, alors a divise c.**\n\n**Conséquences**\n\n- Si b et c, premiers entre eux, divisent n, alors **bc divise n**.\n- Si un nombre **premier** p divise ab, alors p divise a ou p divise b.\n\nPour prouver que 12 divise n, il suffit de prouver que 3 et 4 le divisent.\n\n## 4. Nombres premiers\n\n**Test** : n > 1 est premier s'il n'est divisible par aucun nombre premier p tel que **p² ≤ n**.\n\n223 : √223 < 15. Il n'est divisible ni par 2, 3, 5, 7, 11, ni par 13 : il est **premier**.\n\nIl existe une **infinité** de nombres premiers. **Preuve d'Euclide** : s'il n'y en avait qu'un nombre fini p₁, …, pₙ, le nombre p₁p₂…pₙ + 1 ne serait divisible par aucun d'eux. Contradiction.\n\n**Décomposition** : tout entier n > 1 est un produit de nombres premiers, de façon unique à l'ordre près. Si n = p^α × q^β, il a **(α + 1)(β + 1)** diviseurs positifs.\n\n## 5. Base 2\n\nOn calcule comme en base 10, avec 1 + 1 = 10.\n\n**101 × 11** : 101 + 1010 = **1111**, soit 5 × 3 = 15.\n\n## À retenir\n\n- PGCD : dernier reste non nul.\n- Bézout : au + bv = 1. Gauss : diviser un produit.",
+      "exercises": [
+        {
+          "title": "Euclide",
+          "statement": "Calcule PGCD(462, 195) et PPCM(462, 195).",
+          "hint": "462 = 195 × 2 + 72.",
+          "solution": "195 = 72 × 2 + 51 ; 72 = 51 + 21 ; 51 = 21 × 2 + 9 ; 21 = 9 × 2 + 3 ; 9 = 3 × 3. PGCD 3. PPCM = 462 × 195/3 = 30 030.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Toujours premiers entre eux",
+          "statement": "Montre que n et n + 1 sont premiers entre eux, puis que 2n + 1 et 3n + 2 le sont aussi.",
+          "hint": "Trouve une combinaison égale à 1.",
+          "solution": "(n + 1) − n = 1. 2(3n + 2) − 3(2n + 1) = 1. D'après Bézout, ils sont premiers entre eux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver a et b",
+          "statement": "Trouve les entiers naturels a ≤ b tels que PGCD(a, b) = 12 et a + b = 96.",
+          "hint": "a = 12a', b = 12b'.",
+          "solution": "a' + b' = 8 avec a' et b' premiers entre eux : (1 ; 7) et (3 ; 5). Donc (12 ; 84) et (36 ; 60).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 30,
+      "title": "Équations diophantiennes et ℤ/nℤ",
+      "theme": "Arithmétique",
+      "summary": "Solutions entières, systèmes de congruences et cryptage.",
+      "durationMinutes": 420,
+      "content": "## Pour commencer\n\nTu as des pièces de 50 et des billets de 500, 1 000… Payer exactement une somme, c'est résoudre une équation dont les solutions sont des **entiers**.\n\n## 1. ax + by = c dans ℤ²\n\n**Existence.** Il y a des solutions si et seulement si **PGCD(a, b) divise c**.\n\n**Méthode**\n\n1. Simplifier par le PGCD.\n2. Trouver une **solution particulière** (x₀ ; y₀), à vue ou par Bézout.\n3. Soustraire les deux égalités et utiliser **Gauss**.\n4. Vérifier la réciproque.\n\n**7x − 5y = 3.** Particulière : (4 ; 5), car 28 − 25 = 3. Donc 7(x − 4) = 5(y − 5). 5 divise 7(x − 4) et 5 est premier avec 7 : 5 divise x − 4.\n\n**S = {(4 + 5k ; 5 + 7k), k ∈ ℤ}**\n\n## 2. Système de congruences\n\n**x ≡ 2 [5] et x ≡ 3 [7].**\n\nx = 5a + 2 = 7b + 3 : 5a − 7b = 1. Particulière : a = 3, b = 2. x₀ = 17.\n\nComme 5 et 7 sont premiers entre eux : **x ≡ 17 [35]**.\n\n## 3. L'anneau ℤ/nℤ\n\nC'est l'ensemble des **classes** modulo n : {0, 1, …, n − 1}, avec l'addition et la multiplication modulo n.\n\n**Dans ℤ/6ℤ** : 4 + 5 = 3 ; **2 × 3 = 0** ! Un produit peut être nul sans qu'aucun facteur le soit.\n\n**Inversible.** a est inversible dans ℤ/nℤ si et seulement si **PGCD(a, n) = 1** (Bézout).\n\nSi **p est premier**, tous les éléments non nuls de ℤ/pℤ sont inversibles, et un produit nul entraîne un facteur nul.\n\n**Équation 3x = 4 dans ℤ/7ℤ.** L'inverse de 3 est 5 (3 × 5 = 15 = 1). x = 5 × 4 = 20 = **6**. Vérification : 3 × 6 = 18 = 4.\n\nPour une équation du second degré, on peut dresser le tableau des carrés.\n\n## 4. Coder un message\n\n**Chiffrement affine** : chaque lettre devient un nombre x de 0 (A) à 25 (Z), puis y ≡ 7x + 3 [26].\n\nOn peut décoder, car 7 est premier avec 26. L'inverse de 7 est **15** (7 × 15 = 105 = 4 × 26 + 1). Donc **x ≡ 15(y − 3) [26]**.\n\nLa sécurité des paiements sur Internet repose sur la même arithmétique, avec des nombres premiers de plusieurs centaines de chiffres.\n\n## 5. Un problème concret\n\nDes livres coûtent 11 et des cahiers 8 (en centaines de FCFA). On a dépensé 79. 11x + 8y = 79 : solutions (5 + 8k ; 3 − 11k). Avec x ≥ 0 et y ≥ 0 : k = 0 seulement. **5 livres et 3 cahiers.**\n\n## À retenir\n\n- ax + by = c : le PGCD doit diviser c.\n- a est inversible modulo n si PGCD(a, n) = 1.",
+      "exercises": [
+        {
+          "title": "Existe-t-il des solutions ?",
+          "statement": "a) 12x + 18y = 5 ; b) 12x + 18y = 30 ; c) 9x + 4y = 1.",
+          "hint": "PGCD.",
+          "solution": "a) Non (6 ne divise pas 5) ; b) oui ; c) oui, par exemple (1 ; −2).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "Résous 13x + 5y = 2 dans ℤ².",
+          "hint": "13 × 2 − 5 × 5 = 1.",
+          "solution": "Particulière : (4 ; −10). S = {(4 + 5k ; −10 − 13k), k ∈ ℤ}.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le panier d'œufs",
+          "statement": "Une vendeuse compte ses œufs : par 6, il en reste 1 ; par 11, il en reste 4. Elle en a entre 200 et 260. Combien ?",
+          "hint": "x ≡ 1 [6] et x ≡ 4 [11].",
+          "solution": "6a − 11b = 3 : a = 6, b = 3, x₀ = 37. x ≡ 37 [66] : 37, 103, 169, 235, 301… Réponse : 235.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 31,
+      "title": "Courbes paramétrées",
+      "theme": "Analyse",
+      "summary": "Trajectoires décrites par deux fonctions du temps.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUne mouche vole dans ta chambre. Sa trajectoire se croise, revient, tourne : aucune fonction y = f(x) ne peut la décrire. Il faut **deux** fonctions du temps : x(t) et y(t).\n\n## 1. Définition\n\nLa **courbe paramétrée** est l'ensemble des points **M(t)** de coordonnées **(f(t) ; g(t))**, pour t ∈ I.\n\n**Vecteur dérivé** : (f'(t) ; g'(t)). C'est le vecteur **vitesse** en physique.\n\n- S'il n'est pas nul, il dirige la **tangente** en M(t).\n  - f'(t) = 0, g'(t) ≠ 0 : tangente **verticale**\n  - g'(t) = 0, f'(t) ≠ 0 : tangente **horizontale**\n- Si f'(t₀) = g'(t₀) = 0 : **point singulier**. On étudie la limite de [g(t) − g(t₀)]/[f(t) − f(t₀)] : c'est la pente de la tangente.\n\n## 2. Réduire l'étude\n\n- **Période commune T** : un intervalle de longueur T suffit.\n- f et g paires : la courbe est parcourue deux fois.\n- **f paire, g impaire** : symétrie par rapport à **(Ox)**.\n- f impaire, g paire : par rapport à **(Oy)**.\n- f et g impaires : par rapport à **O**.\n\n## 3. Branches infinies\n\n- x → x₀ fini, y → ±∞ : asymptote verticale x = x₀.\n- x → ±∞, y → y₀ : asymptote horizontale.\n- les deux infinis : on étudie **y/x**, puis y − ax.\n\n## 4. Exemple : x = 2cos t, y = sin 2t\n\n1. Période 2π. x paire, y impaire : symétrie par rapport à (Ox), étude sur [0 ; π]. De plus M(π − t) = (−x ; −y) : symétrie de centre O, étude sur **[0 ; π/2]**.\n2. x' = −2 sin t ≤ 0 : x décroît de 2 à 0.\n3. y' = 2cos 2t : y croît de 0 à 1 sur [0 ; π/4], puis décroît de 1 à 0.\n4. Points remarquables :\n   - t = 0 : (2 ; 0), vecteur (0 ; 2), tangente verticale\n   - t = π/4 : (√2 ; 1), tangente horizontale\n   - t = π/2 : (0 ; 0), vecteur (−2 ; −2), tangente de pente 1\n\n![Courbe de Lissajous en forme de huit](/cours/maths-tle-cd/lissajous.svg)\n\nOn obtient un **huit** couché : une **courbe de Lissajous**. On en voit sur les oscilloscopes.\n\n## 5. Le tableau de variations conjoint\n\nIl contient, sur le même t : signe de f'(t), variations de f, variations de g, signe de g'(t). On lit ensuite le trajet du point : « à gauche et vers le haut », etc.\n\n## 6. Éliminer le paramètre\n\n- x = a cos t, y = b sin t : ellipse.\n- x = t², y = 2t : y² = 4x, parabole.\n\nL'équation cartésienne donne la courbe, mais perd l'information sur le **temps**.\n\n## À retenir\n\n- Vecteur dérivé : direction de la tangente.\n- Parité et période : on réduit l'intervalle d'étude.",
+      "exercises": [
+        {
+          "title": "Éliminer t",
+          "statement": "Trouve une équation cartésienne : a) x = t − 1, y = t² ; b) x = 3cos t, y = 3 sin t.",
+          "hint": "t = x + 1.",
+          "solution": "a) y = (x + 1)² ; b) x² + y² = 9.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Point singulier",
+          "statement": "x = t², y = t³. Étudie les symétries et le point t = 0.",
+          "hint": "y/x = t.",
+          "solution": "x paire, y impaire : symétrie d'axe (Ox). En t = 0, vecteur dérivé nul : point singulier O. y/x = t → 0 : tangente horizontale. La courbe forme une pointe (point de rebroussement).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La cycloïde",
+          "statement": "Un point d'une roue de rayon 1 suit x = t − sin t, y = 1 − cos t. Étudie sur [0 ; 2π] : variations, hauteur maximale, tangentes.",
+          "hint": "x' = 1 − cos t = y.",
+          "solution": "x' ≥ 0 : x croît de 0 à 2π. y' = sin t : y monte de 0 à 2 sur [0 ; π], puis redescend. En t = π : point (π ; 2), tangente horizontale. En t = 0 : point singulier, y/x → +∞, tangente verticale. La courbe est une arche.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

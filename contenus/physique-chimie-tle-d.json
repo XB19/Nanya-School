@@ -1,0 +1,724 @@
+{
+  "course": {
+    "title": "Physique-Chimie Terminale D",
+    "subjectCode": "PC",
+    "levelCode": "TLE",
+    "series": "D",
+    "description": "Cours complet de Terminale, série D, construit sur le programme officiel de physique-chimie : 23 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Cinématique du point",
+      "theme": "Mécanique",
+      "summary": "Position, vitesse, accélération et mouvements usuels.",
+      "durationMinutes": 450,
+      "content": "## Pour commencer\n\nUn zémidjan démarre, roule, freine. Son compteur donne la vitesse, mais pas la **variation** de vitesse. C'est pourtant elle que tu sens dans ton dos : l'**accélération**.\n\n## 1. Les grandeurs\n\nDans un repère (O, i, j, k), un point M a pour coordonnées x(t), y(t), z(t) : ce sont les **équations horaires**.\n\n- **Vecteur position** : vecteur OM = x i + y j + z k\n- **Vecteur vitesse** : sa dérivée, **(x' ; y' ; z')**, en m/s. Il est **tangent** à la trajectoire, dans le sens du mouvement.\n- **Vecteur accélération** : dérivée de la vitesse, **(x'' ; y'' ; z'')**, en **m/s²**\n\n**Repère de Frenet** (mouvement courbe) : **a_T = dv/dt** (tangentielle) et **a_N = v²/R** (normale, vers l'intérieur du virage).\n\n**Accéléré** : vecteur a · vecteur v > 0. **Retardé** : < 0. **Uniforme** : = 0.\n\n## 2. Mouvements rectilignes\n\n**Uniforme** : a = 0 ; v constante ; **x = vt + x₀**\n\n**Uniformément varié** : a constante\n\n- **v = at + v₀**\n- **x = ½at² + v₀t + x₀**\n- **v² − v₀² = 2a(x − x₀)**\n\n**Exemple.** Une voiture passe de 0 à 90 km/h (25 m/s) en 10 s. a = 2,5 m/s². Distance : ½ × 2,5 × 100 = **125 m**.\n\n**Sinusoïdal** : **x = X_m cos(ωt + φ)**\n\n- X_m : amplitude ; ω : pulsation (rad/s) ; φ : phase à l'origine\n- **T = 2π/ω** ; f = 1/T\n- v = −ωX_m sin(ωt + φ) ; **a = −ω²x**\n- vitesse maximale : ωX_m, au passage en O\n\n## 3. Mouvements circulaires\n\nAbscisse angulaire θ ; vitesse angulaire ω = θ' ; accélération angulaire θ''.\n\n**s = Rθ ; v = Rω ; a_T = Rθ'' ; a_N = Rω² = v²/R**\n\n**Uniforme** : θ = ωt + θ₀. a_T = 0, mais **a_N = v²/R ≠ 0** : l'accélération est **centripète**. T = 2π/ω.\n\n**Uniformément varié** : θ = ½θ''t² + ω₀t + θ₀ ; ω² − ω₀² = 2θ''(θ − θ₀).\n\n## 4. Méthode : poursuite\n\n1. Choisir **une** origine et **un** instant initial pour tous.\n2. Écrire x₁(t) et x₂(t), en tenant compte des décalages.\n3. Résoudre x₁ = x₂.\n\n## 5. Freinage\n\nOn freine de 20 m/s à 0 avec a = −5 m/s². t = 4 s ; d = (0 − 400)/(−10) = **40 m**. Avec 1 s de réaction : 20 m de plus.\n\n## À retenir\n\n- Vitesse : dérivée de la position. Accélération : dérivée de la vitesse.\n- Circulaire uniforme : accélération v²/R, vers le centre.",
+      "exercises": [
+        {
+          "title": "Équations horaires",
+          "statement": "x = 3t² − 12t + 5 (m, s). Donne v(t), a, l'instant où le mobile s'arrête et la nature du mouvement avant et après.",
+          "hint": "v = 6t − 12.",
+          "solution": "v = 6t − 12 ; a = 6 m/s². Arrêt à t = 2 s. Avant : v < 0, a > 0, uniformément retardé. Après : uniformément accéléré.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Sinusoïdal",
+          "statement": "x = 4cos(10πt) (cm). Donne l'amplitude, la période, la vitesse maximale et l'accélération maximale.",
+          "hint": "ω = 10π.",
+          "solution": "4 cm ; T = 0,2 s ; v_max = 0,04 × 31,4 ≈ 1,26 m/s ; a_max = ω²X_m ≈ 39,5 m/s².",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le car et le retardataire",
+          "statement": "Un car démarre avec une accélération de 1 m/s². Un élève est à 20 m derrière et court à 6 m/s. Rattrape-t-il le car ? Sinon, à quelle distance minimale arrive-t-il ?",
+          "hint": "Distance : 20 + ½t² − 6t.",
+          "solution": "½t² − 6t + 20 = 0 : Δ = 36 − 40 < 0 : non. La distance est minimale à t = 6 s : 20 + 18 − 36 = 2 m.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les lois de Newton",
+      "theme": "Mécanique",
+      "summary": "Théorème du centre d'inertie et applications.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nDans un ascenseur qui démarre vers le haut, tu te sens plus lourd. Pourtant, ta masse n'a pas changé. Newton explique cela en une ligne.\n\n## 1. Référentiel galiléen\n\nC'est un référentiel où un corps soumis à des forces qui se compensent est au repos ou en mouvement rectiligne uniforme (**principe de l'inertie**, 1re loi).\n\n- **Héliocentrique** (Copernic) : très bon pour les planètes.\n- **Géocentrique** : pour les satellites.\n- **Terrestre** (laboratoire) : pour les mouvements courts à la surface.\n\n## 2. Deuxième loi : théorème du centre d'inertie\n\n**Σ vecteur F ext = m × vecteur a_G**\n\nLa somme des forces **extérieures** est égale à la masse multipliée par l'accélération du centre d'inertie.\n\n**Forme générale** (relation fondamentale) : Σ vecteur F = dérivée de la quantité de mouvement vecteur p = m vecteur v.\n\n**Troisième loi** : actions réciproques, vecteur F(A/B) = −vecteur F(B/A).\n\n## 3. Méthode\n\n1. **Système**. 2. **Référentiel** galiléen. 3. **Bilan** des forces, schéma. 4. Loi de Newton, en **vecteurs**. 5. **Projection** sur des axes bien choisis. 6. Calcul et conclusion.\n\n## 4. Exemples\n\n**Ascenseur.** Un homme de 60 kg, accélération 1,5 m/s² vers le haut (g = 9,8). N − mg = ma : N = 60 × 11,3 = **678 N**, contre 588 N à l'arrêt.\n\n**Plan incliné** d'angle α, frottement f :\n\n- (x) : mg sin α − f = ma, donc **a = g sin α − f/m**\n- (y) : R_N = mg cos α\n\nSans frottement, a = g sin α : la masse n'intervient pas.\n\n**Machine d'Atwood.** Deux masses m₁ > m₂ reliées par un fil sur une poulie légère : **a = (m₁ − m₂)g/(m₁ + m₂)**.\n\n## 5. Dans un virage\n\nL'accélération est centripète : v²/R. Il faut une force vers le **centre**.\n\n- **Virage plat** : c'est le frottement des pneus. Sur route mouillée, il diminue : on dérape.\n- **Virage relevé** d'angle α, sans frottement : **tan α = v²/(Rg)**. Pour v = 20 m/s et R = 100 m : tan α = 0,41, α ≈ **22°**.\n- **Pendule conique** : même relation, R = ℓ sin α.\n\n## 6. Théorème de l'énergie cinétique\n\nEn multipliant la loi de Newton par la vitesse, on démontre :\n\n**ΔEc = Σ W(vecteur F)**\n\n- **Énergie** : pour trouver une **vitesse** à partir d'une distance.\n- **Newton** : pour trouver une **accélération**, une durée ou une **force** (tension, réaction).\n\n**Looping** de rayon R. Au sommet : mg + N = mv²/R. Contact si N ≥ 0 : **v² ≥ gR**. Avec l'énergie, la hauteur de départ doit être au moins **2,5 R**.\n\n## À retenir\n\n- Σ F ext = m a : vecteurs d'abord, projection ensuite.\n- Pas de force vers le centre : pas de virage.",
+      "exercises": [
+        {
+          "title": "Traction",
+          "statement": "Une charrette de 80 kg est tirée horizontalement par 150 N, avec 70 N de frottement. Calcule son accélération et sa vitesse après 5 s (départ arrêté).",
+          "hint": "80 N utiles.",
+          "solution": "a = 1 m/s² ; v = 5 m/s.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Plan incliné",
+          "statement": "Un colis de 10 kg glisse sur une pente de 30°, frottement 20 N (g = 9,8). Calcule son accélération, puis sa vitesse après 4 m (départ arrêté). Vérifie avec l'énergie.",
+          "hint": "a = 4,9 − 2.",
+          "solution": "a = 2,9 m/s² ; v² = 2 × 2,9 × 4 = 23,2, v ≈ 4,8 m/s. Énergie : ½mv² = 10 × 9,8 × 2 − 20 × 4 = 116 J, v² = 23,2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Atwood",
+          "statement": "Deux masses de 300 g et 200 g sont reliées par un fil sur une poulie légère (g = 9,8). Calcule l'accélération, la tension et la durée pour descendre de 1 m.",
+          "hint": "T = m₂(g + a).",
+          "solution": "a = 0,1 × 9,8/0,5 = 1,96 m/s². T = 0,2 × 11,76 ≈ 2,35 N. t = √(2/1,96) ≈ 1,01 s.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Gravitation et satellites",
+      "theme": "Mécanique",
+      "summary": "De la pomme à la Station spatiale.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nPourquoi un satellite ne tombe-t-il pas ? Réponse surprenante : il **tombe** sans cesse… mais il va si vite qu'il rate toujours la Terre !\n\n## 1. La loi de gravitation\n\nDeux corps ponctuels (ou sphériques et homogènes) de masses m et m', dont les centres sont distants de d :\n\n**F = G m m'/d²**, G = 6,67 × 10⁻¹¹ N·m²·kg⁻²\n\n**Champ de gravitation** créé par la Terre (masse M, rayon R) à l'altitude h, avec r = R + h :\n\n**g(h) = GM/(R + h)² = g₀ R²/(R + h)²**\n\ng₀ = GM/R² ≈ 9,8 N/kg. À h = R : g₀/4.\n\n## 2. Mouvement d'un satellite\n\nUn satellite soumis à la seule gravitation, sur une orbite circulaire : l'accélération est dirigée vers le centre, donc a_T = 0 : le mouvement est **uniforme**.\n\nGMm/r² = mv²/r, d'où :\n\n- **v = √(GM/r)**\n- **T = 2πr/v = 2π√(r³/GM)**\n\nv et T ne dépendent **pas** de la masse du satellite. Plus il est haut, plus il est **lent**.\n\n**Exemple.** Station spatiale, h = 400 km : r = 6,78 × 10⁶ m, GM = 3,98 × 10¹⁴. v ≈ **7,7 km/s**, T ≈ **93 min**.\n\n## 3. Lois de Kepler\n\n1. Les planètes décrivent des **ellipses** dont le Soleil occupe un foyer.\n2. Le rayon Soleil-planète balaie des aires égales en des temps égaux.\n3. **T²/r³ = 4π²/(GM)** : même valeur pour tous les corps qui tournent autour du **même** astre.\n\nElle permet de **peser** un astre : M = 4π²r³/(GT²).\n\n## 4. Le satellite géostationnaire\n\nIl reste **au-dessus du même point** de la Terre.\n\n- orbite **circulaire**, dans le plan de l'**équateur**\n- même sens que la rotation terrestre\n- **T = 86 164 s** (un jour sidéral)\n\nr ≈ 42 200 km, h ≈ **35 800 km**, v ≈ 3,1 km/s. Télévision, météo, télécommunications.\n\n## 5. Énergie mécanique\n\nEn prenant Ep = 0 à l'infini :\n\n- **Ep = −GMm/r**\n- Ec = ½mv² = GMm/(2r)\n- **E = Ec + Ep = −GMm/(2r)** = −Ec\n\nE est négative : le satellite est **lié**. S'il perd de l'énergie par frottement dans la haute atmosphère, r diminue… et sa vitesse **augmente**.\n\n**Vitesse de libération** : E = 0 à la surface : **v = √(2GM/R) ≈ 11,2 km/s**.\n\n## 6. L'impesanteur\n\nDans la Station, g vaut encore environ 8,7 N/kg. Les astronautes flottent parce qu'ils sont en **chute libre avec** leur vaisseau.\n\n## À retenir\n\n- v = √(GM/r) ; T²/r³ constant.\n- Géostationnaire : équateur, 35 800 km, un jour.",
+      "exercises": [
+        {
+          "title": "Comparer",
+          "statement": "Un satellite A est à 7 000 km du centre de la Terre, B à 28 000 km. Compare leurs vitesses et leurs périodes.",
+          "hint": "r est multiplié par 4.",
+          "solution": "v_B = v_A/2 ; T_B = 8 T_A (4^(3/2) = 8).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Peser la Terre",
+          "statement": "La Lune tourne à 3,84 × 10⁸ m de la Terre en 27,3 jours. Calcule la masse de la Terre.",
+          "hint": "T = 2,36 × 10⁶ s.",
+          "solution": "M = 4π² × (3,84 × 10⁸)³ ÷ (6,67 × 10⁻¹¹ × (2,36 × 10⁶)²) ≈ 6,0 × 10²⁴ kg.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Changer d'orbite",
+          "statement": "Un satellite de 500 kg passe de r₁ = 7 000 km à r₂ = 14 000 km. Quelle énergie faut-il fournir ? Sa vitesse augmente-t-elle ? (GM = 3,98 × 10¹⁴)",
+          "hint": "E = −GMm/(2r).",
+          "solution": "E₁ = −1,42 × 10¹⁰ J, E₂ = −0,71 × 10¹⁰ J. ΔE = 7,1 × 10⁹ J. Sa vitesse diminue pourtant (7,5 à 5,3 km/s) : l'énergie sert à gagner de l'altitude.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Mouvement d'un projectile",
+      "theme": "Mécanique",
+      "summary": "Équations horaires, portée, flèche et parabole de sûreté.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nUn coup franc, un jet d'eau, une pierre lancée : la même courbe à chaque fois. Galilée l'a découverte : la **parabole**.\n\n## 1. Conditions\n\nCorps soumis à son **poids seul** (frottements négligés), dans un champ de pesanteur **uniforme**.\n\nNewton : m vecteur a = m vecteur g, donc **vecteur a = vecteur g** : la masse ne compte pas.\n\n## 2. Équations horaires\n\nRepère : O au point de lancer, (Ox) horizontal, (Oy) vertical **vers le haut**. Vitesse initiale v₀, angle α avec l'horizontale.\n\n- a_x = 0 ; a_y = −g\n- v_x = v₀ cos α ; v_y = −gt + v₀ sin α\n- **x = (v₀ cos α)t ; y = −½gt² + (v₀ sin α)t**\n\nLe mouvement est **plan**. Il est uniforme horizontalement, uniformément varié verticalement.\n\n## 3. Trajectoire\n\nOn élimine t = x/(v₀ cos α) :\n\n**y = −g x²/(2v₀² cos²α) + x tan α** — une **parabole**\n\n![Trajectoire d'un projectile : flèche et portée](/cours/physique-chimie-tle-cd/projectile.svg)\n\n## 4. Points particuliers\n\n**Flèche** (sommet) : v_y = 0. t_S = v₀ sin α/g. **h = v₀² sin²α/(2g)**\n\n**Portée** (y = 0, sol horizontal) : **d = v₀² sin 2α/g**. Maximale pour **α = 45°**. Deux angles complémentaires donnent la même portée.\n\n**Durée du vol** : 2v₀ sin α/g.\n\n**Exemple.** v₀ = 20 m/s, α = 45°, g = 9,8. h ≈ 10,2 m ; d ≈ 40,8 m ; durée ≈ 2,9 s.\n\n## 5. Parabole de sûreté\n\nv₀ est fixe, α varie. L'ensemble des points que l'on peut atteindre est limité par la courbe :\n\n**y = v₀²/(2g) − g x²/(2v₀²)**\n\n- à l'**intérieur** : deux angles de tir possibles\n- **sur** la parabole : un seul\n- à l'**extérieur** : hors d'atteinte. On y est en **sécurité**.\n\n**D'où vient-elle ?** On écrit 1/cos²α = 1 + tan²α et l'on obtient une équation du second degré en tan α, dont on étudie le discriminant.\n\n## 6. Lancer horizontal, d'une hauteur H\n\nα = 0 : x = v₀t ; y = −½gt². Durée de chute **√(2H/g)** : la **même** que pour une chute sans vitesse.\n\n## 7. Vitesse en un point\n\nPar l'énergie : **v² = v₀² − 2gy**. Elle ne dépend que de l'altitude.\n\n## À retenir\n\n- Accélération = g, toujours vers le bas, même au sommet.\n- Portée maximale à 45° sur sol horizontal.",
+      "exercises": [
+        {
+          "title": "Au sommet",
+          "statement": "Une balle est lancée à 15 m/s avec un angle de 60°. Quelle est sa vitesse au sommet ? Son accélération ?",
+          "hint": "v_y = 0.",
+          "solution": "15 × cos 60° = 7,5 m/s, horizontale. Accélération : 9,8 m/s² vers le bas.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Du haut d'un pont",
+          "statement": "On lance horizontalement une pierre à 15 m/s, d'un pont de 45 m (g = 9,8). Donne la durée de chute, la distance horizontale et la vitesse à l'arrivée.",
+          "hint": "√(2H/g).",
+          "solution": "3,03 s ; 45,5 m ; v = √(225 + 882) ≈ 33,3 m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Penalty",
+          "statement": "Le ballon est à 11 m du but, haut de 2,44 m. Il part à 22 m/s avec un angle de 30°. Le but est-il marqué ? Et avec 10° (cos² = 0,970 ; tan = 0,176) ?",
+          "hint": "Calcule y pour x = 11.",
+          "solution": "30° : y = −1,63 + 6,35 = 4,72 m : au-dessus. 10° : y = −9,8 × 121/(2 × 484 × 0,970) + 1,94 = −1,26 + 1,94 = 0,68 m : le ballon est cadré.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Particule chargée dans un champ électrique",
+      "theme": "Mécanique",
+      "summary": "Accélérer et dévier avec une tension.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nDans une imprimante à jet d'encre ou un oscilloscope, des particules chargées sont guidées avec précision par des **plaques** électrisées. Le calcul ressemble beaucoup à celui du projectile !\n\n## 1. La force\n\nEntre deux plaques distantes de d, sous la tension U : **E = U/d**, champ uniforme.\n\n**vecteur F = q vecteur E**, donc **vecteur a = (q/m) vecteur E**, constante.\n\nLe **poids** est négligeable pour une particule : on le vérifie en comparant mg et |q|E.\n\n## 2. Vitesse parallèle au champ\n\nMouvement **rectiligne uniformément varié**.\n\n**Canon à électrons** : départ sans vitesse, tension U₀ : ½mv₀² = |q|U₀, **v₀ = √(2|q|U₀/m)**.\n\n## 3. Vitesse perpendiculaire au champ\n\nLa particule entre en O avec v₀ selon (Ox) ; le champ est selon (Oy).\n\n- x = v₀t ; y = ½(qE/m)t²\n- **y = qE x²/(2m v₀²)** : arc de **parabole** entre les plaques\n\n![Déviation d'un électron entre deux plaques](/cours/physique-chimie-tle-cd/deflexion.svg)\n\nUne charge négative est attirée par la plaque **positive**.\n\n**À la sortie** (x = ℓ, longueur des plaques) :\n\n- déviation : **y_S = qEℓ²/(2mv₀²)**\n- angle : **tan α = qEℓ/(mv₀²)**\n\nLa particule sort si |y_S| < d/2 (entrée au milieu).\n\n## 4. Après les plaques\n\nPlus de force : mouvement **rectiligne uniforme**. La droite semble venir du **milieu** des plaques.\n\n**Déflexion électrique** sur un écran à la distance D du milieu :\n\n**Y = D tan α = q U ℓ D/(m d v₀²)**\n\n**Y est proportionnelle à U** : c'est le principe de l'**oscilloscope**. L'écran mesure des tensions.\n\n## 5. Exemple numérique\n\nÉlectron, v₀ = 2 × 10⁷ m/s, E = 10⁴ V/m, ℓ = 5 cm, D = 20 cm.\n\n- a = 1,6 × 10⁻¹⁹ × 10⁴/(9,1 × 10⁻³¹) ≈ 1,76 × 10¹⁵ m/s²\n- durée de traversée : 2,5 × 10⁻⁹ s\n- y_S ≈ **5,5 mm** ; tan α ≈ 0,22 ; Y ≈ **4,4 cm**\n\n## 6. Comparer au projectile\n\n- Projectile : a = g, la même pour tous.\n- Particule : a = qE/m, qui dépend de **q/m**. J. J. Thomson a ainsi découvert l'électron en 1897.\n\n## 7. Applications\n\nOscilloscope, imprimante à jet d'encre, tri de particules, dépoussiérage des fumées.\n\n## À retenir\n\n- Entre les plaques : parabole. Dehors : ligne droite.\n- Y est proportionnelle à la tension.",
+      "exercises": [
+        {
+          "title": "Vers où ?",
+          "statement": "Un proton et un électron entrent horizontalement entre deux plaques, la plaque + en haut. Vers où sont-ils déviés ? Lequel l'est le plus, à vitesse égale ?",
+          "hint": "q/m.",
+          "solution": "Proton vers le bas, électron vers le haut. L'électron est bien plus dévié, car sa masse est environ 1 836 fois plus petite.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Canon",
+          "statement": "Quelle tension faut-il pour donner à un électron une vitesse de 10⁷ m/s ?",
+          "hint": "U = mv²/(2e).",
+          "solution": "9,1 × 10⁻³¹ × 10¹⁴/(3,2 × 10⁻¹⁹) ≈ 284 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Limite de sortie",
+          "statement": "Un électron accéléré sous U₀ = 1 000 V entre au milieu de plaques de longueur 6 cm, distantes de 2 cm. Quelle tension U maximale permet sa sortie ?",
+          "hint": "y_S = Uℓ²/(4dU₀).",
+          "solution": "Uℓ²/(4dU₀) < d/2 : U < 2d²U₀/ℓ² = 2 × 4 × 1 000/36 ≈ 222 V.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Oscillateurs mécaniques",
+      "theme": "Mécanique",
+      "summary": "Équation différentielle et période propre.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nSuspends un sac à un élastique et tire un peu : il monte, descend, remonte, toujours **au même rythme**. Pourquoi ce rythme ne dépend-il pas de la force avec laquelle tu tires ?\n\n## 1. Pendule élastique horizontal\n\nSolide de masse m, ressort de raideur k, sans frottement. x : écart à l'équilibre.\n\nForces : poids, réaction (se compensent), tension **T = −kx i**.\n\nNewton : m x'' = −kx, soit\n\n**x'' + (k/m)x = 0**\n\nSolution : **x = X_m cos(ω₀t + φ)**, avec\n\n**ω₀ = √(k/m)** et **T₀ = 2π√(m/k)**\n\nT₀ ne dépend **pas** de l'amplitude.\n\n**Exemple.** m = 200 g, k = 20 N/m : T₀ = 2π√0,01 ≈ **0,63 s**.\n\n**Conditions initiales.** Lâché sans vitesse en X₀ : x = X₀ cos ω₀t.\n\n## 2. Ressort vertical\n\nÀ l'équilibre : mg = kΔℓ₀, allongement **Δℓ₀ = mg/k**.\n\nEn écartant de x à partir de l'**équilibre** : mg − k(Δℓ₀ + x) = mx'' donne la **même** équation x'' + (k/m)x = 0. Même période.\n\n## 3. Sur un plan incliné\n\nÉquilibre : mg sin α = kΔℓ₀. L'équation est encore **la même**.\n\n## 4. Méthode énergétique\n\nE = ½mx'² + ½kx² est constante. On dérive : m x' x'' + k x x' = 0, donc x'' + (k/m)x = 0. C'est rapide, et il n'y a pas de projection.\n\n## 5. Applications\n\nSuspension de voiture, montre à quartz, sismographe, mesure d'une masse par la période (astronautes en impesanteur).\n\n## À retenir\n\n- x'' + ω₀²x = 0 : mouvement sinusoïdal, T₀ = 2π/ω₀.\n- Ressort : T₀ = 2π√(m/k).",
+      "exercises": [
+        {
+          "title": "Période",
+          "statement": "Que devient T₀ si : a) m est multipliée par 4 ; b) k est multipliée par 4 ; c) l'amplitude double ?",
+          "hint": "√(m/k).",
+          "solution": "a) × 2 ; b) ÷ 2 ; c) inchangée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ressort vertical",
+          "statement": "Un solide de 250 g allonge un ressort de 5 cm (g = 9,8). Calcule k et T₀. On l'écarte de 2 cm vers le bas et on le lâche : écris x(t).",
+          "hint": "k = mg/Δℓ₀.",
+          "solution": "k = 49 N/m ; ω₀ = 14 rad/s ; T₀ ≈ 0,45 s. x = 2cos(14t) en cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conditions initiales",
+          "statement": "Un pendule élastique a ω₀ = 10 rad/s. À t = 0, x = 3 cm et v = +0,4 m/s. Trouve X_m et φ.",
+          "hint": "x = A cos ω₀t + B sin ω₀t.",
+          "solution": "A = 3 cm ; B = v₀/ω₀ = 4 cm. X_m = 5 cm. cos φ = 0,6 et sin φ = −0,8 : φ ≈ −0,93 rad.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Énergie des oscillateurs, amortissement et résonance",
+      "theme": "Mécanique",
+      "summary": "Échanges d'énergie et oscillations forcées.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nEn 1940, le pont de Tacoma, aux États-Unis, se met à se tordre sous un vent régulier, puis s'écroule. Un oscillateur qu'on pousse au bon rythme peut devenir incontrôlable.\n\n## 1. Énergie potentielle élastique\n\n**Ep = ½k x²** (ressort de déformation x)\n\n**Travail de la tension** de x₁ à x₂ : **W = ½k x₁² − ½k x₂²**.\n\n## 2. Énergie mécanique\n\nPendule élastique horizontal, sans frottement :\n\n**E = ½m v² + ½k x² = ½k X_m² = ½m v_max²**\n\n- aux extrémités : Ec = 0, Ep maximale\n- en O : Ep = 0, Ec maximale\n\n![Énergies d'un oscillateur en fonction de x](/cours/physique-chimie-tle-cd/energie-osc.svg)\n\nE est proportionnelle au **carré** de l'amplitude.\n\n**Exemple.** k = 50 N/m, X_m = 4 cm : E = 0,04 J. Pour m = 0,2 kg : v_max = √(2E/m) ≈ 0,63 m/s. Vitesse en x = 2 cm : ½mv² = 0,04 − 0,01 = 0,03 J, v ≈ 0,55 m/s.\n\n## 3. Retrouver l'équation du mouvement\n\nSi E est constante, **dE/dt = 0**. Pour un ressort vertical ou incliné, on prend x à partir de l'équilibre : les termes du poids se simplifient et l'on retrouve x'' + (k/m)x = 0.\n\n## À retenir\n\n- E = ½kX_m² ; Ec et Ep s'échangent sans cesse.\n- Le frottement transforme E en chaleur.",
+      "exercises": [
+        {
+          "title": "Amplitude",
+          "statement": "L'amplitude d'un oscillateur est multipliée par 3. Que deviennent E, v_max et T₀ ?",
+          "hint": "E ∝ X_m².",
+          "solution": "E × 9 ; v_max × 3 ; T₀ inchangée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Partage",
+          "statement": "Pour quelle position l'énergie cinétique est-elle égale à l'énergie potentielle ?",
+          "hint": "Ep = E/2.",
+          "solution": "½kx² = ¼kX_m² : x = ±X_m/√2 ≈ ±0,71 X_m.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choc et ressort",
+          "statement": "Une bille de 50 g à 6 m/s s'incruste dans un bloc de 250 g, au repos, attaché à un ressort de raideur 120 N/m. Calcule la compression maximale (sans frottement).",
+          "hint": "D'abord le choc mou.",
+          "solution": "V = 0,3/0,3 = 1 m/s. ½ × 0,3 × 1 = 0,15 J = ½ × 120 × X². X = 0,05 m = 5 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le champ magnétique",
+      "theme": "Électromagnétisme",
+      "summary": "Aimants, Terre et courants.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nBien avant le GPS, les marins trouvaient le nord avec une simple aiguille aimantée. Elle obéit à un champ invisible : celui de la **Terre**.\n\n## 1. Les aimants\n\n- Deux pôles, **nord (N)** et **sud (S)**, inséparables.\n- Pôles de même nom : répulsion ; de noms contraires : attraction.\n\n**Vecteur champ magnétique B** en un point :\n\n- direction : celle d'une petite aiguille aimantée\n- sens : de son pôle **sud vers son pôle nord**\n- valeur : en **teslas (T)**, mesurée au **teslamètre** (sonde de Hall)\n\n**Spectre magnétique** : la limaille de fer dessine les **lignes de champ**. Elles **sortent** du pôle nord et **entrent** par le pôle sud. Dans l'entrefer d'un aimant en **U**, elles sont parallèles : champ **uniforme**.\n\n**Superposition** : vecteur B = vecteur B₁ + vecteur B₂.\n\n## 2. Le champ terrestre\n\nLa Terre se comporte comme un gros aimant. Vecteur B_T a une composante **horizontale B_h** et une composante verticale. L'angle avec l'horizontale est l'**inclinaison** ; l'angle entre nord magnétique et nord géographique, la **déclinaison**.\n\nUne boussole horizontale s'aligne sur **B_h**, de l'ordre de **3 × 10⁻⁵ T** dans notre région.\n\n## 3. Champ des courants\n\n**Expérience d'Oersted (1820)** : un courant dévie une boussole. Tout courant crée un champ magnétique.\n\n**Solénoïde** (longue bobine de longueur ℓ, N spires) : à l'intérieur, champ **uniforme**, parallèle à l'axe :\n\n**B = µ₀ n I**, avec **n = N/ℓ** spires par mètre et µ₀ = 4π × 10⁻⁷ T·m/A\n\n![Champ magnétique d'un solénoïde](/cours/physique-chimie-tle-cd/solenoide.svg)\n\n**Sens : règle de la main droite.** Les doigts s'enroulent dans le sens du courant ; le pouce indique le sens de B, donc la face **nord**.\n\n**Exemple.** n = 1 000 spires/m, I = 2 A : B = 4π × 10⁻⁷ × 1 000 × 2 ≈ **2,5 mT**.\n\nAvec un noyau de **fer doux**, le champ est bien plus grand : c'est l'**électroaimant** (grues, sonnettes, serrures).\n\n## 4. Mesurer B_h\n\nOn place l'axe d'un solénoïde **perpendiculaire** au méridien magnétique, une boussole au centre. Le courant passe : l'aiguille tourne de θ.\n\n**tan θ = B/B_h**\n\n**Exemple.** θ = 45° quand B = 3 × 10⁻⁵ T : B_h = 3 × 10⁻⁵ T.\n\n## À retenir\n\n- B va du nord vers le sud à l'extérieur de l'aimant.\n- Solénoïde : B = µ₀nI, uniforme à l'intérieur.",
+      "exercises": [
+        {
+          "title": "Solénoïde",
+          "statement": "Un solénoïde de 50 cm comporte 400 spires et un courant de 3 A. Calcule B.",
+          "hint": "n = 800.",
+          "solution": "4π × 10⁻⁷ × 800 × 3 ≈ 3,0 mT.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Boussole",
+          "statement": "Dans le montage de la partie 4, n = 200 spires/m, I = 0,1 A et B_h = 3 × 10⁻⁵ T. De quel angle tourne l'aiguille ?",
+          "hint": "B ≈ 2,5 × 10⁻⁵ T.",
+          "solution": "tan θ ≈ 0,84 : θ ≈ 40°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Annuler le champ",
+          "statement": "On veut annuler B_h (3 × 10⁻⁵ T) au centre d'un solénoïde de 100 spires sur 25 cm. Comment l'orienter et quel courant choisir ?",
+          "hint": "Champs opposés.",
+          "solution": "Axe parallèle au méridien magnétique, champ de sens opposé à B_h. n = 400 ; I = 3 × 10⁻⁵/(4π × 10⁻⁷ × 400) ≈ 0,06 A.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La force de Lorentz",
+      "theme": "Électromagnétisme",
+      "summary": "Particules chargées dans un champ magnétique.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nLes aurores boréales naissent quand des particules venues du Soleil sont **guidées** vers les pôles par le champ magnétique de la Terre. Sans ce bouclier, la vie serait bien plus difficile.\n\n## 1. La force\n\nUne particule de charge q, de vitesse v, dans un champ B, subit :\n\n**vecteur F = q vecteur v ∧ vecteur B**\n\n- **valeur** : **F = |q| v B sin α**, α angle entre v et B\n- **direction** : perpendiculaire à v **et** à B\n- **sens** : (q vecteur v, vecteur B, vecteur F) est un trièdre direct. Main droite : pouce selon q v, index selon B, majeur selon F.\n\nF = 0 si la particule est au repos ou si v est parallèle à B.\n\n**Convention** : ⊙ vecteur vers toi ; ⊗ vecteur qui s'éloigne.\n\n## 2. Une force qui ne travaille pas\n\nF est toujours perpendiculaire à v : sa puissance est **nulle**. Un champ magnétique change la **direction** de la vitesse, **jamais sa valeur**.\n\n## 3. Mouvement quand v ⊥ B\n\na_T = 0 : mouvement **uniforme**. a_N = v²/R = |q|vB/m, constante : mouvement **circulaire**, dans un plan perpendiculaire à B.\n\n**R = m v/(|q| B)**\n\n**T = 2πm/(|q|B)** : elle ne dépend **pas** de la vitesse.\n\n![Trajectoire circulaire et déflexion magnétique](/cours/physique-chimie-tle-cd/lorentz.svg)\n\n**Exemple.** Électron, v = 2 × 10⁷ m/s, B = 10⁻³ T : R = 9,1 × 10⁻³¹ × 2 × 10⁷/(1,6 × 10⁻²²) ≈ **11 cm**.\n\n## 4. Déflexion magnétique\n\nLe champ n'existe que sur une petite longueur ℓ. Petit angle : **sin α = ℓ/R**, et sur un écran à la distance D :\n\n**Y ≈ D × ℓ/R = |q| B ℓ D/(m v)**\n\n## 5. Applications\n\n**Spectrographe de masse** : il **sépare les isotopes**. Ions accélérés sous U, puis déviés dans B : ½mv² = qU, donc\n\n**R = (1/B)√(2mU/q)**\n\nLes plus lourds ont le plus grand rayon. On les recueille à une distance 2R de l'entrée.\n\n**Cyclotron** : deux demi-boîtes (« dees ») dans un champ B. Une tension alternative accélère les ions à chaque passage ; R augmente, mais la durée d'un demi-tour reste la même. Fréquence : **f = |q|B/(2πm)**. Il fabrique des produits pour la médecine.\n\n**Filtre de vitesse** : champs E et B croisés. La particule n'est pas déviée si qE = qvB : **v = E/B**.\n\n## À retenir\n\n- F perpendiculaire à v : aucune variation de vitesse.\n- R = mv/(|q|B).",
+      "exercises": [
+        {
+          "title": "Vrai ou faux",
+          "statement": "a) Un champ magnétique peut accélérer une particule au repos. b) Un neutron est dévié par un aimant. c) Si v double, R double.",
+          "hint": "q v B.",
+          "solution": "a) Faux ; b) faux (pas de charge : pas de force de Lorentz) ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Cyclotron",
+          "statement": "Un proton (m = 1,67 × 10⁻²⁷ kg) tourne dans B = 1 T. Calcule la fréquence du cyclotron, puis la vitesse à la sortie pour R = 0,5 m.",
+          "hint": "f = qB/(2πm).",
+          "solution": "f ≈ 1,5 × 10⁷ Hz. v = qBR/m ≈ 4,8 × 10⁷ m/s.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Isotopes",
+          "statement": "Des ions ⁶Li⁺ et ⁷Li⁺ sont accélérés sous 2 000 V, puis déviés dans B = 0,2 T (1 u = 1,66 × 10⁻²⁷ kg). Calcule la distance entre leurs points d'impact, après un demi-tour.",
+          "hint": "2(R₇ − R₆).",
+          "solution": "R₆ = 5 × √(2 × 9,96 × 10⁻²⁷ × 2 000/1,6 × 10⁻¹⁹) ≈ 7,89 cm ; R₇ = R₆√(7/6) ≈ 8,52 cm. Écart : 2 × 0,63 ≈ 1,3 cm.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Auto-induction et circuit RL",
+      "theme": "Électromagnétisme",
+      "summary": "Une bobine qui résiste au changement.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nDeux lampes identiques sont branchées en parallèle. L'une est en série avec une résistance, l'autre avec une **bobine**. On ferme : la seconde s'allume **en retard**. Qui la retient ?\n\n## 1. Le phénomène\n\nUn courant variable dans une bobine crée un flux variable **à travers elle-même** : une f.é.m. induite apparaît. D'après la loi de Lenz, elle s'**oppose** à la variation du courant.\n\n**Flux propre : Φ = L i** — **L** est l'**inductance**, en **henrys (H)**\n\nPour un long solénoïde : L = µ₀N²S/ℓ. Avec un noyau de fer, L est bien plus grande.\n\n**Loi de Faraday-Lenz : e = −L di/dt**\n\n## 2. Tension aux bornes d'une bobine\n\nBobine d'inductance L et de résistance r :\n\n**u = r i + L di/dt**\n\n- courant **constant** : u = ri, simple résistance\n- courant qui augmente : la bobine s'oppose\n- courant qui varie brusquement : **surtension**\n\n**Exemple.** L = 0,1 H, r négligeable, i passe de 0 à 0,4 A en 20 ms : u = 0,1 × 0,4/0,02 = **2 V**.\n\n## 3. Énergie emmagasinée\n\n**W = ½ L i²** (joules)\n\nElle est rendue à l'ouverture : une **étincelle** peut jaillir à l'interrupteur. C'est utile (bobine d'allumage d'une moto) ou nuisible : on protège les circuits avec une **diode de roue libre**.\n\n## 4. Établissement du courant\n\nCircuit : générateur E, résistance totale R, bobine L.\n\n**L di/dt + R i = E**\n\nSolution, avec i(0) = 0 : **i = (E/R)(1 − e^(−t/τ))**, **τ = L/R** (secondes)\n\n- à t = τ : 63 % de la valeur finale ; à **5τ** : 99 %, **régime permanent** I = E/R\n\n![Établissement et rupture du courant dans un circuit RL](/cours/physique-chimie-tle-cd/rl.svg)\n\n**Trouver τ sur la courbe** : c'est l'abscisse à 63 %, ou le point où la **tangente à l'origine** coupe la droite i = E/R.\n\n**Exemple.** E = 12 V, R = 50 Ω, L = 0,5 H : I = 0,24 A ; τ = **10 ms** ; W = ½ × 0,5 × 0,24² ≈ 14 mJ.\n\n## 5. Annulation du courant\n\nOn remplace le générateur par un fil : **L di/dt + R i = 0**, donc **i = I₀e^(−t/τ)**.\n\nLe courant est une fonction **continue** du temps : dans une bobine, il ne peut pas sauter.\n\n## 6. Applications\n\nLissage du courant, filtres, tubes fluorescents, détecteurs de métaux, recharge sans fil.\n\n## À retenir\n\n- u = ri + L di/dt ; W = ½Li².\n- τ = L/R ; le régime est établi après 5τ.",
+      "exercises": [
+        {
+          "title": "Constante de temps",
+          "statement": "L = 0,2 H et R = 100 Ω. Calcule τ et la durée d'établissement du courant.",
+          "hint": "5τ.",
+          "solution": "τ = 2 ms ; environ 10 ms.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Signal triangulaire",
+          "statement": "Une bobine (L = 20 mH, r négligeable) est parcourue par un courant qui croît de 0 à 50 mA en 1 ms, puis décroît de même. Donne u pendant chaque phase.",
+          "hint": "L × di/dt.",
+          "solution": "0,02 × 50 = 1 V, puis −1 V : la tension est en créneaux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Vérifier la solution",
+          "statement": "Montre que i = (E/R)(1 − e^(−Rt/L)) vérifie L di/dt + Ri = E et i(0) = 0. Au bout de combien de temps i atteint-elle la moitié de I ?",
+          "hint": "di/dt = (E/L)e^(−Rt/L).",
+          "solution": "L di/dt + Ri = Ee^(−Rt/L) + E − Ee^(−Rt/L) = E, et i(0) = 0. ½ = 1 − e^(−t/τ) : t = τ ln 2 ≈ 0,69τ.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le circuit RLC en régime sinusoïdal",
+      "theme": "Électromagnétisme",
+      "summary": "Impédance, déphasage et construction de Fresnel.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nRésistance, bobine, condensateur : trois caractères différents face au courant alternatif. La bobine **retarde** le courant, le condensateur l'**avance**. Que se passe-t-il quand on les met en série ?\n\n## 1. Le régime sinusoïdal forcé\n\nUn générateur impose **u = U_m cos(ωt + φ)**. L'intensité est **i = I_m cos ωt**, de **même fréquence**.\n\n- **valeurs efficaces** : U = U_m/√2 ; I = I_m/√2 (ce que lisent les multimètres)\n- **φ** : **déphasage** de u par rapport à i\n\n**À l'oscilloscope.** Voie 1 : u, aux bornes du circuit. Voie 2 : tension aux bornes de R, **proportionnelle à i**. Décalage Δt entre les courbes : **|φ| = 2πΔt/T**. La courbe qui atteint son maximum **la première** est en avance.\n\n## 2. Les trois dipôles\n\n- **Résistance** : U = RI ; u et i **en phase**\n- **Bobine pure** : **U = LωI** ; u **en avance** de π/2 sur i\n- **Condensateur** : **U = I/(Cω)** ; u **en retard** de π/2 sur i\n\n## 3. L'équation différentielle\n\n**L di/dt + R i + q/C = u(t)**, avec i = dq/dt\n\n## 4. Construction de Fresnel\n\nOn représente chaque tension par un vecteur ; i sert de référence horizontale.\n\n- RI : horizontal ; LωI : vers le **haut** ; I/(Cω) : vers le **bas**\n\n![Construction de Fresnel d'un circuit RLC série](/cours/physique-chimie-tle-cd/fresnel.svg)\n\nLa somme donne U :\n\n**Z = U/I = √[R² + (Lω − 1/(Cω))²]** — **impédance**, en ohms\n\n**tan φ = [Lω − 1/(Cω)]/R** ; **cos φ = R/Z**\n\nR est la résistance **totale** (avec celle de la bobine).\n\n- **Lω > 1/(Cω)** : φ > 0, circuit **inductif**, u en avance\n- **Lω < 1/(Cω)** : φ < 0, circuit **capacitif**, u en retard\n- égalité : φ = 0, **résonance**\n\n**Attention.** Les tensions **efficaces** ne s'ajoutent **pas** : U ≠ U_R + U_L + U_C.\n\n## 5. Exemple\n\nR = 100 Ω, L = 0,5 H, C = 10 µF, U = 24 V, f = 50 Hz.\n\n- ω = 314 rad/s ; Lω = 157 Ω ; 1/(Cω) = 318 Ω\n- Z = √(100² + 161²) ≈ **190 Ω** ; I ≈ **0,127 A**\n- tan φ = −1,61, φ ≈ **−58°** : circuit capacitif\n\n## 6. Cas particuliers\n\n- **RL** : Z = √(R² + L²ω²)\n- **RC** : Z = √(R² + 1/(C²ω²))\n- Une bobine laisse mieux passer les **basses** fréquences ; un condensateur, les **hautes**. On en fait des **filtres** : graves et aigus d'une enceinte.\n\n## À retenir\n\n- Z = √[R² + (Lω − 1/Cω)²].\n- Bobine : u en avance. Condensateur : u en retard.",
+      "exercises": [
+        {
+          "title": "Impédances",
+          "statement": "À 50 Hz, calcule l'impédance : a) d'une bobine pure de 0,2 H ; b) d'un condensateur de 20 µF.",
+          "hint": "Lω ; 1/(Cω).",
+          "solution": "a) 62,8 Ω ; b) 159 Ω.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bobine réelle",
+          "statement": "Une bobine est parcourue par 0,5 A sous 6 V continus, et par 0,3 A sous 6 V efficaces à 50 Hz. Calcule r et L.",
+          "hint": "En continu, L n'intervient pas.",
+          "solution": "r = 12 Ω. Z = 20 Ω. Lω = √(400 − 144) = 16 Ω, L ≈ 0,051 H.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Oscillogramme",
+          "statement": "Base de temps 2 ms/div. Une période occupe 10 divisions ; u atteint son maximum 1,25 division avant i. U_m = 12 V, I_m = 60 mA. Trouve f, φ, Z et R.",
+          "hint": "φ = 2π × 1,25/10.",
+          "solution": "T = 20 ms, f = 50 Hz. φ = +π/4 : circuit inductif. Z = 200 Ω. R = Z cos φ ≈ 141 Ω.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Résonance et puissance en régime sinusoïdal",
+      "theme": "Électromagnétisme",
+      "summary": "Accorder un circuit et payer la bonne énergie.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nTu tournes le bouton de la radio : soudain, ta station apparaît, claire. Tu viens d'**accorder** un circuit RLC sur la fréquence de l'émetteur : c'est la **résonance**.\n\n## 1. La résonance d'intensité\n\nU est constante ; on fait varier la fréquence. I est **maximale** quand Z est minimale :\n\n**Lω₀ = 1/(Cω₀)**, soit **LCω₀² = 1**\n\n**f₀ = 1/(2π√(LC))** — fréquence propre du circuit\n\nÀ la résonance : **Z = R**, **I₀ = U/R**, **φ = 0**.\n\n**Exemple.** L = 0,5 H, C = 10 µF : f₀ ≈ **71 Hz**.\n\n## 2. Bande passante et facteur de qualité\n\n**Bande passante** : intervalle de fréquences où I ≥ **I₀/√2**.\n\n**Δf = f₂ − f₁ = R/(2πL)**\n\n**Facteur de qualité** : **Q = f₀/Δf = Lω₀/R = 1/(RCω₀)**\n\n- **R petite** : Q grand, bande étroite, résonance **aiguë** : circuit **sélectif**\n- R grande : résonance **floue**\n\n![Courbes de résonance pour deux résistances](/cours/physique-chimie-tle-cd/resonance-i.svg)\n\nAvec R = 100 Ω : Δf ≈ 32 Hz, Q ≈ 2,2.\n\n## 3. La surtension\n\nÀ la résonance : **U_L = U_C = Q × U**.\n\nSi Q = 50 et U = 10 V, il y a **500 V** aux bornes du condensateur. **Danger** pour le composant et pour l'opérateur, même avec un petit générateur !\n\n## 4. La puissance\n\n- **Instantanée** : p = u i. Elle varie, et peut être négative : bobine et condensateur rendent de l'énergie.\n- **Moyenne (active)** : **P = U I cos φ**, en **watts (W)**\n- **Apparente** : **S = U I**, en **voltampères (VA)**\n- **Facteur de puissance** : **cos φ = P/S = R/Z**\n\nDans un circuit RLC, seule la **résistance** consomme : **P = R I²**.\n\n**Exemple** (leçon précédente) : P = 100 × 0,127² ≈ **1,6 W**.\n\n## 5. Pourquoi surveiller cos φ ?\n\nPour une même puissance utile P, **I = P/(U cos φ)**. Si cos φ est petit, I est grande et les **pertes** RI² en ligne aussi. Les compagnies d'électricité demandent aux usines d'avoir un cos φ proche de 1 (souvent au moins 0,8 à 0,9).\n\nLes moteurs sont **inductifs**. On **relève** cos φ en branchant des **condensateurs** en parallèle.\n\n**Exemple.** Un atelier : P = 4,4 kW sous 220 V. cos φ = 0,5 : I = 40 A. cos φ = 1 : I = 20 A. Les pertes en ligne sont divisées par **4**.\n\n## 6. Applications de la résonance\n\nChoix d'une station, téléphone, badge sans contact, filtres, IRM.\n\n## À retenir\n\n- Résonance : LCω₀² = 1, I = U/R, φ = 0.\n- P = UI cos φ = RI².",
+      "exercises": [
+        {
+          "title": "Accorder",
+          "statement": "Une radio a L = 0,2 mH. Quelle capacité faut-il pour capter 1 MHz ?",
+          "hint": "C = 1/(4π²f²L).",
+          "solution": "C ≈ 1,27 × 10⁻¹⁰ F, soit environ 127 pF.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "À la résonance",
+          "statement": "R = 20 Ω, L = 0,1 H, C = 10 µF, U = 5 V. Calcule f₀, I₀, Q et la tension aux bornes du condensateur.",
+          "hint": "ω₀ = 1 000 rad/s.",
+          "solution": "f₀ ≈ 159 Hz ; I₀ = 0,25 A ; Q = 5 ; U_C = 25 V.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'atelier",
+          "statement": "Un moteur absorbe 1,1 kW sous 220 V et 50 Hz, avec cos φ = 0,5 (inductif). Calcule I, puis la capacité à placer en parallèle pour obtenir cos φ = 1.",
+          "hint": "La composante réactive I sin φ doit être compensée par I_C = UCω.",
+          "solution": "I = 10 A. sin φ = 0,866 : I_C = 8,66 A. C = 8,66/(220 × 314) ≈ 1,25 × 10⁻⁴ F = 125 µF. L'intensité en ligne tombe à 5 A.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Les niveaux d'énergie de l'atome",
+      "theme": "Physique atomique",
+      "summary": "Spectres, photons et atome d'hydrogène.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nComment sait-on que le Soleil contient de l'hélium, sans y être allé ? Chaque élément a son **code-barres** de lumière.\n\n## 1. Les spectres de raies\n\n- **Émission** : un gaz chaud sous faible pression émet seulement **certaines** couleurs : raies brillantes sur fond noir.\n- **Absorption** : la lumière blanche qui traverse un gaz plus froid perd ces **mêmes** couleurs : raies noires sur fond coloré.\n\nLes raies caractérisent l'élément.\n\n## 2. L'explication\n\n**L'énergie de l'atome est quantifiée** : elle ne prend que certaines valeurs, les **niveaux d'énergie**.\n\n- **État fondamental** : énergie la plus basse, le plus stable.\n- **États excités** : au-dessus.\n\n**Photon** : grain de lumière d'énergie **E = hν = hc/λ**, avec h = 6,63 × 10⁻³⁴ J·s.\n\nFormule pratique : **λ (nm) ≈ 1 240/E (eV)**.\n\n**Postulats de Bohr (1913)**\n\n1. L'atome ne peut exister que dans certains états d'énergie bien définis.\n2. En passant de E_p à E_n plus basse, il **émet** un photon : **hν = E_p − E_n**.\n3. Il n'**absorbe** qu'un photon dont l'énergie est **exactement** égale à l'écart entre deux niveaux (ou qui suffit à l'ioniser).\n\nUn **électron** projeté, lui, peut céder une **partie** de son énergie.\n\n## 3. L'atome d'hydrogène\n\n**E_n = −13,6/n²** (en eV), n = 1, 2, 3…\n\n- E₁ = −13,6 ; E₂ = −3,40 ; E₃ = −1,51 ; E₄ = −0,85 ; E_∞ = 0\n\n**Ionisation** : l'électron est arraché. Depuis l'état fondamental : **13,6 eV**.\n\n![Niveaux d'énergie de l'hydrogène et séries](/cours/physique-chimie-tle-cd/hydrogene.svg)\n\n## 4. Les séries\n\nRetour au niveau :\n\n- **n = 1 : Lyman**, ultraviolet\n- **n = 2 : Balmer**, en partie **visible**\n- **n = 3 : Paschen**, infrarouge\n\n**Raie rouge H_α (3 → 2)** : E = −1,51 + 3,40 = 1,89 eV. λ = 1 240/1,89 ≈ **656 nm**.\n\n**Formule** : 1/λ = R_H(1/n² − 1/p²), avec R_H ≈ 1,10 × 10⁷ m⁻¹.\n\n## 5. Longueurs d'onde extrêmes d'une série\n\n- **la plus grande** : le plus petit saut (n + 1 → n)\n- **la plus petite** : ∞ → n\n\nLyman : 122 nm et 91 nm.\n\n## 6. Applications\n\n- **Analyse** des étoiles et des matériaux\n- **Lampes** : sodium (jaune), mercure, tubes « néon »\n- **Laser** : émission stimulée de photons identiques\n- **Aurores** polaires, feux d'artifice\n\n## À retenir\n\n- hν = différence de deux niveaux.\n- Hydrogène : E_n = −13,6/n² eV.",
+      "exercises": [
+        {
+          "title": "Absorber ?",
+          "statement": "Un atome d'hydrogène dans l'état fondamental peut-il absorber un photon de : a) 10,2 eV ; b) 11 eV ; c) 15 eV ?",
+          "hint": "E₂ − E₁ = 10,2.",
+          "solution": "a) Oui, il passe à n = 2. b) Non. c) Oui, il est ionisé, et l'électron part avec 1,4 eV.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Raie bleue",
+          "statement": "Calcule la longueur d'onde de la raie 4 → 2. À quelle série appartient-elle ? Est-elle visible ?",
+          "hint": "3,40 − 0,85.",
+          "solution": "2,55 eV : λ ≈ 486 nm. Balmer, visible (bleu-vert).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Combien de raies ?",
+          "statement": "Des atomes d'hydrogène sont portés au niveau n = 4. Combien de raies différentes peuvent-ils émettre en revenant au fondamental ? Laquelle a la plus grande longueur d'onde ?",
+          "hint": "Paires de niveaux.",
+          "solution": "6 : 4→3, 4→2, 4→1, 3→2, 3→1, 2→1. La plus grande λ correspond au plus petit écart : 4→3, 0,66 eV, environ 1 880 nm (infrarouge).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Le noyau atomique",
+      "theme": "Physique nucléaire",
+      "summary": "Défaut de masse et énergie de liaison.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPèse séparément 2 protons et 2 neutrons, puis un noyau d'hélium. Le noyau est **plus léger** que ses morceaux ! Où est passée la masse ? Einstein a la réponse.\n\n## 1. Rappels\n\nNoyau **ᴬ_Z X** : Z protons, N = A − Z neutrons. A : nombre de **nucléons**. **Isotopes** : même Z, N différents.\n\n- rayon : R ≈ 1,2 × 10⁻¹⁵ × A^(1/3) m ; densité énorme\n\n**Interaction forte** : elle lie les nucléons malgré la répulsion électrique des protons. Très intense, mais de très courte portée.\n\n## 2. Unités\n\n- **u** (unité de masse atomique) : 1,66 × 10⁻²⁷ kg\n- **1 MeV = 1,6 × 10⁻¹³ J**\n- **1 u ↔ 931,5 MeV**\n\nm_p = 1,00728 u ; m_n = 1,00866 u ; électron : 0,00055 u.\n\n## 3. Masse et énergie\n\n**E = m c²** : la masse est une forme d'énergie.\n\n**Défaut de masse** : **Δm = Z m_p + N m_n − m(noyau) > 0**\n\n**Énergie de liaison** : **E_ℓ = Δm × c²**. C'est l'énergie qu'il faut fournir pour séparer tous les nucléons.\n\n**Hélium 4** (4,00151 u) : Δm = 2 × 1,00728 + 2 × 1,00866 − 4,00151 = **0,03037 u**. E_ℓ = 0,03037 × 931,5 ≈ **28,3 MeV**.\n\n## 4. La stabilité\n\n**Énergie de liaison par nucléon : E_ℓ/A.** Plus elle est grande, plus le noyau est **stable**.\n\n- hélium 4 : 7,1 MeV ; fer 56 : **8,8 MeV**, parmi les plus stables ; uranium 235 : 7,6 MeV\n\n![Courbe d'Aston : énergie de liaison par nucléon](/cours/physique-chimie-tle-cd/aston.svg)\n\nLa courbe d'**Aston** (−E_ℓ/A en fonction de A) montre deux façons de gagner de l'énergie :\n\n- **fusion** de noyaux légers\n- **fission** de noyaux lourds\n\n## 5. La vallée de stabilité\n\n- petits noyaux stables : N ≈ Z\n- gros noyaux : N > Z, car il faut plus de neutrons pour compenser la répulsion\n- Z > 83 (au-delà du bismuth) : aucun noyau stable\n\nTrop de neutrons, trop de protons ou trop de nucléons : le noyau est **instable**, donc **radioactif**.\n\n## 6. Bilan d'énergie d'une réaction nucléaire\n\n**ΔE = [m(avant) − m(après)] × c²**\n\nSi la masse diminue, la réaction **libère** de l'énergie, surtout sous forme d'énergie cinétique des produits.\n\n## À retenir\n\n- Δm = masse des nucléons séparés − masse du noyau.\n- On compare la stabilité avec E_ℓ/A.",
+      "exercises": [
+        {
+          "title": "Composition",
+          "statement": "Donne protons et neutrons de : a) carbone 14 (Z = 6) ; b) cobalt 60 (Z = 27) ; c) uranium 238 (Z = 92).",
+          "hint": "N = A − Z.",
+          "solution": "a) 6 et 8 ; b) 27 et 33 ; c) 92 et 146.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deutérium",
+          "statement": "Noyau de deutérium ²H : 2,01355 u. Calcule son énergie de liaison et l'énergie par nucléon. Est-il très stable ?",
+          "hint": "1 proton, 1 neutron.",
+          "solution": "Δm = 0,00239 u ; E ≈ 2,23 MeV ; 1,1 MeV par nucléon : peu stable.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Noyau de fer 56 (Z = 26) : 55,9207 u. Noyau d'uranium 235 (Z = 92) : 234,9935 u. Lequel est le plus stable ?",
+          "hint": "Calcule E_ℓ/A pour chacun.",
+          "solution": "Fer : Δm = 26 × 1,00728 + 30 × 1,00866 − 55,9207 = 0,5284 u, 492 MeV, 8,8 MeV par nucléon. Uranium : Δm = 1,9146 u, 1 783 MeV, 7,6 MeV par nucléon. Le fer est plus stable, même si son énergie totale est plus petite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Radioactivité et réactions nucléaires",
+      "theme": "Physique nucléaire",
+      "summary": "Désintégrations, datation, fission et fusion.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nEn 1896, Becquerel oublie un sel d'uranium sur une plaque photo, dans un tiroir. La plaque est noircie. Marie Curie, qui étudie ce mystère, invente un mot : **radioactivité**.\n\n## 1. Définition\n\nTransformation **spontanée** d'un noyau instable (père) en un autre noyau (fils), avec émission de particules et de rayonnement. Elle est **aléatoire** et ne dépend ni de la température, ni de la pression, ni de la combinaison chimique.\n\n**Lois de conservation** (Soddy) : **A** et **Z** se conservent.\n\n## 2. Les types\n\n- **α** : noyau d'**hélium ⁴₂He**. ²²⁶₈₈Ra → ²²²₈₆Rn + ⁴₂He. Arrêté par une feuille de papier.\n- **β⁻** : **électron ⁰₋₁e** et un antineutrino. ¹⁴₆C → ¹⁴₇N + ⁰₋₁e. Un neutron devient proton. Arrêté par quelques millimètres d'aluminium.\n- **β⁺** : **positon ⁰₁e** et un neutrino (noyaux artificiels surtout). ³⁰₁₅P → ³⁰₁₄Si + ⁰₁e.\n- **γ** : rayonnement très énergétique, qui accompagne souvent les autres. Il faut du plomb ou un béton épais.\n\n## 3. La décroissance\n\n**N(t) = N₀ e^(−λt)**, λ : **constante radioactive** (s⁻¹)\n\n**Période (demi-vie) T** : durée au bout de laquelle la **moitié** des noyaux s'est désintégrée.\n\n**T = ln 2/λ**. Après n périodes : **N = N₀/2ⁿ**.\n\n**Activité** : **A = λN = A₀e^(−λt)**, en **becquerels (Bq)** : désintégrations par seconde.\n\n![Courbe de décroissance radioactive](/cours/physique-chimie-tle-cd/decroissance.svg)\n\n**Exemple.** Iode 131, T = 8 jours. Après 24 jours : 1/8. Activité de 1 µg : N = 4,6 × 10¹⁵, λ ≈ 10⁻⁶ s⁻¹, A ≈ **4,6 × 10⁹ Bq**.\n\n## 4. Dater\n\n**t = (T/ln 2) × ln(A₀/A)**\n\n**Carbone 14** (T = 5 730 ans). Un bois ancien a une activité de 10,2 désintégrations par minute et par gramme de carbone, contre 13,6 pour un bois vivant. t = 5 730/0,693 × ln(1,333) ≈ **2 380 ans**.\n\n## 5. Réactions provoquées\n\n**Transmutation** : on bombarde un noyau. Rutherford, 1919 : ¹⁴₇N + ⁴₂He → ¹⁷₈O + ¹₁H.\n\n**Fission** : un noyau lourd, frappé par un **neutron lent**, se casse en deux et libère des neutrons.\n\n²³⁵₉₂U + ¹₀n → ¹³⁹₅₄Xe + ⁹⁴₃₈Sr + 3 ¹₀n\n\nEnviron **180 à 200 MeV** par fission. Les neutrons libérés provoquent d'autres fissions : **réaction en chaîne**, **contrôlée** dans une centrale. 1 g d'uranium 235 libère autant d'énergie qu'environ **2 tonnes** de pétrole.\n\n**Fusion** : deux noyaux légers s'unissent.\n\n²₁H + ³₁H → ⁴₂He + ¹₀n + **17,6 MeV**\n\nElle demande des **millions** de degrés : c'est l'énergie du **Soleil**. On ne sait pas encore l'exploiter dans une centrale.\n\n## 6. Usages et dangers\n\n**Utile** : imagerie et traitement des cancers, stérilisation, conservation d'aliments, détecteurs, datation, électricité.\n\n**Dangers** : les rayonnements abîment l'ADN. On s'en protège par la **distance**, un **écran** et une **durée** courte. Déchets à gérer très longtemps, accidents (Tchernobyl, Fukushima), armes.\n\n## À retenir\n\n- A et Z se conservent ; N = N₀e^(−λt).\n- Fission : lourds. Fusion : légers.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "a) ²³⁸₉₂U → … + ⁴₂He ; b) ⁶⁰₂₇Co → … + ⁰₋₁e ; c) ²¹⁰₈₄Po → ²⁰⁶₈₂Pb + …",
+          "hint": "A et Z.",
+          "solution": "a) ²³⁴₉₀Th ; b) ⁶⁰₂₈Ni ; c) ⁴₂He.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "À l'hôpital",
+          "statement": "Le technétium 99m a une période de 6 h. On injecte 400 MBq à 8 h. Quelle est l'activité (sans compter l'élimination par le corps) à 20 h ? Quand sera-t-elle de 25 MBq ?",
+          "hint": "400/16.",
+          "solution": "2 périodes : 100 MBq. 25 = 400/2⁴ : 24 h plus tard, à 8 h le lendemain.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Énergie de la fission",
+          "statement": "Avec les masses des noyaux (u) : U 234,9935 ; Xe 138,8892 ; Sr 93,8945 ; n 1,0087, calcule l'énergie libérée par la fission écrite dans le cours, puis par 1 g d'uranium 235.",
+          "hint": "Δm = U − Xe − Sr − 2n.",
+          "solution": "Δm = 0,1924 u, soit 179 MeV = 2,87 × 10⁻¹¹ J. 1 g : 2,56 × 10²¹ noyaux, environ 7,3 × 10¹⁰ J.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Les alcools",
+      "theme": "Chimie organique",
+      "summary": "Réactions, tests et polyalcools.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nUn même liquide, l'éthanol, sert à désinfecter une plaie, à faire rouler des voitures au Brésil et à préparer des parfums. Sa clé : le groupe **–OH**.\n\n## 1. Rappels\n\n**Alcool** : R–OH, le groupe hydroxyle étant sur un carbone **tétraédrique**. Saturé : **CₙH₂ₙ₊₂O**.\n\n- **primaire** : R–CH₂OH ; **secondaire** : R–CHOH–R' ; **tertiaire** : trois groupes alkyles\n\n## 2. Déshydrogénation catalytique\n\nSur du **cuivre**, vers 300 °C, sans air :\n\n- primaire → **aldéhyde** : CH₃–CH₂OH → CH₃–CHO + H₂\n- secondaire → **cétone** : CH₃–CHOH–CH₃ → CH₃–CO–CH₃ + H₂\n- tertiaire : pas de réaction\n\n## 3. Déshydratation\n\n- **Intramoléculaire**, alumine vers 350-400 °C (ou acide sulfurique concentré à chaud) → **alcène** : CH₃–CH₂OH → CH₂=CH₂ + H₂O\n- **Intermoléculaire**, température plus basse → **éther-oxyde** : 2 C₂H₅OH → C₂H₅–O–C₂H₅ + H₂O\n\n**Règle de Zaïtsev** : l'alcène majoritaire est le plus **substitué**. Butan-2-ol → surtout but-2-ène.\n\n## 4. Action du sodium\n\n**R–OH + Na → R–O⁻ + Na⁺ + ½ H₂** — ion **alcoolate**\n\nC₂H₅OH + Na → C₂H₅O⁻ + Na⁺ + ½ H₂. L'ion **éthanolate** est une base très forte. La réaction est plus calme qu'avec l'eau, mais reste réservée au professeur.\n\nElle montre que le H du groupe OH est **mobile**.\n\n## 5. Oxydation ménagée\n\nPar KMnO₄ ou K₂Cr₂O₇ en milieu acide :\n\n- primaire → aldéhyde (oxydant en défaut) → **acide carboxylique** (en excès)\n- secondaire → **cétone**\n- tertiaire : rien\n\nAvec le dichromate : 3 CH₃CHOHCH₃ + Cr₂O₇²⁻ + 8 H₃O⁺ → 3 CH₃COCH₃ + 2 Cr³⁺ + 15 H₂O. La couleur passe de l'**orange** au **vert**.\n\n## 6. Reconnaître les produits\n\n- **2,4-DNPH** : précipité jaune-orangé avec aldéhydes **et** cétones\n- **Tollens** (nitrate d'argent ammoniacal) : **miroir d'argent**, aldéhydes seulement. R–CHO + 2 Ag(NH₃)₂⁺ + 3 OH⁻ → R–COO⁻ + 2 Ag + 4 NH₃ + 2 H₂O\n- **Fehling** à chaud : précipité **rouge brique** Cu₂O, aldéhydes seulement. R–CHO + 2 Cu²⁺ + 5 OH⁻ → R–COO⁻ + Cu₂O + 3 H₂O\n\n![Schéma pour identifier la classe d'un alcool](/cours/physique-chimie-tle-cd/alcools.svg)\n\n## 7. Polyalcools\n\n- **Glycol** (éthane-1,2-diol) CH₂OH–CH₂OH : **antigel**, matière première du polyester (tergal). **Très toxique** si on l'avale.\n- **Glycérol** (propane-1,2,3-triol) CH₂OH–CHOH–CH₂OH : liquide sirupeux, issu des corps gras. Crèmes, savons, médicaments.\n\n## À retenir\n\n- Primaire : aldéhyde puis acide. Secondaire : cétone. Tertiaire : rien.\n- Tollens et Fehling : aldéhydes seulement.",
+      "exercises": [
+        {
+          "title": "Classes",
+          "statement": "Nomme et donne la classe : a) CH₃–CH₂–CH₂OH ; b) (CH₃)₃C–OH ; c) CH₃–CH₂–CHOH–CH₃.",
+          "hint": "Carbone qui porte OH.",
+          "solution": "a) Propan-1-ol, primaire ; b) 2-méthylpropan-2-ol, tertiaire ; c) butan-2-ol, secondaire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver la formule",
+          "statement": "7,4 g d'un alcool saturé réagissent avec le sodium et donnent 1,2 L de H₂ (24 L/mol). Trouve sa formule brute et ses isomères.",
+          "hint": "n(alcool) = 2 n(H₂).",
+          "solution": "0,1 mol, M = 74 : 14n + 18 = 74, n = 4 : C₄H₁₀O. Butan-1-ol, butan-2-ol, 2-méthylpropan-1-ol, 2-méthylpropan-2-ol.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Un alcène A, C₄H₈, à chaîne ramifiée, donne par hydratation deux alcools : B (majoritaire) et C. B ne s'oxyde pas. C donne D, qui réagit avec Fehling. Identifie tout.",
+          "hint": "Méthylpropène.",
+          "solution": "A : 2-méthylpropène. B : 2-méthylpropan-2-ol (tertiaire, règle de Markovnikov). C : 2-méthylpropan-1-ol. D : 2-méthylpropanal.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Les amines",
+      "theme": "Chimie organique",
+      "summary": "Bases organiques et nucléophiles.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nL'odeur du poisson qui n'est plus frais vient de petites molécules : les **amines**. Une goutte de citron les transforme en sels sans odeur. Voilà pourquoi on sert le poisson avec du citron !\n\n## 1. Définition\n\nUne **amine** dérive de l'**ammoniac NH₃** en remplaçant un, deux ou trois H par des groupes alkyles ou aryles.\n\n- **Primaire** : **R–NH₂**\n- **Secondaire** : **R–NH–R'**\n- **Tertiaire** : **R–N(R')–R''**\n\n**Attention** : la classe dépend du nombre de carbones liés à l'**azote** (et non de la classe du carbone, comme pour les alcools).\n\n**Formule brute** (saturée, non cyclique) : **CₙH₂ₙ₊₃N**. Masse molaire : 14n + 17.\n\nL'azote porte un **doublet non liant** : toute la chimie des amines vient de là. La molécule est **pyramidale**.\n\n## 2. Nommer\n\n- **Primaire** : alcane + **-amine**, avec le numéro. CH₃–CH₂–NH₂ : **éthanamine** (éthylamine). CH₃–CH(NH₂)–CH₃ : propan-2-amine.\n- **Secondaire, tertiaire** : la chaîne la plus longue donne le nom ; les autres groupes sont précédés de **N-**. CH₃–NH–C₂H₅ : **N-méthyléthanamine**. (CH₃)₃N : N,N-diméthylméthanamine (triméthylamine).\n- C₆H₅–NH₂ : **aniline** (phénylamine)\n\nUne amine est un gaz ou un liquide d'odeur forte. Les petites sont très solubles dans l'eau.\n\n## 3. Caractère basique\n\nLe doublet capte un H⁺ :\n\n**R–NH₂ + H₂O ⇌ R–NH₃⁺ + OH⁻**\n\n- La solution est **basique** : le BBT devient bleu.\n- Couple **R–NH₃⁺/R–NH₂** (ion alkylammonium/amine).\n- Avec un acide : R–NH₂ + H₃O⁺ → R–NH₃⁺ + H₂O. Réaction totale avec un acide fort ; elle permet de **doser** l'amine.\n\n**Force** : les alkylamines sont des bases un peu **plus fortes** que l'ammoniac (pKa ≈ 10,7 contre 9,2) ; l'aniline est bien plus faible (pKa ≈ 4,6).\n\n## 4. Caractère nucléophile\n\n**Nucléophile** : qui aime les sites positifs. Le doublet de l'azote attaque un carbone pauvre en électrons.\n\n**Alkylation (Hofmann)** avec un iodoalcane :\n\n(C₂H₅)₃N + C₂H₅–I → (C₂H₅)₄N⁺ + I⁻ — iodure de **tétraéthylammonium**\n\nÀ partir d'une amine primaire, on peut obtenir successivement une amine secondaire, tertiaire, puis un ammonium quaternaire.\n\n**Acylation** : amine primaire ou secondaire + chlorure d'acyle ou anhydride → **amide** (leçon sur les dérivés d'acides).\n\n## 5. Importance\n\n- **Vie** : acides aminés, adrénaline, dopamine, bases de l'ADN.\n- **Médicaments** : beaucoup sont des amines, vendues sous forme de **chlorhydrates**, plus solubles.\n- **Industrie** : colorants, nylon, désinfectants (ammoniums quaternaires).\n\n**Danger** : l'aniline et plusieurs amines aromatiques sont toxiques et passent à travers la peau.\n\n## À retenir\n\n- Tout vient du doublet non liant de l'azote.\n- Amine : base et nucléophile.",
+      "exercises": [
+        {
+          "title": "Classer et nommer",
+          "statement": "a) CH₃–CH₂–CH₂–NH₂ ; b) CH₃–NH–CH₃ ; c) (C₂H₅)₂N–CH₃.",
+          "hint": "Combien de carbones sur N ?",
+          "solution": "a) Primaire, propan-1-amine ; b) secondaire, N-méthylméthanamine (diméthylamine) ; c) tertiaire, N-éthyl-N-méthyléthanamine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dosage",
+          "statement": "0,59 g d'une amine saturée, dissoute dans l'eau, est dosée par 20 mL d'acide chlorhydrique à 0,5 mol/L. Trouve sa formule brute et ses isomères.",
+          "hint": "n = 0,01 mol.",
+          "solution": "M = 59 : 14n + 17 = 59, n = 3 : C₃H₉N. Propan-1-amine, propan-2-amine, N-méthyléthanamine, triméthylamine.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Identifier l'isomère",
+          "statement": "Un des isomères précédents réagit avec CH₃I pour donner directement un ammonium quaternaire, sans autre produit organique. Lequel ? Écris l'équation.",
+          "hint": "Une amine tertiaire n'a plus de H sur N.",
+          "solution": "La triméthylamine : (CH₃)₃N + CH₃I → (CH₃)₄N⁺ + I⁻.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Acides carboxyliques et dérivés",
+      "theme": "Chimie organique",
+      "summary": "Esters, chlorures d'acyle, anhydrides et amides.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nFais cuire de l'ananas, sens une banane mûre : ces parfums sont des **esters**, nés de la rencontre d'un **acide** et d'un **alcool**.\n\n## 1. Les acides carboxyliques\n\n**R–COOH**, saturé : CₙH₂ₙO₂.\n\n- H–COOH méthanoïque (fourmis) ; CH₃–COOH éthanoïque (vinaigre) ; C₆H₅–COOH benzoïque (conservateur)\n\n**Acides faibles** : R–COOH + H₂O ⇌ R–COO⁻ + H₃O⁺. Avec la soude : R–COOH + OH⁻ → R–COO⁻ + H₂O. Ils attaquent aussi le zinc et les carbonates (dégagement de CO₂).\n\n## 2. Les dérivés\n\n- **Chlorure d'acyle** : **R–COCl**. CH₃–COCl, chlorure d'éthanoyle\n- **Anhydride d'acide** : **R–CO–O–CO–R**. (CH₃CO)₂O, anhydride éthanoïque\n- **Ester** : **R–COO–R'**. CH₃–COO–C₂H₅, éthanoate d'éthyle\n- **Amide** : **R–CO–NH₂** (ou N substitué). CH₃–CO–NH₂, éthanamide\n\n**Préparations**\n\n- R–COOH + SOCl₂ → R–COCl + SO₂ + HCl (ou avec PCl₅)\n- 2 R–COOH → (RCO)₂O + H₂O, avec un déshydratant (P₄O₁₀)\n\n## 3. Estérification et hydrolyse\n\n**acide + alcool ⇌ ester + eau**\n\nCH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O\n\n- **lente, limitée, athermique, réversible**\n- H⁺ et la chaleur l'**accélèrent**, sans changer la limite\n\n**Limite**, pour un mélange équimolaire : alcool **primaire 67 %**, secondaire 60 %, tertiaire environ 5 %.\n\n**Améliorer le rendement** : excès d'un réactif, ou retirer l'eau ou l'ester au fur et à mesure.\n\n![Avancement de l'estérification avec et sans catalyseur](/cours/physique-chimie-tle-cd/esterification.svg)\n\n## 4. Des réactions rapides et totales\n\n- **chlorure d'acyle + alcool** → ester + HCl\n- **anhydride + alcool** → ester + acide\n- **chlorure d'acyle + 2 amine** → **amide** + chlorure d'alkylammonium\n- anhydride + amine → amide + acide\n\nExemple : l'**aspirine** se prépare à partir de l'acide salicylique et de l'anhydride éthanoïque.\n\n## 5. Saponification\n\n**ester + OH⁻ → carboxylate + alcool** — **totale**, plus lente à froid\n\n**Savon** : triglycéride + 3 NaOH → 3 R–COONa + glycérol. L'ion R–COO⁻ a une **queue** qui aime la graisse et une **tête** qui aime l'eau : il décolle les taches.\n\n## 6. Amides\n\nCH₃COOH + NH₃ → CH₃COO⁻NH₄⁺, qui donne par chauffage CH₃CONH₂ + H₂O.\n\n**Paracétamol**, protéines et nylon contiennent la liaison **–CO–NH–**.\n\n## À retenir\n\n- Estérification : lente, limitée, athermique. Saponification : totale.\n- Chlorures d'acyle et anhydrides : bien plus réactifs que l'acide.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) CH₃–COO–CH₃ ; b) CH₃–CH₂–COCl ; c) H–COO–C₂H₅ ; d) CH₃–CH₂–CO–NH₂.",
+          "hint": "Ester, chlorure, ester, amide.",
+          "solution": "a) Éthanoate de méthyle ; b) chlorure de propanoyle ; c) méthanoate d'éthyle ; d) propanamide.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Estérification",
+          "statement": "On chauffe 1 mol d'acide éthanoïque et 1 mol d'éthanol. Donne la composition à l'équilibre et la masse d'ester (M = 88). Et avec du chlorure d'éthanoyle ?",
+          "hint": "67 %.",
+          "solution": "0,33 mol d'acide, 0,33 mol d'alcool, 0,67 mol d'ester et d'eau : environ 59 g. Avec le chlorure : réaction totale, 88 g.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver l'ester",
+          "statement": "Un ester E a M = 88 g/mol. Sa saponification donne le sel d'un acide et un alcool B. B s'oxyde en propanone. Identifie B et E.",
+          "hint": "CₙH₂ₙO₂, n = 4.",
+          "solution": "B : propan-2-ol (3 C). Il reste 1 C pour l'acide : méthanoïque. E : méthanoate d'isopropyle (de 1-méthyléthyle), H–COO–CH(CH₃)₂.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Les acides α-aminés",
+      "theme": "Chimie organique",
+      "summary": "Chiralité, zwitterion et liaison peptidique.",
+      "durationMinutes": 270,
+      "content": "## Pour commencer\n\nRegarde tes deux mains : identiques… mais impossibles à superposer. Certaines molécules sont pareilles. Et la vie ne choisit presque toujours qu'**une** des deux !\n\n## 1. Définition\n\nUn **acide α-aminé** porte un groupe **–COOH** et un groupe **–NH₂** sur le **même** carbone (carbone α) :\n\n**R–CH(NH₂)–COOH**\n\n- **Glycine** (acide 2-aminoéthanoïque) : R = H\n- **Alanine** (acide 2-aminopropanoïque) : R = CH₃\n- **Valine** (acide 2-amino-3-méthylbutanoïque) : R = CH(CH₃)₂\n\n20 acides aminés forment nos protéines ; **9** sont **essentiels** pour l'adulte : il faut les trouver dans l'alimentation. Associer céréales et légumineuses (riz et haricots, ablo et niébé) les apporte tous.\n\n## 2. Stéréochimie\n\n**Carbone asymétrique (C*)** : lié à **quatre** groupes **différents**. Il y en a un dans tous les acides α-aminés, **sauf la glycine**.\n\n**Chiralité** : une molécule est chirale si elle n'est **pas superposable** à son image dans un miroir.\n\n**Énantiomères** : les deux molécules images l'une de l'autre. Mêmes propriétés physiques et chimiques courantes, mais effets **biologiques** souvent différents. **Mélange racémique** : 50 % de chacun.\n\n## 3. Représentation de Fischer\n\n- chaîne carbonée **verticale**, –COOH **en haut**, R en bas\n- traits **horizontaux** : liaisons vers **l'avant** ; verticaux : vers l'arrière\n\n**–NH₂ à gauche : configuration L. À droite : D.**\n\n![Représentation de Fischer de la L-alanine et de la D-alanine](/cours/physique-chimie-tle-cd/fischer.svg)\n\nLes acides aminés naturels des protéines sont **L**.\n\n## 4. Le zwitterion\n\nUn acide α-aminé a une fonction acide **et** une fonction basique : H⁺ passe de l'une à l'autre.\n\n**R–CH(NH₃⁺)–COO⁻** : **amphion** ou **zwitterion**, globalement **neutre**. C'est la forme principale à l'état solide et dans l'eau. Cela explique leur température de fusion élevée.\n\n**Deux couples**\n\n- en milieu **acide** : cation R–CH(NH₃⁺)–COOH. Couple cation/zwitterion, **pKa₁** ≈ 2,3\n- en milieu **basique** : anion R–CH(NH₂)–COO⁻. Couple zwitterion/anion, **pKa₂** ≈ 9,7\n\nLe zwitterion est donc un **ampholyte** : acide d'un couple et base de l'autre.\n\n**Domaines** : pH < pKa₁ : cation ; entre les deux : zwitterion ; pH > pKa₂ : anion. Au **pH isoélectrique** ½(pKa₁ + pKa₂), la molécule ne migre pas dans un champ électrique. C'est le principe de l'**électrophorèse**.\n\n## 5. La liaison peptidique\n\n–COOH d'un acide aminé + –NH₂ d'un autre → **–CO–NH–** + H₂O\n\nglycine + alanine → **dipeptide** Gly-Ala : H₂N–CH₂–**CO–NH**–CH(CH₃)–COOH\n\nAvec un mélange de glycine et d'alanine, on obtient **quatre** dipeptides : Gly-Gly, Ala-Ala, Gly-Ala, Ala-Gly.\n\n**Synthèse orientée.** Pour n'obtenir que Gly-Ala :\n\n1. **bloquer** le NH₂ de la glycine et le COOH de l'alanine ;\n2. **activer** le COOH de la glycine (en chlorure d'acyle, par exemple) ;\n3. faire la liaison ;\n4. **débloquer** les groupes protégés.\n\nLongue chaîne : **polypeptide**, puis **protéine**. L'**hydrolyse** (digestion) coupe ces liaisons.\n\n## À retenir\n\n- Naturels : L, avec NH₂ à gauche dans Fischer.\n- Liaison peptidique : –CO–NH–, avec départ d'eau.",
+      "exercises": [
+        {
+          "title": "Asymétrique ?",
+          "statement": "Y a-t-il un carbone asymétrique dans : a) CH₃–CH(NH₂)–COOH ; b) H₂N–CH₂–COOH ; c) CH₃–CHOH–COOH ?",
+          "hint": "Quatre groupes différents.",
+          "solution": "a) Oui ; b) non ; c) oui (acide lactique).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver l'acide aminé",
+          "statement": "Un acide α-aminé saturé, ne contenant qu'un N et deux O, a une masse molaire de 89 g/mol. Trouve sa formule, son nom et la forme présente à pH 1 et à pH 12.",
+          "hint": "CₙH₂ₙ₊₁NO₂ : 14n + 47.",
+          "solution": "n = 3 : alanine CH₃–CH(NH₂)–COOH. pH 1 : CH₃–CH(NH₃⁺)–COOH. pH 12 : CH₃–CH(NH₂)–COO⁻.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dipeptide",
+          "statement": "L'hydrolyse d'un dipeptide de masse molaire 174 g/mol donne la valine (117 g/mol) et un autre acide aminé. Identifie-le et écris les deux formules possibles du dipeptide.",
+          "hint": "M(dipeptide) = M₁ + M₂ − 18.",
+          "solution": "M₂ = 174 + 18 − 117 = 75 : glycine. Gly-Val : H₂N–CH₂–CO–NH–CH(C₃H₇)–COOH ; Val-Gly : H₂N–CH(C₃H₇)–CO–NH–CH₂–COOH.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Acides forts, bases fortes et pH",
+      "theme": "Chimie générale",
+      "summary": "Calculer un pH et prévoir un mélange.",
+      "durationMinutes": 210,
+      "content": "## Pour commencer\n\nLe suc gastrique a un pH proche de 1,5, l'eau de mer 8,1, un déboucheur d'évier 14. Entre les deux extrêmes : un facteur **dix mille milliards** !\n\n## 1. L'eau, solvant ionisant\n\n**Autoprotolyse** : 2 H₂O ⇌ H₃O⁺ + OH⁻\n\n**Produit ionique** : **Ke = [H₃O⁺][OH⁻] = 10⁻¹⁴** à 25 °C. pKe = 14.\n\n**pH = −log[H₃O⁺]**, soit **[H₃O⁺] = 10⁻ᵖᴴ**\n\n- neutre : pH = 7 ; acide : < 7 ; basique : > 7 (à 25 °C)\n\n## 2. L'acide chlorhydrique, acide fort\n\n**HCl + H₂O → H₃O⁺ + Cl⁻** : réaction **totale**.\n\nPour 10⁻⁶ ≤ C ≤ 10⁻¹ mol/L environ : **[H₃O⁺] = C** et **pH = −log C**\n\nAutres acides forts : HNO₃, HBr, HI ; H₂SO₄ (première acidité).\n\n**Reconnaître un acide fort** : pH = −log C, et le pH augmente d'**une** unité quand on dilue 10 fois.\n\n## 3. La soude, base forte\n\n**NaOH → Na⁺ + OH⁻** : dissolution totale.\n\n**[OH⁻] = C** et **pH = 14 + log C**\n\n**Exemples** : HCl à 5 × 10⁻³ mol/L : pH = 2,3. NaOH à 2 × 10⁻² : pH = 14 − 1,7 = 12,3.\n\nAux très faibles concentrations, les formules ne valent plus : HCl à 10⁻⁸ mol/L n'a **pas** un pH de 8 ! L'eau elle-même apporte des ions ; le pH est très proche de 7.\n\n## 4. Méthode : concentrations de toutes les espèces\n\n1. Écrire les équations. 2. Lister les espèces. 3. Utiliser :\n\n- **électroneutralité** : somme des charges + = somme des charges −\n- **conservation de la matière**\n- Ke\n\n**Exemple.** HCl à 0,01 mol/L : [H₃O⁺] = [Cl⁻] = 10⁻² ; [OH⁻] = 10⁻¹² mol/L.\n\n## 5. Mélanges\n\n**Deux acides forts** : on additionne les moles de H₃O⁺, on divise par le volume **total**.\n\n**Acide fort + base forte** : **H₃O⁺ + OH⁻ → 2 H₂O**, totale et exothermique. On compare n(H₃O⁺) = C_A V_A et n(OH⁻) = C_B V_B.\n\n- excès d'acide : [H₃O⁺] = (C_A V_A − C_B V_B)/(V_A + V_B)\n- excès de base : [OH⁻] = (C_B V_B − C_A V_A)/(V_A + V_B)\n- égalité : pH = **7**\n\n**Exemple.** 100 mL de HCl à 0,02 + 100 mL de NaOH à 0,01 mol/L. Reste 10⁻³ mol de H₃O⁺ dans 0,2 L : 5 × 10⁻³ mol/L, **pH = 2,3**.\n\nNe fais **jamais** la moyenne des pH !\n\n## 6. Sécurité\n\n**L'acide dans l'eau**, lentement, en agitant. Gants, lunettes. Projection : rincer 15 minutes à l'eau. Ne jamais mélanger eau de Javel et acide : dichlore toxique.\n\n## À retenir\n\n- Acide fort : pH = −log C. Base forte : pH = 14 + log C.\n- Mélange : on raisonne en moles, puis on divise par le volume total.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Donne le pH : a) HCl à 10⁻² mol/L ; b) NaOH à 5 × 10⁻³ mol/L ; c) HNO₃ à 0,03 mol/L.",
+          "hint": "log 5 ≈ 0,7 ; log 3 ≈ 0,48.",
+          "solution": "a) 2 ; b) 11,7 ; c) 1,5.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dissolution",
+          "statement": "On dissout 0,12 L de HCl gazeux (24 L/mol) dans 500 mL d'eau. Calcule C, le pH et la concentration de chaque ion.",
+          "hint": "5 × 10⁻³ mol.",
+          "solution": "C = 0,01 mol/L ; pH = 2 ; [H₃O⁺] = [Cl⁻] = 10⁻² ; [OH⁻] = 10⁻¹² mol/L.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Obtenir un pH",
+          "statement": "Quel volume de soude à 0,1 mol/L faut-il ajouter à 100 mL de HCl à 0,05 mol/L pour obtenir pH = 2 ?",
+          "hint": "(5 × 10⁻³ − 0,1V)/(0,1 + V) = 10⁻².",
+          "solution": "5 × 10⁻³ − 0,1V = 10⁻³ + 10⁻²V : V = 4 × 10⁻³/0,11 ≈ 0,036 L, soit 36 mL.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Couples acide-base et constante d'acidité",
+      "theme": "Chimie générale",
+      "summary": "Acides faibles, bases faibles et classement.",
+      "durationMinutes": 300,
+      "content": "## Pour commencer\n\nMême concentration, 0,1 mol/L : l'acide chlorhydrique a un pH de 1, le vinaigre dilué un pH de 2,9. Pourquoi cette différence ? L'un donne **tous** ses H⁺, l'autre en garde presque tous.\n\n## 1. La théorie de Brønsted\n\n- **Acide** : espèce qui **cède** un proton H⁺. **Base** : espèce qui en **capte** un.\n- **Couple acide/base** : **AH ⇌ A⁻ + H⁺**, noté AH/A⁻\n- **Réaction acide-base** : transfert de H⁺ entre **deux** couples.\n\n**Exemples** : CH₃COOH/CH₃COO⁻ ; NH₄⁺/NH₃ ; **H₃O⁺/H₂O** et **H₂O/OH⁻**. L'eau est un **ampholyte**.\n\n## 2. Acides et bases faibles\n\nLa réaction avec l'eau est **limitée** (équilibre).\n\n- CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺\n- NH₃ + H₂O ⇌ NH₄⁺ + OH⁻\n\n**Coefficient d'ionisation** : α = [H₃O⁺]/C. Acide éthanoïque à 0,1 mol/L, pH = 2,9 : [H₃O⁺] = 1,26 × 10⁻³, **α = 1,3 %**.\n\n- α **augmente** quand on **dilue**.\n- Pour un acide faible, pH > −log C ; une dilution par 10 augmente le pH d'environ **0,5**.\n\n## 3. La constante d'acidité\n\n**Ka = [A⁻][H₃O⁺]/[AH]** et **pKa = −log Ka**\n\nElle ne dépend que de la **température**.\n\n**pH = pKa + log([A⁻]/[AH])** ([base]/[acide])\n\n**Calcul.** Acide éthanoïque, 0,1 mol/L, pH 2,9. [CH₃COO⁻] ≈ 1,26 × 10⁻³ ; [CH₃COOH] ≈ 0,0987. Ka ≈ 1,6 × 10⁻⁵, **pKa ≈ 4,8**.\n\n## 4. Classer\n\n- Plus **pKa est petit**, plus l'**acide** est fort.\n- Plus **pKa est grand**, plus la **base** est forte.\n\n**Quelques pKa** : H₃O⁺/H₂O 0 ; HCOOH/HCOO⁻ 3,8 ; CH₃COOH/CH₃COO⁻ 4,8 ; NH₄⁺/NH₃ 9,2 ; C₂H₅NH₃⁺/C₂H₅NH₂ 10,7 ; H₂O/OH⁻ 14.\n\nDans l'eau, H₃O⁺ est l'acide le plus fort et OH⁻ la base la plus forte qui puissent exister.\n\n## 5. Domaines de prédominance\n\n- pH < pKa : l'**acide** prédomine\n- pH = pKa : [AH] = [A⁻]\n- pH > pKa : la **base** prédomine\n\n![Domaines de prédominance de l'acide éthanoïque et de l'ion éthanoate](/cours/physique-chimie-tle-cd/predominance.svg)\n\n## 6. Prévoir une réaction\n\nL'acide **le plus fort** réagit avec la base **la plus forte**. Constante de réaction :\n\n**K = 10^(pKa₂ − pKa₁)** (couple 1 : l'acide ; couple 2 : la base)\n\nK > 10⁴ environ : réaction pratiquement totale.\n\nCH₃COOH + NH₃ → CH₃COO⁻ + NH₄⁺ : K = 10^(9,2 − 4,8) = 2,5 × 10⁴.\n\n## 7. Indicateurs colorés\n\nUn **indicateur** est un couple HIn/In⁻ dont les deux formes n'ont **pas la même couleur**. **Zone de virage** : environ pKa ± 1.\n\n- **Hélianthine** : rouge 3,1 – 4,4 jaune\n- **BBT** : jaune 6,0 – 7,6 bleu\n- **Phénolphtaléine** : incolore 8,2 – 10 rose\n\nLe jus d'hibiscus (bissap) est un indicateur naturel : rouge en milieu acide, vert-bleu en milieu basique.\n\n## À retenir\n\n- Acide faible : ionisation partielle. pH = pKa + log([base]/[acide]).\n- Petit pKa : acide plus fort.",
+      "exercises": [
+        {
+          "title": "Couples",
+          "statement": "Donne la base conjuguée de : a) HCOOH ; b) NH₄⁺ ; c) H₂O. Donne l'acide conjugué de : d) CH₃NH₂ ; e) H₂O.",
+          "hint": "Enlève ou ajoute H⁺.",
+          "solution": "a) HCOO⁻ ; b) NH₃ ; c) OH⁻ ; d) CH₃NH₃⁺ ; e) H₃O⁺.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ammoniac",
+          "statement": "Une solution d'ammoniac à 0,1 mol/L a un pH de 11,1. Calcule [OH⁻], [NH₄⁺], [NH₃] et le pKa.",
+          "hint": "[OH⁻] = 10^(−2,9).",
+          "solution": "[OH⁻] ≈ 1,26 × 10⁻³ ≈ [NH₄⁺] ; [NH₃] ≈ 0,0987. pKa = 11,1 − log(0,0987/0,00126) = 11,1 − 1,9 = 9,2.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Proportions",
+          "statement": "À quel pH y a-t-il 90 % d'ions éthanoate et 10 % d'acide éthanoïque ? L'aspirine (pKa = 3,5) est-elle surtout sous forme acide dans l'estomac (pH 1,5) ? Dans l'intestin (pH 7) ?",
+          "hint": "log 9 ≈ 0,95.",
+          "solution": "pH = 4,8 + 0,95 ≈ 5,75. Estomac : pH < pKa, forme acide (99 %). Intestin : pH > pKa, forme basique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "Dosages acide-base et solutions tampons",
+      "theme": "Chimie générale",
+      "summary": "Courbes de pH, équivalence et demi-équivalence.",
+      "durationMinutes": 480,
+      "content": "## Pour commencer\n\nL'étiquette d'un vinaigre indique « 6° ». Dit-elle vrai ? Un **dosage** de quinze minutes permet de le vérifier.\n\n## 1. Le dispositif\n\n- **Burette** : solution titrante, de concentration **connue**.\n- **Bécher** : volume précis de la solution à doser, mesuré à la **pipette**.\n- **pH-mètre étalonné** ou indicateur coloré, agitateur magnétique.\n\n**Équivalence** : les réactifs ont été mélangés dans les **proportions de la réaction**. Pour un monoacide et une monobase :\n\n**C_A V_A = C_B V_B**\n\n**Trouver E sur la courbe** : méthode des **tangentes parallèles** : on trace deux tangentes parallèles de part et d'autre du saut, puis la droite à égale distance ; elle coupe la courbe en E.\n\n## 2. Acide fort + base forte\n\n**H₃O⁺ + OH⁻ → 2 H₂O**\n\n- saut de pH très **grand**, **pH_E = 7**\n- presque tous les indicateurs conviennent (**BBT**)\n\n## 3. Acide faible + base forte\n\n**CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O** (totale)\n\n- la courbe monte d'abord, puis s'aplatit, puis saute (saut plus **petit**)\n- **pH_E > 7** : la solution contient la base CH₃COO⁻\n- indicateur : **phénolphtaléine**\n- **Demi-équivalence** (V = V_E/2) : [AH] = [A⁻], donc **pH = pKa**\n\n![Courbes de dosage d'un acide fort et d'un acide faible par la soude](/cours/physique-chimie-tle-cd/dosages.svg)\n\n## 4. Base faible + acide fort\n\n**NH₃ + H₃O⁺ → NH₄⁺ + H₂O**\n\n- pH de départ basique, courbe **descendante**\n- **pH_E < 7** ; indicateur : **hélianthine**\n- demi-équivalence : pH = pKa (9,2)\n\n## 5. Reconnaître une courbe\n\n- **deux** points d'inflexion : espèce **faible**\n- **un** seul : espèce forte\n- valeur de pH_E : 7, plus ou moins\n\n**Choisir un indicateur** : sa zone de virage doit contenir **pH_E**, ou au moins tenir dans le saut.\n\n## 6. Exemple : le vinaigre\n\nOn dilue un vinaigre 10 fois. 10 mL de la solution diluée sont dosés par la soude à 0,1 mol/L : V_E = 12 mL.\n\n- C(diluée) = 0,1 × 12/10 = 0,12 mol/L ; vinaigre : **1,2 mol/L**\n- masse d'acide par litre : 1,2 × 60 = 72 g, soit environ 7,2 g pour 100 mL : un vinaigre d'environ **7°**\n\n## 7. Les solutions tampons\n\nUne **solution tampon** contient un acide faible et sa base conjuguée en quantités **voisines** : son **pH est proche de pKa**.\n\n**Propriétés** : son pH varie **très peu** si l'on ajoute un peu d'acide ou de base, ou si on la dilue modérément.\n\n**Préparer** un tampon de pH = pKa :\n\n- mélanger l'acide faible et sa base en quantités **égales** ;\n- ou acide faible + base forte, jusqu'à la **demi-équivalence** ;\n- ou base faible + acide fort, jusqu'à la demi-équivalence.\n\n**Exemples** : étalonnage du pH-mètre, médicaments, culture de cellules. Le **sang** est tamponné par CO₂/HCO₃⁻ : son pH reste entre 7,35 et 7,45.\n\n## À retenir\n\n- Équivalence : C_A V_A = C_B V_B, quelle que soit la force.\n- Demi-équivalence d'une espèce faible : pH = pKa.",
+      "exercises": [
+        {
+          "title": "Quelle courbe ?",
+          "statement": "Donne pH_E (= 7, > 7 ou < 7) et l'indicateur pour : a) HCl par NaOH ; b) acide benzoïque par NaOH ; c) ammoniac par HCl.",
+          "hint": "Que contient la solution en E ?",
+          "solution": "a) 7, BBT ; b) > 7, phénolphtaléine ; c) < 7, hélianthine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Exploiter",
+          "statement": "20 mL d'un acide faible sont dosés par la soude à 0,1 mol/L. V_E = 16 mL ; à 8 mL, pH = 3,8. Calcule C_A, le pKa et identifie l'acide.",
+          "hint": "Demi-équivalence.",
+          "solution": "C_A = 0,08 mol/L ; pKa = 3,8 : acide méthanoïque.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Fabriquer un tampon",
+          "statement": "On veut 300 mL d'un tampon de pH 4,8 avec de l'acide éthanoïque et de la soude, tous deux à 0,1 mol/L. Quels volumes ? Que devient le pH si l'on ajoute 1 mL de HCl à 1 mol/L ? Et dans 300 mL d'eau pure ?",
+          "hint": "Demi-équivalence : V(soude) = V(acide)/2.",
+          "solution": "200 mL d'acide, 100 mL de soude : 0,01 mol de chaque forme. Avec 10⁻³ mol de H₃O⁺ : pH = 4,8 + log(0,009/0,011) ≈ 4,71. Dans l'eau pure : [H₃O⁺] ≈ 3,3 × 10⁻³, pH ≈ 2,5.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "Cinétique chimique",
+      "theme": "Chimie générale",
+      "summary": "Vitesse, demi-réaction et facteurs cinétiques.",
+      "durationMinutes": 360,
+      "content": "## Pour commencer\n\nUn feu d'artifice : une fraction de seconde. La rouille d'un portail : des années. Les deux sont des oxydations. Pourquoi des vitesses si différentes, et peut-on les changer ?\n\n## 1. Rapide, lente, infiniment lente\n\n- **Rapide** (instantanée à l'œil) : précipitation de AgCl, H₃O⁺ + OH⁻, explosions.\n- **Lente** (secondes à heures, voire jours) : estérification, oxydation des ions iodure par l'eau oxygénée, rouille.\n- **Infiniment lente** : sucre et dioxygène à température ordinaire. Possible, mais on ne voit rien.\n\n## 2. Suivre une réaction\n\n**Prélèvements et dosages** (après **trempe** : dilution dans l'eau glacée), mesure d'un volume de gaz, d'une couleur, d'une conductivité.\n\n**Exemple** : H₂O₂ + 2 I⁻ + 2 H₃O⁺ → I₂ + 4 H₂O. On dose I₂ par le thiosulfate.\n\n## 3. Les vitesses\n\n**Vitesse moyenne de formation** d'un produit P entre t₁ et t₂ :\n\n**v_moy = (n₂ − n₁)/(t₂ − t₁)**, en mol/s (ou avec les concentrations, en mol·L⁻¹·s⁻¹)\n\nC'est la pente de la **sécante** à la courbe n(P) = f(t).\n\n**Vitesse instantanée** : **v(t) = dn(P)/dt**, pente de la **tangente**.\n\n**Disparition** d'un réactif R : **v = −dn(R)/dt** (positive).\n\n![Formation d'un produit : vitesse et temps de demi-réaction](/cours/physique-chimie-tle-cd/cinetique.svg)\n\n**Avec les coefficients** : pour aA + bB → cC, **v(A)/a = v(B)/b = v(C)/c**.\n\nEn général, la vitesse est **maximale au début**, puis diminue, car les réactifs s'épuisent.\n\n## 4. Temps de demi-réaction t½\n\nDurée au bout de laquelle la moitié du réactif **limitant** a disparu (ou l'avancement a atteint la moitié de sa valeur finale). Il se lit sur la courbe.\n\n## 5. Les facteurs cinétiques\n\n- **Température** : la réaction est plus rapide à chaud. Souvent, 10 °C de plus **doublent** à peu près la vitesse. Le réfrigérateur **ralentit** la dégradation des aliments ; la marmite à pression cuit plus vite.\n- **Concentration** des réactifs : plus elle est grande, plus les chocs sont fréquents.\n- **Surface de contact** : un solide en poudre réagit plus vite. La farine en suspension dans l'air peut **exploser**.\n- **Lumière**, pour certaines réactions.\n- **Catalyseur**\n\n## 6. Le catalyseur\n\nEspèce qui **accélère** une réaction sans apparaître dans le bilan. Il est **régénéré**. Il ne change **pas** l'état final.\n\n- **homogène** : même phase. Fe³⁺ pour la décomposition de l'eau oxygénée.\n- **hétérogène** : platine d'un pot catalytique.\n- **enzymatique** : la **catalase** du foie, l'amylase de la salive. Très efficaces et **sélectives**.\n\n2 H₂O₂ → 2 H₂O + O₂ : très lente seule, rapide avec du dioxyde de manganèse ou un morceau de foie.\n\n## 7. Exemple de calcul\n\nn(I₂) : 0 à t = 0 ; 0,8 mmol à 10 min ; 1,3 à 20 min ; 2,0 à la fin.\n\n- entre 0 et 10 min : 0,08 mmol/min ; entre 10 et 20 min : 0,05\n- t½ : n = 1,0 mmol, vers **13 à 14 min** (lecture sur la courbe)\n\n## À retenir\n\n- Vitesse : pente de la tangente, elle diminue au cours du temps.\n- Température, concentration, catalyseur : trois accélérateurs.",
+      "exercises": [
+        {
+          "title": "Quel facteur ?",
+          "statement": "a) Couper le bois en petits morceaux. b) Mettre le lait au frais. c) Ajouter de la levure. d) Utiliser un acide plus concentré.",
+          "hint": "Quatre facteurs.",
+          "solution": "a) Surface de contact ; b) température ; c) catalyseur (enzymes) ; d) concentration.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Du zinc réagit avec un acide : V(H₂) = 0 à 0 min, 36 mL à 2 min, 60 mL à 4 min, 84 mL à 8 min. Calcule les vitesses moyennes de formation de H₂ sur chaque intervalle, en mmol/min (24 L/mol).",
+          "hint": "24 mL = 1 mmol.",
+          "solution": "0,75 ; 0,5 ; 0,25 mmol/min : la vitesse diminue, car l'acide s'épuise.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Avec les coefficients",
+          "statement": "Pour 2 H₂O₂ → 2 H₂O + O₂, on mesure à un instant la vitesse de formation de O₂ : 3 × 10⁻⁴ mol/s. Quelle est la vitesse de disparition de H₂O₂ ? On double la quantité de catalyseur : que deviennent la vitesse et le volume final de O₂ ?",
+          "hint": "v(H₂O₂)/2 = v(O₂).",
+          "solution": "6 × 10⁻⁴ mol/s. La vitesse augmente, mais le volume final de O₂ ne change pas : un catalyseur ne modifie pas l'état final.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
