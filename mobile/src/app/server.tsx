@@ -34,7 +34,7 @@ export default function Server() {
     <Screen title="Adresse du serveur">
       <Notice>Ne changez cette adresse que si votre établissement vous l'a demandé, par exemple pour utiliser son serveur sur place.</Notice>
       <Card>
-        <Input label="Adresse" value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} keyboardType="url" />
+        <Input label="Adresse" returnKeyType="go" onSubmitEditing={() => { if (!busy) submit(); }} value={text} onChangeText={setText} autoCapitalize="none" autoCorrect={false} keyboardType="url" />
         <T v="tiny" style={{ marginVertical: 10 }}>L'adresse est vérifiée avant d'être enregistrée.</T>
         {error && <ErrorBox message={error} />}
         <Button label="Vérifier et enregistrer" icon={Check} busy={busy} onPress={submit} style={{ marginTop: 12 }} />

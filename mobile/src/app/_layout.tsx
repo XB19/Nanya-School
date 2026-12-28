@@ -9,12 +9,13 @@ import { StatusBar } from 'expo-status-bar';
 import { useEffect } from 'react';
 import { AuthProvider, useAuth } from '../lib/auth';
 import { UnreadProvider } from '../lib/notifications';
+import { PhoneFrame } from '../components/PhoneFrame';
 import { C } from '../theme';
 
 SplashScreen.preventAutoHideAsync();
 
 export default function Layout() {
-  return <AuthProvider><UnreadProvider><Screens /></UnreadProvider></AuthProvider>;
+  return <PhoneFrame><AuthProvider><UnreadProvider><Screens /></UnreadProvider></AuthProvider></PhoneFrame>;
 }
 
 function Screens() {

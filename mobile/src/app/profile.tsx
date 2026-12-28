@@ -24,6 +24,8 @@ export default function Profile() {
     api.get<User>('/api/users/me').then((u) => { setUser(u); setF({ firstName: u.firstName, lastName: u.lastName, phone: u.phone ?? '', birth: isoToInput(u.birthDate) }); }).catch(() => {});
   }, [setUser]);
 
+  const enterSave = () => { if (f.firstName.trim() && f.lastName.trim() && !busy) save(); };
+  const enterPw = () => { if (pw.currentPassword && pw.newPassword.length >= 6 && !pwBusy) change(); };
   const save = async () => {
     if (f.birth && !inputToIso(f.birth)) { setMsg({ ok: false, text: 'Date de naissance non valable (jj/mm/aaaa).' }); return; }
     setBusy(true); setMsg(null);
@@ -47,18 +49,18 @@ export default function Profile() {
       <Card title="Mes informations">
         <View style={{ gap: 14 }}>
           <Row between><T v="small">Email</T><T v="item" style={{ flexShrink: 1 }}>{user.email}</T></Row>
-          <Input label="Prénom" value={f.firstName} onChangeText={(v) => setF({ ...f, firstName: v })} />
-          <Input label="Nom" value={f.lastName} onChangeText={(v) => setF({ ...f, lastName: v })} />
-          <Input label="Téléphone" value={f.phone} onChangeText={(v) => setF({ ...f, phone: v })} keyboardType="phone-pad" />
-          {user.role === 'STUDENT' && <Input label="Date de naissance (jj/mm/aaaa)" value={f.birth} onChangeText={(v) => setF({ ...f, birth: maskDate(v) })} keyboardType="number-pad" />}
+          <Input onSubmitEditing={enterSave} label="Prénom" value={f.firstName} onChangeText={(v) => setF({ ...f, firstName: v })} />
+          <Input onSubmitEditing={enterSave} label="Nom" value={f.lastName} onChangeText={(v) => setF({ ...f, lastName: v })} />
+          <Input onSubmitEditing={enterSave} label="Téléphone" value={f.phone} onChangeText={(v) => setF({ ...f, phone: v })} keyboardType="phone-pad" />
+          {user.role === 'STUDENT' && <Input onSubmitEditing={enterSave} label="Date de naissance (jj/mm/aaaa)" value={f.birth} onChangeText={(v) => setF({ ...f, birth: maskDate(v) })} keyboardType="number-pad" />}
           <Result msg={msg} />
           <Button label="Enregistrer" icon={Save} busy={busy} disabled={!f.firstName.trim() || !f.lastName.trim()} onPress={save} />
         </View>
       </Card>
       <Card title="Changer le mot de passe">
         <View style={{ gap: 14 }}>
-          <Input label="Mot de passe actuel" secureTextEntry autoCapitalize="none" value={pw.currentPassword} onChangeText={(v) => setPw({ ...pw, currentPassword: v })} />
-          <Input label="Nouveau mot de passe (6 caractères min.)" secureTextEntry autoCapitalize="none" value={pw.newPassword} onChangeText={(v) => setPw({ ...pw, newPassword: v })} />
+          <Input onSubmitEditing={enterPw} label="Mot de passe actuel" secureTextEntry autoCapitalize="none" value={pw.currentPassword} onChangeText={(v) => setPw({ ...pw, currentPassword: v })} />
+          <Input onSubmitEditing={enterPw} label="Nouveau mot de passe (6 caractères min.)" secureTextEntry autoCapitalize="none" value={pw.newPassword} onChangeText={(v) => setPw({ ...pw, newPassword: v })} />
           <Result msg={pwMsg} />
           <Button label="Changer le mot de passe" kind="outline" icon={KeyRound} busy={pwBusy} disabled={!pw.currentPassword || pw.newPassword.length < 6} onPress={change} />
         </View>

@@ -79,6 +79,7 @@ function Declare({ account, onDone }: { account: StudentAccount; onDone: () => v
   const [busy, setBusy] = useState(false);
   const date = inputToIso(f.date);
   const badDate = f.date.length === 10 && (!date || date > isoDate());
+  const enter = () => { if (f.reference.trim() && Number(f.amount) && date && !badDate && !busy) save(); };
   const save = async () => {
     setBusy(true); setError(null);
     try {
@@ -91,13 +92,13 @@ function Declare({ account, onDone }: { account: StudentAccount; onDone: () => v
   return (
     <>
       <T v="small">Reste à payer : {fmtMoney(account.balance, account.currency)}{account.pending > 0 ? `, dont ${fmtMoney(account.pending, account.currency)} déjà déclarés` : ''}.</T>
-      <Input label={`Montant (${account.currency})`} keyboardType="number-pad" value={f.amount} onChangeText={(v) => setF({ ...f, amount: v.replace(/\D/g, '') })} />
+      <Input onSubmitEditing={enter} label={`Montant (${account.currency})`} keyboardType="number-pad" value={f.amount} onChangeText={(v) => setF({ ...f, amount: v.replace(/\D/g, '') })} />
       <Select label="Mode de paiement" value={f.method} onChange={(v) => setF({ ...f, method: v as PaymentMethod })}
         options={(['BANQUE', 'VIREMENT', 'MOBILE_MONEY'] as PaymentMethod[]).map((m) => ({ value: m, label: methodLabel[m] }))} />
-      <Input label={f.method === 'MOBILE_MONEY' ? 'ID de la transaction' : f.method === 'VIREMENT' ? 'Référence du virement' : 'Numéro du bordereau'} placeholder="Ex. BRD-12345"
+      <Input onSubmitEditing={enter} label={f.method === 'MOBILE_MONEY' ? 'ID de la transaction' : f.method === 'VIREMENT' ? 'Référence du virement' : 'Numéro du bordereau'} placeholder="Ex. BRD-12345"
         autoCapitalize="characters" autoCorrect={false} value={f.reference} onChangeText={(v) => setF({ ...f, reference: v })} />
-      <Input label="Date du paiement (jj/mm/aaaa)" keyboardType="number-pad" value={f.date} onChangeText={(v) => setF({ ...f, date: maskDate(v) })} error={badDate ? 'Date impossible ou à venir' : undefined} />
-      <Input label="Nom de la personne qui a payé" value={f.payer} onChangeText={(v) => setF({ ...f, payer: v })} />
+      <Input onSubmitEditing={enter} label="Date du paiement (jj/mm/aaaa)" keyboardType="number-pad" value={f.date} onChangeText={(v) => setF({ ...f, date: maskDate(v) })} error={badDate ? 'Date impossible ou à venir' : undefined} />
+      <Input onSubmitEditing={enter} label="Nom de la personne qui a payé" value={f.payer} onChangeText={(v) => setF({ ...f, payer: v })} />
       <T v="tiny">La référence est vérifiée sur le relevé bancaire : une référence déjà utilisée ou introuvable sera refusée.</T>
       {error && <ErrorBox message={error} />}
       <Button label="Déclarer" icon={Send} busy={busy} disabled={!f.reference.trim() || !Number(f.amount) || !date || badDate} onPress={save} />

@@ -42,7 +42,7 @@ export default function Login() {
           <View><T v="title">Se connecter</T><T color={C.muted}>Le même compte que sur le site.</T></View>
           {notice && !error && <Notice tone="warning">{notice}</Notice>}
           {error && <ErrorBox message={error} />}
-          <Input label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" autoCorrect={false} keyboardType="email-address" autoComplete="email" placeholder="eleve@ecole.tg" />
+          <Input label="Email" value={email} onChangeText={setEmail} autoCapitalize="none" autoCorrect={false} keyboardType="email-address" autoComplete="email" placeholder="eleve@ecole.tg" returnKeyType="go" onSubmitEditing={submit} />
           <Input label="Mot de passe" value={password} onChangeText={setPassword} secureTextEntry={!show} autoCapitalize="none" autoComplete="current-password" onSubmitEditing={submit} returnKeyType="go"
             right={<Pressable onPress={() => setShow(!show)} hitSlop={8} style={{ padding: 9 }} accessibilityRole="button" accessibilityLabel={show ? 'Cacher le mot de passe' : 'Voir le mot de passe'}>{show ? <EyeOff size={20} color={C.muted} /> : <Eye size={20} color={C.muted} />}</Pressable>} />
           <Button label="Se connecter" icon={LogIn} busy={busy} disabled={!email.trim() || !password} onPress={submit} />

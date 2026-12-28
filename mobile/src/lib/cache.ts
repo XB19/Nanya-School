@@ -41,9 +41,11 @@ export function useApi<T>(path: string | null): Loaded<T> {
     { path: null, data: null, error: null, busy: true });
   const [refreshing, setRefreshing] = useState(false);
   const run = useRef(0);
+  const asked = useRef<string | null>(null);
 
   const load = useCallback(async () => {
     if (!path) return;
+    asked.current = path;
     const id = ++run.current;
     const mine = () => id === run.current;
     let fresh = false;
@@ -75,6 +77,11 @@ export function useApi<T>(path: string | null): Loaded<T> {
     return () => sub.remove();
   }, [load]));
   useEffect(() => () => { run.current++; }, []);
+  // Filet de sécurité : sur le web, juste après la connexion, l'écran peut s'afficher sans recevoir le « focus ».
+  useEffect(() => {
+    const t = setTimeout(() => { if (path && asked.current !== path) load(); }, 100);
+    return () => clearTimeout(t);
+  }, [path, load]);
 
   const reload = useCallback(async () => {
     setRefreshing(true);

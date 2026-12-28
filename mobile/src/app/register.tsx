@@ -26,6 +26,7 @@ export default function Register() {
   const student = f.role === 'STUDENT';
   const series = seriesOf(levels, f.levelId);
 
+  const enter = () => { if (!busy) submit(); };
   const submit = async () => {
     const found: Record<string, string> = {};
     if (!f.schoolCode) found.schoolCode = 'Choisissez un établissement';
@@ -56,16 +57,16 @@ export default function Register() {
       <Chips value={f.role} onChange={set('role')} options={[{ value: 'STUDENT', label: 'Je suis élève' }, { value: 'PARENT', label: 'Je suis parent' }]} />
       {schools.length === 0 && error && <Button label="Recharger la liste des écoles" kind="outline" small onPress={load} />}
       <Select label="Établissement" value={f.schoolCode} onChange={set('schoolCode')} error={errors.schoolCode} options={schools.map((x) => ({ value: x.code, label: x.city ? `${x.name} (${x.city})` : x.name }))} />
-      <Input label="Prénom" value={f.firstName} onChangeText={set('firstName')} error={errors.firstName} autoComplete="given-name" />
-      <Input label="Nom" value={f.lastName} onChangeText={set('lastName')} error={errors.lastName} autoComplete="family-name" />
-      <Input label="Email" value={f.email} onChangeText={set('email')} error={errors.email} autoCapitalize="none" autoCorrect={false} keyboardType="email-address" autoComplete="email" />
-      <Input label="Mot de passe (6 caractères min.)" value={f.password} onChangeText={set('password')} error={errors.password} secureTextEntry autoCapitalize="none" autoComplete="new-password" />
-      <Input label="Téléphone (facultatif)" value={f.phone} onChangeText={set('phone')} keyboardType="phone-pad" />
+      <Input onSubmitEditing={enter} returnKeyType="go" label="Prénom" value={f.firstName} onChangeText={set('firstName')} error={errors.firstName} autoComplete="given-name" />
+      <Input onSubmitEditing={enter} returnKeyType="go" label="Nom" value={f.lastName} onChangeText={set('lastName')} error={errors.lastName} autoComplete="family-name" />
+      <Input onSubmitEditing={enter} returnKeyType="go" label="Email" value={f.email} onChangeText={set('email')} error={errors.email} autoCapitalize="none" autoCorrect={false} keyboardType="email-address" autoComplete="email" />
+      <Input onSubmitEditing={enter} returnKeyType="go" label="Mot de passe (6 caractères min.)" value={f.password} onChangeText={set('password')} error={errors.password} secureTextEntry autoCapitalize="none" autoComplete="new-password" />
+      <Input onSubmitEditing={enter} returnKeyType="go" label="Téléphone (facultatif)" value={f.phone} onChangeText={set('phone')} keyboardType="phone-pad" />
       {student ? (
         <>
           <Select label="Classe" value={f.levelId} onChange={(v) => setF((x) => ({ ...x, levelId: v, series: '' }))} error={errors.levelId} options={levels.map((l) => ({ value: String(l.id), label: l.name }))} />
           {series.length > 0 && <Select label="Série" value={f.series} onChange={set('series')} error={errors.series} options={series.map((x) => ({ value: x, label: x }))} />}
-          <Input label="Date de naissance (jj/mm/aaaa, facultatif)" value={f.birth} onChangeText={(v) => set('birth')(maskDate(v))} keyboardType="number-pad" error={errors.birthDate} />
+          <Input onSubmitEditing={enter} returnKeyType="go" label="Date de naissance (jj/mm/aaaa, facultatif)" value={f.birth} onChangeText={(v) => set('birth')(maskDate(v))} keyboardType="number-pad" error={errors.birthDate} />
         </>
       ) : <Notice>Après l'inscription, l'établissement rattachera votre compte à celui de vos enfants.</Notice>}
     </Screen>
