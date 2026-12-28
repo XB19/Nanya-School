@@ -1,0 +1,692 @@
+{
+  "course": {
+    "title": "Français 5e",
+    "subjectCode": "FR",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel de français (2024) : 22 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Communiquer : qui parle à qui ?",
+      "theme": "Les moyens de communication",
+      "summary": "La situation de communication et ses marques dans un texte.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn tam-tam résonne dans la nuit. Un téléphone vibre. Un panneau clignote. Trois objets, un même but : faire passer un **message**.\n\n## 1. Les éléments de la communication\n\n- **Émetteur** : celui qui envoie le message.\n- **Récepteur** : celui qui le reçoit.\n- **Message** : ce qui est dit.\n- **Canal** : le moyen. Voix, papier, téléphone, radio.\n- **Code** : la langue, les gestes, les signaux. Il doit être **commun** aux deux.\n- **Contexte** : où, quand, à quel sujet.\n\n**Exemple.** Afi envoie un message vocal en éwé à Yao pour l'inviter. Émetteur : Afi. Récepteur : Yao. Canal : téléphone. Code : éwé.\n\n## 2. Anciens et nouveaux moyens\n\n- **Traditionnels** : tam-tam parleur, crieur public, cloche, messager, sifflet\n- **Modernes** : lettre, téléphone, radio, télévision, Internet\n\nChacun a ses forces. Le crieur touche même ceux qui n'ont pas de téléphone ; Internet traverse le monde en une seconde, mais une fausse nouvelle aussi.\n\n## 3. Les marques dans un texte\n\n- **pronoms** : *je, tu, nous, vous*\n- **mots d'adresse** : *Mes amis, Monsieur*\n- **indicateurs** liés à la situation : *ici, demain, ce matin*\n- **ponctuation** : guillemets, tirets, points d'interrogation\n\n> « **Yao**, **je** t'attends **ici** **demain** ! »\n\nSans savoir qui parle, où et quand, on ne comprend ni *je*, ni *ici*, ni *demain*.\n\n## 4. Donner son opinion à l'oral\n\n1. Je dis ce que je pense : *À mon avis…*\n2. Je donne une raison : *parce que…*\n3. J'illustre : *par exemple…*\n\n## À retenir\n\n- Émetteur, récepteur, message, canal, code, contexte.\n- Sans code commun, pas de communication.",
+      "exercises": [
+        {
+          "title": "Retrouver les éléments",
+          "statement": "« Le directeur annonce au micro, en français, que les cours finiront à midi. » Donne l'émetteur, les récepteurs, le canal et le code.",
+          "hint": "Qui parle ? À qui ? Par quel moyen ?",
+          "solution": "Émetteur : le directeur. Récepteurs : les élèves (et le personnel). Canal : le micro, la voix. Code : la langue française.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi ça échoue ?",
+          "statement": "a) Un touriste japonais lit une affiche en éwé. b) Le réseau coupe pendant l'appel. Quel élément pose problème ?",
+          "hint": "Code ou canal ?",
+          "solution": "a) Le code n'est pas commun. b) Le canal est interrompu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Présente en cinq phrases un avantage et un inconvénient du crieur public et de WhatsApp, puis donne ton opinion.",
+          "hint": "Avis, raison, exemple.",
+          "solution": "Exemple : « Le crieur public informe tout le village, même ceux qui ne savent pas lire. En revanche, sa voix ne porte pas loin. WhatsApp atteint des parents à l'étranger en une seconde. Mais une rumeur y circule aussi vite qu'une vérité. À mon avis, il faut garder les deux, car ils ne touchent pas les mêmes personnes. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Du SMS au texte correct, et la lettre familière",
+      "theme": "Les moyens de communication",
+      "summary": "Réécrire proprement et répondre à une lettre.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Slt, g pa pu vnir hier, dsl. tu fé koi 2m1 ? » Tu comprends. Et ta grand-mère ? Et ton professeur ?\n\n## 1. Pourquoi réécrire ?\n\nLe SMS est utile entre amis pressés. Mais un texte pour l'école, un adulte ou une administration doit être **correct**. On choisit son écriture selon le **destinataire**.\n\n## 2. La méthode\n\n1. Lire à voix haute.\n2. Écrire les mots en entier.\n3. Rétablir majuscules, ponctuation, accents, apostrophes.\n4. Vérifier les accords.\n5. Ajouter les mots oubliés (*ne… pas*).\n\n**Résultat** : « Salut ! Je n'ai pas pu venir hier, je suis désolé. Que fais-tu demain ? »\n\n## 3. La lettre familière : rappel\n\nLieu et date, formule d'appel, corps, formule finale, signature.\n\n## 4. Annoncer un événement\n\n**Heureux** : *J'ai une excellente nouvelle ! Imagine un peu…*\n\n**Malheureux** : *J'ai une triste nouvelle à t'annoncer. Nous avons beaucoup de peine.* On prépare le lecteur, on reste simple.\n\n## 5. Répondre à une lettre\n\n- **Remercier** ou accuser réception : *J'ai bien reçu ta lettre du 3 mai.*\n- **Réagir** à la nouvelle : *Félicitations ! / Je partage ta peine.*\n- **Répondre** aux questions posées\n- Donner à son tour des nouvelles\n\n> Kpalimé, le 10 mai 2027\n>\n> Cher Komi,\n>\n> J'ai bien reçu ta lettre et j'ai sauté de joie : te voilà grand frère ! Félicitations à tes parents. Comment s'appelle le bébé ? Tu me demandes si je viendrai aux vacances. Oui ! Mon oncle m'accompagnera le 2 juillet.\n>\n> À très bientôt,\n>\n> Mensah\n\n## À retenir\n\n- J'adapte mon écriture à celui qui me lit.\n- Répondre, c'est d'abord réagir à ce que l'autre a écrit.",
+      "exercises": [
+        {
+          "title": "Réécrire",
+          "statement": "« Mrc bcp pr le livr. jlé fini. a+ »",
+          "hint": "Mots entiers, majuscules, apostrophe.",
+          "solution": "« Merci beaucoup pour le livre. Je l'ai fini. À plus tard ! »",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir le ton",
+          "statement": "Transforme ce message pour ton professeur : « jpeu pa vnir ojd chui malad »",
+          "hint": "Vouvoiement et formules.",
+          "solution": "« Bonjour Monsieur, je ne peux pas venir aujourd'hui, car je suis malade. Je vous prie de m'excuser. Kossi A., classe de 5e B. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Répondre",
+          "statement": "Ta cousine t'écrit que sa case a pris feu, sans blessé, mais que ses cahiers ont brûlé. Réponds-lui en dix lignes.",
+          "hint": "Réagir, proposer, encourager.",
+          "solution": "On vérifie : lieu, date, appel ; accusé de réception ; soulagement (personne n'est blessé) et peine ; une aide concrète, comme recopier des cours ou envoyer des cahiers ; encouragement ; formule finale ; signature.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La ponctuation et les nombres en lettres",
+      "theme": "Les moyens de communication",
+      "summary": "Deux points, point-virgule, parenthèses, tiret, apostrophe et numéraux.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Le directeur dit : l'élève est un âne. » « Le directeur, dit l'élève, est un âne. » Qui insulte qui ? Tout dépend des signes.\n\n## 1. Des signes à bien utiliser\n\n- **Deux points** : annoncent une parole, une liste, une explication. *Il a tout : riz, huile, sel.*\n- **Point-virgule** : sépare deux idées proches. *Le ciel s'assombrit ; le vent se lève.*\n- **Guillemets** : encadrent des paroles ou un mot particulier.\n- **Parenthèses** : ajoutent une précision que l'on peut supprimer. *Sokodé (région Centrale) est animée.*\n- **Tiret long** : change de personnage. **Trait d'union** : relie les mots. *Grand-père, dit-il*\n- **Apostrophe** : remplace une voyelle devant une voyelle ou un h muet. *L'ami, j'arrive, qu'il, s'il*\n\nOn n'écrit **jamais** *si elle* → *s'elle*. Seul *si il* devient *s'il*.\n\n## 2. Les adjectifs numéraux cardinaux\n\nIls indiquent un **nombre**. Ils sont **invariables** : *les quatre saisons, mille francs*.\n\n**Exceptions** : *vingt* et *cent* prennent un **s** quand ils sont **multipliés** et **terminent** le nombre.\n\n- quatre-vingt**s** ; quatre-vingt-trois\n- deux cent**s** ; deux cent dix\n\n*Million* et *milliard* sont des **noms** : *deux million**s***.\n\n## 3. Le trait d'union\n\nIl relie les nombres plus petits que cent, sauf avec *et* : *vingt-trois, soixante et onze*. (Depuis 1990, on peut aussi le mettre partout : *deux-cent-dix*.)\n\n## 4. Prépositions suivies de l'infinitif\n\n*à, de, pour, sans, avant de, afin de* + **infinitif**\n\n*Il part **sans manger**. Elle travaille **pour réussir**.* On n'écrit donc jamais *pour réussi*.\n\n## À retenir\n\n- quatre-vingts, deux cents, mais quatre-vingt-un, deux cent un.\n- Après une préposition : infinitif.",
+      "exercises": [
+        {
+          "title": "En lettres",
+          "statement": "a) 80 ; b) 83 ; c) 300 ; d) 305 ; e) 2 000.",
+          "hint": "Le s seulement à la fin du nombre.",
+          "solution": "a) quatre-vingts ; b) quatre-vingt-trois ; c) trois cents ; d) trois cent cinq ; e) deux mille.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ponctuer",
+          "statement": "Ajoute les signes : « Ma tante une excellente cuisinière prépare trois plats du riz du foufou de l'akoumé »",
+          "hint": "Précision, puis liste.",
+          "solution": "« Ma tante (une excellente cuisinière) prépare trois plats : du riz, du foufou, de l'akoumé. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Corriger",
+          "statement": "Corrige les cinq erreurs : « Il est partit sans mangé. S'elle vient, donne lui quatres-vingt francs. »",
+          "hint": "Participe, infinitif, apostrophe, trait d'union, numéral.",
+          "solution": "Il est **parti** sans **manger**. **Si elle** vient, donne-**lui** (trait d'union) **quatre-vingts** francs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Présent et futur simple de l'indicatif",
+      "theme": "Conjugaison",
+      "summary": "Formes, pièges et accord avec plusieurs sujets.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Demain, je **pars** à Kara. » Le verbe est au présent, mais l'action est future ! Le présent est un temps très souple.\n\n## 1. Le présent\n\n- **1er groupe** : -e, -es, -e, -ons, -ez, -ent\n- **2e groupe** : finis, finis, finit, finissons, finissez, finissent\n- **3e groupe** : souvent **-s, -s, -t** (*je cours, il court*) ; **-ds, -ds, -d** (*je prends, il prend*) ; **-x, -x, -t** (*je peux, il peut*)\n\nAttention : *vous **êtes**, vous **faites**, vous **dites*** ; *ils font, ils vont, ils ont, ils sont*.\n\n**Appeler, jeter** : *j'appe**ll**e, nous appelons ; je je**tt**e, nous jetons*. **Acheter, geler** : *j'ach**è**te*.\n\n## 2. Ses valeurs\n\n- action **en cours** : *Il pleut.*\n- **habitude** : *Je me lève à six heures.*\n- **vérité générale** : *La Terre tourne.*\n- **futur ou passé proche** : *J'arrive !*\n- **présent de narration** : dans un récit, pour rendre la scène vivante\n\n## 3. Le futur simple\n\nInfinitif + **-ai, -as, -a, -ons, -ez, -ont** : *je parlerai, tu finiras, il prendra* (sans le e final)\n\n**Irréguliers** : être → *serai* ; avoir → *aurai* ; aller → *irai* ; faire → *ferai* ; venir → *viendrai* ; voir → *verrai* ; pouvoir → *pourrai* ; courir → *courrai* ; envoyer → *enverrai*\n\n**N'oublie pas le e** : *je cri**e**rai, il jou**e**ra, tu étudi**e**ras*.\n\n**Valeurs** : action à venir ; ordre poli : *Vous rendrez le devoir lundi.*\n\n## 4. Combiner des personnes\n\n- toi + moi = **nous** : *Toi et moi **irons**.*\n- toi + lui = **vous** : *Afi et toi **irez**.*\n- lui + elle = **ils**\n- **C'est moi qui** + 1re personne : *C'est moi qui **ai** gagné. C'est vous qui **avez** raison.*\n\n## À retenir\n\n- je crierai, tu joueras : le e se cache.\n- C'est moi qui ai, c'est toi qui as.",
+      "exercises": [
+        {
+          "title": "Conjuguer",
+          "statement": "a) *faire*, vous, présent ; b) *jouer*, il, futur ; c) *venir*, nous, futur ; d) *jeter*, je, présent.",
+          "hint": "Relis les irréguliers.",
+          "solution": "a) vous faites ; b) il jouera ; c) nous viendrons ; d) je jette.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avec plusieurs sujets",
+          "statement": "Au futur : a) Toi et moi (partir). b) Yao et toi (être) prêts. c) C'est moi qui (avoir) la clé.",
+          "hint": "Remplace par un seul pronom.",
+          "solution": "a) partirons ; b) serez ; c) aurai.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La valeur du présent",
+          "statement": "Donne la valeur : a) L'eau bout à 100 °C. b) Chaque samedi, il lave la cour. c) Attends, je viens ! d) Soudain, la porte s'ouvre et le voleur entre. (récit au passé)",
+          "hint": "Vérité, habitude, futur proche, narration.",
+          "solution": "a) Vérité générale ; b) habitude ; c) futur proche ; d) présent de narration.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Comprendre un texte : classer et justifier",
+      "theme": "Ville et campagne",
+      "summary": "Hiérarchiser les informations et donner une impression.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn texte contient dix informations. Lesquelles garder ? Comme au marché, il faut savoir trier.\n\n## 1. Le texte\n\n> À Lomé, Sélom dort mal. Les klaxons commencent à quatre heures. Pour aller au collège, il prend deux taxis-motos et avale plus de fumée que de bouillie. Pourtant, il a l'électricité, une bibliothèque et des cours de guitare. Aux vacances, chez sa grand-mère à Danyi, il retrouve le silence, l'air frais et les mangues cueillies à la main. Mais le premier hôpital est à deux heures de route. « Où préfères-tu vivre ? » lui demande-t-on. Il sourit : « Là où je ne suis pas. »\n\n## 2. Hiérarchiser\n\n1. **Idée principale** : la ville et la campagne ont chacune des avantages et des inconvénients.\n2. **Idées secondaires** : bruit, transports, services ; calme, nature, éloignement.\n3. **Détails** : quatre heures, deux taxis-motos, guitare.\n\n**Pour trouver l'idée principale** : de quoi parle-t-on du début à la fin ?\n\n## 3. Explicite et implicite\n\n- **Explicite** : où est le premier hôpital ? À deux heures de route.\n- **Implicite** : que veut dire « Là où je ne suis pas » ? Que l'on désire toujours ce que l'on n'a pas.\n\n## 4. Formuler une impression et la justifier\n\nImpression + **preuve** du texte.\n\n*Le texte est amusant, **car** Sélom « avale plus de fumée que de bouillie ».*\n\n## 5. Le compte rendu de lecture\n\nTitre et auteur ; de quoi il s'agit ; les étapes ; une impression justifiée. Durée : deux ou trois minutes, sans lire sa feuille.\n\n## À retenir\n\n- Principal, secondaire, détail.\n- Une impression sans preuve ne vaut rien.",
+      "exercises": [
+        {
+          "title": "Explicite",
+          "statement": "a) Comment Sélom va-t-il au collège ? b) Où habite sa grand-mère ?",
+          "hint": "C'est écrit.",
+          "solution": "a) Avec deux taxis-motos. b) À Danyi.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer",
+          "statement": "Relève deux avantages et un inconvénient de la ville, deux avantages et un inconvénient de la campagne.",
+          "hint": "« Pourtant » et « mais » t'aident.",
+          "solution": "Ville : électricité, bibliothèque (ou cours de guitare) ; bruit (ou fumée). Campagne : silence, air frais (ou mangues) ; hôpital éloigné.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon choix",
+          "statement": "En dix lignes, dis où tu aimerais vivre, en ville ou à la campagne. Deux arguments, un exemple, une phrase de conclusion.",
+          "hint": "Avis, raisons, exemple.",
+          "solution": "On vérifie : le choix est clair dès le début ; deux arguments différents reliés par *d'abord* et *de plus* ; un exemple vécu ; on reconnaît un défaut du lieu choisi (*certes… mais*) ; une conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Consonnes doubles et familles de mots",
+      "theme": "Ville et campagne",
+      "summary": "Préfixes, suffixes et orthographe.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Apporter* prend deux p, *apercevoir* un seul. *Rationnel* a deux n, *rationalité* un seul. Y a-t-il des règles ? Presque !\n\n## 1. Après certains préfixes\n\nLa consonne double souvent, car le préfixe s'est **collé** au mot :\n\n- **ad-** → *ac-, af-, al-, ap-, at-* : *accourir, affaiblir, allonger, apporter, attirer*\n- **e(x)-** → *ef-* : *effacer, effrayer*. Tous les verbes en *eff-* prennent deux f.\n- **ob-, sub-** → *of-, op-, suf-, sup-* : *offrir, opposer, suffire, supporter*\n- **in-** → *il-, im-, ir-* : *illégal, immobile, irréel*\n\n**Exceptions à connaître** : *apercevoir, apaiser, aplatir, agrandir, alourdir, afin, atelier*.\n\n## 2. Dans les suffixes\n\n- **-onner** : *donner, pardonner, klaxonner*. Mais *téléphoner, s'époumoner*\n- **-otter, -oter** : *trotter, grelotter, frotter*. Mais *tapoter, raconter*\n- **-elle, -ette, -enne** : *ruelle, fillette, citoyenne*\n\n## 3. Les familles de mots\n\n- *terre* : terrain, enterrer, atterrir, souterrain\n- *ville* : village, villageois, villa\n\n**Pièges** : *char**r**ette, char**r**ue*, mais *cha**r**iot* (chariot ou charriot depuis 1990) ; *ho**nn**eur*, mais *ho**n**orer* ; *ho**mm**e*, mais *ho**m**icide*.\n\n## 4. Des adverbes en -ment\n\n*-ant → **-amment*** ; *-ent → **-emment*** : *constant, constamment ; prudent, prudemment*. On prononce les deux [amɑ̃].\n\n## À retenir\n\n- eff-, off-, suff- : toujours deux f.\n- En cas de doute, je cherche la famille ou le dictionnaire.",
+      "exercises": [
+        {
+          "title": "Une ou deux consonnes ?",
+          "statement": "a) a(p)eler ; b) a(p)ercevoir ; c) e(f)acer ; d) o(f)rir ; e) a(g)randir.",
+          "hint": "Deux exceptions.",
+          "solution": "a) appeler ; b) apercevoir ; c) effacer ; d) offrir ; e) agrandir.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Contraires",
+          "statement": "Forme le contraire : a) *lisible* ; b) *mobile* ; c) *réel* ; d) *mortel* ; e) *légal*.",
+          "hint": "il-, im-, ir-.",
+          "solution": "a) illisible ; b) immobile ; c) irréel ; d) immortel ; e) illégal.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La famille de *porter*",
+          "statement": "Trouve six mots de la famille de *porter*, avec trois préfixes différents, et emploie deux d'entre eux dans une phrase.",
+          "hint": "ap-, em-, trans-, sup-, ex-, dé-.",
+          "solution": "Apporter, emporter, transporter, supporter, exporter, déporter, porteur, portable. Exemple : « Le camion **transporte** les ananas que le Togo **exporte**. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Temps composés et formes de phrases",
+      "theme": "Grammaire",
+      "summary": "Affirmative, négative, passive, emphatique, impersonnelle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Yao a cassé le vase. » « C'est Yao qui a cassé le vase ! » « Le vase a été cassé. » Même fait, trois effets.\n\n## 1. Passé composé et plus-que-parfait\n\n- **Passé composé** : auxiliaire au présent + participe. *J'ai parlé, je suis tombé(e).*\n- **Plus-que-parfait** : auxiliaire à l'imparfait + participe. *J'avais parlé, j'étais tombé(e).*\n\n*Quand je suis arrivé, le car **était** déjà **parti**.* Le départ a lieu **avant**.\n\n## 2. Types et formes\n\nUne phrase a **un type** (déclaratif, interrogatif, impératif, exclamatif) et des **formes** :\n\n**Affirmative / négative**\n\n*ne… pas, ne… plus, ne… jamais, ne… rien, personne ne, ne… que* (seulement)\n\n*Il mange toujours* → *Il **ne** mange **jamais**.* *Quelqu'un vient* → ***Personne ne** vient.*\n\nÀ l'écrit, on n'oublie pas le **ne** : *Je **n'ai** pas faim.*\n\n**Active / passive**\n\n*Le vent arrache le toit* → *Le toit est arraché **par** le vent.*\n\n**Neutre / emphatique** : on met un élément en valeur.\n\n- *C'est… qui, c'est… que* : ***C'est** ma mère **qui** chante.*\n- reprise par un pronom : *Ce film, je **l'adore** !*\n\n**Personnelle / impersonnelle** : *il* ne remplace personne.\n\n- *Il pleut. Il faut partir. Il manque deux chaises* (= deux chaises manquent).\n\n## À retenir\n\n- La négation a deux mots : ne… pas.\n- « C'est… qui » met en relief.",
+      "exercises": [
+        {
+          "title": "À la forme négative",
+          "statement": "a) Il pleut encore. b) J'ai tout compris. c) Quelqu'un frappe. d) Elle rit toujours.",
+          "hint": "ne… plus, ne… rien, personne ne, ne… jamais.",
+          "solution": "a) Il ne pleut plus. b) Je n'ai rien compris. c) Personne ne frappe. d) Elle ne rit jamais.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mettre en valeur",
+          "statement": "Mets le groupe souligné en relief avec *c'est… qui* ou *c'est… que* : a) *Afi* a gagné. b) J'attends *le facteur*. c) Il est né *à Kara*.",
+          "hint": "Sujet : qui. Autre : que.",
+          "solution": "a) C'est Afi qui a gagné. b) C'est le facteur que j'attends. c) C'est à Kara qu'il est né.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyser et transformer",
+          "statement": "« Les vagues ont détruit trois maisons. » Mets au passif, puis au plus-que-parfait actif. Donne le type et les formes de : *N'as-tu rien vu ?*",
+          "hint": "Garde le temps ; accorde.",
+          "solution": "Passif : « Trois maisons ont été détruites par les vagues. » Plus-que-parfait : « Les vagues avaient détruit trois maisons. » *N'as-tu rien vu ?* : type interrogatif, forme négative et active.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Argumenter sur une tradition",
+      "theme": "Coutumes et traditions",
+      "summary": "Repérer et construire une opinion argumentée.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il faut supprimer cette coutume ! » « Jamais ! » On crie, mais personne n'explique. Comment passer de la dispute au **débat** ?\n\n## 1. Quatre mots\n\n- **Thème** : de quoi on parle. *La dot*\n- **Thèse** (opinion) : ce que l'on pense. *Elle devrait rester symbolique.*\n- **Argument** : la raison. *Une dot trop chère endette les familles.*\n- **Exemple** : la preuve concrète. *Mon cousin rembourse encore après deux ans.*\n\n## 2. Le texte\n\n> Dans mon village, la fête des moissons réunit chaque année les familles dispersées. **D'abord**, elle permet aux jeunes de connaître leurs anciens. **De plus**, elle fait vivre les artisans : l'an dernier, ma tante a vendu quarante pagnes en deux jours. **Certes**, elle coûte cher, **mais** chacun participe selon ses moyens. **C'est pourquoi** je souhaite qu'elle continue.\n\n## 3. Les liens logiques\n\n- **cause** : car, parce que, puisque, en effet\n- **conséquence** : donc, c'est pourquoi, si bien que\n- **addition** : de plus, en outre, aussi\n- **opposition** : mais, pourtant, cependant, au contraire\n- **concession** : certes… mais\n- **conclusion** : ainsi, enfin, en somme\n\n## 4. Bien débattre\n\nÉcouter, reformuler (« Si je comprends bien… »), critiquer les **idées** et non les personnes, accepter de changer d'avis.\n\n## 5. Toutes les traditions se valent-elles ?\n\nBeaucoup sont une richesse : contes, danses, entraide, respect des anciens. Mais une pratique qui **blesse** ou **prive de droits**, comme le mariage forcé ou les mutilations, ne se justifie pas par l'ancienneté.\n\n## À retenir\n\n- Thèse + argument + exemple.\n- « Certes… mais » montre qu'on a écouté l'autre.",
+      "exercises": [
+        {
+          "title": "Argument ou exemple ?",
+          "statement": "a) « La danse développe la solidarité. » b) « L'an dernier, notre groupe a aidé un danseur blessé. »",
+          "hint": "Idée générale ou cas précis ?",
+          "solution": "a) Argument ; b) exemple.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Étudier le texte",
+          "statement": "Trouve la thèse, deux arguments, un exemple et la concession.",
+          "hint": "Suis les mots en gras.",
+          "solution": "Thèse : la fête doit continuer. Arguments : elle fait connaître les anciens ; elle fait vivre les artisans. Exemple : la tante a vendu quarante pagnes. Concession : elle coûte cher.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ton avis",
+          "statement": "Choisis une tradition de ton milieu. Rédige un paragraphe : thèse, deux arguments, un exemple, une concession.",
+          "hint": "Prends le texte comme modèle.",
+          "solution": "On vérifie : la tradition est présentée ; la thèse est nette ; deux arguments différents ; un exemple précis ; « certes… mais » ; des liens logiques variés ; aucun mot blessant pour un peuple ou une religion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Lire et décrire une image",
+      "theme": "Coutumes et traditions",
+      "summary": "Du regard à l'interprétation.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Je vois un homme. » Regarde mieux : que fait-il ? Où est la lumière ? Pourquoi est-il si petit dans l'image ?\n\n## 1. Présenter\n\n**Nature** (photo, dessin, affiche, tableau), **auteur**, **date**, **sujet**.\n\n## 2. Décrire, plan par plan\n\n- **Premier plan** : le plus près de nous\n- **Second plan**\n- **Arrière-plan** : le fond\n- à gauche, à droite, au centre\n\nOn note personnages, gestes, objets, couleurs, lumière.\n\n## 3. Interpréter\n\n- Que **ressent**-on ? Couleurs chaudes : joie, chaleur. Couleurs froides : calme, tristesse.\n- Que **veut dire** l'auteur ?\n- Que voit-on en premier, et **pourquoi** ?\n\n**Exemple.** *Au premier plan, de dos, un enfant tient une calebasse vide. Au second plan, un puits sec. À l'arrière-plan, une ville brille de toutes ses lumières. Le contraste montre l'injustice de l'accès à l'eau.*\n\n## 4. L'image et le texte\n\nUne illustration peut **montrer** ce que dit le texte, le **compléter** ou le **contredire** avec humour.\n\n## 5. Attention aux images trompeuses\n\nCadrage, retouche, intelligence artificielle : une image n'est pas toujours une preuve.\n\n## 6. Écrire à partir d'une image\n\nJe décris, puis j'imagine : que s'est-il passé avant ? Que va-t-il arriver ?\n\n## À retenir\n\n- Présenter, décrire, interpréter.\n- « Je vois » vient avant « je pense ».",
+      "exercises": [
+        {
+          "title": "Décrire ou interpréter ?",
+          "statement": "a) Une femme porte un panier. b) Elle semble épuisée par une longue vie de travail. c) Le ciel est rouge.",
+          "hint": "Je vois ou je pense ?",
+          "solution": "Décrire : a) et c). Interpréter : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "Range du plus proche au plus lointain : une montagne, une marmite fumante, trois femmes assises derrière la marmite.",
+          "hint": "Plans.",
+          "solution": "Premier plan : la marmite. Second plan : les trois femmes. Arrière-plan : la montagne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "À partir d'une photo",
+          "statement": "Choisis une photo de fête de ton milieu. Décris-la en six lignes, puis écris en quatre lignes ce qui se passe juste après.",
+          "hint": "Trois plans, puis récit.",
+          "solution": "On vérifie : nature et sujet de la photo ; trois plans ; couleurs et gestes ; une interprétation justifiée ; un récit qui respecte ce que montre l'image.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le son [s], les finales -tion et le champ lexical",
+      "theme": "Coutumes et traditions",
+      "summary": "Orthographe et vocabulaire.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Scie, cinq, poisson, façon, attention, dix* : un seul son, six écritures !\n\n## 1. Écrire le son [s]\n\n- **s** : *sable, danse*\n- **ss** entre deux voyelles : *tasse*\n- **c** devant e, i, y : *cérémonie*\n- **ç** devant a, o, u : *façade*\n- **sc** : *science, scène, descendre, piscine*\n- **t** dans *-tie, -tien, -tieux* : *démocratie, patient, ambitieux*\n- **x** : *six, dix, soixante*\n\n## 2. Les finales [sjɔ̃]\n\n- **-tion**, le plus souvent : *tradition, éducation*\n- **-ssion** : *passion, mission, discussion* ; et les noms tirés de verbes en *-mettre, -céder* : *permission, succession*\n- **-sion** : après l ou r, souvent : *expulsion, version* ; et *pension*\n- **-xion** : *réflexion, connexion, flexion*. Mais *connecter → connexion*\n- **-cion** : *suspicion*\n\n## 3. Le champ lexical\n\nC'est l'ensemble des mots d'un texte qui se rapportent à un même **thème**.\n\n**La fête** : *danse, tam-tam, pagne, foule, rire, repas, chanter, joyeux*\n\nIl contient des noms, des verbes et des adjectifs. Il crée une **atmosphère**.\n\nÀ ne pas confondre avec la **famille de mots** : *danse, danseur, danser* (même radical).\n\n## 4. Sens propre et sens figuré\n\n*Les **racines** de l'arbre* (propre) ; *retrouver ses **racines*** (figuré : ses origines).\n\n## À retenir\n\n- Champ lexical : même thème. Famille : même radical.\n- -tion est la finale la plus fréquente ; j'apprends les autres.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "a) tradi…ion ; b) pa…ion (amour) ; c) réfle…ion ; d) dé…endre ; e) le…on.",
+          "hint": "t, ss, x, sc, ç.",
+          "solution": "a) tradition ; b) passion ; c) réflexion ; d) descendre ; e) leçon.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Champ lexical ou famille ?",
+          "statement": "a) mer, pêcheur, vague, filet, sel. b) pêche, pêcheur, pêcher, pêcherie.",
+          "hint": "Même radical ?",
+          "solution": "a) Champ lexical de la mer. b) Famille de mots.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Créer une atmosphère",
+          "statement": "Écris cinq lignes sur une cérémonie de ton milieu avec au moins huit mots du champ lexical de la musique.",
+          "hint": "Instruments, sons, gestes.",
+          "solution": "Exemple : « Les **tam-tams** **grondent**. Un **chanteur** lance le **refrain**, la foule le **reprend**. Les **castagnettes** claquent en **rythme**. Une **flûte** ajoute sa **mélodie** légère, et les pieds des danseurs battent la **mesure**. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "L'attribut, l'adverbe et le subjonctif d'être et avoir",
+      "theme": "Grammaire",
+      "summary": "Construire le groupe verbal.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Le chef est sage. » « On le trouve sage. » Dans les deux cas, *sage* décrit le chef. Est-ce la même fonction ?\n\n## 1. L'attribut du sujet\n\nAvec un **verbe d'état** : *être, sembler, paraître, devenir, rester, demeurer*. Il s'accorde avec le **sujet**.\n\n*Les danseuses semblent **heureuses**.*\n\n## 2. L'attribut du complément d'objet\n\nAvec *trouver, croire, juger, rendre, nommer, élire*. Il qualifie le **COD** et s'accorde avec lui.\n\n- *Je trouve cette fête **belle**.* → *Je **la** trouve belle.*\n- *Ils ont élu Afi **déléguée**.*\n\n**Test** : si on remplace le COD par *le, la, les*, l'attribut reste **en dehors** du pronom.\n\nCompare avec l'épithète : *Je vois la belle fête* → *Je la vois.*\n\n## 3. L'adverbe\n\nMot **invariable** qui modifie :\n\n- un verbe : *Il marche **vite**.*\n- un adjectif : ***très** beau*\n- un autre adverbe : ***trop** tard*\n\n**Sens** : manière (*bien*), temps (*hier*), lieu (*ici*), quantité (*beaucoup*), négation (*ne… pas*).\n\n***Tout*** adverbe : *Elles sont **tout** étonnées*, mais *elles sont **toutes** contentes* (devant une consonne au féminin).\n\n## 4. Être et avoir au subjonctif présent\n\n- **être** : que je sois, que tu sois, qu'il soit, que nous soyons, que vous soyez, qu'ils soient\n- **avoir** : que j'aie, que tu aies, qu'il ait, que nous ayons, que vous ayez, qu'ils aient\n\n**Emploi** : après *il faut que, je veux que, pour que, bien que*. *Il faut que tu **sois** à l'heure.*\n\n*Qu'il a**it*** mais *qu'il so**it*** ; jamais de i après y : *soyons, ayons*.\n\n## À retenir\n\n- Attribut du sujet ou du COD : on cherche qui il qualifie.\n- Il faut que je sois, que j'aie.",
+      "exercises": [
+        {
+          "title": "Subjonctif",
+          "statement": "a) Il faut que tu (être) calme. b) Je veux que vous (avoir) confiance. c) Pour qu'il (avoir) chaud. d) Bien que nous (être) petits.",
+          "hint": "Relis la partie 4.",
+          "solution": "a) sois ; b) ayez ; c) ait ; d) soyons.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel attribut ?",
+          "statement": "Attribut du sujet ou du COD ? a) La nuit devient noire. b) Le juge le déclare innocent. c) Tu me rends fou. d) Elle reste assise.",
+          "hint": "Qui est noir ? Qui est innocent ?",
+          "solution": "Du sujet : a) et d). Du COD : b) (le) et c) (me).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Accorder",
+          "statement": "a) Je trouve ces histoires (amusant). b) Ils ont rendu leurs mères (fier). c) Il faut que les plats (être) (prêt) et que chacun (avoir) une assiette.",
+          "hint": "Avec quel mot ?",
+          "solution": "a) amusantes ; b) fières ; c) soient prêts, ait.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Résumer un texte et rédiger une fiche de lecture",
+      "theme": "Expression écrite",
+      "summary": "Autour de *Maïmouna*, d'Abdoulaye Sadji.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nL'œuvre au programme de 5e est ***Maïmouna***, du Sénégalais **Abdoulaye Sadji** (1910-1961). Une jeune fille quitte sa mère et son village pour la grande ville. Que va-t-elle y trouver ?\n\n## 1. Entrer dans un roman\n\n- **Avant** : titre, couverture, quatrième de couverture. Qu'est-ce que j'imagine ?\n- **Pendant** : noter, après chaque chapitre, trois mots-clés et un personnage.\n- **Après** : relire ses notes, comparer avec ses premières idées.\n\n## 2. L'histoire en quelques lignes\n\nMaïmouna vit pauvrement à Louga avec sa mère, Yaye Daro, qui vend au marché. Attirée par la vie brillante de Dakar, elle rejoint sa grande sœur. La ville la fascine, puis la déçoit cruellement. Elle revient auprès de sa mère, blessée, mais plus lucide.\n\n**Thèmes** : opposition village et ville, rêve et réalité, amour maternel, dangers des illusions.\n\n## 3. Résumer : les règles\n\n1. Garder l'ordre du texte et l'essentiel.\n2. Supprimer exemples, dialogues, répétitions.\n3. Employer ses **propres mots**.\n4. Troisième personne, présent, sans donner son avis.\n5. Respecter la longueur : souvent **un quart** du texte.\n\n## 4. La fiche de lecture\n\nAuteur, titre, éditeur, date, genre ; personnages ; lieu et temps ; résumé ; thèmes ; passage préféré ; avis **justifié**.\n\n## 5. L'expression des valeurs\n\nQue défend un personnage ? Yaye Daro représente l'honneur, le travail et la patience. Un personnage peut avoir **raison** sans être parfait.\n\n## À retenir\n\n- Résumer n'est ni recopier ni juger.\n- Un roman nous fait vivre d'autres vies que la nôtre.",
+      "exercises": [
+        {
+          "title": "La fiche",
+          "statement": "Dans quelle rubrique ranges-tu : a) « Dakar et Louga » ; b) « Abdoulaye Sadji » ; c) « J'ai aimé la fin, car… » ; d) « Yaye Daro, la mère » ?",
+          "hint": "Lieu, auteur, avis, personnages.",
+          "solution": "a) Lieu ; b) auteur ; c) avis ; d) personnages.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réduire",
+          "statement": "Résume en une phrase : « Chaque matin, bien avant l'aube, la mère se levait, balayait la cour, allumait le feu, préparait la bouillie, puis partait à pied au marché, une lourde bassine sur la tête. »",
+          "hint": "Un verbe général.",
+          "solution": "« Chaque jour, la mère travaille durement dès l'aube, à la maison puis au marché. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un conseil",
+          "statement": "Imagine que tu écris à Maïmouna avant son départ. En dix lignes, donne-lui deux conseils, sans lui interdire de partir.",
+          "hint": "Rêver, mais rester prudente.",
+          "solution": "On vérifie : lettre avec appel et signature ; ton amical ; deux conseils clairs et justifiés (garder le contact avec sa mère, ne pas croire trop vite les belles paroles, apprendre un métier) ; respect de son rêve.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Raconter le travail d'un artisan",
+      "theme": "Arts et métiers",
+      "summary": "Chronologie, repères de temps et de lieu.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nRegarde un tisserand : ses mains courent, ses pieds dansent, le pagne naît. Comment faire vivre ce geste avec des mots ?\n\n## 1. Le texte\n\n> **À l'aube**, dans son atelier de Kpalimé, maître Kodjo choisit un tronc d'ébène. **D'abord**, il tourne autour, le frappe du doigt, l'écoute. **Puis** il saisit l'herminette et les premiers copeaux volent. **Vers midi**, un visage apparaît. **Pendant que** l'apprenti balaie, il creuse les yeux. **Trois jours plus tard**, il ponce, cire, recule. Le masque le regarde. Kodjo sourit : il est fini.\n\n## 2. Les repères\n\n- **Temps** : à l'aube, d'abord, puis, vers midi, trois jours plus tard\n- **Lieu** : dans son atelier, à Kpalimé, autour\n\n**Ordre des événements**\n\n- **chronologique** : comme ils se sont passés\n- **retour en arrière** : *Il se souvint du jour où…*\n- **simultanéité** : *pendant que, tandis que*\n\n## 3. Le vocabulaire : du général au particulier\n\n- **Terme générique** : *artisan, outil, vêtement*\n- **Termes spécifiques** : *potier, forgeron, tisserand ; marteau, rabot, aiguille ; pagne, boubou*\n\n## 4. Décrire des gestes précis\n\n*scier, raboter, poncer, forger, modeler, tisser, coudre, tresser, sculpter*\n\n## 5. Raconter un métier rêvé\n\nJe m'imagine dans vingt ans : où suis-je ? Que fais-je le matin ? Qui m'entoure ? Quelle difficulté dois-je résoudre ? Quelle joie ?\n\n## À retenir\n\n- Des repères de temps et de lieu guident le lecteur.\n- Un verbe précis vaut mieux que trois mots vagues.",
+      "exercises": [
+        {
+          "title": "Générique ou spécifique ?",
+          "statement": "Trouve le terme générique : a) marteau, scie, rabot ; b) potier, forgeron, menuisier ; c) flûte, tam-tam, guitare.",
+          "hint": "Le mot qui les contient tous.",
+          "solution": "a) outils ; b) artisans ; c) instruments de musique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "a) Elle cuit les pots dans un grand feu. b) Elle modèle l'argile. c) La potière va chercher l'argile. d) Elle laisse sécher les pots à l'ombre. Ajoute des connecteurs.",
+          "hint": "Quatre étapes.",
+          "solution": "**D'abord**, la potière va chercher l'argile (c). **Ensuite**, elle la modèle (b). **Puis** elle laisse sécher les pots à l'ombre (d). **Enfin**, elle les cuit dans un grand feu (a).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un artisan de chez moi",
+          "statement": "Observe un artisan de ton quartier. Raconte son travail en quinze lignes, avec six repères de temps ou de lieu et cinq verbes de gestes précis.",
+          "hint": "Aube, étapes, résultat.",
+          "solution": "On vérifie : l'artisan et le lieu sont présentés ; les étapes sont dans l'ordre ; repères variés ; verbes précis ; une comparaison ; une phrase de fin qui montre un sentiment.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Le participe passé avec avoir et le COD placé avant",
+      "theme": "Arts et métiers",
+      "summary": "La règle la plus célèbre de l'orthographe.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« J'ai cueilli **des mangues**. » « Les mangues que j'ai cueilli**es** sont mûres. » Même verbe, même personne. Qu'est-ce qui a bougé ?\n\n## 1. La règle\n\nAvec **avoir**, le participe passé ne s'accorde pas avec le sujet. Il s'accorde avec le **COD** si celui-ci est placé **avant** le verbe.\n\n- COD **après** : *Elle a vendu **ses pagnes**.* Pas d'accord.\n- COD **avant** : *Ses pagnes, elle **les** a vendu**s**.* Accord.\n- **pas de COD** : *Elles ont dormi.* Pas d'accord.\n\n## 2. La méthode\n\n1. Quel est l'auxiliaire ? Avoir.\n2. Je pose la question : sujet + verbe + **qui ? quoi ?**\n3. Où est la réponse ? **Avant** : j'accorde. **Après** ou **absente** : je n'accorde pas.\n\n![Méthode pour accorder le participe passé](/cours/francais-5e/participe.svg)\n\n## 3. Où trouve-t-on un COD avant ?\n\n- **que** : *La lettre **que** j'ai écrit**e**.* (que = la lettre)\n- **le, la, l', les, me, te, nous, vous** : *Ama ? Je **l'**ai vu**e**.*\n- **quel… / combien de…** : ***Quelles robes** as-tu choisi**es** ?*\n\n## 4. Attention\n\n- **en** : pas d'accord. *Des mangues, j'en ai mangé.*\n- **lui, leur** sont des COI : *Je leur ai parlé.*\n- On **entend** parfois l'accord : *la porte que j'ai ouver**te***.\n\n## 5. Homophones\n\n- **les leurs** (possessif) / **leur** (à eux) / un **leurre** (piège)\n\n## À retenir\n\n- Avoir : je cherche le COD. Avant ? J'accorde.\n- *en* n'entraîne pas d'accord.",
+      "exercises": [
+        {
+          "title": "Avant ou après ?",
+          "statement": "Accorde si nécessaire : a) Elle a (fermé) la porte. b) La porte qu'elle a (fermé). c) Ils ont (couru). d) Tes sœurs, je les ai (vu).",
+          "hint": "Cherche le COD.",
+          "solution": "a) fermé ; b) fermée ; c) couru ; d) vues.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter",
+          "statement": "a) Quels outils as-tu (acheter) ? b) Des outils, j'en ai (acheter). c) Les clients ? Il leur a (sourire). d) Voici les masques que le sculpteur a (faire).",
+          "hint": "en, leur : attention.",
+          "solution": "a) achetés ; b) acheté ; c) souri ; d) faits.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Justifier",
+          "statement": "« Les histoires que grand-mère nous a (raconter) nous ont beaucoup (plaire). » Accorde et explique chaque participe.",
+          "hint": "Plaire à quelqu'un.",
+          "solution": "**racontées** : COD *que* (les histoires) placé avant, féminin pluriel. **plu** : *plaire à nous*, *nous* est COI ; pas de COD, donc pas d'accord.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le nom, l'épithète et l'attribut",
+      "theme": "Arts et métiers",
+      "summary": "Enrichir le nom et accorder l'adjectif.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Un artiste » ou « un jeune artiste de Kara qui peint avec du sable » ? Les détails donnent envie de le rencontrer.\n\n## 1. Trois expansions du nom\n\n- **Adjectif épithète** : *un masque **ancien***\n- **Complément du nom** (déterminatif) : *un masque **en bois**, l'atelier **du potier***\n- **Proposition relative** : *un masque **qui sourit***\n\n## 2. L'adjectif épithète\n\nPlacé **à côté** du nom, sans verbe entre les deux.\n\n- **Avant** ou **après** : *un **grand** homme* (célèbre) / *un homme **grand*** (de haute taille) ; *un **pauvre** homme* (qui fait pitié) / *un homme **pauvre*** (sans argent)\n\n## 3. L'attribut\n\nRelié au sujet par un **verbe d'état** : *Ce masque est **ancien***.\n\n**Test** : l'épithète peut souvent être supprimée ; l'attribut, non.\n\n## 4. L'accord\n\nEn genre et en nombre avec le nom, même si celui-ci est loin : *Les poteries de Bolou, longtemps **oubliées**, sont redevenues **célèbres**.*\n\n- plusieurs noms : pluriel ; s'il y a un masculin, masculin\n- **avant** le nom : *demi-heure, nu-pieds* (invariables) ; **après** : *une heure et demie*\n\n## 5. La dérivation\n\n*sculpter → sculpteur, sculpture ; tisser → tisserand, tissage ; art → artiste, artisan, artisanat*\n\n## À retenir\n\n- Épithète : collée au nom. Attribut : séparée par un verbe d'état.\n- La place de l'adjectif peut changer le sens.",
+      "exercises": [
+        {
+          "title": "Épithète ou attribut ?",
+          "statement": "a) Une *vieille* machine ; b) la machine est *vieille* ; c) des mains *habiles* ; d) elle paraît *fatiguée*.",
+          "hint": "Y a-t-il un verbe d'état ?",
+          "solution": "Épithètes : a) et c). Attributs : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quelle expansion ?",
+          "statement": "« Le bracelet *en cuivre* que *porte ma tante* est un *précieux* souvenir. » Donne la nature des expansions.",
+          "hint": "Trois sortes.",
+          "solution": "*en cuivre* : complément du nom ; *que porte ma tante* : proposition relative ; *précieux* : adjectif épithète.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sens et place",
+          "statement": "Explique la différence : a) *un ancien collège / un collège ancien* ; b) *ma propre chambre / ma chambre propre*.",
+          "hint": "Avant, après.",
+          "solution": "a) Un bâtiment qui n'est plus un collège / un collège qui existe depuis longtemps. b) Une chambre à moi seul / une chambre bien nettoyée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Le conte et la fable",
+      "theme": "Aventures et mystères",
+      "summary": "Structure, fiction et morale.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn lièvre qui parle, un tapis qui vole : tu sais que c'est faux, et pourtant tu écoutes. C'est la magie de la **fiction**.\n\n## 1. La fiction\n\nRécit **inventé**. On y reconnaît :\n\n- personnages imaginaires\n- événements impossibles ou inventés\n- lieu et temps vagues ou irréels\n\nMême inventée, une histoire peut dire des **vérités** sur nous.\n\n## 2. Le conte : structure\n\nSituation initiale, élément perturbateur, péripéties (souvent **trois** épreuves), résolution, situation finale.\n\n**Le schéma des personnages**\n\n- **héros** : il cherche quelque chose\n- **objet de la quête**\n- **aides** (adjuvants) et **ennemis** (opposants)\n\n## 3. La fable\n\nCourt récit, souvent en **vers**, avec des animaux, qui se termine par une **morale**. Ésope, La Fontaine, et nos conteurs.\n\nExtrait de Jean de La Fontaine, « Le Corbeau et le Renard » (1668) :\n\n> Apprenez que tout flatteur\n>\n> Vit aux dépens de celui qui l'écoute.\n\nUne **morale** : il faut se méfier de ceux qui nous flattent.\n\n## 4. Lire à voix haute\n\nUne voix par personnage : rusée pour le renard, fière pour le corbeau. Un silence **avant** la morale.\n\n## 5. Exagérer ou adoucir\n\n- **Exagération** (hyperbole) : *Je meurs de faim ! Il a mille fois raison.*\n- **Euphémisme** : on adoucit. *Il nous a quittés* (il est mort). *Une personne âgée* (vieille).\n\n## À retenir\n\n- Fiction : inventée, mais elle parle de nous.\n- Fable : récit court + morale.",
+      "exercises": [
+        {
+          "title": "Exagération ou euphémisme ?",
+          "statement": "a) Je te l'ai dit cent fois ! b) Il s'est éteint paisiblement. c) Il pleut des seaux d'eau.",
+          "hint": "Grossir ou adoucir ?",
+          "solution": "Exagérations : a) et c). Euphémisme : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les rôles",
+          "statement": "« Pour guérir son père, Adjo cherche l'herbe de lune. Un crapaud lui montre le chemin, mais une sorcière lui barre la route. » Donne héros, objet de la quête, aide, ennemi.",
+          "hint": "Qui veut quoi ?",
+          "solution": "Héroïne : Adjo. Objet : l'herbe de lune. Aide : le crapaud. Ennemie : la sorcière.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ma fable",
+          "statement": "Écris une fable de huit à douze lignes avec deux animaux de chez nous. Morale : « On a souvent besoin d'un plus petit que soi. »",
+          "hint": "Un grand méprise un petit, puis a besoin de lui.",
+          "solution": "On vérifie : deux animaux au caractère opposé ; un problème ; un court dialogue ; le petit aide le grand ; morale à la fin, dite avec tes mots. Exemple : un éléphant se moque d'un tisserin, qui le prévient ensuite d'un piège.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Inventer un personnage et une suite d'histoire",
+      "theme": "Aventures et mystères",
+      "summary": "Effrayant, comique, mystérieux.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> La porte grinça. Dans l'ombre, deux points rouges s'allumèrent.\n\nTu veux la suite ? Alors, l'auteur a réussi !\n\n## 1. Un personnage effrayant\n\n> Il était si grand que son ombre arrivait avant lui. Une peau grise, craquelée comme la terre en février, couvrait ses longues mains. Il ne marchait pas : il glissait. Et quand il souriait, les chiens cessaient d'aboyer.\n\n**Procédés** : taille anormale, comparaisons, sons, réactions des autres, ce qu'on **ne voit pas**.\n\n## 2. Un personnage comique\n\nDéfaut exagéré, vêtements ridicules, surprise. *Tonton Zougou avait un ventre si rond qu'il y posait son assiette.*\n\nOn rit d'une situation, pas d'un handicap.\n\n## 3. Les intentions et les relations\n\nQue **veut** le personnage ? Pourquoi ? Qui l'aide, qui s'oppose à lui ? Un bon méchant a une **raison**.\n\n## 4. Écrire une suite\n\n1. **Relire** : qui, où, quand, quel temps, quel narrateur (*je* ou *il*) ?\n2. **Respecter** ces éléments.\n3. Trouver **un** obstacle et **une** solution.\n4. Éviter « et je me réveillai, ce n'était qu'un rêve » : trop facile !\n\n## 5. Créer le suspense\n\nPhrases courtes, bruits, ralentir avant le moment important, cacher une information.\n\n## 6. Des expressions utiles\n\n*prendre peur, faire peur, passer pour* (être considéré comme), *prendre la fuite, perdre son sang-froid*\n\n## À retenir\n\n- Montrer l'effet du personnage sur les autres.\n- Une suite doit respecter le début.",
+      "exercises": [
+        {
+          "title": "Effrayant ou comique ?",
+          "statement": "a) Ses pas ne laissaient aucune trace. b) Il portait une marmite en guise de chapeau. c) Une voix sans bouche m'appela.",
+          "hint": "Que ressens-tu ?",
+          "solution": "Effrayants : a) et c). Comique : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Employer",
+          "statement": "Complète avec *prit peur*, *passe pour*, *prit la fuite* : a) Le voleur … dès l'arrivée des voisins. b) Cet homme … un sorcier, mais il soigne avec des plantes. c) L'enfant … en entendant le tonnerre.",
+          "hint": "Sens de chaque expression.",
+          "solution": "a) prit la fuite ; b) passe pour ; c) prit peur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La suite",
+          "statement": "Écris la suite du début de la leçon (« La porte grinça… ») en quinze lignes. Fin inattendue, mais logique.",
+          "hint": "À qui sont ces yeux ?",
+          "solution": "On vérifie : passé simple et imparfait ; même narrateur ; montée du suspense ; phrases courtes ; explication logique (un chat ? une radio dans le noir ?) ; pas de rêve ; ponctuation correcte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Le conditionnel présent et les pronoms",
+      "theme": "Aventures et mystères",
+      "summary": "Rêver, demander poliment et remplacer deux compléments.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Je **veux** un gâteau ! » « Je **voudrais** un gâteau. » Trois lettres changent tout le caractère d'une personne.\n\n## 1. Former le conditionnel présent\n\nRadical du **futur** + terminaisons de l'**imparfait** : **-ais, -ais, -ait, -ions, -iez, -aient**\n\n- **parler** : je parlerais, nous parlerions\n- **pouvoir** : je pourrais, tu pourrais, il pourrait, nous pourrions, vous pourriez, ils pourraient\n- **prendre** : je prendrais, il prendrait, ils prendraient\n- **venir** : je viendrais, il viendrait, ils viendraient\n\n## 2. L'employer\n\n- **politesse** : *Pourriez-vous m'aider ?*\n- **souhait, rêve** : *J'aimerais voir la mer.*\n- **condition** : *Si j'avais des ailes, je **volerais**.*\n- **information non sûre** : *Il y aurait deux blessés.*\n\n**Règle** : *si* + **imparfait** → conditionnel. **Jamais** de conditionnel juste après ce *si* : on ne dit pas « si j'aurais ».\n\n## 3. -rai ou -rais ?\n\nRemplace *je* par *nous* : *Demain, je partirai* (nous **partirons** : futur) ; *Si je pouvais, je partirais* (nous **partirions** : conditionnel).\n\n## 4. Remplacer par un pronom\n\n- **Simple** : *Je prête mon vélo* → *Je **le** prête.*\n- **Double** : *Je prête mon vélo à Yao* → *Je **le lui** prête.*\n\n**L'ordre**\n\n- *me, te, se, nous, vous* + *le, la, les* : *Il **me le** donne.*\n- *le, la, les* + *lui, leur* : *Il **le lui** donne.*\n- *y* et *en* à la fin : *Il **m'en** parle.*\n- **impératif** affirmatif : *Donne-**le-moi** !*\n\n## À retenir\n\n- Si j'avais, je ferais.\n- le lui, la leur, me le.",
+      "exercises": [
+        {
+          "title": "Conjuguer",
+          "statement": "Au conditionnel présent : a) *venir*, tu ; b) *pouvoir*, nous ; c) *prendre*, ils ; d) *aimer*, je.",
+          "hint": "Radical du futur.",
+          "solution": "a) tu viendrais ; b) nous pourrions ; c) ils prendraient ; d) j'aimerais.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Futur ou conditionnel ?",
+          "statement": "a) Si tu venais, je ser… content. b) Demain, je prendr… le car. c) Je voudr… un renseignement.",
+          "hint": "Remplace par nous.",
+          "solution": "a) serais ; b) prendrai ; c) voudrais.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux pronoms",
+          "statement": "Remplace les deux compléments : a) Il raconte l'histoire aux enfants. b) Tu me prêtes tes livres. c) Donne la clé à maman ! d) Elle parle du projet à ses amis.",
+          "hint": "Vérifie l'ordre.",
+          "solution": "a) Il la leur raconte. b) Tu me les prêtes. c) Donne-la-lui ! d) Elle leur en parle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Homophones : qu'elle, plutôt, sans, hors…",
+      "theme": "Orthographe",
+      "summary": "Les confusions les plus courantes.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« **Quelle** est la fille **qu'elle** a vue ? » Deux fois le même son, deux mots différents.\n\n## 1. quel, quelle, qu'elle\n\n- **quel, quelle, quels, quelles** : accompagne un nom ou *être*. ***Quelle** heure est-il ? **Quels** sont tes projets ?*\n- **qu'elle** : remplaçable par **qu'il**. *Je crois **qu'elle** vient.*\n\n## 2. plus tôt / plutôt\n\n- **plus tôt** : contraire de *plus tard*. *Lève-toi **plus tôt**.*\n- **plutôt** : de préférence, assez. *Prends **plutôt** le bleu.*\n\n## 3. sans, sang, cent, s'en, sent\n\n- **sans** : contraire de *avec*\n- **sang** : liquide rouge (*sanguin*)\n- **cent** : 100\n- **s'en** : *je m'en*. *Il **s'en** va.*\n- **sent** : verbe *sentir*\n\n## 4. or / hors ; ni / nid ; n'y\n\n- **or** : métal, ou *cependant*. **hors** : en dehors\n- **ni** : *Il n'est **ni** grand **ni** petit.* **nid** : d'oiseau. **n'y** : *Il **n'y** va pas.*\n\n## 5. tes, t'es, taie ; lait, laid, laie, les\n\n- **tes** livres ; **taie** d'oreiller\n- **lait** : boisson ; **laid** : pas beau (*laide*) ; **laie** : femelle du sanglier ; **les** : article\n\n## À retenir\n\n- Je remplace : qu'elle → qu'il ; plus tôt → plus tard ; s'en → m'en.\n- La famille du mot aide : sang → sanguin.",
+      "exercises": [
+        {
+          "title": "Choisir",
+          "statement": "a) (Quelle / Qu'elle) belle journée ! b) Il faut (quelle / qu'elle) mange. c) Il est parti (sans / s'en) son sac. d) L'oiseau est dans son (ni / nid).",
+          "hint": "Remplace.",
+          "solution": "a) Quelle ; b) qu'elle ; c) sans ; d) nid.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "plus tôt ou plutôt ?",
+          "statement": "a) Je suis … fatigué. b) Viens … demain, à six heures. c) … que de crier, explique-toi.",
+          "hint": "plus tard ?",
+          "solution": "a) plutôt ; b) plus tôt ; c) Plutôt.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dictée à trous",
+          "statement": "« Le blessé perd du … . Il … va … dire un mot, … mal, … colère. À … francs près, il aurait pu payer le taxi, … il est … de question d'attendre. »",
+          "hint": "sang, s'en, sans, ni, ni, cent, or, hors.",
+          "solution": "sang ; s'en ; sans ; ni ; ni ; cent ; or ; hors.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Qualités, défauts et portrait",
+      "theme": "Qualités et défauts",
+      "summary": "Valeurs des personnages, mots composés et périphrase.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il a le cœur sur la main. » « Elle a la langue bien pendue. » Notre corps sert souvent à décrire notre caractère !\n\n## 1. Des expressions\n\n- *avoir le cœur sur la main* : être généreux\n- *avoir un poil dans la main* : être paresseux\n- *garder la tête froide* : rester calme\n- *avoir les yeux plus gros que le ventre* : être gourmand\n\n## 2. Le vocabulaire\n\n**Qualités et défauts opposés** : généreux / avare ; modeste / orgueilleux ; courageux / lâche ; franc / hypocrite ; patient / impatient ; tolérant / intolérant.\n\nUn trait poussé trop loin devient un défaut : *économe → avare ; prudent → peureux*.\n\n## 3. Découvrir les valeurs d'un personnage\n\nCe qu'il **dit**, ce qu'il **fait**, ce que les **autres** en disent.\n\n> Quand la foule se moqua du vieux mendiant, Nadou ne dit rien. Elle ôta son pagne et le posa sur ses épaules.\n\nNadou est **bonne** et **courageuse** : elle agit, sans discours, contre l'avis de tous.\n\n## 4. Le portrait\n\n1. Phrase d'entrée : qui, lien avec moi\n2. Physique : du général au détail\n3. Moral : traits **montrés** par des actions\n4. Une nuance : un petit défaut rend le portrait vrai\n5. Conclusion : ce qu'il représente\n\n## 5. Périphrase et mots composés\n\n- **Périphrase** : plusieurs mots pour un seul. *Le roi de la savane* (le lion) ; *l'astre du jour* (le soleil)\n- **Mots composés avec préposition** : *arc-en-ciel, pomme de terre, machine à coudre, chef-d'œuvre*\n\n## À retenir\n\n- On juge un personnage à ses actes.\n- Un portrait vrai a des nuances.",
+      "exercises": [
+        {
+          "title": "Le contraire",
+          "statement": "Donne le défaut opposé : a) franc ; b) travailleur ; c) modeste ; d) généreux.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) hypocrite (menteur) ; b) paresseux ; c) orgueilleux ; d) avare.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Périphrases",
+          "statement": "De quoi parle-t-on ? a) le meilleur ami de l'homme ; b) l'or noir ; c) la capitale du Togo ; d) la reine de la nuit.",
+          "hint": "Un animal, une matière, une ville, un astre.",
+          "solution": "a) le chien ; b) le pétrole ; c) Lomé ; d) la lune.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Portrait nuancé",
+          "statement": "Écris en quinze lignes le portrait d'une personne ou d'un animal que tu connais : deux qualités montrées par des actions, un petit défaut, une périphrase.",
+          "hint": "Actions plutôt qu'adjectifs.",
+          "solution": "On vérifie : les cinq étapes ; des actions qui prouvent les qualités ; un défaut dit avec tendresse ; une périphrase juste ; accords des adjectifs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Les pronoms possessifs et démonstratifs",
+      "theme": "Qualités et défauts",
+      "summary": "Remplacer pour ne pas répéter.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Mon vélo est rouge, ton vélo est vert. » Peut-on faire plus court ? « Mon vélo est rouge, **le tien** est vert. »\n\n## 1. Les pronoms possessifs\n\nIls remplacent *déterminant possessif + nom*.\n\n- **un possesseur** : le mien, la mienne, les miens, les miennes ; le tien… ; le sien…\n- **plusieurs** : le n**ô**tre, la nôtre, les nôtres ; le v**ô**tre… ; le leur, la leur, les leurs\n\n**Accent** : ***notre** maison* (déterminant, sans accent) ; *la **nôtre*** (pronom, avec accent).\n\n## 2. Les pronoms démonstratifs\n\n- **simples** : celui, celle, ceux, celles, ce (c')\n- **composés** : celui-ci, celle-là, ceux-ci, celles-là, ceci, cela (ça)\n\n*Ce livre est cher, **celui-ci** l'est moins. **Celui** de Yao est neuf. **Ceux** qui dorment…*\n\n**-ci** : proche. **-là** : éloigné. Dans un texte, *celui-ci* renvoie au **dernier** nommé.\n\n*Afi parle à Ama. **Celle-ci** sourit.* → Ama sourit.\n\n## 3. ce, ceux, se\n\n- **ce** + nom, *ce qui, ce que* : ***ce** jour, **ce** que je dis*\n- **ceux** : pluriel, personnes ou choses. ***Ceux** qui rient*\n- **se** + verbe\n\n## 4. Un conseil\n\nUn pronom doit avoir un **antécédent** clair. *Yao a vu Kossi avec son frère. Il pleurait.* Qui pleurait ? On corrige !\n\n## À retenir\n\n- notre sans accent devant un nom ; le nôtre avec accent.\n- celui-ci : le dernier nommé.",
+      "exercises": [
+        {
+          "title": "Remplacer",
+          "statement": "a) Ta robe est belle, *ma robe* aussi. b) Leur maison est grande, *notre maison* est petite. c) Mes cahiers sont là, où sont *tes cahiers* ?",
+          "hint": "Pronoms possessifs.",
+          "solution": "a) la mienne ; b) la nôtre ; c) les tiens.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "ce, se ou ceux ?",
+          "statement": "a) … enfant … lave. b) … qui ont fini sortent. c) Je sais … que tu veux.",
+          "hint": "Nom, verbe, personnes.",
+          "solution": "a) Cet (devant une voyelle : *cet enfant*), se ; b) Ceux ; c) ce.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Lever l'ambiguïté",
+          "statement": "Récris clairement : « Kodjo a dit à Koffi qu'il avait gagné. » (C'est Koffi qui a gagné.)",
+          "hint": "Pronom démonstratif ou nom.",
+          "solution": "« Kodjo a annoncé à Koffi que **celui-ci** avait gagné. » Ou : « Kodjo a dit à Koffi : \"Tu as gagné !\" »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "Voyager : décrire un lieu et relier les phrases",
+      "theme": "À la découverte du monde",
+      "summary": "Champ lexical du voyage, sensations, phrase complexe.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> Le car s'arrêta. J'ouvris la vitre : une odeur d'eucalyptus, un air presque froid, et, tout en bas, la plaine comme une mer verte. J'étais arrivé dans les montagnes.\n\nEn trois lignes, tu y es. Pourquoi ?\n\n## 1. Les sensations\n\n- **vue** : apercevoir, scintiller, sombre, éclatant\n- **ouïe** : murmurer, gronder, silence\n- **odorat** : parfum, puanteur, embaumer\n- **toucher** : rugueux, doux, glacé\n- **goût** : sucré, amer, piquant\n\n**Émotions** : émerveillement, crainte, nostalgie, joie, surprise\n\n## 2. Le champ lexical du voyage\n\n*départ, bagage, route, gare, frontière, passeport, étape, paysage, embarquer, explorer, dépaysé*\n\n## 3. Lieu réel ou lieu imaginaire ?\n\n- **Réel** : noms vrais, détails vérifiables\n- **Imaginaire** : on garde une **logique**. Dans une ville sous l'eau, comment respire-t-on ? Comment allume-t-on un feu ?\n\n## 4. Relier les phrases\n\n- **Juxtaposition** : une virgule, un point-virgule. *Le soleil tombe, la nuit vient.*\n- **Coordination** : mais, ou, et, donc, or, ni, car. *Le soleil tombe **et** la nuit vient.*\n- **Subordination** : une phrase dépend de l'autre. ***Quand** le soleil tombe, la nuit vient.*\n\n**La relative** : *qui, que, dont, où*. *Je découvre une ville **dont** je rêvais.*\n\n## 5. Dire un poème\n\nComprendre le sens, respecter les pauses, varier la voix, apprendre par strophes, regarder le public.\n\n## À retenir\n\n- Cinq sens et une émotion.\n- Juxtaposer, coordonner, subordonner.",
+      "exercises": [
+        {
+          "title": "Quel sens ?",
+          "statement": "a) Un parfum de vanille ; b) un mur rugueux ; c) le grondement des vagues ; d) une lumière dorée.",
+          "hint": "Cinq sens.",
+          "solution": "a) Odorat ; b) toucher ; c) ouïe ; d) vue.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Relier",
+          "statement": "Relie « Il pleut. Nous restons. » a) par juxtaposition ; b) par coordination ; c) par subordination.",
+          "hint": "Virgule, donc, parce que.",
+          "solution": "a) Il pleut, nous restons. b) Il pleut, donc nous restons. c) Nous restons parce qu'il pleut.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Voyage imaginaire",
+          "statement": "Raconte en vingt lignes un voyage dans un lieu imaginaire. Départ, arrivée, trois sensations, une rencontre, un objet rapporté.",
+          "hint": "Garde une logique.",
+          "solution": "On vérifie : les étapes ; au moins trois sens différents ; une émotion ; un lieu cohérent ; deux relatives ; imparfait et passé simple bien employés ; une fin liée à l'objet.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

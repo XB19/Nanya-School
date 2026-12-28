@@ -1,0 +1,630 @@
+{
+  "course": {
+    "title": "Français 3e",
+    "subjectCode": "FR",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel de français (2024) : 20 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La demande d'emploi et l'expression du but",
+      "theme": "Le jeune et son avenir",
+      "summary": "Écrire à un employeur.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne boutique cherche un vendeur pour les vacances. Vingt jeunes écrivent. Le patron lit chaque lettre en une minute. Comment retenir son attention ?\n\n## 1. La demande d'emploi\n\nC'est une **lettre administrative** : expéditeur, lieu et date, destinataire, objet, appel, corps, formule de politesse, signature, pièces jointes.\n\n> ADJOVI Essi\\\n> Quartier Tokoin, Lomé — Tél. 90 00 00 00\n>\n> Lomé, le 2 juin 2027\n>\n> À Monsieur le Directeur de la librairie Le Savoir\n>\n> **Objet** : demande d'emploi de vacances\n>\n> Monsieur le Directeur,\n>\n> J'ai l'honneur de solliciter un poste de vendeuse du 1er juillet au 31 août. Élève de troisième, âgée de 16 ans, je lis beaucoup et je tiens depuis deux ans la caisse du club de lecture de mon collège.\n>\n> Je me tiens à votre disposition pour un entretien.\n>\n> Veuillez agréer, Monsieur le Directeur, l'expression de ma considération distinguée.\n>\n> *Signature* — P. J. : un curriculum vitae\n\n## 2. Les tournures utiles\n\n*J'ai l'honneur de solliciter… ; Suite à votre annonce du… ; Je me permets de… ; Vous trouverez ci-joint…*\n\n**Veuillez** (vouloir) + infinitif : *Veuillez agréer*. **Veillez** (veiller) à : *Veillez à fermer la porte.*\n\n## 3. L'expression du but\n\nIl répond à : **dans quelle intention ?**\n\n- **pour, afin de, en vue de, de peur de** + infinitif (même sujet). *Je travaille **pour** réussir.*\n- **pour que, afin que, de peur que** + **subjonctif** (sujets différents). *Je parle fort **pour que** tu m'**entendes**.*\n- nom : *Mon **but**, mon **objectif** est de…*\n\n## 4. ci-joint, excepté, étant donné…\n\n- **avant** le nom ou en tête : invariables. *Ci-joint les copies. Excepté les filles. Étant donné les faits.*\n- **après** le nom : accord. *Les copies ci-joint**es**. Les filles except**ées**.*\n- *hormis, à l'instar de* : toujours invariables\n\n## À retenir\n\n- Une lettre courte : qui je suis, ce que je demande, ce que j'apporte.\n- pour que, afin que : subjonctif.",
+      "exercises": [
+        {
+          "title": "Veuillez ou veillez ?",
+          "statement": "a) … trouver ci-joint mon CV. b) … à éteindre la lumière. c) … recevoir mes salutations.",
+          "hint": "Vouloir ou veiller ?",
+          "solution": "a) Veuillez ; b) Veillez ; c) Veuillez.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Exprimer le but",
+          "statement": "Relie : a) « Elle économise. Elle veut acheter une machine. » b) « Il répète. Les élèves doivent comprendre. »",
+          "hint": "Même sujet ou sujets différents ?",
+          "solution": "a) Elle économise pour (afin d') acheter une machine. b) Il répète pour que (afin que) les élèves comprennent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "À toi",
+          "statement": "Rédige une demande d'emploi de vacances pour un métier de ton choix. Respecte la disposition et emploie *ci-joint* et une expression du but.",
+          "hint": "Suis le modèle.",
+          "solution": "On vérifie : toutes les parties ; objet précis ; dates ; deux qualités utiles au poste avec une preuve ; ci-joint bien accordé ; but correct ; même titre dans l'appel et la formule finale.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Le curriculum vitae, la cause et la conséquence",
+      "theme": "Le jeune et son avenir",
+      "summary": "Se présenter en une page.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n*Curriculum vitae* : en latin, « le chemin de la vie ». Même à 15 ans, tu as déjà un chemin à montrer !\n\n## 1. Les rubriques\n\n1. **État civil** : nom, prénom, adresse, téléphone, courriel\n2. **Titre** : le poste visé\n3. **Formation** : diplômes, classes, du plus **récent** au plus ancien\n4. **Expériences** : stages, travaux de vacances, bénévolat\n5. **Compétences** : langues, informatique, savoir-faire\n6. **Centres d'intérêt**\n7. **Références** : personnes qui peuvent témoigner\n\n## 2. Un exemple\n\n> **AGBEKO Mawuena** — 17 ans — Kpalimé — mawuena.a@exemple.tg\n>\n> **AIDE-CUISINIÈRE**\n>\n> **Formation** : 2027, classe de 3e, CEG de Kpalimé ; 2023, CEPD\n>\n> **Expériences** : août 2026, aide au restaurant Chez Dédé ; depuis 2025, responsable des repas du club scout\n>\n> **Compétences** : éwé, français, anglais débutant ; hygiène en cuisine ; tenue d'un cahier de dépenses\n>\n> **Intérêts** : cuisine locale, volley-ball\n\n## 3. Les règles d'or\n\nUne page, titres clairs, phrases nominales, pas de fautes, pas de **mensonge**.\n\n## 4. La cause\n\n- *parce que, puisque, comme, étant donné que, sous prétexte que* + indicatif\n- *à cause de, grâce à, en raison de, faute de* + nom\n- *car, en effet* ; participe présent : ***Étant** malade, il est resté.*\n\n*Sous prétexte que* : cause mensongère. *Faute de* : à cause du manque.\n\n## 5. La conséquence\n\n- *si bien que, de sorte que, au point que, si… que, tellement… que* + indicatif\n- *assez… pour que, trop… pour que* + **subjonctif**\n- *donc, ainsi, par conséquent, d'où* + nom\n\n## À retenir\n\n- CV : du plus récent au plus ancien.\n- Cause et conséquence sont les deux faces du même lien.",
+      "exercises": [
+        {
+          "title": "Quelle rubrique ?",
+          "statement": "a) « Anglais courant » ; b) « Stage chez un menuisier » ; c) « BEPC, 2027 » ; d) « Théâtre, lecture ».",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Compétences ; b) expériences ; c) formation ; d) centres d'intérêt.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "grâce à, à cause de, faute de, sous prétexte que",
+          "statement": "a) … ton aide, j'ai fini. b) … la panne, il fait noir. c) … argent, il a renoncé. d) Il est absent … il a un rhume, mais on l'a vu au stade.",
+          "hint": "Positif, négatif, manque, mensonge.",
+          "solution": "a) Grâce à ; b) À cause de ; c) Faute d' ; d) sous prétexte qu'.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon CV",
+          "statement": "Rédige ton CV pour un stage dans un domaine que tu aimes. Une page, au moins cinq rubriques. Valorise une activité non payée.",
+          "hint": "Club, aide familiale, sport…",
+          "solution": "On vérifie : poste visé ; ordre du plus récent au plus ancien ; phrases nominales ; activité bénévole décrite avec un résultat ; compétences vraies ; adresse électronique sérieuse ; aucune faute.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Lettre de motivation et entretien, l'hypothèse",
+      "theme": "Le jeune et son avenir",
+      "summary": "Montrer ce que l'on peut apporter.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe CV dit **ce que** tu as fait. La lettre de motivation dit **pourquoi** toi.\n\n## 1. Le plan « vous, moi, nous »\n\n1. **Vous** : ce qui m'attire dans votre structure\n2. **Moi** : mes qualités, **prouvées** par un exemple\n3. **Nous** : ce que nous ferons ensemble\n\n> Votre centre forme chaque année des dizaines de techniciens solaires, et je souhaite en faire partie.\n>\n> Curieux et patient, j'ai réparé l'an dernier la lampe solaire de notre dispensaire après trois soirées d'essais.\n>\n> Si vous m'accordez cette chance, je mettrai ma persévérance au service de vos chantiers.\n\nOn évite « je suis dynamique, motivé, sérieux » **sans preuve**.\n\n## 2. L'entretien d'embauche\n\n- **Avant** : se renseigner, préparer des réponses, vérifier l'adresse et la tenue\n- **Pendant** : arriver dix minutes plus tôt, saluer, se tenir droit, écouter, répondre franchement\n- **Questions fréquentes** : *Parlez-moi de vous. Pourquoi ce poste ? Un défaut ?*\n- **À la fin** : remercier, poser une question\n\nUn défaut : le dire **et** montrer l'effort. *Je parle trop vite ; je m'entraîne à faire des pauses.*\n\n## 3. L'hypothèse et la condition\n\n**Avec si**\n\n- *Si* + présent → présent, futur, impératif : probable\n- *Si* + imparfait → conditionnel présent : possible ou irréel aujourd'hui\n- *Si* + plus-que-parfait → conditionnel passé : irréel du passé\n\n**Autres moyens**\n\n- *à condition que, pourvu que, à moins que* + **subjonctif**\n- *au cas où* + **conditionnel**. *Au cas où il **pleuvrait***\n- *en cas de, avec, sans* + nom ; gérondif : ***En travaillant**, tu réussiras.*\n\n## 4. Adverbes utiles\n\n*fort* (très) : *fort utile* ; *à peine* : presque pas, ou juste avant ; *autant* : même quantité.\n\n## À retenir\n\n- Une qualité, une preuve.\n- au cas où : conditionnel ; à condition que : subjonctif.",
+      "exercises": [
+        {
+          "title": "Le bon temps",
+          "statement": "a) Si tu (venir) demain, tu verras. b) Si j'(avoir) le temps, je lirais. c) Au cas où il (être) absent, attendez.",
+          "hint": "Trois règles.",
+          "solution": "a) viens ; b) avais ; c) serait.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Prouver",
+          "statement": "Transforme en phrase avec preuve : a) « Je suis responsable. » b) « J'ai l'esprit d'équipe. »",
+          "hint": "Quand l'as-tu montré ?",
+          "solution": "Exemples : a) « Depuis un an, je garde mes trois frères chaque soir. » b) « Capitaine de l'équipe de handball, j'organise les entraînements avec onze joueuses. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'entretien",
+          "statement": "Écris un entretien de quatorze répliques entre un employeur et un jeune candidat. Une question piège, une réponse habile, une hypothèse avec *si*.",
+          "hint": "Politesse et preuves.",
+          "solution": "On vérifie : salutations ; vouvoiement ; questions variées ; réponses précises ; défaut avoué avec un effort ; phrase en *si* correcte ; remerciements.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le rapport d'activité",
+      "theme": "Le jeune et son avenir",
+      "summary": "Rendre compte d'un travail.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLe club environnement a planté cent arbres. Le directeur demande : « Qu'avez-vous fait, comment, et avec quel résultat ? » Il attend un **rapport**.\n\n## 1. Définition\n\nLe **rapport d'activité** est un écrit **objectif** qui présente un travail réalisé, ses résultats, ses difficultés et des **propositions**.\n\n## 2. Le plan\n\n1. **En-tête** : organisme, titre, période, auteur, destinataire\n2. **Introduction** : contexte et but\n3. **Activités** réalisées : dates, lieux, participants\n4. **Résultats**, avec des chiffres\n5. **Difficultés**\n6. **Suggestions**\n7. **Conclusion**, date, signature\n\n> **Club environnement — Rapport d'activité, mars à mai 2027**\n>\n> **But** : reboiser la cour. **Activités** : 12 mars, préparation du sol (25 élèves) ; 2 avril, plantation de 100 plants. **Résultats** : 82 plants vivants au 31 mai, soit 82 %. **Difficultés** : manque d'eau, passage des chèvres. **Suggestions** : clôture, équipe d'arrosage pendant les vacances.\n\n## 3. Le style\n\n- *nous* ou tournure impersonnelle : *Il a été planté…*\n- phrases courtes, chiffres, pas de sentiments\n- **objectif** : *18 plants sont morts*, et non *un affreux gâchis*\n\n**Rapport, compte rendu ?** Le compte rendu **raconte** ce qui s'est passé ; le rapport **analyse** et **propose**.\n\n## 4. Développer des notes\n\n*Réu. 5 mai, 15 h, 30 prés., élec. bureau* → *Une réunion s'est tenue le 5 mai à 15 heures en présence de trente membres. Elle a permis d'élire le bureau.*\n\n## 5. Confusions fréquentes\n\n- **expression** (façon de dire) / **impression** (sentiment)\n- **bienfait** (nom) / **bien fait** (réussi)\n\n## À retenir\n\n- Faits, chiffres, difficultés, propositions.\n- Un rapport utile propose des solutions.",
+      "exercises": [
+        {
+          "title": "Objectif ou subjectif ?",
+          "statement": "a) « Trente élèves étaient présents. » b) « L'ambiance était géniale. » c) « La réunion a duré deux heures. »",
+          "hint": "Peut-on mesurer ?",
+          "solution": "Objectifs : a) et c). Subjectif : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Développer",
+          "statement": "« Sam. 8 juin : nettoy. plage, 45 part., 60 sacs déchets, manq. gants. »",
+          "hint": "Phrases complètes.",
+          "solution": "« Le samedi 8 juin, le club a organisé un nettoyage de la plage. Quarante-cinq personnes y ont participé et soixante sacs de déchets ont été ramassés. Toutefois, les gants ont manqué. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un rapport complet",
+          "statement": "Rédige le rapport d'une activité de ta classe ou de ton club : sept parties, trois chiffres, deux difficultés, deux suggestions.",
+          "hint": "Suis le plan.",
+          "solution": "On vérifie : en-tête complet ; ordre chronologique ; chiffres cohérents ; ton objectif ; suggestions qui répondent aux difficultés ; signature.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Narrateur, point de vue et personnages",
+      "theme": "Médecines traditionnelle et moderne",
+      "summary": "Analyser un récit.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Le vieux Tété broyait les feuilles sans un mot. J'avais peur. Et s'il se trompait ?\n\nQui parle ? Que sait-il ? Que ne sait-il pas ?\n\n## 1. Énoncé et énonciation\n\n- **Énoncé** : ce qui est dit\n- **Énonciation** : l'acte de le dire, par quelqu'un, à quelqu'un, ici et maintenant\n\n**Énoncé ancré** dans la situation : *je, tu, ici, demain*, présent, passé composé. Dialogue, lettre.\n\n**Énoncé coupé** : *il, là-bas, le lendemain*, passé simple, imparfait. Roman, conte.\n\n## 2. Auteur, narrateur, personnage\n\n- **Auteur** : la personne réelle qui écrit\n- **Narrateur** : la voix qui raconte. **Première** personne : il est dans l'histoire. **Troisième** : en général, il est dehors\n\nDans une **autobiographie**, les trois sont la même personne.\n\n## 3. Le point de vue (focalisation)\n\n- **omniscient** : il sait tout, même les pensées de chacun et l'avenir\n- **interne** : à travers un seul personnage\n- **externe** : comme une caméra\n\n## 4. L'ordre et le rythme\n\nRetour en arrière, anticipation, **ellipse** (*Deux ans passèrent*), **sommaire** (résumé), **scène** (dialogue en temps réel).\n\n## 5. Analyser un personnage\n\n- **identité** : nom, âge, métier\n- **portrait** physique et moral\n- **rôle** : héros, aide, opposant\n- **évolution**\n- **ce qu'il représente** : le guérisseur, la tradition ; le médecin, la science moderne\n\n## 6. Deux médecines\n\nEn Afrique, les plantes soignent depuis des siècles, et des médicaments modernes en sont issus. Mais une plante peut aussi être **dangereuse** : dose, mélange, erreur. Devant une maladie grave, on va au **centre de santé** sans attendre, et l'on dit ce que l'on a déjà pris.\n\n## À retenir\n\n- Auteur ≠ narrateur.\n- Omniscient, interne, externe.",
+      "exercises": [
+        {
+          "title": "Quel point de vue ?",
+          "statement": "a) « Elle entra. Son visage ne montrait rien. » b) « Il se demanda si elle mentait. Il avait froid. » c) « Kossi ignorait qu'il ne reverrait jamais sa mère. »",
+          "hint": "Caméra, un personnage, ou tout savoir ?",
+          "solution": "a) Externe ; b) interne ; c) omniscient.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ancré ou coupé ?",
+          "statement": "a) « Demain, je t'emmène ici même. » b) « Le lendemain, il l'emmena au même endroit. » Relève les indices.",
+          "hint": "Pronoms, temps, indicateurs.",
+          "solution": "a) Ancré : *demain, je, te, ici*, présent. b) Coupé : *le lendemain, il*, passé simple.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Changer de point de vue",
+          "statement": "Récris en dix lignes le début de la leçon en point de vue omniscient, puis ajoute ce que pense le vieux Tété.",
+          "hint": "Il, et les pensées des deux.",
+          "solution": "Exemple : « Le vieux Tété broyait les feuilles sans un mot. Le garçon, assis contre le mur, avait peur que le guérisseur se trompe. Il ignorait que Tété, lui aussi, doutait : il n'avait plus soigné cette fièvre depuis dix ans. \"S'il ne va pas mieux ce soir, se disait-il, je l'enverrai à l'hôpital.\" »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Rapporter des paroles et faire progresser un texte",
+      "theme": "Grammaire",
+      "summary": "Discours direct, indirect, indirect libre et progression thématique.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Le médecin fronça les sourcils. **Pourquoi avait-on tant attendu ? Il fallait agir, et vite !**\n\nQui pense cela ? Pas de guillemets, pas de « il se demanda ». C'est le discours **indirect libre**.\n\n## 1. Trois discours\n\n- **Direct** : *Il dit : « Je reviendrai demain. »*\n- **Indirect** : *Il dit qu'il reviendrait le lendemain.*\n- **Indirect libre** : *Il sourit. Il reviendrait le lendemain, c'était promis !*\n\n**Indirect libre** : temps et personnes de l'indirect, mais **sans** *que*, avec l'intonation du direct (? ! *oh*). Il fait entrer dans la tête du personnage.\n\n## 2. Direct → indirect : rappel\n\n- présent → imparfait ; passé composé → plus-que-parfait ; futur → conditionnel\n- *demain → le lendemain ; hier → la veille ; ici → là*\n- question → *si, ce que, où* ; ordre → *de* + infinitif\n\n## 3. La progression thématique\n\n**Thème** : ce dont on parle. **Propos** : ce qu'on en dit.\n\n- **thème constant** : *Le guérisseur entra. **Il** s'assit. **Le vieil homme** ferma les yeux.*\n- **progression linéaire** : le propos devient thème. *Il cueille une **plante**. **Cette plante** contient une **huile**. **L'huile** calme la douleur.*\n- **thèmes éclatés** : *Le **village** dormait. **Les rues** étaient vides, **les portes** closes.*\n\n## 4. Les substituts lexicaux\n\n*le guérisseur → le vieil homme → le sage → l'ancien.* Ils évitent la répétition et apportent une information.\n\n## 5. L'accord après un adverbe de quantité\n\n- *Beaucoup, peu, la plupart, combien* + nom pluriel → **pluriel**. *Peu de malades **viennent**.*\n- *Plus d'un* → **singulier**. ***Plus d'un** malade **a** guéri.*\n- *Moins de deux* → **pluriel**. *Moins de deux jours **suffisent**.*\n\n## À retenir\n\n- Indirect libre : ni guillemets, ni que.\n- Plus d'un : singulier ; moins de deux : pluriel.",
+      "exercises": [
+        {
+          "title": "Quel discours ?",
+          "statement": "a) Elle soupira. Encore une nuit blanche ! Quand cela finirait-il ? b) Elle dit qu'elle était fatiguée. c) « Je suis fatiguée », dit-elle.",
+          "hint": "que ? guillemets ?",
+          "solution": "a) Indirect libre ; b) indirect ; c) direct.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Mets au discours indirect, puis indirect libre : *Il pensa : « Je n'ai plus d'argent. Comment paierai-je les soins ? »*",
+          "hint": "Imparfait, conditionnel.",
+          "solution": "Indirect : « Il pensa qu'il n'avait plus d'argent et se demanda comment il paierait les soins. » Indirect libre : « Il baissa la tête. Il n'avait plus d'argent. Comment paierait-il les soins ? »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Progression linéaire",
+          "statement": "Écris cinq phrases en progression linéaire à partir de : « Au bord du fleuve pousse un arbre. »",
+          "hint": "Le dernier mot de l'une commence l'autre.",
+          "solution": "Exemple : « Au bord du fleuve pousse un arbre. **Cet arbre** porte des fleurs blanches. **Ces fleurs** attirent les abeilles. **Les abeilles** produisent un miel sombre. **Ce miel** apaise la toux des enfants. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Le sens passif et les degrés de l'adjectif",
+      "theme": "Vocabulaire et orthographe",
+      "summary": "Comparatif, superlatif et accords délicats.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Ce remède est bon. » « Il est **meilleur** que l'autre. » « C'est **le meilleur** ! » Trois marches d'escalier.\n\n## 1. Le comparatif\n\n*plus, moins, aussi… que*. Irréguliers : *meilleur, pire, moindre*.\n\n## 2. Le superlatif\n\n- **relatif** : par rapport à un groupe. ***le plus** efficace **des** remèdes, **la moins** chère*\n- **absolu** : sans comparaison. ***très**, fort, extrêmement* ; *-issime* : *rarissime* ; *archi-, ultra-, hyper-*\n\n## 3. Exprimer le passif\n\n- voix passive : *Il est soigné par une guérisseuse.*\n- expressions : *être la cible de, être victime de, faire l'objet de, subir*\n- pronominal : *Cette plante **se vend** au marché.*\n- **se faire** + infinitif : *Il **s'est fait** opérer.*\n- adjectifs en **-able, -ible** (qu'on peut…) : *guérissable, buvable, visible, lisible*\n\n## 4. Le participe passé suivi d'un infinitif\n\nAvec **avoir**, il s'accorde avec le COD placé avant **si ce COD fait l'action** de l'infinitif.\n\n- *La guérisseuse que j'ai **vue** préparer le remède* : c'est elle qui prépare → accord\n- *Les remèdes que j'ai **vu** préparer* : ils ne préparent pas → pas d'accord\n\n***Fait* + infinitif** : toujours **invariable**. *Les herbes qu'elle a **fait** bouillir.* De même pour *laissé* selon l'usage de 1990.\n\n## 5. Homophones\n\n- **parce que** (cause) / **par ce que** (par la chose que). *Je suis étonné **par ce que** tu dis.*\n- **davantage** (plus) / **d'avantages** (de bénéfices). *Il en veut **davantage**. Ce poste offre beaucoup **d'avantages**.*\n\n## À retenir\n\n- Le COD fait-il l'action ? Oui : j'accorde.\n- fait + infinitif : jamais d'accord.",
+      "exercises": [
+        {
+          "title": "Quel degré ?",
+          "statement": "a) plus rapide que toi ; b) la plus rapide de toutes ; c) très rapide ; d) aussi rapide que lui.",
+          "hint": "Comparatif ou superlatif ?",
+          "solution": "a) Comparatif de supériorité ; b) superlatif relatif ; c) superlatif absolu ; d) comparatif d'égalité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir",
+          "statement": "a) Il échoue (parce que / par ce que) il se presse. b) Je suis touché (parce que / par ce que) vous dites. c) Travaille (davantage / d'avantages). d) Donne l'adjectif : *qu'on ne peut pas lire*.",
+          "hint": "Remplace par puisque, par plus.",
+          "solution": "a) parce qu' ; b) par ce que ; c) davantage ; d) illisible.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Accorder et justifier",
+          "statement": "a) Les malades que j'ai (entendre) gémir. b) Les chansons que j'ai (entendre) chanter. c) La maison qu'il a (faire) construire.",
+          "hint": "Qui fait l'action de l'infinitif ?",
+          "solution": "a) **entendus** : ce sont eux qui gémissent. b) **entendu** : les chansons sont chantées, elles ne chantent pas. c) **fait** : invariable devant un infinitif.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Donner son point de vue : conseiller et raconter",
+      "theme": "Médecines traditionnelle et moderne",
+      "summary": "Écrire sur un sujet de santé.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Ma tante soigne tout avec du citron. » Faut-il rire, croire ou demander des preuves ?\n\n## 1. Écrire un texte de point de vue\n\n1. **Introduction** : le sujet, la question, mon avis\n2. **Arguments** pour ma thèse, avec exemples\n3. **Concession** : ce que je reconnais à l'autre avis\n4. **Conclusion** nuancée\n\n> Faut-il choisir entre le guérisseur et l'hôpital ? Je ne le crois pas. La médecine moderne vérifie ses remèdes et sauve des vies chaque jour : vaccins, chirurgie, antibiotiques. **Certes**, le guérisseur connaît des plantes utiles, parle notre langue et prend le temps d'écouter. **Mais** une décoction ne remplace pas une transfusion. L'idéal serait que les deux se parlent, **pourvu que** les plantes soient étudiées et les malades graves orientés sans retard.\n\n## 2. Écrire un texte de conseils\n\nExemple : prévenir le **paludisme**.\n\n- **Informer** : maladie transmise par un moustique. Fièvre, frissons, maux de tête.\n- **Prévenir** : dormir sous une moustiquaire imprégnée, supprimer l'eau stagnante.\n- **Agir** : devant une fièvre, faire un **test** au centre de santé, dans les 24 heures, surtout pour un enfant ou une femme enceinte.\n- **Respecter** le traitement jusqu'au bout.\n\nOn emploie l'**impératif**, l'infinitif, *il faut que*, *il est conseillé de*.\n\nOn ne recommande **jamais** un remède ou une dose de sa propre invention.\n\n## 3. Raconter une visite chez le soignant\n\nAttente, consultation, sensations, dialogue, soulagement. Un détail vrai vaut dix adjectifs : *le froid du stéthoscope*.\n\n## 4. Un exposé sur une plante\n\nNom local, nom français, description, usages connus, **précautions**, source des informations.\n\n## À retenir\n\n- Un avis nuancé est plus fort qu'un avis brutal.\n- En santé : vérifier, citer ses sources, orienter vers un soignant.",
+      "exercises": [
+        {
+          "title": "Conseil sûr ou dangereux ?",
+          "statement": "a) « Dors sous une moustiquaire. » b) « Arrête ton traitement dès que tu vas mieux. » c) « Fais un test en cas de fièvre. »",
+          "hint": "Relis la partie 2.",
+          "solution": "Sûrs : a) et c). Dangereux : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Varier la forme",
+          "statement": "Exprime « Lavez-vous les mains » de trois autres façons.",
+          "hint": "Infinitif, il faut que, il est conseillé.",
+          "solution": "« Se laver les mains. » « Il faut que vous vous laviez les mains. » « Il est conseillé de se laver les mains. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon point de vue",
+          "statement": "En vingt-cinq lignes : « Les plantes suffisent-elles pour se soigner ? » Deux arguments, deux exemples, une concession, une conclusion nuancée.",
+          "hint": "Suis le plan.",
+          "solution": "On vérifie : question posée dans l'introduction ; thèse claire ; arguments distincts ; exemples crédibles ; « certes… mais » ; connecteurs de cause et de conséquence ; aucune promesse de guérison miracle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Émouvoir : le pathétique, le sensationnel et le rêve",
+      "theme": "Les migrations",
+      "summary": "Sensations, dénotation et connotation.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1999, deux adolescents guinéens, **Yaguine Koïta** et **Fodé Tounkara**, sont retrouvés morts de froid dans un avion arrivé à Bruxelles. Sur eux, une lettre aux dirigeants d'Europe. L'écrivain togolais **Kangni Alem** en a tiré une pièce : ***Atterrissage***.\n\n## 1. Le pathétique\n\nIl cherche à provoquer la **pitié**, l'émotion.\n\n**Indices** : souffrance, larmes, enfance, solitude ; exclamations, interrogations ; images ; vocabulaire de la douleur.\n\n## 2. Le sensationnel\n\nIl cherche à **choquer** ou à surprendre : détails violents, chiffres énormes, titres criards. *HORREUR EN MER !* Il fait réagir vite, mais peut manquer de respect aux victimes.\n\n## 3. Dénotation et connotation\n\n- **Dénotation** : sens objectif, celui du dictionnaire. *Mer* : grande étendue d'eau salée.\n- **Connotation** : ce que le mot **évoque**. *Mer* : liberté, voyage, ou naufrage et peur.\n\n## 4. Objectif et subjectif\n\n- **Objectif** : *Une embarcation de douze mètres transportait 80 personnes.*\n- **Subjectif** : *Un misérable cercueil flottant emportait 80 rêves.*\n\n## 5. Le rêve et la réalité\n\n> On lui avait dit : « Là-bas, l'argent pousse. » Il avait vendu la terre de son père. Maintenant, assis sur un carton, il comptait les étages des immeubles, et chacun ressemblait à un non.\n\n**Émigrer** (partir), **immigrer** (arriver), **exil**, **réfugié**, **clandestin**, **nostalgie**.\n\nPartir est un choix ancien et légitime ; mais les routes clandestines tuent, et les passeurs mentent. Étudier, se former, s'informer sur les voies **légales** protège les rêves.\n\n## 6. L'accord des verbes pronominaux : rappel\n\n*Elles se sont embarqué**es*** (se = COD) ; *Elles se sont dit adieu* (se = COI).\n\n## À retenir\n\n- Pathétique : émouvoir. Sensationnel : choquer.\n- Dénotation : le sens. Connotation : ce qu'il évoque.",
+      "exercises": [
+        {
+          "title": "Objectif ou subjectif ?",
+          "statement": "a) « Le voyage a duré neuf jours. » b) « Ce voyage fut un enfer. » c) « Trois passagers étaient mineurs. »",
+          "hint": "Fait ou jugement ?",
+          "solution": "Objectifs : a) et c). Subjectif : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Connotations",
+          "statement": "Donne une connotation positive et une négative pour : *la nuit, la ville, le feu*.",
+          "hint": "À quoi ces mots font-ils penser ?",
+          "solution": "Exemples. Nuit : repos / peur. Ville : chance / solitude. Feu : chaleur, fête / destruction.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La lettre",
+          "statement": "Imagine la lettre qu'un jeune migrant envoie à sa mère. Vingt lignes, registre pathétique, sans sensationnel. Doit-il tout dire ?",
+          "hint": "Ce qu'il cache est parfois plus fort.",
+          "solution": "On vérifie : disposition de la lettre ; sensations (froid, faim, bruits) ; ce qu'il avoue et ce qu'il laisse deviner ; vocabulaire des sentiments ; aucune violence gratuite ; une phrase finale forte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "L'interrogation, la complétive et le subjonctif",
+      "theme": "Grammaire",
+      "summary": "Nuances et modes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Tu pars ? » « Est-ce que tu pars ? » « Pars-tu ? » Même question. À qui poserais-tu chacune ?\n\n## 1. Les nuances de l'interrogation\n\n- **intonation** : familier ou courant à l'oral. *Tu viens ?*\n- **est-ce que** : courant\n- **inversion** : soutenu. *Viens-tu ? Yao vient-**il** ?*\n\n**Totale** (oui/non) ou **partielle** (*qui, que, où, quand, pourquoi, combien*).\n\n**Interro-négative** : elle attend souvent « si ». *N'as-tu pas faim ? — Si !*\n\n**Rhétorique** : elle affirme. *Qui n'a jamais rêvé de partir ?*\n\n## 2. La subordonnée complétive\n\nIntroduite par **que**, elle complète un verbe.\n\n- **COD** : *Je crois **qu'il reviendra**.*\n- **sujet** : ***Qu'il soit parti** m'étonne.*\n- complément d'un nom ou d'un adjectif : *l'idée **qu'il parte***\n\n**Mode**\n\n- indicatif : *dire, savoir, penser, espérer*. *J'espère qu'il **viendra***\n- subjonctif : *vouloir, souhaiter, craindre, regretter, douter, il faut*. *Je souhaite qu'il **vienne***\n\n## 3. Le subjonctif présent\n\nRadical de **ils** au présent + **-e, -es, -e, -ions, -iez, -ent**\n\n- **parler** : que je parle, que nous parlions\n- **finir** : que je finisse, que nous finissions\n- **prendre** : que je prenne, que nous **prenions**\n\n**Irréguliers** : *être* : que je sois ; *avoir* : que j'aie, qu'il ait ; *aller* : que j'**aille**, que nous allions ; *faire* : que je **fasse** ; *pouvoir* : que je **puisse** ; *savoir* : que je **sache** ; *vouloir* : que je **veuille**\n\n**Astuce** : en cas de doute, remplace par *faire* ou *prendre*. *Il faut que tu **voies*** (que tu *fasses*) ; *Je crois que tu **vois*** (que tu *fais*).\n\n## 4. Homophones\n\n- **cahot** (secousse) / **chaos** (désordre)\n- **différent** (pas pareil) / **différend** (désaccord)\n- **héros** (courageux) / **héraut** (messager)\n\n## À retenir\n\n- J'espère que + indicatif ; je souhaite que + subjonctif.\n- que nous prenions, que nous voyions.",
+      "exercises": [
+        {
+          "title": "Au subjonctif",
+          "statement": "a) Il faut que tu (aller) là-bas. b) Je veux qu'il (faire) attention. c) Pourvu qu'elle (pouvoir) venir ! d) Bien que nous (savoir) nager.",
+          "hint": "Irréguliers.",
+          "solution": "a) ailles ; b) fasse ; c) puisse ; d) sachions.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Indicatif ou subjonctif ?",
+          "statement": "a) J'espère que tu (réussir). b) Je crains qu'il (être) trop tard. c) Je sais qu'elle (avoir) peur. d) Je doute qu'il (prendre) le car.",
+          "hint": "Certitude ou sentiment ?",
+          "solution": "a) réussiras ; b) soit ; c) a ; d) prenne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir et transformer",
+          "statement": "a) (différent / différend) : Un … oppose les deux familles. b) (cahot / chaos) : Après le séisme, c'était le … c) Transforme en complétive sujet : « Il a survécu. Cela tient du miracle. »",
+          "hint": "Qu'il ait… Subjonctif passé.",
+          "solution": "a) différend ; b) chaos ; c) « Qu'il ait survécu tient du miracle. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Raconter un sport, une fête, une veillée",
+      "theme": "Cultures et loisirs",
+      "summary": "Caractériser une activité et parler en public.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLes **Evala**, luttes traditionnelles en pays kabyè ; **Agbogbo-Za** à Notsè ; une finale de quartier : comment les faire vivre à quelqu'un qui n'y était pas ?\n\n## 1. Caractériser une activité\n\n- **nature** : sport, danse, veillée\n- **lieu, date, organisateurs, participants**\n- **règles** ou déroulement\n- **sens** : pourquoi la fait-on ?\n- **ambiance**\n\n> Les tam-tams se turent. Deux garçons, torses luisants, se tournaient autour comme deux jeunes taureaux. Soudain, une jambe faucha l'air, un corps bascula, la poussière monta. Une seconde de silence. Puis la clameur ! Le vainqueur, avant de lever les bras, tendit la main au vaincu.\n\n## 2. Parler à un public\n\n1. **Penser au public** : âge, connaissances\n2. **Accroche** : question, anecdote, chiffre\n3. **Trois idées**, pas dix\n4. Regarder, respirer, varier le ton\n5. Finir par une phrase forte\n\nOn adapte ses mots : on n'explique pas une règle à un enfant comme à un arbitre.\n\n## 3. Locutions nominales\n\n*pomme de terre, chemin de fer, coup d'œil, point de vue, tour de force*\n\n## 4. Les noms composés\n\n- **adverbe + nom** : le nom varie. *des avant-centres*\n- **verbe + nom** : *des tire-bouchons, des porte-parole* (inv.)\n- **demi- + nom** : *demi* invariable. *des demi-finales*\n\n## 5. Les adjectifs composés\n\n- **adjectif + adjectif** : *des sauces aigres-douces*\n- **mot invariable + adjectif** : *des peuples ouest-africains, des sons ultra-sonores*\n- **couleur composée** : invariable. *des maillots vert foncé*\n\n## À retenir\n\n- Un détail bien choisi fait vivre la scène.\n- des demi-finales ; des maillots bleu clair.",
+      "exercises": [
+        {
+          "title": "Au pluriel",
+          "statement": "a) une demi-heure ; b) une chemise bleu marine ; c) un avant-centre ; d) un pays nord-africain.",
+          "hint": "Demi, couleur composée, mot invariable.",
+          "solution": "a) des demi-heures ; b) des chemises bleu marine ; c) des avant-centres ; d) des pays nord-africains.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une accroche",
+          "statement": "Trouve deux accroches différentes pour présenter le football à des élèves plus jeunes.",
+          "hint": "Question, anecdote, chiffre.",
+          "solution": "Exemples : « Savez-vous qu'une simple boule de chiffons peut rendre heureux vingt-deux enfants ? » « Hier, j'ai vu un but que même le gardien a applaudi… »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "J'y étais",
+          "statement": "Raconte en vingt-cinq lignes une activité culturelle ou sportive vécue. Commence en pleine action, puis explique ; finis par ce qu'elle représente pour toi.",
+          "hint": "Début vif, retour en arrière.",
+          "solution": "On vérifie : début *in medias res* ; retour en arrière clair ; sensations ; vocabulaire de l'activité ; rythme varié ; conclusion personnelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Persuader : procédés et connecteurs",
+      "theme": "Cultures et loisirs",
+      "summary": "Apostrophe, répétition, antithèse et liens logiques.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Jeunes de ce pays, **vous** êtes l'avenir ! **Vous** êtes la force ! **Vous** êtes l'espoir ! » Pourquoi ce discours donne-t-il des frissons ?\n\n## 1. Convaincre ou persuader ?\n\n- **Convaincre** : par la **raison**. Arguments, preuves, chiffres.\n- **Persuader** : par l'**émotion**. Images, ton, appel au lecteur.\n\nUn bon discours fait les deux.\n\n## 2. Les procédés\n\n- **apostrophe** : on interpelle. *Ô mon peuple !*\n- **répétition, anaphore** : même mot en tête\n- **antithèse** : opposition. *Petit village, grand courage*\n- **question rhétorique**\n- **gradation** : *un pas, une marche, une course !*\n- **hyperbole**, **métaphore**\n- **nous** qui rassemble\n\n**Esprit critique** : une publicité ou un orateur peut **manipuler**. Je me demande : où sont les preuves ?\n\n## 3. Les connecteurs logiques et leurs valeurs\n\n- **addition** : de plus, en outre, par ailleurs\n- **cause** : car, en effet\n- **conséquence** : donc, dès lors, par conséquent\n- **opposition** : or, cependant, en revanche, au contraire\n- **concession** : certes, il est vrai que… mais\n- **illustration** : ainsi, notamment\n- **reformulation** : c'est-à-dire, autrement dit\n- **conclusion** : bref, en somme\n\n***Or*** introduit un fait nouveau qui change le raisonnement : *Tout le monde veut gagner. **Or**, il n'y a qu'une coupe.*\n\n## 4. L'interrogative indirecte\n\n*Dis-moi **si** tu viens. Je me demande **pourquoi** il rit, **ce qui** se passe, **ce que** tu veux.*\n\nNi *est-ce que*, ni inversion, ni **?** : *Je ne sais pas où **il est*** (et non « où est-il »).\n\n## À retenir\n\n- Convaincre : raison. Persuader : émotion.\n- Interrogation indirecte : ordre sujet-verbe, sans « ? ».",
+      "exercises": [
+        {
+          "title": "Quel procédé ?",
+          "statement": "a) « Riche de cœur, pauvre d'argent » ; b) « Camarades, écoutez ! » ; c) « Il faut lire, lire et encore lire ! »",
+          "hint": "Opposer, interpeller, répéter.",
+          "solution": "a) Antithèse ; b) apostrophe ; c) répétition.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel connecteur ?",
+          "statement": "a) Il est doué ; …, il manque de travail. b) Il a manqué trois séances, …, il ne jouera pas. c) J'aime les arts, … la sculpture. (*notamment, cependant, par conséquent*)",
+          "hint": "Opposition, conséquence, illustration.",
+          "solution": "a) cependant ; b) par conséquent ; c) notamment.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un discours",
+          "statement": "Écris un discours de vingt lignes pour convaincre les élèves de participer à une journée culturelle. Cinq procédés, trois connecteurs, un argument chiffré.",
+          "hint": "Raison et émotion.",
+          "solution": "On vérifie : apostrophe d'ouverture ; anaphore ; antithèse ; question rhétorique ; gradation ou métaphore ; argument avec chiffre crédible ; connecteurs justes ; phrase finale à retenir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "La presse et le compte rendu",
+      "theme": "Les conflits et la paix",
+      "summary": "Lire un journal, rendre compte d'un événement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Affrontements au nord : 12 blessés. » « Le nord s'embrase ! » Même fait. Quel titre t'informe le mieux ?\n\n## 1. Les rubriques d'un journal\n\n*politique, économie, société, faits divers, sport, culture, international, petites annonces, éditorial* (l'avis du journal), *courrier des lecteurs*\n\n## 2. L'article d'information\n\n- **titre**, **chapeau** (résumé), **intertitres**, **corps**, **légende**\n- **5 questions** : **qui ? quoi ? où ? quand ? pourquoi ?** (et comment ?)\n- **pyramide inversée** : l'essentiel d'abord\n\n> **Akéta : deux villages signent la paix**\n>\n> *Après six mois de conflit autour d'un puits, éleveurs et agriculteurs ont trouvé un accord.*\n>\n> Les représentants des villages d'Akéta et de Dovi ont signé, samedi 14 mars, un accord de partage de l'eau, en présence du maire. Des horaires ont été fixés pour les troupeaux. « Nous étions voisins avant d'être ennemis », a déclaré un ancien.\n\n(Villages imaginaires.)\n\n## 3. Analyser un article\n\nSource, date, faits et opinions, qui a la parole, qui ne l'a **pas**, vocabulaire neutre ou orienté, image.\n\n## 4. Le compte rendu\n\nIl **raconte fidèlement** un événement, une réunion, un film.\n\n- **réunion** : date, lieu, présents, ordre du jour, décisions\n- **film ou documentaire** : titre, réalisateur, sujet, étapes, message, avis séparé\n\n**Style** : présent ou passé, 3e personne, ordre des faits, sans avis (sauf à la fin pour un film).\n\n## 5. Écrire sur un conflit\n\nVérifier, nommer les deux camps, éviter les mots qui attisent (*sauvages, racaille*), donner la parole à tous, montrer les efforts de paix.\n\n## À retenir\n\n- Qui, quoi, où, quand, pourquoi : dès le début.\n- Séparer les faits des opinions.",
+      "exercises": [
+        {
+          "title": "Les cinq questions",
+          "statement": "Retrouve qui, quoi, où, quand et pourquoi dans l'article d'Akéta.",
+          "hint": "Relis le chapeau et la première phrase.",
+          "solution": "Qui : les représentants des deux villages. Quoi : un accord de partage de l'eau. Où : à Akéta et Dovi (le lieu exact de la signature n'est pas donné). Quand : samedi 14 mars. Pourquoi : pour finir six mois de conflit autour d'un puits.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rendre neutre",
+          "statement": "Récris : « Des bandes d'éleveurs sauvages ont encore envahi les champs des pauvres paysans. »",
+          "hint": "Faits, sans jugement.",
+          "solution": "« Des troupeaux ont traversé des champs cultivés. Les agriculteurs signalent des dégâts ; les éleveurs expliquent que le couloir de passage est bloqué. » (Il faut interroger les deux camps.)",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon article",
+          "statement": "Écris un article de vingt lignes sur un conflit réglé pacifiquement, réel ou imaginaire. Titre, chapeau, cinq questions, deux témoignages opposés.",
+          "hint": "Pyramide inversée.",
+          "solution": "On vérifie : titre informatif ; chapeau ; réponses aux cinq questions dès le premier paragraphe ; deux points de vue ; citations entre guillemets ; vocabulaire neutre ; si l'événement est inventé, le préciser.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Relatives, opposition et concession",
+      "theme": "Grammaire",
+      "summary": "Nuancer sa pensée.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Il est petit, **mais** fort. » « **Bien qu'il** soit petit, il est fort. » « Il est **pourtant** fort. » Trois outils, une même nuance.\n\n## 1. Les relatives\n\n**Simples** : *qui, que, quoi, dont, où*\n\n**Composées** : *lequel, laquelle, lesquels, lesquelles* ; *auquel, duquel…*\n\n- *La paix **à laquelle** nous rêvons* : non ! On rêve **de** : *la paix **dont** nous rêvons*. On aspire **à** : *la paix **à laquelle** nous aspirons*.\n- pour une personne : *l'ami **à qui** (auquel) je parle*\n\n**Déterminative ou explicative ?**\n\n- **déterminative** : nécessaire au sens. *Les soldats **qui ont déserté** seront jugés.* (seulement ceux-là)\n- **explicative** : entre virgules, supprimable. *Les soldats, **qui étaient fatigués**, s'assirent.* (tous)\n\n## 2. L'opposition\n\nDeux faits **contraires** : *mais, au contraire, en revanche, tandis que, alors que* + indicatif ; *au lieu de* + infinitif\n\n## 3. La concession\n\nUn fait aurait dû empêcher l'autre, mais ne l'a pas fait.\n\n- *bien que, quoique, sans que* + **subjonctif**\n- *même si* + **indicatif**. *Même s'il **pleut**…*\n- *malgré, en dépit de* + nom\n- *avoir beau* + infinitif : *Il **a beau crier**, personne ne vient.*\n- *pourtant, cependant, néanmoins, toutefois*\n- *quelque… que, si… que* + subjonctif : *Si riche qu'il **soit***\n\n## 4. à moins que, après que, avant que\n\n- *à moins que, avant que* + subjonctif (souvent avec *ne* sans valeur négative : *à moins qu'il **ne** pleuve*)\n- *après que* + indicatif\n\n## 5. Celui-ci, celui-là, ce dernier\n\n*celui-ci, ce dernier* : le dernier nommé. *celui-là* : le premier nommé.\n\n## À retenir\n\n- Verbe + de : dont ; verbe + à : auquel, à laquelle.\n- bien que + subjonctif ; même si + indicatif.",
+      "exercises": [
+        {
+          "title": "Opposition ou concession ?",
+          "statement": "a) Il aime le bruit, alors que son frère aime le calme. b) Malgré la pluie, le match a eu lieu. c) Bien que blessé, il court.",
+          "hint": "Le premier fait devait-il empêcher l'autre ?",
+          "solution": "a) Opposition ; b) concession ; c) concession.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "« Il est malade. Il travaille. » Exprime la concession avec : a) *bien que* ; b) *malgré* ; c) *avoir beau* ; d) *même si*.",
+          "hint": "Subjonctif, nom, infinitif, indicatif.",
+          "solution": "a) Bien qu'il soit malade, il travaille. b) Malgré sa maladie, il travaille. c) Il a beau être malade, il travaille. d) Même s'il est malade, il travaille.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une virgule qui compte",
+          "statement": "Explique la différence : a) « Les élèves qui ont triché seront punis. » b) « Les élèves, qui ont triché, seront punis. » Complète : c) la cause … il se bat (pour) ; d) l'accord … ils sont parvenus.",
+          "hint": "Combien d'élèves ? Verbe + préposition.",
+          "solution": "a) Seuls les tricheurs. b) Tous les élèves ont triché et tous seront punis. c) pour laquelle ; d) auquel.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Homophones et adverbes en -ment",
+      "theme": "Orthographe",
+      "summary": "Les pièges des examens.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il a **dû** boire **du** lait. » Un accent, et tout change.\n\n## 1. Homophones grammaticaux\n\n- **du** (article) / **dû** (devoir ; accent seulement au masculin singulier : *due, dus*)\n- **quoique** (bien que) / **quoi que** (quelle que soit la chose que). ***Quoi que** tu dises*\n- **quelque** / **quel que** : *quelques jours* ; ***quel que** soit ton âge, **quelle que** soit ta force* (devant *être* ou un verbe semblable)\n- **tant que** (aussi longtemps que) / **temps que** (*il est temps que*)\n- **si** (condition, tellement) / **s'y** (se + y). *Il **s'y** plaît.*\n- **mes, mais, met, mets** : *il **met**, je **mets**, un **mets** délicieux*\n\n## 2. Homophones lexicaux\n\n- **sensé** (qui a du bon sens) / **censé** (supposé)\n- **martyr** (personne) / **martyre** (souffrance)\n- **détoner** (exploser) / **détonner** (ne pas aller avec le reste)\n- **chat** / **chas** (d'une aiguille)\n- **à l'envi** (à qui mieux mieux) / **l'envie** (le désir)\n\n## 3. Des adjectifs particuliers\n\n- **demi** : *une demi-heure ; une heure et demi**e***\n- **nu** : *nu-pieds ; pieds nus*\n- **feu** (mort) : *feu ma tante ; ma feu**e** tante*\n- *mou → molle, fou → folle, vieux → vieille ; coi → coite*\n\n## 4. Les adverbes en -ment\n\n- féminin + **-ment** : *lent**e**ment, douc**e**ment*\n- adjectif terminé par une voyelle : *poli**ment**, vrai**ment***\n- **-ant → -amment** : *courant → cour**amment**, suffisamment*\n- **-ent → -emment** : *patient → pati**emment**, intelligemment*\n- exceptions : *lentement, présentement, gentiment, brièvement*\n\n## À retenir\n\n- quel que soit : en deux mots, accordé avec le sujet.\n- -ant : amment ; -ent : emment.",
+      "exercises": [
+        {
+          "title": "Former l'adverbe",
+          "statement": "a) prudent ; b) élégant ; c) sérieux ; d) absolu ; e) gentil.",
+          "hint": "Terminaison de l'adjectif.",
+          "solution": "a) prudemment ; b) élégamment ; c) sérieusement ; d) absolument ; e) gentiment.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Choisir",
+          "statement": "a) (Quoique / Quoi que) tu fasses, sois honnête. b) (Quelque / Quelle que) soit l'heure, appelle. c) Il a (du / dû) partir. d) Nul n'est (sensé / censé) ignorer la loi.",
+          "hint": "Remplace.",
+          "solution": "a) Quoi que ; b) Quelle que ; c) dû ; d) censé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Corriger",
+          "statement": "Trouve six erreurs : « Quoi qu'il soit fatigué, il marche nus-pieds depuis une demie-heure. Tant qu'il s'y accroche, il réussira, quelque soit la distance. Il avance patiamment. »",
+          "hint": "Relis chaque rubrique ; une phrase est correcte au début.",
+          "solution": "**Quoiqu'il** soit fatigué ; **nu**-pieds ; **demi**-heure ; **quelle que** soit la distance (deux mots, et accord avec *distance*) ; **patiemment**. (« Tant qu'il s'y accroche » est correct : c'était un piège.)",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Proverbes et raisonnement critique",
+      "theme": "Sagesse africaine et civilisation orale",
+      "summary": "De la parole des anciens à la pensée personnelle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nL'écrivain malien **Amadou Hampâté Bâ** disait qu'en Afrique, un vieillard qui meurt est comme une bibliothèque qui brûle. Que voulait-il nous faire comprendre ?\n\n## 1. Des mots à distinguer\n\n- **proverbe** : vérité ou conseil populaire, souvent imagé, sans auteur connu\n- **adage** : règle pratique ancienne\n- **dicton** : souvent lié au temps qu'il fait, aux travaux\n- **citation** : paroles d'un **auteur** connu, entre guillemets\n\n**Quelques proverbes d'Afrique**\n\n- *Un seul doigt ne peut pas ramasser un caillou.* (solidarité)\n- *Le mensonge peut courir un an, la vérité le rattrape en un jour.*\n- *L'eau chaude n'oublie pas qu'elle a été froide.* (humilité)\n\n## 2. Développer un proverbe\n\n1. **Expliquer** le sens propre, puis le sens **figuré**\n2. **Illustrer** : exemple vécu ou connu\n3. **Discuter** : est-ce toujours vrai ?\n4. **Conclure** : que m'apporte-t-il ?\n\n> « Un seul doigt ne peut pas ramasser un caillou. » Au sens propre, il faut au moins deux doigts pour saisir. Au sens figuré, personne ne réussit seul. L'an dernier, notre classe a réparé son toit en deux jours, chacun apportant un outil. **Pourtant**, certaines décisions se prennent seul : personne ne peut avoir du courage à ma place. L'union aide, mais ne dispense pas d'agir.\n\n## 3. Le raisonnement critique\n\n- **observer** les faits\n- **questionner** : est-ce sûr ? toujours ?\n- **chercher** preuves et contre-exemples\n- **conclure** avec nuance\n\n**Raisonnements**\n\n- **inductif** : des faits vers une loi\n- **déductif** : d'une loi vers un cas\n- **par analogie** : comparaison\n- **par l'absurde** : montrer que le contraire est impossible\n\n**Pièges** : généraliser (*tous les…*), attaquer la personne, dire « on a toujours fait ainsi ».\n\n## 4. Participer à un débat\n\nUn sujet, un modérateur, un temps de parole. *Je partage ton avis, cependant… ; Permets-moi de préciser…*\n\n## À retenir\n\n- Propre, figuré, exemple, discussion.\n- Un proverbe éclaire ; il ne remplace pas la réflexion.",
+      "exercises": [
+        {
+          "title": "Sens figuré",
+          "statement": "Explique : a) « Qui veut du miel doit accepter les piqûres. » b) « Petit à petit, l'oiseau fait son nid. »",
+          "hint": "Quelle leçon ?",
+          "solution": "a) On n'obtient rien de bon sans effort ni risque. b) Avec de la patience, on accomplit de grandes choses.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver l'erreur",
+          "statement": "a) « Deux élèves de ce village ont triché : ce sont tous des tricheurs. » b) « Son idée est mauvaise, regardez ses chaussures ! »",
+          "hint": "Deux pièges de la partie 3.",
+          "solution": "a) Généralisation abusive. b) Attaque de la personne au lieu de l'idée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Développer",
+          "statement": "Développe en vingt-cinq lignes : « Le mensonge peut courir un an, la vérité le rattrape en un jour. » Est-ce toujours vrai à l'heure des réseaux sociaux ?",
+          "hint": "Quatre étapes.",
+          "solution": "On vérifie : sens propre (course) et figuré ; exemple ; discussion (une rumeur en ligne peut faire du mal avant d'être démentie, la vérité a besoin de gens qui la cherchent) ; conclusion nuancée ; connecteurs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Marquer son opinion, conditionnel et concordance",
+      "theme": "Sagesse africaine et civilisation orale",
+      "summary": "Mélioratif, péjoratif, valeurs du conditionnel.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Une cérémonie **grandiose** » ou « un tapage **interminable** » ? Les deux personnes ont assisté à la même fête…\n\n## 1. Les marques de l'opinion\n\n- **verbes** : *je pense, j'estime, je déplore*\n- **adverbes** : *heureusement, hélas, sans doute*\n- **mélioratif / appréciatif** : *remarquable, savoureux*\n- **péjoratif / dépréciatif** : *minable, -ard, -âtre, -asse*\n- **ponctuation** : guillemets qui mettent à distance. *Son « ami » l'a trahi.*\n\n**Degré de certitude** : *certainement > probablement > peut-être*\n\n## 2. Le conditionnel\n\n**Présent** : *je parlerais, il finirait* ; **passé** : *j'aurais parlé, il serait parti*\n\n**Valeurs**\n\n- **mode** : politesse (*je voudrais*), souhait, hypothèse, conseil (*tu devrais*), information non confirmée (*il y aurait…*), reproche ou regret (*tu aurais pu prévenir !*)\n- **temps** : **futur dans le passé**. *Il disait qu'il **viendrait**.*\n\n## 3. La concordance des temps\n\n**Principale au présent ou au futur** : on garde le temps logique. *Je sais qu'il viendra.*\n\n**Principale au passé**\n\n- avant → plus-que-parfait : *Je savais qu'il **était venu***\n- pendant → imparfait : *qu'il **venait***\n- après → conditionnel présent : *qu'il **viendrait***\n\n**Au subjonctif** (langue courante) : pendant et après → **présent** ; avant → **passé**. *Je regrettais qu'il **soit parti**.*\n\nUne **vérité générale** peut rester au présent : *Il apprit que la Terre **tourne**.*\n\n## 4. Écrire sur une pratique sociale\n\n1. **Décrire** sans juger.\n2. **Expliquer** son origine et son sens.\n3. **Donner** mon avis avec arguments.\n4. **Proposer**.\n\n**Sujets** : grandes dépenses de funérailles, place des enfants dans la parole familiale, usage du téléphone à table.\n\n## À retenir\n\n- Le conditionnel est un mode **et** un temps.\n- Décrire et expliquer avant de juger.",
+      "exercises": [
+        {
+          "title": "Quelle valeur ?",
+          "statement": "a) Pourriez-vous m'aider ? b) Selon un témoin, il y aurait trois blessés. c) Il promit qu'il reviendrait. d) Tu aurais dû me le dire !",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Politesse ; b) information non confirmée ; c) futur dans le passé ; d) reproche.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Du péjoratif au mélioratif",
+          "statement": "Remplace par un mot mélioratif ou neutre : a) *une bicoque* ; b) *un vieillard radoteur* ; c) *une foule braillarde*.",
+          "hint": "Même réalité, autre regard.",
+          "solution": "Exemples : a) une petite maison ; b) un ancien qui aime raconter ; c) une foule joyeuse, enthousiaste.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une pratique en question",
+          "statement": "En vingt-cinq lignes : « Faut-il dépenser beaucoup pour les funérailles ? » Décris, explique, donne ton avis, propose. Deux conditionnels de valeurs différentes.",
+          "hint": "Respect et nuance.",
+          "solution": "On vérifie : description neutre ; sens (honorer le défunt, réunir la famille) ; avis argumenté (dettes, école des enfants) ; proposition (*on pourrait limiter…*) ; ton respectueux ; concordance des temps.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Le théâtre : *Cinna* et *La Marmite de Koka-Mbala*",
+      "theme": "Lecture et expression de soi",
+      "summary": "Deux pièces sur le pouvoir, le pardon et la jeunesse.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nUn empereur découvre que son ami veut le tuer. Va-t-il se venger ? En 1642, tout Paris retient son souffle.\n\n## 1. *Cinna*, de Pierre Corneille\n\n**Pierre Corneille** (1606-1684), grand auteur de tragédies en vers.\n\n- **Auguste**, empereur de Rome\n- **Émilie** : il a fait tuer son père ; elle veut le venger\n- **Cinna**, qui aime Émilie et dirige le complot\n- **Maxime**, conjuré jaloux, qui le trahit\n\n**Le dilemme** de Cinna : trahir Auguste, qui le comble de bienfaits, ou perdre Émilie ?\n\n**Le dénouement** : Auguste sait tout… et **pardonne**. Il dit (acte V, scène 3) :\n\n> Je suis maître de moi comme de l'univers\n\nLa vraie grandeur n'est pas de punir, mais de se **dominer**. On appelle cette vertu la **clémence**.\n\n## 2. *La Marmite de Koka-Mbala*, de Guy Menga\n\n**Guy Menga**, écrivain congolais. Dans la cité imaginaire de Koka-Mbala, des lois très dures frappent surtout les **jeunes**. Une marmite sacrée, gardée par le féticheur, fait peur à tous. La reine **Lemba** encourage le roi à changer ces lois.\n\n**Thèmes** : conflit des générations, peur utilisée pour gouverner, courage de dire non, rôle des femmes.\n\n## 3. La trame d'une pièce\n\n1. **Exposition** : personnages, situation\n2. **Nœud** : le conflit\n3. **Péripéties**, coups de théâtre\n4. **Dénouement**\n\n**Tragédie** : personnages nobles, destin, issue souvent malheureuse. **Comédie** : vie quotidienne, rire, fin heureuse. **Drame** : mélange. (*Cinna* est une tragédie à fin heureuse.)\n\n## 4. D'autres œuvres au programme\n\n- ***Sur les routes sanglantes de l'exil***, de Moïse Inandjo (Togo)\n- ***Johnny chien méchant***, d'Emmanuel Dongala (Congo) : la guerre civile racontée tour à tour par un enfant-soldat et par une jeune fille qui fuit. Deux regards, deux narrateurs\n\n## 5. Jouer\n\nComprendre l'**intention** : que veut mon personnage à ce moment ? Puis voix, corps, regard, silence.\n\n## À retenir\n\n- Exposition, nœud, péripéties, dénouement.\n- *Cinna* : la clémence ; *La Marmite* : la liberté des jeunes.",
+      "exercises": [
+        {
+          "title": "Qui est-ce ?",
+          "statement": "a) Elle veut venger son père. b) Il pardonne aux conjurés. c) Elle pousse le roi à changer les lois.",
+          "hint": "Deux pièces.",
+          "solution": "a) Émilie ; b) Auguste ; c) Lemba.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le dilemme",
+          "statement": "Explique le dilemme de Cinna. Donne un exemple de dilemme dans la vie d'un élève.",
+          "hint": "Deux choix, chacun coûteux.",
+          "solution": "S'il tue Auguste, il trahit un homme qui lui fait confiance ; s'il renonce, il perd Émilie. Exemple : dénoncer un ami qui a volé, ou laisser accuser un innocent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pardonner, est-ce faible ?",
+          "statement": "Auguste a-t-il raison de pardonner ? Réponds en vingt lignes, avec un argument pour, un argument contre, et un exemple pris hors de la pièce.",
+          "hint": "Clémence et justice.",
+          "solution": "On vérifie : thèse ; pour (le pardon arrête la vengeance et gagne les cœurs) ; contre (il peut encourager d'autres fautes si rien n'est réparé) ; exemple (Nelson Mandela et la réconciliation en Afrique du Sud, ou un conflit de quartier) ; conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Parler de soi : l'ordre, l'impératif et le projet de vie",
+      "theme": "Lecture et expression de soi",
+      "summary": "Écrire à la première personne.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> J'ai seize ans et une valise de rêves trop grande pour ma chambre.\n\nUne phrase, et déjà quelqu'un est là.\n\n## 1. Les indices de l'expression de soi\n\n- **première personne** : *je, mon, nous*\n- **sentiments**, souvenirs, sensations\n- **jugements** : *hélas, enfin !*\n- ponctuation, images\n\n**Genres** : journal intime, autobiographie, lettre, poème, chanson, slam.\n\n## 2. Une scène à soi\n\nDans un **sketch** ou une **saynète**, on joue une situation vraie en l'exagérant un peu. Un monologue de deux minutes peut dire une peur que l'on n'ose pas avouer.\n\n## 3. L'ordre et la défense\n\n- **impératif** : *Pars ! Ne pars pas !*\n- **infinitif** : *Ne pas fumer.*\n- **futur** : *Tu ne tueras point.*\n- **subjonctif** : *Qu'il entre !*\n- **nominale** : *Silence ! Défense d'entrer.*\n- **devoir, il faut, être interdit de**\n- **adouci** : *Pourrais-tu… ? Si tu fermais la porte ?*\n\n**Valeurs de l'impératif** : ordre, conseil (*Repose-toi*), prière (*Pardonne-moi*), souhait (*Dormez bien*), condition (*Travaille, et tu réussiras*).\n\n## 4. ceci, cela ; ceux-ci, ceux-là\n\n- **ceci** annonce ce qui suit ; **cela** reprend ce qui précède. *Retiens **ceci** : le travail paie. **Cela** dit, repose-toi.*\n\n## 5. L'ironie et l'éloge\n\n*Quel génie !* peut être un vrai compliment (**laudatif**) ou une moquerie (**ironie**). Le contexte décide.\n\n## 6. Écrire son projet de vie\n\n1. **Où j'en suis** : goûts, forces, limites\n2. **Où je veux aller**\n3. **Ce que je veux éviter** de devenir\n4. **Mes trois premiers pas**, avec des dates\n\n> Je ne veux pas devenir quelqu'un qui dit « j'aurais dû ». Alors, dès lundi, je m'inscris au club de sciences.\n\nUn projet peut changer : c'est un chemin, pas une prison.\n\n## À retenir\n\n- Écrire « je », c'est aussi apprendre à se connaître.\n- Un ordre peut se dire de dix façons.",
+      "exercises": [
+        {
+          "title": "Quelle valeur ?",
+          "statement": "a) « Dors bien ! » b) « Sors immédiatement ! » c) « Lis, et tu comprendras. » d) « Prends ton temps. »",
+          "hint": "Souhait, ordre, condition, conseil.",
+          "solution": "a) Souhait ; b) ordre ; c) condition ; d) conseil.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Adoucir",
+          "statement": "Exprime l'ordre « Baisse la musique ! » de quatre façons, de la plus dure à la plus douce.",
+          "hint": "Impératif, il faut, conditionnel, si.",
+          "solution": "« Baisse cette musique ! » « Il faut que tu baisses la musique. » « Pourrais-tu baisser la musique ? » « Et si tu baissais un peu la musique ? »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon projet",
+          "statement": "Écris ton projet de vie en trente lignes : les quatre étapes, une image, une crainte, trois premiers pas précis.",
+          "hint": "Sincérité et précision.",
+          "solution": "On vérifie : première personne ; les quatre étapes ; une image personnelle ; une crainte dite avec simplicité ; trois actions datées et réalisables ; une dernière phrase forte. Ce texte t'appartient : tu choisis à qui le montrer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Préparer l'épreuve de français du BEPC",
+      "theme": "Méthode",
+      "summary": "Questions, rédaction et relecture.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux élèves savent les mêmes choses. L'un a 9, l'autre 14. La différence ? Souvent, la **méthode**.\n\n## 1. Lire le sujet\n\n- lire le texte **deux fois**, puis les questions, puis le texte encore\n- repérer les **verbes de consigne** : *relever* (copier du texte), *expliquer, justifier, transformer, résumer*\n- noter les **points** : une question sur 4 mérite plus de temps qu'une question sur 1\n\n## 2. Répondre aux questions\n\n- phrase **complète** qui reprend la question\n- **citation** entre guillemets, avec la ligne\n- **explication** dans ses propres mots\n\n*« Quel est le sentiment du narrateur ? »* → *Le narrateur a peur, comme le montre l'expression « mes jambes tremblaient » (ligne 4).*\n\n## 3. La langue\n\nAvant d'écrire : nature **et** fonction, temps **et** valeur. Pour une transformation : vérifier **tous** les accords.\n\n## 4. La rédaction\n\n1. **Analyser** le sujet : genre (récit, lettre, argumentation), thème, contraintes\n2. **Chercher** des idées : 10 minutes\n3. **Plan** au brouillon\n4. **Rédiger** : alinéas, phrases courtes, vocabulaire précis\n5. **Relire**\n\n## 5. Se relire en quatre passages\n\n1. sens et mots oubliés\n2. **verbes** : chaque verbe et son sujet\n3. **noms** : déterminant, adjectif, pluriel\n4. **homophones**, participes passés, ponctuation\n\nLire **de la fin au début**, phrase par phrase, aide à voir les fautes.\n\n## 6. Gérer son temps\n\nPour une épreuve de 2 h : 10 min de lecture, 45 min de questions, 50 min de rédaction, 15 min de relecture. Adapte ces durées au sujet réel.\n\n## À retenir\n\n- La consigne est une boussole.\n- Quinze minutes de relecture valent souvent plusieurs points.",
+      "exercises": [
+        {
+          "title": "Le verbe de consigne",
+          "statement": "Que dois-tu faire ? a) « Relevez deux adjectifs. » b) « Justifiez votre réponse. » c) « Résumez le texte en 60 mots. »",
+          "hint": "Copier, prouver, réduire.",
+          "solution": "a) Copier deux adjectifs du texte ; b) donner une preuve et l'expliquer ; c) redire l'essentiel avec mes mots, en 60 mots environ.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Améliorer une réponse",
+          "statement": "Question : « Pourquoi Akossi refuse-t-elle l'argent ? » (4 points). Réponse d'un élève : « Parce qu'elle est honnête. » Que manque-t-il ? Améliore.",
+          "hint": "Phrase complète, citation, explication.",
+          "solution": "Il manque la preuve et l'explication. Exemple : « Akossi refuse l'argent, car elle est honnête. Elle dit : \"Je n'ai rien fait pour le mériter.\" Cette phrase montre qu'elle ne veut recevoir que le fruit de son travail. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Relire",
+          "statement": "Corrige les huit erreurs : « Les enfants que j'ai vu jouer sur la plage était heureux. Il courait après les vagues, quoi que l'eau soit froide. Leur parents les surveillait patiament. »",
+          "hint": "Quatre passages.",
+          "solution": "Les enfants que j'ai **vus** jouer sur la plage **étaient** heureux. **Ils couraient** après les vagues, **quoique** l'eau soit froide. **Leurs** parents les **surveillaient** **patiemment**.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
