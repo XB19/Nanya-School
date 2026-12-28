@@ -1,0 +1,259 @@
+{
+  "course": {
+    "title": "Philosophie Tle A4 : langage, existence, État",
+    "subjectCode": "PHILO",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Leçons réservées à la Terminale A4, en plus du cours commun, construites sur le programme officiel de philosophie (2024) : 8 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Langage humain et communication animale",
+      "theme": "L'homme et le monde",
+      "summary": "Le propre de l'homme ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne abeille indique à ses sœurs un champ de fleurs. Un chien gémit devant la porte. Un perroquet dit « bonjour ». Lequel des trois **parle** ?\n\n## 1. Définitions\n\n- **Langage** : capacité humaine de s'exprimer et de communiquer par des **signes**\n- **Langue** : système de signes propre à une **communauté** (éwé, kabyè, français)\n- **Parole** : usage **individuel** et concret de la langue\n- **Signe** : élément qui renvoie à autre chose. Pour le linguiste **Ferdinand de Saussure**, il unit un **signifiant** (la suite de sons) et un **signifié** (l'idée). Leur lien est **arbitraire** : rien dans le son *arbre* ne ressemble à un arbre, et l'éwé dit *ati*\n- **Symbole** : signe où existe un lien de ressemblance ou de convention chargée de sens. *La balance pour la justice.*\n\n## 2. La communication animale\n\nL'éthologue **Karl von Frisch** a décrit la **danse des abeilles** : sa forme et son orientation renseignent sur la distance et la direction de la nourriture.\n\n**Caractères**\n\n- surtout **innée**, propre à l'espèce\n- message **limité** : nourriture, danger, reproduction\n- liée à une **situation** présente\n- **sans dialogue** véritable : le linguiste **Émile Benveniste** remarque que l'abeille transmet, mais que l'autre ne répond pas par un message\n- **non décomposable** : le message est un bloc\n\n## 3. La spécificité du langage humain\n\n- **appris** et varié : des milliers de langues\n- **articulé** : pour **André Martinet**, une **double articulation**. Avec quelques dizaines de sons sans signification, on forme des milliers de mots, et avec eux une infinité de phrases\n- **créateur** : tu comprends des phrases que tu n'as jamais entendues ; le linguiste **Noam Chomsky** y voit une capacité inscrite dans l'esprit humain\n- **détaché** du présent : on parle d'hier, de l'absent, de l'impossible\n- **réflexif** : on peut parler du langage\n\n## 4. L'argument de Descartes\n\nPie et perroquet prononcent des mots, mais ne répondent pas **à propos**. Des personnes sourdes, privées de voix, inventent au contraire des signes. Le langage n'est donc pas une affaire d'organes, mais de **pensée**.\n\n**Nuance** : des singes ont appris des dizaines de signes, et les recherches actuelles découvrent des communications animales plus riches qu'on ne croyait. La différence reste nette dans la créativité et le dialogue.\n\n## À retenir\n\n- Langage : faculté. Langue : système. Parole : acte.\n- Double articulation, créativité, dialogue : le langage humain.",
+      "exercises": [
+        {
+          "title": "Langage, langue ou parole ?",
+          "statement": "a) Le français ; b) le discours que Yao vient de prononcer ; c) la capacité de tout enfant à apprendre à parler.",
+          "hint": "Système, acte, faculté.",
+          "solution": "a) Langue ; b) parole ; c) langage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le perroquet",
+          "statement": "Le perroquet dit « bonjour » à minuit et au voleur. Que manque-t-il à cette « parole » ?",
+          "hint": "À propos ?",
+          "solution": "Il répète un son associé à une habitude ; il ne vise pas le sens, n'adapte pas, ne peut pas combiner ses mots pour dire du neuf. Il a le signifiant sans le signifié.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les animaux parlent-ils ? » Introduction et plan détaillé.",
+          "hint": "Communiquer, parler.",
+          "solution": "Problème : ils communiquent, mais communiquer, est-ce parler ? I. Ils échangent des informations (abeilles, cris d'alarme). II. Il leur manque dialogue, articulation, créativité (Benveniste, Martinet, Descartes). III. Plutôt qu'un vide, une différence de nature dans l'usage : l'homme parle aussi pour raconter, promettre, mentir, prier ; reconnaître cette différence n'autorise pas à mépriser l'animal.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Langage et pensée",
+      "theme": "L'homme et le monde",
+      "summary": "Qui vient en premier ? Peut-on tout dire ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Je sais ce que je veux dire, mais je ne trouve pas le mot. » Le sais-tu **vraiment** ?\n\n## 1. La pensée avant le langage\n\n- **Descartes** : le langage **exprime** une pensée déjà formée ; il en est le vêtement\n- le bébé reconnaît, compare, cherche un objet caché avant de parler\n- nous reformulons : c'est donc que l'idée existe indépendamment des mots\n\n## 2. Le langage avant la pensée\n\n- l'enfant **reçoit** sa langue ; elle découpe le monde avant lui\n- l'hypothèse de **Sapir** et **Whorf** : notre langue influence notre manière de voir. Certaines langues ont un seul mot pour des couleurs que le français sépare\n- dans une langue sans certains mots, certaines idées sont plus difficiles à former\n\n**Limite** : la traduction, même imparfaite, est possible. La langue **oriente** la pensée, elle ne l'enferme pas.\n\n## 3. Pensée et langage inséparables\n\n- **Hegel** : c'est dans les mots que nous pensons ; ce qu'on appelle l'**ineffable** est souvent une pensée encore obscure\n- **Saussure** : pensée et son sont comme les deux faces d'une feuille ; on ne peut découper l'une sans l'autre\n- **Merleau-Ponty** : la parole n'est pas le vêtement de la pensée, elle en est le **corps** ; l'orateur ne pense pas avant de parler, il pense **en** parlant\n\n*« Ce que l'on conçoit bien s'énonce clairement »*, écrivait déjà **Boileau** (1674).\n\n## 4. Les limites du langage\n\n**Bergson** : les mots sont des **étiquettes** générales. *Tristesse* sert pour toutes les tristesses, et la mienne est unique. Le mot fige ce qui coule.\n\n- devant une grande douleur, une grande joie, on se tait\n- le **poète** et le **musicien** cherchent à dire ce que le mot ordinaire manque\n- le langage peut **trahir** : malentendu, mensonge, propagande\n\n**Wittgenstein** terminait un livre célèbre (1921) en disant qu'il faut taire ce dont on ne peut parler.\n\n## 5. Bilan\n\nLe langage n'est ni un simple outil ni une prison. Il est le milieu où la pensée se **forme**, et l'effort de mieux dire est un effort de mieux penser.\n\n## À retenir\n\n- Trois thèses : la pensée d'abord, le langage d'abord, indissociables.\n- Bergson : le mot, étiquette générale, manque le singulier.",
+      "exercises": [
+        {
+          "title": "Quelle thèse ?",
+          "statement": "a) « Les mots habillent les idées. » b) « Nous voyons le monde à travers notre langue. » c) « On pense dans les mots. »",
+          "hint": "Trois rapports.",
+          "solution": "a) Antériorité de la pensée ; b) antériorité du langage ; c) indissociabilité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un mot intraduisible",
+          "statement": "Choisis un mot de ta langue maternelle difficile à traduire en français. Explique son sens. Que montre cet exemple ?",
+          "hint": "A-t-on tout de même réussi à l'expliquer ?",
+          "solution": "Réponse personnelle. L'exemple montre que chaque langue découpe l'expérience à sa façon ; mais le fait d'avoir pu l'expliquer en plusieurs phrases montre que la pensée passe d'une langue à l'autre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Peut-on penser sans langage ? » Introduction et plan.",
+          "hint": "Penser : se représenter, raisonner.",
+          "solution": "I. Oui : images, émotions, gestes, bébé, musicien. II. Non : pas de raisonnement ni de concept sans signes ; Hegel, Merleau-Ponty. III. Il y a des degrés : une vie de l'esprit déborde les mots (Bergson), mais elle devient pensée claire et partageable par le langage, qui peut être de signes, comme chez les personnes sourdes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les fonctions du langage et les machines",
+      "theme": "L'homme et le monde",
+      "summary": "Communiquer, unir, agir ; cybernétique et intelligence artificielle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe maire dit : « Je vous déclare unis par le mariage. » Il n'a rien **décrit**. Il a **fait** quelque chose, rien qu'en parlant.\n\n## 1. La fonction communicative\n\nTransmettre un message. **Roman Jakobson** distingue six éléments : émetteur, récepteur, message, contexte, code, contact. À chacun correspond une fonction : exprimer, agir sur l'autre, dire avec beauté, informer, expliquer le code, garder le contact.\n\n*« Allô, tu m'entends ? »* ne dit rien, mais maintient le contact.\n\n## 2. La fonction sociale\n\n- parler, c'est **appartenir** : langue, accent, mots d'un groupe\n- **saluer** longuement, en Afrique, c'est moins s'informer que **reconnaître** l'autre\n- la langue transmet la **mémoire** : contes, généalogies\n- elle peut aussi **exclure** ou dominer ; pour le sociologue **Pierre Bourdieu**, toutes les façons de parler n'ont pas la même « valeur » sociale\n\n## 3. La fonction performative\n\nLe philosophe **John Austin**, *Quand dire, c'est faire* (1962) : certains énoncés **accomplissent** l'acte qu'ils nomment.\n\n*Je promets. Je te baptise. La séance est ouverte. Je jure.*\n\n**Conditions** : la bonne personne, le bon moment, les bonnes formes. Un passant ne peut pas ouvrir un procès.\n\nDans beaucoup de traditions africaines, la parole est une **force** : bénédiction, serment, palabre. D'où l'invitation à la mesurer.\n\n**Pouvoir et danger** : la parole apaise ou enflamme. Les **sophistes** grecs enseignaient l'art de persuader sur tout ; **Platon** leur opposait la recherche du vrai.\n\n## 4. Cybernétique et intelligence artificielle (à titre d'information)\n\nLa **cybernétique**, fondée par **Norbert Wiener** (1948), étudie la commande et la communication chez l'animal **et** dans la machine. Idée centrale : la **rétroaction**. *Un thermostat mesure, compare, corrige.*\n\n**La machine a un langage** : un code, des instructions, écrits par des hommes.\n\n**L'IA** d'aujourd'hui produit des textes. Certains programmes **apprennent** à partir d'énormes quantités d'écrits et calculent les suites de mots probables.\n\n**Comprend-elle ?**\n\n- **Alan Turing** (1950) : si l'on ne peut distinguer ses réponses de celles d'un homme, pourquoi lui refuser l'intelligence ?\n- **John Searle** (1980), la **chambre chinoise** : un homme qui ne sait pas le chinois, mais suit un manuel, peut donner de bonnes réponses sans rien comprendre. Manipuler des signes n'est pas saisir un sens\n\nMême quand elle surprend, la machine reste conçue, nourrie et mise au service de buts **humains**. Elle peut aussi se tromper avec assurance : il faut **vérifier**.\n\n## À retenir\n\n- Communiquer, relier, agir.\n- Performatif : dire, c'est faire.",
+      "exercises": [
+        {
+          "title": "Quelle fonction ?",
+          "statement": "a) « Je te promets de venir. » b) « Le bus part à 7 h. » c) « Et la famille ? Et les enfants ? Et le travail ? »",
+          "hint": "Faire, informer, relier.",
+          "solution": "a) Performative ; b) communicative ; c) sociale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chambre chinoise",
+          "statement": "Explique l'expérience de pensée de Searle et ce qu'elle veut prouver. Quelle objection peut-on lui faire ?",
+          "hint": "Forme et sens.",
+          "solution": "L'homme applique des règles sur des signes sans les comprendre : de même, l'ordinateur traite la forme, pas le sens. Objection : ce n'est peut-être pas l'homme seul, mais l'ensemble homme-manuel qui « comprend » ; ou bien : comment sais-je que les autres hommes comprennent, sinon par leurs réponses ? La question reste débattue.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Parler, est-ce seulement communiquer ? » Introduction et plan détaillé.",
+          "hint": "Seulement : que fait-on d'autre ?",
+          "solution": "I. Parler sert à transmettre (Jakobson). II. Mais on parle aussi pour se lier (salutations), agir (Austin), dominer (Bourdieu, sophistes). III. Plus profondément, parler, c'est se former soi-même et bâtir un monde commun : penser, promettre, se souvenir. Conclusion : la communication est la surface, la parole engage la personne.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "L'espace et le temps",
+      "theme": "L'homme et le monde",
+      "summary": "Problèmes métaphysique, épistémologique, existentiel.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Qu'est-ce donc que le temps ? » Saint **Augustin** répond, dans les *Confessions* : si personne ne me le demande, je le sais ; si l'on me le demande, je ne sais plus. Essaie à ton tour.\n\n## 1. Définitions\n\n- **Espace** : milieu où se situent les choses ; il permet la **coexistence** et le déplacement en tous sens\n- **Temps** : milieu où se succèdent les événements ; il est **irréversible**\n\n*Je peux revenir à l'endroit ; jamais à l'instant.*\n\n## 2. Le problème métaphysique : existent-ils en eux-mêmes ?\n\n- **Newton** : espace et temps **absolus**, comme un grand récipient qui existerait même vide\n- **Leibniz** : simples **relations** entre les choses ; sans choses, ni espace ni temps\n- **Kant** : ils ne sont pas dans les choses, mais en **nous** ; ce sont les **formes** de notre sensibilité, comme des lunettes que nous ne pouvons ôter\n- **Augustin** : le passé n'est plus, l'avenir n'est pas encore, le présent s'enfuit ; le temps existe dans l'**âme**, qui se souvient, fait attention et attend\n\n## 3. Le problème épistémologique : comment les connaître et les mesurer ?\n\n- on mesure le temps par un **mouvement** régulier : soleil, sablier, horloge atomique. **Aristote** le définissait comme le nombre du mouvement selon l'avant et l'après\n- **Einstein** : espace et temps sont liés, et la mesure dépend de l'observateur. Les satellites de localisation doivent en tenir compte\n- **Bergson** distingue le **temps des horloges**, découpé comme de l'espace, et la **durée** vécue. *Une heure d'attente n'est pas une heure de fête.*\n\n## 4. Le problème existentiel : comment les vivre ?\n\n- le temps est **perte** : il emporte tout. *« On ne peut entrer deux fois dans le même fleuve »*, idée attribuée à **Héraclite**\n- il est aussi **chance** : il mûrit, guérit, permet le projet et le pardon\n- **Pascal** reproche aux hommes de ne jamais vivre dans le **présent**, toujours occupés du passé ou de l'avenir\n- l'**espace** aussi est vécu : le village d'enfance n'est pas un point sur une carte\n\n**Une question africaine** : le Kényan **John Mbiti** a soutenu que le temps africain traditionnel serait tourné vers le passé, avec peu d'avenir. Cette thèse a été vivement **critiquée** : semer, épargner, éduquer, n'est-ce pas préparer l'avenir ?\n\n## À retenir\n\n- Espace : coexistence, réversible. Temps : succession, irréversible.\n- Newton : absolus. Leibniz : relations. Kant : formes de l'esprit. Bergson : durée.",
+      "exercises": [
+        {
+          "title": "Qui ?",
+          "statement": "a) Des formes de notre sensibilité ; b) un grand récipient ; c) la durée vécue ; d) des relations entre les choses.",
+          "hint": "Quatre auteurs.",
+          "solution": "a) Kant ; b) Newton ; c) Bergson ; d) Leibniz.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le sucre",
+          "statement": "Bergson remarque : si je veux un verre d'eau sucrée, je dois attendre que le sucre fonde. Que nous apprend cette attente ?",
+          "hint": "L'horloge mesure-t-elle mon impatience ?",
+          "solution": "Le temps réel n'est pas un chiffre que l'on peut accélérer dans un calcul : il se vit et résiste. Mon impatience appartient à ma durée. Le physicien peut écrire *t* ; il ne supprime pas l'attente.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le temps est-il notre ennemi ? » Introduction et plan détaillé.",
+          "hint": "Perte et chance.",
+          "solution": "Problème : il nous détruit et pourtant nous fait. I. Ennemi : vieillissement, oubli, irréversibilité (Héraclite). II. Allié : apprentissage, mémoire, guérison, projet. III. Il n'est ni l'un ni l'autre en soi : tout dépend de la manière de l'habiter ; Pascal et le présent ; Bergson, la durée créatrice.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Essence et existence",
+      "theme": "L'homme et le monde",
+      "summary": "Essentialisme et existentialisme.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne chaise bancale est une « mauvaise » chaise : on sait ce qu'une chaise **doit** être. Y a-t-il de la même façon une idée de ce que l'homme **doit** être ?\n\n## 1. Définitions\n\n- **Essence** : ce qu'une chose **est**, sa nature, ce sans quoi elle ne serait plus elle-même. *L'essence du triangle : trois côtés.* Elle est **générale**, stable, pensée.\n- **Existence** : le **fait** d'être. *Ce triangle est tracé au tableau.* Elle est **singulière**, fragile, constatée.\n\nJe peux connaître l'essence d'une chose qui n'existe pas (un dragon), et rencontrer une chose sans savoir ce qu'elle est.\n\n## 2. L'essentialisme\n\n**L'essence précède l'existence.**\n\n- **Platon** : les Idées éternelles sont plus réelles que les choses qui les imitent\n- **Aristote** : chaque être tend à réaliser sa nature, comme le gland le chêne\n- **pensée religieuse** : Dieu conçoit l'homme avant de le créer\n- **Lumières** : il existe une nature humaine universelle, la raison\n\n**Force** : elle fonde l'égalité (tous les hommes partagent la même essence). **Danger** : enfermer (« la femme est faite pour… »).\n\n## 3. L'existentialisme\n\n**L'existence précède l'essence** (Sartre).\n\n**Søren Kierkegaard** (1813-1855) : contre les grands systèmes, il défend l'**individu** qui doute, choisit et s'angoisse.\n\n**Martin Heidegger** (*Être et Temps*, 1927) : l'homme est l'être qui s'interroge sur son être ; il est **jeté** dans le monde et tourné vers des possibilités.\n\n**Jean-Paul Sartre** : l'homme n'est rien d'autre que ce qu'il se fait.\n\n**Gabriel Marcel** : un existentialisme **chrétien** ; l'existence est mystère, présence, espérance.\n\n**Albert Camus** : le monde ne répond pas à notre besoin de sens ; c'est l'**absurde**. Il ne faut pas s'y résigner, mais vivre avec **révolte**, liberté et passion. Il écrit qu'il faut imaginer **Sisyphe heureux**.\n\n## 4. Discussion\n\n- **contre l'essentialisme** : l'histoire et la diversité des hommes\n- **contre l'existentialisme** : le corps, la langue, la naissance nous précèdent ; sans rien de commun, sur quoi fonder les droits de l'homme ?\n\n**Dépassement** : l'homme partage une **condition** commune (naître, mourir, travailler, vivre avec d'autres) ; dans cette condition, chacun invente sa vie. Sartre lui-même admettait cette idée de condition humaine.\n\n## À retenir\n\n- Essence : ce que c'est. Existence : le fait que c'est.\n- Platon : l'essence d'abord. Sartre : l'existence d'abord.",
+      "exercises": [
+        {
+          "title": "Essence ou existence ?",
+          "statement": "a) « L'homme est un animal raisonnable. » b) « Il y a un homme devant la porte. » c) « Un cercle a tous ses points à égale distance du centre. »",
+          "hint": "Ce que c'est, ou le fait que c'est ?",
+          "solution": "Essence : a), c). Existence : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "« C'est plus fort que moi »",
+          "statement": "Comment un essentialiste et Sartre répondraient-ils à celui qui dit : « Je suis coléreux, c'est ma nature » ?",
+          "hint": "Nature ou choix répété ?",
+          "solution": "L'essentialiste admettrait un caractère stable, qu'il faut éduquer. Sartre y verrait de la mauvaise foi : chaque colère est un choix, et « ma nature » une excuse. On peut conclure que le tempérament est donné, mais non ce que j'en fais.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Y a-t-il une nature humaine ? » Introduction et plan détaillé.",
+          "hint": "Culture, liberté, droits.",
+          "solution": "I. Oui : raison, langage, besoins communs ; fondement de l'égalité. II. Non : diversité des cultures, liberté (Sartre), histoire (Malson, Marx). III. Une condition commune et une capacité de se faire : Rousseau parle de **perfectibilité**. Conséquence morale : respecter en chacun un être inachevé et libre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Penser la mort",
+      "theme": "L'homme et le monde",
+      "summary": "Conceptions scientifique et philosophique ; la question de l'euthanasie.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nNous savons tous que nous mourrons. Nous vivons pourtant comme si cela n'arrivait qu'aux autres. Peut-on penser la mort sans tristesse inutile, et mieux aimer la vie ?\n\n*Ce sujet peut toucher une histoire personnelle. Si c'est ton cas, tu as le droit de le dire à ton professeur ou à un adulte de confiance.*\n\n## 1. La conception scientifique\n\nLa mort est l'arrêt **irréversible** des fonctions vitales. Autrefois, on la constatait à l'arrêt du cœur. Avec la réanimation, on retient souvent l'arrêt irréversible de toute activité du **cerveau** : cela rend possible, par exemple, le don d'organes.\n\nLa biologie dit **comment** la vie s'arrête. Elle ne dit pas ce que la mort **signifie**.\n\n## 2. Les conceptions philosophiques\n\n**Un passage.** Pour **Platon** (*Phédon*), l'âme est immortelle ; Socrate boit la ciguë avec calme. Les religions parlent de résurrection, de jugement ou de réincarnation. Dans beaucoup de traditions africaines, les morts deviennent des **ancêtres** : le poète **Birago Diop** chante des morts qui ne sont pas partis.\n\n**Rien pour nous.** **Épicure** : tant que nous existons, la mort n'est pas là ; quand elle est là, nous ne sommes plus. Elle n'est donc à craindre ni pour les vivants, ni pour les morts.\n\n**Une présence qui donne son prix à la vie.** **Heidegger** : l'homme est un **être-pour-la-mort** ; savoir que mon temps est compté m'invite à vivre de façon **authentique**.\n\n**Un accident extérieur.** Pour **Sartre**, la mort ne donne pas de sens à la vie : elle vient du dehors interrompre nos projets.\n\n**Une sagesse.** **Montaigne** disait que philosopher, c'est apprendre à mourir ; il a fini par penser qu'il faut surtout apprendre à **vivre**. **Spinoza** : l'homme libre médite sur la vie et non sur la mort.\n\n## 3. La mort des autres\n\nNous ne connaissons la mort que par celle d'autrui. Les **rites funéraires**, présents partout, montrent que l'homme refuse de traiter le mort comme une chose. Ils aident aussi les vivants à continuer.\n\n## 4. Un cas particulier : l'euthanasie\n\n**Définition** : acte destiné à mettre fin à la vie d'une personne atteinte d'une maladie grave et incurable, pour faire cesser ses souffrances.\n\n**Les distinctions** données au programme\n\n- **active** : un tiers provoque la mort\n- **passive** : on arrête ou l'on n'entreprend pas un traitement jugé inutile ; beaucoup de spécialistes préfèrent aujourd'hui parler de **limitation des soins**, et refusent le mot euthanasie\n- **aide médicale à mourir** demandée par le patient (le programme parle de suicide médicalement assisté)\n\n**La loi** diffère selon les pays : interdite dans la plupart, autorisée sous conditions strictes dans quelques-uns.\n\n**Positions philosophiques**\n\n- **pour** : autonomie du malade ; compassion ; qualité de la vie\n- **contre** : la vie a une valeur inconditionnelle (**Kant** interdit de traiter sa personne comme un simple moyen) ; interdit religieux ; mission du médecin ; crainte de pressions sur les plus faibles\n- **une autre voie** : les **soins palliatifs**, qui soulagent la douleur et accompagnent le malade et sa famille sans hâter ni retarder la mort. Ils rappellent que beaucoup de demandes changent quand la douleur et la solitude diminuent\n\n## À retenir\n\n- Platon : passage ; Épicure : rien pour nous ; Heidegger : horizon de la vie.\n- Sur la fin de vie : autonomie, valeur de la vie, accompagnement.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "a) L'homme libre médite sur la vie ; b) l'âme est immortelle ; c) quand la mort est là, nous ne sommes plus.",
+          "hint": "Trois auteurs.",
+          "solution": "a) Spinoza ; b) Platon ; c) Épicure.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'argument d'Épicure",
+          "statement": "Explique-le, puis formule une objection.",
+          "hint": "De quoi a-t-on peur exactement ?",
+          "solution": "Le mal suppose une sensation ; mort, on ne sent plus : la mort n'est donc pas un mal pour celui qui meurt. Objection : on craint aussi de laisser ses projets et ceux que l'on aime ; et la mort d'un proche est une vraie peine pour les vivants. L'argument calme une peur, il ne supprime pas le chagrin.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La pensée de la mort peut-elle nous aider à mieux vivre ? » Introduction et plan détaillé.",
+          "hint": "Heidegger, Spinoza, Montaigne.",
+          "solution": "I. Elle peut empêcher de vivre : crainte, découragement ; Épicure et Spinoza conseillent de s'en délivrer. II. Elle peut donner du prix au temps, aux liens et aux choix (Heidegger, Montaigne). III. Il ne s'agit pas d'y penser sans cesse, mais d'accepter sa finitude pour se tourner vers la vie, les autres et ce que l'on transmet. Conclusion tournée vers l'action présente.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'État : nature, rôle et fondements",
+      "theme": "La pratique et les fins",
+      "summary": "Pourquoi obéir ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn homme te demande de l'argent sous la menace : c'est un voleur. Un autre te demande l'impôt : c'est un agent de l'État. Quelle est la différence ?\n\n## 1. Définitions\n\n- **Société** : ensemble d'individus vivant en relation, selon des règles\n- **Nation** : communauté unie par une histoire, une culture ou la **volonté** de vivre ensemble. Pour **Ernest Renan** (1882), elle est un *« plébiscite de tous les jours »*\n- **Patrie** : la terre des pères ; elle ajoute un lien d'**affection**\n- **État** : **organisation politique et juridique** qui exerce une autorité souveraine sur une population et un territoire\n\nUne nation peut exister sans État ; un État peut réunir plusieurs peuples. En Afrique, beaucoup d'États ont été délimités par la colonisation : la nation y est une **construction** commune.\n\n## 2. La nature de l'État\n\n**Caractères** : territoire, population, pouvoir organisé, **souveraineté**, permanence (les dirigeants passent, l'État reste).\n\n**Max Weber** : l'État revendique avec succès le **monopole de la violence physique légitime**.\n\n## 3. Son rôle\n\n- **sécurité** et justice : État **gendarme** (libéralisme)\n- **santé, école, solidarité** : État **providence**\n- **intérêt général** : infrastructures, environnement\n\n**Hegel** y voit la réalisation de la raison et de la liberté. **Marx** répond qu'il est l'instrument de la **classe dominante** et doit disparaître un jour. Pour les **anarchistes**, il est une oppression. **Nietzsche** l'appelait « le plus froid des monstres froids ».\n\n## 4. Les fondements du pouvoir\n\n**a) Dieu.** Le **droit divin** : le roi tient son pouvoir de Dieu (**Bossuet**, XVIIe siècle). *Limite* : comment contester un mauvais roi ?\n\n**b) La force.** **Machiavel**, *Le Prince* : le chef doit savoir être **lion** et **renard**. *Limite* : Rousseau, la force ne crée aucun devoir.\n\n**c) Le contrat social.** Le pouvoir vient de l'**accord** des hommes.\n\n- **Hobbes** : les hommes se soumettent à un souverain puissant pour échapper à la guerre\n- **Locke** : ils veulent protéger la vie, la liberté et les biens ; si le pouvoir trahit, le peuple peut lui **résister**\n- **Rousseau** : chacun s'unit à tous et n'obéit qu'à la **volonté générale**\n\n**d) La tradition.** Weber distingue trois légitimités : **traditionnelle** (la coutume), **charismatique** (le prestige d'un chef), **légale-rationnelle** (la loi).\n\n## À retenir\n\n- Nation : vouloir vivre ensemble. État : organisation souveraine.\n- Dieu, force, contrat : trois réponses à « pourquoi obéir ? »",
+      "exercises": [
+        {
+          "title": "État, nation, patrie ou société ?",
+          "statement": "a) « J'ai le mal du pays. » b) « La police, les tribunaux, les ministères. » c) « Nous partageons une histoire et un avenir. »",
+          "hint": "Affection, organisation, communauté.",
+          "solution": "a) Patrie ; b) État ; c) nation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois contrats",
+          "statement": "Compare Hobbes, Locke et Rousseau : pourquoi s'unir ? que devient la liberté ?",
+          "hint": "Peur, protection, volonté générale.",
+          "solution": "Hobbes : par peur ; on échange sa liberté contre la sécurité. Locke : pour protéger des droits que l'on a déjà ; on les garde, et l'on peut résister. Rousseau : pour rester libre ensemble ; on perd la liberté naturelle et l'on gagne la liberté civile.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'État est-il l'ennemi de la liberté ? » Introduction et plan.",
+          "hint": "Le voleur et le percepteur.",
+          "solution": "I. Il contraint et peut opprimer (anarchistes, Marx). II. Sans lui, règne la loi du plus fort (Hobbes) ; il garantit les droits (Locke). III. Tout dépend de sa **forme** : contrôlé par la loi et les citoyens, il est l'instrument de la liberté (Rousseau, Montesquieu). Réponse au début : la différence entre l'impôt et le vol tient à la légitimité, qui doit pouvoir être vérifiée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Les formes de l'État : despotisme et démocratie",
+      "theme": "La pratique et les fins",
+      "summary": "Pouvoir sans partage ou pouvoir partagé.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n*« Tout homme qui a du pouvoir est porté à en abuser »*, écrit **Montesquieu**. Est-ce une question de méchanceté ? Alors, que faire ?\n\n## 1. Classer les régimes\n\n**Aristote** demande : combien gouvernent, et **pour qui** ?\n\n- un seul : **monarchie**, ou **tyrannie** s'il gouverne pour lui-même\n- quelques-uns : **aristocratie**, ou **oligarchie**\n- le grand nombre : gouvernement constitutionnel, ou sa forme corrompue\n\n## 2. Le despotisme\n\nPouvoir d'un seul (ou d'un petit groupe), **sans loi ni contrôle**. Pour Montesquieu, son ressort est la **crainte**.\n\n**Caractères** : confusion des pouvoirs, arbitraire, opinion muselée.\n\n**Pourquoi l'accepte-t-on ?** **La Boétie**, *Discours de la servitude volontaire* (XVIe siècle) : le tyran n'a que la puissance qu'on lui donne. Habitude, peur, petits avantages font tenir tout l'édifice.\n\nCertains philosophes ont rêvé d'un **despotisme éclairé**. *Limite* : rien ne garantit que le maître restera éclairé, ni que son successeur le sera.\n\n**Hannah Arendt** analyse au XXe siècle le **totalitarisme** : il veut contrôler aussi les pensées et la vie privée, par l'idéologie et la terreur.\n\n## 3. La démocratie\n\nDu grec *dèmos* (peuple) et *kratos* (pouvoir). Abraham **Lincoln** (1863) la décrit comme le gouvernement **du** peuple, **par** le peuple, **pour** le peuple.\n\n**a) Le peuple souverain : Rousseau**\n\n- la souveraineté appartient au peuple ; elle est inaliénable et indivisible\n- la **volonté générale** vise l'intérêt commun ; elle n'est pas la simple somme des intérêts particuliers\n- Rousseau se méfiait des représentants et préférait un petit État à démocratie directe\n\n**b) La séparation des pouvoirs : Montesquieu**, *De l'esprit des lois* (1748)\n\n- **législatif** : faire la loi\n- **exécutif** : l'appliquer\n- **judiciaire** : juger\n\nSon but : que *le pouvoir arrête le pouvoir*.\n\n![La séparation des pouvoirs](/cours/philosophie-tle-a4/pouvoirs.svg)\n\n## 4. Les conditions d'une démocratie vivante\n\nÉlections libres et sincères ; droits garantis ; presse libre ; justice indépendante ; opposition respectée ; citoyens **instruits**. Voter une fois ne suffit pas.\n\n## 5. Les critiques\n\n- **Platon** : la foule ignorante choisit le flatteur ; on ne tire pas au sort le pilote d'un navire\n- **Tocqueville** : danger de la **tyrannie de la majorité** et de l'indifférence des citoyens\n- **Marx** : l'égalité des droits cache l'inégalité des richesses\n\n**Réponse** : ces critiques invitent à **améliorer** la démocratie. Popper souligne son grand avantage : permettre de changer de dirigeants **sans verser le sang**.\n\n**Et en Afrique ?** La **palabre**, où l'on discute jusqu'à l'accord, montre une tradition de délibération. Elle avait ses limites, car tous n'y avaient pas la même parole. Elle peut inspirer sans remplacer les garanties de la loi.\n\n## À retenir\n\n- Despotisme : crainte et arbitraire. Démocratie : peuple souverain et pouvoirs séparés.\n- La démocratie est toujours à construire.",
+      "exercises": [
+        {
+          "title": "Quel pouvoir ?",
+          "statement": "a) Voter une loi ; b) condamner un voleur ; c) construire une route décidée par la loi.",
+          "hint": "Trois pouvoirs.",
+          "solution": "a) Législatif ; b) judiciaire ; c) exécutif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi séparer ?",
+          "statement": "Que se passerait-il si la même personne faisait la loi, l'appliquait et jugeait ? Donne un exemple imaginaire.",
+          "hint": "Qui l'arrêterait ?",
+          "solution": "Elle pourrait interdire ce qui la gêne, arrêter qui elle veut et le condamner : aucun recours. Exemple : un chef invente une loi contre les critiques, fait saisir un journaliste et le juge lui-même. La séparation oblige chaque pouvoir à rendre des comptes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La majorité a-t-elle toujours raison ? » Introduction et plan détaillé.",
+          "hint": "Raison : vérité, légitimité.",
+          "solution": "Problème : en démocratie, la majorité décide ; mais décider, est-ce avoir raison ? I. Sa décision est légitime : égalité des voix (Rousseau). II. Elle peut se tromper ou opprimer (Platon, Tocqueville ; Galilée seul contre tous). III. Elle a le droit de **décider**, non celui de définir le vrai ni de supprimer les droits de la minorité ; d'où débat, Constitution et possibilité de changer d'avis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+{
+  "course": {
+    "title": "Philosophie 2nde",
+    "subjectCode": "PHILO",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde (séries A4, C et D), construit sur le programme officiel de philosophie (2023) : 16 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Du mythe à la raison",
+      "theme": "L'homme et le monde",
+      "summary": "Comment la philosophie est née.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe tonnerre gronde. Un ancien dit : « Un dieu est en colère. » Un autre demande : « Et si l'orage avait une cause que l'on peut comprendre ? » Tous deux cherchent à expliquer. Mais ils n'expliquent pas de la même façon.\n\n## 1. La pensée mythique\n\nUn **mythe** est un récit sacré qui explique l'origine du monde, des hommes ou d'un phénomène par l'action de **dieux**, d'ancêtres ou de forces surnaturelles.\n\n- chez les Grecs, **Hésiode** (vers le VIIIe siècle av. J.-C.) raconte la naissance des dieux et du monde ; **Homère**, leurs aventures\n- tous les peuples ont des mythes d'origine, en Afrique comme ailleurs\n\n**Caractères du mythe**\n\n- il **raconte** au lieu de démontrer\n- il s'appuie sur la **tradition** et l'autorité : on y croit, on ne le discute pas\n- il est **anonyme** et collectif\n- il a une fonction : donner un sens, unir le groupe, transmettre des valeurs\n\n## 2. La pensée rationnelle\n\nAu **VIe siècle av. J.-C.**, à **Milet**, cité grecque d'Asie Mineure, des penseurs cherchent dans la nature elle-même le principe des choses.\n\n- **Thalès** : l'eau est à l'origine de tout\n- **Anaximandre** : l'illimité (*apeiron*)\n- **Anaximène** : l'air\n\nLeurs réponses paraissent naïves. Leur **méthode** est nouvelle : ils donnent des **raisons**, et chacun peut critiquer le précédent. Thalès, qui aurait voyagé en Égypte, a sans doute profité de savoirs plus anciens.\n\n**Caractères de la pensée rationnelle**\n\n- elle **argumente** et démontre\n- elle cherche des causes naturelles\n- elle est **personnelle** et signée\n- elle accepte la **critique**\n\n## 3. Pourquoi en Grèce, et seulement en Grèce ?\n\n- la **cité** (*polis*) : les citoyens débattent sur la place publique, l'*agora*\n- l'**écriture** : on peut relire et critiquer\n- le **commerce** : on rencontre d'autres croyances, et on compare\n\nMais d'autres peuples ont réfléchi avec rigueur. L'historien sénégalais **Cheikh Anta Diop** a insisté sur la dette des Grecs envers l'**Égypte** ancienne. La question reste discutée.\n\n## 4. Une rupture totale ?\n\nNon. **Platon** lui-même emploie des mythes, comme celui de la **caverne**, pour faire comprendre une idée difficile. Le mythe n'est pas « stupide » : il pose de vraies questions. La philosophie change la manière d'y répondre.\n\n## À retenir\n\n- *Mythos* : récit sacré auquel on croit. *Logos* : discours qui donne ses raisons.\n- La philosophie naît quand on accepte que toute réponse soit discutée.",
+      "exercises": [
+        {
+          "title": "Mythe ou raison ?",
+          "statement": "a) « La mer est salée parce qu'un géant y a versé son sel. » b) « Les rivières dissolvent les sels des roches et les portent à la mer. » c) « Il faut le croire, car les anciens l'ont dit. »",
+          "hint": "Récit, cause naturelle ou autorité ?",
+          "solution": "a) Mythe ; b) raison ; c) attitude mythique : elle s'appuie sur l'autorité et non sur une preuve.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Donne trois différences entre pensée mythique et pensée rationnelle, et un point commun.",
+          "hint": "Auteur, manière de convaincre, place de la critique.",
+          "solution": "Différences : le mythe raconte, la raison argumente ; le mythe est anonyme, la pensée rationnelle est signée ; on croit au mythe, on discute un argument. Point commun : les deux veulent expliquer le monde et répondre à l'étonnement.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "« Celui qui raisonne n'a plus besoin de mythes. » Qu'en penses-tu ? Réponds en quinze lignes, avec un argument pour et un argument contre.",
+          "hint": "Expliquer n'est pas la seule fonction du mythe.",
+          "solution": "Pour : la raison explique mieux les phénomènes et permet de corriger ses erreurs. Contre : le mythe ne sert pas qu'à expliquer ; il unit un groupe, transmet des valeurs, parle à l'imagination, et Platon l'utilise. Conclusion possible : la raison remplace le mythe comme **explication**, non comme source de sens et de beauté.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Qu'est-ce que la philosophie ?",
+      "theme": "L'homme et le monde",
+      "summary": "Une définition difficile.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDemande à un biologiste ce qu'est la biologie : il répond en une phrase. Demande à dix philosophes ce qu'est la philosophie : tu auras dix réponses. Est-ce une faiblesse ?\n\n## 1. L'étymologie\n\n*Philosophia* vient du grec *philein* (aimer) et *sophia* (sagesse, savoir) : **amour de la sagesse**.\n\nSelon la tradition, **Pythagore** (VIe siècle av. J.-C.) aurait refusé d'être appelé « sage » : seul le dieu est sage. L'homme, lui, **aime** et **cherche** la sagesse. Le philosophe n'est donc pas celui qui **possède** le savoir, mais celui qui le **désire**.\n\nLe philosophe allemand **Karl Jaspers** le dit autrement : en philosophie, les questions comptent plus que les réponses, et chaque réponse ouvre une nouvelle question.\n\n## 2. Trois grandes conceptions\n\n**Un savoir total.** Pour **Aristote**, la philosophie est la science des premiers principes et des premières causes. **Descartes** la compare à un **arbre** : les racines sont la métaphysique, le tronc est la physique, les branches sont les autres sciences.\n\n**Un art de vivre.** Pour **Épicure** et les **stoïciens**, philosopher, c'est apprendre à vivre bien, sans peur ni trouble. **Épictète**, ancien esclave, invite à distinguer ce qui dépend de nous de ce qui n'en dépend pas.\n\n**Une réflexion critique.** Pour **Kant**, philosopher, c'est examiner ce que la raison peut savoir, ce que l'on doit faire et ce que l'on peut espérer. Il ajoute que l'on n'apprend pas *la* philosophie : on apprend à **philosopher**.\n\n## 3. Pourquoi est-ce si difficile à définir ?\n\n- son **objet** n'est pas limité : tout peut devenir question philosophique\n- chaque philosophe la redéfinit : se demander « qu'est-ce que la philosophie ? », c'est **déjà** philosopher\n- ce n'est pas un ensemble de résultats, mais une **activité**\n\n## 4. Reconnaître une question philosophique\n\n*Quelle heure est-il ?* : on vérifie. *Qu'est-ce que le temps ?* : on réfléchit.\n\nUne question philosophique est **générale**, porte sur le **sens** ou la **valeur**, et ne se règle ni par une mesure ni par un dictionnaire.\n\n## À retenir\n\n- Philosophie : amour de la sagesse, donc recherche et non possession.\n- Savoir total, art de vivre, réflexion critique.",
+      "exercises": [
+        {
+          "title": "Question philosophique ?",
+          "statement": "a) Combien y a-t-il d'habitants à Kara ? b) Qu'est-ce qu'une vie réussie ? c) Le vol est-il puni par la loi ? d) Une loi peut-elle être injuste ?",
+          "hint": "Peut-on vérifier la réponse dans un document ?",
+          "solution": "Philosophiques : b) et d). a) relève d'une enquête, c) de la lecture du code pénal.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pythagore",
+          "statement": "Explique pourquoi Pythagore refuse le nom de « sage ». Quelle qualité cela demande-t-il au philosophe ?",
+          "hint": "Désirer, est-ce posséder ?",
+          "solution": "Être sage serait posséder tout le savoir, ce qui est impossible à l'homme. Le philosophe reconnaît son ignorance et cherche. Il lui faut donc de l'humilité et de la curiosité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Prendre position",
+          "statement": "Laquelle des trois conceptions te paraît la plus utile aujourd'hui à un jeune Togolais ? Justifie, puis présente une objection et réponds-y.",
+          "hint": "Choisis, argumente, imagine ton adversaire.",
+          "solution": "Exemple : la réflexion critique, car un jeune reçoit chaque jour des rumeurs et des publicités. Objection : on peut critiquer sans savoir vivre. Réponse : examiner ses propres désirs aide justement à mieux vivre ; les deux conceptions se complètent. On accepte tout choix bien justifié.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'esprit critique : ironie, maïeutique et doute",
+      "theme": "L'homme et le monde",
+      "summary": "Les méthodes du philosophe.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Moi, je critique tout ! » dit Kodjo. Il trouve tout mauvais : les repas, les professeurs, les films. Est-il un philosophe ?\n\n## 1. Esprit critique et esprit de critique\n\n- **esprit de critique** : trouver des défauts à tout, par plaisir ou par jalousie. Il **détruit**.\n- **esprit critique** : examiner avant d'accepter **ou** de refuser. *Critiquer* vient du grec *krinein* : trier, juger. Il **discerne**.\n\nL'esprit critique s'applique d'abord à **soi-même** : la philosophie est **autocritique**.\n\n## 2. Socrate : l'ironie et la maïeutique\n\n**Socrate** (vers 470-399 av. J.-C.) n'a rien écrit. Nous le connaissons surtout par son élève Platon. Il interroge les gens dans les rues d'Athènes.\n\n**L'ironie** : il feint l'ignorance et pose des questions simples. Son interlocuteur, sûr de lui, finit par se contredire. Il découvre qu'il **croyait** savoir.\n\n**La maïeutique** : c'est l'art d'accoucher les esprits. La mère de Socrate était sage-femme. Lui aide les hommes à faire naître les idées qu'ils portent.\n\nL'ironie **libère** des fausses certitudes ; la maïeutique **fait naître** une pensée personnelle.\n\n> — Es-tu courageux ?\n>\n> — Oui, je n'ai jamais peur.\n>\n> — Et le fou qui traverse la route sans regarder, a-t-il peur ?\n>\n> — Non.\n>\n> — Est-il donc courageux ?\n>\n> — … Non. Alors le courage n'est pas l'absence de peur.\n\n(Dialogue imaginé pour ce cours.)\n\nCondamné à mort pour avoir, disait-on, corrompu la jeunesse et manqué de respect aux dieux, Socrate refusa de fuir.\n\n## 3. Descartes et les sceptiques : deux doutes\n\n**Le doute sceptique** (Pyrrhon) : aucune vérité n'est certaine ; il faut **suspendre** son jugement. Le doute est un **but**, il est durable.\n\n**Le doute cartésien**, ou **méthodique** (René Descartes, 1596-1650) : je rejette tout ce dont je peux douter, pour voir s'il reste quelque chose de solide. Le doute est un **moyen**, il est provisoire et volontaire.\n\nDescartes trouve : même si je me trompe, il faut bien que je pense ; et si je pense, je suis. *« Je pense, donc je suis. »*\n\n## 4. Exercer son esprit critique\n\nDevant une information : **qui** parle ? **comment** le sait-il ? **quel intérêt** a-t-il ? **que dirait** quelqu'un d'un autre avis ?\n\n## À retenir\n\n- Ironie : montrer l'ignorance. Maïeutique : faire naître l'idée.\n- Doute sceptique : définitif. Doute cartésien : provisoire, pour atteindre une certitude.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Relie à Socrate, Descartes ou Pyrrhon : a) doute provisoire ; b) accoucher les esprits ; c) suspendre son jugement ; d) feindre l'ignorance.",
+          "hint": "Relis les parties 2 et 3.",
+          "solution": "a) Descartes ; b) Socrate ; c) Pyrrhon ; d) Socrate.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Critique ou esprit critique ?",
+          "statement": "Kodjo dit : « Ce livre est nul, l'auteur est mal habillé. » Transforme son attitude en véritable esprit critique.",
+          "hint": "Sur quoi doit porter le jugement ?",
+          "solution": "Il doit juger le livre et non la personne, donner des raisons et reconnaître les qualités : « L'histoire est lente au milieu et la fin est prévisible, mais les dialogues sonnent juste. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un dialogue socratique",
+          "statement": "Écris un dialogue de dix répliques où l'on demande : « Qu'est-ce qu'un ami ? » La première définition doit s'écrouler, une meilleure doit apparaître.",
+          "hint": "Trouve un exemple qui contredit la première définition.",
+          "solution": "Exemple de marche : 1re définition : « un ami est quelqu'un qui est toujours d'accord avec moi ». Question : « Et celui qui te laisse faire une bêtise en t'approuvant ? » Contradiction. 2e définition : « un ami veut mon bien, même s'il doit me contredire ». On vérifie : questions courtes, contre-exemple, définition améliorée par l'interlocuteur lui-même.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La philosophie dans la société",
+      "theme": "L'homme et le monde",
+      "summary": "Ses voisins et son utilité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« La philosophie ne nourrit pas son homme. » As-tu déjà entendu cela ? Mais au fait, faut-il nourrir **seulement** le corps ?\n\n## 1. Philosophie et science\n\n**Points communs** : la raison, la rigueur, la recherche de la vérité.\n\n**Différences**\n\n- la science étudie une **partie** de la réalité et vérifie par l'expérience ; la philosophie interroge le **tout** et argumente\n- la science répond à **comment** ; la philosophie demande **pourquoi** et **à quelle condition est-ce bien ?**\n\nLa science dit comment fabriquer une bombe. Elle ne dit pas s'il faut la fabriquer.\n\n## 2. Philosophie et religion\n\nToutes deux parlent du sens de la vie, du bien, de la mort.\n\n- la religion repose sur la **foi** et la révélation\n- la philosophie repose sur la **raison** et l'examen\n\nElles peuvent s'opposer ou dialoguer : des penseurs comme **Thomas d'Aquin** ou **Averroès** (Ibn Rushd) ont cherché à les accorder.\n\n## 3. Philosophie et littérature\n\n- la littérature passe par des **personnages**, des images, l'émotion\n- la philosophie passe par des **concepts** et des arguments\n\nBeaucoup d'auteurs font les deux : Voltaire, Sartre.\n\n## 4. Philosophie et idéologie\n\nUne **idéologie** est un ensemble d'idées au service d'un groupe ou d'un pouvoir. Elle veut être **crue**. La philosophie veut être **discutée** : elle aide à démasquer l'idéologie.\n\n## 5. Le rôle de la philosophie\n\n**Rôle spéculatif** (penser) : clarifier les notions, poser les bonnes questions, fonder les savoirs.\n\n**Rôle pratique** (agir) : guider la conduite, critiquer l'injustice, apprendre à vivre avec ceux qui pensent autrement.\n\nLes droits de l'homme, la séparation des pouvoirs, la tolérance ont été **pensés** par des philosophes avant d'entrer dans les lois.\n\n**Une objection** : « La philosophie ne sert à rien, les philosophes ne sont jamais d'accord. » On peut répondre que leur désaccord **enrichit** les questions, et que l'utilité ne se mesure pas seulement en argent.\n\n## À retenir\n\n- Science : comment ? Philosophie : pourquoi, et est-ce bien ?\n- Foi, émotion, propagande, raison : quatre façons de parler à l'homme.",
+      "exercises": [
+        {
+          "title": "Quel domaine ?",
+          "statement": "a) « L'eau bout à 100 °C au niveau de la mer. » b) « Je crois en la vie éternelle. » c) « Qu'est-ce qui rend une action bonne ? » d) « Notre parti a toujours raison. »",
+          "hint": "Science, religion, philosophie, idéologie.",
+          "solution": "a) Science ; b) religion ; c) philosophie ; d) idéologie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux questions",
+          "statement": "À propos du téléphone portable, écris une question scientifique et une question philosophique.",
+          "hint": "Comment ? Est-ce bien ?",
+          "solution": "Scientifique : comment les ondes transportent-elles la voix ? Philosophique : être joignable partout nous rend-il plus libres ou moins libres ?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Défendre la philosophie",
+          "statement": "Un ami te dit : « On devrait remplacer la philosophie par l'informatique. » Réponds en quinze lignes, en reconnaissant ce qu'il y a de vrai dans son avis.",
+          "hint": "Certes… mais.",
+          "solution": "Certes, l'informatique donne un métier et le pays a besoin de techniciens. Mais un programme fait ce qu'on lui demande : il faut savoir ce qu'il est bon de demander (vie privée, fausses nouvelles, emplois). La philosophie apprend aussi à argumenter et à définir. Conclusion : les deux se complètent. On évalue la clarté et la concession.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La dissertation : comprendre le sujet",
+      "theme": "Les méthodologies",
+      "summary": "Du sujet au problème.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSujet : « Faut-il toujours dire la vérité ? » Un élève écrit trois pages pour raconter ses mensonges d'enfance. Il a une très mauvaise note. Pourquoi ?\n\n## 1. Qu'est-ce qu'une dissertation philosophique ?\n\nC'est un **exercice écrit** où l'on examine un **problème** par une réflexion **personnelle**, **ordonnée** et **argumentée**, pour lui donner une réponse.\n\nCe n'est ni une récitation du cours, ni une histoire, ni une simple opinion.\n\n## 2. Les types de sujets\n\n- **question** : *La technique nous rend-elle heureux ?*\n- **citation** à expliquer et à discuter : *« … » Qu'en pensez-vous ?*\n- **notions** à relier : *Droit et justice*\n\n## 3. Analyser le sujet\n\n**a) Les mots importants.** On les définit, en cherchant plusieurs sens.\n\n*Faut-il* : est-ce une obligation ? morale ? utile ? *Toujours* : sans aucune exception. *Dire* : dire n'est pas la même chose que savoir. *Vérité* : ce qui est, ou ce que je crois ?\n\n**b) Les liens entre les mots.** Le mot *toujours* est la clé : le sujet ne demande pas si la vérité est bonne, mais si elle admet des **exceptions**.\n\n**c) Le présupposé.** C'est ce que le sujet admet sans le dire. Ici : que dire la vérité est, d'habitude, un devoir.\n\n## 4. Trouver le problème\n\nUn **problème** philosophique est une difficulté : **deux réponses opposées** semblent toutes deux raisonnables.\n\n- **Oui** : sans vérité, plus de confiance.\n- **Non** : une vérité peut tuer. Si un assassin te demande où se cache ton ami ?\n\n**Le problème** : le devoir de vérité vaut-il sans condition, même quand il fait du mal à quelqu'un ?\n\n## 5. La problématique\n\nC'est la suite de questions qui organise le devoir.\n\n1. Pourquoi la vérité est-elle un devoir ?\n2. Ce devoir peut-il entrer en conflit avec un autre ?\n3. À quelles conditions peut-on alors se taire ?\n\n## À retenir\n\n- Définir, relier, chercher le présupposé.\n- Un problème : deux réponses opposées, chacune avec ses raisons.",
+      "exercises": [
+        {
+          "title": "Quel type de sujet ?",
+          "statement": "a) « L'homme est-il un être de culture ? » b) « Nature et culture. » c) « \"On ne naît pas homme, on le devient.\" Expliquez et discutez. »",
+          "hint": "Question, notions, citation.",
+          "solution": "a) Question ; b) notions ; c) citation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analyser",
+          "statement": "Sujet : « Peut-on être heureux sans être libre ? » Définis les deux notions, puis trouve une raison de répondre oui et une raison de répondre non.",
+          "hint": "« Peut-on » : est-ce possible ? est-ce permis ?",
+          "solution": "Bonheur : satisfaction durable. Liberté : pouvoir de choisir sa vie. Oui : un prisonnier peut garder une paix intérieure ; certains préfèrent la sécurité. Non : un bonheur imposé n'est pas le mien ; sans choix, je ne vis pas ma propre vie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Du sujet à la problématique",
+          "statement": "Sujet : « Le progrès technique est-il toujours un progrès pour l'homme ? » Donne les mots clés, le présupposé, le problème et trois questions ordonnées.",
+          "hint": "Deux sens du mot « progrès ».",
+          "solution": "Mots : *progrès technique* (outils plus efficaces), *toujours* (sans exception), *progrès pour l'homme* (vie meilleure, plus juste). Présupposé : la technique progresse. Problème : plus de puissance signifie-t-il plus d'humanité ? Questions : 1) Qu'apporte la technique ? 2) Quels maux crée-t-elle ? 3) À quelles conditions sert-elle vraiment l'homme ?",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La dissertation : introduction et conclusion",
+      "theme": "Les méthodologies",
+      "summary": "Bien ouvrir et bien fermer.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« De tout temps, les hommes se sont posé cette question… » Le correcteur soupire : c'est la trentième copie qui commence ainsi.\n\n## 1. À quoi sert l'introduction ?\n\nElle conduit le lecteur jusqu'au **problème** et lui montre le chemin. Environ quinze lignes, en **un seul bloc**.\n\n## 2. Ses étapes\n\n1. **Amener** le sujet : un fait, un paradoxe, une opinion courante\n2. **Poser** le sujet : le citer tel quel\n3. **Définir** brièvement les notions et dégager le **problème**\n4. **Annoncer** les questions du devoir\n\n## 3. Un exemple\n\nSujet : *Faut-il toujours dire la vérité ?*\n\n> *(Amener)* On apprend à l'enfant que mentir est mal. Pourtant, les mêmes parents cachent parfois à un malade la gravité de son état. *(Poser)* Faut-il donc toujours dire la vérité ? *(Problème)* Dire la vérité, c'est accorder ses paroles à ce que l'on sait. La vie commune l'exige, car sans elle la confiance disparaît. Mais si la vérité met un innocent en danger, le devoir de vérité semble s'opposer au devoir de protéger. Est-ce un devoir sans condition ? *(Annoncer)* Nous verrons d'abord pourquoi la vérité s'impose à nous, puis dans quels cas elle peut nuire, avant de chercher ce qui peut justifier le silence.\n\n## 4. Les pièges\n\n- commencer par « De tout temps » ou « Depuis la nuit des temps »\n- donner déjà la réponse\n- réciter le dictionnaire\n- annoncer trois parties sans rapport avec le problème\n\n## 5. La conclusion\n\n1. **Bilan** : le chemin parcouru, en deux ou trois phrases\n2. **Réponse claire** à la question\n3. **Ouverture**, facultative : une question voisine, jamais une phrase vague\n\n> La vérité est la base de la confiance, et le menteur détruit ce dont il profite. Mais elle n'est pas une arme : la dire pour blesser ou livrer un innocent trahit ce qu'elle doit servir. **Il ne faut donc pas toujours dire toute la vérité, mais on ne peut se taire que pour protéger autrui, jamais pour se protéger soi-même.** Reste à savoir qui peut décider de ce qu'un autre est capable d'entendre.\n\n## À retenir\n\n- Amener, poser, problématiser, annoncer.\n- Conclure, c'est **répondre**, pas répéter.",
+      "exercises": [
+        {
+          "title": "Remettre en ordre",
+          "statement": "a) Le problème ; b) l'annonce du plan ; c) l'entrée en matière ; d) le sujet cité.",
+          "hint": "Du plus général au chemin du devoir.",
+          "solution": "c), d), a), b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver l'accroche",
+          "statement": "Propose deux manières d'amener le sujet : « Peut-on se passer de l'école pour apprendre ? »",
+          "hint": "Un fait, un paradoxe.",
+          "solution": "Exemples : 1) « Le forgeron du village n'a jamais ouvert un livre, et pourtant les ingénieurs viennent l'écouter. » 2) « Avec un téléphone, un enfant accède à plus de textes qu'une bibliothèque ; l'école reste pourtant obligatoire. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "Rédige l'introduction complète du sujet : « Le progrès technique est-il toujours un progrès pour l'homme ? »",
+          "hint": "Reprends ton analyse de la leçon précédente.",
+          "solution": "On vérifie : accroche précise ; sujet cité ; double sens de *progrès* ; problème formulé comme une vraie difficulté ; annonce en trois temps ; aucune réponse donnée d'avance ; un seul paragraphe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La dissertation : le plan dialectique",
+      "theme": "Les méthodologies",
+      "summary": "Thèse, antithèse, synthèse.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nAu tribunal, l'avocat parle pour, le procureur parle contre, puis le juge décide. Le juge ne dit pas « un peu pour, un peu contre » : il **tranche** en tenant compte des deux.\n\n## 1. Quand l'utiliser ?\n\nQuand on peut répondre **oui et non** : *Faut-il… ? Peut-on… ? Est-ce que… toujours ?*\n\n## 2. Les trois moments\n\n- **Thèse** : la première réponse, souvent celle que le sujet suggère\n- **Antithèse** : ses **limites**. On ne dit pas « le contraire est vrai », on montre pourquoi la thèse ne suffit pas\n- **Synthèse** : une réponse **nouvelle** qui dépasse l'opposition, en distinguant des sens, des cas ou des conditions\n\n**Le piège** : une synthèse « moitié-moitié » qui répète. La synthèse doit **avancer**.\n\n## 3. Le paragraphe argumenté\n\n1. **Idée** : une affirmation claire\n2. **Explication** : pourquoi est-ce vrai ?\n3. **Référence** : un auteur, compris et non récité\n4. **Exemple** : précis\n5. **Lien** avec le sujet\n\n> *(Idée)* Mentir détruit la confiance. *(Explication)* Une parole n'a de valeur que si l'on suppose qu'elle est sincère ; si chacun mentait, personne ne croirait plus personne, et le mensonge lui-même deviendrait impossible. *(Référence)* C'est l'argument de Kant : le menteur veut une règle que tous ne pourraient suivre. *(Exemple)* Au marché, une seule balance truquée fait douter de toutes les vendeuses. *(Lien)* Dire la vérité est donc une condition de la vie commune.\n\n## 4. La transition\n\nElle fait le bilan et montre ce qui manque.\n\n> La vérité est donc un devoir. Mais suffit-il qu'une parole soit vraie pour qu'elle soit bonne ?\n\n## 5. Un plan complet\n\nSujet : *Faut-il toujours dire la vérité ?*\n\n**I. La vérité est un devoir.** 1) Elle fonde la confiance. 2) Mentir, c'est utiliser l'autre comme un moyen (Kant). 3) Se mentir à soi-même empêche de progresser.\n\n**II. Mais la vérité peut nuire.** 1) Elle peut livrer un innocent : c'est l'objection de Benjamin Constant à Kant. 2) Elle peut servir à blesser. 3) Croire détenir la vérité rend parfois intolérant.\n\n**III. Dire la vérité avec responsabilité.** 1) Se taire n'est pas mentir. 2) Il faut regarder l'**intention** : protéger autrui ou se protéger. 3) Il y a une manière et un moment de dire vrai.\n\n## À retenir\n\n- Thèse, limites de la thèse, dépassement.\n- Un paragraphe : une seule idée, expliquée et illustrée.",
+      "exercises": [
+        {
+          "title": "Quelle partie ?",
+          "statement": "Sujet : « La loi suffit-elle à rendre les hommes justes ? » a) « La loi peut être injuste. » b) « La loi interdit la violence et protège les faibles. » c) « La loi a besoin de citoyens qui en comprennent le sens. »",
+          "hint": "Thèse, antithèse, synthèse.",
+          "solution": "a) Antithèse ; b) thèse ; c) synthèse.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un paragraphe",
+          "statement": "Rédige un paragraphe argumenté complet sur l'idée : « La technique libère l'homme de tâches pénibles. »",
+          "hint": "Cinq étapes.",
+          "solution": "Exemple : « La technique libère l'homme de tâches pénibles. En effet, un outil remplace la force ou la répétition. Descartes espérait que la science nous rendrait comme maîtres et possesseurs de la nature, notamment pour la santé. Ainsi, un forage évite à des femmes des heures de marche chaque jour. Le temps gagné peut servir à apprendre : la technique est donc ici un progrès humain. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un plan détaillé",
+          "statement": "Construis un plan dialectique pour : « Le progrès technique est-il toujours un progrès pour l'homme ? » Trois parties, deux arguments par partie, un exemple chacun, et les deux transitions.",
+          "hint": "La troisième partie doit poser des conditions.",
+          "solution": "I. Oui : santé (vaccins), libération du temps (moulin). Transition : plus de moyens, est-ce plus de bonheur ? II. Non : destruction (armes, pollution), dépendance (écrans). Transition : l'outil est-il coupable, ou son usage ? III. Il devient un progrès humain si l'on choisit ses buts (débat public) et si l'on partage ses bienfaits (technologie appropriée). On accepte tout autre plan qui avance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Nature et culture : qu'est-ce que l'homme ?",
+      "theme": "L'homme et le monde",
+      "summary": "L'inné et l'acquis.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1800, dans l'Aveyron, en France, on recueille un enfant qui a grandi seul dans la forêt. On l'appellera **Victor**. Il ne parle pas. Avec beaucoup de soins, il apprend un peu, mais jamais à parler vraiment. Que manque-t-il à cet enfant qui a pourtant un corps humain ?\n\n## 1. Définitions\n\n- **Nature** : 1) l'ensemble de ce qui existe sans l'intervention de l'homme ; 2) les caractères **innés** d'un être, présents dès la naissance ; 3) l'essence d'une chose\n- **Culture** : 1) à l'origine, le travail de la terre ; 2) l'ensemble de ce que l'homme **ajoute** à la nature et **transmet** : langue, techniques, croyances, lois, arts ; 3) les connaissances d'une personne cultivée\n- **Environnement** : le milieu naturel **et** humain dans lequel vit un être\n\n## 2. Le naturalisme : tout viendrait de la nature\n\n- **essentialisme** : l'homme a une essence fixe. *Aristote* le définit comme un animal politique, doué de raison et de parole\n- **biologisme** : nos conduites s'expliquent par le corps, les gènes, l'hérédité\n\n**Limite** : si tout était inné, tous les hommes vivraient de la même façon.\n\n## 3. Le culturalisme : tout viendrait de la société\n\nL'homme naît inachevé et devient ce que son milieu fait de lui.\n\n- pour l'anthropologue **Margaret Mead**, les rôles attribués aux hommes et aux femmes changent d'une société à l'autre\n- pour **Lucien Malson**, qui a étudié les enfants sauvages, l'homme n'a pas de nature, il a une histoire\n\n**Limite** : un chaton élevé avec des enfants n'apprend pas à parler. Il faut donc aussi une base biologique.\n\n## 4. Le bio-culturalisme : les deux ensemble\n\nL'**inné** donne des possibilités ; l'**acquis** les réalise.\n\n- nous naissons **capables** de parler (inné), mais nous parlons éwé, kabyè ou français (acquis)\n- manger est naturel ; manger la pâte avec la main droite est culturel\n\nChez l'homme, nature et culture sont si mêlées qu'on ne peut les séparer.\n\n![L'inné et l'acquis se croisent pour former l'homme](/cours/philosophie-2nde/inne.svg)\n\n## À retenir\n\n- Inné : reçu à la naissance. Acquis : appris.\n- L'homme est le résultat d'une interaction entre les deux.",
+      "exercises": [
+        {
+          "title": "Inné ou acquis ?",
+          "statement": "a) Respirer ; b) saluer en s'inclinant ; c) la couleur des yeux ; d) lire ; e) crier quand on a mal.",
+          "hint": "L'aurait-on sans l'avoir appris ?",
+          "solution": "Inné : a), c), e). Acquis : b), d). Remarque : le cri est inné, mais le mot que l'on crie est appris.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le cas de Victor",
+          "statement": "Que prouve l'histoire de Victor ? Que ne prouve-t-elle pas ?",
+          "hint": "Pense aux conditions d'une expérience.",
+          "solution": "Elle montre que le corps humain ne suffit pas : sans société, le langage ne se développe pas. Mais elle ne prouve pas tout : on ignore si Victor avait un handicap avant d'être abandonné. Un seul cas ne suffit pas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "« C'est dans sa nature, il ne changera pas. » Discute cette phrase en une introduction et un plan dialectique.",
+          "hint": "Quel est le sens de « nature » ici ? À quoi sert cette phrase ?",
+          "solution": "Problème : a-t-on une nature fixe ou devient-on ce que l'on fait ? I. Le caractère semble stable (hérédité, tempérament). II. L'éducation, les rencontres et les choix nous transforment. III. « C'est sa nature » sert souvent d'excuse ou de condamnation ; dire qu'on peut changer rend chacun responsable et laisse une chance à l'autre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Ethnocentrisme, racisme, sexisme",
+      "theme": "L'homme et le monde",
+      "summary": "Des préjugés sans fondement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Ces gens-là mangent bizarrement. » Et si eux disaient la même chose de toi ?\n\n## 1. L'ethnocentrisme\n\nC'est l'attitude qui consiste à **juger les autres cultures avec les règles de la sienne**, prise pour modèle.\n\n**Montaigne** écrivait déjà au XVIe siècle : *« Chacun appelle barbarie ce qui n'est pas de son usage. »*\n\nL'anthropologue **Claude Lévi-Strauss** en montre le paradoxe : refuser l'humanité à l'autre, c'est justement se comporter en barbare.\n\n**Formes** : moquerie, mépris des langues, colonisation présentée comme une « mission civilisatrice », tribalisme.\n\n**Le relativisme culturel** répond que chaque culture a sa cohérence. Mais doit-il tout accepter ? Comprendre une pratique n'oblige pas à approuver une atteinte à la dignité d'une personne.\n\n## 2. Le racisme\n\nIl affirme que l'humanité se divise en **races inégales** et que certaines doivent dominer.\n\n**Ce que dit la science**\n\n- tous les êtres humains appartiennent à **une seule espèce**, *Homo sapiens*, dont les origines sont africaines\n- deux humains pris au hasard ont environ 99,9 % de leur ADN en commun\n- les différences génétiques sont plus grandes **à l'intérieur** d'un groupe qu'entre les groupes\n- la couleur de la peau est une adaptation au soleil ; elle ne dit rien de l'intelligence ni du caractère\n\nLe racisme n'a donc **aucun fondement scientifique**. Il a servi à justifier la traite, la colonisation, l'apartheid et le génocide.\n\n## 3. Le sexisme\n\nC'est la discrimination fondée sur le **sexe**, le plus souvent contre les femmes.\n\n- les différences biologiques existent, mais elles ne fondent aucune **inégalité** de droits ou d'intelligence\n- beaucoup de prétendues « qualités féminines » sont **apprises** : on donne des poupées aux unes, des outils aux autres\n- **Simone de Beauvoir** a montré que l'on ne naît pas femme au sens où la société l'entend : on le devient, par l'éducation\n\n## 4. D'où viennent les préjugés ?\n\n- la **peur** de l'inconnu\n- l'**ignorance** et la généralisation\n- l'**intérêt** : justifier une domination\n- l'**habitude** : répéter ce que l'on entend\n\n**Remèdes** : rencontrer, s'instruire, se demander « et si c'était moi ? », et faire respecter la loi.\n\n## À retenir\n\n- Différence n'est pas inégalité.\n- Une seule espèce humaine ; les inégalités entre groupes sont fabriquées par les sociétés.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) « Les filles ne sont pas faites pour les maths. » b) « Leur musique n'est que du bruit. » c) « Cette race est inférieure. »",
+          "hint": "Sexe, culture, race.",
+          "solution": "a) Sexisme ; b) ethnocentrisme ; c) racisme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réfuter",
+          "statement": "Réfute « les filles ne sont pas faites pour les maths » avec un argument et un exemple.",
+          "hint": "Nature ou éducation ?",
+          "solution": "Aucune étude ne montre une incapacité naturelle ; les écarts varient selon les pays et les époques, ce qui indique un effet de l'éducation et de la confiance. Exemples : Katherine Johnson, dont les calculs ont servi aux vols spatiaux américains, ou Maryam Mirzakhani, médaille Fields en 2014.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tout comprendre, est-ce tout accepter ?",
+          "statement": "Une coutume fait souffrir une personne. Peut-on la critiquer sans être ethnocentriste ? Réponds en vingt lignes.",
+          "hint": "Qui critique ? Au nom de quoi ?",
+          "solution": "On attend : comprendre d'abord le sens de la coutume ; distinguer différence et violence ; critiquer au nom de la dignité, qui vaut pour tous **y compris** pour sa propre culture ; écouter ceux et celles qui la subissent et la discutent de l'intérieur ; conclure que critiquer n'est pas mépriser si l'on accepte d'être critiqué à son tour.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "L'homme et son environnement",
+      "theme": "L'homme et le monde",
+      "summary": "Une dépendance réciproque.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ certains endroits de la côte togolaise, des maisons, des routes et des cimetières ont disparu dans la mer. L'homme subit-il la nature, ou récolte-t-il ce qu'il a semé ?\n\n## 1. Une interdépendance\n\n- **L'homme dépend** de la nature : air, eau, nourriture, matériaux\n- **La nature est transformée** par l'homme : champs, villes, barrages, climat\n\nLe milieu influence l'homme, mais ne le détermine pas : dans un même désert, deux peuples vivent autrement.\n\n## 2. Maîtriser ou habiter ?\n\n**Descartes** (1637) espérait que la connaissance nous rende « comme maîtres et possesseurs de la nature ». Il pensait surtout à la santé et au soulagement du travail. Mais l'idée de maîtrise a pu servir à justifier l'exploitation sans limite.\n\n**Francis Bacon** rappelait qu'on ne commande à la nature qu'en lui **obéissant** : il faut connaître ses lois.\n\n**Hans Jonas** (*Le Principe responsabilité*, 1979) demande que nos actions laissent possible une vie humaine sur Terre. Nous sommes responsables devant ceux qui **ne sont pas encore nés**.\n\nDans beaucoup de traditions africaines, la terre appartient aux ancêtres, aux vivants et aux enfants à naître. Les **forêts sacrées** ont ainsi protégé des arbres et des sources.\n\n## 3. Les problèmes\n\n- **changement climatique** : surtout dû au charbon, au pétrole, au gaz et à la déforestation\n- **déforestation**, appauvrissement des sols\n- **érosion côtière**\n- **pollution** de l'air, de l'eau ; déchets plastiques\n- **perte de biodiversité**\n\n**Une question de justice** : les pays les plus pauvres ont peu contribué au réchauffement et en souffrent beaucoup.\n\n## 4. Les mesures\n\n- **chacun** : réduire, réutiliser, trier, économiser l'eau\n- **la communauté** : reboiser, assainir, protéger les zones sacrées\n- **l'État** : lois, contrôle, énergie solaire, éducation\n- **le monde** : accords comme celui de Paris (2015)\n\n**Environnement et qualité de vie** vont ensemble : un air sain, une eau propre et un espace vert sont aussi des conditions de la dignité.\n\n## À retenir\n\n- L'homme est dans la nature, pas en face d'elle.\n- Responsabilité envers les générations futures (Jonas).",
+      "exercises": [
+        {
+          "title": "Qui l'a dit ?",
+          "statement": "a) Être comme maîtres et possesseurs de la nature. b) Commander à la nature en lui obéissant. c) Préserver la possibilité d'une vie humaine future.",
+          "hint": "Trois philosophes de la partie 2.",
+          "solution": "a) Descartes ; b) Bacon ; c) Jonas.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Cause et mesure",
+          "statement": "Choisis un problème environnemental de ta localité. Donne deux causes, une conséquence sur la vie des gens et deux mesures réalistes.",
+          "hint": "Déchets, sable, bois, eau…",
+          "solution": "Exemple : inondations. Causes : caniveaux bouchés par les plastiques, constructions dans les bas-fonds. Conséquence : maladies, maisons détruites. Mesures : curage collectif avant les pluies ; respect des zones non constructibles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Devoirs envers ceux qui n'existent pas",
+          "statement": "Peut-on avoir des devoirs envers des personnes qui ne sont pas encore nées ? Donne une réponse argumentée, avec une objection.",
+          "hint": "Un devoir suppose-t-il un droit en face ?",
+          "solution": "Objection : celui qui n'existe pas n'a pas de droits et ne peut rien réclamer. Réponse : nos actes auront des effets sur des personnes réelles, même si nous ignorons leur nom ; celui qui pose un piège sur un chemin est responsable du passant inconnu. De plus, nous avons nous-mêmes reçu un monde habitable. Conclusion proche de Jonas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le commentaire de texte : lire et comprendre",
+      "theme": "Les méthodologies",
+      "summary": "Thème, question, thèse, structure.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn ami te raconte une longue histoire. À la fin, tu demandes : « Bon, mais où veux-tu en venir ? » Tu viens de chercher sa **thèse**.\n\n## 1. Définition\n\nLe **commentaire de texte philosophique** est un exercice où l'on **explique** un texte d'auteur, puis où l'on **discute** sa position. On ne parle pas « à propos » du texte : on parle **du** texte.\n\n## 2. Quatre choses à trouver\n\n- **Thème** : de quoi parle le texte ? (un mot ou un groupe nominal)\n- **Question implicite** : à quelle question répond-il ? (l'auteur ne la pose pas toujours)\n- **Thèse** : quelle est sa réponse ? (une phrase complète)\n- **Structure** : comment avance-t-il ? (les mouvements)\n\n## 3. Lire en trois fois\n\n1. **Lecture** entière, sans stylo.\n2. **Relecture** : souligner les notions, encadrer les **connecteurs** (*mais, car, donc, ainsi, or*).\n3. **Découpage** : où change-t-il d'idée ?\n\n## 4. Exemple\n\n> L'homme n'est qu'un roseau, le plus faible de la nature ; mais c'est un roseau pensant. Il ne faut pas que l'univers entier s'arme pour l'écraser : une vapeur, une goutte d'eau, suffit pour le tuer. Mais, quand l'univers l'écraserait, l'homme serait encore plus noble que ce qui le tue, parce qu'il sait qu'il meurt, et l'avantage que l'univers a sur lui ; l'univers n'en sait rien.\n>\n> Toute notre dignité consiste donc en la pensée.\n\n**Blaise Pascal**, *Pensées* (1670)\n\n- **Thème** : la dignité de l'homme\n- **Question** : qu'est-ce qui fait la grandeur de l'homme, s'il est si faible ?\n- **Thèse** : la dignité de l'homme réside dans la **pensée**\n- **Structure** :\n  1. l'homme est physiquement faible (« roseau… goutte d'eau »)\n  2. mais il est supérieur, car il **sait** qu'il meurt (« Mais… n'en sait rien »)\n  3. conclusion : « Toute notre dignité… »\n\n**À remarquer** : l'image du roseau ; *mais* qui renverse ; *parce que* qui prouve ; *donc* qui conclut.\n\n## 5. Les types de textes\n\nTexte **argumentatif** (il défend), **explicatif** (il définit), **polémique** (il attaque une autre position).\n\n## À retenir\n\n- Thème, question, thèse, structure.\n- Les connecteurs sont les panneaux de la route.",
+      "exercises": [
+        {
+          "title": "Thème ou thèse ?",
+          "statement": "a) « La liberté » ; b) « La liberté consiste à obéir à la loi que l'on s'est donnée » ; c) « Le travail » ; d) « Le travail éloigne de nous l'ennui, le vice et le besoin ».",
+          "hint": "La thèse affirme quelque chose.",
+          "solution": "Thèmes : a) et c). Thèses : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer une expression",
+          "statement": "Explique « roseau pensant ». Pourquoi Pascal choisit-il un roseau et non un chêne ?",
+          "hint": "Que fait le vent à un roseau ?",
+          "solution": "Le roseau est mince et plie au moindre vent : il figure la fragilité du corps. « Pensant » ajoute ce que nulle plante ne possède. L'expression unit la misère et la grandeur de l'homme. Un chêne aurait suggéré la force.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyser seul",
+          "statement": "Dégage thème, question, thèse et structure : « Le plus fort n'est jamais assez fort pour être toujours le maître, s'il ne transforme sa force en droit, et l'obéissance en devoir. » (Rousseau, *Du contrat social*, 1762)",
+          "hint": "Que cherche à obtenir le plus fort ?",
+          "solution": "Thème : la force et le droit. Question : la force suffit-elle pour gouverner durablement ? Thèse : non, elle a besoin de se faire passer pour un droit. Structure : 1) constat : la force ne dure pas ; 2) condition : la transformer en droit, et l'obéissance en devoir. On peut ajouter que Rousseau soupçonne ici une tromperie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Le commentaire de texte : rédiger",
+      "theme": "Les méthodologies",
+      "summary": "Introduction, explication, discussion, conclusion.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nUn élève recopie le texte en changeant quelques mots. On appelle cela la **paraphrase**, et c'est le défaut le plus fréquent. Expliquer, c'est dire **pourquoi** l'auteur dit cela et **ce que cela suppose**.\n\n## 1. L'introduction\n\n1. **Situer** : auteur, œuvre, date (si on les a)\n2. **Thème**\n3. **Question implicite**\n4. **Thèse**\n5. **Mouvements** du texte\n6. **Question** que l'on discutera\n\n> Ce texte est extrait des *Pensées* de Pascal, publiées en 1670. Il porte sur la dignité de l'homme. À la question de savoir ce qui fait la grandeur d'un être si fragile, l'auteur répond que c'est la pensée. Il montre d'abord la faiblesse de l'homme, puis sa supériorité sur l'univers, avant de conclure. Mais la pensée suffit-elle à fonder toute notre dignité ?\n\n## 2. L'explication (étude ordonnée)\n\nOn suit **l'ordre du texte**. Pour chaque mouvement :\n\n- citer brièvement\n- **définir** les mots importants\n- dégager l'**argument** et sa preuve\n- donner un **exemple** à soi\n- relier à la thèse\n\n> Pascal compare l'homme à un « roseau ». L'image souligne la fragilité du corps : « une goutte d'eau » suffit. Ce détail n'est pas une exagération : un microbe invisible peut abattre l'athlète. Mais le mot « mais » renverse la perspective : cette faiblesse n'est pas toute la vérité.\n\n**Mots utiles** : *l'auteur affirme, précise, oppose, illustre, en déduit, suppose que…*\n\n## 3. La discussion (intérêt philosophique)\n\n- **mérites** : en quoi cette thèse éclaire-t-elle le problème ?\n- **limites** : que laisse-t-elle de côté ? quel auteur répondrait autrement ?\n\n> Pascal a le mérite de placer la valeur de l'homme ailleurs que dans la force ou la richesse. On peut pourtant se demander ce que devient, dans cette thèse, la dignité du nouveau-né ou de la personne dont la pensée est très atteinte. La dignité ne tient-elle pas aussi au simple fait d'appartenir à l'humanité ?\n\n## 4. La conclusion\n\nBilan de l'explication, bilan de la discussion, réponse à la question.\n\n## 5. Les pièges\n\nParaphrase ; éloge de l'auteur (« grand philosophe, il a bien raison ») ; oubli du texte ; récit de la vie de l'auteur.\n\n## À retenir\n\n- Expliquer d'abord, discuter ensuite.\n- Citer peu, expliquer beaucoup.",
+      "exercises": [
+        {
+          "title": "Paraphrase ou explication ?",
+          "statement": "a) « Pascal dit que l'homme est un roseau qui pense. » b) « En choisissant le roseau, Pascal montre que la grandeur de l'homme ne vient pas de son corps. »",
+          "hint": "Laquelle ajoute du sens ?",
+          "solution": "a) Paraphrase ; b) explication.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer un passage",
+          "statement": "Explique en six lignes : « parce qu'il sait qu'il meurt […] ; l'univers n'en sait rien ».",
+          "hint": "Que change le fait de savoir ?",
+          "solution": "L'univers agit sans conscience : il est puissant mais aveugle. L'homme, lui, connaît sa propre fin. Ce savoir est douloureux, mais il lui donne une supériorité d'un autre ordre : il peut réfléchir sur sa vie, lui donner un sens. Pascal compare donc deux grandeurs, celle de la force et celle de l'esprit, et place la seconde au-dessus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un commentaire court",
+          "statement": "Rédige l'introduction et la discussion pour la phrase de Rousseau sur le plus fort (leçon précédente).",
+          "hint": "Mérite : démasquer. Limite : le droit peut-il se passer de force ?",
+          "solution": "On vérifie : introduction complète ; mérite (Rousseau montre que force et droit sont différents, ce qui permet de critiquer les tyrans) ; limite (un droit sans aucune force pour l'appliquer reste impuissant, comme le note Pascal) ; réponse nuancée ; aucune paraphrase.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Science et technique",
+      "theme": "La connaissance et la raison",
+      "summary": "Savoir et savoir-faire.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne potière sait exactement quand le feu est assez chaud. Elle ne connaît pas la formule chimique de l'argile. Est-elle savante ? Est-elle ignorante ?\n\n## 1. Définitions\n\n- **Science** : connaissance **rationnelle**, méthodique et vérifiable, qui recherche les **lois** des phénomènes. Elle vise le **vrai**.\n- **Technique** (du grec *technè*, art, savoir-faire) : ensemble de **procédés** pour produire un résultat. Elle vise l'**utile**.\n- **Technologie** : technique qui s'appuie sur des **connaissances scientifiques** ; aussi, étude des techniques.\n- **Développement** : amélioration durable des conditions de vie d'une population, à la fois économique, sociale et culturelle.\n\n## 2. La technique précède la science\n\nL'homme a taillé la pierre, cultivé et forgé bien avant de connaître la chimie. La technique naît du **besoin** et se transmet par l'**imitation**.\n\nAu Togo, on extrayait le fer à **Bassar** plusieurs siècles avant l'industrie moderne.\n\nLe mythe de **Prométhée** le raconte : l'homme naît nu et sans défense ; un dieu vole pour lui le feu et les arts.\n\n## 3. La science éclaire la technique\n\nÀ partir du XVIIe siècle, la science devient expérimentale et mathématique. Elle permet des techniques que l'expérience seule n'aurait jamais trouvées : électricité, vaccins, satellites.\n\nLa technique devient alors, en partie, une **science appliquée**.\n\n## 4. La technique aide la science\n\nSans lunette, pas d'astronomie moderne ; sans microscope, pas de microbiologie. **Gaston Bachelard** disait que les instruments sont des théories matérialisées.\n\n**Conclusion** : science et technique se nourrissent l'une l'autre. On parle aujourd'hui de **technoscience**.\n\n## 5. Une différence qui demeure\n\nLa science peut être **désintéressée** : on veut savoir pour savoir. La technique est toujours un **moyen** pour une fin. D'où la question : qui choisit la fin ?\n\n## À retenir\n\n- Science : le vrai, les lois. Technique : l'utile, les procédés.\n- Relation réciproque et non à sens unique.",
+      "exercises": [
+        {
+          "title": "Science, technique ou technologie ?",
+          "statement": "a) Fumer le poisson pour le conserver ; b) étudier la chute des corps ; c) fabriquer un panneau solaire.",
+          "hint": "Procédé ancien, loi, application d'un savoir.",
+          "solution": "a) Technique ; b) science ; c) technologie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dans les deux sens",
+          "statement": "Donne un exemple où la technique a précédé la science, et un exemple où la science a précédé la technique.",
+          "hint": "Levain, laser…",
+          "solution": "Exemples : on faisait du pain et de la bière avant de connaître les levures ; la théorie des ondes électromagnétiques (Maxwell, Hertz) a précédé la radio.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Savoir-faire et savoir",
+          "statement": "La potière est-elle ignorante ? Réponds en quinze lignes en distinguant deux sortes de savoir.",
+          "hint": "Savoir que, savoir comment.",
+          "solution": "Elle possède un savoir **pratique**, précis, éprouvé par l'expérience et transmis ; elle n'a pas de savoir **théorique** qui explique pourquoi. Limite : sans théorie, il est difficile de corriger un échec nouveau. Mais le théoricien raterait sans doute son pot. Conclusion : deux savoirs différents, qui gagneraient à se rencontrer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Le développement technologique en question",
+      "theme": "La connaissance et la raison",
+      "summary": "Technologie appropriée, transfert et qualité de vie.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn village reçoit en cadeau un tracteur moderne. Six mois plus tard, il rouille : pas de pièces, pas de carburant, pas de mécanicien. Qu'a-t-on oublié ?\n\n## 1. La technologie, moteur du développement\n\nElle augmente la production, facilite les soins, rapproche les personnes. Le paiement par téléphone, par exemple, a permis à des personnes sans banque de recevoir et d'envoyer de l'argent.\n\nMais elle n'est un moteur que si elle est **appropriée**.\n\n**Une technologie appropriée** est adaptée :\n\n- aux **besoins** réels\n- aux **moyens** : coût, énergie, matériaux locaux\n- aux **compétences** : on peut l'utiliser et la réparer\n- à la **culture** et à l'**environnement**\n\n*Un séchoir solaire à mangues peut être plus utile qu'une usine trop chère.*\n\n## 2. Le transfert de technologie\n\nC'est le passage de techniques et de **savoirs** d'un pays ou d'une entreprise à un autre.\n\n**Nécessité** : gagner du temps, ne pas tout réinventer.\n\n**Conditions de réussite** : former des personnes, adapter, produire et réparer sur place, encourager la recherche locale.\n\n**Dangers** : simple **achat** de machines, dépendance, matériel dépassé, déchets électroniques.\n\n*Vendre une machine n'est pas transférer un savoir.*\n\n## 3. Effets sur la qualité de la vie\n\n**Positifs** : santé, espérance de vie, confort, information.\n\n**Négatifs** : pollution, chômage de certains métiers, armes, surveillance, isolement, inégalité d'accès.\n\n## 4. La technique est-elle neutre ?\n\n- **Oui**, disent certains : un couteau coupe le pain ou blesse ; seul l'**usage** compte.\n- **Non**, répondent d'autres : une technique transforme nos habitudes et nos désirs. Le philosophe **Jacques Ellul** craint qu'elle n'avance toute seule, sans que nous la dirigions.\n\n**Rabelais** avertissait déjà : *« Science sans conscience n'est que ruine de l'âme. »*\n\n**Synthèse** : il faut débattre ensemble des buts, avant de choisir les moyens.\n\n## À retenir\n\n- Appropriée : utile, abordable, réparable, respectueuse.\n- Le vrai transfert est celui des compétences.",
+      "exercises": [
+        {
+          "title": "Appropriée ou non ?",
+          "statement": "Pour un village sans électricité : a) un réfrigérateur électrique ordinaire ; b) une lampe solaire réparable au bourg voisin ; c) un foyer amélioré fabriqué par la potière.",
+          "hint": "Énergie, réparation, matériaux.",
+          "solution": "a) Non ; b) oui ; c) oui.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le tracteur",
+          "statement": "Explique l'échec du tracteur et propose trois actions qui auraient permis de l'éviter.",
+          "hint": "Avant, pendant, après.",
+          "solution": "On a donné une machine sans transférer de savoir ni étudier les besoins. Il fallait : consulter les paysans et étudier la taille des champs ; former un mécanicien et des conducteurs ; prévoir pièces, carburant et caisse d'entretien. Peut-être une culture attelée aurait-elle mieux convenu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Neutre ou pas ?",
+          "statement": "« Ce ne sont pas les réseaux sociaux qui sont dangereux, mais ceux qui s'en servent. » Construis une thèse, une antithèse et une synthèse, avec un exemple chacune.",
+          "hint": "L'outil est-il conçu pour un certain usage ?",
+          "solution": "Thèse : l'usage décide (on y vend ses produits, on y insulte aussi). Antithèse : l'outil est conçu pour retenir l'attention, il encourage ce qui choque. Synthèse : responsabilité partagée entre l'utilisateur, les concepteurs et la loi ; éducation et règles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Droit, devoir et justice : définitions et fondements",
+      "theme": "La pratique et les fins",
+      "summary": "D'où viennent les règles ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« C'est mon droit ! » crie l'un. « Fais ton devoir ! » répond l'autre. « Ce n'est pas juste ! » dit le troisième. Parlent-ils de la même chose ?\n\n## 1. Définitions\n\n- **Droit** : 1) *le* droit : ensemble des **règles** qui organisent la vie en société et que l'autorité fait respecter ; 2) *un* droit : ce qu'une personne **peut** faire ou exiger\n- **Devoir** : ce que l'on est **tenu** de faire. Devoir **juridique** (payer l'impôt) ou **moral** (dire la vérité)\n- **Justice** : 1) une **valeur** : rendre à chacun ce qui lui revient ; 2) une **institution** : les juges, les tribunaux ; 3) une **vertu** : la qualité de l'homme juste\n\n**Aristote** distingue :\n\n- la justice **corrective** : égalité stricte. *Tu as cassé, tu répares.*\n- la justice **distributive** : à chacun selon son mérite ou ses besoins. *Une bourse à l'élève pauvre.*\n\nL'**équité** corrige la loi quand elle est trop générale pour un cas particulier.\n\n## 2. Quatre fondements possibles\n\n**Le divin.** Les lois viennent de Dieu. *Moïse reçoit les Dix Commandements.* Force : elles sont sacrées. Limite : que faire quand les croyances diffèrent ?\n\n**La société.** Pour **Durkheim**, nos devoirs sont la voix de la société en nous ; elle nous les apprend dès l'enfance. Limite : la société peut se tromper ; elle a parfois admis l'esclavage.\n\n**La force.** Dans le *Gorgias* de Platon, **Calliclès** soutient qu'il est juste, selon la nature, que le plus fort domine. Limite : **Rousseau** répond que céder à la force est un acte de **nécessité**, non de volonté ; si la force fait le droit, le droit disparaît avec elle.\n\n**La raison.** Pour **Kant**, le devoir vient de la raison elle-même. Je dois me demander : *puis-je vouloir que tous agissent comme moi ?* Et traiter l'humanité **toujours aussi comme une fin**, jamais simplement comme un moyen.\n\n## 3. Bilan\n\nDans la réalité, ces sources se mêlent. Mais seule la **raison** permet de discuter avec celui qui n'a ni ma religion, ni ma coutume.\n\n## À retenir\n\n- Droit : ce que je peux exiger. Devoir : ce que je dois faire.\n- Dieu, société, force, raison : quatre fondements, quatre limites.",
+      "exercises": [
+        {
+          "title": "Quel fondement ?",
+          "statement": "a) « C'est interdit parce que Dieu l'a dit. » b) « Chez nous, on a toujours fait ainsi. » c) « J'ai gagné, donc j'ai raison. » d) « Et si tout le monde en faisait autant ? »",
+          "hint": "Divin, société, force, raison.",
+          "solution": "a) Divin ; b) société ; c) force ; d) raison.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corrective ou distributive ?",
+          "statement": "a) Un chauffeur rembourse la vitrine qu'il a brisée. b) Une commune donne plus de tables à l'école la plus pauvre. c) Un voleur rend le vélo.",
+          "hint": "Réparer ou répartir ?",
+          "solution": "a) Corrective ; b) distributive ; c) corrective.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La force fait-elle le droit ?",
+          "statement": "Réponds en vingt lignes, en t'appuyant sur Calliclès et Rousseau.",
+          "hint": "Que devient le droit si le fort devient faible ?",
+          "solution": "On attend : la thèse de Calliclès (les lois seraient inventées par les faibles) ; un exemple (un conquérant impose sa loi) ; la réponse de Rousseau (céder n'est pas consentir ; un droit qui périt quand la force cesse n'est pas un droit) ; une nuance (le droit a besoin d'une force pour être appliqué) ; une conclusion claire : la force peut servir le droit, elle ne le crée pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Droit naturel, droit positif et justice",
+      "theme": "La pratique et les fins",
+      "summary": "Une loi peut-elle être injuste ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nThèbes, dans une tragédie grecque. Le roi Créon interdit d'enterrer Polynice. Sa sœur **Antigone** l'enterre quand même : elle obéit, dit-elle, à des lois non écrites, plus anciennes que celles du roi. Est-elle coupable ?\n\n## 1. Deux sortes de droit\n\n**Le droit positif** (*posé* par les hommes)\n\n- écrit ou coutumier, en vigueur dans un pays\n- **variable** selon le temps et le lieu\n- sanctionné par la force publique\n- exemples : Constitution, Code de la famille\n\n**Le droit naturel**\n\n- lié à la nature ou à la raison de l'homme\n- **universel**, valable même s'il n'est écrit nulle part\n- sanctionné par la conscience\n- exemples : droit à la vie, à la dignité\n\n**À quoi sert l'idée de droit naturel ?** À **juger** les lois. Sans elle, on ne pourrait pas dire que l'apartheid, pourtant légal, était injuste.\n\n**Difficulté** : qui dit ce qui est naturel ? La *Déclaration universelle des droits de l'homme* (1948) essaie de l'écrire : le droit naturel y devient en partie du droit positif.\n\n## 2. Droit et devoir : une interaction\n\n- **Mon droit est le devoir des autres** : j'ai droit au silence la nuit, mon voisin a le devoir de ne pas crier.\n- **J'ai aussi des devoirs** : si je veux être respecté, je dois respecter.\n- Un droit sans devoir devient un **privilège** ; un devoir sans droit devient un **esclavage**.\n\n**Une question** : le nourrisson a des droits, mais pas de devoirs. L'échange n'est donc pas toujours immédiat ; ce sont les adultes qui portent ces devoirs.\n\n## 3. Droit et justice\n\n**Respecter le droit est une condition de la justice.**\n\n- la même loi pour tous évite l'arbitraire\n- le juge remplace la **vengeance** par une peine mesurée\n\n**Mais le droit ne suffit pas toujours.**\n\n- une loi peut être injuste\n- une loi juste peut être mal appliquée\n- *Extrême droit, extrême injustice*, disait déjà un proverbe romain : appliquer la lettre sans réfléchir peut blesser\n\n## 4. Que faire devant une loi injuste ?\n\n**Socrate** refuse de fuir : désobéir détruirait la cité. **Martin Luther King** pratique la **désobéissance civile** : publique, **non violente**, en acceptant la peine, pour faire changer la loi.\n\nEn démocratie, on dispose d'abord de moyens légaux : vote, pétition, recours, presse, associations.\n\n## À retenir\n\n- Légal : conforme à la loi. Légitime : conforme à la justice.\n- Pas de justice durable sans droit ; pas de bon droit sans souci de la justice.",
+      "exercises": [
+        {
+          "title": "Naturel ou positif ?",
+          "statement": "a) Le code de la route ; b) le respect de la dignité ; c) l'âge du vote ; d) le droit de ne pas être torturé.",
+          "hint": "Varie-t-il d'un pays à l'autre ?",
+          "solution": "Positif : a), c). Naturel : b), d). (Le d) est aussi inscrit dans le droit positif de nombreux pays.)",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Droit et devoir",
+          "statement": "Pour chaque droit, donne le devoir correspondant : a) droit à l'instruction ; b) liberté d'expression ; c) droit à un environnement sain.",
+          "hint": "Devoir de qui ?",
+          "solution": "a) Devoir de l'État d'ouvrir des écoles, des parents d'y envoyer l'enfant, de l'élève d'étudier. b) Devoir de ne pas insulter ni mentir pour nuire. c) Devoir de ne pas polluer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "Sujet : « Peut-on désobéir à la loi au nom de la justice ? » Rédige l'introduction et le plan détaillé.",
+          "hint": "Antigone, Socrate, Martin Luther King.",
+          "solution": "Problème : la loi garantit la justice, mais peut la trahir. I. Il faut obéir : ordre, égalité (Socrate). II. Une loi peut être injuste : Antigone, apartheid. III. La désobéissance n'est légitime qu'à des conditions : cause touchant la dignité de tous, moyens légaux épuisés, non-violence, acceptation publique des conséquences (Martin Luther King). Introduction en quatre étapes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

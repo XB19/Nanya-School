@@ -1,0 +1,135 @@
+{
+  "course": {
+    "title": "Philosophie 1re A4 : l’art",
+    "subjectCode": "PHILO",
+    "levelCode": "1ER",
+    "series": "A4",
+    "description": "Leçons réservées à la 1re A4, en plus du cours commun, construites sur le programme officiel de philosophie (2023) : 4 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'art, le beau et l'esthétique",
+      "theme": "L'homme et le monde",
+      "summary": "Définir l'art.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn masque est exposé dans un musée, derrière une vitre. À l'origine, il **dansait**, la nuit, au milieu d'un village. Est-ce encore le même objet ?\n\n## 1. L'art\n\n- **Sens ancien** (*ars*, *technè*) : tout savoir-faire. *L'art du potier.*\n- **Sens moderne** : création d'œuvres qui visent le **beau**, l'émotion ou le sens. *Les beaux-arts.*\n\n**Artisan et artiste**\n\n- l'artisan suit souvent une **règle** connue et vise l'**utile**\n- l'artiste **invente** en faisant ; son œuvre est unique\n- la frontière n'est pas nette : une potière peut créer un chef-d'œuvre utile\n\n## 2. Le beau\n\n**Le beau et l'agréable.** *J'aime ce plat* : c'est mon goût. *Cette musique est belle* : je m'attends à ce que d'autres soient d'accord.\n\n**Le beau et l'utile.** Une vieille machine peut être utile et laide.\n\n**Le beau et le vrai, le beau et le bien.** Une œuvre peut montrer une vérité horrible et rester belle.\n\n**Beau naturel et beau artistique.** Un coucher de soleil n'a pas d'auteur. **Kant** l'exprime ainsi : la beauté naturelle est une belle chose ; la beauté artistique est la belle **représentation** d'une chose. On peut donc peindre avec beauté une chose laide.\n\n## 3. L'esthétique\n\nDu grec *aisthèsis*, sensation. Le mot est introduit par le philosophe allemand **Baumgarten** au XVIIIe siècle. C'est la réflexion philosophique sur le **beau**, l'**art** et le **goût**.\n\n## 4. « Des goûts et des couleurs, on ne discute pas » ?\n\n- **Oui** : chacun sent à sa manière ; les modèles de beauté changent avec les peuples et les époques.\n- **Non** : le goût s'**éduque** ; certaines œuvres touchent des hommes très éloignés ; et, en fait, nous n'arrêtons pas d'en discuter !\n\n**David Hume** pense que certains juges sont meilleurs que d'autres : ceux qui ont de l'expérience, de la finesse et peu de préjugés.\n\n## À retenir\n\n- Art : savoir-faire, puis création libre d'œuvres.\n- Beau ≠ agréable ≠ utile.",
+      "exercises": [
+        {
+          "title": "Beau, agréable ou utile ?",
+          "statement": "a) « Ce siège est solide. » b) « J'adore la mangue. » c) « Ce chant est magnifique, tu dois l'entendre ! »",
+          "hint": "Pour quoi faire ? Pour moi ? Pour tous ?",
+          "solution": "a) Utile ; b) agréable ; c) beau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Artisan ou artiste ?",
+          "statement": "Un sculpteur fabrique cinquante statuettes identiques pour les touristes, puis une seule pour lui, sans modèle. Dans quel cas est-il artiste ?",
+          "hint": "Répétition, invention.",
+          "solution": "Dans le second cas surtout : il invente sans règle fixée d'avance. Dans le premier, il reproduit un modèle pour vendre : travail d'artisan. Mais le premier modèle fut aussi une création, et son habileté est la même : la limite est souple.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter des goûts",
+          "statement": "« À chacun son goût. » Construis une thèse, une antithèse et une synthèse.",
+          "hint": "Kant, Hume.",
+          "solution": "Thèse : diversité des goûts et des cultures. Antithèse : dire « c'est beau » n'est pas dire « ça me plaît » ; on cherche l'accord d'autrui ; le goût se forme. Synthèse : on ne peut pas prouver la beauté comme un théorème, mais on peut en discuter : montrer, comparer, apprendre à voir. Le jugement de goût est personnel **et** partageable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les conceptions de l'art : de Platon à Freud",
+      "theme": "L'homme et le monde",
+      "summary": "Imitation, plaisir, esprit, désir.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPlaton voulait surveiller les poètes, et même en chasser certains de sa cité idéale. Pourquoi avoir si peur d'une chanson ?\n\n## 1. Platon : l'art, une imitation trompeuse\n\n*La République*, livre X. Trois lits :\n\n1. l'**Idée** du lit, seule pleinement réelle\n2. le lit du **menuisier**, qui copie l'Idée\n3. le lit du **peintre**, qui copie la copie, et sous un seul angle\n\nL'art nous éloigne donc du vrai et flatte nos passions.\n\n**Nuance** : pour Platon, le **beau** véritable peut au contraire élever l'âme (*Le Banquet*).\n\n**Aristote** répond : imiter est naturel et instructif ; la tragédie **purifie** les émotions. C'est la *catharsis*.\n\n## 2. Kant : le beau plaît sans concept ni intérêt\n\n*Critique de la faculté de juger* (1790).\n\n- **désintéressé** : devant un palais, je ne demande pas s'il est à vendre\n- **universel sans concept** : je ne peux pas prouver qu'il est beau, mais je demande l'accord de tous\n- le **génie** est un talent naturel qui donne ses règles à l'art : il ne suit pas un modèle, il en devient un\n\n## 3. Hegel : l'art, manifestation de l'esprit\n\n*Esthétique* (cours publiés après sa mort).\n\n- l'art rend une idée **sensible** : on *voit* dans une œuvre ce qu'un peuple pense de Dieu, de l'homme, de la liberté\n- la beauté de l'art est **supérieure** à celle de la nature, car elle vient de l'esprit\n- l'homme veut se **reconnaître** dans les choses : l'enfant jette des pierres dans l'eau et admire les ronds qu'il a faits\n\n## 4. Freud : l'art, désir sublimé\n\nLe psychanalyste **Sigmund Freud** voit dans l'œuvre l'expression détournée de désirs **inconscients**.\n\n- **sublimation** : l'énergie d'un désir que la société n'accepte pas se tourne vers une activité valorisée\n- l'artiste transforme son rêve en une forme que les autres peuvent partager\n\n**Limite** : beaucoup de gens ont les mêmes désirs ; tous ne sont pas de grands artistes. Freud reconnaissait lui-même que l'analyse n'explique pas le talent.\n\n## 5. Tableau rapide\n\n- **Platon** : l'art imite et trompe\n- **Kant** : l'art plaît librement\n- **Hegel** : l'art révèle l'esprit\n- **Freud** : l'art exprime l'inconscient\n\n## À retenir\n\n- Imitation, plaisir désintéressé, esprit rendu sensible, sublimation.",
+      "exercises": [
+        {
+          "title": "Qui parle ainsi ?",
+          "statement": "a) « Une œuvre montre ce qu'un peuple a de plus profond. » b) « Ce tableau n'est qu'une copie de copie. » c) « L'artiste détourne un désir caché. » d) « Je l'admire sans vouloir le posséder. »",
+          "hint": "Quatre auteurs.",
+          "solution": "a) Hegel ; b) Platon ; c) Freud ; d) Kant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Répondre à Platon",
+          "statement": "Un photographe prend l'image d'un enfant travaillant dans une mine, et des lois changent. Que répondrais-tu à Platon ?",
+          "hint": "L'image éloigne-t-elle toujours du vrai ?",
+          "solution": "L'œuvre n'est pas une simple copie : elle choisit, cadre, fait voir ce que l'on refusait de voir. Elle peut rapprocher de la vérité. Platon garde raison sur un point : une image peut aussi mentir et manipuler l'émotion.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'art imite-t-il ?",
+          "statement": "« L'art n'est-il qu'une imitation de la nature ? » Plan détaillé avec trois auteurs.",
+          "hint": "La musique, qu'imite-t-elle ?",
+          "solution": "I. Il semble imiter : portrait, théâtre ; Platon, Aristote. II. Mais la photographie imite mieux et n'a pas tué la peinture ; la musique et les motifs d'un tissu n'imitent rien ; Hegel : l'art vient de l'esprit. III. L'art transforme : il part du réel pour en révéler le sens ou créer un monde ; Kant et le génie. Exemple africain : le masque ne copie pas un visage, il rend présente une force.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'art et la réalité africaine : Ahyi et Adamah",
+      "theme": "L'homme et le monde",
+      "summary": "Un art engagé dans la vie.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe drapeau du Togo flotte dans ta cour d'école. Sais-tu que c'est l'œuvre d'un artiste ?\n\n## 1. L'art africain traditionnel\n\n- souvent lié à la **vie** : rites, fêtes, pouvoir, travail\n- souvent **collectif** dans son sens, même quand le sculpteur est célèbre dans sa région\n- **symbolique** : une tête agrandie peut signifier l'importance de l'esprit ; on ne cherche pas la ressemblance\n- mêlé : le masque va avec la danse, le chant et le costume\n\n**Attention aux généralités** : l'Afrique compte des centaines de styles, et l'art « pour le plaisir des yeux » y existe aussi.\n\nAu début du XXe siècle, des artistes d'Europe comme **Picasso** ont été marqués par les sculptures africaines. On a pourtant longtemps classé ces œuvres comme « primitives ».\n\n## 2. Paul Ahyi (1930-2010)\n\nPeintre, sculpteur, céramiste, né à Abomey, il a créé le **drapeau togolais** (1960) et participé au monument de l'Indépendance à Lomé. L'UNESCO l'a nommé **Artiste pour la paix** en 2009.\n\n- étudiant en France, il raconte que ses professeurs refusaient l'« art nègre » ; il peignait donc **deux** toiles : une selon la règle, une en secret, pour lui\n- pour lui, l'art doit prendre en compte la **souffrance** et la vie des hommes\n- ses grandes œuvres sont dans la **rue** : elles s'adressent à tous\n\n## 3. Adamah Ékué Adamah (1952-2005)\n\nPhilosophe togolais, il a enseigné à l'Université de Lomé. Il a écrit sur l'art africain à la recherche d'une nouvelle esthétique, et sur le sens de la **praxis** artistique chez Paul Ahyi : *art et révolution*.\n\n***Praxis*** : action qui transforme. L'art n'est pas seulement à contempler : il relie des **techniques nouvelles**, les **traditions** et la **conscience** d'un peuple qui veut changer sa condition.\n\n*(Le professeur pourra compléter cette partie avec des extraits de ses livres.)*\n\n## 4. L'art et la réalité\n\n- **refléter** : l'art témoigne de son temps\n- **transformer** : il éveille, dénonce, unit\n- **s'évader** : il invente un autre monde\n- **l'art pour l'art** : au XIXe siècle, **Théophile Gautier** défend une beauté qui ne sert à rien\n\n**Un art engagé** risque la propagande ; **un art détaché** risque l'indifférence. Une grande œuvre dit quelque chose du monde **par sa forme**.\n\n## À retenir\n\n- Ahyi : une création enracinée et ouverte, tournée vers les hommes.\n- Adamah : l'art comme praxis, lien entre création et transformation.",
+      "exercises": [
+        {
+          "title": "Vérifier",
+          "statement": "a) Qui a créé le drapeau du Togo ? b) Que signifie *praxis* ? c) Pourquoi Ahyi peignait-il deux toiles ?",
+          "hint": "Parties 2 et 3.",
+          "solution": "a) Paul Ahyi. b) Une action qui transforme. c) L'une suivait la règle imposée par ses professeurs, l'autre, gardée secrète, exprimait son inspiration africaine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le masque au musée",
+          "statement": "Que perd et que gagne un masque placé dans un musée ?",
+          "hint": "Usage, protection, public.",
+          "solution": "Il perd son mouvement, sa musique, son sens rituel et son public d'origine. Il gagne d'être conservé et vu par d'autres peuples. On peut ajouter la question de la restitution : comment est-il arrivé là, et qui décide de sa place ?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'art doit-il être utile à la société ? » Rédige l'introduction et un plan qui utilise Ahyi, Gautier et un troisième auteur.",
+          "hint": "Utile de quelle façon ?",
+          "solution": "Problème : l'art sans but paraît vain ; l'art au service d'un but risque de n'être plus de l'art. I. Il est utile : mémoire, unité, critique (Ahyi, Adamah). II. Le soumettre à l'utile le détruit : propagande ; Gautier ; Kant, plaisir désintéressé. III. Il est utile justement en étant libre : il ouvre le regard et rend plus humain (Hegel). Exemple précis d'une œuvre vue au Togo.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Art et science",
+      "theme": "L'homme et le monde",
+      "summary": "Deux regards sur le monde.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n**Léonard de Vinci** peint *La Joconde* et dessine des machines volantes. Il dissèque des corps pour mieux peindre et mieux comprendre. Artiste ou savant ?\n\n## 1. Ce qui les sépare\n\n**Le but** : la science cherche le **vrai** ; l'art cherche le **beau** ou l'expression.\n\n**Le moyen** : la science passe par le **concept**, la mesure, la preuve ; l'art par la **sensation**, l'image, l'émotion.\n\n**La personne** : si Newton n'avait pas existé, un autre aurait sans doute trouvé la gravitation ; sans Mozart, personne n'aurait écrit sa musique.\n\n**Le progrès** : la physique d'aujourd'hui remplace ou corrige celle d'hier ; un masque ancien n'est pas « dépassé » par une œuvre récente.\n\n## 2. Ce qui les rapproche\n\n- l'**imagination** : l'hypothèse aussi est une création\n- le **travail** : exercices, essais, erreurs\n- la recherche d'**harmonie** : des mathématiciens parlent de la beauté d'une démonstration\n- l'**étonnement** devant le monde\n\n## 3. Ce qu'ils s'apportent\n\n**La science sert l'art** : perspective, chimie des couleurs, cinéma, musique par ordinateur.\n\n**L'art sert la science** : dessins d'anatomie, cartes, images qui aident à penser. Les motifs répétés de certains tissus et de certaines architectures africaines ont intéressé des **mathématiciens**, qui y retrouvent symétries et fractales.\n\n## 4. L'art est-il une connaissance ?\n\n- **Non**, si connaître, c'est démontrer.\n- **Oui**, autrement : un roman fait comprendre la jalousie mieux qu'une définition. **Bergson** dit que l'artiste **lève le voile** que l'habitude pose sur les choses : il nous fait *voir* ce que nous regardions sans voir.\n\n## 5. Et la machine ?\n\nDes programmes fabriquent aujourd'hui images et chansons. Est-ce de l'art ? Ils combinent des œuvres existantes sans rien ressentir ; mais un homme peut s'en servir pour créer. La question reste ouverte : où se trouve l'auteur ?\n\n## À retenir\n\n- Science : le vrai par la preuve. Art : le sens par le sensible.\n- Différents, mais nés du même étonnement.",
+      "exercises": [
+        {
+          "title": "Art, science ou les deux ?",
+          "statement": "a) Un théorème ; b) un poème ; c) une carte ancienne ornée ; d) le dessin précis d'un cœur humain par Léonard.",
+          "hint": "But et moyen.",
+          "solution": "a) Science ; b) art ; c) et d) les deux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Newton et Mozart",
+          "statement": "Explique pourquoi on dit qu'une découverte aurait pu être faite par un autre, mais pas une œuvre.",
+          "hint": "Découvrir ou inventer ?",
+          "solution": "La loi existe dans la nature : plusieurs chercheurs peuvent la trouver, comme le calcul infinitésimal, trouvé par Newton et Leibniz. L'œuvre, elle, porte la marque d'une personne : son histoire et ses choix. Nuance : la **manière** de formuler une théorie est aussi personnelle.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan comparatif",
+          "statement": "Traite « Art et science » : introduction, plan comparatif détaillé, conclusion.",
+          "hint": "Convergences, divergences, complémentarité.",
+          "solution": "I. Convergences : imagination, travail, étonnement. II. Divergences : vrai et beau ; concept et sensation ; progrès et unicité. III. Complémentarité : services réciproques ; deux façons de comprendre dont l'homme a également besoin (Léonard, Bergson). Conclusion : une civilisation qui n'aurait que l'une ou l'autre serait incomplète.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

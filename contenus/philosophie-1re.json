@@ -1,0 +1,475 @@
+{
+  "course": {
+    "title": "Philosophie 1re",
+    "subjectCode": "PHILO",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, commun aux séries A4, C et D, construit sur le programme officiel de philosophie (2023) : 15 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Une philosophie africaine ? L'ethnophilosophie",
+      "theme": "L'homme et le monde",
+      "summary": "Pensée collective ou pensée critique ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn proverbe éwé, un conte peul, un rite kabyè contiennent-ils une **philosophie** ? Ou une **sagesse** ? La réponse a divisé les penseurs africains pendant des décennies.\n\n## 1. Le contexte\n\nPendant la colonisation, des auteurs européens affirmaient que l'Afrique n'avait ni histoire ni raison. **Hegel** plaçait le continent hors de l'histoire ; **Lévy-Bruhl** parlait d'une « mentalité primitive », idée qu'il a lui-même remise en cause à la fin de sa vie.\n\n## 2. La philosophie comme pensée collective\n\nEn **1945**, un missionnaire belge, **Placide Tempels**, publie *La Philosophie bantoue*. Il soutient que les Bantous ont une vision cohérente du monde : pour eux, **l'être est force**.\n\n**Alexis Kagame**, au Rwanda, étudie la langue kinyarwanda pour y trouver des catégories de pensée.\n\nOn appelle **ethnophilosophie** cette recherche d'une philosophie **collective**, contenue dans les langues, proverbes, mythes et coutumes d'un peuple.\n\n**Son mérite** : elle a rendu dignité à des cultures méprisées.\n\n## 3. La philosophie comme pensée critique\n\nDes philosophes africains la contestent.\n\n**Paulin Hountondji** (Bénin), *Sur la « philosophie africaine »*, 1977\n\n- une philosophie n'est pas l'opinion **supposée** de tout un peuple : c'est un **débat** entre personnes\n- l'ethnophilosophie fait croire que tous les Africains pensent pareil : il dénonce un **mythe de l'unanimité**\n- la philosophie africaine est l'ensemble des textes philosophiques écrits par des Africains\n\n**Marcien Towa** (Cameroun), *Essai sur la problématique philosophique dans l'Afrique actuelle*, 1971\n\n- philosopher, c'est soumettre à l'examen même ce que l'on tient pour sacré\n- célébrer la tradition ne suffit pas à libérer l'Afrique\n\n**Fabien Eboussi Boulaga** (Cameroun), *La Crise du Muntu*, 1977, interroge ce que signifie penser par soi-même après la domination.\n\n## 4. Peut-on dépasser l'opposition ?\n\n- la tradition contient des **matériaux** pour penser : problèmes, images, valeurs\n- elle devient philosophie quand quelqu'un la **reprend**, l'interroge et la discute\n- le Kényan **Henry Odera Oruka** a interrogé des **sages** de villages : certains critiquaient eux-mêmes les croyances de leur groupe\n\n## À retenir\n\n- Ethnophilosophie : vision du monde collective et implicite.\n- Hountondji et Towa : la philosophie est personnelle, critique, discutée.",
+      "exercises": [
+        {
+          "title": "Qui soutient quoi ?",
+          "statement": "Relie à Tempels, Hountondji, Towa ou Odera Oruka : a) l'être est force ; b) il existe des sages critiques dans les villages ; c) le mythe de l'unanimité ; d) examiner même le sacré.",
+          "hint": "Relis les parties 2 à 4.",
+          "solution": "a) Tempels ; b) Odera Oruka ; c) Hountondji ; d) Towa.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Du proverbe à la philosophie",
+          "statement": "« L'étranger a de gros yeux, mais il ne voit pas. » Que faut-il faire pour passer de ce proverbe à une réflexion philosophique ?",
+          "hint": "Le citer suffit-il ?",
+          "solution": "Il faut l'interroger : que signifie voir ? connaît-on mieux une société de l'intérieur ou de l'extérieur ? l'habitude n'aveugle-t-elle pas aussi ? On définit, on cherche des raisons et des contre-exemples, on prend position.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bilan critique",
+          "statement": "L'ethnophilosophie a-t-elle rendu service à l'Afrique ? Réponds avec une thèse, une antithèse et un dépassement.",
+          "hint": "Dignité retrouvée, mais à quel prix ?",
+          "solution": "Thèse : elle a répondu au mépris colonial et sauvé des savoirs. Antithèse : elle enferme l'Afrique dans un passé unanime et parle souvent à un lecteur européen (Hountondji). Dépassement : étudier les traditions comme des objets de discussion, avec les outils de la critique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La décolonisation des mentalités",
+      "theme": "L'homme et le monde",
+      "summary": "Penser par soi-même après la colonisation.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn enfant est puni à l'école parce qu'il parle sa langue maternelle. Des années plus tard, devenu père, il interdit cette langue à ses enfants. Personne ne l'y oblige plus. Que s'est-il passé ?\n\n## 1. Une domination invisible\n\nLa colonisation ne prend pas seulement les terres. Elle peut faire croire au colonisé qu'il est **inférieur**.\n\n**Frantz Fanon** (Martinique), *Peau noire, masques blancs* (1952), décrit cette **aliénation** : le dominé finit par se voir avec les yeux du dominant. *Aliéné* vient du latin *alienus* : étranger. Il devient étranger à lui-même.\n\n**Aimé Césaire**, *Discours sur le colonialisme* (1950), renverse l'accusation : la colonisation abîme aussi le colonisateur, qui s'habitue à la violence.\n\n## 2. Des réponses philosophiques\n\n**Retrouver son histoire.** **Cheikh Anta Diop** (Sénégal), *Nations nègres et culture* (1954), défend l'origine africaine de la civilisation égyptienne. Ses thèses ont ouvert un vaste débat.\n\n**Affirmer sa valeur.** La **négritude** de **Senghor**, Césaire et Damas proclame la dignité des cultures noires. Critique : Senghor semble parfois opposer l'émotion africaine à la raison européenne, ce qui risque de confirmer un préjugé.\n\n**Unir les héritages.** **Kwame Nkrumah** (Ghana), *Le Consciencisme* (1964), veut unir trois sources présentes en Afrique : tradition, islam, christianisme et Occident.\n\n**Penser dans ses langues.** Le Ghanéen **Kwasi Wiredu** propose de vérifier si un problème philosophique garde un sens une fois traduit dans une langue africaine. L'écrivain kényan **Ngũgĩ wa Thiong'o** a choisi d'écrire en kikuyu.\n\n## 3. Se décoloniser, est-ce rejeter tout ce qui vient d'ailleurs ?\n\nNon. Une idée n'est pas vraie parce qu'elle est africaine, ni fausse parce qu'elle est européenne. Décoloniser, c'est :\n\n- juger **par soi-même**, sans complexe\n- critiquer aussi **sa propre** tradition\n- **créer**, et non imiter ou répéter\n\n## À retenir\n\n- Aliénation : devenir étranger à soi-même.\n- Décoloniser les mentalités, c'est retrouver le pouvoir de juger et de créer.",
+      "exercises": [
+        {
+          "title": "Auteurs et œuvres",
+          "statement": "Relie : Fanon, Césaire, Diop, Nkrumah / *Discours sur le colonialisme*, *Le Consciencisme*, *Peau noire, masques blancs*, *Nations nègres et culture*.",
+          "hint": "Relis les parties 1 et 2.",
+          "solution": "Fanon : *Peau noire, masques blancs*. Césaire : *Discours sur le colonialisme*. Diop : *Nations nègres et culture*. Nkrumah : *Le Consciencisme*.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer l'exemple",
+          "statement": "Explique la scène du début avec le mot *aliénation*.",
+          "hint": "Qui oblige le père ?",
+          "solution": "Le père n'est plus contraint de l'extérieur : il a intériorisé le mépris de sa langue et le transmet. Il se juge avec le regard de celui qui l'a puni ; il est devenu étranger à une part de lui-même. La domination continue sans dominateur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux pièges",
+          "statement": "« Pour être libres, rejetons tout ce qui vient d'Occident. » Discute en vingt lignes. Montre aussi le piège inverse.",
+          "hint": "L'origine d'une idée prouve-t-elle sa vérité ?",
+          "solution": "Premier piège : le rejet total reste une dépendance, puisqu'on se définit encore par rapport à l'autre ; il prive d'outils utiles. Second piège : l'imitation servile. Dépassement : examiner chaque idée selon ses raisons et ses effets ; exemple : adopter le vaccin et enseigner aussi dans les langues nationales. Référence possible : Towa, Wiredu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Objet et rôle de la philosophie dans la cité",
+      "theme": "L'homme et le monde",
+      "summary": "Réfléchir aux problèmes réels.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn philosophe grec, **Thalès**, regardait les étoiles et tomba dans un puits. Une servante éclata de rire : il veut connaître le ciel et ne voit pas ses pieds ! La philosophie est-elle hors du monde ?\n\n## 1. L'objet de la philosophie\n\nElle réfléchit sur :\n\n- l'**être** et le sens de l'existence (métaphysique)\n- la **connaissance** (épistémologie)\n- l'**action** bonne (morale, politique)\n- le **beau** (esthétique)\n\nElle ne s'occupe pas d'un autre monde : elle interroge **celui-ci** en remontant à ses principes.\n\n## 2. Une réflexion sur les problèmes réels\n\n- *Corruption* : qu'est-ce que le bien commun ?\n- *Chômage* : le travail est-il un droit ?\n- *Conflits* : la violence peut-elle être juste ?\n- *Écologie* : que devons-nous à ceux qui naîtront ?\n\n**Karl Marx** écrivait en 1845 que les philosophes ont interprété le monde, et qu'il s'agit de le **transformer**. Mais transformer sans comprendre est dangereux.\n\n## 3. Le rôle dans la cité\n\n- **clarifier** les mots : *peuple*, *tradition*, *progrès* servent parfois à tromper\n- **critiquer** les abus : Socrate se comparait à un **taon** qui réveille un cheval endormi\n- **proposer** : la séparation des pouvoirs, les droits de l'homme\n- **former** des citoyens capables d'écouter et d'argumenter\n\n## 4. L'éveil des consciences en Afrique\n\n- **Nkrumah** : penser l'unité africaine et l'indépendance réelle\n- **Towa** : la critique, condition de la libération\n- **Hountondji** : bâtir une recherche scientifique autonome ; il a étudié les savoirs « endogènes », c'est-à-dire nés sur place\n- **Souleymane Bachir Diagne** (Sénégal) : le dialogue et la **traduction** entre cultures\n\n## 5. Philosophie et développement\n\nElle ne construit pas de ponts. Mais elle demande : un pont **pour qui**, **à quel prix** et **décidé par qui** ? Un développement sans réflexion peut enrichir un pays et appauvrir ses habitants.\n\n## À retenir\n\n- La philosophie part du réel et y revient.\n- Clarifier, critiquer, proposer, former.",
+      "exercises": [
+        {
+          "title": "Quelle branche ?",
+          "statement": "a) Qu'est-ce qu'une preuve ? b) Une guerre peut-elle être juste ? c) Pourquoi un visage est-il beau ? d) Pourquoi y a-t-il quelque chose plutôt que rien ?",
+          "hint": "Connaissance, action, beau, être.",
+          "solution": "a) Épistémologie ; b) morale et politique ; c) esthétique ; d) métaphysique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le taon",
+          "statement": "Pourquoi Socrate se compare-t-il à un taon ? La cité a-t-elle intérêt à le supporter ?",
+          "hint": "Que fait un cheval sans taon ?",
+          "solution": "Le taon pique et empêche de dormir : ses questions dérangent les certitudes. La cité y gagne, car une société qui ne s'interroge plus répète ses injustices ; mais celui qui dérange risque d'être chassé, comme Socrate.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "De la rue au concept",
+          "statement": "Choisis un problème de ta ville. Formule une question philosophique, définis deux notions et propose un début de réponse.",
+          "hint": "Marché, circulation, déchets, bruit…",
+          "solution": "Exemple : le bruit des lieux de fête ou de culte la nuit. Question : ma liberté s'arrête-t-elle où commence celle des autres ? Notions : liberté (pouvoir d'agir sans nuire), bien commun. Réponse : la liberté de se réunir ne donne pas le droit de priver les autres de sommeil ; des règles discutées ensemble protègent les deux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Tolérance et extrémisme violent",
+      "theme": "L'homme et le monde",
+      "summary": "La philosophie, école de citoyenneté.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Celui qui ne pense pas comme moi est un ennemi. » Une seule phrase, et la violence devient possible. Comment y résister ?\n\n## 1. Définitions\n\n- **Intolérance** : refus que l'autre pense, croie ou vive autrement\n- **Fanatisme** : attachement aveugle à une cause, qui rend sourd à tout argument\n- **Extrémisme violent** : recours à la violence, ou appel à la violence, au nom d'une idéologie\n- **Tolérance** : accepter ce que je n'approuve pas, tant que cela ne nuit pas à autrui\n\n## 2. Pourquoi l'intolérance ?\n\n- la **peur** et l'ignorance\n- le sentiment d'**injustice**, d'humiliation ou d'abandon, que des recruteurs exploitent\n- la **certitude absolue** : « je possède la vérité »\n- le besoin d'**appartenir** à un groupe\n\nComprendre une cause n'est pas **excuser** un acte.\n\n## 3. Ce que la philosophie apporte\n\n- **Socrate** : reconnaître que l'on ne sait pas tout\n- **Locke**, *Lettre sur la tolérance* (1689) : la force peut obtenir des gestes, jamais une foi sincère\n- **Voltaire**, *Traité sur la tolérance* (1763), écrit après l'exécution injuste du protestant Jean Calas : nous sommes tous faibles et sujets à l'erreur, donc pardonnons-nous\n- **le débat** : remplacer les coups par des arguments\n\n**Valeurs citoyennes** : respect, écoute, liberté de conscience, égalité, esprit critique, refus de la violence.\n\n## 4. La tolérance a-t-elle des limites ?\n\n**Karl Popper** (1945) signale un **paradoxe** : si l'on tolère sans limite les intolérants qui veulent détruire la tolérance, la tolérance disparaît. Il conseille de leur répondre d'abord par des arguments, et de garder le droit de se défendre s'ils passent à la violence.\n\n**On peut critiquer une idée ; on doit respecter la personne.**\n\n## 5. Reconnaître un discours dangereux\n\n- il divise le monde en **purs** et **impurs**\n- il **déshumanise** l'autre : « vermine »\n- il interdit de poser des questions\n- il coupe de la famille et des amis\n- il promet la gloire ou l'argent contre la violence\n\n**Que faire ?** Ne pas partager, en parler à un adulte de confiance, alerter.\n\n## À retenir\n\n- Tolérer n'est pas tout accepter.\n- Le doute raisonnable protège du fanatisme.",
+      "exercises": [
+        {
+          "title": "Tolérant ou non ?",
+          "statement": "a) « Je ne partage pas ta religion, mais tu peux prier ici. » b) « Tes idées sont fausses, voici pourquoi. » c) « Tais-toi ou je te frappe. »",
+          "hint": "Critiquer, est-ce être intolérant ?",
+          "solution": "a) Tolérant ; b) tolérant : il critique l'idée sans attaquer la personne ; c) intolérant et violent.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'argument de Locke",
+          "statement": "Explique pourquoi la force ne peut pas créer une foi sincère. Donne un exemple.",
+          "hint": "Que commande la force ?",
+          "solution": "La force agit sur le corps et les paroles, non sur la conviction. Un homme menacé peut réciter une prière sans y croire ; on obtient de l'hypocrisie. Seules la réflexion et l'adhésion libre changent une croyance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le paradoxe",
+          "statement": "« La démocratie doit-elle laisser parler ceux qui veulent la détruire ? » Construis un plan dialectique.",
+          "hint": "Popper. Paroles et actes.",
+          "solution": "I. Oui : interdire une opinion, c'est déjà imiter l'intolérant ; le débat démasque l'erreur. II. Non : un appel à la violence menace la liberté de tous. III. On distingue l'opinion, même choquante, et l'incitation à la haine ou à la violence ; seule la loi, sous le contrôle d'un juge, fixe la limite ; l'éducation agit avant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La dissertation : problème et problématique",
+      "theme": "Les méthodologies",
+      "summary": "Transformer un sujet en question vivante.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSujet : « Le travail est-il un esclavage ? » Une copie répond « Oui et non ». Le correcteur écrit en marge : « Où est le problème ? » Il ne le voit pas, car l'élève ne l'a pas construit.\n\n## 1. Trois mots à ne pas confondre\n\n- le **sujet** : l'énoncé donné\n- le **problème** : la **difficulté** cachée, le conflit entre deux réponses sérieuses\n- la **problématique** : la manière **ordonnée** de traiter ce problème, par une suite de questions liées\n\n## 2. Une méthode en cinq gestes\n\n1. **Définir** chaque notion en plusieurs sens\n2. **Repérer** le petit mot qui compte : *seulement, toujours, nécessairement, peut-on, doit-on*\n3. **Chercher** l'opinion courante et le paradoxe\n4. **Opposer** deux réponses avec leurs raisons\n5. **Demander** : quel est l'**enjeu** ? qu'est-ce qui change si l'on répond oui ou non ?\n\n## 3. Exemple\n\nSujet : *Le travail est-il un esclavage ?*\n\n- *Travail* : effort pour transformer la nature et produire de l'utile ; aussi, emploi salarié.\n- *Esclavage* : perte totale de liberté, l'homme devient la chose d'un autre.\n- **Paradoxe** : nous nous plaignons du travail, et pourtant celui qui n'en a pas souffre.\n- **Réponse 1** : oui, il est imposé par le besoin et souvent par un patron.\n- **Réponse 2** : non, en travaillant l'homme se forme et gagne son indépendance.\n- **Problème** : comment une même activité peut-elle nous priver de liberté et nous libérer ?\n- **Enjeu** : faut-il supprimer le travail ou en changer les conditions ?\n\n## 4. *Peut-on*, *doit-on*, *faut-il*\n\n- **Peut-on ?** 1) est-ce **possible** ? 2) est-ce **permis** ?\n- **Doit-on ?** est-ce une **obligation** morale ?\n- **Faut-il ?** est-ce **nécessaire** ou obligatoire ?\n- **Suffit-il ?** faut-il autre chose en plus ?\n- **Dans quelle mesure ?** jusqu'où, à quelles conditions ?\n\n## 5. Le sujet-citation\n\nOn dégage d'abord la **thèse** de l'auteur, puis la question à laquelle elle répond, et l'on traite cette question.\n\n## À retenir\n\n- Sujet donné, problème découvert, problématique construite.\n- Pas de paradoxe, pas de dissertation.",
+      "exercises": [
+        {
+          "title": "Le petit mot",
+          "statement": "Quel mot change tout ? a) « La science peut-elle tout expliquer ? » b) « Suffit-il d'obéir aux lois pour être juste ? » c) « L'art doit-il nécessairement être beau ? »",
+          "hint": "Lequel ouvre la discussion ?",
+          "solution": "a) *tout* ; b) *suffit-il* ; c) *nécessairement*.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux sens",
+          "statement": "Donne les deux sens de « Peut-on tout dire ? » et une question pour chacun.",
+          "hint": "Possible, permis.",
+          "solution": "Possible : le langage peut-il exprimer toutes nos pensées ? Permis : a-t-on moralement ou légalement le droit de dire n'importe quoi ?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Construire la problématique",
+          "statement": "Sujet : « La technique nous libère-t-elle de la nature ? » Applique les cinq gestes et termine par trois questions ordonnées.",
+          "hint": "Se libérer de quoi ? Pour dépendre de quoi ?",
+          "solution": "Notions : technique (moyens efficaces), libérer (supprimer une contrainte), nature (extérieure, et la nôtre). Mot clé : *libère*. Paradoxe : plus nous avons de machines, plus nous dépendons d'elles. Problème : la technique supprime-t-elle la dépendance ou la déplace-t-elle ? Questions : 1) De quelles contraintes nous délivre-t-elle ? 2) Quelles nouvelles dépendances crée-t-elle ? 3) Comment en rester maîtres ?",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Trois types de plan",
+      "theme": "Les méthodologies",
+      "summary": "Dialectique, progressif, comparatif.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nOn ne prend pas une pirogue pour traverser la savane. Le **sujet** décide du plan, pas l'habitude.\n\n## 1. Le plan dialectique\n\n**Quand ?** On peut répondre oui et non.\n\nThèse → antithèse → synthèse.\n\n*La liberté est-elle l'absence de contraintes ?*\n\n- I. Oui : être libre, c'est ne pas être empêché.\n- II. Non : sans règle, le plus fort écrase les autres.\n- III. La liberté est l'obéissance à une loi que l'on comprend et accepte.\n\n## 2. Le plan progressif (ou explicatif)\n\n**Quand ?** On demande **ce qu'est** une chose, son rôle, ou d'expliquer une idée.\n\nOn **approfondit** étape par étape, du plus simple au plus profond.\n\n*Qu'est-ce que la culture ?*\n\n- I. Le savoir d'une personne instruite.\n- II. L'ensemble des manières de vivre d'un groupe.\n- III. Ce par quoi l'homme se fait lui-même.\n\nVariante : **nature, causes, conséquences** ou **définition, fonctions, valeur**.\n\n## 3. Le plan comparatif\n\n**Quand ?** Deux notions sont à relier : *Science et philosophie*, *Force et droit*.\n\n- I. **Convergences** : ce qui les rapproche\n- II. **Divergences** : ce qui les sépare\n- III. **Complémentarité** : ce que chacune apporte à l'autre\n\n**Le piège** : parler de la première notion en I, de la seconde en II, sans jamais les comparer.\n\n*Science et philosophie*\n\n- I. Même exigence : raison, rigueur, vérité.\n- II. Méthodes et buts différents : expérience et lois ; argument et sens.\n- III. La philosophie réfléchit sur les fins de la science ; la science renouvelle les questions de la philosophie.\n\n![Trois plans selon le sujet](/cours/philosophie-1re/plans.svg)\n\n## 4. Des parties qui avancent\n\nQuel que soit le plan, la partie III doit dire quelque chose qu'on **ne pouvait pas** dire en I.\n\n## À retenir\n\n- Oui/non : dialectique. Qu'est-ce que ? : progressif. Deux notions : comparatif.\n- Le sujet choisit le plan.",
+      "exercises": [
+        {
+          "title": "Quel plan ?",
+          "statement": "a) « Droit et devoir » ; b) « Qu'est-ce qu'une œuvre d'art ? » ; c) « Le bonheur est-il le but de la vie ? » ; d) « Mythe et raison ».",
+          "hint": "Relis le résumé.",
+          "solution": "a) Comparatif ; b) progressif ; c) dialectique ; d) comparatif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un plan comparatif",
+          "statement": "Fais le plan de « Travail et loisir ».",
+          "hint": "Convergences, divergences, complémentarité.",
+          "solution": "I. Deux activités humaines qui demandent parfois un effort et développent des capacités. II. Le travail est tourné vers l'utile et souvent obligatoire ; le loisir est choisi pour lui-même. III. Le loisir donne sens et repos au travail ; le travail donne les moyens et la valeur du loisir ; un métier aimé brouille la frontière.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un plan progressif",
+          "statement": "Sujet : « Qu'est-ce qu'un homme cultivé ? » Trois parties, avec une transition entre chacune.",
+          "hint": "Savoir, juger, être.",
+          "solution": "I. Celui qui possède des connaissances. Transition : mais une encyclopédie en contient plus. II. Celui qui sait relier et juger, avec esprit critique. Transition : mais on peut raisonner brillamment et mépriser autrui. III. Celui que son savoir rend plus ouvert et plus humain, lettré ou non : un ancien sans diplôme peut être cultivé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Rédiger le corps du devoir",
+      "theme": "Les méthodologies",
+      "summary": "Arguments, références, exemples, transitions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Comme l'a dit Sartre, l'homme est libre. Comme l'a dit Marx, il ne l'est pas. Comme l'a dit Platon… » Est-ce une dissertation ou un catalogue ?\n\n## 1. L'argument d'abord, l'auteur ensuite\n\nUn auteur ne **prouve** rien par son nom. On donne l'idée, on l'explique, puis on montre comment l'auteur l'éclaire.\n\n**À éviter** : *Marx a dit que le travail aliène.*\n\n**Mieux** : *Lorsque l'ouvrier ne choisit ni ce qu'il fabrique ni la manière de le faire, et que le produit lui échappe, il ne se reconnaît plus dans son travail. C'est ce que Marx nomme aliénation.*\n\n## 2. L'exemple\n\nIl doit être **précis** et **analysé**.\n\n- *Exemple faible* : « les gens au travail »\n- *Exemple fort* : « le caissier qui répète le même geste huit heures par jour »\n\nUn exemple **illustre** ; un **contre-exemple** suffit à réfuter un « toujours ».\n\n## 3. Citer\n\n- citation courte et **exacte**, entre guillemets, avec l'auteur\n- si l'on n'est pas sûr des mots : on **reformule** (*Selon Kant…*)\n- ne jamais inventer une citation\n\n## 4. Les connecteurs\n\n- **ajouter** : de plus, en outre\n- **opposer** : mais, or, cependant\n- **concéder** : certes, sans doute… mais\n- **conclure** : donc, ainsi\n- **illustrer** : par exemple, ainsi\n\n## 5. La transition\n\nElle a deux temps : **bilan** et **relance**.\n\n> Le travail permet donc à l'homme de développer ses facultés. Mais cette analyse suppose qu'il soit libre de l'organiser. Qu'en est-il lorsque le travail lui est imposé ?\n\n## 6. Une page modèle\n\nSujet : *Le travail est-il un esclavage ?*, première partie\n\n> Le travail semble d'abord nous priver de liberté. En effet, nous ne travaillons pas parce que nous l'avons choisi, mais parce qu'il faut manger. L'étymologie courante rapproche le mot du latin *tripalium*, instrument à trois pieux qui servait aussi à torturer. De plus, dans bien des emplois, un autre décide de l'horaire, du geste et du salaire. Le caissier qui répète le même mouvement huit heures par jour ne met rien de lui-même dans ce qu'il fait. Marx nomme aliénation cette situation où le travailleur devient étranger à son propre ouvrage. Travailler, ce serait donc vendre une part de sa vie.\n\n## À retenir\n\n- Idée, explication, référence, exemple.\n- Une citation éclaire, elle ne remplace pas l'argument.",
+      "exercises": [
+        {
+          "title": "Bon ou mauvais exemple ?",
+          "statement": "Pour montrer que la science peut nuire : a) « la science fait des choses mauvaises » ; b) « Hiroshima, détruite en 1945 par une bombe issue de la physique atomique ».",
+          "hint": "Précis ?",
+          "solution": "b) : précis, daté, lié à l'idée. a) répète seulement l'affirmation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Transforme en argument rédigé : « Kant a dit qu'il ne faut pas utiliser les gens. »",
+          "hint": "Idée, explication, référence, exemple.",
+          "solution": "Exemple : « Une personne n'est pas une chose dont on se sert. Elle a ses propres buts, et l'ignorer, c'est nier son humanité. Kant demande ainsi de traiter l'humanité toujours aussi comme une fin, jamais simplement comme un moyen. Celui qui se dit ami pour obtenir de l'argent viole ce principe. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Écrire la suite",
+          "statement": "Rédige la transition et le premier paragraphe de la deuxième partie du sujet « Le travail est-il un esclavage ? »",
+          "hint": "L'esclave de Hegel se forme en travaillant.",
+          "solution": "Transition : bilan (contrainte) et relance (*n'est-ce pas aussi par l'effort que l'homme se fait ?*). Paragraphe : idée (le travail forme) ; explication (transformer la matière développe habileté et patience) ; référence (Hegel : le serviteur, en façonnant la chose, prend conscience de lui-même) ; exemple (l'apprentie couturière devant sa première robe) ; lien avec le sujet.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le commentaire : l'étude ordonnée",
+      "theme": "Les méthodologies",
+      "summary": "Expliquer un texte mouvement par mouvement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn mécanicien qui démonte un moteur ne dit pas « il est beau ». Il montre comment chaque pièce fait tourner l'ensemble. Fais de même avec un texte.\n\n## 1. Le plan du commentaire\n\n1. **Introduction** : texte, thème, question, thèse, mouvements, question à discuter\n2. **Étude ordonnée** : explication\n3. **Transition**\n4. **Intérêt philosophique** : mérites et limites\n5. **Conclusion**\n\n## 2. Le texte\n\n> La terre et tous les êtres inférieurs appartiennent en commun à tous les hommes. Mais chaque homme est propriétaire de sa personne, et nul autre que lui n'y a droit. On peut donc dire que le travail de son corps et l'œuvre de ses mains sont à lui. Lorsqu'il tire une chose de l'état où la nature l'avait mise, il y mêle son travail, il y joint quelque chose de lui-même, et par là il en fait sa propriété.\n\nD'après **John Locke**, *Second traité du gouvernement civil* (1690), chapitre V (texte adapté)\n\n## 3. Analyse préparatoire\n\n- **Thème** : l'origine de la propriété\n- **Question** : comment une chose commune peut-elle devenir à moi ?\n- **Thèse** : par le **travail**\n- **Mouvements** : 1) la terre est commune ; 2) *Mais* chacun se possède lui-même ; 3) *donc* son travail est à lui, et ce qu'il y mêle aussi\n\n## 4. L'explication rédigée (extrait)\n\n> Le texte part d'un état commun : personne, à l'origine, n'a de titre particulier sur la terre. Si Locke en restait là, toute appropriation serait un vol. C'est pourquoi le « mais » est décisif : une exception existe, notre propre personne. « Propriétaire de sa personne » signifie que nul ne peut disposer de moi sans moi ; l'esclavage est par là condamné dans son principe. De cette première propriété, Locke déduit la seconde : si mes bras sont à moi, leur effort l'est aussi. Le verbe « mêler » est important : le travail dépose dans la chose une part de celui qui agit. Ainsi la mangue sur l'arbre est à tous, mais celle que j'ai cueillie porte la marque de mon effort.\n\n## 5. Ce qu'on a fait\n\n- relevé un **connecteur** et montré son rôle\n- **défini** une expression\n- dit ce que l'idée **suppose** et **entraîne**\n- commenté un **mot choisi** par l'auteur\n- donné un exemple personnel\n\n## À retenir\n\n- Un mouvement : son idée, son argument, son lien avec la thèse.\n- Demander sans cesse : pourquoi ce mot ? pourquoi à cet endroit ?",
+      "exercises": [
+        {
+          "title": "Le rôle du connecteur",
+          "statement": "Quel est le rôle de « mais » et de « donc » dans le texte de Locke ?",
+          "hint": "Opposer, déduire.",
+          "solution": "*Mais* oppose à la communauté des choses la propriété de sa personne. *Donc* tire la conséquence : le travail aussi m'appartient.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer une expression",
+          "statement": "Explique « il y joint quelque chose de lui-même » en six lignes, avec un exemple.",
+          "hint": "Que devient la terre labourée ?",
+          "solution": "Le travail n'est pas extérieur au travailleur : il y met sa force, son temps, son habileté. La chose transformée porte sa trace. Un champ débroussaillé n'est plus la brousse d'hier : il contient les journées de celui qui l'a nettoyé. C'est pourquoi le lui prendre, c'est lui prendre une part de sa vie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyser un texte",
+          "statement": "Dégage thème, question, thèse et mouvements : « Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin. » (Voltaire, *Candide*, 1759). Explique ensuite les trois maux.",
+          "hint": "Un mal de l'esprit, un mal moral, un mal matériel.",
+          "solution": "Thème : le travail. Question : à quoi sert-il ? Thèse : il protège l'homme de trois maux. Ennui : vide de celui qui n'a rien à faire ; vice : mauvaises conduites nées de l'oisiveté ; besoin : misère. L'ordre va de l'esprit à la morale, puis au matériel. Le verbe *éloigne* est prudent : le travail protège, il ne guérit pas tout.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le commentaire : l'intérêt philosophique",
+      "theme": "Les méthodologies",
+      "summary": "Mérites et limites d'une thèse.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« L'auteur a raison. Il a bien parlé. » Ce n'est pas une discussion, c'est un applaudissement.\n\n## 1. À quoi sert cette partie ?\n\nElle **évalue** la thèse : ce qu'elle apporte, ce qu'elle oublie, jusqu'où elle vaut.\n\n## 2. Les mérites\n\nDemande-toi :\n\n- quelle **erreur** ou quelle opinion corrige-t-elle ?\n- quelle distinction utile fait-elle ?\n- quelle conséquence importante a-t-elle ?\n- d'autres auteurs vont-ils dans ce sens ?\n\n## 3. Les limites\n\n- **contre-exemple** : un cas que la thèse n'explique pas\n- **présupposé** contestable\n- **conséquence** gênante\n- **autre auteur** qui répond autrement\n\nCritiquer n'est pas ridiculiser : on discute la version la plus **forte** de la thèse.\n\n## 4. Exemple : discuter Locke\n\n> *(Mérites)* Locke fonde la propriété sur l'effort et non sur la naissance ou la conquête. Contre le seigneur qui possède sans rien faire, il défend celui qui cultive. Sa théorie condamne aussi l'esclavage dans son principe, puisque nul n'a de droit sur la personne d'autrui.\n>\n> *(Limites)* Mais elle rencontre des difficultés. D'abord, le travail est rarement solitaire : à qui appartient la récolte d'un champ labouré par vingt personnes ? Ensuite, Locke lui-même précise qu'il doit rester assez de choses, et d'aussi bonnes, pour les autres : or les terres sont limitées. Enfin, l'idée qu'une terre non clôturée n'est à personne a servi à dépouiller des peuples pour qui le sol, en Afrique comme en Amérique, était un bien collectif. Rousseau, dans le *Discours sur l'inégalité*, voit dans le premier enclos la source de bien des malheurs.\n>\n> *(Bilan)* Le travail est donc un titre sérieux, mais il ne suffit pas : la propriété a besoin d'un accord entre les hommes.\n\n## 5. La conclusion\n\n> Locke explique la propriété par le travail, prolongement de la personne. Cette thèse défend le travailleur, mais elle oublie la part des autres. La propriété est peut-être moins un fait naturel qu'une règle à discuter ensemble.\n\n## À retenir\n\n- Mérite : ce que le texte nous fait voir. Limite : ce qu'il laisse dans l'ombre.\n- Discuter, c'est prendre l'auteur au sérieux.",
+      "exercises": [
+        {
+          "title": "Mérite ou limite ?",
+          "statement": "a) « L'auteur oublie le cas des enfants. » b) « Il distingue clairement la force et le droit. » c) « Son idée conduirait à approuver l'esclavage. »",
+          "hint": "Apport ou défaut ?",
+          "solution": "a) Limite ; b) mérite ; c) limite (conséquence gênante).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Discuter Voltaire",
+          "statement": "« Le travail éloigne de nous trois grands maux : l'ennui, le vice et le besoin. » Donne un mérite et deux limites.",
+          "hint": "Tout travail nourrit-il ? Tout travail intéresse-t-il ?",
+          "solution": "Mérite : contre ceux qui voient le travail comme une punition, il en montre l'utilité morale. Limites : 1) certains travailleurs restent pauvres malgré leur effort ; 2) un travail répétitif peut créer l'ennui ; on peut ajouter que l'on peut mal agir en travaillant.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "Rédige l'intérêt philosophique (vingt lignes) de la phrase de Voltaire, avec un auteur de ton choix, puis une conclusion.",
+          "hint": "Marx ou Aristote (le loisir).",
+          "solution": "On vérifie : thèse rappelée ; mérites expliqués ; limites avec exemples ; auteur utilisé à bon escient (Marx : c'est la condition du travail qui décide ; Aristote : la vie la plus haute est celle du loisir studieux) ; bilan nuancé ; réponse finale claire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Science, théorie, expérience",
+      "theme": "La connaissance et la raison",
+      "summary": "Les mots de la connaissance scientifique.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« J'ai de l'expérience », dit le pêcheur. « Je fais une expérience », dit la chimiste. Même mot, deux idées.\n\n## 1. L'expérience\n\n- **Expérience vécue** : ce que la vie apprend. Elle est personnelle et utile, mais peut tromper.\n- **Expérience scientifique** : observation **organisée** pour répondre à une question.\n- **Expérimentation** : on **provoque** le phénomène, dans des conditions contrôlées, pour vérifier une hypothèse.\n\n## 2. La théorie\n\nDans la langue courante : *« c'est de la théorie »*, une idée sans preuve.\n\n**En science** : ensemble **cohérent** de lois et de concepts qui **explique** de nombreux faits et permet de **prévoir**. *La théorie de la gravitation, la théorie de l'évolution.* Une théorie n'est donc pas une simple supposition.\n\n## 3. La loi\n\n**Relation constante** entre des phénomènes, souvent écrite par une formule. *Loi d'Ohm : U = R × I.*\n\nLa loi scientifique **décrit** ce qui est ; la loi juridique **ordonne** ce qui doit être. On peut violer la seconde, pas la première.\n\n## 4. La science\n\nConnaissance rationnelle, méthodique, **vérifiable** et communicable. Elle se distingue de :\n\n- l'**opinion** : on affirme sans preuve\n- la **croyance** : on tient pour vrai sans vérifier\n- la **pseudo-science** : elle imite le langage de la science, mais n'accepte aucun test\n\n## 5. L'esprit scientifique\n\n- **curiosité** : s'étonner de l'ordinaire\n- **objectivité** : écarter ses désirs\n- **rigueur**, mesure\n- **esprit critique** : accepter d'avoir tort\n\n**Gaston Bachelard**, *La Formation de l'esprit scientifique* (1938) : pour un esprit scientifique, toute connaissance est une réponse à une **question**. Sans question, pas de science. Rien ne va de soi : tout est **construit**.\n\n## 6. Le rationalisme et l'empirisme\n\n- **Empirisme** (Locke, Hume) : nos connaissances viennent de l'**expérience**.\n- **Rationalisme** (Descartes, Leibniz) : la **raison** en est la source principale.\n- **Kant** les réunit : l'expérience donne la matière, l'esprit donne la forme.\n\n## À retenir\n\n- Théorie scientifique : explication cohérente et vérifiée, non simple idée.\n- L'esprit scientifique commence par une question.",
+      "exercises": [
+        {
+          "title": "Quelle expérience ?",
+          "statement": "a) « Trente ans de pêche m'ont appris à lire le ciel. » b) « On chauffe deux plaques identiques, l'une noire, l'autre blanche. »",
+          "hint": "Vécue ou organisée ?",
+          "solution": "a) Expérience vécue ; b) expérimentation : une seule condition change.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Répondre",
+          "statement": "« L'évolution, ce n'est qu'une théorie. » Quelle confusion contient cette phrase ?",
+          "hint": "Deux sens du mot.",
+          "solution": "Elle prend *théorie* au sens courant de supposition. En science, une théorie est une explication appuyée sur de nombreuses preuves (fossiles, anatomie, ADN) et capable de prévoir. Elle peut être améliorée, mais ce n'est pas une simple idée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Raison ou expérience ?",
+          "statement": "« Toutes nos connaissances viennent-elles de l'expérience ? » Donne un argument empiriste, un argument rationaliste et la solution de Kant.",
+          "hint": "Comment sais-tu que 7 + 5 = 12 vaudra demain ?",
+          "solution": "Empirisme : un aveugle de naissance n'a pas l'idée des couleurs ; l'enfant apprend en touchant. Rationalisme : l'expérience montre des cas, jamais le nécessaire ni l'universel, comme en mathématiques. Kant : toute connaissance commence avec l'expérience, mais ne vient pas toute d'elle ; l'esprit organise les données.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La démarche expérimentale",
+      "theme": "La connaissance et la raison",
+      "summary": "Observer, supposer, vérifier.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn jour, on apporte à **Claude Bernard** des lapins. Leur urine est **claire et acide**, alors que celle des herbivores est normalement trouble et alcaline. Un autre aurait jeté l'urine. Lui s'étonne.\n\n## 1. Les trois étapes\n\n![La démarche expérimentale](/cours/philosophie-1re/demarche.svg)\n\n**a) L'observation**\n\nL'observation scientifique n'est pas un simple regard. Elle est **attentive, précise, souvent instrumentée** et guidée par un savoir. Elle fait apparaître un **fait-problème**.\n\n*Bernard sait que l'urine des carnivores est claire et acide.*\n\n**b) L'hypothèse**\n\nExplication **provisoire** que l'on propose. Elle doit être :\n\n- en accord avec les faits connus\n- **vérifiable**\n- la plus simple possible\n\n*Et si ces lapins, laissés sans nourriture, vivaient de leur propre chair, comme des carnivores ?*\n\n**c) La vérification expérimentale**\n\nOn imagine une expérience dont le résultat dira oui ou non.\n\n*Il donne de l'herbe aux lapins : l'urine redevient trouble et alcaline. Il les fait jeûner : elle redevient claire et acide. Il répète avec un cheval. Il nourrit ensuite des lapins de viande : même résultat qu'à jeun.*\n\n## 2. Le raisonnement caché\n\n*Si* mon hypothèse est vraie, *alors* je dois observer ceci. C'est un raisonnement **hypothético-déductif**.\n\nClaude Bernard, *Introduction à l'étude de la médecine expérimentale* (1865), résume : le **fait** suggère l'**idée**, l'idée dirige l'**expérience**, l'expérience juge l'idée.\n\n## 3. Le rôle de l'hypothèse\n\nC'est l'étape **créatrice**. Sans elle, on accumule des faits sans rien comprendre. Elle demande de l'imagination, mais une imagination **contrôlée**.\n\n## 4. Les conditions d'une bonne expérience\n\n- faire varier **un seul** facteur\n- avoir un **témoin**\n- **répéter**\n- publier pour que d'autres **vérifient**\n\n## 5. Ses limites\n\n- on ne peut pas tout expérimenter : étoiles, passé de la Terre\n- **morale** : on n'expérimente pas sur l'homme sans son accord libre et éclairé\n- le **hasard** aide parfois, mais, comme le disait **Pasteur**, il ne favorise que les esprits préparés\n\n## À retenir\n\n- Observation, hypothèse, vérification.\n- L'expérience ne parle que si on lui pose une question.",
+      "exercises": [
+        {
+          "title": "Quelle étape ?",
+          "statement": "a) « Et si c'était l'eau ? » b) « On remarque que les malades habitent tous près du même puits. » c) « On ferme le puits et on compte les nouveaux cas. »",
+          "hint": "Fait, idée, test.",
+          "solution": "a) Hypothèse ; b) observation ; c) vérification.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Une hypothèse vérifiable ?",
+          "statement": "a) « Les plantes poussent mieux avec du compost. » b) « Un esprit invisible et indétectable fait pousser les plantes. » Laquelle est scientifique ? Pourquoi ? Imagine le test.",
+          "hint": "Peut-on obtenir un « non » ?",
+          "solution": "a), car un test peut la contredire : deux parcelles identiques, l'une avec compost, l'autre sans ; même eau, mêmes graines ; on mesure. b) est invérifiable par définition : aucun résultat ne pourrait la réfuter.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commenter",
+          "statement": "Explique et discute l'idée de Claude Bernard : l'expérimentateur doit avoir une idée, mais être prêt à l'abandonner devant les faits.",
+          "hint": "Pourquoi une idée ? Pourquoi la lâcher ?",
+          "solution": "Sans idée, l'observation est aveugle et l'expérience n'a pas de but. Mais aimer son idée plus que la vérité conduit à ne voir que ce qui la confirme. Mérite : il unit audace et modestie. Limite : les faits ne sont jamais tout à fait purs, ils sont eux-mêmes lus à travers des théories ; et un seul résultat contraire peut venir d'une erreur de mesure.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La dialectique expérimentale",
+      "theme": "La connaissance et la raison",
+      "summary": "Le dialogue de l'idée et du fait.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Les faits sont là, il suffit de les regarder. » Pourtant, pendant des siècles, des hommes ont regardé le Soleil « tourner » autour de la Terre…\n\n## 1. Le fait ne suffit pas\n\nUn fait brut est muet. Pour voir un microbe, il faut un microscope **et** l'idée de microbe. Le fait scientifique est **construit** par une question, une théorie, des instruments.\n\nPour **Bachelard**, la première observation est souvent un **obstacle** : on voit le bois flotter et l'on croit que c'est parce qu'il est léger. Or un gros tronc flotte et un petit clou coule.\n\n## 2. L'idée ne suffit pas\n\nUne théorie brillante mais jamais confrontée au réel reste un rêve. **Aristote** pensait que les corps lourds tombent d'autant plus vite qu'ils sont lourds. **Galilée** raisonna, puis mesura avec un plan incliné : il montra que non, si l'on écarte la résistance de l'air.\n\n## 3. Le dialogue\n\nOn appelle **dialectique expérimentale** ce va-et-vient :\n\n- la **théorie** interroge le fait\n- le **fait** répond et corrige la théorie\n- la théorie corrigée pose une **nouvelle** question\n\nPour Bachelard, le savant doit être à la fois **rationaliste** et **expérimentateur** : c'est le *rationalisme appliqué*.\n\n**Exemple.** La planète Uranus ne suivait pas la trajectoire prévue. Fallait-il rejeter Newton ? **Le Verrier** supposa une planète inconnue et calcula sa place. En 1846, on observa **Neptune** près de l'endroit annoncé. Plus tard, le même raisonnement échoua pour Mercure : il fallut la théorie d'**Einstein**.\n\n## 4. Une vérité définitive ?\n\n**Karl Popper** : mille cygnes blancs ne prouvent pas que tous le sont ; **un** cygne noir prouve le contraire. Une théorie scientifique est **réfutable** : elle accepte de courir le risque d'être démentie.\n\nLa vérité scientifique est donc **provisoire** et **approchée**. Cela ne signifie pas qu'elle est arbitraire : nos avions volent. Newton n'est pas « faux » : il reste excellent pour les vitesses ordinaires.\n\n## À retenir\n\n- Sans idée, le fait est muet ; sans fait, l'idée est vide.\n- La science progresse en corrigeant ses erreurs.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Un fait scientifique se voit sans préparation. b) Une seule observation contraire peut réfuter une loi générale. c) La science ne se trompe jamais.",
+          "hint": "Popper et Bachelard.",
+          "solution": "a) Faux ; b) vrai, si l'observation est sûre ; c) faux : elle progresse en corrigeant ses erreurs.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Neptune",
+          "statement": "Montre, dans la découverte de Neptune, le passage du fait à l'idée, puis de l'idée au fait.",
+          "hint": "Trois moments.",
+          "solution": "Fait : Uranus s'écarte du calcul. Idée : une planète inconnue l'attire ; Le Verrier calcule sa position. Fait : on pointe le télescope et l'on voit Neptune. La théorie a guidé le regard, et le regard a confirmé la théorie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Faut-il croire la science ? » Rédige l'introduction et un plan dialectique.",
+          "hint": "Croire ou savoir ? Provisoire veut-il dire douteux ?",
+          "solution": "Problème : si les théories changent, pourquoi leur faire confiance ? I. Oui : preuves, vérification par tous, réussites. II. Mais les vérités sont révisables, et un savant peut se tromper ou servir un intérêt. III. Il ne s'agit pas de *croire*, mais de faire une confiance **raisonnée** : demander les preuves, regarder le consensus des chercheurs, accepter la révision. C'est parce qu'elle se corrige qu'elle est fiable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Le travail : un propre de l'homme",
+      "theme": "La pratique et les fins",
+      "summary": "Définition et spécificité du travail humain.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nL'araignée tisse une toile parfaite dès sa première tentative. L'apprenti tisserand se trompe vingt fois. Lequel des deux **travaille** ?\n\n## 1. Définitions\n\n- **Sens large** : activité par laquelle l'homme **transforme** la nature et lui-même pour satisfaire ses besoins\n- **Sens économique** : activité rémunérée, **emploi**\n\nLe travail domestique, celui de la mère qui cuisine et porte l'eau, n'est pas payé. C'est pourtant un travail.\n\n**Étymologie** : on rapproche souvent *travail* de *tripalium*, instrument à trois pieux. Le mot a longtemps gardé un sens de peine.\n\n## 2. L'activité animale\n\n- **instinctive** : innée, identique dans l'espèce\n- **répétitive** : la ruche d'aujourd'hui ressemble à celle d'autrefois\n- liée au **besoin** immédiat\n\nCertains animaux utilisent et même façonnent des outils simples, comme le chimpanzé avec une brindille. Mais ils n'accumulent pas d'inventions de génération en génération comme l'homme.\n\n## 3. La spécificité du travail humain\n\n**Karl Marx**, *Le Capital* (1867), compare l'**abeille** et l'**architecte** : l'abeille construit mieux que bien des maçons, mais le plus mauvais architecte a d'abord bâti la maison **dans sa tête**.\n\nLe travail humain est donc :\n\n- **conscient** : un projet précède l'acte\n- **appris** et transmis\n- **inventif** : il change d'une époque à l'autre\n- **outillé** : pour **Bergson**, l'homme est d'abord *homo faber*, fabricant\n- **social** : il suppose l'échange et la division des tâches\n\n## 4. Le travail transforme l'homme\n\nEn agissant sur la nature, l'homme développe des facultés qui dormaient en lui : attention, volonté, intelligence. Il ne produit pas seulement des objets : il **se** produit.\n\n## À retenir\n\n- L'animal exécute un instinct ; l'homme réalise un projet.\n- Le travail transforme la nature **et** celui qui travaille.",
+      "exercises": [
+        {
+          "title": "Travail ou non ?",
+          "statement": "a) Un oiseau fait son nid. b) Une fille aide au champ. c) Un élève prépare un exposé. d) Un castor construit un barrage.",
+          "hint": "Y a-t-il un projet conscient et appris ?",
+          "solution": "Travail au sens large : b), c). Activité instinctive : a), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'abeille et l'architecte",
+          "statement": "Explique la comparaison de Marx, puis applique-la à la couturière.",
+          "hint": "Où se trouve la robe avant d'exister ?",
+          "solution": "L'abeille réalise un plan qu'elle n'a pas choisi ; l'architecte conçoit avant de faire et peut modifier. La couturière voit la robe dans son esprit, dessine un patron, choisit le tissu ; si l'essai échoue, elle change son projet. Son travail est d'abord une pensée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La machine travaille-t-elle ?",
+          "statement": "Un robot soude mille pièces par jour. Travaille-t-il ? Réponds en quinze lignes.",
+          "hint": "Reprends les cinq caractères.",
+          "solution": "Il produit, il est efficace. Mais le projet est celui des ingénieurs ; il n'a ni conscience, ni but propre, ni fatigue, ni fierté. Il **fonctionne**. On peut nuancer avec les programmes qui apprennent : ils modifient leur conduite, mais le but reste fixé par des hommes. Le vrai problème est celui des travailleurs qu'il remplace.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Le travail : servitude, libération, accomplissement",
+      "theme": "La pratique et les fins",
+      "summary": "Trois conceptions du travail.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux tailleurs de pierre font le même geste. « Que fais-tu ? » Le premier répond : « Je casse des cailloux. » Le second : « Je bâtis une école. »\n\n## 1. Le travail comme servitude\n\n- **Dans la Bible**, après la faute, l'homme gagne son pain à la sueur de son front.\n- **Dans la Grèce antique**, le travail manuel est laissé surtout aux esclaves. **Aristote** place au-dessus la vie de réflexion et de citoyen.\n- **Marx** : dans l'usine capitaliste, le travail est **aliéné**. L'ouvrier est séparé :\n  - du **produit**, qui appartient à un autre\n  - de l'**acte**, réduit à un geste répété\n  - de **lui-même** : il ne se sent vivre qu'après le travail\n  - des **autres**, devenus des concurrents\n\nCe n'est pas le travail en soi que Marx condamne, mais ses **conditions**.\n\n## 2. Le travail comme libération\n\n- **de la nature** : par la technique, l'homme n'est plus à la merci de la faim et du froid\n- **Hegel**, dans la relation du maître et du serviteur : le maître jouit sans rien faire et devient **dépendant** ; le serviteur, en travaillant, apprend à maîtriser la chose et lui-même, et accède à la conscience de sa valeur\n- **sociale** : le salaire donne l'autonomie. Pour beaucoup de femmes, un revenu propre change la place dans la famille\n\n## 3. Le travail comme accomplissement\n\n- il développe les **talents**\n- il crée du **lien** : on se sent utile, reconnu\n- il donne un **sens** : on laisse une œuvre\n- il est une condition du **bien-être** : revenu, logement, soins\n\n**Voltaire** : il éloigne de nous l'ennui, le vice et le besoin.\n\n## 4. À quelles conditions ?\n\nLe même métier peut écraser ou élever. Il élève quand il y a :\n\n- **liberté** : un choix, une initiative\n- **justice** : un salaire décent, la sécurité\n- **sens** : comprendre à quoi l'on sert\n- **temps** : le repos et le loisir\n\nLe **travail des enfants** qui prive de l'école et de la santé n'accomplit personne : il vole un avenir.\n\n## À retenir\n\n- Aliénation (Marx), formation de soi (Hegel), accomplissement.\n- Ce n'est pas seulement le travail qui compte, mais ses conditions.",
+      "exercises": [
+        {
+          "title": "Quelle conception ?",
+          "statement": "a) « Avec mon premier salaire, j'ai loué ma chambre. » b) « Je ne suis qu'un numéro dans cette usine. » c) « Je suis fière de chaque enfant que j'ai aidé à naître », dit la sage-femme.",
+          "hint": "Servitude, libération, accomplissement.",
+          "solution": "a) Libération ; b) servitude, aliénation ; c) accomplissement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Hegel",
+          "statement": "Explique comment le serviteur peut devenir plus libre que le maître.",
+          "hint": "Que sait faire le maître ?",
+          "solution": "Le maître dépend du serviteur pour tout ; il ne transforme rien et n'apprend rien. Le serviteur doit retenir ses désirs, se discipliner et façonner la matière ; il voit dans l'œuvre la preuve de ses capacités. Il acquiert donc une maîtrise réelle, même s'il reste socialement dominé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Faut-il travailler pour être heureux ? » Rédige l'introduction et un plan détaillé avec trois auteurs.",
+          "hint": "Certains sont malheureux au travail, d'autres sans travail.",
+          "solution": "Problème : le travail coûte de la peine, et pourtant son absence rend malheureux. I. Il semble s'opposer au bonheur (peine ; Marx, aliénation ; Aristote, le loisir). II. Il en est une condition (Voltaire ; autonomie ; Hegel). III. Ce n'est pas tout travail, mais un travail choisi, juste et mesuré, joint au loisir et aux affections, qui rend heureux. Exemples précis exigés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le développement : avoir ou être ?",
+      "theme": "La pratique et les fins",
+      "summary": "Trois conceptions du développement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe pays A a des tours et des autoroutes, mais ses habitants ont peur de sortir le soir et ne se parlent plus. Le pays B est plus pauvre, mais on y vit entouré. Lequel est développé ?\n\n## 1. Le développement comme avoir\n\nOn le confond souvent avec la **croissance économique** : l'augmentation de la production, mesurée par le **PIB**.\n\n**Intérêt** : sans richesses, ni hôpitaux ni écoles.\n\n**Limites**\n\n- le PIB ne dit rien de la **répartition** : quelques-uns peuvent tout avoir\n- il compte comme positif ce qui répare un malheur : reconstruire après une inondation augmente la production\n- il ignore le travail domestique, la nature détruite, la solitude\n\n## 2. Le développement comme être\n\n**Gabriel Marcel** (1889-1973), *Être et avoir* (1935), distingue :\n\n- l'**avoir** : ce que je possède et peux perdre ; j'en deviens parfois l'esclave\n- l'**être** : ce que je suis, ma relation aux autres, ma présence, ma fidélité\n\nUne société n'est vraiment développée que si elle permet aux hommes d'**être** davantage : plus libres, plus instruits, plus fraternels.\n\n**Danger de l'autre côté** : dire aux pauvres « l'argent ne fait pas le bonheur » peut servir d'excuse à l'injustice. On ne peut guère « être » quand on a faim.\n\n## 3. Le développement humain\n\nL'économiste et philosophe indien **Amartya Sen** définit le développement comme l'extension des **libertés réelles** : pouvoir se soigner, étudier, participer, choisir sa vie.\n\nDepuis 1990, les Nations unies calculent l'**IDH** (indice de développement humain) : **santé** (espérance de vie), **éducation**, **niveau de vie**.\n\n## 4. Le développement durable\n\nLe rapport **Brundtland** (1987) le définit comme un développement qui répond aux besoins du présent sans empêcher les générations futures de répondre aux leurs.\n\n**Trois piliers** : économique, social, environnemental. On y ajoute souvent la **culture**.\n\nEn **2015**, les États membres de l'ONU ont adopté **17 objectifs de développement durable**.\n\n## 5. Développement et culture\n\nSe développer n'est pas copier. L'historien burkinabè **Joseph Ki-Zerbo** défendait un développement **endogène** : il part de soi, tout en restant ouvert. Il aimait rappeler que l'on ne développe pas un peuple : il **se** développe.\n\n## À retenir\n\n- Croissance : avoir plus. Développement : vivre mieux, ensemble et durablement.\n- L'avoir est un moyen, l'être est la fin.",
+      "exercises": [
+        {
+          "title": "Avoir ou être ?",
+          "statement": "a) Le nombre de voitures ; b) la confiance entre voisins ; c) le PIB ; d) la liberté de parler.",
+          "hint": "Posséder ou vivre ?",
+          "solution": "Avoir : a), c). Être : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Critiquer un chiffre",
+          "statement": "« Le PIB a augmenté de 6 %, donc les gens vivent mieux. » Donne trois raisons de douter.",
+          "hint": "Répartition, nature, ce qui n'est pas compté.",
+          "solution": "1) La richesse peut aller à une minorité. 2) La population a pu augmenter aussi vite. 3) La production a pu détruire des forêts ou polluer l'eau. Il faut regarder aussi la santé, l'école, les inégalités.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Être sans avoir ?",
+          "statement": "« L'essentiel est d'être, non d'avoir. » Explique et discute cette idée en vingt-cinq lignes.",
+          "hint": "Marcel, Sen, et la faim.",
+          "solution": "Explication : distinction de Marcel ; on peut posséder beaucoup et être vide. Discussion : sans un minimum d'avoir, la dignité est menacée ; Sen montre que les libertés demandent des moyens. Conclusion : l'avoir est nécessaire mais second ; il devient mauvais quand il se prend pour le but. Exemple précis attendu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,723 @@
+{
+  "course": {
+    "title": "Philosophie Tle",
+    "subjectCode": "PHILO",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale, commun aux séries A4, C et D, construit sur le programme officiel de philosophie (2024) : 23 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "De l'origine à la définition de la philosophie",
+      "theme": "L'homme et le monde",
+      "summary": "Mythe, raison, pensée collective, pensée critique.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Philosopher, c'est couper les cheveux en quatre. » Avant d'accepter ou de refuser cette phrase, il faut savoir de quoi l'on parle.\n\n## 1. Du *mythos* au *logos*\n\n**Pensée mythique** : récit sacré, collectif, transmis, auquel on **croit**. Il explique le monde par des volontés surnaturelles.\n\n**Pensée rationnelle** : au VIe siècle av. J.-C., à Milet, **Thalès**, **Anaximandre** et **Anaximène** cherchent dans la nature un principe unique et donnent des **raisons** que l'on peut discuter.\n\n**Une rupture à nuancer**\n\n- l'historien **Jean-Pierre Vernant** lie la naissance de la raison grecque à celle de la **cité** : la parole y devient débat public\n- les Grecs ont hérité de savoirs égyptiens et babyloniens\n- le mythe demeure chez Platon, comme image de la pensée\n\n## 2. Essais de définition\n\n- **étymologie** : amour de la sagesse. **Pythagore** : l'homme cherche ce que seul le dieu possède.\n- **savoir des principes** : Aristote\n- **art de vivre** : épicuriens, stoïciens\n- **critique** : Kant demande à la raison d'examiner ses propres pouvoirs\n- **création de concepts** : **Gilles Deleuze**\n\nAucune ne suffit : la philosophie est une **activité** qui s'interroge sur elle-même.\n\n## 3. Pensée collective ou pensée critique ?\n\n**L'ethnophilosophie** (Tempels, Kagame) voit une philosophie implicite dans la langue, les mythes et les coutumes d'un peuple.\n\n**Ses critiques**\n\n- **Hountondji** : une philosophie sans philosophes est un mythe ; il refuse l'idée d'un peuple unanime\n- **Towa** : la philosophie commence quand on ose soumettre l'absolu lui-même à l'examen\n\n**Bilan** : l'ethnophilosophie a contribué à la **décolonisation des mentalités** en montrant que l'Afrique pense ; ses critiques ont continué cette libération en demandant à chacun de penser **par lui-même**.\n\n## 4. L'étonnement\n\nPour **Platon** et **Aristote**, la philosophie naît de l'**étonnement** : voir comme étrange ce qui paraissait normal. **Bertrand Russell** ajoute que sa valeur tient à son incertitude même : elle nous délivre de la tyrannie de l'habitude.\n\n## À retenir\n\n- Croire à un récit, ou demander des raisons.\n- Philosophie : recherche, personnelle et critique.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Le philosophe possède la sagesse. b) Pour Hountondji, tout un peuple peut partager une même philosophie sans le savoir. c) La philosophie naît de l'étonnement.",
+          "hint": "Étymologie, critique de l'unanimité.",
+          "solution": "a) Faux : il la cherche. b) Faux : c'est la thèse qu'il combat. c) Vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare la réponse du mythe et celle de Thalès à la question « D'où vient le monde ? » : deux différences, une ressemblance.",
+          "hint": "Auteur, preuve, unité.",
+          "solution": "Différences : volontés divines ou principe naturel ; récit à croire ou affirmation à discuter. Ressemblance : tous deux cherchent une origine unique derrière la diversité des choses.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Y a-t-il une philosophie dans les proverbes ? » Introduction et plan détaillé.",
+          "hint": "Sagesse, matière, examen.",
+          "solution": "Problème : le proverbe exprime une pensée profonde, mais s'impose sans se justifier. I. Oui : vision de l'homme et du monde (ethnophilosophie). II. Non : il affirme sans démontrer, et deux proverbes se contredisent souvent ; Towa, Hountondji. III. Il est matière à philosopher dès qu'on l'interroge (sages d'Odera Oruka). Exemple : opposer un proverbe sur la prudence à un proverbe sur l'audace.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Objet et méthodes de la philosophie",
+      "theme": "L'homme et le monde",
+      "summary": "Sensation, maïeutique et doute méthodique.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPlonge un bâton dans l'eau : il paraît brisé. Touche-le : il est droit. Lequel de tes sens dit la vérité ?\n\n## 1. L'objet de la philosophie\n\nElle n'a pas d'objet réservé. Elle interroge :\n\n- l'**être** (métaphysique)\n- le **connaître** (théorie de la connaissance)\n- l'**agir** (morale, politique)\n- le **créer** (esthétique)\n\nKant rassemble tout cela : que puis-je savoir ? que dois-je faire ? que m'est-il permis d'espérer ? et finalement : **qu'est-ce que l'homme ?**\n\n## 2. Les sens suffisent-ils ?\n\n**Le sensualisme** : toute connaissance vient des **sensations**. **Protagoras** disait que l'homme est la mesure de toute chose : le vent est froid pour celui qui a froid. **Condillac**, au XVIIIe siècle, imagine une statue qui recevrait l'un après l'autre les cinq sens.\n\n**L'empirisme** : pour **Locke**, l'esprit est d'abord comme une page blanche.\n\n**Limites** : la sensation est **subjective** (elle varie), **trompeuse** (le bâton) et **particulière** (elle ne donne jamais une loi générale).\n\nDans l'**allégorie de la caverne** (*République*, VII), Platon montre des prisonniers qui prennent des **ombres** pour la réalité. Sortir demande un effort douloureux.\n\n## 3. La maïeutique\n\n**Socrate** interroge. L'**ironie** montre à l'autre qu'il ne sait pas ; la **maïeutique** l'aide à découvrir par lui-même. Dans le *Ménon*, un jeune esclave sans instruction trouve comment doubler un carré, guidé par des questions.\n\n**Ce que cela suppose** : la vérité ne se verse pas dans l'esprit comme l'eau dans une jarre ; il faut la **reconnaître** soi-même.\n\n## 4. Le doute méthodique\n\n**Descartes**, *Discours de la méthode* (1637), *Méditations* (1641) :\n\n1. mes **sens** me trompent parfois\n2. je peux confondre **rêve** et veille\n3. un **malin génie** pourrait même me tromper en mathématiques\n\nMais pour être trompé, il faut que je **pense**, donc que je sois. Le *cogito* est la première certitude.\n\n**Quatre règles** : n'accepter que l'**évident** ; **diviser** les difficultés ; aller du **simple** au complexe ; tout **vérifier**.\n\n**Ce doute** est volontaire, provisoire et général. Il diffère du doute **sceptique**, qui ne vise aucune certitude.\n\n## 5. Conclusion\n\nLes sens fournissent des informations ; la **réflexion** en fait des connaissances.\n\n## À retenir\n\n- Sensualisme : tout vient des sens ; limite : subjectivité.\n- Maïeutique et doute méthodique : penser par soi-même pour atteindre le vrai.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "a) La page blanche ; b) la statue ; c) le malin génie ; d) la caverne ; e) l'homme mesure de toute chose.",
+          "hint": "Cinq auteurs.",
+          "solution": "a) Locke ; b) Condillac ; c) Descartes ; d) Platon ; e) Protagoras.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bâton brisé",
+          "statement": "Montre, à partir du bâton dans l'eau, ce qu'apportent les sens et ce qu'apporte la raison.",
+          "hint": "Qui corrige qui ?",
+          "solution": "La vue donne une apparence, le toucher en donne une autre ; ils se contredisent. Seule la raison peut trancher et expliquer, par la réfraction de la lumière. On notera que les sens ne « mentent » pas : c'est le jugement trop rapide qui se trompe.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Doute et action",
+          "statement": "« Celui qui doute de tout ne peut plus agir. » Discute en t'appuyant sur Descartes.",
+          "hint": "Que fait-il en attendant la vérité ?",
+          "solution": "Le doute illimité paralyse ; mais Descartes limite le sien à la recherche du vrai et se donne une **morale provisoire** : suivre les lois et coutumes de son pays, être ferme dans ses décisions, changer ses désirs plutôt que l'ordre du monde. Comme le voyageur perdu en forêt, mieux vaut marcher droit que tourner en rond. Le doute éclaire l'action, il ne la remplace pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Philosophie, science, littérature, religion",
+      "theme": "L'homme et le monde",
+      "summary": "Le statut de la philosophie et son utilité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« À quoi sert la philosophie ? » On ne demande jamais : à quoi sert l'amitié ? Que cache la question « à quoi ça sert » ?\n\n## 1. Philosophie et science\n\n**Une origine commune** : Thalès, Aristote, Descartes, Leibniz étaient à la fois savants et philosophes. Puis les sciences se sont séparées une à une.\n\n**Différences**\n\n- objet : une partie du réel / le sens de l'ensemble\n- méthode : expérience, mesure / argument, analyse des concepts\n- résultats : cumulés / toujours repris\n\n**Rapport** : la science produit des moyens, la philosophie interroge les fins. L'épistémologie réfléchit sur la science elle-même.\n\n**Hegel** compare la philosophie à la chouette de **Minerve**, qui ne prend son vol qu'au crépuscule : elle pense après coup ce qui s'est fait.\n\n## 2. Philosophie et littérature\n\n- **concept** contre **image**\n- la littérature fait **vivre** une question, la philosophie l'**analyse**\n- elles se croisent : dialogues de Platon, contes de Voltaire, romans de Sartre et de Camus ; *L'Aventure ambiguë* de **Cheikh Hamidou Kane** met en scène le conflit entre deux façons de penser\n\n## 3. Philosophie et religion\n\n- **foi** et révélation / **raison** et examen\n- **accord possible** : pour Thomas d'Aquin et Averroès, la vérité ne peut contredire la vérité\n- **critique** : pour **Marx**, la religion est un « opium » qui endort la souffrance ; pour **Kierkegaard**, la foi dépasse la raison par un saut\n\nOn peut être croyant et philosophe, si l'on accepte que les raisons soient discutées.\n\n## 4. L'apparente inutilité\n\n**L'objection** : elle ne produit rien, ne rend pas riche, ne donne pas de certitude.\n\n**Réponses**\n\n- l'**utile** est toujours utile **à** autre chose ; il faut bien des biens qui valent pour eux-mêmes\n- celui qui dit « il ne faut pas philosopher » doit donner ses raisons : il philosophe déjà\n- pour Descartes, vivre sans philosopher, c'est garder les yeux **fermés** sans chercher à les ouvrir\n\n## 5. Ses services à la société\n\n- **développement** : discuter des buts, critiquer la corruption, former des esprits capables d'initiative\n- **citoyenneté** : écouter, argumenter, douter de ses certitudes ; c'est un rempart contre l'**intolérance** et l'**extrémisme violent**\n- **mentalités** : l'ethnophilosophie et ses critiques ont aidé à sortir du complexe d'infériorité\n\n## À retenir\n\n- La philosophie n'est ni une science, ni une foi, ni un roman ; elle dialogue avec les trois.\n- « Inutile » comme moyen, précieuse comme éveil.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "a) « Le cœur bat environ 70 fois par minute au repos. » b) « L'âme est immortelle, dit le Livre. » c) « Que vaut une vie sans liberté ? » d) « Samba regarda la nuit et eut peur de ses pensées. »",
+          "hint": "Quatre domaines.",
+          "solution": "a) Science ; b) religion ; c) philosophie ; d) littérature.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chouette de Minerve",
+          "statement": "Explique l'image de Hegel. Es-tu d'accord ?",
+          "hint": "Peut-on penser avant d'agir ?",
+          "solution": "La chouette vole le soir : la philosophie comprend une époque quand elle s'achève. Objection : elle peut aussi préparer l'avenir, comme les Lumières avant la Déclaration de 1789. On peut dire qu'elle comprend le passé pour rendre possible un avenir choisi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La philosophie est-elle un luxe pour un pays pauvre ? » Introduction et plan détaillé.",
+          "hint": "D'abord manger ?",
+          "solution": "Problème : les besoins urgents semblent passer avant la réflexion, mais agir sans réfléchir peut aggraver la pauvreté. I. Un luxe : priorité à la nourriture, à la santé. II. Une nécessité : choisir ses buts, résister à la manipulation, à la corruption, à l'extrémisme. III. Un luxe si elle répète des doctrines ; un besoin vital si elle part des problèmes réels (Towa, Hountondji).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La dissertation au bac : analyser et introduire",
+      "theme": "Les méthodologies",
+      "summary": "Réussir le début du devoir.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQuatre heures. Une phrase au tableau. Les meilleurs ne commencent pas à écrire : ils passent presque une heure au brouillon.\n\n## 1. Gérer son temps (épreuve de 4 heures)\n\n- **1 h** : analyse et plan détaillé\n- **20 min** : introduction et conclusion au brouillon\n- **2 h 15** : rédaction\n- **25 min** : relecture\n\nAdapte ces durées à celles de ton épreuve.\n\n## 2. L'analyse\n\nSujet : *La conscience fait-elle de nous des êtres libres ?*\n\n**Notions**\n\n- *conscience* : savoir de soi et du monde ; aussi, juge du bien et du mal\n- *libres* : sans contrainte ? capables de choisir ? maîtres de nous-mêmes ?\n\n**Forme** : *fait-elle de nous* : est-elle la **cause** de la liberté ? suffit-elle ?\n\n**Opinion courante** : oui, l'animal obéit à l'instinct, l'homme réfléchit.\n\n**Paradoxe** : avoir conscience de ses chaînes ne les brise pas ; on peut même se **croire** libre par ignorance (Spinoza).\n\n**Problème** : la conscience nous donne-t-elle la liberté, ou seulement l'illusion de l'avoir ?\n\n## 3. Les types de libellé\n\n- *Est-ce que… ?* : dialectique\n- *Qu'est-ce que… ?*, *Pourquoi… ?* : progressif\n- *X et Y* : comparatif\n- *Citation + expliquez et discutez* : dégager la thèse, puis la discuter\n- *Peut-on dire que… ?* : a-t-on **raison** de le dire ?\n\n## 4. L'introduction rédigée\n\n> Un somnambule qui casse une vitre n'est pas puni comme un voleur : il ne savait pas ce qu'il faisait. Nous lions donc spontanément conscience et liberté. Mais la conscience fait-elle de nous des êtres libres ? Être conscient, c'est savoir ce que l'on fait et pouvoir le juger ; être libre, c'est être l'auteur de ses actes. La première semble donner la seconde, puisqu'elle nous permet de prendre du recul sur nos désirs. Pourtant, je peux connaître parfaitement ma peur et trembler quand même ; je peux aussi me croire libre parce que j'ignore ce qui me pousse. La conscience est-elle la source de notre liberté, ou le lieu de son illusion ? Nous verrons en quoi elle nous arrache au déterminisme, puis pourquoi elle peut nous tromper, avant de montrer que la liberté est peut-être la tâche, et non le cadeau, de la conscience.\n\n## 5. Les défauts qui coûtent cher\n\nHors-sujet ; cours récité ; questions en rafale sans lien ; problème absent ; « Nous allons parler de… ».\n\n## À retenir\n\n- Le temps de l'analyse n'est jamais perdu.\n- L'introduction fait **naître** le problème sous les yeux du lecteur.",
+      "exercises": [
+        {
+          "title": "Quel plan ?",
+          "statement": "a) « Logique et mathématiques » ; b) « Qu'est-ce qu'un esprit scientifique ? » ; c) « Sommes-nous responsables de ce que nous ignorons ? »",
+          "hint": "Partie 3.",
+          "solution": "a) Comparatif ; b) progressif ; c) dialectique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le présupposé",
+          "statement": "Trouve le présupposé : a) « Pourquoi l'homme a-t-il besoin de l'État ? » b) « Comment se libérer de ses désirs ? »",
+          "hint": "Que tient-on déjà pour vrai ?",
+          "solution": "a) Que l'homme a besoin de l'État : on peut le discuter. b) Que les désirs nous enchaînent et qu'il faut s'en libérer : certains désirs peuvent au contraire nous faire grandir.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une introduction",
+          "statement": "Rédige l'introduction du sujet : « Suis-je responsable de ce que je suis ? »",
+          "hint": "Hérédité, éducation, choix.",
+          "solution": "On vérifie : accroche concrète ; distinction entre ce que je *fais* et ce que je *suis* ; paradoxe (je n'ai choisi ni mon corps ni ma famille, et pourtant je dis « je ») ; problème clair ; annonce de trois étapes liées ; pas de réponse prématurée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La dissertation au bac : un devoir corrigé",
+      "theme": "Les méthodologies",
+      "summary": "Plan, corps du devoir et conclusion.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nOn apprend beaucoup en regardant un maçon travailler. Voici un devoir en construction, commenté.\n\n## 1. Le plan détaillé\n\n*La conscience fait-elle de nous des êtres libres ?*\n\n**I. La conscience nous arrache au déterminisme naturel**\n\n1. Elle met à **distance** : je peux dire non à un désir\n2. Elle permet le **projet** : imaginer plusieurs avenirs\n3. Elle est **juge** : la conscience morale me rend responsable (Rousseau)\n\n**II. Mais elle peut n'être qu'une illusion de liberté**\n\n1. **Spinoza** : les hommes se croient libres parce qu'ils ignorent les causes de leurs désirs\n2. **Freud** : l'essentiel de la vie psychique échappe à la conscience\n3. **Marx** : notre manière de penser dépend de notre condition sociale\n\n**III. La liberté est une tâche de la conscience**\n\n1. Connaître ce qui me détermine me donne une prise sur lui\n2. **Sartre** : même devant une situation que je n'ai pas choisie, je choisis mon attitude\n3. Cette conquête passe par **autrui** : le dialogue, l'éducation\n\n## 2. Un paragraphe rédigé (II, 1)\n\n> Se sentir libre n'est pas l'être. Spinoza imagine une pierre lancée qui prendrait conscience de son mouvement : elle croirait voler parce qu'elle le veut. Ainsi, l'enfant croit désirer librement le lait et l'homme en colère vouloir librement la vengeance ; ils connaissent leur désir, mais non ses causes. De même, celui qui achète un téléphone neuf croit choisir, quand cent publicités ont choisi pour lui. La conscience éclaire donc nos désirs sans en montrer la source : loin de prouver la liberté, elle peut en fabriquer l'illusion.\n\n**Pourquoi ce paragraphe réussit** : une idée ; un auteur **expliqué** ; deux exemples ; une conclusion liée au sujet.\n\n## 3. Une transition\n\n> Si la conscience se trompe sur elle-même, faut-il renoncer à la liberté ? Mais en découvrant cette illusion, Spinoza et Freud nous ont rendus plus lucides. N'est-ce pas déjà un pas vers la liberté ?\n\n## 4. La conclusion\n\n> La conscience nous distingue de la chose et nous rend capables de choisir ; mais elle ignore d'abord les forces qui la traversent. Elle ne fait donc pas de nous des êtres libres comme on reçoit un cadeau : elle nous rend capables de le **devenir**, par un effort de lucidité jamais achevé. La question serait alors de savoir si l'on peut se libérer seul.\n\n## À retenir\n\n- La partie III doit utiliser I **et** II.\n- Un auteur expliqué vaut mieux que cinq noms cités.",
+      "exercises": [
+        {
+          "title": "Relier",
+          "statement": "Dans le plan, quel auteur dit : a) nos pensées dépendent de notre condition sociale ; b) nous ignorons les causes de nos désirs ; c) je choisis toujours mon attitude ?",
+          "hint": "II et III.",
+          "solution": "a) Marx ; b) Spinoza ; c) Sartre.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rédiger un paragraphe",
+          "statement": "Rédige le paragraphe I, 1 : la conscience met à distance le désir.",
+          "hint": "Un jeûneur, un sportif, un élève.",
+          "solution": "Exemple : « Avoir conscience d'un désir, c'est déjà ne plus se confondre avec lui. L'animal affamé se jette sur la nourriture ; celui qui jeûne sent la même faim, mais il la regarde et décide d'attendre. Entre la tendance et l'acte, la conscience ouvre un espace. C'est dans cet espace que le choix devient possible. » On peut y joindre une référence.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un plan complet",
+          "statement": "Fais le plan détaillé de « Suis-je responsable de ce que je suis ? » : trois parties, trois sous-parties, auteurs et exemples, transitions.",
+          "hint": "Sartre d'un côté, déterminisme de l'autre.",
+          "solution": "I. Non : je n'ai choisi ni mon corps, ni ma langue, ni ma famille ; Freud ; Marx. Transition : si rien ne dépend de moi, peut-on encore louer ou blâmer ? II. Oui : on devient ce que l'on fait ; Sartre : l'homme est la somme de ses actes. Transition : cette responsabilité est-elle la même pour tous ? III. Je suis responsable de ce que je **fais** de ce qu'on a fait de moi, selon mes moyens réels ; la société partage cette responsabilité. Tout autre plan cohérent est accepté.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Conscience psychologique et conscience morale",
+      "theme": "L'homme et le monde",
+      "summary": "Savoir et juger.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Il a perdu conscience. » « Il a mauvaise conscience. » Le même mot, au dispensaire et au tribunal.\n\n## 1. Définitions\n\n*Conscience* vient du latin *cum scientia* : **avec savoir**. Savoir accompagné de lui-même : je vois, **et** je sais que je vois.\n\n*Inconscient*\n\n- **adjectif** : privé de conscience (évanoui) ; ou étourdi\n- **nom** : pour Freud, partie du psychisme qui échappe à la conscience et agit sur elle\n\n## 2. La conscience psychologique\n\nC'est la connaissance plus ou moins claire que l'homme a de ses états, de ses actes et du monde.\n\n**Deux degrés**\n\n- **spontanée** (immédiate) : je lis\n- **réfléchie** : je sais que je lis, et je pense à moi en train de lire\n\n**Caractères**\n\n- **personnelle** : personne ne sent ma douleur à ma place\n- **continue** : elle relie passé, présent et avenir\n- **sélective** : elle éclaire une chose et laisse les autres dans l'ombre\n- **intentionnelle** : elle est toujours conscience **de** quelque chose\n\n## 3. La conscience morale\n\nC'est la capacité de **juger** le bien et le mal, en soi et chez les autres.\n\n- **avant** l'acte : elle conseille ou interdit\n- **pendant** : elle accompagne\n- **après** : satisfaction, remords\n\n**D'où vient-elle ?**\n\n- **innée** : **Rousseau** l'appelle un « instinct divin », voix du cœur présente en chaque homme (*Émile*)\n- **sociale** : pour **Durkheim**, quand notre conscience parle, c'est la société qui parle en nous\n- **rationnelle** : pour **Kant**, la loi morale vient de la raison\n- **intériorisation des parents** : pour **Freud**, le *surmoi*\n\n**Difficulté** : si elle était parfaite et innée, d'où viendraient des consciences tranquilles au milieu du crime ? Elle doit donc être **éduquée**.\n\n## 4. Leur rapport\n\nLa conscience morale **suppose** la conscience psychologique : le somnambule n'est pas coupable. Mais savoir n'est pas encore bien juger : l'escroc est parfaitement lucide.\n\n## À retenir\n\n- Psychologique : témoin. Morale : juge.\n- Pas de responsabilité sans conscience.",
+      "exercises": [
+        {
+          "title": "Laquelle ?",
+          "statement": "a) « Je sens que je rougis. » b) « Je n'aurais pas dû le dénoncer. » c) « Il est revenu à lui après sa chute. » d) « Ma conscience me l'interdit. »",
+          "hint": "Témoin ou juge ?",
+          "solution": "Psychologique : a), c). Morale : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le remords",
+          "statement": "Que révèle le remords sur l'homme ? Réponds en six lignes.",
+          "hint": "Pouvait-il agir autrement ?",
+          "solution": "Il montre que l'homme se dédouble : il est à la fois l'accusé et le juge. Il suppose la mémoire (je suis le même qu'hier), une idée du bien et le sentiment d'avoir pu agir autrement, donc la liberté. Il peut conduire à réparer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Peut-on se fier à sa conscience ? » Introduction et plan.",
+          "hint": "Connaissance de soi et jugement moral.",
+          "solution": "Problème : elle est notre seul témoin intime, mais elle peut se tromper sur les faits comme sur le bien. I. On s'y fie : évidence de soi (Descartes), voix intérieure (Rousseau). II. Elle trompe : illusion, inconscient (Freud), préjugés de la société (Durkheim). III. Une confiance éclairée : la former par la raison, le dialogue, le regard d'autrui.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les conceptions de la conscience",
+      "theme": "L'homme et le monde",
+      "summary": "Descartes, Husserl, Bergson, Janet.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTa conscience est-elle une lampe, un fleuve, un gouvernail ? Chaque philosophe a choisi son image.\n\n## 1. Descartes : la conscience, essence de l'homme\n\n*« Je pense, donc je suis. »* Après avoir douté de tout, Descartes trouve une certitude : l'existence de sa pensée.\n\n- l'homme est une **substance pensante** unie à un corps : c'est le **dualisme**\n- *penser*, c'est tout ce dont nous avons conscience : douter, vouloir, sentir\n- donc **toute** pensée est consciente : une pensée inconsciente serait contradictoire\n\n**Difficulté** : comment l'âme immatérielle agit-elle sur le corps ?\n\n## 2. Husserl : la conscience est visée\n\n**Edmund Husserl** (1859-1938), fondateur de la **phénoménologie**.\n\n*Toute conscience est conscience de quelque chose* : c'est l'**intentionnalité**.\n\n- la conscience n'est pas une boîte qui contient des images : elle est un **mouvement vers** le monde\n- je peux viser la même mangue en la voyant, en l'imaginant, en m'en souvenant : trois manières d'être conscient\n\n## 3. Bergson : la conscience est mémoire et choix\n\n**Henri Bergson** (1859-1941).\n\n- la conscience est d'abord **mémoire** : elle garde le passé et anticipe l'avenir ; elle est comme un **pont** entre les deux\n- elle est liée au **choix** : elle s'éveille quand nous hésitons, elle s'endort quand l'acte devient automatique. *Le débutant pense à chaque geste du vélo ; le cycliste habile pense à autre chose.*\n- la vie intérieure est **durée** : un écoulement continu, non une suite d'instants séparés\n\n## 4. Pierre Janet : la conscience est synthèse\n\n**Pierre Janet** (1859-1947), philosophe et médecin.\n\n- la conscience **rassemble** nos sensations et souvenirs en une personne\n- quand cette force de synthèse faiblit, certains éléments se détachent et agissent à part : il parle de **subconscient** et d'automatismes\n\nJanet ouvre ainsi, avant Freud et autrement que lui, la question de ce qui nous échappe.\n\n## 5. Bilan\n\n- **Descartes** : transparence à soi\n- **Husserl** : ouverture au monde\n- **Bergson** : durée, mémoire, choix\n- **Janet** : synthèse, plus ou moins forte\n\n## À retenir\n\n- Pour la conception classique, psychisme = conscience.\n- L'inconscient va contester cette égalité.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "a) Intentionnalité ; b) substance pensante ; c) pont entre passé et avenir ; d) synthèse.",
+          "hint": "Quatre auteurs.",
+          "solution": "a) Husserl ; b) Descartes ; c) Bergson ; d) Janet.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bergson et l'habitude",
+          "statement": "Explique, avec l'exemple de l'apprentissage du clavier ou du vélo, le lien entre conscience et choix.",
+          "hint": "Quand la conscience se rallume-t-elle ?",
+          "solution": "Au début, chaque geste demande une décision : la conscience est vive. Avec l'habitude, le corps agit seul et la conscience se retire. Un obstacle soudain la réveille, car il faut choisir de nouveau. Elle est donc proportionnelle à la nécessité de choisir.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter Descartes",
+          "statement": "« Toute pensée est consciente. » Expose la thèse de Descartes, puis deux objections, et conclus.",
+          "hint": "Leibniz, Janet, Freud.",
+          "solution": "Thèse : penser, c'est s'apercevoir que l'on pense. Objections : Leibniz et les « petites perceptions » (je n'entends pas chaque vague, mais seulement le bruit de la mer) ; les automatismes de Janet, les actes manqués de Freud. Conclusion possible : la conscience reste le point de départ de toute recherche sur soi, mais elle ne couvre pas tout le psychisme. On peut aussi défendre Descartes avec Alain.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "L'inconscient, avant et avec Freud",
+      "theme": "L'homme et le monde",
+      "summary": "Une partie de nous-mêmes nous échappe.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTu voulais dire « Bienvenue », et tu dis « Bon voyage » à un visiteur que tu n'aimes guère. Simple erreur ? Freud sourirait.\n\n## 1. Avant Freud\n\n- **Leibniz** (1646-1716) : les **petites perceptions**, trop faibles pour être remarquées, agissent sur nous\n- **Schopenhauer** (1788-1860) : une **volonté** aveugle nous pousse\n- **Nietzsche** (1844-1900) : la conscience n'est qu'une surface\n- **Janet** : le subconscient\n\nCes auteurs parlent surtout de ce qui est **moins** conscient. Freud décrit un inconscient **actif**, séparé de la conscience par une barrière.\n\n## 2. L'hypothèse de Freud\n\n**Sigmund Freud** (1856-1939), médecin de Vienne, fonde la **psychanalyse**. Il soigne des malades dont les symptômes n'ont pas de cause corporelle visible.\n\n**Son idée** : des désirs ou des souvenirs insupportables sont **refoulés**. Ils ne disparaissent pas ; ils reviennent **déguisés**.\n\n**Les signes**\n\n- **rêves** : accomplissement déguisé d'un désir ; il distingue contenu apparent et contenu caché\n- **actes manqués** et **lapsus**\n- **symptômes** névrotiques\n\n**La cure** : le patient dit librement tout ce qui lui vient à l'esprit (association libre).\n\n## 3. La théorie de la personnalité\n\n**Première description** : inconscient, préconscient, conscient.\n\n**Seconde** (1923) :\n\n![Les trois instances de la personnalité selon Freud](/cours/philosophie-tle/freud.svg)\n\n- le **ça** : réservoir des pulsions ; il veut le **plaisir** tout de suite\n- le **surmoi** : interdits et idéaux reçus des parents et de la société\n- le **moi** : il cherche un **compromis** entre le ça, le surmoi et la réalité\n\nFreud écrit que le moi *n'est pas maître dans sa propre maison*. Il compare cette blessure d'orgueil à celles infligées par Copernic et Darwin.\n\n## 4. La théorie de la sexualité\n\nFreud donne à ce mot un sens **très large** : une énergie, la **libido**, qui recherche le plaisir et l'attachement, et qui prend des formes différentes dès l'enfance.\n\n- il décrit plusieurs **stades** du développement\n- le **complexe d'Œdipe** : vers 3 à 5 ans, l'enfant éprouve un attachement exclusif pour un parent et une rivalité envers l'autre ; il en sort en s'**identifiant** à ses parents\n\nCette théorie a beaucoup choqué, et elle est **très discutée** aujourd'hui, notamment parce qu'elle généralise à partir de quelques cas.\n\n## 5. Conséquences\n\n- nos conduites ont un **sens** même quand elles paraissent absurdes\n- la frontière entre malade et bien portant n'est pas nette\n- se connaître demande l'aide d'un **autre**\n\n## À retenir\n\n- Refoulement : ce qui est chassé revient déguisé.\n- Ça : pulsions ; surmoi : interdits ; moi : compromis.",
+      "exercises": [
+        {
+          "title": "Ça, moi ou surmoi ?",
+          "statement": "a) « Je veux ce gâteau, maintenant ! » b) « Voler est honteux. » c) « Je vais en demander un après le repas. »",
+          "hint": "Plaisir, interdit, compromis.",
+          "solution": "a) Ça ; b) surmoi ; c) moi.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'acte manqué",
+          "statement": "Koffi oublie trois fois un rendez-vous qu'il redoute. Donne l'explication de Freud, puis une explication plus simple. Comment choisir ?",
+          "hint": "Un oubli prouve-t-il un désir ?",
+          "solution": "Freud : l'oubli réalise le désir inconscient d'éviter le rendez-vous. Explication simple : fatigue, distraction. La répétition rend la première plausible, mais ne la prouve pas ; il faudrait d'autres indices et la parole de Koffi. Interpréter n'est pas démontrer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conscience humiliée ?",
+          "statement": "Pourquoi Freud parle-t-il d'une blessure pour l'orgueil humain ? Cette découverte rend-elle l'homme moins libre ? Vingt lignes.",
+          "hint": "Copernic, Darwin, Freud.",
+          "solution": "Copernic : la Terre n'est pas le centre ; Darwin : l'homme vient du monde animal ; Freud : il n'est pas maître chez lui. Moins libre ? Oui en apparence, car il est poussé par ce qu'il ignore ; mais le but de la cure est de rendre conscient ce qui ne l'était pas, donc d'augmenter la liberté. Conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'inconscient en débat",
+      "theme": "L'homme et le monde",
+      "summary": "Adler, Jung, Alain, Sartre et Popper.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Ce n'est pas moi, c'est mon inconscient ! » Un juge accepterait-il cette défense ?\n\n## 1. Les disciples qui s'éloignent\n\n**Alfred Adler** (1870-1937)\n\n- le moteur principal n'est pas la sexualité, mais le **sentiment d'infériorité** et le désir de le **compenser**\n- exemple souvent cité : l'orateur grec Démosthène, qui bégayait, dit-on, et devint le plus grand\n\n**Carl Gustav Jung** (1875-1961)\n\n- la libido est une énergie générale\n- sous l'inconscient personnel, il suppose un **inconscient collectif**, peuplé d'**archétypes** : la mère, le héros, le sage, présents dans les mythes de nombreux peuples\n\n## 2. Les critiques philosophiques\n\n**Alain** (Émile-Auguste Chartier, 1868-1951)\n\n- l'erreur est de faire de l'inconscient un **autre moi** caché, un petit personnage qui penserait à ma place\n- penser est toujours un acte du **sujet** ; ce qui m'échappe est l'effet du **corps**\n- danger **moral** : se chercher des excuses\n\n**Jean-Paul Sartre** (1905-1980)\n\n- pour refouler, il faut **savoir** ce que l'on refoule : la « censure » serait donc consciente\n- ce que Freud nomme inconscient est de la **mauvaise foi** : se mentir à soi-même pour fuir sa liberté\n\nBien avant eux, **Montaigne** décrivait déjà un homme changeant et obscur à lui-même, mais il invitait à s'étudier par la réflexion, non à se décharger sur un autre.\n\n## 3. La critique scientifique\n\n**Karl Popper** : une théorie scientifique doit pouvoir être **réfutée**. Or, si le patient accepte l'interprétation, elle est confirmée ; s'il la refuse, il « résiste », et elle est encore confirmée. La psychanalyse ne serait donc pas une science.\n\n## 4. Que garder ?\n\n- Freud lui-même présente l'inconscient comme une **hypothèse** nécessaire pour comprendre des faits qui, sinon, n'auraient pas de sens\n- la psychologie actuelle étudie de nombreux processus **non conscients** (attention, mémoire, habitudes), souvent différents de ceux de Freud\n- **morale** : l'inconscient peut **expliquer**, il ne supprime pas la responsabilité ; se connaître devient un devoir\n\n## À retenir\n\n- Adler : infériorité et compensation. Jung : inconscient collectif.\n- Alain, Sartre : refus de l'excuse. Popper : théorie irréfutable.",
+      "exercises": [
+        {
+          "title": "Qui critique ainsi ?",
+          "statement": "a) « C'est de la mauvaise foi. » b) « On ne peut jamais prouver que c'est faux. » c) « N'en faites pas un autre moi. »",
+          "hint": "Trois auteurs.",
+          "solution": "a) Sartre ; b) Popper ; c) Alain.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'objection de Popper",
+          "statement": "Explique-la avec l'exemple d'un thérapeute qui dit : « Vous m'en voulez, et si vous le niez, c'est que vous résistez. »",
+          "hint": "Que devrait répondre le patient pour avoir raison ?",
+          "solution": "Quelle que soit la réponse, oui ou non, l'interprétation est maintenue : aucun fait ne peut la démentir. Une affirmation qui ne court aucun risque ne nous apprend rien de sûr. On peut répondre que la cure vise un sens et un soulagement plutôt qu'une loi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'idée d'inconscient exclut-elle l'idée de responsabilité ? » Introduction et plan.",
+          "hint": "Expliquer, excuser.",
+          "solution": "Problème : répondre de ses actes suppose d'en être l'auteur ; or l'inconscient agirait en nous sans nous. I. Elle semble l'exclure : le moi n'est pas maître. II. L'inconscient ne doit pas servir d'excuse : Alain, Sartre. III. Il déplace la responsabilité : je ne suis pas coupable de mes désirs, mais je réponds de ce que j'en fais et de l'effort pour me connaître ; le droit tient d'ailleurs compte du trouble mental.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le commentaire : critique interne et critique externe",
+      "theme": "Les méthodologies",
+      "summary": "La méthode du baccalauréat.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn bon inspecteur examine d'abord si le récit du témoin **se tient**. Ensuite seulement, il le compare aux **autres** témoignages.\n\n## 1. Le plan attendu\n\n1. **Introduction**\n2. **Étude ordonnée** : expliquer\n3. **Intérêt philosophique**\n   - **critique interne**\n   - **critique externe**\n4. **Conclusion**\n\n## 2. L'étude ordonnée\n\nSuivre les mouvements ; pour chacun : idée principale, concepts, arguments, exemples, connecteurs, **lien avec la thèse**, puis transition vers le suivant.\n\n## 3. La critique interne\n\nOn juge le texte **de l'intérieur**, sans autre auteur.\n\n- quelle est l'**intention** de l'auteur ? Sa démarche y répond-elle ?\n- les arguments sont-ils **solides** ? les exemples probants ?\n- le raisonnement est-il **cohérent** ? n'y a-t-il pas de contradiction ?\n\n> L'auteur veut prouver que la force ne fonde aucun droit. Sa démarche est bien choisie : il montre que cette idée se détruit elle-même. L'argument est fort, car il n'a besoin d'aucun exemple extérieur. On peut seulement regretter qu'il ne dise pas comment un droit sans force serait respecté.\n\n## 4. La critique externe\n\nOn confronte la thèse à **d'autres** positions.\n\n- auteurs qui la **soutiennent**\n- auteurs qui la **limitent** ou la contredisent\n- **dépassement** : à quelles conditions la thèse reste-t-elle vraie ?\n\n**La transition** entre les deux : *Cohérente en elle-même, cette thèse résiste-t-elle à la confrontation ?*\n\n## 5. Un exemple d'introduction\n\nTexte de Rousseau, *Du contrat social*, I, 3 : « Le plus fort n'est jamais assez fort pour être toujours le maître… »\n\n> Dans ce passage *Du contrat social* (1762), Rousseau traite du rapport entre la force et le droit. À la question de savoir si la force peut fonder un droit, il répond par la négative : obéir à la force est une nécessité, non un devoir. Il constate d'abord la fragilité du pouvoir du plus fort, puis montre l'absurdité de l'expression « droit du plus fort », avant de conclure que l'on n'est obligé d'obéir qu'aux puissances légitimes. Mais le droit peut-il entièrement se passer de la force ?\n\n## 6. La conclusion\n\nBilan des mouvements, résultat des deux critiques, réponse à la question.\n\n## À retenir\n\n- Interne : cohérence et solidité. Externe : confrontation et portée.\n- Toujours expliquer avant de critiquer.",
+      "exercises": [
+        {
+          "title": "Interne ou externe ?",
+          "statement": "a) « L'exemple choisi ne prouve pas ce que l'auteur affirme. » b) « Hobbes soutient le contraire. » c) « La conclusion contredit la première phrase. » d) « Kant prolonge cette idée. »",
+          "hint": "Fait-on appel à un autre auteur ?",
+          "solution": "Interne : a), c). Externe : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Critique externe",
+          "statement": "Pour la thèse de Rousseau sur la force, trouve un auteur qui la limite et explique.",
+          "hint": "Pascal, Hobbes.",
+          "solution": "Pascal note que la justice sans la force est impuissante, et la force sans la justice, tyrannique : il faut les mettre ensemble. Hobbes ajoute que, sans un pouvoir capable de punir, les contrats ne sont que des mots. La thèse reste vraie (la force ne *fonde* pas le droit), mais il faut ajouter que le droit a besoin d'elle pour être *appliqué*.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sur un texte",
+          "statement": "« Les hommes se trompent en ce qu'ils se croient libres ; et cette opinion consiste en cela seul qu'ils ont conscience de leurs actions et sont ignorants des causes par où ils sont déterminés. » (D'après Spinoza, *Éthique*, II, 35, scolie.) Rédige introduction, critique interne et critique externe.",
+          "hint": "La critique interne examine le passage de « ignorer la cause » à « ne pas être libre ».",
+          "solution": "Introduction : thème (liberté et conscience), question (le sentiment d'être libre prouve-t-il la liberté ?), thèse (non, il vient de l'ignorance). Interne : explication simple et puissante ; mais l'ignorance de la cause ne prouve pas à elle seule qu'il y en ait une, Spinoza l'établit ailleurs. Externe : Freud va dans son sens ; Descartes et Sartre s'y opposent. Dépassement : chez Spinoza même, comprendre les causes rend plus libre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le commentaire : un texte expliqué",
+      "theme": "Les méthodologies",
+      "summary": "Commentaire complet d'un texte de Kant.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\n« Aie le courage de te servir de ton propre entendement ! » C'est la devise des **Lumières**, selon Kant. Mais pourquoi faudrait-il du **courage** pour penser ?\n\n## 1. Le texte\n\n> La paresse et la lâcheté sont les causes qui expliquent qu'un si grand nombre d'hommes, alors que la nature les a depuis longtemps affranchis de toute direction étrangère, restent cependant volontiers mineurs leur vie durant, et qu'il soit si facile à d'autres de se poser en tuteurs des premiers. Il est si commode d'être mineur ! Si j'ai un livre qui a de l'entendement à ma place, un directeur qui a de la conscience à ma place, un médecin qui juge à ma place de mon régime, je n'ai vraiment pas besoin de me donner de peine moi-même.\n\nD'après **Kant**, *Qu'est-ce que les Lumières ?* (1784)\n\n## 2. L'introduction\n\n> Dans cet extrait, Kant s'interroge sur l'autonomie de la pensée. Pourquoi tant d'hommes adultes continuent-ils de laisser les autres penser pour eux ? Sa réponse est sévère : la cause est en eux-mêmes, c'est la paresse et la lâcheté. Il énonce d'abord cette thèse, puis en montre le ressort, le confort, à l'aide de trois exemples. Mais chacun est-il seul coupable de sa dépendance ?\n\n## 3. L'étude ordonnée\n\n> Kant commence par la cause. « Mineur » n'a pas ici le sens de l'âge : est mineur celui qui ne peut se servir de son entendement sans la direction d'un autre. Or la nature a « affranchi » ces hommes : ils ont grandi, ils ont la capacité de juger. Leur minorité n'est donc pas une incapacité, mais un renoncement ; le mot « volontiers » le souligne. La paresse refuse l'effort, la lâcheté refuse le risque de se tromper. La conséquence est politique : là où des hommes renoncent, d'autres se posent « en tuteurs ».\n>\n> Kant explique ensuite ce renoncement par une exclamation ironique : « Il est si commode d'être mineur ! » Les trois exemples ne sont pas pris au hasard : le livre touche au savoir, le directeur de conscience à la morale, le médecin au corps. Toute la vie peut ainsi être confiée à d'autres. L'expression « à ma place » revient trois fois : elle dit le mal exact. Kant ne condamne ni les livres ni les médecins, mais l'usage qui remplace notre jugement au lieu de l'éclairer.\n\n## 4. L'intérêt philosophique\n\n> *(Interne)* La démarche sert bien l'intention : en choisissant des situations familières, Kant oblige le lecteur à se reconnaître. L'argument est solide, car il distingue pouvoir et vouloir. L'exemple du médecin est pourtant plus fragile : sur une maladie grave, suivre l'avis de celui qui sait n'est pas de la lâcheté, mais de la prudence.\n>\n> *(Externe)* Socrate, déjà, préférait une vie examinée à une vie tranquille. L'appel de Kant garde sa force à l'heure où un moteur de recherche ou une machine peut « avoir de l'entendement à ma place ». Mais il faut le compléter. Marx rappellerait que celui qui travaille douze heures par jour n'a guère le loisir de penser ; et là où l'école manque ou la parole est punie, la minorité n'est pas un choix. Kant lui-même demande plus loin la liberté de faire un usage public de sa raison.\n\n## 5. La conclusion\n\n> Kant nous met devant notre responsabilité : personne ne peut penser à notre place sans notre accord. Cette exigence reste juste, à condition d'ajouter qu'une société doit donner à tous les moyens du courage qu'elle leur demande.\n\n## À retenir\n\n- Expliquer le **choix** des mots et des exemples.\n- La critique la plus fine distingue ce que la thèse a de vrai et ce qui lui manque.",
+      "exercises": [
+        {
+          "title": "Dans le texte",
+          "statement": "a) Que signifie « mineur » ? b) Quelles sont les deux causes ? c) Quels sont les trois domaines des exemples ?",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Qui ne se sert pas de son propre entendement. b) La paresse et la lâcheté. c) Savoir, morale, santé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un quatrième exemple",
+          "statement": "Ajoute un quatrième exemple actuel au texte de Kant et explique en quoi il illustre la minorité, ou non.",
+          "hint": "Une machine, un influenceur…",
+          "solution": "Exemple : « une intelligence artificielle qui rédige à ma place ». Si je recopie sans comprendre ni vérifier, je reste mineur. Si je m'en sers pour comparer, contrôler et décider, elle devient un outil de mon jugement. Tout dépend du « à ma place ».",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ton commentaire",
+          "statement": "Commente entièrement : « L'homme est né libre, et partout il est dans les fers. Tel se croit le maître des autres, qui ne laisse pas d'être plus esclave qu'eux. » (Rousseau, *Du contrat social*, I, 1, 1762)",
+          "hint": "Deux sens de la servitude. « Ne laisse pas d'être » = est pourtant.",
+          "solution": "Thème : liberté et servitude. Question : pourquoi l'homme, libre par nature, vit-il enchaîné ? Thèse : la servitude touche aussi celui qui domine. Mouvements : 1) contraste entre nature et société ; 2) paradoxe du maître. Interne : formule frappante, mais « partout » est affirmé sans preuve. Externe : Hegel (le maître dépend du serviteur) ; Aristote, à l'opposé, croyait l'esclavage naturel ; dépassement par le contrat social.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Logique : principes et raisonnements",
+      "theme": "La connaissance et la raison",
+      "summary": "Les règles de la pensée.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTous les poissons vivent dans l'eau. La baleine vit dans l'eau. Donc la baleine est un poisson. Où est l'erreur ?\n\n## 1. Définitions\n\n- **Logique** (de *logos*, raison, discours) : étude des règles qui rendent un raisonnement **valide**. Son fondateur est **Aristote**.\n- **Mathématiques** : science des nombres, des figures et des structures, par démonstration.\n\n## 2. Les normes de la pensée\n\n- **norme formelle** : l'accord de la pensée **avec elle-même** (non-contradiction, cohérence)\n- **norme matérielle** : l'accord de la pensée **avec le réel** (vérité des faits)\n\nUn raisonnement peut être **valide** et sa conclusion **fausse** :\n\n> Tous les oiseaux volent. L'autruche est un oiseau. Donc l'autruche vole.\n\nLa forme est correcte, mais la première phrase est fausse.\n\n## 3. Les principes logiques\n\n- **Identité** : une chose est ce qu'elle est. *A est A.* Dans un raisonnement, un mot doit garder le même sens.\n- **Contradiction** (ou non-contradiction) : on ne peut affirmer et nier la même chose, **en même temps et sous le même rapport**.\n- **Tiers exclu** : une proposition est vraie ou fausse ; il n'y a pas de troisième possibilité.\n\nOn y ajoute le **principe de raison suffisante** (Leibniz) : rien n'arrive sans raison.\n\n## 4. Les types de raisonnement\n\n**La déduction** : du **général au particulier**. La conclusion est **nécessaire**. Forme classique : le **syllogisme**.\n\n> Tous les hommes sont mortels. (majeure)\n>\n> Or Socrate est un homme. (mineure)\n>\n> Donc Socrate est mortel. (conclusion)\n\n*Limite* : elle n'apprend guère plus que ce que contenaient les prémisses.\n\n**L'induction** : du **particulier au général**. *Ce métal chauffé se dilate, celui-ci aussi… donc tous les métaux chauffés se dilatent.* La conclusion est **probable**. *Limite*, signalée par **Hume** : que le soleil se soit toujours levé ne démontre pas qu'il se lèvera.\n\n**L'analogie** : du **particulier au particulier**, par ressemblance. *Ce remède a agi sur ce cas, il agira sur ce cas semblable.* Elle suggère des idées, elle ne prouve pas.\n\n![Déduction, induction, analogie](/cours/philosophie-tle/raisonnements.svg)\n\n## 5. Les fautes\n\n- **sophisme** : raisonnement faux, fait pour **tromper**\n- **paralogisme** : raisonnement faux **de bonne foi**\n\n*La baleine* : de « tous les poissons vivent dans l'eau », on ne peut tirer « tout ce qui vit dans l'eau est poisson ».\n\n## À retenir\n\n- Valide ≠ vrai.\n- Déduction : nécessaire. Induction : probable. Analogie : suggestive.",
+      "exercises": [
+        {
+          "title": "Quel raisonnement ?",
+          "statement": "a) « Trois mangues de ce panier sont mûres, donc toutes le sont. » b) « Les lycéens ont une carte ; Ama est lycéenne ; elle a donc une carte. » c) « La Terre a une atmosphère et la vie ; cette planète a une atmosphère ; elle a peut-être la vie. »",
+          "hint": "Général, particulier, ressemblance.",
+          "solution": "a) Induction ; b) déduction ; c) analogie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Valide ? Vrai ?",
+          "statement": "« Tous les Togolais sont footballeurs. Kossi est togolais. Donc Kossi est footballeur. » Juge la validité et la vérité. Même question : « Tous les chats sont mortels. Socrate est mortel. Donc Socrate est un chat. »",
+          "hint": "Forme, puis contenu.",
+          "solution": "1) Valide, car la conclusion suit ; mais la première prémisse est fausse, la conclusion n'est donc pas garantie. 2) Invalide : les prémisses sont vraies, mais « tous les chats sont mortels » ne dit pas que tout mortel est un chat.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Démasquer",
+          "statement": "Analyse ce discours : « Les grands hommes ont souvent été critiqués. On me critique. Je suis donc un grand homme. » Est-ce un sophisme ou un paralogisme ? Construis un raisonnement correct sur le même thème.",
+          "hint": "Inversion.",
+          "solution": "De « les grands hommes sont critiqués », on ne tire pas « tout homme critiqué est grand » : les voleurs aussi sont critiqués. Sophisme si l'orateur veut tromper, paralogisme s'il y croit. Raisonnement correct : « Tout homme public est critiqué ; je suis un homme public ; je serai donc critiqué. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Logique et mathématiques",
+      "theme": "La connaissance et la raison",
+      "summary": "Rapports, formes de logique, êtres mathématiques.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAs-tu déjà rencontré le nombre 3 ? Tu as vu trois chèvres, trois doigts. Mais **3** ?\n\n## 1. Une identité ?\n\n**Points communs** : toutes deux démontrent, emploient des symboles, respectent la non-contradiction.\n\n**Le logicisme** : **Gottlob Frege** et **Bertrand Russell** ont voulu montrer que les mathématiques sont une partie de la logique. Pour Russell, la logique est la jeunesse des mathématiques, et les mathématiques l'âge adulte de la logique.\n\n## 2. Une différence\n\n- la logique étudie la **forme** de tout raisonnement ; les mathématiques ont des **objets** propres : nombres, figures, fonctions\n- pour **Henri Poincaré**, la logique **vérifie**, l'**intuition** invente : on démontre avec la première, on découvre avec la seconde\n- pour **Kant**, les mathématiques **construisent** leurs concepts : elles nous apprennent du nouveau\n- en 1931, **Kurt Gödel** démontre que tout système cohérent assez riche pour contenir l'arithmétique renferme des énoncés que l'on ne peut ni démontrer ni réfuter dans ce système\n\n## 3. Une complémentarité\n\nLa logique garantit la rigueur des démonstrations. Les mathématiques ont donné à la logique son écriture symbolique (**Boole**, **Frege**). L'informatique est née de leur rencontre.\n\n## 4. Les formes de logique\n\n**Logique formelle** : elle étudie la **validité**, sans tenir compte du contenu. *Si A alors B ; or A ; donc B.*\n\n**Logique matérielle** (ou appliquée) : elle étudie les **méthodes** qui conduisent les sciences au vrai : observation, hypothèse, vérification.\n\n**Logique dialectique** : pour **Hegel**, la réalité est mouvement ; les contraires s'affrontent et sont dépassés. *Le grain meurt pour que naisse la plante.* Elle décrit le **devenir**, là où la logique formelle fixe les choses.\n\n## 5. Les êtres mathématiques\n\nCe sont des **idées** : abstraites, parfaites, universelles. Aucune roue n'est un cercle parfait.\n\n**D'où viennent-ils ?**\n\n- **rationalisme** (**Platon**, Descartes) : ils existent dans un monde d'idées ou sont **innés** ; on les découvre\n- **empirisme** (**John Stuart Mill**) : ils viennent de l'**expérience** : on a compté des cailloux et mesuré des champs, comme les arpenteurs d'Égypte\n- **constructivisme** (**Kant**, **Piaget**) : ils sont **construits** par l'esprit à l'occasion de l'expérience ; pour Piaget, l'enfant abstrait le nombre à partir de ses **actions** de ranger et de compter\n\n## À retenir\n\n- La logique règle le raisonnement ; les mathématiques l'appliquent à des objets qu'elles construisent.\n- Formelle : validité. Matérielle : vérité. Dialectique : devenir.",
+      "exercises": [
+        {
+          "title": "Quelle théorie ?",
+          "statement": "a) « Les triangles existaient avant les hommes. » b) « On a inventé les nombres en comptant le bétail. » c) « L'enfant construit le nombre en manipulant. »",
+          "hint": "Trois origines.",
+          "solution": "a) Rationalisme (Platon) ; b) empirisme (Mill) ; c) constructivisme (Piaget).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La roue et le cercle",
+          "statement": "Peut-on tirer l'idée de cercle parfait de l'observation des roues ? Réponds en montrant la force et la limite de l'empirisme.",
+          "hint": "D'où vient « parfait » ?",
+          "solution": "Force : sans voir des formes rondes, on n'aurait peut-être pas eu l'idée. Limite : aucune roue n'est parfaite ; pour juger une roue imparfaite, il faut déjà l'idée du cercle. L'expérience donne donc l'occasion, l'esprit définit : ensemble des points à égale distance du centre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan comparatif",
+          "statement": "« Logique et mathématiques » : introduction, plan détaillé, conclusion.",
+          "hint": "Convergence, divergence, complémentarité.",
+          "solution": "I. Parenté : rigueur, symboles, non-contradiction ; Russell. II. Différence : objets et invention ; Poincaré, Kant ; limite montrée par Gödel. III. Service réciproque : preuve et langage symbolique ; informatique. Conclusion : la logique est la règle, non la source, des mathématiques.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "La crise des géométries et la valeur des mathématiques",
+      "theme": "La connaissance et la raison",
+      "summary": "Vérité, réalité et limites.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLa somme des angles d'un triangle vaut 180°. Toujours ? Trace un grand triangle sur un ballon : un pôle et deux points de l'équateur. Mesure…\n\n## 1. La géométrie d'Euclide\n\nVers 300 av. J.-C., à Alexandrie, en Égypte, **Euclide** écrit les *Éléments*. Il part de :\n\n- **définitions**\n- **axiomes** : vérités jugées évidentes\n- **postulats** : propositions que l'on **demande** d'admettre sans démonstration\n\nTout le reste est **déduit**. Pendant deux mille ans, on y voit le modèle de la vérité absolue.\n\n## 2. Le cinquième postulat\n\nSous sa forme moderne : par un point extérieur à une droite, on peut mener **une seule** parallèle à cette droite.\n\nOn a cherché en vain à le démontrer. Au XIXe siècle, on ose le changer :\n\n- **Lobatchevski** (1829) : **plusieurs** parallèles. Somme des angles d'un triangle **inférieure** à 180°.\n- **Riemann** (1854) : **aucune** parallèle. Somme **supérieure** à 180°.\n\n![Trois géométries : la somme des angles](/cours/philosophie-tle/geometries.svg)\n\nCes géométries sont aussi **cohérentes** que celle d'Euclide. C'est la **crise** : l'évidence ne suffit plus.\n\n## 3. La relativité des mathématiques\n\n- un postulat n'est ni vrai ni faux en soi : c'est une **convention** de départ\n- une vérité mathématique est **relative** à son système d'axiomes : c'est la **méthode hypothético-déductive**\n- pour **Poincaré**, une géométrie n'est pas plus vraie qu'une autre : elle est plus **commode**\n- **Einstein** utilisa une géométrie de Riemann pour décrire la gravitation\n\n**Relatif ne veut pas dire arbitraire** : une fois les axiomes choisis, les conclusions s'imposent.\n\n## 4. Caractères et rôle des mathématiques\n\n**Caractères** : abstraction, rigueur, universalité, cohérence.\n\n**Rôle dans la connaissance du réel**\n\n- **langage** : pour **Galilée**, le livre de la nature est écrit en langue mathématique\n- **instrument** : mesurer, prévoir une éclipse, calculer un pont\n- **modèle** : suivre une épidémie, une population\n\n## 5. Leurs limites\n\n- elles ne disent pas si leurs objets existent : Russell plaisantait en disant qu'en mathématiques on ne sait jamais de quoi l'on parle, ni si ce que l'on dit est vrai\n- tout ne se **mesure** pas : l'amitié, la justice, la beauté\n- un chiffre exact peut répondre à une **mauvaise question**\n- pour **Pascal**, l'**esprit de géométrie** a besoin de l'**esprit de finesse**\n\n## À retenir\n\n- Euclide, Lobatchevski, Riemann : une, plusieurs, aucune parallèle.\n- Les mathématiques sont certaines dans leur système, utiles pour le réel, mais ne disent pas tout.",
+      "exercises": [
+        {
+          "title": "Quelle géométrie ?",
+          "statement": "a) Somme des angles supérieure à 180° ; b) une seule parallèle ; c) une infinité de parallèles.",
+          "hint": "Partie 2.",
+          "solution": "a) Riemann ; b) Euclide ; c) Lobatchevski.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le ballon",
+          "statement": "Sur un globe, un triangle a un sommet au pôle Nord et deux sur l'équateur, à 90° de longitude l'un de l'autre. Quelle est la somme de ses angles ? Qu'en conclure ?",
+          "hint": "Un méridien coupe l'équateur à angle droit.",
+          "solution": "90 + 90 + 90 = 270°. Le résultat d'Euclide n'est donc pas « faux », mais il vaut pour une surface plane. La vérité géométrique dépend du cadre choisi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Peut-on tout connaître par les mathématiques ? » Introduction et plan.",
+          "hint": "Tout ; connaître ; Galilée, Pascal.",
+          "solution": "Problème : elles sont le modèle de la certitude et la langue de la physique, mais réduire le réel au nombre, n'est-ce pas en perdre une partie ? I. Puissance : rigueur, prévision (Galilée). II. Limites : relativité des axiomes ; qualité, sens, valeur leur échappent (Pascal, Bergson). III. Outil indispensable à condition d'être interprété : le nombre informe le jugement, il ne le remplace pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Épistémologie et esprit scientifique",
+      "theme": "La connaissance et la raison",
+      "summary": "Trois états, obstacles, caractères.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Je l'ai vu de mes yeux ! » Pour le juge, c'est un témoignage. Pour le savant, c'est… un problème.\n\n## 1. Définitions\n\n- **Épistémologie** (*épistémè*, science ; *logos*, étude) : étude **critique** des principes, des méthodes et des résultats des sciences\n- **Science expérimentale** : science qui vérifie ses hypothèses par l'expérience : physique, chimie, biologie\n- **Esprit scientifique** : ensemble des attitudes que demande la recherche\n\n## 2. Comte et la loi des trois états\n\n**Auguste Comte** (1798-1857), *Cours de philosophie positive*. L'esprit humain, comme chaque individu, passerait par trois états :\n\n1. **théologique** : on explique par des **dieux** ou des esprits\n2. **métaphysique** : on explique par des **forces abstraites** (« la Nature », « une vertu »)\n3. **positif** : on renonce au pourquoi ultime, on cherche les **lois**, le **comment**\n\n*Exemple de la foudre* : colère d'un dieu ; force cachée de la nature ; décharge électrique.\n\n**Critiques** : ces états peuvent **coexister** (un savant peut être croyant) ; le schéma a servi à classer les peuples de façon injuste ; la question du sens demeure.\n\n## 3. L'obstacle épistémologique\n\n**Gaston Bachelard**, *La Formation de l'esprit scientifique* (1938) : ce qui empêche de connaître est moins **dehors** que **dans l'esprit**. On connaît toujours **contre** une connaissance antérieure.\n\n**Principaux obstacles**\n\n- l'**expérience première** : se fier à ce que l'on voit\n- la **connaissance générale** : une explication trop vaste (« tout tombe »)\n- l'**obstacle verbal** : un mot ou une image donne l'illusion de comprendre\n- l'**obstacle substantialiste** : attribuer une vertu cachée à une substance\n- l'**obstacle animiste** : prêter la vie aux choses\n\nLa science progresse par **ruptures**, non par simple accumulation. L'opinion, dit-il, ne pense pas : elle traduit des besoins en connaissances.\n\n## 4. Les caractères de l'esprit scientifique\n\n- **problématique** : il sait poser des questions\n- **rationnel** : il croit que le réel est intelligible\n- **objectif**, **précis**, il mesure\n- **critique** et **autocritique**\n- **ouvert** et modeste, **désintéressé** dans la recherche\n\nIl peut être cultivé par tous : l'élève, l'agricultrice qui compare deux semis.\n\n## À retenir\n\n- Comte : théologique, métaphysique, positif.\n- Bachelard : l'obstacle est en nous ; connaître, c'est rectifier.",
+      "exercises": [
+        {
+          "title": "Quel état ?",
+          "statement": "a) « La maladie est une punition divine. » b) « Elle vient d'un parasite transmis par un moustique. » c) « Elle vient d'une force de déséquilibre. »",
+          "hint": "Dieu, loi, abstraction.",
+          "solution": "a) Théologique ; b) positif ; c) métaphysique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel obstacle ?",
+          "statement": "a) « Le Soleil tourne, je le vois ! » b) « Le feu veut monter. » c) « Cette plante guérit parce qu'elle a une vertu curative. »",
+          "hint": "Voir, animer, vertu cachée.",
+          "solution": "a) Expérience première ; b) animiste ; c) substantialiste : on répète le fait sous un autre nom.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Connaître contre",
+          "statement": "Explique et discute : on connaît contre une connaissance antérieure, en détruisant des connaissances mal faites (d'après Bachelard).",
+          "hint": "Un élève arrive-t-il l'esprit vide ?",
+          "solution": "Explication : l'esprit n'est jamais neuf, il a l'âge de ses préjugés ; apprendre exige de désapprendre. Exemple : Galilée contre l'évidence. Mérite : valeur formatrice de l'erreur. Limites : certaines connaissances s'ajoutent sans rupture ; tout savoir ancien n'est pas un obstacle, comme des savoirs locaux sur les plantes qui ont orienté des recherches. Conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "La relativité des vérités scientifiques",
+      "theme": "La connaissance et la raison",
+      "summary": "Une vérité qui se corrige.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nOn a enseigné que l'atome était insécable, que les continents étaient fixes, que Pluton était une planète. Et demain ?\n\n## 1. Des exemples\n\n- **Ptolémée** place la Terre au centre ; **Copernic** (1543), le Soleil ; aujourd'hui, le Soleil n'est qu'une étoile parmi des milliards\n- **Newton** décrit un temps absolu ; **Einstein** (1905, 1915) montre qu'il dépend du mouvement et de la gravitation\n- la lumière : onde ? particule ? Les deux aspects sont nécessaires\n\n## 2. Pourquoi les vérités changent-elles ?\n\n- de nouveaux **instruments**\n- de nouveaux **faits** que l'ancienne théorie n'explique pas\n- de nouvelles **questions**\n\n## 3. Comment changent-elles ?\n\n**Popper** : la science avance par **conjectures et réfutations**. Une théorie n'est jamais prouvée pour toujours : elle a **résisté** jusqu'ici aux tests. La **réfutabilité** distingue la science de ce qui ne l'est pas.\n\n**Thomas Kuhn**, *La Structure des révolutions scientifiques* (1962) : les savants travaillent dans un **paradigme**, cadre commun de pensée. Quand trop d'**anomalies** s'accumulent, une crise éclate et un nouveau paradigme s'impose.\n\n## 4. Relatif, donc douteux ?\n\nNon.\n\n- une nouvelle théorie explique **ce que l'ancienne expliquait** et davantage : on calcule encore la trajectoire de beaucoup de fusées avec Newton\n- elle est plus **précise**\n- certains résultats sont si vérifiés qu'il serait déraisonnable d'en douter : la Terre est ronde, les microbes existent\n\n**Deux erreurs opposées**\n\n- le **scientisme** : la science sait tout et résoudra tout\n- le **relativisme** : la science n'est qu'une opinion comme une autre\n\nBachelard parle d'une vérité **approchée** : on n'atteint pas l'horizon, mais on avance.\n\n## 5. La vérité, en trois sens\n\n- **cohérence** : accord des idées entre elles\n- **correspondance** : accord avec les faits\n- **efficacité** : pour le **pragmatisme** (William James), est vrai ce qui réussit\n\n## À retenir\n\n- Provisoire ne veut pas dire arbitraire.\n- La science est fiable parce qu'elle accepte d'être corrigée.",
+      "exercises": [
+        {
+          "title": "Qui ?",
+          "statement": "a) Paradigme ; b) réfutabilité ; c) vérité approchée.",
+          "hint": "Trois auteurs.",
+          "solution": "a) Kuhn ; b) Popper ; c) Bachelard.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Répondre",
+          "statement": "« Les savants changent toujours d'avis, je n'ai donc pas à les croire. » Réponds en huit lignes.",
+          "hint": "Comment changent-ils d'avis ?",
+          "solution": "Ils changent d'avis pour des raisons : de nouvelles preuves, vérifiées par d'autres. C'est l'inverse de l'opinion, qui ne change pas ou change sans raison. La nouvelle théorie garde les succès de l'ancienne. Refuser la science parce qu'elle se corrige, c'est préférer à une carte imparfaite l'absence de carte.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Y a-t-il des vérités définitives ? » Introduction et plan.",
+          "hint": "Faits, mathématiques, théories, morale.",
+          "solution": "Problème : la science se corrige, mais dire « rien n'est définitif » se contredit si l'on veut que ce soit définitif. I. Les vérités changent (Copernic, Einstein, Kuhn). II. Certaines tiennent : *cogito*, démonstrations dans un système, faits bien établis. III. On distingue les domaines : la vérité est une exigence permanente dont les formulations restent perfectibles (Popper, Bachelard).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Les sciences sociales sont-elles des sciences ?",
+      "theme": "La connaissance et la raison",
+      "summary": "Le problème de la positivité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe physicien étudie une pierre. La pierre ne lit pas ses livres. Mais si un sondage annonce qu'un candidat va gagner, certains électeurs changent d'avis. Peut-on étudier l'homme comme une pierre ?\n\n## 1. De quoi parle-t-on ?\n\n**Sciences sociales** ou humaines : sociologie, histoire, économie, psychologie, anthropologie, linguistique.\n\n**Positivité** : caractère d'un savoir fondé sur des faits observables, des lois vérifiables, une méthode objective.\n\n## 2. Les difficultés\n\n**a) L'homme est sujet et objet.** Celui qui observe appartient à ce qu'il observe : intérêts, valeurs, préjugés.\n\n**b) L'observation modifie l'observé.** On ne se conduit pas de la même façon devant une caméra.\n\n**c) Le fait humain a un sens.** Une main levée : salut, vote, menace ? Il faut **interpréter**.\n\n**d) Il est unique.** La Révolution française ne se répète pas.\n\n**e) L'expérimentation est limitée** par la morale et par la complexité.\n\n**f) La prévision est fragile**, car l'homme est libre et réagit aux prévisions.\n\n## 3. Des solutions\n\n**Durkheim**, *Les Règles de la méthode sociologique* (1895) : traiter les faits sociaux **comme des choses**, c'est-à-dire de l'extérieur, en écartant ses préjugés. Dans ses enquêtes, il emploie les statistiques et la **comparaison**, qui remplacent l'expérience directe.\n\n**Dilthey** distingue : la nature, on l'**explique** ; la vie de l'esprit, on la **comprend**.\n\n**Max Weber** unit les deux : comprendre le **sens** que les hommes donnent à leurs actes, et chercher des causes. Le savant doit éviter de présenter ses **jugements de valeur** comme des faits.\n\n**L'historien** croise les sources. **Joseph Ki-Zerbo** et d'autres ont montré que la **tradition orale**, traitée avec méthode critique, est une source véritable de l'histoire africaine.\n\n## 4. Alors, sont-elles des sciences ?\n\n- **non**, si l'on prend la physique pour seul modèle\n- **oui**, si la science est une recherche **méthodique**, **critique** et **vérifiable** par d'autres\n\nLeur objectivité est à **conquérir** : dire d'où l'on parle, montrer ses sources, accepter la discussion. La physique elle-même n'est pas sans interprétation.\n\n## À retenir\n\n- Obstacle central : l'homme étudie l'homme.\n- Expliquer par des causes, comprendre par des sens.",
+      "exercises": [
+        {
+          "title": "Quelle difficulté ?",
+          "statement": "a) Les villageois sourient dès que l'enquêteur arrive. b) L'historien admire le roi dont il parle. c) On ne peut pas refaire la conférence de Berlin.",
+          "hint": "Partie 2.",
+          "solution": "a) L'observation modifie l'observé ; b) manque d'objectivité, sujet et objet mêlés ; c) fait unique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer et comprendre",
+          "statement": "Un village abandonne une fontaine neuve et retourne au marigot. Propose une explication par les causes et une compréhension par le sens.",
+          "hint": "Distance, panne ; rencontre, habitude.",
+          "solution": "Causes : panne, prix de l'eau, distance. Sens : le marigot est un lieu de rencontre ; la fontaine a été installée sans consulter, ou près d'un lieu jugé interdit. Le bon chercheur combine les deux et interroge les habitants.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'homme peut-il être objet de science ? » Introduction et plan détaillé.",
+          "hint": "Liberté et loi.",
+          "solution": "Problème : la science cherche des lois ; l'homme est libre, conscient et historique. I. Il le peut : corps, statistiques, Durkheim. II. Résistances : sens, unicité, liberté ; danger de le réduire à une chose. III. Des sciences d'un autre type, compréhensives et critiques (Weber), qui éclairent l'homme sans l'épuiser ; la philosophie garde la question du sens.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "La liberté : libre arbitre et nécessité",
+      "theme": "La pratique et les fins",
+      "summary": "Choisir, ou comprendre que l'on est déterminé ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Je fais ce que je veux ! » Soit. Mais **qui** a choisi ce que tu veux ?\n\n## 1. Définitions\n\n- **Liberté**, au sens courant : absence de contraintes ; faire ce que l'on veut\n- au sens philosophique : pouvoir d'être l'**auteur** de ses choix, **autonomie**\n- **Déterminisme** : tout ce qui arrive a une cause qui le rend nécessaire\n- **Fatalisme** : tout est écrit d'avance, quoi que l'on fasse\n\nLe déterminisme n'est pas le fatalisme : connaître la cause d'une maladie permet justement d'**agir**.\n\n## 2. Le libre arbitre\n\nC'est le pouvoir de choisir **sans être déterminé** par une cause.\n\n- **Saint Augustin** : si l'homme fait le mal, c'est qu'il a une volonté libre ; Dieu n'en est pas coupable\n- **Descartes** : la liberté se connaît sans preuve, par la seule **expérience** intérieure. Le plus bas degré est la liberté d'**indifférence** : choisir sans raison. Le plus haut : choisir en voyant clairement le vrai et le bien\n\n**L'âne de Buridan** : placé à égale distance de l'eau et de l'avoine, un âne sans libre arbitre mourrait sans pouvoir se décider.\n\n## 3. La critique du libre arbitre\n\n**Spinoza** (1632-1677) : le libre arbitre est une **illusion**. Les hommes ont conscience de leurs désirs et ignorent les causes qui les déterminent. L'homme n'est pas dans la nature *« comme un empire dans un empire »*.\n\n**Sciences** : hérédité, inconscient, milieu social semblent lui donner raison.\n\n## 4. Liberté et nécessité\n\n**Les stoïciens** (Épictète, Marc Aurèle)\n\n- certaines choses **dépendent de nous** : jugements, désirs, volonté ; d'autres non : corps, richesse, réputation, mort\n- être libre, c'est vouloir ce qui arrive et ne pas dépendre de ce qui nous échappe. Épictète, esclave, peut être plus libre que son maître\n\n**Spinoza** : la vraie liberté est la **nécessité comprise**. Je ne supprime pas les causes, mais en les connaissant, j'agis au lieu de subir. *Celui qui comprend sa colère la maîtrise déjà en partie.*\n\n**Discussion** : n'est-ce pas une résignation ? L'esclave intérieurement libre reste enchaîné. La liberté demande aussi de changer le monde.\n\n## À retenir\n\n- Libre arbitre : choisir sans être déterminé (Descartes).\n- Liberté comme compréhension de la nécessité (stoïciens, Spinoza).",
+      "exercises": [
+        {
+          "title": "Dépend de nous ?",
+          "statement": "Selon les stoïciens : a) la pluie ; b) mon opinion sur un échec ; c) ma réputation ; d) mon effort.",
+          "hint": "Intérieur ou extérieur ?",
+          "solution": "Dépendent de nous : b), d). N'en dépendent pas : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Déterminisme et fatalisme",
+          "statement": "« Mon père était pauvre, je serai pauvre, c'est écrit. » Est-ce du déterminisme ou du fatalisme ? Réponds en distinguant les deux.",
+          "hint": "Quoi que je fasse ?",
+          "solution": "C'est du fatalisme : l'issue est jugée fixée quoi qu'on fasse. Le déterminisme dit que la pauvreté a des causes (manque d'école, de capital, de santé). Les connaître permet d'agir dessus. Le premier décourage, le second peut aider à se libérer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Être libre, est-ce faire tout ce qui me plaît ? » Introduction et plan.",
+          "hint": "Le plaisir est-il à moi ?",
+          "solution": "Problème : obéir à ses envies semble la liberté même, mais ne serait-ce pas en devenir l'esclave ? I. Oui : absence d'obstacle. II. Non : désirs subis (Spinoza, dépendances) ; ma liberté heurte celle des autres. III. La liberté est autonomie : vouloir ce que l'on a jugé bon (Kant, Rousseau). Exemple analysé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "La liberté : société et existence",
+      "theme": "La pratique et les fins",
+      "summary": "Loi, contrat, choix de soi.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn carrefour sans feu ni règle. Chacun est « libre ». Résultat : personne n'avance.\n\n## 1. Liberté naturelle et liberté civile\n\n**Hobbes**, *Léviathan* (1651) : à l'état de nature, chacun a droit à tout, et c'est la **guerre de tous contre tous**. Les hommes cèdent leur droit à un pouvoir fort pour vivre en **sécurité**.\n\n**Rousseau**, *Du contrat social* (1762) : on ne peut renoncer à sa liberté sans renoncer à sa qualité d'homme. Le bon contrat rend chacun **auteur** de la loi. Il écrit que l'obéissance à la loi qu'on s'est prescrite est **liberté**.\n\n- la liberté **naturelle** n'a pour borne que la force de l'individu\n- la liberté **civile** est limitée et garantie par la volonté générale\n\n**Montesquieu** : la liberté est le droit de faire tout ce que les **lois permettent**. Si un citoyen pouvait faire ce qu'elles défendent, les autres le pourraient aussi, et il n'aurait plus de liberté.\n\n**Kant** : l'**autonomie**. Est libre celui qui obéit à la loi que sa **raison** lui donne.\n\n## 2. La loi, ennemie ou alliée ?\n\n- **ennemie** si elle est imposée par un tyran ou sert un groupe\n- **alliée** si elle est juste, égale pour tous et discutée\n\n**L'anarchisme** (Bakounine) pense au contraire que l'État étouffe la liberté, et qu'elle grandit avec celle des autres.\n\n## 3. Liberté et existence : Sartre\n\n*L'existentialisme est un humanisme* (1946) : **l'existence précède l'essence**.\n\n- un coupe-papier est conçu avant d'exister : son essence précède\n- l'homme existe **d'abord**, puis se définit par ses **actes**\n- il n'a pas de nature toute faite pour l'excuser : il est **condamné à être libre**. Ne pas choisir, c'est encore choisir\n- d'où l'**angoisse** et la tentation de la **mauvaise foi** : « je n'avais pas le choix »\n\n**La situation** : je ne choisis pas mon époque ni mon corps, mais le sens que je leur donne.\n\n**Merleau-Ponty** nuance : nous ne sommes jamais libres absolument, mais toujours engagés dans un monde qui nous précède. **Marx** ajoute qu'il faut des conditions **matérielles** : à quoi sert le droit de voyager à qui ne peut payer ?\n\n## 4. Bilan\n\nLa liberté n'est pas un état, c'est une **libération** : intérieure (se connaître), politique (des lois justes), économique (des moyens).\n\n## À retenir\n\n- Rousseau : obéir à la loi que l'on se donne.\n- Sartre : l'homme est ce qu'il se fait.",
+      "exercises": [
+        {
+          "title": "Qui ?",
+          "statement": "a) Droit de faire ce que les lois permettent ; b) guerre de tous contre tous ; c) l'existence précède l'essence ; d) volonté générale.",
+          "hint": "Quatre auteurs.",
+          "solution": "a) Montesquieu ; b) Hobbes ; c) Sartre ; d) Rousseau.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le coupe-papier",
+          "statement": "Explique la comparaison de Sartre, puis dis ce qu'elle change à la phrase « je suis né timide ».",
+          "hint": "Fabriqué pour…",
+          "solution": "L'objet est fait selon un plan et pour un usage ; l'homme n'a pas de plan préalable. « Je suis né timide » traite le caractère comme une essence. Pour Sartre, on **se fait** timide par des actes répétés, et l'on peut agir autrement. Objection : le tempérament pèse aussi ; mais il n'enlève pas tout choix.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les lois limitent-elles notre liberté ? » Rédige l'introduction, un paragraphe de ton choix et la conclusion.",
+          "hint": "Deux sens de « limiter » : réduire, protéger.",
+          "solution": "I. Elles interdisent et contraignent. II. Elles rendent la liberté possible en empêchant la domination du plus fort (Hobbes, Montesquieu). III. Seule la loi juste, à laquelle je participe, réalise la liberté (Rousseau, Kant) ; d'où le droit de critiquer la loi injuste. On vérifie la qualité du paragraphe : idée, explication, auteur, exemple, lien.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "La responsabilité",
+      "theme": "La pratique et les fins",
+      "summary": "Répondre de ses actes.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn enfant de quatre ans met le feu à une case en jouant. Un adulte fait la même chose par vengeance. Même dégât. Même faute ?\n\n## 1. Définition\n\n*Responsable* vient du latin *respondere*, **répondre**. Être responsable, c'est pouvoir et devoir **répondre** de ses actes, devant sa conscience, les autres ou la loi.\n\n## 2. Deux conceptions\n\n**a) Conception traditionaliste ou métaphysique**\n\nL'homme a une volonté **libre**. Il pouvait agir autrement : il mérite louange ou blâme. La peine **fait payer** la faute. *Augustin, Kant.*\n\nDans certaines sociétés anciennes, la responsabilité était aussi **collective** : la famille entière répondait de la faute d'un seul ; on jugeait même des animaux.\n\n**b) Conception rationaliste, biologiste ou déterministe**\n\nL'acte s'explique par des **causes** : hérédité, milieu, maladie. **Cesare Lombroso** a prétendu reconnaître un « criminel-né » à la forme du crâne : cette théorie, sans valeur scientifique, a nourri des préjugés. D'autres insistent sur la misère et l'éducation.\n\n*Conséquence* : la peine doit surtout **protéger** la société et **réinsérer**.\n\n**Discussion** : si tout est causé, plus personne n'est coupable… ni méritant. Mais nier l'influence du milieu serait injuste. Le droit combine les deux : il suppose la liberté et tient compte des **circonstances**.\n\n## 3. Les conditions de la responsabilité\n\n- **conscience** : savoir ce que l'on fait\n- **liberté** : ne pas être forcé\n- **raison** : distinguer le bien du mal\n- **intention**, qui aggrave ou atténue\n\nElle est **diminuée ou supprimée** par l'enfance, la maladie mentale, la contrainte. L'ivresse volontaire n'excuse pas : on répond de s'être mis dans cet état.\n\n## 4. Les formes\n\n- **Subjective** (morale) : devant ma **conscience** ; compte surtout l'**intention**\n- **Objective** : devant la **société** ; compte surtout l'**acte**\n  - **civile** : réparer un dommage, même sans l'avoir voulu\n  - **pénale** : subir une peine pour une infraction\n\n![Responsabilité subjective et objective](/cours/philosophie-tle/responsabilite.svg)\n\n**Une responsabilité élargie** : **Hans Jonas** l'étend à la nature et aux générations futures ; Sartre, à toute l'humanité, car en choisissant pour moi, je propose une image de l'homme.\n\n## À retenir\n\n- Pas de responsabilité sans conscience ni liberté.\n- Subjective : l'intention. Objective : l'acte et ses effets.",
+      "exercises": [
+        {
+          "title": "Quelle forme ?",
+          "statement": "a) Payer la vitre cassée sans le vouloir ; b) être condamné pour vol ; c) avoir honte d'un mensonge que personne ne connaît.",
+          "hint": "Civile, pénale, morale.",
+          "solution": "a) Civile ; b) pénale ; c) morale, subjective.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Juger des cas",
+          "statement": "Qui est responsable, et à quel degré ? a) Un caissier remet l'argent sous la menace. b) Un chauffeur ivre provoque un accident. c) Un élève laisse accuser un innocent en se taisant.",
+          "hint": "Contrainte, imprudence, omission.",
+          "solution": "a) Pas responsable du vol : contrainte. b) Pleinement responsable : il a choisi de boire puis de conduire. c) Responsable moralement : se taire est aussi un acte.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Peut-on être responsable de ce que l'on n'a pas voulu ? » Introduction et plan.",
+          "hint": "Responsabilité et culpabilité.",
+          "solution": "Problème : la faute semble dans l'intention, et pourtant on doit réparer. I. Non, moralement : seule l'intention est à moi (Kant). II. Oui, juridiquement : le dommage est réel, l'imprudence est une faute. III. On distingue **coupable** et **responsable** : je peux avoir à répondre sans être coupable ; on peut l'étendre aux conséquences lointaines (Jonas).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Autrui et ma liberté",
+      "theme": "La pratique et les fins",
+      "summary": "L'altérité, obstacle ou condition ?",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Ma liberté s'arrête où commence celle des autres. » Tout le monde le répète. Autrui ne serait-il qu'une clôture ?\n\n## 1. Définitions\n\n- **Altérité** (*alter*, autre) : caractère de ce qui est **autre**\n- **Autrui** : l'autre homme, à la fois **semblable** à moi et **différent** : un *alter ego*, un autre moi qui n'est pas moi\n\n## 2. Autrui comme obstacle\n\n- **Hobbes** : l'homme est un loup pour l'homme ; il est un rival\n- **Sartre** : par son **regard**, autrui me fige. Je regarde par une serrure ; des pas dans le couloir : j'ai honte, je suis devenu un objet jugé. Dans *Huis clos*, il écrit : *« L'enfer, c'est les autres. »* Il a précisé que cela vise les rapports **faussés**, quand nous dépendons trop du jugement d'autrui\n\n## 3. Autrui comme condition\n\n- **pour devenir homme** : les enfants grandis sans société n'ont pas développé le langage\n- **pour se connaître** : Sartre lui-même dit qu'autrui est un **médiateur** indispensable entre moi et moi-même ; seul, je ne puis savoir si je suis généreux\n- **pour être reconnu** : **Hegel**, la conscience de soi a besoin d'une autre conscience\n- **pour être libre** : un homme seul sur une île n'est pas libre, il est abandonné\n\nUne sagesse de l'Afrique australe le dit par le mot ***ubuntu*** : je suis parce que nous sommes. Au Togo et ailleurs, bien des proverbes vont dans ce sens.\n\n**Limite** : le groupe peut aussi étouffer la personne. La communauté ne doit pas supprimer le droit de dire non.\n\n## 4. Autrui comme appel\n\n**Emmanuel Levinas** : le **visage** d'autrui me commande sans parler : *tu ne tueras pas*. Je suis responsable de lui avant même de l'avoir décidé.\n\n**Kant** : traiter l'humanité, en ma personne comme en celle de tout autre, toujours aussi comme une **fin**.\n\n**Paul Ricœur** : se penser soi-même **comme un autre**.\n\n## 5. Bilan\n\nAutrui limite ma **licence** (faire n'importe quoi) et rend possible ma **liberté** (être quelqu'un parmi des égaux). Respecter son altérité, c'est refuser deux tentations : le **dominer** et le vouloir **identique** à moi.\n\n## À retenir\n\n- Autrui : semblable et différent.\n- Sans lui, ni langage, ni conscience claire de soi, ni liberté réelle.",
+      "exercises": [
+        {
+          "title": "Obstacle ou condition ?",
+          "statement": "a) « Son regard me paralyse. » b) « C'est en parlant avec elle que j'ai compris ce que je voulais. » c) « Sans adversaire, pas de match. »",
+          "hint": "Que m'apporte l'autre ?",
+          "solution": "a) Obstacle ; b) condition ; c) les deux : il s'oppose à moi et rend le jeu possible.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer Sartre",
+          "statement": "Pourquoi a-t-on honte seulement lorsqu'on est vu, ou qu'on imagine l'être ?",
+          "hint": "Que découvre-t-on alors ?",
+          "solution": "Seul, je suis tout entier dans mon acte. Le regard d'autrui me fait me voir du dehors, comme quelqu'un que l'on juge. La honte révèle que j'existe aussi pour les autres et que je me reconnais dans ce jugement. Autrui me fait souffrir **et** me renseigne sur moi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Autrui est-il un obstacle à ma liberté ? » Introduction et plan détaillé.",
+          "hint": "Reprends la phrase du début.",
+          "solution": "I. Il semble l'être : rivalité, regard, règles (Hobbes, Sartre). II. Il en est la condition : éducation, reconnaissance, droit (Hegel, Rousseau, ubuntu). III. Ce n'est pas autrui, mais certains **rapports** (domination, mépris) qui font obstacle ; la liberté se construit dans le respect réciproque (Kant, Levinas). Ma liberté ne s'arrête pas où commence celle d'autrui : elle y commence aussi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "La bioéthique : notions, objet et méthodes",
+      "theme": "La pratique et les fins",
+      "summary": "La vie entre les mains de la science.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn **1978** naît Louise Brown, premier enfant conçu par fécondation *in vitro*. En **1996**, la brebis **Dolly** est clonée. En **2012**, on décrit un outil capable de corriger l'ADN. Ce qui est possible est-il permis ?\n\n## 1. Définitions\n\n- **Morale** : règles du bien et du mal dans une société\n- **Éthique** (*ethos*, manière d'être) : **réflexion** sur ces règles et sur la vie bonne\n- **Bioscience** : science de la vie (génétique, biologie cellulaire…)\n- **Sciences biomédicales** : sciences de la vie appliquées à la santé\n- **Biotechnologie** : technique qui utilise ou modifie des êtres vivants (vaccins, plantes génétiquement modifiées…)\n- **Bioéthique** : réflexion sur les problèmes moraux posés par les biosciences et la médecine\n\nLe mot est popularisé par le biologiste américain **Van Rensselaer Potter** en 1970-1971 : il voulait un **pont** entre sciences et valeurs.\n\n## 2. Pourquoi est-elle née ?\n\n- **les crimes nazis** : des médecins ont torturé des prisonniers au nom de la recherche. Le **Code de Nuremberg** (1947) exige le **consentement volontaire**\n- **Tuskegee** (États-Unis, 1932-1972) : des centaines d'hommes noirs atteints de syphilis ont été observés sans être soignés ni informés\n- la **Déclaration d'Helsinki** (1964) fixe des règles pour la recherche médicale\n- la **Déclaration universelle sur la bioéthique et les droits de l'homme** de l'UNESCO (2005)\n\n## 3. L'objet\n\n- **début de la vie** : procréation assistée, embryon\n- **génétique** : tests, modification, clonage\n- **corps** : don d'organes et de sang, interdiction du commerce\n- **recherche** sur l'homme et l'animal\n- **fin de la vie**\n- **justice** : accès aux soins, essais menés dans les pays pauvres\n- **environnement** : biodiversité, OGM\n\n## 4. Les méthodes\n\n- **pluridisciplinaire** : médecins, juristes, philosophes, religieux, citoyens\n- **dialogue** : chercher un accord raisonnable et non imposer\n- **étude de cas** : décrire les faits, repérer les valeurs en conflit, envisager les solutions, justifier\n- **comités d'éthique** : ils examinent un projet de recherche **avant** qu'il commence\n\n## 5. Science et conscience\n\nLa science dit ce que l'on **peut** faire. Elle ne dit pas ce que l'on **doit** faire. *« Science sans conscience n'est que ruine de l'âme »* (Rabelais, 1532).\n\n## À retenir\n\n- Bioéthique : pont entre sciences de la vie et valeurs.\n- Nuremberg : pas d'expérience sans consentement.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "Relie : biotechnologie, éthique, bioéthique, bioscience / a) réflexion sur la vie bonne ; b) étude de la vie ; c) technique utilisant le vivant ; d) réflexion morale sur les sciences de la vie.",
+          "hint": "Relis la partie 1.",
+          "solution": "Biotechnologie : c) ; éthique : a) ; bioéthique : d) ; bioscience : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Étude de cas",
+          "statement": "Un laboratoire veut tester un médicament dans un village. Il offre de l'argent et ne parle pas des risques. Applique la méthode de la partie 4.",
+          "hint": "Faits, valeurs, solutions.",
+          "solution": "Faits : essai, argent, information cachée. Valeurs : progrès médical, santé, liberté, justice. Problème : le consentement n'est ni éclairé ni vraiment libre, car la pauvreté pousse à accepter. Solutions : avis d'un comité d'éthique, information dans la langue locale, droit de refuser et de se retirer, suivi médical, accès au médicament après l'essai.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Faut-il limiter la recherche scientifique ? » Introduction et plan.",
+          "hint": "Chercher, appliquer.",
+          "solution": "Problème : limiter la recherche peut priver de remèdes ; ne pas la limiter peut sacrifier des hommes. I. Non : liberté de l'esprit, progrès. II. Oui : Nuremberg, Tuskegee ; la personne n'est pas un moyen (Kant). III. On ne limite pas la connaissance, mais ses **méthodes** et ses **applications**, par une délibération publique ; la limite est une protection, non une censure.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "Les principes et les finalités de la bioéthique",
+      "theme": "La pratique et les fins",
+      "summary": "Autonomie, bienfaisance, non-malfaisance, justice.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux malades, un seul appareil. L'un est jeune, l'autre est ministre. Qui doit l'avoir ? Au nom de quoi ?\n\n## 1. Quatre principes\n\nFormulés par **Beauchamp** et **Childress** en 1979.\n\n**a) L'autonomie** : respecter la décision d'une personne **informée** et libre. Elle fonde le **consentement éclairé** et le secret médical.\n\n*Limite* : l'enfant, la personne inconsciente ; le rôle de la famille dans la décision, important dans beaucoup de sociétés africaines.\n\n**b) La bienfaisance** : agir pour le **bien** du patient.\n\n*Limite* : le **paternalisme**, quand le médecin décide seul de ce qui est bon.\n\n**c) La non-malfaisance** : d'abord, **ne pas nuire**. Ce principe rappelle la tradition d'**Hippocrate**.\n\n**d) La justice** : répartir équitablement les soins, sans discrimination.\n\n![Quatre principes de la bioéthique](/cours/philosophie-tle/bioethique.svg)\n\n## 2. La dignité\n\nPrincipe qui soutient les autres : la personne a une valeur **absolue**. Pour Kant, ce qui a un **prix** peut être remplacé ; ce qui n'a pas de prix a une **dignité**.\n\nConséquences : le corps humain ne se vend pas ; nul ne peut être réduit à un cobaye.\n\n## 3. Quand les principes s'opposent\n\nUn patient refuse un traitement qui le sauverait. **Autonomie** : respecter son refus. **Bienfaisance** : le soigner. On vérifie d'abord qu'il a **compris**, qu'il n'agit pas par peur ou par pression ; on dialogue ; on cherche une autre solution.\n\nAucun principe n'est automatiquement supérieur : il faut **peser** et **justifier**.\n\n## 4. Des questions ouvertes\n\n- **don d'organes** : entre générosité et trafic\n- **tests génétiques** : prévenir une maladie, comme la drépanocytose, sans exclure les personnes\n- **clonage reproductif** : largement condamné, car il fabrique un être pour ressembler à un autre\n- **modification du génome** : soigner, ou « améliorer » l'homme ?\n\nLe philosophe **Jürgen Habermas** craint que l'enfant dont on aurait choisi les gènes ne se sente plus l'auteur de sa vie.\n\n## 5. Les finalités\n\n- **protéger** la dignité et les droits de la personne\n- **orienter** la science vers le bien de tous\n- **prévenir** les abus, surtout envers les plus faibles\n- **préserver** la vie sur Terre et les générations futures\n- **éclairer** le législateur et le citoyen\n\nLa bioéthique n'est pas un frein : c'est un **gouvernail**.\n\n## À retenir\n\n- Autonomie, bienfaisance, non-malfaisance, justice.\n- Ce qui a une dignité n'a pas de prix.",
+      "exercises": [
+        {
+          "title": "Quel principe ?",
+          "statement": "a) Expliquer l'opération et demander l'accord ; b) ne pas prescrire un produit plus dangereux que la maladie ; c) soigner le pauvre comme le riche ; d) tout faire pour soulager.",
+          "hint": "Les quatre principes.",
+          "solution": "a) Autonomie ; b) non-malfaisance ; c) justice ; d) bienfaisance.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un seul appareil",
+          "statement": "Reprends le cas du début. Quels critères sont acceptables ? Lesquels ne le sont pas ?",
+          "hint": "Rang social ou urgence ?",
+          "solution": "Acceptables : gravité, chances de réussite, ordre d'arrivée à urgence égale ; critères connus d'avance. Inacceptables : fonction, richesse, ethnie, relations. La justice demande une règle qui vaudrait même si l'on ignorait qui l'on est, idée proche du « voile d'ignorance » de John Rawls.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Mon corps m'appartient-il ? » Introduction et plan détaillé.",
+          "hint": "Avoir un corps, être un corps.",
+          "solution": "Problème : si le corps est à moi, puis-je le vendre ? S'il ne l'est pas, à qui est-il ? I. Il m'appartient : nul ne peut en disposer sans moi (Locke, consentement). II. Il n'est pas une chose que je possède : je **suis** mon corps ; dignité (Kant), interdiction de la vente. III. J'en suis responsable plutôt que propriétaire ; je peux donner (sang), non vendre ; la société doit protéger ceux que la misère pousserait à le faire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

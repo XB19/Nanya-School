@@ -37,6 +37,11 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `maths-tle-a4.json` | Mathématiques Terminale A4 | 10 | 30 |
 | `maths-tle-c.json` | Mathématiques Terminale C | 31 | 94 |
 | `maths-tle-d.json` | Mathématiques Terminale D | 23 | 69 |
+| `philosophie-1re-a4.json` | Philosophie 1re A4 : l’art | 4 | 12 |
+| `philosophie-1re.json` | Philosophie 1re | 15 | 45 |
+| `philosophie-2nde.json` | Philosophie 2nde | 16 | 48 |
+| `philosophie-tle-a4.json` | Philosophie Tle A4 : langage, existence, État | 8 | 24 |
+| `philosophie-tle.json` | Philosophie Tle | 23 | 69 |
 | `physique-chimie-1re-a4.json` | Physique-Chimie 1re A4 | 9 | 27 |
 | `physique-chimie-1re-c.json` | Physique-Chimie 1re C | 24 | 73 |
 | `physique-chimie-1re-d.json` | Physique-Chimie 1re D | 21 | 63 |
