@@ -6,6 +6,7 @@ Plateforme éducative du primaire au lycée, **multi-écoles** : une seule insta
 
 - [backend/](backend/) — API REST Spring Boot (Java 17)
 - [frontend/](frontend/) — Interface web React + TypeScript
+- [mobile/](mobile/) — Application Android et iPhone pour les élèves et les parents (Expo / React Native), branchée sur le même serveur que le web
 
 ## Lancer le projet en local
 
