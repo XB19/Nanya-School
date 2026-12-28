@@ -1,0 +1,475 @@
+{
+  "course": {
+    "title": "ECM 5e",
+    "subjectCode": "ECM",
+    "levelCode": "5E",
+    "description": "Cours complet de 5e, construit sur le programme officiel d'éducation civique et morale (2024) : 15 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Le civisme : concepts clés",
+      "theme": "Civisme",
+      "summary": "Les mots du bon citoyen.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn robinet public coule toute la nuit. « Ce n'est pas à moi », dit un passant. À qui est-il, alors ?\n\n## 1. Des mots de la même famille\n\n- **Civisme** : dévouement du citoyen envers son pays et ses concitoyens. Il respecte les lois et le bien commun.\n- **Incivisme** : manque de civisme.\n- **Civique** : qui concerne le citoyen. Un devoir civique.\n- **Civilité** : politesse dans la vie de tous les jours.\n- **Citoyen** : membre d'un État, qui a des **droits** et des **devoirs**.\n\n## 2. Bien public et bien privé\n\n- **Bien privé** : il appartient à une personne ou à un groupe. Ton vélo.\n- **Bien public** : il appartient à **tous**. École, hôpital, route, lampadaire, forage.\n\nLe bien public est payé par les **impôts** et le travail de tous. L'abîmer, c'est se voler soi-même.\n\n## 3. L'intérêt général\n\nC'est ce qui est bon pour l'ensemble de la population. Il passe avant l'intérêt d'une seule personne.\n\n**Exemple.** Une route traverse un quartier : quelques maisons sont déplacées et les familles reçoivent un dédommagement, car des milliers de gens en profiteront.\n\n## 4. Le patriotisme\n\nC'est l'amour de sa patrie. Il se montre par des actes : bien travailler, respecter les symboles, aider ses compatriotes. Aimer son pays ne veut **pas** dire mépriser les autres.\n\n## À retenir\n\n- Civisme : respecter les lois, les autres et le bien commun.\n- Le bien public appartient à tous, donc à toi aussi.",
+      "exercises": [
+        {
+          "title": "Public ou privé ?",
+          "statement": "a) Le banc de l'école ; b) la moto de papa ; c) un lampadaire ; d) le téléphone d'Afi.",
+          "hint": "À qui appartient-il ?",
+          "solution": "Publics : a) et c). Privés : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Civisme ou civilité ?",
+          "statement": "a) Payer ses impôts ; b) dire merci ; c) voter ; d) tenir la porte.",
+          "hint": "Envers le pays ou envers une personne ?",
+          "solution": "Civisme : a) et c). Civilité : b) et d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le robinet",
+          "statement": "Un robinet perd 5 litres par heure. Combien d'eau est perdue en une nuit de 10 heures ? En 30 nuits ? Que réponds-tu au passant ?",
+          "hint": "5 × 10.",
+          "solution": "50 L par nuit, 1 500 L en 30 nuits. Je réponds que l'eau est payée par tous : il faut fermer le robinet et signaler la panne.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Comportements civiques et inciviques",
+      "theme": "Civisme",
+      "summary": "Les gestes qui construisent et ceux qui détruisent.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Tout le monde le fait ! » C'est l'excuse la plus fréquente. Est-ce une bonne raison ?\n\n## 1. Des comportements inciviques\n\n- **À l'école** : tricher, graver les tables, arriver en retard, insulter.\n- **Dans la rue** : jeter des ordures, brûler un feu rouge, uriner contre un mur.\n- **Envers l'État** : frauder l'impôt, voler le courant ou l'eau, vandaliser.\n- **Corruption** : donner ou recevoir de l'argent pour un avantage injuste.\n- **En ligne** : diffuser de fausses nouvelles, insulter.\n\n## 2. Des comportements civiques\n\n- respecter la loi, même quand personne ne regarde\n- protéger les biens publics\n- s'immobiliser pendant la montée des couleurs\n- participer aux travaux d'intérêt commun\n- payer ses impôts, voter quand on en a l'âge\n- aider une personne en danger\n- vérifier une information avant de la partager\n\n## 3. Les conséquences de l'incivisme\n\nAccidents, maladies, dépenses pour réparer, méfiance, injustice. Et des **sanctions** : punition à l'école, amende, parfois prison.\n\n## 4. Agir\n\n- donner l'**exemple**\n- parler avec respect à celui qui se trompe\n- signaler un danger à un responsable\n- proposer une solution\n\n## À retenir\n\n- « Tout le monde le fait » n'est pas une excuse.\n- Un petit geste répété par des milliers de gens change un pays.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Civique ou incivique ? a) Dénoncer un vol ; b) casser une vitre du collège ; c) balayer devant sa maison ; d) frauder au péage.",
+          "hint": "Bien commun.",
+          "solution": "Civiques : a) et c). Inciviques : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conséquence",
+          "statement": "Donne une conséquence pour chaque acte : a) voler des câbles électriques ; b) tricher à un examen ; c) partager une rumeur.",
+          "hint": "Qui en souffre ?",
+          "solution": "a) Le quartier est sans courant, et le voleur risque la mort. b) L'examen perd sa valeur, et le tricheur peut être exclu. c) Des gens ont peur ou sont accusés à tort.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le billet",
+          "statement": "Un agent demande à ton oncle 2 000 FCFA « pour aller plus vite ». Ton oncle hésite. Que lui conseilles-tu ?",
+          "hint": "Corruption.",
+          "solution": "De refuser poliment : c'est de la corruption, interdite pour celui qui donne comme pour celui qui reçoit. Il peut demander le tarif officiel et un reçu, puis signaler le fait au responsable du service.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La rue : concepts clés",
+      "theme": "Connaissance de son cadre de vie : la rue",
+      "summary": "Bien nommer pour bien circuler.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Marche sur le trottoir, pas sur la chaussée ! » Sais-tu exactement où tu dois te placer ?\n\n## 1. Les parties de la voie\n\n- **Rue** : voie bordée de maisons, dans une ville ou un village.\n- **Route** : voie qui relie des localités. **Autoroute** : voie rapide réservée aux véhicules à moteur.\n- **Chaussée** : partie où roulent les véhicules.\n- **Trottoir** : partie réservée aux piétons. **Accotement** : bord de la route sans trottoir.\n- **Carrefour** : endroit où des voies se croisent. **Rond-point** : carrefour circulaire.\n- **Passage piéton** : bandes blanches pour traverser.\n- **Caniveau** : fossé où s'écoule l'eau de pluie.\n\n## 2. Les usagers\n\n- **Piéton** : personne à pied.\n- **Cycliste**, **motocycliste** (et son passager), **automobiliste**, conducteur de charrette ou de pousse-pousse.\n\n## 3. La circulation\n\n- **Signalisation** : panneaux, feux, marques au sol, gestes de l'agent.\n- **Priorité** : droit de passer avant un autre.\n- **Embouteillage** : véhicules bloqués.\n\n## 4. La rue est un bien public\n\nElle appartient à tous. On ne peut pas la barrer pour une fête sans autorisation, ni l'occuper avec des marchandises.\n\n## À retenir\n\n- Chaussée : véhicules. Trottoir : piétons.\n- Chaque usager partage la rue avec les autres.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) Bandes blanches pour traverser. b) Endroit où deux rues se croisent. c) Personne à pied.",
+          "hint": "Relis la partie 1 et la partie 2.",
+          "solution": "a) Passage piéton ; b) carrefour ; c) piéton.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rue ou route ?",
+          "statement": "La voie entre Lomé et Atakpamé, et la voie devant l'école : rue ou route ? Justifie.",
+          "hint": "Relie-t-elle des villes ?",
+          "solution": "Lomé–Atakpamé : route, elle relie des villes. Devant l'école : rue, elle est bordée de maisons.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Décrire",
+          "statement": "Décris en quatre phrases le chemin de ta maison à l'école, avec au moins cinq mots de la leçon.",
+          "hint": "Trottoir, carrefour, chaussée…",
+          "solution": "Exemple : « Je sors dans la **rue** et je marche sur l'**accotement**, car il n'y a pas de **trottoir**. Au **carrefour**, j'attends. Je traverse la **chaussée** sur le **passage piéton**. L'école est après le **rond-point**. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les dangers de la rue",
+      "theme": "Connaissance de son cadre de vie : la rue",
+      "summary": "À quoi sert la rue, et comment y rester en sécurité.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn ballon roule sur la chaussée. Un enfant court derrière. Arrête l'image : que peut-il se passer ?\n\n## 1. Les fonctions de la rue\n\n- **circuler**\n- **commercer** : étals, boutiques\n- **se rencontrer**, faire la fête, défiler\n- faire passer eau, électricité et caniveaux\n\n## 2. Les dangers\n\n- **accidents** de la circulation\n- trous, caniveaux ouverts, câbles tombés\n- eau qui coule vite après la pluie\n- **vol**, agression, mauvaises rencontres\n- bruit, poussière, fumées\n- drogue, jeux d'argent\n\n## 3. Se comporter dans la rue\n\n**À pied**\n\n- Marcher sur le trottoir ; sinon, au bord, **face aux véhicules** qui arrivent.\n- Pour traverser : s'arrêter, regarder **à gauche, à droite, puis encore à gauche**, traverser droit, sans courir.\n- Ni téléphone ni écouteurs.\n- La nuit, porter des vêtements **clairs**.\n\n**Sur une moto** : **casque** attaché pour le conducteur **et** le passager.\n\n**Sécurité personnelle**\n\n- Ne pas suivre un inconnu, même s'il dit connaître tes parents.\n- Marcher en groupe, prendre des rues éclairées.\n- En danger : crier, entrer dans une boutique, appeler le **117**.\n\nJamais de jeu sur la chaussée. Après un orage, on ne traverse pas une eau qui court.\n\n## À retenir\n\n- Gauche, droite, gauche, puis je traverse.\n- Casque pour tous sur la moto.",
+      "exercises": [
+        {
+          "title": "Bon ou mauvais réflexe ?",
+          "statement": "a) Traverser en regardant son téléphone. b) Porter un casque comme passager. c) Marcher à trois de front sur la chaussée.",
+          "hint": "Sécurité.",
+          "solution": "Bon : b). Mauvais : a) et c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'inconnu",
+          "statement": "Un homme en voiture te dit : « Ta maman est malade, monte, je t'emmène. » Que fais-tu ?",
+          "hint": "Vérifier.",
+          "solution": "Je ne monte pas. Je m'éloigne, je retourne à l'école ou j'entre dans une boutique, et j'appelle ma famille. Je raconte ce qui s'est passé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le ballon",
+          "statement": "Reprends l'histoire du début. Donne deux gestes que l'enfant aurait dû avoir et une solution pour que cela n'arrive plus.",
+          "hint": "Avant et après.",
+          "solution": "Il aurait dû s'arrêter au bord et laisser passer les véhicules, puis demander à un adulte. Solution : jouer sur un terrain loin de la route, ou installer un filet ou une clôture.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les règles du code de la route",
+      "theme": "Connaissance de son cadre de vie : la rue",
+      "summary": "Le langage commun de tous les usagers.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQue se passerait-il si chacun choisissait son côté de la route et sa couleur de feu ?\n\n## 1. Le code de la route\n\nC'est l'ensemble des **règles** qui organisent la circulation. Il s'adresse à **tous** : conducteurs, cyclistes, piétons, conducteurs d'animaux.\n\nAu Togo, on roule à **droite**.\n\n## 2. Les feux\n\n- **Rouge** : arrêt obligatoire\n- **Jaune** (orange) : je m'arrête, sauf si je suis trop près\n- **Vert** : je passe, avec prudence\n- **Piéton** : bonhomme rouge, j'attends ; bonhomme vert, je traverse\n\n## 3. Les panneaux : la forme parle\n\n![Formes et couleurs des panneaux routiers](/cours/ecm-5e/panneaux.svg)\n\n- **Triangle** bordé de rouge : **danger**\n- **Rond** bordé de rouge : **interdiction**\n- **Rond bleu** : **obligation**\n- **Carré ou rectangle bleu** : **indication**\n- **Octogone rouge STOP** : arrêt complet\n\n## 4. Les gestes de l'agent\n\nL'agent passe **avant** les feux et les panneaux. Bras levé : tout le monde s'arrête. Agent de face ou de dos : je m'arrête. Agent de profil : je passe.\n\n## 5. Quelques règles essentielles\n\n- casque à moto, ceinture en voiture\n- ni alcool ni téléphone au volant\n- respecter la vitesse, ralentir devant une école\n- pas de surcharge\n- laisser passer ambulances et pompiers\n- avoir l'âge et le permis demandés pour conduire\n\n## 6. En cas d'accident\n\n**Protéger** (signaler le lieu), **alerter** (**118**, ou **117** et **172**), **secourir**. On ne déplace pas un blessé, sauf danger immédiat, comme un feu.\n\n## À retenir\n\n- Triangle : danger. Rond rouge : interdit. Rond bleu : obligatoire.\n- L'agent a priorité sur les feux.",
+      "exercises": [
+        {
+          "title": "Que veut dire… ?",
+          "statement": "a) Feu jaune ; b) triangle bordé de rouge ; c) rond bleu ; d) octogone rouge.",
+          "hint": "Relis les parties 2 et 3.",
+          "solution": "a) Je m'arrête, sauf si je suis trop près ; b) danger ; c) obligation ; d) arrêt complet.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Qui a raison ?",
+          "statement": "Le feu est vert, mais l'agent lève le bras. Le conducteur avance : « C'est vert ! » A-t-il raison ?",
+          "hint": "Ordre des priorités.",
+          "solution": "Non. Les ordres de l'agent passent avant les feux. Il devait s'arrêter.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trois sur une moto",
+          "statement": "Deux frères et leur sœur vont au collège sur une seule moto, sans casque. Relève les infractions et explique les risques.",
+          "hint": "Nombre, casque, équilibre.",
+          "solution": "Surcharge et absence de casque. La moto freine et tourne mal, et la tête n'est pas protégée : un choc même léger peut tuer. Mieux vaut faire deux voyages avec casque, ou aller à pied en groupe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Utilité et organisation de l'école",
+      "theme": "Connaissance de son cadre de vie : l'école",
+      "summary": "Pourquoi l'école et comment elle fonctionne.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« À quoi sert l'école ? Mon grand-père n'y est jamais allé et il a réussi ! » Que réponds-tu ?\n\n## 1. L'école\n\nC'est un lieu où l'on reçoit un **enseignement** et une **éducation**. Elle peut être publique, privée laïque ou confessionnelle. L'éducation est un **droit** pour toute fille et tout garçon.\n\n## 2. Son utilité\n\n- **Instruire** : lire, écrire, compter, comprendre le monde\n- **Éduquer** : vivre ensemble, respecter les règles\n- **Préparer** à un métier\n- **Former** des citoyens libres, capables de réfléchir\n\nLe grand-père a appris autrement, au champ ou à l'atelier. L'école ne remplace pas ce savoir : elle en ajoute d'autres et ouvre plus de portes.\n\n## 3. Le parcours scolaire\n\n1. **Préscolaire** (maternelle)\n2. **Primaire** : du CP1 au CM2\n3. **Collège** : de la 6e à la 3e, avec le **BEPC**\n4. **Lycée** : de la 2nde à la Terminale, avec le **baccalauréat**\n5. **Université**, grandes écoles\n\nÀ côté existent l'enseignement **technique** et la formation professionnelle, tout aussi utiles.\n\n## 4. L'organisation\n\nL'année est divisée en périodes, avec des devoirs, des compositions et des bulletins. Les inspecteurs et le ministère veillent à la qualité.\n\n## À retenir\n\n- L'école instruit, éduque et prépare l'avenir.\n- C'est un droit pour les filles comme pour les garçons.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range : lycée, primaire, université, préscolaire, collège.",
+          "hint": "Du plus jeune au plus âgé.",
+          "solution": "Préscolaire, primaire, collège, lycée, université.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel rôle ?",
+          "statement": "Instruire, éduquer ou préparer à un métier ? a) Apprendre les fractions ; b) apprendre à écouter les autres ; c) visiter un atelier.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Instruire ; b) éduquer ; c) préparer à un métier.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Adjo doit rester à la maison",
+          "statement": "Ses parents gardent Adjo, 12 ans, pour vendre au marché, et envoient ses frères à l'école. Donne trois arguments pour les convaincre.",
+          "hint": "Droit, avenir, famille.",
+          "solution": "C'est son droit, comme pour ses frères. Une fille instruite gagne mieux sa vie et soigne mieux sa famille. Elle saura gérer un commerce et ne pas se faire tromper. Elle peut aider après les cours, sans quitter l'école.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La vie au collège",
+      "theme": "Connaissance de son cadre de vie : l'école",
+      "summary": "Qui fait quoi, et comment chaque élève participe.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn élève est blessé, un autre veut créer un club, un troisième a perdu son bulletin. À qui s'adresser ?\n\n## 1. Le personnel\n\n- **Directeur** : dirige l'établissement, représente l'administration.\n- **Professeurs** : enseignent, évaluent, conseillent. **Professeur titulaire** : suit une classe.\n- **Surveillants** : sécurité, retards, discipline.\n- **Secrétaire**, **économe** : dossiers, argent.\n- **Gardien**, agents d'entretien. Leur travail mérite autant de respect que les autres.\n\n## 2. Les élèves\n\n- **Délégué (major) de classe** : élu, il parle au nom de ses camarades et transmet les informations.\n- **Conseil de classe** : fait le bilan du travail.\n\n## 3. Les parents\n\nIls se réunissent en association (**APE**) pour soutenir l'établissement.\n\n## 4. Les activités\n\n- **Scolaires** : cours, devoirs, compositions.\n- **Parascolaires** : sport, théâtre, club d'anglais, journal, club environnement, secourisme.\n\nElles développent talents, confiance et esprit d'équipe.\n\n## 5. Droits et devoirs de l'élève\n\n- **Droits** : être instruit, respecté, protégé, écouté. Aucune violence n'est permise, ni entre élèves, ni de la part d'un adulte.\n- **Devoirs** : être présent et ponctuel, travailler, respecter les personnes et le matériel.\n\n## À retenir\n\n- Chacun a un rôle au collège.\n- Le délégué représente la classe, il ne la commande pas.",
+      "exercises": [
+        {
+          "title": "À qui s'adresser ?",
+          "statement": "a) Bulletin perdu ; b) bagarre dans la cour ; c) leçon non comprise.",
+          "hint": "Relis la partie 1.",
+          "solution": "a) Le secrétariat ; b) le surveillant ; c) le professeur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un bon délégué",
+          "statement": "Donne quatre qualités d'un bon délégué. Est-ce forcément le premier de la classe ?",
+          "hint": "Écouter, parler, être juste…",
+          "solution": "À l'écoute, responsable, honnête, capable de parler avec calme. Non : il faut surtout savoir représenter les autres.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Créer un club",
+          "statement": "Avec trois amis, tu veux créer un club environnement. Écris les étapes.",
+          "hint": "Idée, autorisation, organisation.",
+          "solution": "1) Définir le but et les activités. 2) Trouver un professeur qui nous aide. 3) Demander l'autorisation au directeur. 4) Inviter les élèves et élire un bureau. 5) Fixer un jour de réunion et une première action, par exemple planter dix arbres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Les subdivisions du Togo",
+      "theme": "Décentralisation au Togo",
+      "summary": "Régions, préfectures, communes et cantons.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo s'étend sur environ 600 km du nord au sud. Peut-on tout décider depuis Lomé ?\n\n## 1. Deux façons d'organiser\n\n- **Déconcentration** : l'État **nomme** des représentants sur le terrain. Ils appliquent ses décisions. On parle de **circonscriptions administratives**.\n- **Décentralisation** : l'État confie des pouvoirs à des collectivités dirigées par des **élus**. On parle de **collectivités territoriales**.\n\n## 2. Les circonscriptions administratives\n\n- **Région** : dirigée par un **gouverneur**.\n- **Préfecture** : dirigée par un **préfet**. Il y en a **39**.\n- **Canton** : dirigé par un **chef de canton**. Il y en a un peu moins de 400.\n- **Village** : chef de village. **Quartier** : chef de quartier.\n\n## 3. Les collectivités territoriales\n\n- **Commune** : dirigée par un **maire**, choisi au sein du conseil municipal **élu**. Il y en a **117**.\n- **Région** : dirigée par un **conseil régional élu** et son président.\n\nLa région est donc **les deux** à la fois : circonscription et collectivité.\n\n## 4. Les régions\n\nDu nord au sud : **Savanes** (Dapaong), **Kara** (Kara), **Centrale** (Sokodé), **Plateaux** (Atakpamé), **Maritime** (Tsévié).\n\n## 5. Le District autonome du Grand Lomé\n\nIl réunit les préfectures du **Golfe** et d'**Agoè-Nyivé** et leurs communes. Il a un **gouverneur** nommé et un conseil. Le programme le compte comme une sixième région administrative.\n\n## À retenir\n\n- Nommé : circonscription. Élu : collectivité.\n- 5 régions et le Grand Lomé, 39 préfectures, 117 communes.",
+      "exercises": [
+        {
+          "title": "Qui dirige ?",
+          "statement": "a) La préfecture ; b) la commune ; c) le canton ; d) le village.",
+          "hint": "Préfet, maire, chef…",
+          "solution": "a) Le préfet ; b) le maire ; c) le chef de canton ; d) le chef de village.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nommé ou élu ?",
+          "statement": "a) Préfet ; b) conseillers municipaux ; c) gouverneur ; d) conseillers régionaux.",
+          "hint": "Déconcentration ou décentralisation ?",
+          "solution": "Nommés : a) et c). Élus : b) et d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi décentraliser ?",
+          "statement": "Le pont d'un village est cassé. Compare la solution avec et sans décentralisation. Donne un avantage et une difficulté de la décentralisation.",
+          "hint": "Distance, connaissance du terrain, argent.",
+          "solution": "Sans : la demande va jusqu'à la capitale et revient, ce qui prend du temps. Avec : la commune, qui connaît le problème, décide sur place. Avantage : décisions rapides et adaptées, habitants associés. Difficulté : il faut de l'argent et des personnes formées dans chaque commune.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le canton",
+      "theme": "Décentralisation au Togo",
+      "summary": "La chefferie traditionnelle au service des habitants.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDeux familles se disputent un champ. Avant d'aller au tribunal, elles vont voir le chef. Pourquoi lui font-elles confiance ?\n\n## 1. Définition\n\nLe **canton** est une unité qui regroupe plusieurs **villages** ou **quartiers**.\n\n## 2. Organisation\n\n- Le **chef de canton** est à sa tête.\n- Des **notables** et des sages le conseillent.\n- Les **chefs de village** et de **quartier** l'aident.\n\nLa **chefferie traditionnelle** est reconnue par la Constitution : elle garde les us et coutumes.\n\n## 3. Attributions\n\n- conserver les **us et coutumes**\n- **concilier** les habitants : terres, voisinage, familles\n- veiller à la **cohabitation** paisible\n- **transmettre** les informations de l'administration\n\nLe chef **concilie**, mais ne remplace pas le juge. Les crimes, les viols et les violences graves relèvent de la **police et de la justice**. Une accusation de « sorcellerie » ne justifie jamais de frapper ou de chasser quelqu'un.\n\n## 4. Rôle dans la décentralisation\n\n- relayer l'administration\n- soutenir le développement local avec les comités : **CVD** (village), **CDQ** (quartier), **CCD** (canton)\n- encourager le vivre ensemble\n\n## À retenir\n\n- Un canton réunit plusieurs villages ou quartiers.\n- Le chef concilie ; la justice juge.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Un village contient plusieurs cantons. b) Les notables conseillent le chef. c) Le chef peut condamner à la prison.",
+          "hint": "Relis les parties 1 à 3.",
+          "solution": "a) Faux ; b) vrai ; c) faux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mon canton",
+          "statement": "Donne le nom de ton village ou quartier, de ton canton, de ta commune, de ta préfecture et de ta région.",
+          "hint": "Demande à tes parents ou à ton professeur.",
+          "solution": "Réponse personnelle. Exemple : quartier Adidogomé, canton d'Aflao-Sagbado, commune Golfe 7, préfecture du Golfe, Grand Lomé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le chef ou la police ?",
+          "statement": "À qui s'adresser ? a) Les chèvres du voisin mangent les légumes. b) Un homme a battu gravement sa femme. c) Deux familles discutent d'une limite de champ. Justifie.",
+          "hint": "Conflit de voisinage ou crime ?",
+          "solution": "a) Le chef, pour une conciliation. b) La police ou la gendarmerie et le centre de santé : c'est une infraction grave. c) Le chef d'abord ; si l'accord échoue, le tribunal.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Les symboles du Togo",
+      "theme": "Symboles, principes et valeurs",
+      "summary": "Drapeau, hymne, devise et armoiries.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe lundi matin, tout le collège s'immobilise. Le drapeau monte, le chant s'élève. Pourquoi ce morceau de tissu mérite-t-il un tel respect ?\n\n## 1. Un symbole\n\nC'est un signe **concret** qui représente une idée ou un pays. Les symboles de l'État togolais : le **drapeau**, l'**hymne national**, la **devise** et les **armoiries**. On y ajoute le sceau de l'État et la **fête nationale**, le **27 avril**.\n\n## 2. Le drapeau\n\n![Le drapeau du Togo](/cours/ecm-5e/drapeau.svg)\n\n- **Cinq bandes** horizontales égales : trois **vertes** et deux **jaunes**\n- un carré **rouge** en haut, du côté du mât\n- une étoile **blanche** à cinq branches\n\n**Signification**\n\n- **vert** : espérance, agriculture, nature\n- **jaune** : richesses du sol, foi dans le travail\n- **rouge** : sang versé pour l'indépendance, courage, amour\n- **blanc** : pureté, paix, dignité\n\nIl a été créé par l'artiste togolais **Paul Ahyi**.\n\n## 3. L'hymne national\n\nUn **hymne national** est un chant qui éveille l'amour de la patrie. Celui du Togo s'intitule **« Terre de nos aïeux »**. Il a trois couplets et accompagne le pays depuis l'indépendance. Il parle de liberté, d'unité, de courage au travail et de fraternité entre les nations. Apprends-le en classe avec ton professeur.\n\n## 4. La devise\n\n**« Travail – Liberté – Patrie »**\n\n- **Travail** : la richesse vient de l'effort.\n- **Liberté** : bien précieux, conquis en 1960.\n- **Patrie** : le pays que l'on aime et que l'on sert.\n\n## 5. Les armoiries\n\nCe sont des figures qui représentent un État. Sur celles du Togo : un écu ovale avec les lettres **RT**, deux jeunes **lions** dos à dos tenant arc et flèches, deux drapeaux et la devise.\n\nLes lions représentent le **courage** et la **vigilance** ; l'arc et les flèches, la défense de la liberté.\n\n## 6. Se comporter\n\nPendant la montée des couleurs : s'arrêter, se tenir droit, en silence, tête découverte. Ne jamais déchirer, salir ou piétiner le drapeau d'un pays, **quel qu'il soit**.\n\n## À retenir\n\n- Drapeau, hymne, devise, armoiries.\n- Travail – Liberté – Patrie.",
+      "exercises": [
+        {
+          "title": "Les couleurs",
+          "statement": "Combien y a-t-il de bandes vertes ? De bandes jaunes ? De quelle couleur est l'étoile ?",
+          "hint": "Observe le dessin.",
+          "solution": "Trois vertes, deux jaunes, étoile blanche.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Signification",
+          "statement": "Relie : vert, jaune, rouge, blanc / paix, courage, espérance, richesses du sol.",
+          "hint": "Relis la partie 2.",
+          "solution": "Vert : espérance. Jaune : richesses du sol. Rouge : courage. Blanc : paix.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La devise en action",
+          "statement": "Pour chaque mot de la devise, donne un acte qu'un élève de 5e peut accomplir.",
+          "hint": "Au collège, à la maison, dans le quartier.",
+          "solution": "Exemples. Travail : faire ses devoirs soi-même. Liberté : donner son avis et respecter celui des autres. Patrie : protéger le matériel du collège et ne pas salir la rue.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Principes et valeurs du Togo",
+      "theme": "Symboles, principes et valeurs",
+      "summary": "Les règles et les idéaux de la République.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe mot « république » vient du latin *res publica* : la **chose publique**. Le pouvoir n'appartient pas à une personne, mais à tous.\n\n## 1. Principe ou valeur ?\n\n- **Principe** : règle de base qui organise l'État.\n- **Valeur** : idéal qui guide la conduite de chacun.\n\n## 2. Les principes\n\nLa Constitution du 6 mai 2024 dit que le Togo est un **État de droit, laïc, démocratique et social**, « une et indivisible ».\n\n- **État de droit** : tout le monde obéit à la loi, même les dirigeants.\n- **Démocratie** : gouvernement du peuple, par le peuple et pour le peuple.\n- **Laïcité** : l'État n'impose aucune religion et respecte toutes les croyances.\n- **Indivisibilité** : le pays ne se partage pas.\n- **Séparation des pouvoirs** : faire la loi (**législatif**), l'appliquer (**exécutif**), juger (**judiciaire**).\n- **Égalité** devant la loi. **Pluralisme** : plusieurs partis et opinions.\n\n## 3. Les valeurs\n\nTravail, liberté, patrie, dignité, solidarité, paix, justice, unité, respect, partage, hospitalité, respect des anciens et des cultures.\n\n## 4. Au quotidien\n\n- **Solidarité** : aider un camarade malade à rattraper ses cours.\n- **Laïcité** : chrétiens, musulmans, pratiquants des religions traditionnelles et non-croyants étudient ensemble.\n- **Égalité** : même règle et même sanction pour tous.\n\n## À retenir\n\n- Principes : ils organisent l'État. Valeurs : elles guident nos actes.\n- Trois pouvoirs séparés : législatif, exécutif, judiciaire.",
+      "exercises": [
+        {
+          "title": "Quel pouvoir ?",
+          "statement": "a) Voter une loi ; b) juger un voleur ; c) faire appliquer la loi.",
+          "hint": "Trois pouvoirs.",
+          "solution": "a) Législatif ; b) judiciaire ; c) exécutif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel principe ?",
+          "statement": "a) Le fils d'un ministre paie son amende comme tout le monde. b) L'État ne finance pas une religion plutôt qu'une autre. c) Plusieurs partis présentent des candidats.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Égalité, État de droit ; b) laïcité ; c) pluralisme, démocratie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi séparer ?",
+          "statement": "Une seule personne fait la loi, l'applique et juge. Quel est le danger ? Donne un exemple au niveau du collège.",
+          "hint": "Qui peut la contrôler ?",
+          "solution": "Personne ne peut l'arrêter si elle est injuste : elle peut faire une loi pour elle-même et condamner ceux qui la critiquent. Au collège : si un seul élève écrivait le règlement, surveillait et punissait, il pourrait favoriser ses amis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Violence et extrémisme violent",
+      "theme": "Notion de violence",
+      "summary": "Reconnaître toutes les formes de violence.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Je ne l'ai pas frappé, je me suis juste moqué. » Est-ce de la violence ?\n\n## 1. Définition\n\nLa **violence** est l'usage de la force ou du pouvoir, par des actes ou par des paroles, pour faire du mal, contraindre ou humilier.\n\n## 2. Les formes\n\n- **Physique** : coups, bousculades, brûlures\n- **Verbale** : insultes, cris, menaces\n- **Psychologique** : humiliation, chantage, exclusion\n- **Sexuelle** : tout geste sexuel sans consentement, ou imposé à un enfant\n- **Économique** : voler, priver d'argent, exploiter\n- **En ligne** : photos volées, messages de haine\n\nAlors oui : une moquerie répétée est une violence.\n\n## 3. L'extrémisme violent\n\nC'est la volonté d'**imposer** ses idées (politiques, religieuses ou autres) par la violence.\n\n**Facteurs qui poussent** : injustices, chômage, exclusion, ignorance, conflits.\n\n**Facteurs qui attirent** : promesses d'argent, de protection, de gloire, sentiment d'appartenir à un groupe.\n\nDans plusieurs pays du Sahel, et dans le nord de pays côtiers dont le Togo, des groupes armés ont attaqué des villages. Les victimes sont de **toutes** religions et de toutes ethnies.\n\n## 4. Se protéger\n\n- garder l'esprit critique devant les vidéos et les promesses\n- ne jamais répondre à un recruteur\n- parler à un adulte ; **117**, **172** ou **1014** en cas de danger\n- entretenir le dialogue entre communautés\n\nUn enfant victime de violence n'est **jamais** coupable. Il a le droit d'être cru et aidé.\n\n## À retenir\n\n- La violence peut être physique, verbale, psychologique, sexuelle, économique ou en ligne.\n- L'extrémisme violent veut imposer par la force.",
+      "exercises": [
+        {
+          "title": "Quelle forme ?",
+          "statement": "a) Une gifle ; b) « Tu es nul, dégage ! » ; c) une photo gênante publiée ; d) prendre le salaire d'un apprenti.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Physique ; b) verbale ; c) en ligne ; d) économique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pousser ou attirer ?",
+          "statement": "Classe : a) promesse d'une moto ; b) chômage ; c) sentiment d'injustice ; d) envie d'être admiré.",
+          "hint": "Deux sortes de facteurs.",
+          "solution": "Poussent : b) et c). Attirent : a) et d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La vidéo",
+          "statement": "Une vidéo accuse tout un peuple d'être responsable des attaques. Pourquoi est-ce dangereux ? Que fais-tu ?",
+          "hint": "Généralisation.",
+          "solution": "Elle accuse des innocents à cause de leur origine et peut provoquer des vengeances : c'est ce que cherchent les extrémistes. Je ne la partage pas, je la signale, et j'explique que chaque personne ne répond que de ses propres actes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Les conséquences de la violence",
+      "theme": "Notion de violence",
+      "summary": "Sur la victime, sur l'auteur et sur toute la société.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLance une pierre dans l'eau : les cercles s'élargissent. La violence fait pareil : elle touche bien plus que deux personnes.\n\n## 1. Sur les victimes\n\n- **Santé** : blessures, handicap, parfois mort\n- **Psychologie** : peur, cauchemars, tristesse, perte de confiance\n- **Comportement** : isolement, absences, chute des notes\n\n## 2. Sur les auteurs\n\n- honte, regrets, solitude\n- exclusion de l'école\n- **sanctions pénales** : amende, prison\n- habitude de la violence, qui se retourne contre eux\n\n## 3. Sur celui qui rejoint un groupe extrémiste\n\n- rupture avec la famille, perte de son identité\n- exploitation par ses chefs\n- blessures, mort, traumatismes\n- prison, difficulté à revenir dans la société\n\n## 4. Sur la société\n\n- déplacés, écoles et marchés fermés\n- pauvreté, moins d'investissements\n- méfiance entre communautés\n\n## 5. Aider une victime\n\n1. L'**écouter** et la **croire**.\n2. Ne pas la juger, ne pas exiger de détails.\n3. L'accompagner vers un adulte de confiance et un **centre de santé**.\n4. Signaler à l'école, à l'action sociale, à la police ou à la gendarmerie.\n\n## À retenir\n\n- La violence blesse la victime, l'auteur et la société.\n- On écoute, on croit, on accompagne.",
+      "exercises": [
+        {
+          "title": "Pour qui ?",
+          "statement": "Conséquence pour la victime, l'auteur ou la société ? a) Prison ; b) cauchemars ; c) marché fermé.",
+          "hint": "Relis les parties 1 à 4.",
+          "solution": "a) Auteur ; b) victime ; c) société.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Des signes",
+          "statement": "Kodjo ne parle plus, manque les cours et sursaute quand on l'approche. Que peut-il se passer ? Que fais-tu ?",
+          "hint": "Signes, puis aide.",
+          "solution": "Il est peut-être victime de violence ou de harcèlement. Je lui dis que je suis là pour l'écouter, sans le forcer, et je préviens un adulte de confiance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La vengeance",
+          "statement": "« Il m'a frappé, je dois le frapper. » Montre où cela mène et propose une autre voie.",
+          "hint": "Dessine la suite.",
+          "solution": "L'autre reviendra avec ses amis, et le conflit grandira. À la fin, tous sont blessés ou punis. Autre voie : s'éloigner, signaler, demander une médiation et une réparation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "La pollution de l'environnement",
+      "theme": "Santé, environnement et développement",
+      "summary": "Ce que nos activités font à la nature et à notre santé.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn sachet plastique sert dix minutes. Il peut rester dans la nature pendant **des centaines d'années**.\n\n## 1. Définition\n\nLa **pollution** est la dégradation de l'air, de l'eau ou du sol par des substances ou des activités nuisibles.\n\n## 2. Les activités qui polluent\n\n- **À la maison** : ordures, eaux usées, fumée du bois et du charbon\n- **Transports** : gaz d'échappement, huile de vidange\n- **Agriculture** : excès d'engrais et de pesticides, feux de brousse\n- **Industrie et mines** : fumées, rejets, poussières\n- **Commerce** : emballages plastiques\n- **Bruit** : haut-parleurs, moteurs\n\n## 3. Les effets sur l'environnement\n\n- air : fumées et réchauffement du climat\n- eau : poissons morts, eau impropre\n- sol : terres moins fertiles\n- animaux et plantes qui disparaissent\n- inondations dues aux caniveaux bouchés\n\n## 4. Les effets sur la santé\n\n- eau sale : diarrhée, choléra, typhoïde\n- air pollué : toux, asthme, maladies du cœur\n- pesticides : intoxications\n- bruit : mauvais sommeil, surdité\n\n## 5. Agir\n\nRefuser les sachets inutiles, trier, utiliser un foyer amélioré, ne pas vider l'huile dans le caniveau, porter une protection quand on traite un champ, baisser le volume.\n\n## À retenir\n\n- Polluer l'eau, l'air ou le sol, c'est nuire à notre propre santé.\n- Le déchet le plus facile à gérer est celui qu'on ne produit pas.",
+      "exercises": [
+        {
+          "title": "Air, eau ou sol ?",
+          "statement": "Que pollue surtout : a) l'huile de vidange versée dans la rivière ; b) la fumée des pots d'échappement ; c) les piles jetées au champ ?",
+          "hint": "Où va le produit ?",
+          "solution": "a) L'eau ; b) l'air ; c) le sol (puis l'eau).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compter",
+          "statement": "Une famille utilise 6 sachets par jour. Combien en un an (365 jours) ? Et pour 100 familles ? Propose une solution.",
+          "hint": "6 × 365.",
+          "solution": "2 190 sachets par an ; 219 000 pour 100 familles. Solution : un panier ou un sac en tissu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La rivière",
+          "statement": "Une teinturerie donne du travail à 20 personnes, mais verse ses eaux colorées dans la rivière du village. Faut-il la fermer ? Propose une solution équilibrée.",
+          "hint": "Emploi et santé.",
+          "solution": "Avant de fermer, on peut l'obliger à traiter ses eaux dans un bassin ou un filtre, faire contrôler la rivière et choisir des colorants moins nocifs. Si elle refuse et met les habitants en danger, l'autorité peut la fermer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le développement durable",
+      "theme": "Santé, environnement et développement",
+      "summary": "Répondre à nos besoins sans voler ceux de demain.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nOn coupe tous les arbres pour vendre du charbon. Cette année, on gagne beaucoup. Et dans dix ans ?\n\n## 1. Définition\n\nLe **développement durable** répond aux besoins d'aujourd'hui **sans empêcher** les générations futures de répondre aux leurs.\n\n## 2. Trois piliers\n\n- **Économique** : produire, travailler, gagner sa vie\n- **Social** : éducation, santé, égalité, justice\n- **Environnemental** : protéger la nature\n\nUn projet est durable quand les **trois** sont respectés.\n\n**Exemple.** Une coopérative de karité : elle donne un revenu aux femmes, finance l'école et protège les arbres.\n\n## 3. Des actions\n\n- **Reboiser** : le 1er juin est la journée de l'arbre au Togo.\n- Utiliser le **solaire**, des foyers améliorés.\n- Cultiver sans épuiser le sol : compost, rotation des cultures, arbres dans les champs.\n- Économiser l'eau. Recycler.\n- Consommer **local**.\n- Scolariser filles et garçons.\n\nEn 2015, les pays de l'ONU ont adopté **17 objectifs de développement durable** à atteindre pour 2030.\n\n## 4. À l'école\n\nCréer une pépinière, éteindre les lumières, réparer au lieu de jeter, écrire des deux côtés d'une feuille.\n\n## À retenir\n\n- Aujourd'hui **et** demain.\n- Économie, société, environnement : les trois ensemble.",
+      "exercises": [
+        {
+          "title": "Durable ou non ?",
+          "statement": "a) Pêcher tous les poissons, même petits ; b) planter deux arbres pour un coupé ; c) panneaux solaires au dispensaire.",
+          "hint": "Et dans dix ans ?",
+          "solution": "Durables : b) et c). Non durable : a).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les trois piliers",
+          "statement": "Pour un jardin scolaire, donne un avantage économique, un avantage social et un avantage environnemental.",
+          "hint": "Relis la partie 2.",
+          "solution": "Économique : vendre des légumes. Social : cantine, travail en équipe. Environnemental : ombre, compost, sol protégé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le charbon",
+          "statement": "Ton village vit de la vente de charbon de bois et la forêt recule. Propose un plan en trois points.",
+          "hint": "Remplacer, réduire, replanter.",
+          "solution": "1) Replanter des arbres à croissance rapide réservés au bois de feu. 2) Diffuser des foyers améliorés pour brûler moins. 3) Aider les charbonniers à trouver d'autres revenus : apiculture, karité, maraîchage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "course": {
+    "title": "ECM 6e",
+    "subjectCode": "ECM",
+    "levelCode": "6E",
+    "description": "Cours complet de 6e, construit sur le programme officiel d'éducation civique et morale (2024) : 17 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les règles de bienséance",
+      "theme": "Civilité",
+      "summary": "Se conduire avec respect à la maison, à l'école et dans la rue.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans le taxi, un garçon parle très fort au téléphone, les pieds sur le siège, pendant qu'une dame âgée reste debout. Que ressens-tu ? Il a oublié les règles de **bienséance**.\n\n## 1. La civilité\n\n- **Civilité** : respect des autres et de soi-même dans la vie de tous les jours.\n- **Faire preuve de civilité** : agir avec politesse et attention, même envers une personne inconnue.\n- **Bienséance** : ce qu'il convient de faire ou de ne pas faire en société.\n\n## 2. À la maison\n\n- Se laver les mains avant de manger.\n- Saluer ses parents et aider aux travaux.\n- Frapper avant d'entrer dans une chambre.\n- Prévenir quand on sort.\n\n## 3. À l'école\n\n- Arriver à l'heure, dans une tenue propre.\n- Saluer les professeurs et tout le personnel.\n- Lever la main avant de parler. Ne pas manger en classe.\n- Aider un camarade en difficulté.\n\n## 4. Dans la rue et les lieux publics\n\n- Tousser ou éternuer dans son coude.\n- Faire la queue et céder sa place à une personne âgée, malade ou enceinte.\n- Jeter ses déchets dans une poubelle.\n- Ne pas gêner les autres par le bruit.\n\n## À retenir\n\n- La civilité, c'est penser aux autres avant d'agir.\n- Des règles simples rendent la vie commune agréable.",
+      "exercises": [
+        {
+          "title": "Civil ou non ?",
+          "statement": "a) Couper la parole. b) Tenir la porte à quelqu'un. c) Cracher par terre. d) Dire bonjour au gardien.",
+          "hint": "Est-ce que cela respecte les autres ?",
+          "solution": "Civils : b) et d). Non civils : a) et c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois lieux",
+          "statement": "Donne une règle de bienséance pour chaque lieu : la maison, l'école, la rue.",
+          "hint": "Choisis des exemples différents de ceux du cours.",
+          "solution": "Exemples : à la maison, débarrasser son assiette ; à l'école, rendre ce qu'on a emprunté ; dans la rue, demander pardon si l'on bouscule quelqu'un.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le taxi",
+          "statement": "Tu es dans la situation du début de la leçon. Que fais-tu, et comment parles-tu au garçon ?",
+          "hint": "On peut corriger sans humilier.",
+          "solution": "Je propose ma place à la dame. Je m'adresse au garçon calmement : « S'il te plaît, peux-tu parler moins fort et laisser un siège à la dame ? » Je n'insulte pas : on ne défend pas la civilité en étant incivil.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les formules de courtoisie",
+      "theme": "Civilité",
+      "summary": "Les mots qui ouvrent les portes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Donne-moi ça ! » ou « Pourrais-tu me passer le livre, s'il te plaît ? » La demande est la même. Laquelle as-tu envie d'écouter ?\n\n## 1. Saluer\n\n- « Bonjour Madame », « Bonsoir Monsieur », « Salut Afi » (à un camarade).\n- « Je vous souhaite une bonne journée. »\n\n## 2. Demander\n\n- « S'il vous plaît », « Pourriez-vous… », « Puis-je vous demander de… »\n\n## 3. Remercier\n\n- « Merci », « Je vous remercie de votre aide. »\n- On répond : « Je vous en prie » ou « De rien ».\n\n## 4. S'excuser\n\n- « Excusez-moi », « Je vous prie de m'excuser », « Pardon ».\n- Une vraie excuse a trois parties : **reconnaître** sa faute, la **regretter**, **réparer**.\n\n## 5. Tu ou vous ?\n\nOn dit **vous** à un adulte que l'on ne connaît pas bien, à un professeur ou à plusieurs personnes. On dit **tu** à un ami, à un camarade, à un enfant.\n\nDans nos langues aussi, il existe des salutations riches : on demande des nouvelles de la famille, du travail et de la santé. C'est une belle marque de respect.\n\n## À retenir\n\n- Quatre moments : saluer, demander, remercier, s'excuser.\n- Le ton et le regard comptent autant que les mots.",
+      "exercises": [
+        {
+          "title": "La bonne formule",
+          "statement": "Que dis-tu : a) quand tu marches sur le pied de quelqu'un ; b) quand on te donne de l'eau ; c) quand tu entres dans un bureau ?",
+          "hint": "S'excuser, remercier, saluer.",
+          "solution": "a) « Pardon, excusez-moi. » b) « Merci beaucoup. » c) « Bonjour Madame » ou « Bonjour Monsieur ».",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Rends ces phrases courtoises : a) « Pousse-toi ! » b) « Quelle heure ? » c) « Répète ! »",
+          "hint": "Ajoute « s'il vous plaît » et une question.",
+          "solution": "a) « Pardon, pourriez-vous me laisser passer, s'il vous plaît ? » b) « Bonjour, avez-vous l'heure, s'il vous plaît ? » c) « Excusez-moi, pourriez-vous répéter ? »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "S'excuser vraiment",
+          "statement": "Tu as perdu le stylo que Yao t'avait prêté. Écris une excuse complète.",
+          "hint": "Reconnaître, regretter, réparer.",
+          "solution": "« Yao, j'ai perdu le stylo que tu m'avais prêté. Je suis désolé, j'aurais dû y faire attention. Je t'en apporte un autre demain. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'IMC et son interprétation",
+      "theme": "Connaissance de soi et des autres",
+      "summary": "Mesurer sa taille, son poids et comprendre un nombre.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ la visite médicale, l'infirmière mesure ta taille et ton poids, puis fait un calcul. Que cherche-t-elle à savoir ?\n\n## 1. Qu'est-ce que l'IMC ?\n\nL'**indice de masse corporelle (IMC)** compare le poids à la taille. Il donne une **idée** de la corpulence.\n\n**IMC = poids (en kg) ÷ (taille × taille) (en m)**\n\n## 2. Prendre les mesures\n\n- **Taille** : debout, sans chaussures, le dos contre la **toise**.\n- **Poids** : sur un **pèse-personne**, en vêtements légers.\n\n## 3. Calculer\n\n**Exemple.** Un adulte pèse 60 kg et mesure 1,60 m. 1,60 × 1,60 = 2,56. 60 ÷ 2,56 ≈ **23,4**.\n\n## 4. Interpréter chez l'adulte\n\nRepères de l'Organisation mondiale de la santé :\n\n- moins de 18,5 : maigreur\n- de 18,5 à moins de 25 : corpulence normale\n- de 25 à moins de 30 : surpoids\n- 30 et plus : obésité\n\n## 5. Attention, tu grandis encore !\n\nCes repères sont faits pour les **adultes**. Chez un enfant ou un adolescent, le résultat se lit sur une **courbe** qui dépend de l'âge et du sexe. Seul un personnel de santé peut l'interpréter.\n\nL'IMC ne dit ni si l'on est beau, ni si l'on est fort, ni ce que l'on vaut. On ne se moque **jamais** du corps d'un camarade, et chacun peut garder son résultat pour lui.\n\n## À retenir\n\n- IMC = poids ÷ taille².\n- Avant 19 ans, on utilise une courbe selon l'âge, avec un soignant.",
+      "exercises": [
+        {
+          "title": "Le calcul",
+          "statement": "Un adulte pèse 72 kg pour 1,80 m. Calcule son IMC et donne sa catégorie.",
+          "hint": "1,80 × 1,80 = 3,24.",
+          "solution": "72 ÷ 3,24 ≈ 22,2 : corpulence normale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'erreur",
+          "statement": "Koffi calcule : 54 ÷ 1,50 = 36 et conclut « obésité » pour un adulte. Corrige-le.",
+          "hint": "Il a oublié une multiplication.",
+          "solution": "Il faut diviser par la taille au carré : 1,50 × 1,50 = 2,25 ; 54 ÷ 2,25 = 24. L'adulte a une corpulence normale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le conseil",
+          "statement": "Un garçon de 12 ans a un IMC de 17. Il lit le tableau des adultes et s'inquiète : « Je suis trop maigre ! » Que lui expliques-tu ?",
+          "hint": "À qui s'adresse ce tableau ?",
+          "solution": "Le tableau est réservé aux adultes. À 12 ans, le corps grandit, et il faut une courbe selon l'âge. S'il est inquiet, il peut en parler à ses parents et à un infirmier, qui regardera sa croissance sur plusieurs mois.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Surpoids et obésité",
+      "theme": "Connaissance de soi et des autres",
+      "summary": "Comprendre, prévenir et ne jamais se moquer.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nBeaucoup de gens croient qu'être gros est un signe de richesse et de bonne santé. Est-ce vrai ?\n\n## 1. Définitions\n\n- **Surpoids** : excès de graisse dans le corps, qui peut gêner la santé.\n- **Obésité** : excès de graisse plus important. C'est une **maladie**, pas un défaut de caractère.\n\n## 2. Les causes\n\n- Trop d'aliments gras et sucrés, de boissons sucrées, de grignotage.\n- Trop peu d'activité physique.\n- Mais aussi : hérédité, certaines maladies, certains médicaments, manque de sommeil.\n\n## 3. Les conséquences\n\n- **Au quotidien** : essoufflement, ronflements, fatigue, douleurs aux genoux.\n- **À long terme** : hypertension, diabète, maladies du cœur, AVC, certains cancers.\n\n## 4. De bonnes habitudes pour tous\n\n- Manger varié : céréales, légumineuses, légumes, fruits, poisson.\n- Boire de l'**eau** plutôt que des sodas.\n- Bouger une heure par jour : marcher, danser, jouer au ballon.\n- Bien dormir et limiter les écrans.\n\nOn ne saute **pas** de repas et on ne fait **pas** de régime sans avis médical : le corps a besoin d'énergie pour grandir.\n\n## 5. Le respect\n\nLes moqueries font souffrir et n'aident personne. On soutient, on invite à jouer, on ne juge pas.\n\n## À retenir\n\n- L'obésité est une maladie qui se prévient et se soigne.\n- Bien manger, bouger, dormir : c'est bon pour tout le monde.",
+      "exercises": [
+        {
+          "title": "Bonne ou mauvaise habitude ?",
+          "statement": "a) Boire un soda à chaque repas. b) Aller à l'école à pied. c) Grignoter devant la télévision. d) Manger des fruits.",
+          "hint": "Pense à l'énergie reçue et dépensée.",
+          "solution": "Bonnes : b) et d). Mauvaises : a) et c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) L'obésité est toujours due à la paresse. b) Elle peut causer du diabète. c) Il faut sauter le repas du soir pour rester en forme.",
+          "hint": "Relis les causes et les conseils.",
+          "solution": "a) Faux : elle a plusieurs causes. b) Vrai. c) Faux : un enfant doit prendre tous ses repas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Agir ensemble",
+          "statement": "Des élèves se moquent d'Essi à cause de son poids. Elle ne veut plus venir au sport. Propose deux actions.",
+          "hint": "Pour elle, et face aux moqueurs.",
+          "solution": "Je lui dis que je suis de son côté et je l'invite dans mon équipe. Je demande aux autres d'arrêter et, s'ils continuent, j'en parle au professeur ou au surveillant.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Qui suis-je ?",
+      "theme": "Connaissance de soi et des autres",
+      "summary": "Mes qualités, mes talents et mon métier de demain.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSi tu devais te présenter en trois mots, lesquels choisirais-tu ? Difficile ? Apprendre à se connaître demande du temps.\n\n## 1. Quatre mots à distinguer\n\n- **Qualité** : trait de caractère positif. Exemples : patient, honnête, courageux.\n- **Défaut** : trait à améliorer. Exemples : désordonné, impatient.\n- **Talent** : ce que l'on fait bien. Exemples : dessiner, chanter, réparer.\n- **Centre d'intérêt** : ce que l'on aime. Exemples : le football, les animaux, la lecture.\n\n## 2. Ma fiche\n\nPrends une feuille et écris : trois qualités, deux défauts, deux talents, trois centres d'intérêt. Demande ensuite à un ami ce qu'il ajouterait : les autres voient souvent des qualités que nous oublions.\n\n## 3. On peut changer\n\nUn défaut n'est pas pour toujours. On choisit **un** effort précis : « Je prépare mon sac le soir » vaut mieux que « Je serai ordonné ».\n\n## 4. Mon métier d'avenir\n\nPour y réfléchir, je croise trois questions :\n\n1. Qu'est-ce que j'aime ?\n2. Qu'est-ce que je fais bien ?\n3. De quoi la société a-t-elle besoin ?\n\n**Exemple.** Afi aime les plantes, elle est patiente, et son village manque de légumes : elle pense à l'agronomie ou au maraîchage. Tous les métiers sont ouverts aux filles **et** aux garçons.\n\n## À retenir\n\n- Chacun a des qualités, des défauts et des talents.\n- Se connaître aide à choisir son avenir.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Qualité, défaut, talent ou centre d'intérêt ? a) Généreux ; b) bien jouer du tam-tam ; c) aimer les films ; d) menteur.",
+          "hint": "Caractère, savoir-faire ou goût ?",
+          "solution": "a) Qualité ; b) talent ; c) centre d'intérêt ; d) défaut.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un effort précis",
+          "statement": "Komlan dit : « Je suis bavard en classe. » Propose-lui un effort précis et facile à vérifier.",
+          "hint": "Quand ? Comment ?",
+          "solution": "Exemple : « Cette semaine, je note mes idées sur un papier et je les raconte à mes amis à la récréation. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver un métier",
+          "statement": "Yawa aime les machines, elle est curieuse, et les pompes à eau de son village tombent souvent en panne. Quels métiers lui proposes-tu ? Que réponds-tu à celui qui dit « ce n'est pas pour les filles » ?",
+          "hint": "Croise les trois questions.",
+          "solution": "Mécanicienne, technicienne en hydraulique ou ingénieure. Je réponds qu'un métier demande des compétences, pas un sexe, et que de nombreuses femmes l'exercent déjà.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les membres de ma famille",
+      "theme": "Connaissance de soi et des autres",
+      "summary": "Parents directs, parents éloignés et amour familial.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nChez nous, on appelle souvent « tonton » un ami de papa. Fait-il pour autant partie de la famille ?\n\n## 1. La famille\n\nC'est un groupe de personnes unies par la **naissance**, le **mariage** ou l'**adoption**.\n\n- **Famille nucléaire** : parents et enfants.\n- **Famille élargie** : grands-parents, oncles, tantes, cousins… Très importante en Afrique.\n\n## 2. Les parents directs\n\nPère, mère, fils, fille, frère, sœur, demi-frère, demi-sœur, grand-père, grand-mère, petits-enfants.\n\n## 3. Les parents proches ou éloignés\n\n- **Oncle, tante** : frère, sœur de mon père ou de ma mère\n- **Cousin, cousine** : enfants de mon oncle ou de ma tante\n- **Neveu, nièce** : enfants de mon frère ou de ma sœur\n- **Beau-père, belle-mère, beau-frère, belle-sœur** : par le mariage\n\n## 4. L'amour dans la famille\n\n- **Amour filial** : celui des enfants pour leurs parents. Écoute, respect, confiance.\n- **Amour fraternel** : celui des frères et sœurs. Partage, entraide, solidarité.\n\nToutes les familles ne se ressemblent pas : certains enfants vivent avec un seul parent, une grand-mère ou une famille d'accueil. L'important est d'être **aimé et protégé**.\n\nSi un adulte, même de la famille, te fait du mal, ce n'est pas ta faute. Parles-en à une personne de confiance.\n\n## À retenir\n\n- La famille : naissance, mariage ou adoption.\n- L'amour se montre par des gestes de chaque jour.",
+      "exercises": [
+        {
+          "title": "Qui est-ce ?",
+          "statement": "a) La sœur de ma mère. b) Le fils de mon oncle. c) La fille de mon frère. d) Le père de mon père.",
+          "hint": "Dessine un petit arbre.",
+          "solution": "a) Ma tante ; b) mon cousin ; c) ma nièce ; d) mon grand-père.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mon arbre",
+          "statement": "Dessine l'arbre de ta famille sur trois générations. Combien de personnes comptes-tu ?",
+          "hint": "Grands-parents en haut, parents au milieu, enfants en bas.",
+          "solution": "Réponse personnelle. On vérifie que chaque personne est reliée à ses parents et que les générations sont sur la même ligne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un conflit",
+          "statement": "Ton petit frère a cassé ton jouet. Tu es en colère. Que fais-tu pour montrer ton amour fraternel sans cacher ta peine ?",
+          "hint": "Parler, puis réparer.",
+          "solution": "Je me calme, puis je lui explique : « Je suis triste, car j'y tenais. » Je lui demande de m'aider à le réparer et je lui montre où ranger les objets fragiles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Fondements, fonctions et gestion de la famille",
+      "theme": "Connaissance de soi et des autres",
+      "summary": "Ce qui rend une famille solide et comment chacun y contribue.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne maison tient grâce à ses fondations. Et une famille, sur quoi tient-elle ?\n\n## 1. Les fondements\n\n- l'**amour** et le **respect**\n- le **dialogue** : se parler, s'écouter\n- la **confiance** et la **fidélité**\n- l'**empathie** : comprendre ce que l'autre ressent\n- pour beaucoup de familles, la **foi**\n\n## 2. Les fonctions\n\n- donner la vie et prendre soin des enfants\n- **éduquer** et transmettre la langue, les valeurs, la culture\n- nourrir, loger, soigner, **protéger**\n- s'entraider\n\n## 3. Bien gérer la famille\n\n**Le temps** : un planning où chaque tâche a un responsable. Filles **et** garçons y participent.\n\n**L'argent** : prévoir les dépenses utiles avant les envies, et **épargner** un peu.\n\n**Exemple.** Une famille reçoit 90 000 FCFA. Nourriture 45 000, logement et factures 20 000, école et santé 15 000. Il reste **10 000 FCFA** à épargner.\n\n**Les ressources** : fermer le robinet, éteindre les lampes, ne pas gaspiller la nourriture.\n\n## 4. Ma part\n\nBalayer, puiser l'eau, surveiller les petits, bien travailler à l'école. Ces tâches doivent rester **adaptées à l'âge** et laisser du temps pour étudier, jouer et dormir.\n\n## À retenir\n\n- Dialogue, confiance et respect tiennent la famille debout.\n- Chacun aide, selon son âge.",
+      "exercises": [
+        {
+          "title": "Fondement ou fonction ?",
+          "statement": "a) Se faire confiance ; b) nourrir les enfants ; c) dialoguer ; d) éduquer.",
+          "hint": "Valeur ou rôle ?",
+          "solution": "Fondements : a) et c). Fonctions : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le budget",
+          "statement": "Une famille reçoit 75 000 FCFA. Elle dépense 38 000 pour la nourriture, 17 000 pour le logement, 12 000 pour l'école. Combien peut-elle épargner ? En combien de mois aura-t-elle 40 000 FCFA ?",
+          "hint": "Additionne les dépenses.",
+          "solution": "75 000 − 67 000 = 8 000 FCFA par mois. 40 000 ÷ 8 000 = 5 mois.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le planning",
+          "statement": "Dans une famille, Ama (12 ans) fait toutes les tâches et ses deux frères (11 et 14 ans) ne font rien. Est-ce juste ? Propose une solution.",
+          "hint": "Partage et école.",
+          "solution": "Ce n'est pas juste : Ama a moins de temps pour étudier. On fait en famille un planning tournant : par exemple, vaisselle, balayage et eau changent de responsable chaque semaine.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La maison : description et utilité",
+      "theme": "Connaissance de son cadre de vie",
+      "summary": "Le lieu où l'on vit et comment en prendre soin.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nCase ronde en terre dans le nord, tata tamberma du Koutammakou, maison en ciment à Lomé : les maisons du Togo sont très différentes. À quoi servent-elles toutes ?\n\n## 1. Définition et description\n\nLa **maison** est une construction où l'on habite. On y trouve souvent :\n\n- des **chambres** pour dormir\n- un **salon** pour recevoir\n- une **cuisine**, bien aérée\n- une **douche** et des **toilettes**\n- une **cour**, une véranda, un grenier\n\n## 2. Son utilité\n\n- **Abriter** : soleil, pluie, vent, animaux.\n- **Protéger** : les personnes et les biens.\n- **Réunir** la famille.\n- Permettre le **repos**, l'étude et l'intimité.\n\nAvoir un logement convenable est un **droit** reconnu dans le monde.\n\n## 3. En prendre soin\n\n- Balayer chaque jour, aérer les pièces.\n- Nettoyer cuisine et toilettes avec de l'eau et du savon.\n- Vider les récipients où l'eau dort : les moustiques y pondent.\n- Ranger, réparer vite ce qui est cassé.\n- Peindre et planter quelques fleurs.\n\n## 4. Le Koutammakou\n\nDans la région de la Kara, les Batammariba construisent des maisons-tours en terre, les **takienta**. Ce paysage est inscrit au **patrimoine mondial de l'UNESCO** depuis 2004.\n\n## À retenir\n\n- La maison abrite, protège et réunit.\n- Une maison propre évite des maladies.",
+      "exercises": [
+        {
+          "title": "À chaque pièce son rôle",
+          "statement": "Où fait-on : a) la cuisine ; b) recevoir un invité ; c) dormir ; d) se laver ?",
+          "hint": "Pense aux noms des pièces.",
+          "solution": "a) Cuisine ; b) salon ; c) chambre ; d) douche.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les moustiques",
+          "statement": "Cite trois endroits de la cour où l'eau peut dormir. Que fais-tu ?",
+          "hint": "Récipients, déchets, creux.",
+          "solution": "Vieux pneus, boîtes de conserve, pots de fleurs. Je les vide, je les retourne ou je les jette, et je couvre les réserves d'eau.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tradition et climat",
+          "statement": "Une case en terre à toit de paille est plus fraîche qu'une maison en tôle. Donne un avantage et un inconvénient de chacune.",
+          "hint": "Chaleur, pluie, entretien, prix.",
+          "solution": "Case en terre et paille : fraîche et peu chère, mais à refaire souvent et sensible au feu et aux fortes pluies. Maison en tôle : le toit dure plus longtemps, mais il y fait très chaud et la pluie y fait beaucoup de bruit.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les accidents domestiques",
+      "theme": "Connaissance de son cadre de vie",
+      "summary": "Les reconnaître, les éviter et réagir.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne casserole d'eau bouillante au bord du feu, un petit frère curieux… Il suffit d'une seconde. Beaucoup d'accidents arrivent **à la maison**.\n\n## 1. Définition\n\nUn **accident domestique** arrive sans qu'on le veuille, dans la maison ou autour.\n\n## 2. Les principaux accidents et leur prévention\n\n- **Brûlure** : tourner les manches des casseroles vers l'intérieur, éloigner les enfants du feu.\n- **Intoxication** : ranger pétrole, soude, insecticides et médicaments en hauteur, fermés à clé. Ne **jamais** les mettre dans une bouteille d'eau ou de jus.\n- **Électrocution** : ne pas toucher un fil dénudé ni une prise avec les mains mouillées.\n- **Chute** : ranger, essuyer le sol, éclairer.\n- **Coupure** : ranger couteaux et coupe-coupe.\n- **Noyade** : couvrir les puits et vider les bassines.\n- **Asphyxie** : ne pas brûler de charbon dans une chambre fermée. Pas de petits objets pour les bébés.\n- **Incendie** : ne pas laisser une bougie sans surveillance, fermer la bouteille de gaz.\n\n## 3. Réagir\n\n1. Rester calme et **se protéger** : couper le courant avant de toucher la victime.\n2. **Appeler** un adulte et les secours : **118**, sapeurs-pompiers.\n3. Faire les premiers gestes.\n\n- **Brûlure** : eau propre, fraîche, pendant **10 à 20 minutes**. Ni dentifrice, ni beurre, ni œuf.\n- **Produit avalé** : **ne pas faire vomir**, ne rien donner à boire. Aller vite au centre de santé avec l'emballage.\n- **Saignement** : appuyer fort avec un linge propre.\n\n## À retenir\n\n- La plupart des accidents peuvent être évités.\n- Se protéger, alerter, secourir. Pompiers : 118.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Quel accident risque-t-on : a) sol mouillé ; b) fil dénudé ; c) puits ouvert ; d) pétrole dans une bouteille de jus ?",
+          "hint": "Chute, électrocution, noyade, intoxication.",
+          "solution": "a) Chute ; b) électrocution ; c) noyade ; d) intoxication.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bon geste",
+          "statement": "Ta sœur s'est brûlé la main. Une voisine veut mettre du dentifrice. Que fais-tu ?",
+          "hint": "Eau.",
+          "solution": "Je refuse poliment. Je passe la main sous l'eau fraîche et propre 10 à 20 minutes, je couvre avec un linge propre, et un adulte l'emmène au centre de santé si la brûlure est étendue, profonde ou à la main, comme ici.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Inspecter la maison",
+          "statement": "Tu gardes un enfant de deux ans. Fais une liste de cinq vérifications avant de commencer.",
+          "hint": "Feu, eau, produits, électricité, objets.",
+          "solution": "1) Feu et gaz éteints, casseroles hors de portée. 2) Puits et bassines fermés ou vides. 3) Produits et médicaments sous clé. 4) Prises et fils hors d'atteinte. 5) Couteaux, pièces et petits objets rangés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Je découvre mon collège",
+      "theme": "Connaissance de son cadre de vie",
+      "summary": "Ce qui change après l'école primaire.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ l'école primaire, tu avais un seul maître. Au collège, un professeur entre, un autre sort, et l'emploi du temps ressemble à un puzzle. Pas de panique !\n\n## 1. Ce qui change\n\n- **Plusieurs professeurs**, un par matière.\n- Un **emploi du temps** à lire chaque soir.\n- De **nouvelles matières** : anglais, physique-chimie…\n- Des **coefficients** et des moyennes.\n- Un règlement et de nouveaux responsables : **directeur**, surveillants.\n- Des élèves plus nombreux et plus âgés.\n\n## 2. S'organiser\n\n- Préparer son sac la veille.\n- Noter les devoirs dans un cahier de textes.\n- Apprendre un peu **chaque jour**.\n- Poser des questions dès qu'on ne comprend pas.\n\n## 3. Bien vivre ensemble\n\n- **Camaraderie** : bonne entente entre élèves.\n- **Amitié** : lien plus fort, fondé sur la confiance.\n- **Complémentarité** : l'un aide en maths, l'autre en français.\n- **Différence positive** : nos langues, nos religions et nos goûts différents nous enrichissent.\n\n## 4. Dire non au harcèlement\n\nMoqueries répétées, coups, exclusion, messages méchants : c'est du **harcèlement**. Ce n'est pas un jeu.\n\n- **Victime** : en parler à un adulte. Ce n'est pas de ta faute.\n- **Témoin** : ne pas rire, ne pas filmer, soutenir et alerter.\n\n## À retenir\n\n- Au collège, l'organisation fait la moitié du travail.\n- Personne ne doit rester seul face au harcèlement.",
+      "exercises": [
+        {
+          "title": "Avant, maintenant",
+          "statement": "Cite trois différences entre l'école primaire et le collège.",
+          "hint": "Professeurs, matières, organisation.",
+          "solution": "Exemples : plusieurs professeurs, de nouvelles matières comme l'anglais, un emploi du temps qui change chaque jour.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mon plan de travail",
+          "statement": "Lundi soir : maths et histoire à apprendre pour mercredi, exercice d'anglais pour mardi. Dans quel ordre travailles-tu ?",
+          "hint": "Qu'est-ce qui est le plus urgent ?",
+          "solution": "D'abord l'exercice d'anglais, pour demain. Ensuite, je commence les maths ce soir et je garde l'histoire pour mardi, avec une révision des maths.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le nouveau",
+          "statement": "Un élève arrive du nord et parle avec un accent. Certains l'imitent en riant. Que fais-tu ?",
+          "hint": "Différence positive.",
+          "solution": "Je ne ris pas, je m'assois à côté de lui et je lui montre le collège. Je dis aux autres que cela le blesse. Je lui demande quelques mots de sa langue. Si cela continue, je préviens un adulte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Comprendre l'extrémisme violent",
+      "theme": "Extrémisme violent et culture de la paix",
+      "summary": "Savoir le reconnaître pour s'en protéger.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn inconnu, très gentil, offre de l'argent à un jeune et lui dit : « Ta famille ne te comprend pas. Viens avec nous, mais n'en parle à personne. » Qu'est-ce qui doit t'alerter ?\n\n## 1. Des mots à distinguer\n\n- **Extrémisme** : idées très éloignées de celles des autres, sans accepter la discussion.\n- **Extrémisme violent** : vouloir **imposer** ses idées par la **violence**.\n- **Radicalisation** : chemin par lequel une personne en arrive peu à peu là.\n- **Terrorisme** : attaques destinées à faire peur à toute une population.\n\nAvoir une opinion, une religion ou des coutumes différentes, ce n'est **pas** être extrémiste. Aucune religion ni aucun peuple ne se confond avec l'extrémisme violent.\n\n## 2. Pourquoi des jeunes se laissent-ils tromper ?\n\nPauvreté, injustice, solitude, manque d'informations, promesses d'argent ou de gloire.\n\n## 3. Les signaux d'alerte\n\nPlusieurs signes **ensemble** doivent attirer l'attention :\n\n- rupture soudaine avec la famille et les amis\n- abandon de l'école ou des loisirs\n- paroles de haine contre un groupe\n- voyages ou contacts secrets, argent inexpliqué\n\nUn seul signe ne prouve rien : on n'accuse personne à la légère.\n\n## 4. Que faire ?\n\n- Refuser, s'éloigner, ne pas garder le secret.\n- En parler à un parent, à un enseignant, à un chef religieux ou traditionnel.\n- En danger : police **117** ou gendarmerie **172**.\n\n## À retenir\n\n- L'extrémisme violent veut imposer ses idées par la force.\n- Un secret qui fait peur doit être raconté.",
+      "exercises": [
+        {
+          "title": "Opinion ou violence ?",
+          "statement": "a) Préférer une équipe de football. b) Brûler l'école de ceux qui pensent autrement. c) Pratiquer sa religion. d) Menacer de mort un voisin d'une autre ethnie.",
+          "hint": "Y a-t-il violence ?",
+          "solution": "Simples différences : a) et c). Violence extrémiste : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les signaux",
+          "statement": "Dans l'histoire du début, relève trois éléments inquiétants.",
+          "hint": "Cadeau, famille, secret.",
+          "solution": "L'argent offert sans raison, la volonté d'éloigner le jeune de sa famille, et la demande de garder le secret.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un ami change",
+          "statement": "Ton ami ne vient plus à l'école, évite tout le monde et dit détester un groupe de personnes. Que fais-tu ?",
+          "hint": "Garder le lien, prévenir.",
+          "solution": "Je ne l'insulte pas et je ne l'abandonne pas : je lui parle et je l'écoute. Je préviens un adulte de confiance, car je ne peux pas résoudre cela seul.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Les notions de paix",
+      "theme": "Extrémisme violent et culture de la paix",
+      "summary": "Bien plus que l'absence de guerre.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn pays sans guerre, mais où l'on a faim et où l'on n'ose pas parler, est-il vraiment en paix ?\n\n## 1. Définitions\n\n- **Paix** : situation où les personnes vivent en sécurité, dans la justice et le respect, et règlent leurs conflits **sans violence**.\n- **Culture de la paix** : ensemble de valeurs et de gestes (dialogue, tolérance, solidarité) qui rendent la paix durable.\n\n## 2. Les types de paix\n\n- **Paix intérieure** : avec soi-même\n- **Paix sociale** : dans la famille, à l'école, dans le quartier\n- **Paix nationale** : dans le pays\n- **Paix internationale** : entre les pays\n\n## 3. La guerre et la paix\n\n**La guerre apporte** : morts, blessés, orphelins, réfugiés, écoles fermées, faim, peur.\n\n**La paix apporte** : école, soins, travail, commerce, voyages, fêtes, confiance.\n\n## 4. Des artisans de paix\n\nL'Organisation des Nations unies (**ONU**), l'Union africaine, la CEDEAO. Mais aussi le chef de village qui réconcilie deux familles, et toi, quand tu sépares deux camarades. Le **21 septembre** est la Journée internationale de la paix.\n\n## À retenir\n\n- La paix, c'est la sécurité **et** la justice.\n- Elle se construit chaque jour, par chacun.",
+      "exercises": [
+        {
+          "title": "Guerre ou paix ?",
+          "statement": "a) Marché animé ; b) camp de réfugiés ; c) école ouverte ; d) maisons brûlées.",
+          "hint": "Relis la partie 3.",
+          "solution": "Paix : a) et c). Guerre : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel type de paix ?",
+          "statement": "a) Deux pays signent un accord. b) Je me sens calme et confiant. c) Deux voisins se réconcilient.",
+          "hint": "Entre qui ?",
+          "solution": "a) Paix internationale ; b) paix intérieure ; c) paix sociale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« Sans justice, pas de paix durable. » Explique cette phrase avec un exemple.",
+          "hint": "Que ressent celui qui subit une injustice ?",
+          "solution": "Celui qui subit une injustice garde de la colère, et le conflit peut revenir. Exemple : si l'on partage un terrain en trompant une famille, le calme ne dure pas ; un partage équitable, expliqué à tous, rend la paix solide.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "En paix avec soi-même et avec les autres",
+      "theme": "Extrémisme violent et culture de la paix",
+      "summary": "Gérer sa colère et régler un conflit.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQuand tu es en colère, ton cœur bat vite et tes poings se serrent. C'est normal. Ce que tu **fais** ensuite dépend de toi.\n\n## 1. La paix avec soi-même\n\n- S'accepter avec ses qualités et ses limites.\n- Reconnaître ses erreurs et se pardonner.\n- Dormir, jouer, prier ou méditer, passer du temps avec ceux qu'on aime.\n- Parler quand on est triste ou inquiet.\n\n## 2. Calmer sa colère\n\n1. **Stop** : je m'arrête.\n2. Je **respire** lentement, cinq fois.\n3. Je **m'éloigne** quelques minutes.\n4. Je parle **quand je suis calme**.\n\n## 3. La paix avec les autres\n\n- Écouter sans couper la parole.\n- Dire « **je** » plutôt que « **tu** » : « Je suis blessé quand on se moque de moi » plutôt que « Tu es méchant ».\n- Chercher une solution où chacun gagne.\n- Demander pardon, et pardonner.\n\n## 4. La médiation\n\nSi l'on n'y arrive pas à deux, on demande à une troisième personne, **neutre**, d'aider : un camarade, un professeur, un ancien. Sous l'arbre à palabres, nos grands-parents faisaient déjà ainsi.\n\nPardonner ne veut pas dire tout accepter : si quelqu'un te fait du mal, tu as le droit d'être protégé.\n\n## À retenir\n\n- Toutes les émotions sont permises, pas tous les gestes.\n- « Je » plutôt que « tu », calme avant de parler.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range : parler calmement ; s'arrêter ; s'éloigner ; respirer.",
+          "hint": "Relis la partie 2.",
+          "solution": "S'arrêter, respirer, s'éloigner, parler calmement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Messages en « je »",
+          "statement": "Transforme : a) « Tu prends toujours mes affaires ! » b) « Tu ne m'écoutes jamais ! »",
+          "hint": "Je suis… quand…",
+          "solution": "a) « Je suis gêné quand mes affaires disparaissent, demande-moi avant. » b) « Je suis triste quand j'ai l'impression de ne pas être écouté. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le médiateur",
+          "statement": "Deux élèves se disputent un ballon. Tu es médiateur. Décris tes étapes.",
+          "hint": "Écouter chacun, puis chercher ensemble.",
+          "solution": "Je les fais se calmer. Chacun raconte sans être interrompu. Je résume les deux points de vue. Je demande : « Quelle solution vous convient à tous les deux ? » Par exemple, jouer ensemble ou dix minutes chacun. Ils se mettent d'accord et se serrent la main.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Conserver et protéger les aliments",
+      "theme": "Santé et environnement",
+      "summary": "Moins de gaspillage, moins de maladies.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe poisson acheté le matin sent déjà mauvais le soir. Nos grands-mères savaient le garder des semaines, sans réfrigérateur. Quel est leur secret ?\n\n## 1. Pourquoi conserver ?\n\n- éviter que les microbes se multiplient et rendent malade\n- ne pas gaspiller\n- avoir à manger toute l'année\n\n## 2. Les méthodes de conservation\n\n- **Séchage** : on retire l'eau. Maïs, gombo, poisson.\n- **Salage** : le sel arrête les microbes.\n- **Fumage** : fumée et chaleur. Poisson, viande.\n- **Froid** : réfrigérateur (autour de 4 °C) ou congélateur (−18 °C).\n- **Chaleur** : mise en conserve, stérilisation du lait.\n- **Sucre** : confitures. **Fermentation** : pâte de maïs, soumbala.\n\n## 3. Pourquoi et comment protéger ?\n\nMouches, poussière, souris et mains sales apportent des microbes : diarrhée, choléra, fièvre typhoïde.\n\n- **Couvrir** les aliments.\n- Se **laver les mains** au savon.\n- Laver fruits et légumes à l'eau propre.\n- Séparer viande crue et aliments cuits. **Bien cuire**.\n- Garder les céréales au sec, dans des sacs fermés posés sur des planches.\n- Lire la **date limite**.\n\nUn grain **moisi** peut contenir un poison invisible, que la cuisson ne détruit pas : on le jette.\n\n## À retenir\n\n- Séchage, sel, fumée, froid, chaleur : on arrête les microbes.\n- Couvrir, laver, cuire, séparer.",
+      "exercises": [
+        {
+          "title": "Quelle méthode ?",
+          "statement": "a) Confiture de mangue ; b) lait au réfrigérateur ; c) gombo au soleil ; d) poisson au-dessus d'un feu.",
+          "hint": "Sucre, froid, séchage, fumage.",
+          "solution": "a) Sucre ; b) froid ; c) séchage ; d) fumage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Au marché",
+          "statement": "Tu veux acheter un beignet. Donne trois choses à observer avant.",
+          "hint": "Protection, propreté, fraîcheur.",
+          "solution": "Les beignets sont couverts, la vendeuse se sert d'une pince ou d'un papier et a les mains propres, l'endroit est propre et loin des ordures.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les arachides",
+          "statement": "Oncle Kossi a stocké ses arachides encore humides dans un sac posé par terre. Un mois après, elles sont vertes. Il dit : « Je vais les griller, ce sera bon. » Que lui réponds-tu ?",
+          "hint": "Moisissure et poison.",
+          "solution": "La moisissure peut produire un poison, l'aflatoxine, que la cuisson ne détruit pas. Il faut jeter ces arachides, même pour les animaux. La prochaine fois : bien sécher, trier, et poser le sac sur des planches, au sec.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le comité d'hygiène de l'établissement",
+      "theme": "Santé et environnement",
+      "summary": "Une équipe pour un collège propre.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDes sachets partout, des toilettes sales, une odeur désagréable… Qui doit s'en occuper ? Tout le monde ! Et le **comité d'hygiène** organise le travail.\n\n## 1. Sa composition\n\nElle varie selon l'établissement. En général :\n\n- le **directeur**, ou son représentant\n- un ou deux **enseignants**\n- des **élèves**, filles et garçons, choisis dans chaque classe\n- un représentant des **parents**\n- parfois, un agent de santé\n\n## 2. Son rôle\n\n- **Organiser** le nettoyage\n- **Sensibiliser** : affiches, causeries, sketchs\n- **Contrôler** : cour, toilettes, points d'eau, vendeuses\n- **Proposer** des achats : balais, poubelles, savon\n\n## 3. Ses actions quotidiennes\n\n- balayer les classes et la cour\n- vider les poubelles\n- remplir les dispositifs de **lavage des mains**\n- nettoyer les toilettes\n- vérifier que les aliments vendus sont couverts\n\nCes tâches sont partagées entre **tous**, filles et garçons. Elles ne servent **jamais** de punition humiliante.\n\n## 4. Se laver les mains\n\nEau, savon, **20 secondes** au moins, entre les doigts et sous les ongles. Avant de manger, après les toilettes, après le nettoyage.\n\n## À retenir\n\n- Le comité organise ; tous participent.\n- Mains propres : moins de maladies.",
+      "exercises": [
+        {
+          "title": "Le rôle du comité",
+          "statement": "Vrai ou faux ? a) Il nettoie tout seul le collège. b) Il sensibilise les élèves. c) Il y a des élèves dedans.",
+          "hint": "Organiser ou tout faire ?",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le tour de service",
+          "statement": "Une classe a 48 élèves et l'on nettoie du lundi au vendredi. Combien d'élèves par groupe, si l'on veut 6 groupes ? Que fait le sixième groupe ?",
+          "hint": "48 ÷ 6.",
+          "solution": "8 élèves par groupe. Cinq groupes nettoient, un par jour ; le sixième se repose et remplace celui du lundi la semaine suivante : on tourne.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une campagne",
+          "statement": "Prépare une campagne d'une semaine pour que tous se lavent les mains. Donne trois actions.",
+          "hint": "Montrer, afficher, équiper.",
+          "solution": "Exemples : installer un seau à robinet et du savon devant chaque classe ; faire une démonstration au rassemblement ; organiser un concours d'affiches ou de chansons.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Entretenir son environnement immédiat",
+      "theme": "Santé et environnement",
+      "summary": "Le droit à un milieu sain et le devoir de le protéger.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAprès la pluie, l'eau envahit la rue : le caniveau est bouché par les sachets. Qui les a jetés là ?\n\n## 1. L'environnement immédiat\n\nC'est ce qui nous entoure de près : maison, cour, rue, école, marché, quartier.\n\n## 2. Un droit et un devoir\n\n- **Droit** : chacun a le droit de vivre dans un milieu propre, qui ne rend pas malade.\n- **Devoir** : chacun doit le protéger.\n\n## 3. Les dangers d'un milieu sale\n\n- eaux stagnantes : moustiques, **paludisme**\n- ordures : mouches, rats, **choléra**\n- sachets : **inondations**, animaux étouffés\n- fumées : maladies des poumons\n\n## 4. Les bons gestes\n\n- Mettre les déchets dans une poubelle **fermée**, au bon dépôt.\n- **Trier** : épluchures pour le compost, bouteilles à réutiliser.\n- Curer les caniveaux.\n- Utiliser des toilettes, jamais la nature.\n- Ne pas brûler les plastiques.\n- Planter et arroser des arbres.\n- Participer aux opérations de salubrité du quartier.\n\n## À retenir\n\n- Un milieu sain est un droit **et** un devoir.\n- Un sachet jeté aujourd'hui, une inondation demain.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Quel danger : a) eau stagnante ; b) ordures ; c) sachets dans le caniveau ; d) plastiques brûlés ?",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Paludisme ; b) choléra ; c) inondation ; d) maladies des poumons.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trier",
+          "statement": "Range en deux groupes, compost ou réutilisation : peau de banane, bouteille, feuilles mortes, boîte de lait, restes de légumes.",
+          "hint": "Qu'est-ce qui pourrit ?",
+          "solution": "Compost : peau de banane, feuilles mortes, restes de légumes. Réutilisation : bouteille, boîte de lait.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Convaincre",
+          "statement": "Un voisin dit : « Je paie mes taxes, je peux jeter mes ordures où je veux. » Réponds-lui.",
+          "hint": "Droit de l'un, droit des autres.",
+          "solution": "Les taxes aident à ramasser les ordures, mais ne donnent pas le droit de salir. Ses déchets peuvent rendre malades les enfants du quartier, y compris les siens, et bouchent les caniveaux. Le droit de chacun s'arrête là où il nuit aux autres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Jardins et parterres",
+      "theme": "Santé et environnement",
+      "summary": "Du vert à l'école et à la maison.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDeux collèges voisins : l'un a une cour nue et brûlante, l'autre des arbres, des fleurs et un potager. Où préfères-tu étudier ?\n\n## 1. Définitions\n\n- **Jardin** : terrain où l'on cultive des légumes, des fruits, des fleurs ou des arbres.\n- **Parterre** : petite partie d'un jardin ou d'une cour, garnie de fleurs ou de gazon.\n\n## 2. Les types de jardins\n\n- **Potager** : légumes. Tomate, gombo, adémè.\n- **Verger** : arbres fruitiers. Manguier, oranger.\n- **Jardin d'agrément** : fleurs, repos.\n- **Jardin botanique** : étude des plantes. **Jardin médicinal** : plantes qui soignent.\n\n## 3. Leur utilité\n\n- nourrir et rapporter un peu d'argent\n- embellir, donner de l'**ombre** et de la fraîcheur\n- retenir la terre quand il pleut\n- abriter abeilles et oiseaux\n- **à l'école** : pratiquer les SVT, apprendre à travailler ensemble, enrichir la cantine\n\n## 4. Créer et protéger\n\n1. Choisir un endroit ensoleillé, près de l'eau.\n2. Préparer le sol, ajouter du **compost**.\n3. Semer ou repiquer.\n4. Arroser **tôt le matin ou le soir**.\n5. Désherber, entourer d'une **clôture**.\n\nOn ne marche pas sur les parterres, on ne casse pas les branches, on ne joue pas au ballon à côté.\n\n## À retenir\n\n- Un jardin nourrit, embellit et instruit.\n- Le protéger est l'affaire de tous.",
+      "exercises": [
+        {
+          "title": "Quel jardin ?",
+          "statement": "a) Tomates et oignons ; b) manguiers et orangers ; c) roses et bancs ; d) plantes contre la fièvre.",
+          "hint": "Potager, verger, agrément, médicinal.",
+          "solution": "a) Potager ; b) verger ; c) jardin d'agrément ; d) jardin médicinal.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi le soir ?",
+          "statement": "Pourquoi arrose-t-on tôt le matin ou le soir plutôt qu'à midi ?",
+          "hint": "Que fait l'eau au soleil ?",
+          "solution": "À midi, le soleil fait évaporer une grande partie de l'eau avant que les racines l'absorbent. Matin et soir, on gaspille moins.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projet de classe",
+          "statement": "Votre classe reçoit un terrain de 6 m sur 4 m. Calcule sa surface, propose un partage et trois règles pour le protéger.",
+          "hint": "6 × 4.",
+          "solution": "24 m². Exemple : 16 m² de légumes, 6 m² de fleurs, 2 m² de compost. Règles : un groupe arrose chaque jour, personne ne marche sur les planches, la récolte est partagée ou vendue pour la caisse de la classe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

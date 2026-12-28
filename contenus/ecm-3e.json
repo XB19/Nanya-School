@@ -1,0 +1,382 @@
+{
+  "course": {
+    "title": "ECM 3e",
+    "subjectCode": "ECM",
+    "levelCode": "3E",
+    "description": "Cours complet de 3e, construit sur le programme officiel d'éducation civique et morale (2024) : 12 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Les pratiques démocratiques à l'école",
+      "theme": "Démocratie à l'école",
+      "summary": "Apprendre la démocratie en la pratiquant.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nLe professeur annonce : « Le délégué sera Kossi, je l'ai choisi. » La classe murmure. Qu'est-ce qui la dérange ?\n\n## 1. La démocratie\n\nDu grec *dêmos* (peuple) et *kratos* (pouvoir) : le pouvoir vient du **peuple**.\n\n**Ses bases** : vote libre, respect de la loi, liberté d'expression, égalité, respect de la minorité, dialogue.\n\n## 2. Comment vit-elle au collège ?\n\n- **Respect des textes** : lois scolaires, règlement intérieur. Ils s'imposent à tous.\n- **Liberté d'expression** : conseil de classe, conseil des délégués, journal scolaire, participation à l'écriture du règlement.\n- **Valeurs** : respect de soi, des autres et des institutions, solidarité, travail, honnêteté.\n\nLimite : tout ne se vote pas. On ne vote pas pour savoir si 7 × 8 = 56, ni pour exclure un élève parce qu'il ne plaît pas.\n\n## 3. Élire le conseil de classe\n\n1. Fixer la **date** et les postes : délégué, adjoint, responsables de la propreté, du matériel…\n2. Établir la **liste des électeurs**.\n3. Recevoir les **candidatures**, filles et garçons.\n4. **Campagne** : idées, sans insultes ni cadeaux.\n5. **Vote** : un électeur, une voix, bulletin secret, isoloir.\n6. **Dépouillement** devant tous.\n7. **Résultats** et procès-verbal signé.\n\n**Exemple.** 50 votants, 2 bulletins nuls : 48 suffrages exprimés. Majorité absolue : **25 voix**. Afi 27, Kossi 21 : Afi est élue au premier tour.\n\n## 4. Le rôle du délégué\n\nTransmettre, écouter, proposer, rendre compte. Il n'est ni un chef ni un espion. S'il ne fait pas son travail, la classe peut en discuter.\n\n## À retenir\n\n- Vote libre, secret, égal.\n- La majorité décide, la minorité garde ses droits.",
+      "exercises": [
+        {
+          "title": "Démocratique ou non ?",
+          "statement": "a) Bulletin secret ; b) candidat qui distribue des bonbons ; c) chacun a une voix ; d) interdiction aux filles de se présenter.",
+          "hint": "Relis la partie 3.",
+          "solution": "Démocratiques : a) et c). Non démocratiques : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deuxième tour",
+          "statement": "46 suffrages exprimés : Ama 20, Yao 15, Ayélé 11. Y a-t-il un élu à la majorité absolue ? Que se passe-t-il ?",
+          "hint": "La moitié de 46, plus une voix.",
+          "solution": "Il faut 24 voix : personne n'est élu. On organise un second tour, en général entre Ama et Yao.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La majorité a-t-elle toujours raison ?",
+          "statement": "La classe vote, par 30 voix contre 10, que « les élèves du nord nettoieront les toilettes toute l'année ». Cette décision est-elle démocratique ?",
+          "hint": "Droits de la minorité.",
+          "solution": "Non. Même majoritaire, elle est discriminatoire et contraire à la loi et au règlement. La démocratie protège les droits de chacun, y compris de la minorité. Le nettoyage doit être partagé entre tous.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La police des examens",
+      "theme": "Démocratie à l'école",
+      "summary": "Des règles pour une chance égale à chacun.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDeux candidats au BEPC : l'une a révisé toute l'année, l'autre a acheté « le sujet » sur WhatsApp. Est-ce juste ?\n\n## 1. Définition\n\nLa **police des examens** est l'ensemble des **règles** qui organisent les examens et sanctionnent la fraude. (Ici, « police » veut dire règlement.)\n\n## 2. Ce qu'elle fixe\n\n- inscription, convocation, pièce d'identité\n- horaires et salles, retards\n- matériel **autorisé** et **interdit** (téléphone, montre connectée, documents)\n- surveillance, anonymat des copies\n- fraudes et sanctions\n\n## 3. Son importance\n\n- **égalité** de traitement\n- **confiance** dans le diplôme\n- **dissuasion** de la fraude\n- bon déroulement\n\n## 4. Les fraudes et leurs sanctions\n\nTricher, communiquer, se faire remplacer, divulguer un sujet, acheter une note. Sanctions possibles : exclusion de la salle, annulation de l'examen, interdiction de se présenter pendant plusieurs années, poursuites judiciaires.\n\nSouvent, les « sujets » vendus en ligne sont **faux** : on perd son argent **et** son temps.\n\n## 5. Le bon candidat\n\n**Avant** : réviser régulièrement, dormir, préparer convocation, stylos, règle.\n\n**Le jour J** : arriver 30 minutes plus tôt, lire tout le sujet, commencer par ce que l'on sait, gérer son temps, relire.\n\n**Pendant** : silence, copie personnelle, lever la main en cas de besoin.\n\nLe trac est normal : trois respirations lentes, puis on commence.\n\n## À retenir\n\n- Mêmes règles, mêmes chances.\n- Un diplôme volé ne donne aucune compétence.",
+      "exercises": [
+        {
+          "title": "Permis ou interdit ?",
+          "statement": "a) Deux stylos ; b) téléphone éteint dans la poche ; c) convocation ; d) feuille de formules cachée.",
+          "hint": "Matériel interdit même éteint.",
+          "solution": "Permis : a) et c). Interdits : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Gérer son temps",
+          "statement": "Une épreuve dure 2 heures : lecture 10 min, relecture 15 min, et trois exercices de même importance. Combien de temps par exercice ?",
+          "hint": "120 − 25.",
+          "solution": "95 minutes ÷ 3 ≈ 31 minutes par exercice, soit environ une demi-heure.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon voisin insiste",
+          "statement": "Pendant l'épreuve, ton ami te demande la réponse et menace de ne plus te parler. Que fais-tu ? Que lui dis-tu ensuite ?",
+          "hint": "Risque pour les deux.",
+          "solution": "Je ne réponds pas et je continue ma copie : l'aider pourrait nous faire exclure tous les deux. Après : « Je tiens à notre amitié, mais je ne voulais pas qu'on perde l'année. Révisons ensemble avant la prochaine épreuve. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La Constitution togolaise",
+      "theme": "État et nation",
+      "summary": "La loi des lois.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nAvant un match, tout le monde accepte les mêmes règles. Pour un pays, ces règles s'appellent la **Constitution**.\n\n## 1. Définition\n\nLa **Constitution** est la **loi fondamentale** d'un État. Elle fixe :\n\n- les droits et les devoirs des citoyens\n- l'organisation des pouvoirs\n- les valeurs et les symboles du pays\n\n## 2. Les Constitutions du Togo\n\n- **1961** (9 avril) : Ire République, premier président Sylvanus Olympio\n- **1963** (5 mai) : IIe République\n- **1980** (9 janvier) : IIIe République\n- **1992** (14 octobre) : IVe République, approuvée par référendum\n- **2024** (6 mai) : **Ve République**, adoptée par l'Assemblée nationale\n\nEntre 1967 et 1980, le pays a été dirigé sans Constitution.\n\n## 3. La Ve République : un régime parlementaire\n\n**Le pouvoir législatif : le Parlement**, qui a deux chambres.\n\n- **Assemblée nationale** : **députés** élus au suffrage universel direct pour **6 ans**.\n- **Sénat** : **sénateurs**, mandat de **6 ans**. Deux tiers sont élus par les représentants des collectivités territoriales, un tiers est désigné par le président du Conseil.\n\n**Le pouvoir exécutif**\n\n- **Président de la République** : **chef de l'État**. Il est élu par le Parlement réuni en **Congrès**, pour **4 ans**, renouvelables **une fois**.\n- **Président du Conseil** : **chef du gouvernement** et chef suprême des armées. C'est le chef du parti (ou de la coalition) qui a la majorité à l'Assemblée nationale.\n\n**Le pouvoir judiciaire** : juges et tribunaux, indépendants. Au sommet : **Cour de cassation** et **Conseil d'État**. La **Cour constitutionnelle** vérifie que les lois respectent la Constitution.\n\n![Les institutions de la Ve République togolaise](/cours/ecm-3e/institutions.svg)\n\n## 4. Ce qui a changé\n\nSous la IVe République, les citoyens élisaient directement le président, qui avait l'essentiel du pouvoir exécutif. Désormais, ce sont les parlementaires qui l'élisent, et le président du Conseil gouverne. Ce changement a donné lieu à un **débat** : ses partisans y voyaient un meilleur partage du pouvoir ; ses opposants regrettaient la fin de l'élection directe du président et l'absence de référendum.\n\n## 5. Pourquoi une Constitution ?\n\n- garantir l'**État de droit** : personne n'est au-dessus de la loi\n- protéger les libertés\n- éviter que tous les pouvoirs soient dans les mêmes mains\n- assurer la stabilité\n\n## À retenir\n\n- Constitution du 6 mai 2024 : Ve République, régime parlementaire.\n- Le président du Conseil gouverne ; le président de la République est chef de l'État.",
+      "exercises": [
+        {
+          "title": "Qui suis-je ?",
+          "statement": "a) Je suis élu député pour 6 ans : où est-ce que je siège ? b) Je suis chef du gouvernement. c) Je vérifie que les lois respectent la Constitution.",
+          "hint": "Relis la partie 3.",
+          "solution": "a) À l'Assemblée nationale ; b) le président du Conseil ; c) la Cour constitutionnelle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dates",
+          "statement": "Associe chaque République à son année : IIe, IIIe, IVe, Ve. Combien d'années la Constitution de 1992 a-t-elle duré ?",
+          "hint": "1963, 1980, 1992, 2024.",
+          "solution": "IIe : 1963 ; IIIe : 1980 ; IVe : 1992 ; Ve : 2024. Environ 32 ans (elle a été modifiée plusieurs fois).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare l'élection du président de la République sous la IVe et sous la Ve République : qui vote ? Donne un argument pour et un argument contre chaque système.",
+          "hint": "Suffrage direct ou indirect.",
+          "solution": "IVe : tous les électeurs. Pour : lien direct avec le peuple. Contre : risque de concentrer beaucoup de pouvoir en une personne. Ve : les parlementaires. Pour : le gouvernement dépend du Parlement, qui peut le contrôler. Contre : les citoyens ne choisissent plus directement le chef de l'État.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La hiérarchie des normes",
+      "theme": "État et nation",
+      "summary": "Quelle règle l'emporte quand deux règles se contredisent ?",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLe règlement d'un collège interdit aux filles de s'inscrire au club de football. La loi dit qu'elles ont les mêmes droits. Qui gagne ?\n\n## 1. Définition\n\nUne **norme** est une règle de droit. La **hiérarchie des normes** est le classement de ces règles, de la plus forte à la plus faible.\n\n**Principe** : une règle ne peut **pas contredire** une règle située au-dessus d'elle.\n\n## 2. La pyramide\n\n![La pyramide des normes](/cours/ecm-3e/normes.svg)\n\n1. **Constitution** (et textes de même valeur) : au sommet\n2. **Traités** internationaux ratifiés\n3. **Lois** : votées par le Parlement\n4. **Règlements** : **décrets** et **arrêtés** du gouvernement, puis des préfets et des maires\n5. **Actes locaux** : règlements intérieurs, décisions, contrats\n\nCette pyramide vient du juriste autrichien **Hans Kelsen**.\n\n## 3. Vérifier\n\n- La **Cour constitutionnelle** contrôle les lois.\n- Le **juge administratif** peut annuler un décret ou un arrêté illégal.\n\n## 4. À quoi cela sert-il ?\n\n- cohérence : tout le monde sait quelle règle appliquer\n- **protection** : aucune autorité, même locale, ne peut supprimer un droit garanti par la Constitution\n\n**Réponse du début** : la loi est au-dessus du règlement du collège. La règle est illégale et doit être supprimée.\n\n## À retenir\n\n- Constitution > traités > lois > règlements > actes locaux.\n- Une règle inférieure respecte toujours les règles supérieures.",
+      "exercises": [
+        {
+          "title": "Ranger",
+          "statement": "Du plus fort au plus faible : loi, règlement intérieur, Constitution, arrêté municipal.",
+          "hint": "Regarde la pyramide.",
+          "solution": "Constitution, loi, arrêté municipal, règlement intérieur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Valable ou non ?",
+          "statement": "a) Un maire autorise le travail de nuit des enfants de 12 ans. b) Un collège fixe le début des cours à 7 h. Justifie.",
+          "hint": "Cherche une règle supérieure.",
+          "solution": "a) Non valable : les lois qui protègent les enfants l'interdisent. b) Valable si cela respecte les horaires fixés par le ministère.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Qui saisir ?",
+          "statement": "Un arrêté interdit toute réunion d'association dans une ville, sans limite de temps. Quel droit est touché ? Que peuvent faire les associations ?",
+          "hint": "Liberté de réunion, juge.",
+          "solution": "La liberté de réunion et d'association. Une interdiction générale et sans durée est disproportionnée. Elles peuvent demander au maire de retirer l'arrêté, puis saisir le juge administratif, qui peut l'annuler.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Territorialités et répartition des compétences",
+      "theme": "Décentralisation au Togo",
+      "summary": "Plusieurs autorités sur le même sol, sans se marcher sur les pieds.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nTa rue se trouve à la fois dans un quartier, une commune, une préfecture, une région et un pays. Le lampadaire est cassé. Qui appeler ?\n\n## 1. La territorialité\n\nC'est l'espace où une autorité exerce ses **compétences**. Le maire de Sokodé 1 ne décide pas pour Kara 1.\n\n## 2. La juxtaposition\n\nSur un même sol, plusieurs territoires se **superposent**.\n\n- **État déconcentré** (nommés) : gouverneur, préfet, chefs de canton et de village\n- **Collectivités** (élus) : région, commune\n\nElles existent côte à côte. Une collectivité n'est **pas** la supérieure d'une autre : la région ne commande pas la commune.\n\n## 3. Répartir les compétences\n\n- **Commune** (proximité) : état civil, marchés, voirie locale, ordures, éclairage, écoles de base, eau, espaces verts\n- **Région** (coordination) : aménagement du territoire, lycées, hôpitaux régionaux, formation, développement économique\n- **État** : défense, justice, monnaie, diplomatie, programmes scolaires, grandes routes\n\nOn distingue :\n\n- **compétences propres** : la collectivité décide seule\n- **compétences partagées** : avec l'État\n- **compétences transférées** : confiées par l'État, **avec les moyens**\n\n## 4. Éviter les conflits\n\n- la **loi** sur la décentralisation fixe qui fait quoi\n- le **principe de subsidiarité** : on confie une tâche au niveau le plus proche des habitants capable de la faire\n- **coopération** entre communes (intercommunalité)\n- contrôle de légalité, puis le juge\n\n## 5. Participer\n\nSéances du conseil municipal ouvertes au public, questions au maire, comités de quartier, paiement des taxes locales.\n\n**Réponse du début** : le lampadaire relève de la **commune**.\n\n## À retenir\n\n- Proximité : commune. Coordination : région. Souveraineté : État.\n- Transférer une compétence, c'est aussi transférer l'argent.",
+      "exercises": [
+        {
+          "title": "Commune, région ou État ?",
+          "statement": "a) Monnaie ; b) ordures ; c) lycée ; d) acte de naissance ; e) armée.",
+          "hint": "Relis la partie 3.",
+          "solution": "Commune : b) et d). Région : c). État : a) et e).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le pont",
+          "statement": "Un petit pont relie deux communes. Aucune ne veut payer. Propose une solution.",
+          "hint": "Coopération.",
+          "solution": "Les deux communes signent un accord de coopération et partagent le coût, par exemple selon leur nombre d'habitants. Elles peuvent demander l'aide de la région.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Subsidiarité",
+          "statement": "Pourquoi confie-t-on la propreté à la commune et la défense à l'État ? Que se passerait-il dans le cas inverse ?",
+          "hint": "Proximité, moyens.",
+          "solution": "La propreté demande de connaître chaque rue et d'agir vite. La défense demande une armée unique et beaucoup d'argent. Dans le cas inverse, l'État serait trop loin pour s'occuper des poubelles, et 117 petites armées seraient chères, faibles et dangereuses pour l'unité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les élections au Togo",
+      "theme": "Droit de suffrage",
+      "summary": "Voter, un droit et une responsabilité.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\n« Ma voix ne changera rien. » Si tout le monde pense ainsi, que se passe-t-il ?\n\n## 1. Vocabulaire\n\n- **Droit de suffrage** : droit de voter.\n- **Élection** : choix de représentants par un vote.\n- **Référendum** : les citoyens répondent par oui ou non à une question.\n- **Code électoral** : ensemble des règles des élections.\n- **Suffrage universel** : tous les citoyens majeurs votent. **Direct** : on élit soi-même. **Indirect** : des élus votent.\n- **Scrutin** : opération de vote.\n\n## 2. À quoi sert le code électoral ?\n\nIl fixe qui peut voter et être candidat, la campagne, le vote, le comptage, les recours et les sanctions.\n\n**Pour voter** : être togolais, avoir **18 ans**, jouir de ses droits civiques, être **inscrit** sur la liste électorale.\n\n## 3. Les élections\n\n**Suffrage direct**\n\n- **législatives** : députés\n- **régionales** : conseillers régionaux\n- **municipales** : conseillers municipaux, qui choisissent ensuite le **maire**\n\n**Suffrage indirect**\n\n- **sénatoriales** : deux tiers des sénateurs, élus par les conseillers régionaux et municipaux\n- **président de la République** : élu par le Parlement réuni en Congrès (Constitution de 2024)\n\n## 4. Les étapes\n\n1. Révision des **listes** et cartes d'électeur\n2. **Candidatures**\n3. **Campagne**\n4. **Vote**\n5. **Dépouillement**, dans le bureau de vote\n6. Compilation, puis résultats **provisoires**\n7. **Recours** devant le juge, puis résultats **définitifs**\n\nLa **CENI** (Commission électorale nationale indépendante) organise le scrutin. Des délégués des candidats et des observateurs sont présents.\n\n## 5. Le jour du vote\n\n![Le parcours de l'électeur](/cours/ecm-3e/vote.svg)\n\n1. Je présente ma **carte d'électeur**.\n2. On vérifie mon nom sur la liste.\n3. Je reçois le bulletin.\n4. Dans l'**isoloir**, je marque mon choix, **seul**.\n5. Je glisse le bulletin plié dans l'**urne**.\n6. On marque mon doigt à l'**encre** indélébile, et je signe la liste.\n\nLe vote est **personnel, libre et secret**. L'acheter ou le vendre est un délit.\n\n## 6. Calculer\n\n1 000 inscrits, 640 votants, 20 bulletins nuls. **Participation** : 64 %. **Abstention** : 36 %. Suffrages exprimés : 620. Un candidat obtient 341 voix : 341/620 = **55 %**.\n\n## À retenir\n\n- Le vote est personnel, libre et secret.\n- S'abstenir, c'est laisser les autres choisir.",
+      "exercises": [
+        {
+          "title": "Direct ou indirect ?",
+          "statement": "a) Députés ; b) sénateurs (deux tiers) ; c) conseillers municipaux ; d) président de la République depuis 2024.",
+          "hint": "Relis la partie 3.",
+          "solution": "Direct : a) et c). Indirect : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les chiffres",
+          "statement": "2 500 inscrits, 1 600 votants, 50 nuls. Candidat A : 930 voix, B : 620. Calcule la participation et le score de A.",
+          "hint": "Exprimés : 1 550.",
+          "solution": "Participation : 64 %. A : 930/1 550 = 60 %. B : 40 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Pourquoi l'isoloir ?",
+          "statement": "Un candidat offre un pagne à une vieille dame « si elle vote bien ». Explique-lui à quoi sert l'isoloir et ce que dit la loi.",
+          "hint": "Secret, liberté.",
+          "solution": "Dans l'isoloir, personne ne voit son choix : elle reste libre de voter selon sa conscience, et personne ne peut vérifier. Acheter un vote est interdit et puni. Il vaut mieux refuser le pagne et juger les candidats sur leurs idées et leurs actes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les médias",
+      "theme": "Médias et lutte contre l'extrémisme violent",
+      "summary": "Informer sans déformer.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Ils l'ont dit à la radio, donc c'est vrai ! » Est-ce si simple ?\n\n## 1. Définition\n\nUn **média** est un moyen de diffuser des informations à un grand nombre de personnes.\n\n- **Presse écrite** : journaux, magazines\n- **Radio**, très écoutée dans les villages\n- **Télévision**\n- **Internet** et réseaux sociaux\n\n## 2. Des médias en démocratie\n\n- **libres** : pas de censure\n- **pluralistes** : publics, privés, communautaires, d'opinions différentes\n- **indépendants**\n- **responsables** : ils vérifient, corrigent leurs erreurs, protègent la vie privée\n\nAu Togo, une **haute autorité** chargée de la communication veille au respect des règles et à l'accès équitable des partis aux médias publics.\n\n## 3. Leurs rôles\n\n- **informer**, éduquer, distraire\n- donner la parole à tous, animer le **débat**\n- **enquêter** et contrôler le pouvoir : on parle parfois de « **quatrième pouvoir** »\n\n## 4. Fait ou opinion ?\n\n- **Fait** : « Le pont a été fermé lundi. » On peut le vérifier.\n- **Opinion** : « Cette fermeture est une honte. » C'est un jugement.\n\n## 5. Face à l'extrémisme violent\n\n**Les médias peuvent aider** : expliquer, donner la parole aux victimes et aux chefs religieux, démentir les rumeurs, parler dans les langues locales.\n\n**Ils peuvent nuire** : montrer des images choquantes, répéter la propagande, accuser une communauté.\n\n## À retenir\n\n- Un bon média est libre, pluraliste et vérifie ses informations.\n- Je sépare les faits des opinions.",
+      "exercises": [
+        {
+          "title": "Fait ou opinion ?",
+          "statement": "a) « Le match s'est terminé 2-1. » b) « C'est la plus belle ville du monde. » c) « Il a plu 40 mm hier. »",
+          "hint": "Peut-on vérifier ?",
+          "solution": "Faits : a) et c). Opinion : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un bon titre",
+          "statement": "Un journal titre : « Les étrangers envahissent le marché ! » L'article dit : « Trois commerçants ghanéens ont ouvert une boutique. » Critique le titre et propose-en un autre.",
+          "hint": "Exagération, peur.",
+          "solution": "Le titre exagère et fait peur : trois personnes ne sont pas une invasion. Exemple : « Trois commerçants ghanéens ouvrent une boutique au marché ».",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'attaque",
+          "statement": "Tu es journaliste. Une attaque a eu lieu. Donne trois règles pour en parler avec responsabilité.",
+          "hint": "Vérifier, respecter, ne pas servir les auteurs.",
+          "solution": "1) Vérifier auprès de plusieurs sources avant d'annoncer un bilan. 2) Respecter les victimes : pas d'images choquantes ni de noms avant d'avoir prévenu les familles. 3) Ne pas diffuser la propagande des auteurs ni accuser une communauté.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Les jeunes et les TIC",
+      "theme": "Médias et lutte contre l'extrémisme violent",
+      "summary": "Utiliser Internet sans se laisser utiliser.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne photo envoyée à **une** personne peut être vue par des milliers en une heure. Et on ne peut plus la reprendre.\n\n## 1. Vocabulaire\n\n- **TIC** : technologies de l'information et de la communication.\n- **Réseau social** : site ou application où l'on partage des contenus. WhatsApp, Facebook, TikTok, Instagram.\n- **Moteur de recherche** : outil qui trouve des pages à partir de mots. Google, Bing.\n\n## 2. Les avantages\n\nApprendre, garder le contact, vendre, créer, s'informer, s'engager.\n\n## 3. Les dangers\n\n- **cyberharcèlement**\n- **arnaques** : faux concours, faux emplois, demandes d'argent\n- **chantage** à la photo\n- mauvaises rencontres, recrutement extrémiste\n- contenus violents ou pornographiques\n- **désinformation**, images et voix fabriquées par l'intelligence artificielle\n- dépendance, manque de sommeil\n\n## 4. Se protéger\n\n1. Mot de passe **long** et secret, différent pour chaque compte.\n2. Compte **privé** ; ni adresse, ni école, ni numéro.\n3. Jamais de photo intime, **même à un ami**.\n4. Ne pas aller seul rencontrer un inconnu.\n5. En cas de problème : **garder les preuves** (captures), bloquer, signaler, en parler à un adulte. Ne pas payer un maître chanteur.\n\nDemander une photo intime à un mineur ou la diffuser est un **crime**.\n\n## 5. Vérifier une information\n\n**Qui** l'a écrite ? **Quand** ? Y a-t-il des **preuves** ? D'autres sites **sérieux** le disent-ils ? La photo est-elle ancienne ?\n\n## 6. Bien chercher pour ses études\n\n- quelques mots précis : `causes érosion côtière Togo`\n- comparer deux ou trois sources\n- noter l'adresse et reformuler avec ses mots : copier, c'est tricher\n- une réponse d'IA peut être fausse : on vérifie\n\n## À retenir\n\n- Avant de publier : est-ce vrai, utile, gentil ?\n- Ce qui est en ligne peut y rester.",
+      "exercises": [
+        {
+          "title": "Prudent ou risqué ?",
+          "statement": "a) Mot de passe « 123456 » ; b) compte privé ; c) donner son adresse à un inconnu ; d) comparer deux sites.",
+          "hint": "Relis la partie 4.",
+          "solution": "Prudents : b) et d). Risqués : a) et c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le concours",
+          "statement": "« Félicitations ! Vous avez gagné 500 000 FCFA. Envoyez 5 000 FCFA pour les frais. » Relève deux indices d'arnaque et dis que faire.",
+          "hint": "As-tu participé ? Qui paie ?",
+          "solution": "On gagne à un concours auquel on n'a pas joué, et il faut payer pour recevoir. Je n'envoie rien, je ne donne aucun code, je bloque, je signale et je préviens mes proches.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le chantage",
+          "statement": "Une amie de 15 ans a envoyé une photo à un inconnu. Il menace de la publier si elle n'en envoie pas d'autres. Que lui conseilles-tu, étape par étape ?",
+          "hint": "Elle n'est pas coupable.",
+          "solution": "1) Lui dire que ce n'est pas elle la coupable. 2) Ne plus répondre, ne rien envoyer, ne pas payer. 3) Garder les captures et les pseudonymes. 4) Bloquer et signaler le compte. 5) En parler tout de suite à un adulte de confiance et porter plainte à la police (117) ou à la gendarmerie (172).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "La formation professionnelle",
+      "theme": "Lutte contre la pauvreté",
+      "summary": "Un métier dans les mains.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn électricien compétent trouve du travail partout. Pourtant, beaucoup pensent que l'atelier est « pour ceux qui ont échoué ». Et si c'était un choix intelligent ?\n\n## 1. Définition\n\nLa **formation professionnelle** prépare à l'exercice d'un métier. Elle mêle **théorie** et **pratique**.\n\n- **Formation initiale** : avant de travailler\n- **Formation continue** : pour se perfectionner pendant sa carrière\n- **Apprentissage** : chez un patron, avec un contrat\n\n## 2. Son importance\n\n- trouver ou **créer** son emploi\n- gagner en qualité et en revenu\n- réduire le chômage et la pauvreté\n- fournir au pays les compétences dont il a besoin\n- garder sa dignité et son indépendance\n\n## 3. Où se former au Togo ?\n\n- **CET** et lycées d'enseignement technique et professionnel\n- **IFAD**, instituts de formation en alternance pour le développement : aquaculture à Elavagnon, élevage à Barkoissi, bâtiment à Lomé-Adidogomé\n- centres de formation professionnelle, publics et privés\n- écoles d'agriculture (Tové), de santé\n- apprentissage artisanal, avec le **CFA** (certificat de fin d'apprentissage)\n\nLes conditions changent : on se renseigne auprès de l'établissement ou du ministère.\n\n## 4. Bien choisir\n\n1. Mes goûts et mes talents\n2. Les **besoins** du marché : agriculture et transformation, solaire, froid, bâtiment, numérique, mécanique\n3. Le coût, la durée, le diplôme **reconnu**\n4. Visiter un atelier, parler à un professionnel\n\n## 5. Entreprendre\n\nUne petite entreprise demande une idée utile, un calcul des coûts, de l'épargne, de la rigueur.\n\n**Exemple.** Afi fabrique 100 savons : matières 18 000 FCFA, emballage 4 000. Elle les vend 350 FCFA. Recette : 35 000. **Bénéfice : 13 000 FCFA**.\n\n## À retenir\n\n- Un métier bien appris est une richesse.\n- Se former n'est jamais fini.",
+      "exercises": [
+        {
+          "title": "Quelle formation ?",
+          "statement": "a) Un menuisier suit un stage sur une nouvelle machine. b) Une élève entre au lycée technique. c) Un jeune apprend chez une couturière.",
+          "hint": "Initiale, continue ou apprentissage.",
+          "solution": "a) Continue ; b) initiale ; c) apprentissage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bénéfice",
+          "statement": "Kodjo répare des téléphones : 40 réparations à 2 000 FCFA. Pièces : 28 000 ; loyer : 15 000 ; électricité : 5 000. Quel est son bénéfice ?",
+          "hint": "Recettes − dépenses.",
+          "solution": "80 000 − 48 000 = 32 000 FCFA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Convaincre un père",
+          "statement": "Le père de Mawuli veut absolument qu'il aille au lycée général. Mawuli rêve de devenir technicien solaire. Écris trois arguments respectueux.",
+          "hint": "Emploi, études, projet.",
+          "solution": "« Papa, le pays installe de plus en plus de panneaux solaires et manque de techniciens. Au lycée technique, je passerai aussi un baccalauréat et je pourrai continuer mes études. J'ai visité un atelier, je connais la durée et le coût : je peux te montrer mon projet. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Genre et développement",
+      "theme": "Lutte contre la pauvreté",
+      "summary": "Filles et garçons, partenaires à égalité.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne équipe de football laisse la moitié de ses joueurs sur le banc. Peut-elle gagner ? Un pays qui écarte les femmes fait la même chose.\n\n## 1. Sexe et genre\n\n- **Sexe** : différences **biologiques**.\n- **Genre** : rôles que la **société** attribue aux femmes et aux hommes. Ils changent selon les époques et les pays.\n\n**Exemple.** Porter un enfant dans son ventre relève du sexe. Faire la cuisine relève du genre : un homme en est tout à fait capable !\n\n- **Égalité** : mêmes droits, mêmes chances.\n- **Équité** : donner à chacun ce dont il a besoin pour arriver à cette égalité.\n\n## 2. Les causes des inégalités\n\n- stéréotypes : « les maths, c'est pour les garçons »\n- certaines coutumes, héritage\n- tâches domestiques confiées aux filles\n- pauvreté : on scolarise d'abord le garçon\n- mariages et grossesses précoces\n- violences\n\n## 3. Les conséquences\n\nAbandon scolaire, pauvreté, moins de femmes responsables, talents perdus.\n\n## 4. Des actions\n\n- partager les tâches à la maison\n- scolariser et **maintenir** les filles à l'école\n- punir les violences\n- faciliter l'accès des femmes à la terre et au crédit\n- encourager les femmes aux postes de décision\n- montrer des modèles\n\n## 5. Les avantages pour tous\n\nFamilles en meilleure santé, enfants mieux instruits, revenus plus élevés, économie plus forte, société plus juste. Les **Nana Benz** de Lomé, commerçantes de pagnes, ont fait vivre une grande partie du commerce togolais dans les années 1960 à 1980.\n\nL'égalité libère aussi les garçons : ils ont le droit de pleurer, de cuisiner et de s'occuper d'un bébé.\n\n## À retenir\n\n- Le genre est construit par la société : il peut changer.\n- L'égalité profite à tout le pays.",
+      "exercises": [
+        {
+          "title": "Sexe ou genre ?",
+          "statement": "a) Allaiter ; b) conduire un taxi ; c) balayer ; d) avoir une voix qui mue à la puberté.",
+          "hint": "Biologie ou société ?",
+          "solution": "Sexe : a) et d). Genre : b) et c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Égalité ou équité ?",
+          "statement": "a) Même salaire pour le même travail. b) Des toilettes séparées et des serviettes hygiéniques pour que les filles ne manquent pas l'école.",
+          "hint": "Mêmes droits ou aide adaptée ?",
+          "solution": "a) Égalité ; b) équité, qui permet l'égalité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La journée de deux jumeaux",
+          "statement": "Akou (15 ans) : corvée d'eau 1 h, cuisine 2 h, vaisselle 1 h, devoirs 30 min. Akouété, son frère : football 2 h, devoirs 2 h 30. Compare et propose une journée équitable.",
+          "hint": "Total : 4 h 30 chacun.",
+          "solution": "Akou a 4 h de tâches et 30 min d'étude ; son frère, aucune tâche. En partageant les 4 h, chacun fait 2 h de tâches, et il reste à chacun 2 h 30 pour les devoirs et les loisirs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Les catastrophes naturelles",
+      "theme": "Risques de catastrophes naturelles",
+      "summary": "Quand la nature rencontre notre vulnérabilité.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLa même pluie tombe sur deux quartiers. Dans l'un, on met ses bottes. Dans l'autre, on perd sa maison. Pourquoi ?\n\n## 1. Définitions\n\n- **Aléa** : phénomène dangereux. Forte pluie.\n- **Vulnérabilité** : fragilité des personnes et des biens. Maison construite dans un bas-fond.\n- **Risque** = aléa × vulnérabilité\n- **Catastrophe naturelle** : phénomène naturel qui cause de grands dégâts humains et matériels.\n\n## 2. Les principales catastrophes\n\n**Au Togo** : inondations, sécheresse, vents violents, érosion côtière, feux de brousse, épidémies.\n\n**Ailleurs** : séismes, volcans, tsunamis, cyclones, glissements de terrain.\n\n## 3. Les causes\n\n**Naturelles** : pluies extrêmes, vents, mouvements de la Terre.\n\n**Humaines, qui aggravent**\n\n- déforestation\n- constructions dans des zones inondables\n- caniveaux bouchés par les déchets\n- prélèvement de sable\n- **changement climatique**, dû aux gaz à effet de serre\n\n## 4. Les manifestations\n\n- **Inondation** : l'eau monte, envahit maisons et routes\n- **Sécheresse** : puits à sec, récoltes brûlées\n- **Érosion côtière** : la plage recule de plusieurs mètres par an par endroits\n\n## 5. Les conséquences\n\n- **Humaines** : morts, blessés, déplacés, maladies (choléra, paludisme)\n- **Économiques** : récoltes, routes et commerces détruits, prix en hausse\n- **Sociales** : écoles fermées, familles séparées\n- **Environnementales** : sols emportés, eau polluée\n\nCe n'est ni une punition ni un sort : ces phénomènes s'expliquent, et on peut en réduire les effets.\n\n## À retenir\n\n- Risque = aléa × vulnérabilité.\n- On n'arrête pas la pluie, mais on peut réduire la vulnérabilité.",
+      "exercises": [
+        {
+          "title": "Aléa ou vulnérabilité ?",
+          "statement": "a) Vent violent ; b) toit mal fixé ; c) forte pluie ; d) maison dans le lit d'une rivière.",
+          "hint": "Phénomène ou fragilité ?",
+          "solution": "Aléas : a) et c). Vulnérabilités : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Naturelle ou humaine ?",
+          "statement": "Classe les causes : a) pluie extrême ; b) caniveau plein de sachets ; c) déforestation ; d) séisme.",
+          "hint": "Qui en est responsable ?",
+          "solution": "Naturelles : a) et d). Humaines : b) et c).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux séismes",
+          "statement": "Deux séismes de même force frappent deux pays : 50 morts dans l'un, 20 000 dans l'autre. Explique avec les mots de la leçon.",
+          "hint": "Même aléa…",
+          "solution": "L'aléa est le même, mais la vulnérabilité est différente : constructions solides ou non, population préparée ou non, secours rapides ou non, densité de population. Le risque dépend donc beaucoup de la prévention.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Prévenir et gérer les catastrophes",
+      "theme": "Risques de catastrophes naturelles",
+      "summary": "Se préparer avant, agir pendant, reconstruire après.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn message arrive : « Fortes pluies prévues cette nuit. » Ta famille habite près de la rivière. As-tu un plan ?\n\n## 1. Les services de l'État\n\n- **ANPC**, Agence nationale de la protection civile : **170**\n- **Sapeurs-pompiers** : **118**\n- **Police** : **117** ; **gendarmerie** : **172**\n- service de la **météorologie**\n- services de santé, armée, communes, préfectures\n- partenaires : **Croix-Rouge togolaise**, ONG\n\nEn cas de grande catastrophe, l'État peut déclencher le **plan ORSEC** (organisation des secours).\n\n## 2. Les systèmes d'alerte précoce (SAP)\n\n1. **Surveiller** : pluie, niveau des rivières (balises colorées)\n2. **Prévoir** et analyser\n3. **Alerter** : radio, téléphone, sirène, crieur public\n4. **Réagir** : évacuer selon le plan\n\nBalise : **vert**, normal ; **jaune**, se préparer ; **rouge**, évacuer.\n\n## 3. Les bonnes pratiques communautaires\n\n- curer les caniveaux **avant** les pluies\n- reboiser, protéger les berges\n- interdire de construire dans les zones inondables\n- repérer un lieu de regroupement en hauteur\n- faire des exercices\n- créer un comité et recenser les personnes fragiles\n\n## 4. Les bonnes pratiques individuelles\n\n**Avant** : un sac prêt avec papiers dans un plastique, eau, lampe, radio, médicaments, un peu d'argent.\n\n**Pendant une inondation** : couper l'électricité, monter en hauteur, **ne pas traverser** une eau qui court (30 cm suffisent à emporter une personne), éviter les fils électriques, aider les plus fragiles.\n\n**Après** : attendre l'accord des autorités, boire de l'eau **traitée** ou bouillie, nettoyer, dormir sous moustiquaire, signaler les dégâts.\n\n## 5. L'entraide\n\nAccueillir un voisin, partager, réconforter. Après la peur, parler fait du bien, surtout aux enfants.\n\n## À retenir\n\n- Avant, pendant, après.\n- Un franc dépensé pour prévenir en évite plusieurs pour réparer.",
+      "exercises": [
+        {
+          "title": "Le bon numéro",
+          "statement": "Qui appelle-t-on : a) incendie ; b) inondation, protection civile ; c) vol ?",
+          "hint": "118, 170, 117.",
+          "solution": "a) 118 ; b) 170 ; c) 117 (ou 172).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avant, pendant ou après ?",
+          "statement": "a) Couper le courant ; b) préparer un sac ; c) désinfecter l'eau du puits ; d) curer les caniveaux.",
+          "hint": "Range dans le temps.",
+          "solution": "Avant : b) et d). Pendant : a). Après : c).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le plan de famille",
+          "statement": "Écris le plan d'urgence de ta famille en cinq lignes, pour une inondation.",
+          "hint": "Signal, chemin, lieu, rôles, contacts.",
+          "solution": "Exemple. 1) Signal : balise jaune ou alerte à la radio. 2) Papa coupe le courant, maman prend le sac, je porte ma petite sœur. 3) Chemin : la rue haute, pas le long de la rivière. 4) Rendez-vous : l'école, en hauteur. 5) Contacts : 170, 118 et le numéro de tante Afi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

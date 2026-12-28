@@ -1,0 +1,475 @@
+{
+  "course": {
+    "title": "ECM 4e",
+    "subjectCode": "ECM",
+    "levelCode": "4E",
+    "description": "Cours complet de 4e, construit sur le programme officiel d'éducation civique et morale (2024) : 15 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Citoyen et citoyenneté",
+      "theme": "Citoyenneté",
+      "summary": "Appartenir à un pays et y prendre part.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn joueur de football né à l'étranger de parents togolais porte le maillot des Éperviers. Est-il togolais ? Comment le devient-on ?\n\n## 1. Définitions\n\n- **Citoyen** : personne qui appartient à un État, avec des **droits** et des **devoirs**.\n- **Citoyenneté** : qualité de citoyen.\n- **Adopter un comportement citoyen** : respecter la loi, participer à la vie commune, protéger le bien public.\n- **Nationalité** : lien juridique entre une personne et un État.\n- **Majorité** : âge auquel on devient responsable de ses actes devant la loi et où l'on peut voter : **18 ans**.\n\nUn enfant a la nationalité de son pays ; il exercera tous ses droits de citoyen, comme le vote, à sa majorité.\n\n## 2. Comment a-t-on la nationalité togolaise ?\n\n- **Par filiation** : être né d'un père **ou** d'une mère togolais.\n- **Par la naissance au Togo**, dans certains cas prévus par la loi : par exemple, un enfant qui n'aurait sinon aucune nationalité.\n- **Par le mariage** avec une personne togolaise, selon les conditions de la loi.\n- **Par naturalisation** : un étranger la demande. Il doit remplir des conditions de résidence et de bonne conduite. Elle est accordée par **décret**, après enquête.\n\n**La preuve** : l'**acte de naissance** et le **certificat de nationalité**, puis la carte d'identité.\n\n## 3. Ce que cela implique\n\n- voter et se présenter aux élections\n- être protégé par l'État, même à l'étranger\n- accéder aux emplois publics\n- respecter les lois, payer l'impôt, défendre le pays\n\n## 4. L'acte de naissance\n\nIl est indispensable pour s'inscrire aux examens, voyager et prouver son identité. Il faut déclarer une naissance à l'**état civil** dès les premiers jours.\n\n## À retenir\n\n- Nationalité : un lien juridique. Citoyenneté : des droits et des devoirs.\n- On est togolais surtout par son père ou sa mère.",
+      "exercises": [
+        {
+          "title": "Le bon mot",
+          "statement": "a) Âge de 18 ans. b) Lien juridique avec un État. c) Demande d'un étranger pour devenir togolais.",
+          "hint": "Relis les parties 1 et 2.",
+          "solution": "a) Majorité ; b) nationalité ; c) naturalisation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Togolais ou non ?",
+          "statement": "a) Edem, né à Accra d'une mère togolaise. b) Marie, Française, en vacances à Lomé. c) M. Diallo, Guinéen, naturalisé par décret.",
+          "hint": "Filiation, séjour, décret.",
+          "solution": "a) Oui, par filiation ; b) non ; c) oui, par naturalisation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Sans papiers",
+          "statement": "Akouvi, 15 ans, n'a jamais été déclarée à la naissance. Quels problèmes va-t-elle rencontrer ? Que peut faire sa famille ?",
+          "hint": "Examen, voyage, identité.",
+          "solution": "Elle risque de ne pas pouvoir s'inscrire au BEPC, obtenir une carte d'identité, voyager ou voter plus tard. Sa famille doit s'adresser à l'état civil et au tribunal pour obtenir un jugement qui tient lieu d'acte de naissance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Droits et devoirs du citoyen togolais",
+      "theme": "Citoyenneté",
+      "summary": "Deux faces d'une même pièce.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« J'ai le droit d'aller à l'hôpital. » Oui, mais qui paie les médecins et les murs ? Les droits des uns reposent sur les devoirs de tous.\n\n## 1. Civiques et politiques\n\n**Droits** : voter, être élu, créer un parti ou y adhérer, s'exprimer, se réunir, être jugé équitablement.\n\n**Devoirs** : respecter la Constitution et les lois, respecter les symboles de l'État, participer à la défense du pays, voter en conscience.\n\n## 2. Économiques\n\n**Droits** : travailler, posséder un bien, entreprendre, recevoir un salaire juste, faire grève selon la loi.\n\n**Devoirs** : travailler honnêtement, **payer ses impôts**, protéger les biens publics, refuser la corruption.\n\n## 3. Sociaux et culturels\n\n**Droits** : éducation, santé, logement, langue et culture, repos.\n\n**Devoirs** : élever et scolariser ses enfants, être solidaire, respecter les autres cultures, protéger l'environnement.\n\n## 4. Où sont-ils écrits ?\n\nDans la **Constitution** du 6 mai 2024 et la déclaration des droits et devoirs qui l'accompagne ; dans des textes internationaux comme la Déclaration universelle des droits de l'homme de 1948.\n\n## 5. À quoi servent les impôts ?\n\nÉcoles, hôpitaux, routes, sécurité, salaires des agents. Même un enfant y contribue : une **taxe**, la TVA, est comprise dans le prix de nombreux articles.\n\n## À retenir\n\n- Pas de droits sans devoirs.\n- L'impôt finance ce que nous utilisons tous.",
+      "exercises": [
+        {
+          "title": "Droit ou devoir ?",
+          "statement": "a) Payer l'impôt ; b) être soigné ; c) respecter la loi ; d) aller à l'école.",
+          "hint": "Ce que je reçois, ce que je donne.",
+          "solution": "Devoirs : a) et c). Droits : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quelle catégorie ?",
+          "statement": "Politique, économique ou social-culturel ? a) Voter ; b) créer une entreprise ; c) parler sa langue ; d) se présenter aux élections.",
+          "hint": "Relis les titres.",
+          "solution": "Politiques : a) et d). Économique : b). Culturel : c).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ma liberté et la tienne",
+          "statement": "Un voisin organise des fêtes très bruyantes toutes les nuits : « Je suis libre chez moi ! » Analyse la situation en termes de droits et de devoirs.",
+          "hint": "Où s'arrête la liberté ?",
+          "solution": "Il a le droit de faire la fête, mais les voisins ont droit au repos et à la santé. Sa liberté s'arrête là où elle nuit aux autres. On cherche d'abord un accord sur l'heure et le volume ; sinon, on peut s'adresser au chef de quartier, puis à la mairie ou à la police.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La préfecture",
+      "theme": "Décentralisation au Togo",
+      "summary": "L'État présent sur tout le territoire.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLe préfet n'est pas élu. Le maire l'est. Pourquoi faut-il les deux ?\n\n## 1. Définition\n\nLa **préfecture** est une **circonscription administrative** : une partie du territoire où l'État est représenté. Elle regroupe plusieurs cantons et communes. Le Togo en compte **39**.\n\nLe mot désigne aussi le bâtiment où travaille le préfet.\n\n## 2. Organisation\n\n- Le **préfet**, nommé par décret, représente l'État.\n- Le **cabinet du préfet** l'assiste.\n- Le **secrétaire général** dirige l'administration et le remplace en cas d'absence.\n\n## 3. Attributions\n\n- faire appliquer les **lois** et les décisions du gouvernement\n- maintenir l'**ordre public** et la sécurité\n- **coordonner** les services de l'État : santé, agriculture, éducation\n- organiser les secours en cas de catastrophe\n- délivrer certaines autorisations\n\n## 4. Rôle dans la décentralisation\n\nLes communes sont libres, mais doivent respecter la loi. Le représentant de l'État vérifie que leurs décisions sont **légales** : c'est le **contrôle de légalité**. Il ne décide pas à leur place. Il les conseille et les informe.\n\n**Exemple.** Une commune vote une taxe interdite par la loi : la décision peut être contestée devant le juge.\n\n## À retenir\n\n- Le préfet représente l'État ; le maire représente les habitants de la commune.\n- Le contrôle porte sur la légalité, pas sur les goûts du préfet.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Le préfet est élu. b) Le Togo compte 39 préfectures. c) Le secrétaire général peut remplacer le préfet.",
+          "hint": "Relis les parties 1 et 2.",
+          "solution": "a) Faux ; b) vrai ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Préfet ou maire ?",
+          "statement": "a) Ramasser les ordures ; b) maintenir l'ordre public ; c) construire un marché communal ; d) coordonner les services de l'État.",
+          "hint": "État ou commune ?",
+          "solution": "Maire : a) et c). Préfet : b) et d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le désaccord",
+          "statement": "Un maire décide de peindre les bancs publics en bleu. Le préfet préfère le vert. Peut-il annuler la décision ? Et si le maire interdisait le marché aux personnes d'une autre région ?",
+          "hint": "Légalité.",
+          "solution": "Pour la couleur : non, la décision est légale et relève de la commune. Pour le marché : la mesure est discriminatoire, donc illégale ; le représentant de l'État doit la faire contester.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La région",
+      "theme": "Décentralisation au Togo",
+      "summary": "Penser le développement à grande échelle.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne route relie dix communes. Laquelle doit s'en occuper ? Aucune seule : c'est là que la **région** est utile.\n\n## 1. Définition\n\nLa région est à la fois :\n\n- une **circonscription administrative**, avec un **gouverneur** nommé par l'État ;\n- une **collectivité territoriale**, avec un **conseil régional** élu.\n\nSavanes, Kara, Centrale, Plateaux, Maritime. Le **Grand Lomé** a un statut particulier de district autonome. Les premiers conseillers régionaux ont été élus en **2024**.\n\n## 2. Organisation de la collectivité\n\n- **Conseil régional** : il vote le budget et les projets.\n- **Bureau exécutif**, avec un **président** : il prépare et applique les décisions.\n\n## 3. Attributions\n\n- **aménagement du territoire**\n- développement **économique**\n- formation professionnelle\n- construction et entretien de lycées, d'hôpitaux régionaux\n- transports, tourisme, environnement\n\n## 4. Stratégies de développement\n\n1. **Inventorier** les ressources : sols, eau, mines, sites touristiques, savoir-faire.\n2. Écrire un **plan de développement régional**.\n3. **Associer** la population, les ressortissants installés ailleurs, les associations.\n4. Nouer des **partenariats** avec des ONG, des entreprises et d'autres régions.\n\n**Exemples** : coton et élevage dans les Savanes, café, cacao et cascades dans les Plateaux, port et phosphates au sud.\n\n## À retenir\n\n- La région : un gouverneur nommé, un conseil élu.\n- Connaître ses ressources, planifier, associer.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "Le conseil régional est… (nommé/élu). Le gouverneur est… Le conseil vote le…",
+          "hint": "Relis les parties 1 et 2.",
+          "solution": "Élu ; nommé ; budget.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Commune ou région ?",
+          "statement": "Qui est le mieux placé pour : a) un lycée qui accueille des élèves de cinq communes ; b) la propreté d'une rue ; c) un circuit touristique dans toute la région ?",
+          "hint": "Échelle du projet.",
+          "solution": "a) Région ; b) commune ; c) région.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon plan",
+          "statement": "Choisis ta région. Cite deux ressources, un problème, et propose un projet en trois étapes.",
+          "hint": "Inventorier, planifier, associer.",
+          "solution": "Exemple pour les Plateaux. Ressources : fruits, cascades. Problème : fruits qui pourrissent avant la vente. Projet : 1) recenser producteurs et récoltes ; 2) créer une unité de séchage et de jus ; 3) former des jeunes et trouver des acheteurs avec l'aide de partenaires.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Parti politique et société civile",
+      "theme": "Démocratie participative",
+      "summary": "Deux façons de participer à la vie publique.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne association plante des arbres, un parti présente des candidats. Les deux veulent améliorer le pays. Quelle est la différence ?\n\n## 1. Le parti politique\n\nC'est une organisation de citoyens qui partagent des idées et veulent **conquérir ou exercer le pouvoir** par les élections.\n\n- **Majorité** : ceux qui ont le plus de sièges. **Minorité** : les autres.\n- **Parti au pouvoir** : il gouverne. **Opposition** : elle critique, contrôle et propose autre chose.\n\n**Rôles** : informer et former les citoyens, proposer un programme, présenter des candidats, animer le débat.\n\nL'opposition n'est **pas** l'ennemie : dans une démocratie, elle est nécessaire.\n\n## 2. La société civile\n\nC'est l'ensemble des organisations qui agissent pour l'intérêt général **sans chercher le pouvoir** : associations, ONG, syndicats, groupements de femmes et de jeunes, organisations religieuses, associations de parents.\n\n**Rôles** : défendre les droits, alerter, réaliser des projets, observer les élections, aider au dialogue.\n\n## 3. Et moi, à 14 ans ?\n\n- m'informer à **plusieurs** sources\n- débattre avec respect\n- être délégué, membre d'un club, d'un conseil de jeunes\n- participer à des actions de quartier\n\nJe choisirai librement mes idées. Personne ne peut m'obliger à soutenir un parti ni me payer pour manifester. L'école, elle, reste **neutre**.\n\n## À retenir\n\n- Le parti veut gouverner ; la société civile veut influencer et agir.\n- On peut être en désaccord sans être ennemis.",
+      "exercises": [
+        {
+          "title": "Parti ou société civile ?",
+          "statement": "a) Syndicat d'enseignants ; b) organisation qui présente un candidat aux législatives ; c) ONG de santé ; d) association de parents d'élèves.",
+          "hint": "Cherche-t-elle le pouvoir ?",
+          "solution": "Société civile : a), c), d). Parti politique : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "À quoi sert l'opposition ?",
+          "statement": "Donne deux rôles utiles de l'opposition et un comportement à éviter, pour elle comme pour la majorité.",
+          "hint": "Contrôler, proposer, respecter.",
+          "solution": "Elle contrôle le gouvernement et propose d'autres solutions. À éviter des deux côtés : la violence, l'insulte et les fausses nouvelles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'offre",
+          "statement": "Avant une élection, on te propose 2 000 FCFA pour lancer des pierres pendant un meeting. Que réponds-tu ? Quels sont les risques ?",
+          "hint": "Violence, manipulation.",
+          "solution": "Je refuse et j'en parle à mes parents. Je risque de blesser, d'être blessé ou arrêté. On utilise les jeunes pour empêcher les autres de s'exprimer : c'est contraire à la démocratie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le règlement intérieur",
+      "theme": "Démocratie participative",
+      "summary": "Une loi pour le collège, faite pour tous.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\n« Encore des interdictions ! » soupire Kossi en lisant l'affiche. Et si le règlement le protégeait aussi ?\n\n## 1. Définition\n\nLe **règlement intérieur** fixe les règles de vie de l'établissement : droits, devoirs, organisation et sanctions. Il s'applique à **tous** les élèves et engage aussi les adultes.\n\n## 2. Ce qu'il contient\n\n- horaires, retards, absences\n- tenue, hygiène\n- respect des personnes et du matériel\n- usage du téléphone\n- objets interdits : armes, drogues, alcool\n- droits des élèves : expression, clubs, délégués\n- **sanctions** et récompenses\n\nIl ne peut **pas** contredire la loi : il ne peut pas autoriser les coups, par exemple.\n\n## 3. Son utilité\n\nSécurité, égalité, clarté, bonnes conditions de travail.\n\nUne sanction juste est **connue d'avance**, **proportionnée**, **personnelle** (pas de punition collective) et précédée d'une écoute de l'élève.\n\n## 4. Comment l'élabore-t-on ?\n\n1. Consultation des élèves, des professeurs et des parents\n2. Rédaction d'un projet\n3. Discussion et adoption en conseil\n4. Diffusion et explication\n5. Révision, si besoin\n\n## 5. Élire le comité de classe\n\n1. **Candidatures** libres, filles et garçons.\n2. Courte **campagne** : chacun présente ses idées.\n3. **Vote secret** sur bulletin.\n4. **Dépouillement** public.\n5. Proclamation. Les perdants félicitent les gagnants.\n\n## À retenir\n\n- Le règlement protège autant qu'il interdit.\n- Vote secret, dépouillement public.",
+      "exercises": [
+        {
+          "title": "Juste ou injuste ?",
+          "statement": "a) Punir toute la classe pour un seul bavard. b) Écouter l'élève avant de décider. c) Donner la même sanction pour la même faute.",
+          "hint": "Relis la partie 3.",
+          "solution": "a) Injuste ; b) juste ; c) juste.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les résultats",
+          "statement": "45 élèves votent : Afi 19 voix, Yao 14, Kodjo 9, 3 bulletins nuls. Combien de suffrages exprimés ? Quel pourcentage pour Afi ? A-t-elle la majorité absolue ?",
+          "hint": "On enlève les nuls ; majorité absolue : plus de la moitié.",
+          "solution": "42 suffrages exprimés. 19/42 ≈ 45 %. Non : il faut plus de 21 voix, soit 22. Elle est en tête, avec une majorité relative.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Écrire une règle",
+          "statement": "Rédige une règle juste sur le téléphone, avec sa raison et une sanction proportionnée.",
+          "hint": "Règle, pourquoi, sanction.",
+          "solution": "« Le téléphone est éteint et rangé pendant les cours, pour ne pas gêner l'attention, sauf si le professeur en a besoin. En cas de non-respect, il est confié au surveillant et rendu à la fin de la journée ; en cas de récidive, il est remis aux parents. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Droits humains et dignité humaine",
+      "theme": "Droits humains",
+      "summary": "Ce que nous possédons tous, dès la naissance.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn jour, des hommes et des femmes ont été vendus comme des objets. Aujourd'hui, le monde entier dit : plus jamais. Sur quelle idée repose ce refus ?\n\n## 1. Les droits humains\n\nCe sont les droits que possède **toute** personne, simplement parce qu'elle est un être humain. Ils sont proclamés dans la **Déclaration universelle des droits de l'homme**, adoptée par l'ONU le **10 décembre 1948**. En Afrique, la **Charte africaine des droits de l'homme et des peuples** date de 1981.\n\n## 2. Les principes\n\n- **Universels** : pour tous, partout\n- **Inaliénables** : on ne peut ni les vendre ni les enlever\n- **Indivisibles** et interdépendants : sans éducation, difficile de défendre ses autres droits\n- **Égaux** : sans discrimination de sexe, d'origine, de religion, de richesse ou de handicap\n\n## 3. La dignité humaine\n\nC'est la **valeur** de toute personne, qui mérite toujours le respect : riche ou pauvre, malade, prisonnière, étrangère.\n\n## 4. Les atteintes à la dignité\n\n- esclavage, traite, travail forcé\n- torture, coups, humiliations\n- viol, mariage forcé, mutilations génitales\n- racisme, insultes\n- laisser une personne sans soins ou enchaîner un malade mental\n\nLes mutilations génitales féminines sont **interdites par la loi** au Togo depuis 1998.\n\n## 5. Agir\n\nRefuser la moquerie, dire « stop », aider la victime, alerter. Au Togo, la **Commission nationale des droits de l'homme** (CNDH) reçoit des plaintes.\n\n## À retenir\n\n- Universels, inaliénables, indivisibles, égaux.\n- La dignité ne se perd jamais.",
+      "exercises": [
+        {
+          "title": "Quel principe ?",
+          "statement": "a) Les mêmes droits à Lomé et à Tokyo. b) Personne ne peut vendre sa liberté. c) Une fille a les mêmes droits qu'un garçon.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Universels ; b) inaliénables ; c) égaux.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dignité ou non ?",
+          "statement": "a) Raser la tête d'un voleur et le promener dans le marché. b) Le remettre à la police. Explique.",
+          "hint": "Même un coupable.",
+          "solution": "a) C'est une humiliation, donc une atteinte à la dignité et une justice illégale. b) C'est la bonne voie : il aura un procès et une peine prévue par la loi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Tout est lié",
+          "statement": "Montre, avec un exemple, que le droit à l'éducation aide à exercer trois autres droits.",
+          "hint": "Lire, travailler, voter.",
+          "solution": "Savoir lire permet de comprendre une ordonnance (santé), un contrat (travail) et le programme d'un candidat (droit de vote).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Droits et libertés fondamentaux",
+      "theme": "Droits humains",
+      "summary": "Les grandes familles de droits.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nPeux-tu dire ce que tu penses ? Choisir ta religion ? Aller dans une autre ville ? Si tu réponds oui, tu exerces des **libertés fondamentales**.\n\n## 1. Les catégories\n\n**Droits civils et politiques** : « l'État me laisse libre et me protège »\n\n- vie, sécurité, liberté d'aller et venir\n- pensée, religion, expression, réunion\n- procès équitable, **présomption d'innocence**\n- vote\n\n**Droits économiques, sociaux et culturels** : « l'État agit pour moi »\n\n- éducation, santé, nourriture, logement, travail, culture\n\n**Droits de solidarité** : « nous agissons ensemble »\n\n- paix, développement, environnement sain\n\n## 2. La présomption d'innocence\n\nToute personne accusée est **innocente** tant qu'un tribunal ne l'a pas jugée coupable. La **vindicte populaire** (frapper ou brûler un voleur présumé) est un crime.\n\n## 3. Des libertés, mais pas sans limites\n\nLa liberté d'expression ne permet pas l'insulte, la diffamation, l'appel à la haine ou à la violence. Les limites doivent être fixées par la **loi** et servir à protéger les autres.\n\n## 4. Respecter et défendre les droits des autres\n\n- connaître la loi\n- écouter les avis différents\n- témoigner quand on voit une injustice\n- s'adresser à la CNDH, à une association ou à la justice\n\n## À retenir\n\n- Trois familles : civils et politiques ; économiques, sociaux et culturels ; solidarité.\n- On est innocent jusqu'au jugement.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Civil-politique, social ou solidarité ? a) Voter ; b) être soigné ; c) vivre dans un environnement sain ; d) choisir sa religion.",
+          "hint": "Trois familles.",
+          "solution": "a) et d) Civils-politiques ; b) social ; c) solidarité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expression ou abus ?",
+          "statement": "a) « Je ne suis pas d'accord avec ce projet. » b) « Il faut chasser tous les gens de ce village ! » c) Publier que M. X a volé, sans preuve.",
+          "hint": "Critique, haine, diffamation.",
+          "solution": "a) Liberté d'expression ; b) appel à la haine, interdit ; c) diffamation, interdite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Au voleur !",
+          "statement": "La foule attrape un jeune soupçonné d'avoir volé un téléphone et veut le battre. Explique ce qu'il faut faire et pourquoi.",
+          "hint": "Présomption d'innocence, justice.",
+          "solution": "Il faut arrêter les coups sans se mettre en danger et appeler la police (117) ou la gendarmerie (172). Il est peut-être innocent ; même coupable, il a droit à la vie et à un procès. Ceux qui le frappent commettent un crime et peuvent être condamnés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les droits spécifiques et les droits de l'enfant",
+      "theme": "Droits humains",
+      "summary": "Protéger davantage ceux qui sont plus fragiles.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDonner la même paire de chaussures à tout le monde, est-ce juste ? Certaines personnes ont besoin d'une protection **adaptée**.\n\n## 1. Droit spécifique\n\nC'est un droit prévu pour une **catégorie** de personnes, à cause de sa situation : enfants, femmes, personnes handicapées, réfugiés, personnes âgées, travailleurs.\n\n**Exemples** : congé de maternité, rampe pour fauteuil roulant, asile pour le réfugié.\n\n## 2. La naissance des droits de l'enfant\n\n- 1924 : Déclaration de Genève\n- 1959 : Déclaration des droits de l'enfant\n- **20 novembre 1989 : Convention internationale des droits de l'enfant (CIDE)**\n- 1990 : Charte africaine des droits et du bien-être de l'enfant\n- **2007 : Code de l'enfant** au Togo\n\nUn **enfant** est une personne de moins de **18 ans**. On fête la Journée de l'enfant africain le **16 juin**, en mémoire des élèves tués à Soweto en 1976.\n\n## 3. Les droits de l'enfant\n\n- **vivre** : nom, nationalité, santé, nourriture\n- se **développer** : école, jeu, repos\n- être **protégé** : violence, traite, travail dangereux, mariage précoce\n- **participer** : donner son avis\n\n## 4. Ses devoirs\n\nRespecter ses parents et les autres, étudier, aider selon son âge, protéger le bien commun. Attention : les droits ne sont pas une **récompense**. Un enfant désobéissant garde tous ses droits.\n\n## 5. En cas de danger\n\nParler à un adulte de confiance, à l'école, à l'action sociale, à la police ou à la gendarmerie.\n\n## À retenir\n\n- CIDE : 20 novembre 1989. Code de l'enfant : 2007.\n- Vivre, se développer, être protégé, participer.",
+      "exercises": [
+        {
+          "title": "Quel groupe de droits ?",
+          "statement": "a) Jouer ; b) avoir un nom ; c) dire son avis ; d) ne pas être vendu.",
+          "hint": "Quatre groupes.",
+          "solution": "a) Se développer ; b) vivre ; c) participer ; d) être protégé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Aide ou exploitation ?",
+          "statement": "a) Ama, 13 ans, aide au champ le samedi matin. b) Koffi, 11 ans, casse des pierres toute la journée et ne va pas à l'école. Compare.",
+          "hint": "Âge, danger, école.",
+          "solution": "a) Aide familiale légère, compatible avec l'école. b) Exploitation : travail dangereux, long, qui le prive d'école et de santé. C'est interdit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le mariage d'Abla",
+          "statement": "Abla a 15 ans. Son oncle veut la marier contre une dot. Quels droits sont menacés ? Que peut-elle faire ?",
+          "hint": "Protection, école, santé.",
+          "solution": "Son droit à la protection, à l'éducation, à la santé et à donner son avis. Le mariage d'enfant est interdit. Elle peut en parler à un parent, à un enseignant, au chef, à une association, à l'action sociale ou à la gendarmerie (172).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La santé sexuelle de l'adolescent",
+      "theme": "Santé et environnement",
+      "summary": "Comprendre son corps qui change.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nTa voix déraille, des boutons apparaissent, tu ris puis tu pleures sans raison ? Rassure-toi : c'est l'**adolescence**, et tout le monde y passe.\n\n## 1. L'adolescence\n\nC'est le passage de l'enfance à l'âge adulte. La **puberté** est l'ensemble des changements du corps, commandés par les **hormones**. Elle commence en général entre 8 et 13 ans chez la fille, entre 9 et 14 ans chez le garçon. Chacun avance à son rythme.\n\n## 2. Les transformations physiques\n\n- **Chez les deux** : croissance rapide, poils, sueur, boutons\n- **Fille** : développement des seins, élargissement du bassin, **premières règles**\n- **Garçon** : voix plus grave, muscles, **premières éjaculations**\n\n## 3. Les transformations psychologiques\n\nBesoin d'indépendance, sautes d'humeur, importance des amis, premiers sentiments amoureux, questions sur soi. C'est normal. Parler aide.\n\n## 4. Le cycle menstruel\n\n- Il dure en moyenne **28 jours**, souvent de 21 à 45 jours chez l'adolescente.\n- Les **règles** durent 3 à 7 jours.\n- Une **ovulation** a lieu environ 14 jours avant les règles suivantes. Une grossesse est donc **possible** dès la puberté, et aucune date n'est totalement sûre.\n\n**Bien gérer ses règles**\n\n- noter les dates\n- changer de protection toutes les 4 à 6 heures ; laver au savon et sécher au soleil les serviettes réutilisables\n- se laver chaque jour à l'eau propre\n- en cas de très forte douleur ou de saignement très abondant, consulter\n\nLes règles ne sont **ni sales ni honteuses**. Une fille peut étudier, cuisiner et faire du sport. Les garçons ne se moquent pas.\n\n## 5. Le respect\n\nMon corps m'appartient. Personne ne peut le toucher sans mon accord. Un « non » est un **non**. Les relations sexuelles précoces exposent aux grossesses et aux infections : l'abstinence protège, et le préservatif réduit fortement le risque. Pour toute question : infirmier, centre de santé, parent, professeur de SVT.\n\n## À retenir\n\n- La puberté est normale, chacun à son rythme.\n- Les règles sont un signe de bonne santé.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Tous les adolescents changent au même âge. b) Les règles sont une maladie. c) Les sautes d'humeur sont fréquentes à l'adolescence.",
+          "hint": "Relis les parties 1 à 4.",
+          "solution": "a) Faux ; b) faux ; c) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le calendrier",
+          "statement": "Adjoa a eu ses règles le 3 mars. Son cycle dure environ 30 jours. À quelle date les attendre ? Pourquoi cette date n'est-elle pas certaine ?",
+          "hint": "3 + 30 ; mars a 31 jours.",
+          "solution": "Vers le 2 avril. Le cycle varie d'un mois à l'autre, surtout à l'adolescence : fatigue, stress ou maladie peuvent le décaler.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "En classe",
+          "statement": "La jupe d'une camarade est tachée. Des élèves rient. Que fais-tu ? Que peut faire le collège ?",
+          "hint": "Aide discrète, équipement.",
+          "solution": "Je lui prête discrètement un vêtement et je l'accompagne, je demande aux autres d'arrêter. Le collège peut garder des serviettes, assurer des toilettes propres avec de l'eau et une porte qui ferme, et parler des règles à tous, filles et garçons.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La parenté responsable",
+      "theme": "Santé et environnement",
+      "summary": "Avoir des enfants au bon moment, et pouvoir s'en occuper.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Où il y a à manger pour un, il y a à manger pour dix. » Est-ce toujours vrai quand il faut payer l'école, les soins et le logement ?\n\n## 1. Définitions\n\n- **Parenté précoce** : devenir parent trop jeune, avant d'être prêt.\n- **Parenté responsable** : décider librement, à deux, du **moment** et du **nombre** d'enfants, selon ses moyens et sa santé.\n\n## 2. Les « quatre trop »\n\n- **trop tôt** : avant 18 ans\n- **trop tard** : après 35 à 40 ans, avec plus de risques\n- **trop rapprochées** : moins de 2 ans entre une naissance et la grossesse suivante\n- **trop nombreuses**\n\n## 3. Les inconvénients d'une parenté précoce\n\n- **Santé de la mère** : accouchement difficile, fistule, anémie, mort\n- **Bébé** : naissance prématurée, petit poids\n- **Avenir** : école abandonnée, pauvreté, mariage forcé, rejet\n- **Père adolescent** : responsabilités qu'il ne peut assumer, poursuites judiciaires\n\nUne élève enceinte a besoin de soutien, pas de honte. Elle doit pouvoir être soignée et **poursuivre ses études**.\n\n## 4. Les conditions d'une parenté responsable\n\nMaturité, amour et accord des deux, revenu, logement, bonne santé, espacement des naissances, suivi au centre de santé. Les services de **planification familiale** informent et conseillent.\n\n## 5. Les bienfaits\n\nMère et enfants en meilleure santé, école pour tous, moins de disputes, épargne, développement du pays.\n\n## À retenir\n\n- Pas trop tôt, trop tard, trop rapprochées, trop nombreuses.\n- Père et mère sont responsables **ensemble**.",
+      "exercises": [
+        {
+          "title": "Quel « trop » ?",
+          "statement": "a) Trois enfants en trois ans ; b) enceinte à 14 ans ; c) dixième grossesse ; d) première grossesse à 44 ans.",
+          "hint": "Relis la partie 2.",
+          "solution": "a) Trop rapprochées ; b) trop tôt ; c) trop nombreuses ; d) trop tard.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le budget",
+          "statement": "Une famille gagne 80 000 FCFA par mois et dépense 40 000 pour le logement et les adultes. Combien reste-t-il par enfant pour 2 enfants ? Pour 5 ? Conclus.",
+          "hint": "40 000 à partager.",
+          "solution": "20 000 FCFA, puis 8 000. Plus la famille est nombreuse, moins il reste pour l'école et les soins de chacun, à revenu égal.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Qui est responsable ?",
+          "statement": "Dans un quartier, une élève enceinte est renvoyée par sa famille, et le garçon continue ses études sans être inquiété. Analyse et propose une solution juste.",
+          "hint": "Égalité, droits, soutien.",
+          "solution": "C'est injuste : les deux sont responsables. Il faut d'abord protéger la fille, la faire suivre au centre de santé et l'aider à continuer l'école. Le garçon et sa famille doivent assumer leur part. S'il y a eu contrainte, ou si l'auteur est un adulte, il faut saisir la justice.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Tabagisme et toxicomanie",
+      "theme": "Santé et environnement",
+      "summary": "Connaître les drogues pour savoir dire non.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« Essaie, juste une fois. T'es pas un bébé ! » Voilà comment beaucoup d'histoires tristes ont commencé.\n\n## 1. Définitions\n\n- **Drogue** : substance qui agit sur le cerveau et peut créer une **dépendance**.\n- **Tabagisme** : dépendance au tabac. **Toxicomanie** : dépendance à une drogue.\n\n## 2. Les catégories\n\n- **Licites** (autorisées, mais réglementées) : tabac, alcool. Leur vente aux mineurs est interdite.\n- **Illicites** : cannabis, cocaïne, héroïne.\n- **Médicaments détournés** : tramadol, somnifères sans ordonnance.\n- **Produits respirés** : colle, essence.\n\nUne drogue peut être fumée, bue, avalée, respirée ou injectée. **Aucun** mode n'est sans danger.\n\n## 3. Pourquoi des jeunes en prennent-ils ?\n\nCuriosité, pression des amis, envie d'oublier un problème, de rester éveillé ou de paraître fort. Le problème revient toujours, avec un problème **de plus**.\n\n## 4. Les conséquences\n\n- **Santé** : cancers, maladies du cœur et du foie, troubles mentaux, arrêt respiratoire\n- **École** : mémoire abîmée, échec, abandon\n- **Famille et société** : argent perdu, vols, violence, accidents, prison\n\nLe tabac tue plus de **7 millions** de personnes par an dans le monde, dont plus d'un million de non-fumeurs exposés à la fumée.\n\n## 5. Les signes d'alerte\n\nYeux rouges, sommeil dérangé, chute des notes, nouveaux amis cachés, besoin d'argent, humeur changeante. Un seul signe ne suffit pas à accuser : on **parle** d'abord.\n\n## 6. Prévenir\n\n- préparer sa réponse : « Non, ça ne m'intéresse pas », et partir\n- choisir ses amis, pratiquer un sport ou un art\n- se confier quand ça va mal\n\n## 7. La lutte au Togo\n\nDes lois punissent le trafic et réglementent le tabac, interdit dans les lieux publics. Le **Comité national anti-drogue (CNAD)** coordonne la lutte. Une personne dépendante est **malade** : elle a droit à des soins.\n\n**Urgence.** Une personne ne se réveille pas ou respire mal : appeler le **118**, la mettre sur le côté si elle respire, ne pas la laisser seule.\n\n## À retenir\n\n- Autorisé ne veut pas dire sans danger.\n- La meilleure cigarette est celle qu'on n'allume jamais.",
+      "exercises": [
+        {
+          "title": "Licite ou illicite ?",
+          "statement": "a) Alcool ; b) cocaïne ; c) tabac ; d) cannabis. Lesquels sont sans danger ?",
+          "hint": "Autorisé ou non ?",
+          "solution": "Licites : a) et c). Illicites : b) et d). Aucun n'est sans danger.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le prix du tabac",
+          "statement": "Un homme fume un paquet à 500 FCFA par jour. Combien dépense-t-il en un mois de 30 jours ? En un an de 365 jours ? Que pourrait-il acheter ?",
+          "hint": "500 × 30.",
+          "solution": "15 000 FCFA par mois ; 182 500 FCFA par an. De quoi payer l'école de plusieurs enfants ou démarrer un petit commerce.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La pression du groupe",
+          "statement": "Écris un court dialogue : un ami propose du tramadol « pour réviser toute la nuit », et tu refuses en restant son ami.",
+          "hint": "Refus clair, raison, autre idée.",
+          "solution": "« Prends-en, tu tiendras toute la nuit. — Non merci. Ce médicament peut rendre dépendant et arrêter la respiration. — Tu as peur ? — Je tiens à ma santé et à la tienne. Viens, on révise deux heures ensemble, puis on dort : on retiendra mieux. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "La protection de l'environnement au Togo",
+      "theme": "Santé et environnement",
+      "summary": "Des lois, des institutions et des citoyens.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nÀ Aného et à Agbodrafo, la mer avance et emporte des maisons. Qui doit agir : l'État, les communes, les habitants ?\n\n## 1. Le cadre juridique\n\n- **Constitution** : elle reconnaît la protection de l'environnement.\n- **Loi-cadre sur l'environnement** (2008).\n- **Code forestier** (2008), **code de l'eau** (2010).\n- **Accords internationaux** : climat (Paris, 2015), biodiversité, désertification.\n\n**Mécanismes** : avant un grand projet, une **étude d'impact** cherche ses effets sur la nature et les habitants. Le pollueur peut être condamné : principe du **pollueur-payeur**.\n\n## 2. La politique nationale\n\n- lutter contre la déforestation et l'érosion de la côte\n- créer et protéger des **parcs** : Fazao-Malfakassa\n- gérer les déchets\n- développer le solaire\n- éduquer\n\n## 3. Les acteurs\n\n- **État** : ministère chargé de l'environnement, **ANGE** (agence de gestion de l'environnement), eaux et forêts\n- **Communes** et régions\n- **Entreprises**\n- **ONG** et associations\n- **Chefs** et communautés, qui protègent les forêts sacrées\n- **Chaque citoyen**\n\n## 4. Nos actions\n\nPlanter le 1er juin **et** arroser ensuite, éviter les feux de brousse, ne pas prélever de sable sur la plage, réduire le plastique, signaler une décharge sauvage, créer un club environnement.\n\n## À retenir\n\n- Loi, institutions, citoyens : il faut les trois.\n- Un arbre planté sans être arrosé est un arbre perdu.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "Qui fait quoi ? a) Vote le budget de ramassage des ordures ; b) contrôle les études d'impact ; c) protège la forêt sacrée ; d) trie ses déchets.",
+          "hint": "Commune, ANGE, communauté, citoyen.",
+          "solution": "a) Commune ; b) ANGE ; c) communauté villageoise ; d) citoyen.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le taux de survie",
+          "statement": "Un collège plante 120 arbres. Un an plus tard, 78 sont vivants. Calcule le pourcentage de survie et propose deux améliorations.",
+          "hint": "78 ÷ 120.",
+          "solution": "65 %. Améliorations : un responsable par arbre pour l'arrosage, des clôtures contre les chèvres, planter au début des pluies.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le sable",
+          "statement": "Des jeunes sans emploi vendent le sable de la plage. La mer avance vers le village. Que peut décider la commune pour concilier emploi et protection ?",
+          "hint": "Interdire ne suffit pas.",
+          "solution": "Interdire le prélèvement et contrôler, mais proposer d'autres revenus : carrière autorisée loin de la côte, briques de terre, tourisme, emplois de plantation de cocotiers et de végétation qui fixe le sable. Expliquer pourquoi à tous.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Non-violence et lutte contre l'extrémisme violent",
+      "theme": "Non-violence",
+      "summary": "Résister sans frapper.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« La non-violence, c'est pour les faibles. » Pourtant, elle a libéré l'Inde et changé les lois des États-Unis.\n\n## 1. La non-violence\n\nC'est le choix de **refuser la violence** et d'agir contre l'injustice par d'autres moyens : dialogue, marche pacifique, pétition, grève, boycott, justice.\n\nCe n'est **ni la passivité, ni la peur** : il faut du courage pour ne pas rendre un coup.\n\n## 2. Ses valeurs\n\nRespect de la vie, vérité, justice, tolérance, courage, pardon, patience.\n\n**Gandhi** en Inde, **Martin Luther King** aux États-Unis, **Wangari Maathai** au Kenya, qui a défendu les arbres et la démocratie : trois exemples.\n\n## 3. Les manifestations de l'extrémisme violent\n\n- discours de haine, intolérance\n- recrutement de jeunes, souvent en ligne\n- attaques de villages, d'écoles, de lieux de culte\n- enlèvements\n\n## 4. Lutter\n\n**L'État** : sécurité, justice, écoles, emplois, présence dans les zones oubliées.\n\n**Les communautés** : dialogue entre religions et entre éleveurs et agriculteurs, alerte rapide.\n\n**Les jeunes**\n\n- vérifier l'information, ne pas partager la haine\n- inclure les camarades isolés\n- organiser débats, matchs, théâtre\n- signaler un danger : **117**, **172**, **1014**\n\nLa réponse doit respecter la loi. Accuser toute une communauté **aide** les extrémistes.\n\n## À retenir\n\n- La non-violence est une force active.\n- Le dialogue et la justice enlèvent des arguments à la haine.",
+      "exercises": [
+        {
+          "title": "Non-violent ou violent ?",
+          "statement": "a) Pétition ; b) incendie de pneus ; c) marche silencieuse ; d) menace.",
+          "hint": "Qui est blessé ?",
+          "solution": "Non-violents : a) et c). Violents : b) et d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Passivité ou non-violence ?",
+          "statement": "Un élève est racketté. a) Il se tait. b) Il réunit des camarades et ils vont ensemble voir le directeur. Compare.",
+          "hint": "L'injustice s'arrête-t-elle ?",
+          "solution": "a) Passivité : le racket continue. b) Non-violence : ils agissent ensemble, sans frapper, et font cesser l'injustice.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le puits",
+          "statement": "Éleveurs et agriculteurs se disputent un puits. Une bagarre se prépare. Propose une démarche non violente.",
+          "hint": "Écouter, régler, suivre.",
+          "solution": "Réunir les deux groupes avec le chef et la commune. Chacun expose ses besoins. On fixe des horaires, un couloir pour les troupeaux et une participation à l'entretien. On nomme un comité mixte pour suivre l'accord et régler les problèmes à venir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Martin Luther King et les droits civiques",
+      "theme": "Non-violence",
+      "summary": "Un rêve plus fort que la haine.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nMontgomery, États-Unis, 1er décembre 1955. **Rosa Parks**, une couturière noire, refuse de céder sa place à un Blanc dans l'autobus. On l'arrête. Ce « non » tranquille va changer l'Histoire.\n\n## 1. Le contexte\n\nAprès l'abolition de l'esclavage (1865), les Noirs restent victimes de la **ségrégation** dans le sud des États-Unis : écoles, bus, restaurants et toilettes séparés. On les empêche souvent de voter.\n\n## 2. Biographie\n\n- **15 janvier 1929** : naissance à Atlanta\n- pasteur et docteur en théologie, inspiré par Gandhi\n- **1955-1956** : il dirige le **boycott des bus** de Montgomery\n- **28 août 1963** : marche sur Washington, plus de 200 000 personnes. Il y prononce son discours « I have a dream »\n- **1964** : prix Nobel de la paix, à 35 ans\n- **4 avril 1968** : il est assassiné à Memphis\n\n## 3. Sa méthode\n\n1. S'informer sur l'injustice\n2. **Négocier**\n3. Se préparer à ne pas répondre aux coups\n4. **Agir** : boycott, marche, sit-in\n\nPendant **381 jours**, les Noirs de Montgomery vont à pied ou partagent des voitures. En décembre 1956, la ségrégation dans les bus prend fin.\n\n## 4. Les résultats\n\n- **1964** : loi sur les droits civiques, qui interdit la ségrégation\n- **1965** : loi sur le droit de vote\n\nLe combat contre le racisme continue encore aujourd'hui.\n\n## 5. Ses idées\n\n- La haine ne peut pas chasser la haine : seul l'amour le peut.\n- On doit juger une personne à son caractère, pas à la couleur de sa peau.\n- Une injustice commise quelque part menace la justice partout.\n\n## À retenir\n\n- Boycott, marche, négociation : des armes sans violence.\n- Lois de 1964 et 1965.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Range : prix Nobel, boycott des bus, assassinat, marche sur Washington.",
+          "hint": "1955, 1963, 1964, 1968.",
+          "solution": "Boycott, marche, prix Nobel, assassinat.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pourquoi ça marche ?",
+          "statement": "Pourquoi le boycott a-t-il forcé la compagnie de bus à changer ?",
+          "hint": "Qui payait les tickets ?",
+          "solution": "Les Noirs formaient la plus grande partie des clients. Sans eux, la compagnie perdait beaucoup d'argent. La décision de la Cour suprême a ensuite confirmé la fin de la ségrégation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon rêve",
+          "statement": "Écris un paragraphe de cinq phrases : « Je fais le rêve qu'un jour, dans mon pays… » Termine par une action que tu peux commencer dès maintenant.",
+          "hint": "Une injustice, un espoir, un geste.",
+          "solution": "Exemple : « Je fais le rêve qu'un jour, dans mon pays, chaque fille finira ses études. Aucun enfant ne vendra au carrefour à l'heure de l'école. Les villages auront une bibliothèque. Personne ne se moquera d'une langue. Dès cette semaine, j'aide ma voisine à apprendre à lire. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

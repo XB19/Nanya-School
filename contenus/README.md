@@ -9,6 +9,11 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `anglais-4e.json` | Anglais 4e | 19 | 57 |
 | `anglais-5e.json` | Anglais 5e | 18 | 54 |
 | `anglais-6e.json` | Anglais 6e | 19 | 57 |
+| `ecm-3e.json` | ECM 3e | 12 | 36 |
+| `ecm-4e.json` | ECM 4e | 15 | 45 |
+| `ecm-5e.json` | ECM 5e | 15 | 45 |
+| `ecm-6e.json` | ECM 6e | 17 | 51 |
+| `francais-6e.json` | Français 6e | 25 | 75 |
 | `geographie-3e.json` | Géographie 3e | 12 | 36 |
 | `geographie-4e.json` | Géographie 4e | 7 | 21 |
 | `geographie-5e.json` | Géographie 5e | 10 | 30 |
