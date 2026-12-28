@@ -1,0 +1,506 @@
+{
+  "course": {
+    "title": "Histoire Terminale",
+    "subjectCode": "HG",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale (séries A4, C et D), construit sur le programme officiel d'histoire (2024) : 16 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'ONU : création et fonctionnement",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Des alliés de guerre à une organisation de paix.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Nous, peuples des Nations unies… » Ainsi commence la **Charte**. Pourquoi *peuples*, et non *États* ? Et qui, en réalité, vote à l'ONU ?\n\n## 1. Les étapes de la création\n\n- **14 août 1941** : **Charte de l'Atlantique** (Roosevelt, Churchill)\n- **1er janvier 1942** : Déclaration des **Nations unies**, à Washington, par 26 États\n- **1943** : conférences de Moscou et de Téhéran\n- **1944** : **Dumbarton Oaks**, le projet\n- **février 1945** : **Yalta**, accord sur le droit de **veto**\n- **25 avril - 26 juin 1945** : conférence de **San Francisco**, signature de la Charte\n- **24 octobre 1945** : entrée en vigueur ; 51 membres fondateurs\n\nSiège : **New York**. Membres aujourd'hui : **193**. Le Togo est admis le **20 septembre 1960**.\n\n## 2. Objectifs et principes\n\n**Objectifs** : maintenir la **paix** et la sécurité ; développer des relations **amicales** ; coopérer dans l'économie, le social, la culture ; faire respecter les **droits de l'homme**.\n\n**Principes** : **égalité souveraine** des États ; règlement **pacifique** des conflits ; interdiction de recourir à la force ; **non-ingérence** ; droit des peuples à disposer d'eux-mêmes.\n\n## 3. Les organes\n\n![Organigramme simplifié de l'ONU](/cours/histoire-tle/onu.svg)\n\n- **Assemblée générale** : un État, une voix ; elle fait des **recommandations**, vote le budget\n- **Conseil de sécurité** : 15 membres, dont 5 **permanents** (États-Unis, Russie, Chine, France, Royaume-Uni) dotés du **veto**, et 10 élus pour deux ans ; ses **résolutions** s'imposent\n- **Secrétariat** : dirigé par le **secrétaire général**\n- **Conseil économique et social** : il coordonne les institutions spécialisées (OMS, UNESCO, FAO, OIT…)\n- **Cour internationale de justice**, à La Haye\n- **Conseil de tutelle** : suspendu depuis 1994\n\n**Financement** : contributions des États selon leur richesse.\n\n## 4. Un pouvoir partagé\n\nL'Assemblée représente **tous** les États ; le Conseil décide, mais **un seul** veto l'arrête. L'ONU reflète l'équilibre de **1945** : aucun État africain n'a de siège permanent.\n\n## À retenir\n\n- San Francisco, 26 juin 1945 ; naissance le 24 octobre 1945.\n- L'Assemblée recommande, le Conseil de sécurité décide.",
+      "exercises": [
+        {
+          "title": "Quel organe ?",
+          "statement": "a) Il vote des sanctions obligatoires. b) Chaque État y a une voix. c) Il juge les différends entre États. d) Il administre l'organisation.",
+          "hint": "Partie 3.",
+          "solution": "a) Conseil de sécurité ; b) Assemblée générale ; c) Cour internationale de justice ; d) Secrétariat.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le vote",
+          "statement": "Au Conseil, une résolution obtient 14 voix pour et 1 contre, celle d'un membre permanent. Est-elle adoptée ? Et si ce membre s'abstient ?",
+          "hint": "Veto.",
+          "solution": "Non : le vote contre d'un permanent est un veto. S'il s'abstient, la résolution est adoptée, car l'abstention n'est pas un veto et il faut au moins 9 voix pour.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "« Le droit de veto est-il un obstacle ou une garantie ? » Rédige une page argumentée.",
+          "hint": "1945 : pourquoi l'avoir créé ?",
+          "solution": "Garantie : sans lui, les grandes puissances ne seraient pas entrées ou auraient quitté l'ONU, comme elles avaient quitté la SDN ; il évite une guerre entre elles. Obstacle : paralysie lors de graves conflits, inégalité entre États. Propositions : limiter le veto en cas de crimes de masse, élargir le Conseil à l'Afrique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "L'ONU : bilan et culture de la paix",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Succès, échecs, réformes.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDes soldats togolais en **casque bleu** ont servi dans plusieurs pays. Un casque pour la paix : une idée contradictoire ?\n\n## 1. Des réussites\n\n- **paix** : pas de troisième guerre mondiale ; nombreuses opérations de maintien de la paix (Namibie, Mozambique, Liberia, Côte d'Ivoire…)\n- **décolonisation** : tribune, tutelles menées à terme\n- **droits** : **Déclaration universelle** du 10 décembre 1948 ; conventions sur les enfants, les femmes\n- **social** : éradication de la **variole** (OMS, 1980), réfugiés (**HCR**), vaccination (**UNICEF**), aide alimentaire (**PAM**)\n- **développement** : objectifs du millénaire (2000-2015), puis **17 objectifs de développement durable** (2015-2030)\n\n## 2. Des échecs et des limites\n\n- impuissance devant le **génocide des Tutsi au Rwanda** (1994) et le massacre de Srebrenica (1995)\n- conflits **sans solution** : Israël-Palestine, Cachemire\n- guerres menées sans son accord : **Irak** (2003)\n- **veto** ; moyens financiers dépendants de quelques États ; pas d'armée propre ; lourdeurs\n\n## 3. La culture de la paix\n\n**Définition** (idée de l'UNESCO et de l'ONU, 1999) : ensemble de valeurs et de comportements qui **refusent la violence** et préviennent les conflits par le **dialogue**.\n\n**Conditions** : éducation, justice sociale, droits de l'homme, égalité femmes-hommes, liberté d'information, tolérance, désarmement.\n\n**À l'école** : médiation entre élèves, respect des opinions, refus des rumeurs.\n\n## 4. Perspectives\n\n- **élargir** le Conseil de sécurité ; l'**Union africaine** demande au moins deux sièges permanents (position d'**Ezulwini**, 2005)\n- encadrer le **veto**\n- mieux financer et préparer les opérations de paix, avec les organisations régionales\n\n## À retenir\n\n- Bilan solide pour les droits, la santé et la décolonisation ; plus inégal pour la paix.\n- L'ONU ne peut que ce que veulent ses États.",
+      "exercises": [
+        {
+          "title": "Réussite ou échec ?",
+          "statement": "a) Variole ; b) Rwanda 1994 ; c) indépendance de la Namibie ; d) guerre d'Irak de 2003.",
+          "hint": "Parties 1 et 2.",
+          "solution": "Réussites : a), c). Échecs : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« L'ONU, c'est une maison dont les propriétaires se disputent. » Explique avec deux exemples.",
+          "hint": "Qui sont les propriétaires ?",
+          "solution": "Les propriétaires sont les États, surtout les cinq permanents. Quand ils s'accordent (Koweït, 1990-1991), l'ONU agit ; quand ils s'opposent (nombreux vetos pendant la guerre froide ou sur le Proche-Orient), elle est paralysée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'ONU a-t-elle atteint ses objectifs depuis 1945 ? » Introduction, plan détaillé, conclusion.",
+          "hint": "Objectif par objectif, ou succès, échecs, réformes.",
+          "solution": "I. Des objectifs largement atteints : décolonisation, droits, coopération. II. Une paix imparfaite : crises, vetos, génocide. III. Des réformes nécessaires. Conclusion : imparfaite, mais sans remplaçante. Au moins un exemple daté par sous-partie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La naissance du monde bipolaire (1947-1953)",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Truman, Jdanov, Berlin, la Corée.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n1945 : soldats américains et soviétiques s'embrassent sur l'**Elbe**. 1948 : les seconds bloquent Berlin aux premiers. Comment devient-on ennemis en trois ans ?\n\n## 1. Guerre froide : définition\n\nConflit **idéologique, politique, économique** entre les **États-Unis** et l'**URSS** et leurs alliés, sans affrontement militaire **direct** entre eux. Raymond Aron : *paix impossible, guerre improbable*.\n\n**Monde bipolaire** : monde organisé autour de deux pôles.\n\n## 2. Les causes\n\n- **idéologies opposées** : démocratie libérale et capitalisme / parti unique communiste et économie d'État\n- désaccords de **Yalta** et **Potsdam** ; sort de l'Allemagne\n- **soviétisation** de l'Europe de l'Est ; Churchill dénonce le « rideau de fer » (mars 1946)\n- peur nucléaire : bombe américaine (1945), soviétique (1949)\n\n## 3. L'année 1947\n\n- **12 mars** : **doctrine Truman**, endiguer le communisme (*containment*)\n- **5 juin** : **plan Marshall**, aide à l'Europe\n- **septembre-octobre** : **doctrine Jdanov**, le monde est divisé en deux camps ; création du **Kominform**\n\n## 4. Deux blocs\n\n- **Ouest** : **OECE** (1948), **OTAN** (4 avril 1949)\n- **Est** : **CAEM** ou Comecon (janvier 1949), **pacte de Varsovie** (14 mai 1955)\n\n![Les deux blocs](/cours/histoire-tle/blocs.svg)\n\n## 5. Les premières crises\n\n- **blocus de Berlin** (juin 1948 - mai 1949) : Staline coupe les routes ; **pont aérien** ; création des deux Allemagnes, RFA et RDA (1949)\n- **Chine** : victoire de **Mao Zedong**, 1er octobre 1949\n- **Indochine** (1946-1954) : guerre de décolonisation devenue front de la guerre froide ; Diên Biên Phu, accords de Genève\n\n## 6. Étude de cas : la guerre de Corée (1950-1953)\n\n- **origine** : Corée partagée en 1945 au 38e parallèle\n- **25 juin 1950** : le Nord attaque le Sud ; l'ONU, en l'absence de l'URSS qui boycotte le Conseil, envoie une force conduite par les États-Unis\n- la **Chine** intervient ; le front se fixe\n- **27 juillet 1953** : **armistice** de Panmunjom. Aucun traité de paix : la Corée reste coupée en deux\n\n**Leçon** : un conflit **localisé** où les grands s'affrontent par alliés interposés, sans arme nucléaire.\n\n## À retenir\n\n- 1947 : Truman, Marshall, Jdanov.\n- Berlin, Chine, Corée : la guerre froide devient mondiale.",
+      "exercises": [
+        {
+          "title": "Est ou Ouest ?",
+          "statement": "OTAN, CAEM, plan Marshall, Kominform, OECE, pacte de Varsovie.",
+          "hint": "Partie 4.",
+          "solution": "Ouest : OTAN, plan Marshall, OECE. Est : CAEM, Kominform, pacte de Varsovie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer une chaîne",
+          "statement": "Montre comment la doctrine Truman, le plan Marshall et la doctrine Jdanov se répondent.",
+          "hint": "Action, réaction.",
+          "solution": "Truman veut arrêter le communisme ; le plan Marshall relève l'Europe pour lui ôter la misère qui le nourrit ; l'URSS y voit une domination, l'interdit à ses alliés et proclame deux camps. Chaque mesure, jugée défensive par l'un, est agressive pour l'autre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commentaire",
+          "statement": "Résumé de la doctrine Truman (12 mars 1947) : chaque nation doit choisir entre un mode de vie fondé sur la volonté de la majorité et un autre fondé sur la terreur ; les États-Unis doivent soutenir les peuples libres. 1) Présente. 2) Qui est visé sans être nommé ? 3) Quelle critique peut-on faire de cette présentation ?",
+          "hint": "Bon et mauvais camp.",
+          "solution": "1) Résumé d'un discours du président au Congrès ; contexte : Grèce et Turquie menacées. 2) L'URSS et les régimes communistes. 3) Vision en noir et blanc : les États-Unis soutiendront aussi des dictatures anticommunistes, et chez eux la ségrégation raciale persiste. Portée : fondement du *containment*.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "De la coexistence pacifique à Cuba (1953-1962)",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Un dégel plein de crises.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nOctobre 1962. Des familles américaines stockent de l'eau et des conserves dans leur cave. Le monde n'a jamais été aussi près d'une guerre nucléaire.\n\n## 1. Le dégel\n\n- mort de **Staline** (5 mars 1953) ; **Khrouchtchev** dénonce ses crimes au XXe congrès (1956)\n- **coexistence pacifique** : rivaliser sans se faire la guerre\n- **raisons** : équilibre de la **terreur** nucléaire, coût des armes\n- signes : fin des guerres de Corée et d'Indochine ; visite de Khrouchtchev aux États-Unis (1959)\n\n## 2. Les limites\n\n**Budapest** (1956) : l'URSS écrase la révolte hongroise.\n\n**La crise de Suez (1956)**\n\n- **26 juillet** : **Nasser** nationalise le canal\n- fin octobre : Israël, France et Royaume-Uni attaquent\n- États-Unis et URSS les obligent à se retirer\n- **signification** : fin de la toute-puissance franco-britannique ; prestige de Nasser ; élan du tiers-monde\n\n**La deuxième crise de Berlin**\n\n- des millions d'Allemands de l'Est passent à l'Ouest\n- nuit du 12 au **13 août 1961** : construction du **mur**\n\n## 3. Étude de cas : la crise de Cuba (octobre 1962)\n\n- **1959** : **Fidel Castro** prend le pouvoir et se rapproche de l'URSS ; échec du débarquement de la baie des Cochons (1961)\n- **14 octobre 1962** : un avion américain photographie des rampes de **missiles** soviétiques\n- **22 octobre** : **Kennedy** annonce un **blocus** (« quarantaine »)\n- **28 octobre** : Khrouchtchev accepte de retirer les missiles ; en échange, promesse de ne pas envahir Cuba et retrait discret de missiles américains de **Turquie**\n\n**Conséquences** : **téléphone rouge** (1963) ; traité limitant les essais nucléaires (1963) ; début de la **détente**.\n\n## 4. L'espace, autre champ de bataille\n\n**Spoutnik** (1957), **Gagarine** (1961), puis Armstrong sur la Lune (1969).\n\n## À retenir\n\n- Coexister n'est pas s'aimer : Budapest, Suez, Berlin.\n- Cuba, 1962 : la peur commune conduit à négocier.",
+      "exercises": [
+        {
+          "title": "Dates",
+          "statement": "Associe : 1956, 1957, 1961, 1962 / mur de Berlin, Suez, missiles de Cuba, Spoutnik.",
+          "hint": "Dans l'ordre.",
+          "solution": "1956 : Suez ; 1957 : Spoutnik ; 1961 : mur ; 1962 : Cuba.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Suez et Cuba : quel rôle jouent les deux Grands dans chaque crise ?",
+          "hint": "Côte à côte ou face à face ?",
+          "solution": "À Suez, ils font pression dans le même sens contre des alliés des États-Unis. À Cuba, ils sont directement face à face. Dans les deux cas, la solution dépend d'eux : c'est bien un monde bipolaire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« 1953-1962 : la paix ou la peur ? » Plan détaillé avec exemples.",
+          "hint": "Dégel, crises, équilibre.",
+          "solution": "I. Des signes de paix : dégel, rencontres, conflits arrêtés. II. Des crises graves : Budapest, Suez, Berlin, Cuba. III. La peur, moteur de la paix : la dissuasion nucléaire empêche l'affrontement et pousse à négocier. Conclusion : une paix par la peur.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "De la détente à la fin de l'URSS (1962-1991)",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Négocier, se durcir, s'effondrer.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n9 novembre 1989, dans la soirée. Un porte-parole est-allemand, mal préparé, annonce que les frontières s'ouvrent « immédiatement ». Des milliers de Berlinois courent vers le mur.\n\n## 1. La détente\n\n- **facteurs** : souvenir de Cuba, coût des armements, rupture **Chine-URSS**, besoins économiques de l'URSS\n- **dirigeants** : **Nixon**, **Brejnev** ; en RFA, **Willy Brandt**\n- **accords** : traité de **non-prolifération** (1968), **SALT I** (1972), **Helsinki** (1975 : frontières, coopération, droits de l'homme), **SALT II** (1979, jamais ratifié)\n\n## 2. Ses limites\n\n- **Viêt Nam** : engagement massif des États-Unis de 1965 à 1973 ; victoire du Nord en **1975**\n- **Prague** (1968) : le Printemps écrasé par les chars\n- **Afrique** : Angola, Éthiopie-Somalie, guerres par alliés interposés\n- **Moyen-Orient** : guerres de 1967 et de 1973\n- **Afghanistan** : invasion soviétique en **décembre 1979**\n\n## 3. La « guerre fraîche » (1979-1985)\n\nCrise des **euromissiles** ; **Reagan** (1981) relance la course aux armements ; boycotts des Jeux de Moscou (1980) et de Los Angeles (1984).\n\n## 4. Gorbatchev (1985-1991)\n\n**Raisons des réformes** : économie en panne, pénuries, coût militaire, **Tchernobyl** (1986).\n\n- ***perestroïka*** : restructuration économique\n- ***glasnost*** : transparence, liberté d'expression\n- désarmement (**traité de Washington**, 1987), retrait d'Afghanistan (1989)\n\n## 5. L'effondrement\n\n- **1989** : élections en Pologne, ouverture de la Hongrie, chute du **mur de Berlin** (9 novembre), exécution de Ceausescu\n- **3 octobre 1990** : réunification allemande\n- **1991** : fin du CAEM et du pacte de Varsovie ; échec du putsch d'août ; démission de Gorbatchev le **25 décembre** ; l'**URSS** disparaît, remplacée par quinze États\n\n**Causes profondes** : échec économique, réveil des **nationalités**, perte de confiance, course aux armements, renoncement à la force.\n\n![Frise de la guerre froide](/cours/histoire-tle/frise-gf.svg)\n\n## 6. En Afrique\n\nLa fin des blocs prive certains régimes de soutien : elle favorise les conférences nationales, les accords en **Angola** et en **Namibie**, la fin de l'**apartheid**.\n\n## À retenir\n\n- Détente (1962-1979 environ), tension, réformes, chute.\n- Gorbatchev voulait sauver l'URSS ; ses réformes ont libéré des forces qui l'ont emportée.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "*Perestroïka*, *glasnost*, SALT, détente.",
+          "hint": "Une phrase chacun.",
+          "solution": "Perestroïka : restructuration de l'économie. Glasnost : transparence. SALT : négociations sur la limitation des armes stratégiques. Détente : période d'apaisement et de dialogue entre les deux Grands.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Causes",
+          "statement": "Classe en causes internes et externes de la chute de l'URSS : pénuries, course aux armements avec Reagan, réveil des nationalités, guerre d'Afghanistan, glasnost, attrait du mode de vie occidental.",
+          "hint": "Dedans, dehors.",
+          "solution": "Internes : pénuries, nationalités, glasnost. Externes : course aux armements, Afghanistan, attrait de l'Occident. Elles se renforcent : l'armement aggrave les pénuries.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les relations Est-Ouest de 1947 à 1991. » Introduction, plan chronologique justifié, conclusion.",
+          "hint": "Trois temps.",
+          "solution": "I. 1947-1962 : de l'affrontement au bord du gouffre. II. 1962-1979 : la détente et ses limites. III. 1979-1991 : dernière tension et effondrement. Justifier les dates charnières (Cuba, Afghanistan). Conclusion : fin d'un monde bipolaire, question du nouvel ordre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Depuis 1991 : hégémonie américaine et vent de l'Est en Afrique",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Une seule superpuissance, des démocraties nouvelles.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Il n'y a pas de développement sans démocratie. » Cette idée domine le sommet franco-africain de **La Baule**, en juin 1990. Un peu partout, des étudiants, des syndicats, des femmes sont déjà dans la rue.\n\n## 1. L'hégémonie américaine\n\n**Hégémonie** : domination d'une puissance sur les autres.\n\n- **militaire** : bases sur tous les continents, premier budget\n- **économique** : dollar, multinationales, technologies\n- **culturelle** : cinéma, musique, internet\n- **politique** : rôle décisif à l'ONU, au FMI\n\nHubert Védrine parle d'**hyperpuissance**. Mais des échecs (Somalie, 1993) et les attentats de **2001** en montrent les limites.\n\n## 2. La démocratisation de l'Afrique\n\n**Raisons**\n\n- **internes** : crise économique, usure des partis uniques, revendications des jeunes, des syndicats, des Églises\n- **externes** : chute du mur, discours de **La Baule** (François Mitterrand, 20 juin 1990), exigences des bailleurs\n\n**Manifestations** : multipartisme, presse libre, **conférences nationales** : **Bénin** (février 1990), Congo, **Togo** (juillet-août 1991), Niger, Mali, Zaïre ; fin de l'**apartheid** et élection de **Nelson Mandela** (1994).\n\n## 3. Les limites\n\n- élections contestées, violences ; modification des constitutions\n- coups d'État ; héritages au pouvoir\n- pauvreté, corruption, partis fondés sur la région\n- **mais** : alternances réussies (Ghana, Sénégal, Cap-Vert…), société civile active\n\n## 4. Comment juger ?\n\nLa démocratie ne se réduit pas au vote. On regarde : justice indépendante, presse, opposition, alternance, participation des citoyens.\n\n## À retenir\n\n- Après 1991 : une superpuissance, puis un monde qui se diversifie.\n- Démocratisation : une demande **intérieure**, aidée par un contexte extérieur.",
+      "exercises": [
+        {
+          "title": "Interne ou externe ?",
+          "statement": "a) Discours de La Baule ; b) grèves d'étudiants ; c) chute du mur ; d) usure du parti unique.",
+          "hint": "D'où vient la pression ?",
+          "solution": "Internes : b), d). Externes : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nuancer",
+          "statement": "« C'est La Baule qui a apporté la démocratie à l'Afrique. » Corrige.",
+          "hint": "Regarde la date du Bénin.",
+          "solution": "La conférence nationale du Bénin a lieu en février 1990, avant le discours de La Baule (juin 1990). Les mouvements viennent d'abord des sociétés africaines ; le discours et la fin de la guerre froide les ont renforcés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La démocratisation en Afrique depuis 1990 : bilan. » Plan détaillé.",
+          "hint": "Acquis, limites, conditions.",
+          "solution": "I. Des acquis : multipartisme, presse, alternances. II. Des limites : scrutins contestés, coups d'État, constitutions modifiées. III. Des conditions : éducation, institutions, économie. Exemples de plusieurs pays, ton neutre, sans attaque personnelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les foyers de tension depuis 1991",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "Golfe, Israël-Palestine, question kurde.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne terre, deux peuples, trois religions, un siècle de conflit. Peut-on en parler calmement en classe ? Oui, si l'on sépare **faits**, **points de vue** et **opinions**.\n\n## 1. Les guerres du Golfe\n\n- **1990-1991** : l'**Irak** de Saddam Hussein envahit le **Koweït** (2 août 1990) ; une coalition mandatée par l'**ONU** le libère. Causes : pétrole, dette, ambition régionale\n- **2003** : les États-Unis et leurs alliés envahissent l'Irak **sans** accord du Conseil de sécurité, en invoquant des armes de destruction massive, jamais trouvées. Suite : guerre civile, terrorisme\n\n## 2. Le conflit israélo-palestinien\n\n**Repères**\n\n- 1917 : déclaration **Balfour** ; 1947 : plan de partage de l'**ONU** ; **1948** : création d'**Israël**, première guerre israélo-arabe, exode de centaines de milliers de Palestiniens\n- **1967** : Israël occupe la **Cisjordanie**, **Gaza**, Jérusalem-Est, le Golan, le Sinaï\n- 1973 : guerre du Kippour ; 1978-1979 : paix avec l'Égypte\n- **1987** : première **intifada** ; **1993** : **accords d'Oslo** (Rabin, Arafat) ; 1995 : assassinat de Rabin ; 2000 : seconde intifada\n- **7 octobre 2023** : attaque du **Hamas** contre Israël, suivie d'une guerre très meurtrière à **Gaza**\n\n**Les questions en débat** : frontières et État palestinien, colonies, sécurité d'Israël, réfugiés, Jérusalem, eau.\n\n**Deux récits** : pour beaucoup d'Israéliens, le retour sur une terre ancestrale et un refuge après le génocide des Juifs ; pour les Palestiniens, la *Nakba*, la perte de leur terre. Les comprendre n'oblige pas à approuver tous les actes.\n\n## 3. La question kurde\n\nLes **Kurdes** (plusieurs dizaines de millions) vivent surtout en **Turquie**, **Irak**, **Iran** et **Syrie**, sans État. Le traité de Sèvres (1920) envisageait leur autonomie ; celui de **Lausanne** (1923) l'oublie.\n\n- Irak : massacre d'**Halabja** (1988), puis région autonome\n- Turquie : conflit armé avec le **PKK** depuis 1984 ; le PKK a annoncé sa dissolution en 2025\n- Syrie : rôle dans la lutte contre l'organisation État islamique\n\n## 4. Des causes communes\n\nFrontières héritées des empires, ressources (pétrole, eau), nationalismes, ingérences extérieures, inégalités.\n\n## À retenir\n\n- 1991 : guerre avec l'ONU ; 2003 : guerre sans elle.\n- Un conflit s'étudie avec des dates et **plusieurs** points de vue.",
+      "exercises": [
+        {
+          "title": "Dates",
+          "statement": "Associe : 1948, 1967, 1993, 2003 / accords d'Oslo, invasion de l'Irak, création d'Israël, occupation de la Cisjordanie.",
+          "hint": "Dans l'ordre.",
+          "solution": "1948 : création d'Israël ; 1967 : Cisjordanie ; 1993 : Oslo ; 2003 : Irak.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fait ou opinion ?",
+          "statement": "a) L'ONU vote un plan de partage en 1947. b) Un camp a toujours tort. c) Les accords d'Oslo sont signés en 1993. d) La paix est impossible.",
+          "hint": "Vérifiable ?",
+          "solution": "Faits : a), c). Opinions : b), d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare les guerres de 1991 et de 2003 en Irak : cause affichée, rôle de l'ONU, résultat.",
+          "hint": "Légalité.",
+          "solution": "1991 : libérer le Koweït envahi ; mandat du Conseil de sécurité ; objectif limité atteint. 2003 : armes de destruction massive supposées ; pas d'autorisation ; chute du régime mais chaos durable. Conclusion : l'accord de l'ONU ne garantit pas tout, mais il fonde la légalité et limite les buts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Vers un monde multipolaire et de nouvelles menaces",
+      "theme": "Les relations internationales depuis 1945",
+      "summary": "11 septembre, puissances émergentes, extrémisme violent.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nQuand un pays africain veut construire un port, il peut s'adresser à Paris, Washington, Pékin, Ankara, Moscou, New Delhi ou Abou Dhabi. Une chance ? Un piège ?\n\n## 1. Le choc du 11 septembre 2001\n\n**Al-Qaïda** détourne quatre avions : New York, Washington ; près de 3 000 morts. **Suites** : guerre en **Afghanistan** (2001-2021, retour des talibans), lutte mondiale contre le terrorisme, contrôle accru, débat entre **sécurité** et **libertés**.\n\n## 2. Des puissances concurrentes\n\n- **Chine** : deuxième économie mondiale, « nouvelles routes de la soie », présence en Afrique\n- **Russie** : retour militaire ; Géorgie (2008), Crimée (2014), invasion de l'**Ukraine** (2022)\n- **Union européenne** : puissance économique, politique étrangère difficile à unir\n- **BRICS** : Brésil, Russie, Inde, Chine, Afrique du Sud, élargis depuis 2024 à de nouveaux membres, dont l'Égypte et l'Éthiopie\n\n**Multipolarité** : plusieurs centres de puissance. Elle ouvre des choix, mais aussi des rivalités.\n\n## 3. Les printemps arabes\n\n**17 décembre 2010** : en **Tunisie**, **Mohamed Bouazizi**, jeune vendeur, s'immole. Le régime de Ben Ali tombe en janvier 2011.\n\n- **causes** : chômage des jeunes, corruption, autoritarisme ; rôle des réseaux sociaux\n- **résultats** : chute de Moubarak (**Égypte**) et de Kadhafi (**Libye**, puis chaos) ; guerre civile en **Syrie** et au Yémen ; réformes au Maroc\n- **effet au Sahel** : armes venues de Libye\n\n## 4. L'extrémisme violent\n\n**Définition** : idéologie qui justifie la violence pour imposer ses idées. Aucune religion ne se confond avec lui ; ses premières victimes africaines sont souvent des **musulmans**.\n\n- **Al-Shabab** en Somalie, **Boko Haram** au Nigeria, groupes liés à Al-Qaïda et à l'État islamique au **Sahel**\n- **Togo** : attaques dans les **Savanes** depuis 2021 ; état d'urgence sécuritaire dans la région depuis 2022\n- **facteurs** : pauvreté, sentiment d'abandon, conflits locaux, propagande\n- **réponses** : sécurité, mais aussi écoles, emploi, services, dialogue\n\n## À retenir\n\n- De l'hégémonie à la **multipolarité**.\n- L'extrémisme se combat par la force de la loi **et** par le développement.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Les printemps arabes commencent en Tunisie. b) L'Afrique du Sud est dans les BRICS. c) L'extrémisme violent est propre à une religion. d) L'intervention en Afghanistan suit le 11 septembre.",
+          "hint": "Une seule fausse.",
+          "solution": "a) Vrai ; b) vrai ; c) faux : il peut se réclamer de toute idéologie ; d) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Causes et résultats",
+          "statement": "Pourquoi des révoltes aux causes proches ont-elles donné des résultats si différents en Tunisie, en Libye et en Syrie ?",
+          "hint": "Armée, société, interventions.",
+          "solution": "Tunisie : l'armée ne défend pas le président et la société civile est organisée. Libye : l'État reposait sur un homme ; intervention étrangère, milices. Syrie : l'armée soutient le régime, des puissances étrangères interviennent. Les institutions et l'extérieur font la différence.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le monde est-il devenu multipolaire depuis 1991 ? » Introduction et plan détaillé.",
+          "hint": "Domination, contestation, limites.",
+          "solution": "I. 1991-2001 : l'hégémonie américaine. II. Des pôles émergents : Chine, BRICS, UE, Russie. III. Un monde multipolaire inégal et instable : puissance militaire américaine toujours première, organisations dépassées. Conclusion avec la place de l'Afrique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les facteurs de la décolonisation",
+      "theme": "La décolonisation",
+      "summary": "Causes, mouvements, acteurs.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1944, des tirailleurs revenus de captivité réclament leur solde au camp de **Thiaroye**, près de Dakar. On tire sur eux. Ils avaient combattu pour la liberté de l'Europe.\n\n## 1. Deux définitions\n\n- **nationalisme** : volonté d'un peuple de se reconnaître comme nation et de se gouverner\n- **décolonisation** : processus par lequel une colonie accède à l'indépendance\n\n## 2. Les causes internes\n\n- **oppression** : indigénat, impôt, travail forcé, racisme\n- **élite** instruite : enseignants, avocats, commis\n- villes, **syndicats**, presse\n- mémoire des **résistances** ; participation aux deux **guerres**\n\n## 3. Les causes externes\n\n- affaiblissement des métropoles ; Dien Bien Phu (1954)\n- **Charte de l'Atlantique** (1941), **ONU**\n- **États-Unis** et **URSS**, chacun pour ses raisons, hostiles aux vieux empires\n- indépendance de l'**Inde** (1947) ; conférence de **Bandung** (18-24 avril 1955)\n\n## 4. Les mouvements\n\n- **partis** : **RDA** (Bamako, 1946), CPP de **Nkrumah**, FLN algérien, CUT au Togo\n- **syndicats** : grève des cheminots du Dakar-Niger (1947-1948)\n- **étudiants** : **FEANF**\n- **intellectuels** : négritude, **panafricanisme** (congrès de Manchester, 1945)\n- **femmes** : marche de **Grand-Bassam** (1949), marchandes de Lomé\n- **religieux** : Églises africaines, réformistes musulmans\n\n**Leurs rôles** : éveiller, organiser, représenter, négocier, parfois combattre.\n\n## 5. Deux voies\n\n- **négociée** : Ghana (**6 mars 1957**), Afrique occidentale française, Togo\n- **violente** : **Algérie** (1954-1962), Kenya des Mau-Mau, Cameroun de l'UPC, colonies portugaises (1961-1975)\n\nLe choix dépend surtout du nombre de **colons** et de l'attitude de la métropole.\n\n## À retenir\n\n- Causes internes et externes se renforcent.\n- 1960 : dix-sept pays africains indépendants, « l'année de l'Afrique ».",
+      "exercises": [
+        {
+          "title": "Interne ou externe ?",
+          "statement": "a) Travail forcé ; b) Bandung ; c) syndicats ; d) affaiblissement de la France en 1940.",
+          "hint": "Dans la colonie ou hors d'elle ?",
+          "solution": "Internes : a), c). Externes : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Comment la Seconde Guerre mondiale a-t-elle préparé les indépendances ? Trois idées.",
+          "hint": "Soldats, principes, métropoles.",
+          "solution": "Des soldats africains ont vu des Blancs vaincus et réclament l'égalité ; les Alliés ont combattu au nom de la liberté des peuples ; les métropoles sortent ruinées et critiquées par l'ONU, les États-Unis et l'URSS.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'indépendance des colonies africaines : don des métropoles ou conquête des peuples ? »",
+          "hint": "Refuse les deux extrêmes.",
+          "solution": "I. L'apparence d'un don : réformes, transferts négociés. II. Une conquête : partis, grèves, guerres. III. Un contexte favorable. Conclusion : les métropoles ont cédé ce qu'elles ne pouvaient plus garder sans un coût excessif. Exemples variés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Les conséquences de la décolonisation",
+      "theme": "La décolonisation",
+      "summary": "Tiers-monde, États nouveaux, dépendances.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« La liberté politique est acquise ; reste à la remplir. » Drapeau, hymne, siège à l'ONU : que manque-t-il encore à un pays indépendant en 1960 ?\n\n## 1. Sur le plan international\n\n- majorité **afro-asiatique** à l'ONU\n- **tiers-monde** (expression d'Alfred Sauvy, 1952)\n- **non-alignement** : conférence de **Belgrade** (1961), avec Tito, Nehru, Nasser\n- **OUA** (Addis-Abeba, 25 mai 1963) : solidarité, frontières intangibles\n\n## 2. Dans les nouveaux États\n\n- **souveraineté** : dirigeants nationaux, diplomatie\n- progrès de l'**école** et de la santé\n- **difficultés** : cadres trop peu nombreux, frontières contestées, unité à construire\n- partis uniques, **coups d'État**, guerres (Congo, 1960 ; Biafra, 1967-1970)\n\n## 3. L'économie\n\n- dépendance envers un ou deux **produits** (cacao, café, phosphate) et leurs prix\n- **dette** à partir des années 1970-1980, puis **programmes d'ajustement structurel**\n- **néocolonialisme** : domination maintenue par l'économie, la monnaie ou les bases ; notion popularisée par **Nkrumah**\n\n## 4. Pour les anciennes métropoles\n\nFin des empires ; construction **européenne** ; **coopération** ; immigration.\n\n## 5. Un débat\n\nLes difficultés viennent-elles de l'héritage colonial ou de la gestion depuis 1960 ? L'historien examine **les deux** et compare des pays partis de situations proches.\n\n## À retenir\n\n- L'indépendance politique ne donne pas aussitôt l'indépendance économique.\n- OUA et non-alignement : deux réponses collectives.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "Tiers-monde, non-alignement, néocolonialisme, OUA.",
+          "hint": "Une phrase chacun.",
+          "solution": "Tiers-monde : pays pauvres sortis en grande partie de la colonisation, hors des deux blocs. Non-alignement : refus de suivre un bloc. Néocolonialisme : domination indirecte d'un État indépendant. OUA : organisation créée en 1963 pour l'unité africaine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les frontières",
+          "statement": "Pourquoi l'OUA a-t-elle conservé les frontières coloniales ? Avantage et inconvénient.",
+          "hint": "Et si chacun corrigeait ?",
+          "solution": "Pour éviter des guerres sans fin. Avantage : relative stabilité entre États. Inconvénient : des peuples restent séparés, comme les Éwé, et certains États réunissent des groupes sans histoire commune.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les indépendances africaines ont-elles tenu leurs promesses ? » Plan détaillé.",
+          "hint": "Dignité, développement, unité.",
+          "solution": "I. Des promesses tenues : dignité, école, voix internationale. II. Des déceptions : autoritarisme, pauvreté, conflits. III. Des explications partagées et des atouts : jeunesse, intégration régionale. Conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La décolonisation du Togo : les acteurs",
+      "theme": "La décolonisation",
+      "summary": "Partis, femmes, étudiants, presse, ONU.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn chant de meeting, un journal passé de main en main, un télégramme pour New York, un panier de marchande où l'on cache la caisse du parti. L'indépendance a eu mille visages.\n\n## 1. Les partis nationalistes\n\n- **CUT**, Comité de l'unité togolaise : né en **1941** comme association encouragée par l'administration, il devient un parti en 1946 avec **Sylvanus Olympio** ; thème : unité et indépendance\n- **Juvento** (1951) : mouvement de jeunesse, *Justice, union, vigilance, éducation, nationalisme, ténacité, optimisme* ; **Anani Santos**, **Firmin Abalo**, Messan Aithson\n- **All-Ewe Conference** : réunification des Éwé\n\n## 2. Les partis progressistes\n\n- **PTP**, Parti togolais du progrès (1946) : **Nicolas Grunitzky**, **Pedro Olympio**\n- **UCPN**, Union des chefs et des populations du Nord (1951)\n\n**Leur position** : évolution **progressive** en liaison avec la France. Ils craignent un départ trop rapide ; les chefs du Nord redoutent la domination du Sud, mieux scolarisé.\n\nAttention : **nationaliste** et **progressiste** sont les mots de l'époque. Les deux camps parlaient de l'avenir du Togo ; ils divergeaient sur le **rythme** et sur les **alliances**.\n\n## 3. Les autres acteurs\n\n- **femmes** : financement, chants, défilés ; elles votent largement en 1958\n- **étudiants et élèves**, dont ceux de la diaspora en France\n- **presse** : *Le Guide du Togo*, *Unité togolaise*, *Négreta*, *Le Progrès* : elle informe et polémique\n- **syndicats**, chefs traditionnels, Églises\n- **ONU** : pétitions, missions de visite, contrôle du scrutin de 1958\n- la **France** : réformes, pressions, puis transfert\n\n## 4. Complémentarité\n\nLe tribun parle à New York, la marchande paie le voyage, le journaliste raconte, l'électeur vote. Aucun n'aurait suffi seul.\n\n## À retenir\n\n- CUT et Juvento : indépendance rapide ; PTP et UCPN : évolution progressive.\n- L'ONU fut la tribune ; les Togolais, les orateurs.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "CUT, UCPN, Juvento, PTP : nationaliste ou progressiste ?",
+          "hint": "Deux et deux.",
+          "solution": "Nationalistes : CUT, Juvento. Progressistes : PTP, UCPN.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comprendre l'autre camp",
+          "statement": "Donne deux raisons qu'un électeur de 1955 pouvait avoir de choisir l'UCPN.",
+          "hint": "Écoles, chefs, crainte.",
+          "solution": "Crainte que le Nord, moins scolarisé, soit écarté des postes ; confiance dans ses chefs ; souhait d'écoles et de routes avant l'indépendance ; peur du désordre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquêter",
+          "statement": "Interroge une personne âgée, ou cherche un témoignage écrit, sur les années 1955-1960. Présente-le et critique-le en une page.",
+          "hint": "Présenter, expliquer, confronter.",
+          "solution": "On vérifie : identité et âge du témoin en 1958, accord obtenu ; résumé fidèle ; ce que le témoin a vu et ce qu'on lui a raconté ; confrontation avec les dates du cours ; limites de la mémoire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "La décolonisation du Togo : les étapes",
+      "theme": "La décolonisation",
+      "summary": "De Brazzaville au 27 avril 1960.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n**27 avril 1960**, minuit. À Lomé, le drapeau français descend, le drapeau vert, jaune, blanc et rouge monte. L'artiste **Paul Ahyi** l'a dessiné. Combien de marches avant celle-là ?\n\n![Les étapes de l'indépendance du Togo](/cours/histoire-tle/togo-60.svg)\n\n## 1. Les étapes\n\n- **30 janvier - 8 février 1944** : conférence de **Brazzaville**. De Gaulle promet des réformes, mais **écarte** toute idée d'indépendance\n- **1946** : **Union française** ; fin de l'indigénat et du travail forcé ; tutelle de l'**ONU**\n- **16 avril 1955** : loi sur les institutions du Togo ; conseil de gouvernement\n- **9 mai 1956** : référendum au Togo britannique, rattaché à la Côte de l'Or\n- **23 juin 1956** : **loi-cadre Defferre** ; **30 août 1956** : **République autonome**, Grunitzky Premier ministre\n- **28 octobre 1956** : référendum pour l'autonomie dans l'Union française ; les nationalistes le boycottent, l'ONU ne le reconnaît pas comme fin de la tutelle\n- **27 avril 1958** : législatives sous contrôle de l'ONU (commissaire **Max Dorsinville**, Haïtien) ; victoire du **CUT** et de ses alliés ; **S. Olympio** Premier ministre\n- **27 avril 1960** : **indépendance**\n\n## 2. Pourquoi le CUT gagne-t-il en 1958 ?\n\n- suffrage **universel** réel, contrôle international\n- mobilisation des femmes et des jeunes\n- usure du PTP ; mots d'ordre simples : *Ablodé* (liberté)\n\n## 3. Une voie originale\n\nLe Togo n'est pas passé par la **Communauté** de 1958 : territoire sous tutelle, il a suivi son propre calendrier, avec l'ONU pour arbitre.\n\n## 4. Un bilan\n\n**Acquis** : indépendance sans guerre. **Inachevé** : la réunification avec le Togo britannique ; les rancunes entre partis, qui pèseront après 1960.\n\n## À retenir\n\n- 1944, 1946, 1956, 1958, 1960.\n- Le bulletin de vote de 1958 a ouvert la porte de 1960.",
+      "exercises": [
+        {
+          "title": "Chronologie",
+          "statement": "Classe : loi-cadre, Brazzaville, élections sous contrôle de l'ONU, tutelle, indépendance.",
+          "hint": "Cinq dates.",
+          "solution": "Brazzaville (1944), tutelle (1946), loi-cadre (juin 1956), élections (1958), indépendance (1960).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux votes",
+          "statement": "Compare le référendum de 1956 et les élections de 1958 : contrôle, participation, résultat, effet.",
+          "hint": "Qui observe ?",
+          "solution": "1956 : organisé par la France, sans contrôle de l'ONU, boycotté par les nationalistes ; il approuve l'autonomie mais ne met pas fin à la tutelle. 1958 : surveillé par l'ONU, tous participent ; victoire du CUT ; il conduit à l'indépendance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La marche du Togo vers l'indépendance (1944-1960). » Introduction, plan détaillé, conclusion.",
+          "hint": "Chronologique ou acteurs.",
+          "solution": "I. 1944-1951 : réformes et naissance des partis. II. 1951-1956 : affrontements et autonomie contestée. III. 1956-1960 : de l'arbitrage de l'ONU à l'indépendance. Rôle des acteurs dans chaque partie. Conclusion : une décolonisation négociée et originale.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Le Togo de 1960 à 1967",
+      "theme": "L'évolution du Togo de 1960 à 2005",
+      "summary": "Deux présidents, deux coups d'État.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTrois ans après la fête de l'indépendance, le premier président est tué. C'est l'un des tout premiers coups d'État de l'Afrique indépendante. Comment en est-on arrivé là ?\n\n*Pour cette partie de l'histoire, récente et sensible, on s'en tient aux faits établis et l'on signale ce qui reste discuté.*\n\n## 1. La présidence de Sylvanus Olympio (1960-1963)\n\n- **avril 1961** : Constitution, régime **présidentiel** ; Olympio élu\n- **économie** : budget équilibré, austérité, peu de dettes ; exploitation du **phosphate** ; diversification des partenaires ; projet de **monnaie** nationale\n- **politique** : rupture avec la Juvento ; opposants arrêtés ; en fait, un parti domine seul\n- **extérieur** : tension avec le **Ghana** de Nkrumah, qui souhaite l'intégration du Togo ; frontière fermée\n\n## 2. Le 13 janvier 1963\n\nDes **anciens soldats** togolais de l'armée française, démobilisés et demandant leur intégration, prennent le pouvoir. Olympio est **assassiné** près de l'ambassade des États-Unis. Les responsabilités exactes, y compris extérieures, font encore débat.\n\n**Causes** : refus d'intégrer ces militaires, austérité mal vécue, mécontentements politiques et régionaux.\n\n## 3. Grunitzky et Méatchi (1963-1967)\n\n- mai **1963** : nouvelle Constitution ; **Nicolas Grunitzky** président, **Antoine Méatchi** vice-président ; union de quatre partis\n- **difficultés** : rivalité entre les deux hommes, partis divisés, finances fragiles\n- **21 novembre 1966** : grande manifestation contre le gouvernement, avec des partisans de l'ancien CUT ; l'armée rétablit l'ordre\n- **13 janvier 1967** : l'armée prend le pouvoir **sans effusion de sang**\n\n## 4. Le comité de réconciliation nationale\n\nLe colonel **Kléber Dadjo** dirige un comité chargé de préparer le retour à la vie politique normale. Le **14 avril 1967**, le lieutenant-colonel **Étienne Eyadéma** devient président.\n\n## 5. Comprendre l'instabilité\n\nInstitutions **jeunes** ; rancunes des années 1950 ; armée mal intégrée ; économie fragile ; influences étrangères.\n\n## À retenir\n\n- 1960-1963 : Olympio ; 1963-1967 : Grunitzky ; 13 janvier 1963 et 13 janvier 1967 : l'armée intervient.\n- Sans institutions solides, un désaccord devient une crise.",
+      "exercises": [
+        {
+          "title": "Qui, quand ?",
+          "statement": "Associe : S. Olympio, N. Grunitzky, K. Dadjo, É. Eyadéma / 1963-1967, 1960-1963, à partir d'avril 1967, janvier-avril 1967.",
+          "hint": "Ordre chronologique.",
+          "solution": "Olympio : 1960-1963 ; Grunitzky : 1963-1967 ; Dadjo : janvier-avril 1967 ; Eyadéma : à partir d'avril 1967.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Causes",
+          "statement": "Classe les causes de la crise de 1963 : politiques, économiques, militaires.",
+          "hint": "Une au moins par catégorie.",
+          "solution": "Politiques : opposition écartée, rancunes. Économiques : austérité, impôts. Militaires : refus d'intégrer les démobilisés de l'armée française.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Écrire avec prudence",
+          "statement": "Un site affirme : « Tout le monde sait qui a tué Olympio et pourquoi. » Comment l'historien doit-il traiter cette phrase ? Quinze lignes.",
+          "hint": "Fait établi, hypothèse, rumeur.",
+          "solution": "« Tout le monde sait » n'est pas une preuve. On distingue le fait établi (assassinat, 13 janvier 1963, coup d'État de militaires démobilisés), les hypothèses (rôles et complicités) et les rumeurs. On compare archives, témoignages, travaux d'historiens ; on écrit « selon », « il est discuté ».",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Le Togo de 1967 à 1990",
+      "theme": "L'évolution du Togo de 1960 à 2005",
+      "summary": "Parti unique et grands projets.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne école de 1980 : on chante, on danse l'**animation politique**, on porte un prénom africain. Une société **SOTO…** ouvre ses portes. Que reste-t-il aujourd'hui de cette époque autour de toi ?\n\n*On s'en tient aux faits et aux deux regards : réalisations et critiques.*\n\n## 1. Un régime de parti unique\n\n- activité des partis suspendue en 1967\n- **30 août 1969** : appel de **Kpalimé** ; **RPT**, Rassemblement du peuple togolais, créé à la fin de l'année\n- **9 janvier 1972** : référendum en faveur du président\n- **1974** : accident d'avion de **Sarakawa** (24 janvier) ; politique d'**authenticité** ; le président se nomme désormais **Gnassingbé Eyadéma**\n- **13 janvier 1980** : Troisième République, nouvelle Constitution, parti unique reconnu\n\n## 2. L'économie\n\n- **1974** : réforme **agro-foncière** ; **nationalisation** des phosphates (**CTMB**)\n- hausse du prix du phosphate, puis grands investissements : hôtels, raffinerie, sidérurgie, cimenterie\n- **1977** : **révolution verte**, vers l'autosuffisance alimentaire\n- sociétés d'encadrement : **SOTOCO** (coton), **SRCC** (café, cacao) ; zone franche (1989)\n- à partir de la fin des années 1970 : chute des prix, **dette**, programmes d'**ajustement structurel**, privatisations\n\n## 3. Social et diplomatie\n\n- université du **Bénin** à Lomé (1970), écoles, **CHU**, routes\n- **CEDEAO** : traité de Lagos (1975), Eyadéma parmi ses initiateurs ; **conventions de Lomé** entre la CEE et les pays ACP (dès 1975) ; médiations africaines\n\n## 4. Les critiques\n\nLibertés **limitées** : pas d'opposition légale, presse contrôlée, arrestations et mauvais traitements dénoncés par des organisations de défense des droits de l'homme ; culte de la personnalité ; déséquilibres dans le recrutement de l'armée ; projets coûteux et mal rentables. Des opposants s'exilent. Attaque armée de septembre **1986** à Lomé.\n\n## 5. Vers la crise\n\nCrise économique, jeunesse nombreuse, vent de l'Est : le **5 octobre 1990**, le procès d'étudiants accusés d'avoir distribué des tracts déclenche une révolte à Lomé.\n\n## À retenir\n\n- 1969 : RPT ; 1974 : nationalisation ; 1977 : révolution verte ; 5 octobre 1990 : révolte.\n- Stabilité et réalisations d'un côté, libertés limitées de l'autre : l'historien montre les deux.",
+      "exercises": [
+        {
+          "title": "Dates",
+          "statement": "Associe : 1969, 1974, 1977, 1990 / révolution verte, RPT, révolte du 5 octobre, nationalisation des phosphates.",
+          "hint": "Ordre.",
+          "solution": "1969 : RPT ; 1974 : phosphates ; 1977 : révolution verte ; 1990 : révolte.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Phosphate et dette",
+          "statement": "Explique comment la hausse, puis la baisse du prix du phosphate ont conduit à l'endettement.",
+          "hint": "Projets, emprunts, recettes.",
+          "solution": "Avec les fortes recettes de 1974-1975, l'État lance de grands projets et emprunte en comptant sur des prix élevés. Quand les prix baissent, les recettes chutent alors que les dettes restent ; d'où l'ajustement structurel.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux regards",
+          "statement": "Rédige deux paragraphes sur le Togo de 1967 à 1990 : l'un sur les réalisations, l'autre sur les limites. Aucun mot insultant ni élogieux.",
+          "hint": "Verbes neutres : créer, limiter, interdire.",
+          "solution": "On vérifie : faits datés dans les deux ; équilibre ; vocabulaire descriptif ; conclusion qui explique la crise de 1990 sans régler de comptes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le Togo de 1990 à 2005",
+      "theme": "L'évolution du Togo de 1960 à 2005",
+      "summary": "Conférence nationale, transition, dialogues.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n8 juillet 1991, Lomé. Près d'un millier de délégués, partis, syndicats, Églises, associations, s'assoient dans une même salle. Peuvent-ils changer un pays en parlant ?\n\n*Période très récente : des acteurs et des victimes vivent encore. Respect et exactitude.*\n\n## 1. De la révolte à la conférence\n\n- **5 octobre 1990** : révolte de Lomé\n- 1991 : grèves, légalisation des **partis**, liberté de la presse ; en avril, des corps sont retrouvés dans la lagune de **Bè**\n- **12 juin 1991** : accord entre le pouvoir et l'opposition\n- **8 juillet - 28 août 1991** : **conférence nationale souveraine**, présidée par Mgr **Philippe Fanoko Kpodzro**. Elle réduit les pouvoirs du président et nomme **Joseph Kokou Koffigoh** Premier ministre de transition ; un **Haut Conseil de la République** sert de parlement\n\n## 2. Les partis\n\n- **CAR** : Me **Yawovi Agboyibo** ; **UTD** : **Edem Kodjo** ; **CDPA** : **Léopold Gnininvi**\n- **UFC** (1992) : **Gilchrist Olympio**\n- **RPT** : président Eyadéma\n\n## 3. Une transition difficile\n\n- décembre **1991** : l'armée attaque la primature\n- **1992** : attentat contre G. Olympio (mai), assassinat de **Tavio Amorin** (juillet) ; Constitution adoptée par référendum le **27 septembre**, promulguée le **14 octobre** ; **grève générale** illimitée à partir de novembre\n- **janvier 1993** : manifestants tués à **Fréau Jardin** ; des centaines de milliers de Togolais fuient vers le Ghana et le Bénin\n- présidentielles de 1993, 1998 et 2003 remportées par Eyadéma et **contestées** par l'opposition\n- fin **2002** : révision de la Constitution, qui supprime la limite de deux mandats\n\n## 4. Les dialogues\n\n- **Colmar** (France, février 1993) : échec\n- **Ouagadougou** (11 juillet 1993) : accord sur les élections\n- **accord-cadre de Lomé** (29 juillet **1999**)\n- **facilitateurs** : Union européenne, France, Allemagne, Francophonie ; engagements pris à Bruxelles en 2004\n\n## 5. L'année 2005\n\n**5 février** : mort du président Eyadéma. L'armée désigne son fils **Faure Gnassingbé** ; sous la pression de la **CEDEAO** et de l'Union africaine, il se retire. **24 avril** : élection présidentielle ; il est déclaré vainqueur ; résultats contestés, **violences graves**. Une mission de l'ONU a avancé un bilan de 400 à 500 morts ; le gouvernement a critiqué ce rapport, et d'autres enquêtes donnent d'autres chiffres.\n\n## À retenir\n\n- 1991 : conférence nationale ; 1992 : Constitution ; 1999 : accord-cadre ; 2005 : succession.\n- Le dialogue n'a pas tout réglé, mais il a toujours été repris.",
+      "exercises": [
+        {
+          "title": "Ordre",
+          "statement": "Classe : accord-cadre de Lomé, conférence nationale, élection du 24 avril, Constitution de la IVe République.",
+          "hint": "Quatre années.",
+          "solution": "Conférence (1991), Constitution (1992), accord-cadre (1999), élection (2005).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Des chiffres différents",
+          "statement": "Pour les violences de 2005, les sources donnent des bilans différents. Comment l'historien doit-il écrire ?",
+          "hint": "Qui compte ? Comment ?",
+          "solution": "Il cite chaque chiffre avec sa source et sa méthode, dit qui le conteste, évite de choisir selon ses préférences et rappelle que chaque victime compte. Il n'écrit pas un chiffre seul comme une évidence.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La démocratisation au Togo de 1990 à 2005 : avancées et obstacles. » Plan détaillé, ton neutre.",
+          "hint": "Faits datés.",
+          "solution": "I. Avancées : partis, presse, conférence, Constitution de 1992, dialogues. II. Obstacles : violences, défiance, scrutins contestés, crise économique et suspension d'aides. III. Le rôle des acteurs extérieurs. Conclusion : une construction inachevée, exigeant confiance et institutions.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Bâtir la nation : dialogue et réconciliation",
+      "theme": "L'évolution du Togo de 1960 à 2005",
+      "summary": "Peuple, nation, mémoire.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDevant un match des **Éperviers**, personne ne demande à son voisin d'où il vient. Le lendemain, on recommence. Une nation, est-ce seulement quatre-vingt-dix minutes ?\n\n## 1. Peuple et nation\n\n- **peuple** : ensemble d'hommes et de femmes vivant sur un territoire ou unis par une origine et des institutions\n- **nation** : communauté qui a conscience de son **unité** et la **volonté** de vivre ensemble. Pour Ernest **Renan**, elle est un « plébiscite de tous les jours »\n- **État** : organisation politique qui exerce l'autorité\n\nLe Togo compte une quarantaine de langues : l'unité n'y est pas l'uniformité.\n\n## 2. Les obstacles\n\n- **régionalisme** (« Nord » contre « Sud »), souvent entretenu à des fins politiques\n- mémoire **blessée** : 1958, 1963, 1991-1993, 2005\n- **inégalités**, sentiment d'injustice\n- rumeurs, discours de haine\n\n## 3. Les efforts\n\n- langues nationales, volontariat, sport, fêtes\n- dialogues politiques ; **Accord politique global** (20 août 2006)\n- **CVJR**, Commission vérité, justice et réconciliation (2009-2012), présidée par Mgr **Nicodème Barrigah** : elle a recueilli plus de vingt mille dépositions\n- **HCRRUN**, Haut-Commissariat à la réconciliation et au renforcement de l'unité nationale : réparations, purifications, recommandations\n\n## 4. La communauté internationale\n\n**Union européenne**, **France**, **Allemagne**, **Francophonie**, **ONU**, **CEDEAO** : facilitation, observation, aide ou suspension de l'aide.\n\n**Apport** : garantie, moyens. **Limite** : la réconciliation ne se fait pas **à la place** des citoyens.\n\n## 5. Se réconcilier\n\n**Vérité** : reconnaître les faits. **Justice** : dire la responsabilité. **Réparation** : aider les victimes. **Garantie** : que cela ne recommence pas. Pardonner n'est pas oublier.\n\n## À retenir\n\n- La nation est une volonté, pas une ethnie.\n- Vérité, justice, réparation, non-répétition.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "Peuple, nation, État.",
+          "hint": "Population, volonté, institutions.",
+          "solution": "Peuple : ensemble d'habitants ou groupe uni par une histoire. Nation : communauté qui veut vivre ensemble. État : pouvoir organisé sur un territoire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analyser",
+          "statement": "Pourquoi le vote selon l'origine du candidat nuit-il à la nation ? Donne aussi une cause de ce comportement.",
+          "hint": "Compétence, peur.",
+          "solution": "Il remplace le choix d'un programme par une appartenance et fait des perdants d'une élection les perdants de l'État. Cause : la peur d'être oublié si « son » candidat n'est pas élu. Remède : une administration juste envers toutes les régions.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le dialogue suffit-il à construire une nation ? » Appuie-toi sur le Togo.",
+          "hint": "Nécessaire, insuffisant.",
+          "solution": "I. Un moyen nécessaire : Ouagadougou, Lomé, accord de 2006. II. Insuffisant s'il ne change rien : accords mal appliqués, défiance. III. À compléter : justice, vérité, développement équilibré, éducation civique. Conclusion personnelle et respectueuse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

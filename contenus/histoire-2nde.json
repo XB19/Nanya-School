@@ -1,0 +1,227 @@
+{
+  "course": {
+    "title": "Histoire 2nde",
+    "subjectCode": "HG",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde (séries A4, C et D), construit sur le programme officiel d'histoire (2023) : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'historien au travail : démarche et utilité",
+      "theme": "Introduction à l'histoire africaine",
+      "summary": "Définir l'histoire et suivre une enquête.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans une malle, tu trouves une photo sans date : un homme en uniforme devant une gare. Qui est-ce ? Quand ? Tu poses des questions, tu cherches, tu compares. Tu fais déjà de l'histoire.\n\n## 1. Définition\n\n**L'histoire** est la connaissance **méthodique** du passé des sociétés humaines, à partir de **traces**.\n\nElle se distingue de la **mémoire** (souvenir vécu ou transmis, chargé d'émotion) et de la **légende**.\n\n## 2. La démarche\n\n1. **Poser une question** : *Pourquoi Tado est-elle devenue un grand centre ?*\n2. **Collecter** les documents\n3. **Critiquer**\n   - critique **externe** : qui, quand, où ? le document est-il **authentique** ?\n   - critique **interne** : que dit-il ? est-il **crédible** ? quel intérêt avait l'auteur ?\n4. **Confronter** plusieurs sources\n5. **Interpréter** et faire la **synthèse**\n6. **Rédiger**, en citant ses sources\n\n## 3. Les sciences qui l'aident\n\n- **archéologie** : fouille des vestiges ; **paléontologie** : fossiles\n- **linguistique** : parenté des langues ; **anthropologie** : sociétés et cultures\n- **géographie**, **démographie**, **économie**\n- **numismatique** (monnaies), **épigraphie** (inscriptions), **chimie** : le **carbone 14** date les restes de moins de 50 000 ans environ\n\n## 4. À quoi sert l'histoire ?\n\n- comprendre le **présent**\n- construire une **identité** sans mépriser celle des autres\n- former l'**esprit critique**\n- tirer des leçons, sans croire que le passé se répète à l'identique\n\n**L'objectivité** : l'historien appartient à son époque. Il ne supprime pas son point de vue ; il le **contrôle** par la méthode.\n\n## À retenir\n\n- Question, collecte, critique, confrontation, synthèse.\n- Critique externe : l'authenticité. Critique interne : la crédibilité.",
+      "exercises": [
+        {
+          "title": "Externe ou interne ?",
+          "statement": "a) Ce papier est-il vraiment de 1890 ? b) L'auteur avait-il intérêt à mentir ? c) La signature est-elle la sienne ? d) Le récit contient-il des contradictions ?",
+          "hint": "Authentique ? Crédible ?",
+          "solution": "Externe : a), c). Interne : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quelle science ?",
+          "statement": "Qui consulter pour : a) dater un charbon de bois ancien ; b) savoir si deux langues ont la même origine ; c) lire une inscription sur une pierre ; d) étudier des poteries enfouies ?",
+          "hint": "Partie 3.",
+          "solution": "a) Un laboratoire de datation (carbone 14) ; b) un linguiste ; c) un épigraphiste ; d) un archéologue.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mémoire et histoire",
+          "statement": "Un ancien combattant raconte une bataille. Un livre d'historien la raconte autrement. Lequel croire ? Réponds en quinze lignes.",
+          "hint": "Ce que chacun apporte.",
+          "solution": "Le témoin apporte le vécu, mais il n'a vu qu'une partie, et la mémoire se transforme. L'historien croise plusieurs témoins, archives et vestiges. Le témoignage n'est donc pas « faux » : c'est une source à critiquer et à confronter.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les sources de l'histoire africaine",
+      "theme": "Introduction à l'histoire africaine",
+      "summary": "Écrit, vestiges, parole.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« L'Afrique n'a pas d'histoire, puisqu'elle n'a pas d'écriture. » Trouve les **deux** erreurs de cette phrase.\n\n## 1. Les sources écrites\n\n- **anciennes** : hiéroglyphes d'Égypte, écriture de **Méroé**, inscriptions d'**Aksoum**, manuscrits de **Tombouctou**\n- **arabes** : Al-Bakri (XIe siècle), **Ibn Battuta** (XIVe), Ibn Khaldoun\n- **européennes** : récits de marchands, de missionnaires, archives coloniales\n\n**Atouts** : précision, dates. **Limites** : elles sont souvent écrites par des **étrangers**, avec des préjugés ; elles parlent surtout des côtes et des rois.\n\n## 2. Les sources muettes\n\nVestiges **matériels** : outils, poteries, murs, tombes, scories de fer, peintures rupestres.\n\n*Au Togo* : scories et hauts fourneaux de **Bassar**, enceinte d'**Agbogbo** à **Notsè**, vestiges de **Tado**.\n\n**Atouts** : très anciennes, elles renseignent sur la vie quotidienne. **Limites** : elles ne disent ni les noms ni les idées ; les fouilles coûtent cher.\n\n## 3. La tradition orale\n\nTémoignages transmis de bouche à oreille : récits d'origine, généalogies, chants, proverbes, devises des lignages.\n\n**Atouts** : point de vue des peuples **eux-mêmes** ; richesse. **Limites** : chronologie incertaine, oublis, embellissements, récits au service d'un pouvoir.\n\n**Comment la critiquer ?** Recueillir **plusieurs** versions, dans plusieurs familles ; croiser avec l'archéologie et l'écrit ; compter les générations avec prudence. **Joseph Ki-Zerbo**, **Amadou Hampâté Bâ** et l'*Histoire générale de l'Afrique* publiée par l'**UNESCO** lui ont donné sa place.\n\n## 4. Les problèmes de l'écriture de l'histoire africaine\n\n- **préjugés** : Hegel plaçait l'Afrique hors de l'histoire\n- sources **dispersées**, parfois conservées en Europe\n- climat qui détruit bois et papier\n- manque de moyens ; risque inverse d'**idéaliser** le passé\n\n**Réponse à la phrase du début** : des écritures africaines existent ; et l'écrit n'est pas la seule source.\n\n## À retenir\n\n- Écrite, muette, orale : aucune ne suffit seule.\n- Croiser les sources est la règle d'or.",
+      "exercises": [
+        {
+          "title": "Quelle source ?",
+          "statement": "a) une scorie de fer ; b) le récit d'un chef de lignage ; c) une lettre d'un gouverneur ; d) une peinture rupestre.",
+          "hint": "Trois familles.",
+          "solution": "a) Muette ; b) orale ; c) écrite ; d) muette.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Croiser",
+          "statement": "La tradition dit : « Nos ancêtres ont bâti ce mur en une nuit. » Que peut en tirer l'historien ? Quelles autres sources chercher ?",
+          "hint": "Vérité du fait, vérité du sens.",
+          "solution": "Le mur a compté pour la communauté et l'on veut souligner la puissance des ancêtres ; « une nuit » est symbolique. À chercher : fouilles, datation, étendue du mur, autres versions, textes de voyageurs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Recueille deux récits d'origine de ta localité auprès de deux personnes différentes. Compare-les : points communs, différences, raisons possibles. Quinze lignes.",
+          "hint": "Qui parle ? De quel lignage ?",
+          "solution": "On vérifie : informateurs présentés (âge, rôle, date), avec leur accord ; tableau des accords et désaccords ; hypothèses (rivalité pour la chefferie, oubli) ; prudence dans la conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Méthode : la dissertation et le commentaire dirigé",
+      "theme": "Introduction à l'histoire africaine",
+      "summary": "Deux exercices, une même rigueur.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nSujet : *« Les conséquences de la révolution néolithique en Afrique. »* Un élève raconte tout ce qu'il sait sur la préhistoire. Hors sujet ! Quel mot a-t-il oublié de lire ?\n\n## 1. La dissertation historique\n\n**a) Lire le sujet.** Mots clés ; **limites** dans le temps et dans l'espace ; verbe ou forme : *causes, conséquences, évolution, bilan*.\n\n**b) Chercher les idées**, au brouillon : faits, dates, acteurs, lieux.\n\n**c) Construire le plan.**\n\n- **thématique** : politique, économique, social, culturel\n- **chronologique** : quand on demande une évolution\n- **analytique** : causes, faits, conséquences\n\n**d) Rédiger.**\n\n- **introduction** : idée générale, définition et cadre, **problématique**, annonce du plan\n- **développement** : une idée par paragraphe, un **fait** précis pour la prouver ; transitions ; pas de tirets\n- **conclusion** : bilan, réponse, ouverture\n\n## 2. Un exemple d'introduction\n\n> Entre le VIIe et le IVe millénaire avant notre ère, des hommes qui vivaient de chasse et de cueillette se mettent à produire leur nourriture. On appelle ce passage la révolution néolithique. En quoi a-t-il transformé les sociétés africaines ? Nous verrons ses effets sur les techniques et l'économie, puis sur la vie sociale et politique.\n\n## 3. Le commentaire dirigé\n\n1. **Lire** le ou les documents, puis les questions\n2. **Situer** : **nature** (texte, carte, photo…), **auteur**, **source**, **date**, **contexte**, **idée générale**\n3. **Répondre** : partir du **document** (citer), puis ajouter ses **connaissances**\n\n**Exemple de présentation**\n\n> Ce document est un texte extrait d'un manuel d'histoire. Il traite du travail du fer à Bassar. L'auteur y montre la spécialisation des villages.\n\n## 4. Les fautes à éviter\n\n- recopier le document sans l'expliquer\n- réciter le cours sans regarder le document\n- anachronisme : *« le Togo au XVe siècle »* (dire : *le territoire du Togo actuel*)\n- phrases vagues : *« beaucoup de choses ont changé »*\n\n## À retenir\n\n- Un sujet a des **bornes** : temps, espace, thème.\n- Citer le document, puis l'expliquer.",
+      "exercises": [
+        {
+          "title": "Quel plan ?",
+          "statement": "a) « L'évolution du peuplement du Togo du XVe au XIXe siècle » ; b) « La métallurgie du fer à Bassar : causes et conséquences » ; c) « La société ajatado ».",
+          "hint": "Temps, enchaînement, thèmes.",
+          "solution": "a) Chronologique ; b) analytique ; c) thématique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Délimiter",
+          "statement": "Donne le cadre spatial, le cadre temporel et le mot clé : « Les sources de l'histoire du Togo avant 1884 ».",
+          "hint": "Trois réponses courtes.",
+          "solution": "Espace : le territoire du Togo actuel. Temps : des origines à 1884 (traité avec l'Allemagne). Mot clé : *sources* (et non les événements eux-mêmes).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "Rédige l'introduction et le plan détaillé : « La tradition orale est-elle une source fiable de l'histoire africaine ? »",
+          "hint": "Atouts, limites, conditions.",
+          "solution": "I. Une source irremplaçable : seule voix des peuples sans écrit, richesse. II. Une source fragile : dates, oublis, intérêts. III. (ou fin de II) Fiable à condition d'être critiquée et croisée. L'introduction définit *tradition orale* et *fiable*, et pose la question.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le Paléolithique et l'origine africaine de l'humanité",
+      "theme": "La préhistoire en Afrique et au Togo",
+      "summary": "Des premiers hominidés à Homo sapiens.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n1974, Éthiopie. Des chercheurs trouvent 52 fragments d'os d'un même squelette. À la radio passe une chanson des Beatles. Ils appellent la petite inconnue **Lucy**. Elle a plus de trois millions d'années.\n\n## 1. Définition\n\nLa **préhistoire** va de l'apparition de l'homme à l'invention de l'écriture. Le **Paléolithique** (*palaios*, ancien ; *lithos*, pierre) est l'âge de la **pierre taillée**.\n\n## 2. L'Afrique, berceau de l'humanité\n\n- **Toumaï** (Tchad, découvert en 2001) : environ 7 millions d'années\n- **Lucy** (Éthiopie, 1974) : *australopithèque*, 3,18 millions d'années\n- **le Zinjanthrope** d'**Olduvai** ou Oldoway (Tanzanie, 1959) : environ 1,75 million d'années\n- ***Homo habilis*** : il fabrique des outils, vers 2,5 millions d'années\n- ***Homo erectus*** : il marche bien, utilise le feu et sort d'Afrique\n- ***Homo sapiens*** : les plus anciens restes connus, à **Djebel Irhoud** (Maroc), ont environ 300 000 ans\n\n**La preuve** : les fossiles les plus anciens sont tous africains, et la **génétique** confirme l'origine africaine de tous les hommes actuels.\n\n![Frise du Paléolithique africain](/cours/histoire-2nde/paleo.svg)\n\n## 3. Trois périodes\n\n**Bornes approchées**, qui varient selon les régions.\n\n- **inférieur** (de 2,5 millions d'années à environ 200 000 ans) : galets aménagés, **bifaces** ; chasse, cueillette ; feu\n- **moyen** (jusque vers 30 000 ans) : outils sur éclats, plus légers ; premières sépultures\n- **supérieur** (jusque vers 10 000 ans) : lames fines, os travaillé, arcs ; **art**, parures\n\n**Mode de vie** : petits groupes **nomades**, abris sous roche, huttes ; partage de la chasse ; langage de plus en plus élaboré.\n\n## 4. Au Togo\n\nDes **outils taillés** ont été trouvés dans plusieurs régions. Dans les **Savanes**, des **peintures rupestres** ornent des abris, notamment à **Namoudjoga**, **Sogou** et dans la région des grottes de **Nano**. Leur date exacte est discutée : elles ne sont pas toutes paléolithiques.\n\n## À retenir\n\n- Toumaï, Lucy, Homo habilis, erectus, sapiens.\n- Tous les hommes d'aujourd'hui ont des ancêtres africains.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Classe du plus ancien au plus récent : Lucy, Homo sapiens, Toumaï, Homo habilis.",
+          "hint": "Millions d'années.",
+          "solution": "Toumaï (7 Ma), Lucy (3,18 Ma), Homo habilis (2,5 Ma environ), Homo sapiens (300 000 ans).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Prouver",
+          "statement": "Donne deux types de preuves de l'origine africaine de l'humanité.",
+          "hint": "Os et cellules.",
+          "solution": "1) Archéologiques : les fossiles les plus anciens se trouvent en Afrique. 2) Génétiques : l'ADN des populations actuelles indique une origine commune africaine et une plus grande diversité en Afrique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une vérité provisoire",
+          "statement": "En 1950, on ne connaissait ni Lucy ni Toumaï. Que nous apprend cette histoire des découvertes sur le travail de l'historien ? Quinze lignes.",
+          "hint": "Une fouille peut tout changer.",
+          "solution": "Les connaissances dépendent des sources trouvées ; une découverte recule les dates. Une affirmation historique est solide mais révisable. L'absence de preuve n'est pas la preuve d'une absence : des régions peu fouillées, comme le Togo, peuvent réserver des surprises.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La révolution néolithique et le Sahara",
+      "theme": "La préhistoire en Afrique et au Togo",
+      "summary": "Produire sa nourriture.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAu cœur du désert, sur un rocher brûlant du **Tassili**, des nageurs, des hippopotames et des troupeaux de bœufs sont peints. Qui a rêvé cela ? Personne : le Sahara était vert.\n\n## 1. Définition et dates\n\nLe **Néolithique** (*néos*, nouveau) est l'âge de la **pierre polie**, mais surtout le passage d'une économie de **prédation** (chasser, cueillir) à une économie de **production**.\n\nBornes indiquées par le programme pour l'Afrique (elles varient selon les régions) :\n\n- **ancien** : 6500-5300 av. J.-C.\n- **moyen** : 5300-4500\n- **final** : 4500-3900\n\nOn parle de **révolution** par l'importance du changement, non par sa vitesse : il a pris des millénaires.\n\n## 2. Ses caractères\n\n- **agriculture** : sorgho, mil, riz africain, igname\n- **élevage** : bœuf, chèvre, mouton\n- **sédentarisation** : villages\n- **techniques** : pierre polie, **poterie**, **tissage**, meules\n\n**Au Togo** : **meules dormantes** et broyeurs à **Kpévou**, Kpota et Koussilonkpé (région de **Notsè**), pierres polies à **Tado**, poteries.\n\n## 3. Les causes\n\nRéchauffement du climat après la dernière glaciation, modification des milieux, augmentation des groupes humains.\n\n## 4. Le drame du Sahara\n\n- **Sahara humide** : lacs, prairies, pêche, élevage\n- à partir de 4000-3000 av. J.-C. environ, il s'**assèche**\n- **conséquences** : départ des populations vers la vallée du **Nil**, le Maghreb et le **Sahel** ; nomadisme pastoral ; plus tard, le **dromadaire** remplace le cheval\n\nL'assèchement a **poussé** les hommes vers le Nil : il a contribué à la naissance de l'Égypte.\n\n## 5. Les conséquences\n\n- **techniques** : houes, haches polies, faucilles, jarres\n- **économiques** : surplus, stockage, **troc**\n- **sociales** : villages, division du travail, augmentation de la population ; inégalités\n- **politiques** : premières **chefferies**\n\n**Revers** : maladies liées aux animaux et à l'entassement, dépendance aux récoltes, conflits pour la terre.\n\n## À retenir\n\n- De la prédation à la production.\n- Le Sahara vert, puis le désert : une histoire de climat et de migrations.",
+      "exercises": [
+        {
+          "title": "Avant ou après ?",
+          "statement": "Paléolithique ou Néolithique ? a) cueillir des fruits sauvages ; b) garder un troupeau ; c) polir une hache ; d) suivre le gibier.",
+          "hint": "Prédation ou production ?",
+          "solution": "Paléolithique : a), d). Néolithique : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Enchaîner",
+          "statement": "Relie par des flèches et des mots de liaison : surplus, agriculture, chef, stockage, sédentarisation.",
+          "hint": "Que faire d'un surplus ?",
+          "solution": "L'agriculture oblige à rester (sédentarisation) ; elle produit un surplus ; il faut le stocker ; il faut le garder et le répartir, d'où l'autorité d'un chef.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les conséquences de la révolution néolithique en Afrique. » Plan détaillé, avec un exemple togolais et les effets négatifs.",
+          "hint": "Thématique.",
+          "solution": "I. Techniques et économie : outils, poterie (Tado, Notsè), surplus, troc. II. Société et politique : villages, division du travail, chefferies. III. Des limites : maladies, inégalités, conflits. Conclusion : base des grandes civilisations, dont l'Égypte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les aires culturelles du Togo et leurs traditions d'origine",
+      "theme": "Le Togo de l'Antiquité au XIXe siècle",
+      "summary": "Peuples, récits, organisations.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\n« Notre ancêtre est descendu du ciel avec une chaîne. » « Le nôtre est sorti de terre. » Deux villages voisins, deux récits. Que cherchent-ils à **prouver** ?\n\n## 1. Une aire culturelle\n\nEspace où des populations partagent des traits communs : langue, croyances, organisation, activités. Les limites sont **floues** : on se marie, on échange, on emprunte.\n\n## 2. Les principales aires\n\n**L'aire ajatado** (sud) : **Adja**, **Éwé**, Ouatchi…\n\n- *tradition* : de **Kétou** ou du pays yorouba vers **Tado**, puis vers **Notsè** ; départ de Notsè sous le roi **Agokoli**, souvent placé au XVIIe siècle, commémoré par **Agbogbo-Za**\n- *politique* : royauté à Tado et Notsè ; ensuite, chefferies indépendantes\n- *économie* : maïs, manioc, palmier, pêche, commerce ; *culture* : vodou, culte des ancêtres\n\n**L'aire du centre-ouest montagneux** : **Akposso**, **Akébou** et groupes voisins ; villages de hauteur, fonio, igname\n\n**L'aire tem-kabyè ou lama** : **Kabyè**, **Nawdéba**, **Lamba**, **Tem** (Kotokoli)…\n\n- *tradition* : ancêtres descendus du ciel ou sortis de terre, dont **Lama-Tessi**\n- *politique* : organisation **lignagère**, rôle des prêtres et des anciens ; chez les Tem, chefferies et royaume du **Tchaoudjo**\n- *culture* : **classes d'âge** et initiations (**Evala**, **Akpema**) ; cultures en **terrasses**\n\n**L'aire bassar** : fer, chefferie d'**Ouro Bassar**\n\n**L'aire para-gourma** (nord) : **Moba**, **Gourma**, **Konkomba** ; lignages, élevage, mil ; et les **Anoufo** (Tchokossi) venus de l'ouest au XVIIIe siècle, fondateurs du royaume de **Sansanné-Mango**\n\n## 3. Lire un récit d'origine\n\n- *descendre du ciel, sortir de terre* : affirmer que l'on est le **premier** occupant\n- **enjeux** : droit au trône, propriété des terres, place dans la cérémonie\n\nLe mythe n'est pas un reportage : il dit la **légitimité**.\n\n## 4. Unité et diversité\n\nDes peuples venus de directions différentes, à des moments différents, se sont mêlés. Aucun groupe n'est « plus togolais » qu'un autre : le Togo est né de ces rencontres.\n\n## À retenir\n\n- Ajatado, tem-kabyè, bassar, para-gourma, centre-ouest.\n- Un récit d'origine fonde un droit autant qu'il raconte un passé.",
+      "exercises": [
+        {
+          "title": "Quelle aire ?",
+          "statement": "a) Tado ; b) Evala ; c) Agbogbo-Za ; d) Sansanné-Mango ; e) hauts fourneaux.",
+          "hint": "Partie 2.",
+          "solution": "a) et c) ajatado ; b) tem-kabyè ; d) Anoufo, au nord ; e) bassar.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Deux organisations",
+          "statement": "Compare une société lignagère et un royaume : qui décide ? comment règle-t-on un conflit ?",
+          "hint": "Anciens, roi.",
+          "solution": "Société lignagère : les anciens et les prêtres décident ensemble, par consensus ; pas de pouvoir central. Royaume : un roi et ses dignitaires commandent, rendent la justice, lèvent des tributs. Les deux ont leurs règles : l'absence de roi n'est pas l'absence d'ordre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Critiquer un mythe",
+          "statement": "Choisis un récit d'origine de ta région. Dégage les éléments symboliques, les éléments peut-être historiques, l'enjeu, puis les sources qui permettraient de vérifier. Vingt lignes.",
+          "hint": "Noms de lieux, noms d'ancêtres.",
+          "solution": "On vérifie : récit résumé avec sa source ; symboles distingués des indices (lieux, étapes, noms) ; enjeu (terre, chefferie) ; vérifications proposées (linguistique, fouilles, autres versions) ; ton respectueux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les inclusions allochtones : Guin, Adangbé et autres",
+      "theme": "Le Togo de l'Antiquité au XIXe siècle",
+      "summary": "Des arrivées des XVIIe-XIXe siècles.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nÀ **Glidji**, chaque année, on prélève une **pierre sacrée**. Sa couleur annonce l'année. La cérémonie, **Epe-Ekpe**, a été apportée par des gens venus d'**Accra**, il y a plus de trois siècles.\n\n## 1. Définition\n\n**Allochtone** : qui vient d'ailleurs, par opposition à **autochtone**. *Inclusion* : groupe installé au milieu d'autres peuples. Ces mots décrivent une **origine**, pas une valeur : trois siècles plus tard, tous sont chez eux.\n\n## 2. Les groupes\n\n**Les Guin (Mina)**, sur la côte, de Lomé à **Aného** et Glidji\n\n- venus de la **Côte de l'Or** (Ghana actuel) : des **Ga** d'Accra fuyant la guerre contre les **Akwamou** vers la fin du XVIIe siècle, et des **Fanti** piroguiers d'Elmina\n- **Foli Bébé** organise le royaume de **Glidji**\n- commerce atlantique, y compris la **traite** ; langue **guin-mina**, devenue langue de commerce dans le sud\n\n**Les Adangbé**, dans le **Yoto** et le **Zio** ; venus aussi de la Côte de l'Or\n\n**Autres minorités**\n\n- **Ifè** ou Ana, venus du pays **yorouba**, vers **Atakpamé** et Kambolé\n- **Fon** et **Mahi**, venus du Bénin actuel, dont beaucoup fuyaient les guerres du Danhomè\n- **Kpessi**, **Anyanga** (à Agbandi et Blitta), **Ahlon**, Agouna\n\n## 3. Pourquoi partir ?\n\n**Guerres** et expansion de royaumes puissants, **traite** négrière, querelles de succession, recherche de terres et de **commerce**.\n\n## 4. Quels apports ?\n\n- **culturels** : cultes, fêtes, noms selon le jour de naissance, musique\n- **politiques** : chefferies nouvelles\n- **économiques** : pêche en mer, navigation, commerce\n- **linguistiques** : mots d'origine akan, portugaise, fon\n\nL'installation a donné lieu à des **alliances**, à des mariages, parfois à des conflits.\n\n## 5. Les Afro-Brésiliens\n\nAu XIXe siècle, d'anciens esclaves et des commerçants revenus du Brésil (familles **de Souza**, **Olympio**, **da Silveira**…) s'installent sur la côte : architecture, catholicisme, commerce.\n\n## À retenir\n\n- Guin et Adangbé : de la Côte de l'Or ; Ifè : du pays yorouba ; Fon et Mahi : de l'est.\n- L'histoire du Togo est une histoire de migrations.",
+      "exercises": [
+        {
+          "title": "D'où viennent-ils ?",
+          "statement": "Relie : Guin, Ifè, Mahi, Adangbé / pays yorouba, Côte de l'Or, Bénin actuel.",
+          "hint": "Partie 2.",
+          "solution": "Guin et Adangbé : Côte de l'Or ; Ifè : pays yorouba ; Mahi : Bénin actuel.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Cause et conséquence",
+          "statement": "Explique comment les guerres de royaumes puissants (Akwamou, Danhomè) ont peuplé le Togo.",
+          "hint": "Fuir où ?",
+          "solution": "Des groupes vaincus ou menacés se sont réfugiés entre ces royaumes, dans un espace moins contrôlé. Le territoire du Togo actuel a ainsi servi de refuge : d'où sa grande diversité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Débat",
+          "statement": "« Nous étions là les premiers, donc la terre est à nous. » Discute cette phrase à l'aide de l'histoire du peuplement du Togo. Vingt lignes.",
+          "hint": "Jusqu'où remonter ?",
+          "solution": "On attend : presque tous les groupes ont migré ; les récits d'antériorité servent des intérêts ; la mémoire des premiers occupants mérite respect ; mais, dans un État moderne, les droits viennent de la loi et de la citoyenneté. Conclusion en faveur du vivre-ensemble.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

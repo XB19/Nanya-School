@@ -1,0 +1,42 @@
+{
+  "course": {
+    "title": "Histoire 2nde A4",
+    "subjectCode": "HG",
+    "levelCode": "2ND",
+    "series": "A4",
+    "description": "Leçons réservées à la 2nde A4, en plus du cours commun, construites sur le programme officiel d'histoire (2023) : 1 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La métallurgie du fer : Bassar et Tado",
+      "theme": "La préhistoire en Afrique et au Togo",
+      "summary": "Quand l'Afrique maîtrise le feu et le métal.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nÀ **Nangbani** ou **Bandjéli**, d'énormes colonnes de terre se dressent encore. À leur pied, des tas de scories hauts comme des cases. Une industrie, plusieurs siècles avant l'usine.\n\n## 1. Les foyers africains\n\nLa **métallurgie** : ensemble des techniques qui permettent d'extraire le métal du minerai et de le travailler.\n\n- **Méroé** (royaume de **Koush**, Soudan actuel)\n- la culture de **Nok** (Nigeria), vers le milieu du Ier millénaire av. J.-C.\n- les abords du lac **Tchad**, les peuples **bantous** d'Afrique centrale\n\n**Un débat** : la technique est-elle venue de l'extérieur ou a-t-elle été **inventée** en Afrique ? Des dates très anciennes renforcent l'idée d'inventions africaines, mais la discussion continue.\n\n## 2. Au Togo\n\n- **pays bassar** : à **Bandjéli**, **Kabou**, **Nangbani**, **Bitchabé**, **Binaparba** ; groupes spécialisés comme les **Koli**. Le travail du fer y remonte au Ier millénaire av. J.-C. selon les archéologues, et devient une grande production entre le XIVe et le XIXe siècle\n- **Tado** : les **Alou** et les **Azanou**, forgerons réputés\n\n## 3. Du minerai à la houe\n\n![Schéma d'un haut fourneau traditionnel](/cours/histoire-2nde-a4/fourneau.svg)\n\n1. **extraire** le minerai (à Bandjéli, il est très riche)\n2. **construire** le haut fourneau en argile, percé de trous d'aération\n3. préparer le **charbon de bois**\n4. **charger** en couches : charbon, minerai\n5. **allumer** et laisser brûler plusieurs jours ; les **scories** s'écoulent\n6. recueillir la **loupe de fer**\n7. **forger** : houes, coupe-coupe, haches, flèches, cloches\n\nDes interdits et des rites accompagnent l'opération : le fondeur **transforme** la matière, on le respecte et on le craint.\n\n## 4. Les conséquences\n\n- **économiques** : champs plus grands, commerce lointain des houes de Bassar, richesse\n- **sociales** : villages **spécialisés** (extraction, fonte, forge, charbon), prestige des forgerons\n- **politiques** : essor de chefferies, comme Bassar et Tado ; armes\n- **environnementales** : beaucoup de bois consommé\n\n**Déclin** : au XXe siècle, le fer importé d'Europe, moins cher, ruine les hauts fourneaux.\n\n## À retenir\n\n- Minerai + charbon + air = loupe de fer et scories.\n- Bassar : un des grands centres du fer en Afrique de l'Ouest.",
+      "exercises": [
+        {
+          "title": "Remettre en ordre",
+          "statement": "Forger une houe ; charger le fourneau ; extraire le minerai ; recueillir la loupe ; allumer.",
+          "hint": "Sept étapes.",
+          "solution": "Extraire, charger, allumer, recueillir la loupe, forger.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Preuves",
+          "statement": "Un archéologue ne trouve à un endroit que des scories. Que peut-il affirmer ? Que ne peut-il pas affirmer ?",
+          "hint": "Ce que laisse une fonte.",
+          "solution": "Il peut affirmer qu'on y a réduit du minerai de fer et, par la quantité et une datation, estimer l'importance et l'époque. Il ne peut pas dire le nom, la langue ou les croyances des fondeurs sans autres sources.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le fer et le pouvoir",
+          "statement": "« Celui qui tient le fer tient le pays. » Commente en vingt lignes avec l'exemple de Bassar ou de Tado.",
+          "hint": "Houe, arme, prestige.",
+          "solution": "Le fer donne la nourriture (houe), la force (arme) et la richesse (échanges) ; il crée des spécialistes respectés. Nuance : le forgeron n'est pas toujours le chef ; le pouvoir repose aussi sur la religion, la terre, les alliances ; et l'importation du fer européen a ruiné cette puissance.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

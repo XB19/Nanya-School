@@ -1,0 +1,351 @@
+{
+  "course": {
+    "title": "Géographie 1re",
+    "subjectCode": "HG",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re (séries A4, C et D), construit sur le programme officiel de géographie (2024) : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La dynamique démographique : mesurer et comprendre",
+      "theme": "Population et mobilités",
+      "summary": "Taux, structure, facteurs.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nHuit milliards d'êtres humains depuis novembre 2022. Un milliard vers 1800. Pourquoi si vite, après des millénaires si lents ?\n\n## 1. Définition\n\nLa **dynamique démographique** est l'évolution d'une population : nombre, répartition, structure.\n\n## 2. Les indicateurs\n\n- **taux de natalité** = naissances ÷ population × 1 000 (en ‰)\n- **taux de mortalité** = décès ÷ population × 1 000\n- **accroissement naturel** = natalité − mortalité\n- **indice de fécondité** : nombre moyen d'enfants par femme ; le seuil de remplacement est d'environ **2,1**\n- **mortalité infantile** : décès avant un an pour 1 000 naissances\n- **espérance de vie**, **densité** (hab./km²)\n\n**Exemple** : 34 ‰ de natalité et 8 ‰ de mortalité donnent 26 ‰, soit **2,6 %** par an.\n\n**Doublement** : environ 70 ÷ taux en %. À 2,6 % : près de **27 ans**.\n\n**Accroissement total** = accroissement naturel + **solde migratoire**.\n\n## 3. La structure\n\n**Par âge** : jeunes (0-14 ans), adultes (15-64), personnes âgées. **Par sexe**. On la lit sur une **pyramide des âges** : base large, population jeune ; sommet large, population âgée.\n\n## 4. Les facteurs\n\n- **de la natalité** : âge au mariage, scolarisation des **filles**, contraception, croyances, rôle économique de l'enfant, politiques\n- **de la mortalité** : soins, vaccination, eau, alimentation, guerres\n- **de la répartition** : climat, sols, relief, histoire, emplois\n\n## 5. Au Togo\n\nRecensement de **2022** : **8 095 498** habitants, dont **51,3 %** de femmes. Population **jeune**, croissance rapide, forte concentration au sud : le Grand Lomé réunit 27 % des habitants.\n\n## À retenir\n\n- Naissances, décès, migrations : trois moteurs.\n- La fécondité baisse quand les filles vont à l'école et que les enfants survivent.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Une ville de 200 000 habitants a 7 000 naissances et 1 600 décès dans l'année. Calcule natalité, mortalité, accroissement naturel.",
+          "hint": "Divise, puis multiplie par 1 000.",
+          "solution": "Natalité : 35 ‰. Mortalité : 8 ‰. Accroissement : 27 ‰, soit 2,7 %.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Doubler",
+          "statement": "En combien d'années double une population qui croît de 2 % ? de 0,5 % ? Quelle conséquence pour les écoles ?",
+          "hint": "70 divisé par le taux.",
+          "solution": "35 ans ; 140 ans. À 2 %, il faut doubler salles et enseignants en 35 ans seulement pour garder le même niveau de service.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« Le meilleur contraceptif, c'est l'école. » Discute en quinze lignes.",
+          "hint": "Quels autres facteurs ?",
+          "solution": "L'école retarde le mariage, informe, ouvre des emplois et change le projet familial : la fécondité baisse. Mais elle n'agit pas seule : accès aux soins, baisse de la mortalité infantile, revenus, droits des femmes, accord du couple. Formule exagérée, idée juste.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La transition démographique et ses implications",
+      "theme": "Population et mobilités",
+      "summary": "D'un équilibre à l'autre.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe **Japon** ferme des écoles faute d'enfants. Le **Niger** n'en construit pas assez. Le même phénomène, à deux moments différents.\n\n## 1. Le modèle\n\n**Transition démographique** : passage d'un régime de natalité et de mortalité **fortes** à un régime de natalité et de mortalité **faibles**.\n\n![Schéma de la transition démographique](/cours/geographie-1re/transition.svg)\n\n- **avant** : natalité et mortalité fortes ; croissance lente\n- **phase 1** : la **mortalité** chute (hygiène, soins) ; la natalité reste forte ; croissance rapide\n- **phase 2** : la **natalité** baisse à son tour ; croissance ralentie\n- **après** : deux taux faibles ; croissance lente, voire recul\n\nC'est un **modèle** : rythme et niveau varient selon les pays.\n\n## 2. Où en est-on ?\n\n- Europe, Japon, Corée du Sud : transition **achevée** ; vieillissement\n- Amérique latine, Asie du Sud-Est, Maghreb : phase 2 avancée\n- Afrique subsaharienne : début ou milieu de phase 2 ; le **Togo** y est entré, sa fécondité baisse lentement\n\n## 3. Les implications\n\n**Population jeune** : besoins d'écoles, de soins, d'emplois ; mais énergie, créativité, marché. Le **dividende démographique** : période où les adultes sont nombreux par rapport aux personnes à charge, favorable **si** les jeunes sont formés et ont un emploi.\n\n**Population âgée** : retraites, soins, manque de travailleurs ; appel à l'immigration, robots, politique familiale.\n\n**Environnement** : pression sur terres, eau et forêts. Elle dépend aussi du **niveau de consommation** : un habitant d'un pays riche pollue beaucoup plus.\n\n## 4. Quelles politiques ?\n\n- **antinatalistes** : Chine de l'enfant unique (1979-2015), avec des mesures contraignantes et des effets graves\n- **natalistes** : aides en France, en Corée du Sud\n- **planification familiale** : informer et laisser **choisir**\n\n## À retenir\n\n- La mortalité baisse d'abord, la natalité ensuite : entre les deux, la population bondit.\n- La jeunesse est une chance si elle est formée.",
+      "exercises": [
+        {
+          "title": "Quelle phase ?",
+          "statement": "a) Natalité 40 ‰, mortalité 14 ‰ (en baisse) ; b) natalité 10 ‰, mortalité 11 ‰ ; c) natalité 24 ‰ (en baisse), mortalité 6 ‰.",
+          "hint": "Regarde les écarts.",
+          "solution": "a) Phase 1 ; b) transition achevée, léger recul ; c) phase 2.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Donne deux défis pour un pays jeune et deux pour un pays vieillissant. Pourraient-ils s'aider ?",
+          "hint": "Travailleurs, emplois.",
+          "solution": "Jeune : écoles, emplois. Vieillissant : retraites, manque de bras. Entraide : migrations organisées, formation, investissements ; à condition d'éviter la fuite des cerveaux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La croissance démographique est-elle un obstacle au développement du Togo ? » Introduction et plan détaillé.",
+          "hint": "Obstacle, atout, conditions.",
+          "solution": "I. Des pressions réelles : écoles, terre, emplois, services. II. Un potentiel : main-d'œuvre, marché, créativité. III. Tout dépend des choix : école des filles, santé, formation, emploi, répartition régionale. Appuyer sur le recensement de 2022.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les migrations : types et facteurs",
+      "theme": "Population et mobilités",
+      "summary": "Partir, revenir, circuler.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDans ta famille, qui est né ailleurs ? Qui vit ailleurs ? Dessine trois flèches. Tu viens de tracer une carte de migrations.\n\n## 1. Définition\n\n**Migration** : déplacement d'une personne avec **changement de résidence**, pour une durée assez longue. Le tourisme et le trajet quotidien n'en sont pas.\n\n- **émigré** : vu du pays de départ ; **immigré** : vu du pays d'arrivée\n- **réfugié** : personne qui fuit une persécution ou une guerre et reçoit une protection\n- **déplacé interne** : il a fui sans franchir de frontière\n\n## 2. Les types\n\n- **interne** : exode rural, ville vers ville, campagne vers campagne\n- **internationale** : Sud-Sud, Sud-Nord, Nord-Nord, Nord-Sud\n- **temporaire**, saisonnière ou **définitive**\n- **volontaire** ou **forcée** ; **régulière** ou **irrégulière**\n\nL'ONU compte environ **304 millions** de migrants internationaux en 2024, soit moins de 4 % de l'humanité. La plupart des migrants d'Afrique de l'Ouest restent **en Afrique de l'Ouest**.\n\n## 3. Les facteurs\n\n**Répulsifs** (poussent à partir) : pauvreté, chômage, terres insuffisantes, sécheresse, guerre, persécution, manque d'écoles.\n\n**Attractifs** (font choisir un lieu) : emplois, salaires, études, sécurité, famille déjà installée, image de réussite.\n\n**Facilitateurs** : transports, téléphone, réseaux, **libre circulation** dans la CEDEAO, langue commune.\n\n## 4. Au Togo\n\n- départs vers le **Ghana**, le **Bénin**, le **Nigeria**, la **Côte d'Ivoire**, le Gabon ; puis France, Allemagne, États-Unis\n- mouvements des régions vers **Lomé** ; colonisation ancienne des Plateaux par des agriculteurs venus de la Kara\n- accueil : commerçants, transporteurs ; depuis quelques années, personnes fuyant l'insécurité au **Burkina Faso**\n\n## À retenir\n\n- Répulsif, attractif : la migration naît de l'**écart**.\n- La plupart des migrations se font près de chez soi.",
+      "exercises": [
+        {
+          "title": "Répulsif ou attractif ?",
+          "statement": "a) Sécheresse ; b) université réputée ; c) conflit armé ; d) salaires élevés.",
+          "hint": "Pousser, attirer.",
+          "solution": "Répulsifs : a), c). Attractifs : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Distinguer",
+          "statement": "Réfugié, déplacé interne, migrant économique : donne la différence et un exemple.",
+          "hint": "Danger, frontière.",
+          "solution": "Réfugié : fuit une persécution ou une guerre et franchit une frontière. Déplacé interne : fuit mais reste dans son pays. Migrant économique : part surtout pour travailler ou mieux vivre. Dans la réalité, les raisons se mêlent souvent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquêter",
+          "statement": "Interroge deux personnes qui ont migré, avec leur accord. Présente leurs parcours : départ, raisons, trajet, difficultés, bilan. Classe les facteurs.",
+          "hint": "Respecte l'anonymat si on te le demande.",
+          "solution": "On vérifie : récits fidèles ; facteurs classés ; croquis des trajets ; conclusion prudente (deux cas ne font pas une loi).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les migrations : conséquences et défis",
+      "theme": "Population et mobilités",
+      "summary": "Gagner, perdre, organiser.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn mandat arrive : l'école des petits est payée. Mais le père, lui, n'a pas vu grandir le dernier.\n\n## 1. Pour les régions de départ\n\n**Positives** : **transferts d'argent**, moins de chômage, savoir-faire, projets de la diaspora (écoles, dispensaires).\n\n**Négatives** : perte de jeunes et de bras, **fuite des cerveaux**, familles séparées, vieillissement des villages.\n\n## 2. Pour les régions d'accueil\n\n**Positives** : main-d'œuvre, diversité, cotisations, rajeunissement.\n\n**Négatives** ou difficultés : logement, tensions, concurrence ressentie, exploitation des migrants.\n\n## 3. Pour les migrants\n\nMeilleurs revenus, expérience ; mais **dangers** : passeurs, traite des personnes, noyades en Méditerranée et dans l'Atlantique, travail au noir, solitude, racisme.\n\n## 4. Les défis\n\n- **protéger** les droits : Convention de Genève sur les réfugiés (1951), droits de l'homme\n- lutter contre les **trafics**\n- **organiser** : visas de travail, accords, protocole de la CEDEAO sur la libre circulation (1979)\n- **intégrer** : langue, école, emploi\n- agir sur les **causes** : emplois, paix, climat\n- associer la **diaspora**\n\n## 5. Méfie-toi des idées toutes faites\n\n*« Tous les Africains veulent partir en Europe. »* Faux : la majorité des migrants africains restent en Afrique.\n\n*« Partir, c'est réussir. »* Beaucoup reviennent endettés ; d'autres réussissent sur place.\n\nUn projet de départ se prépare : contrat, papiers, information **vérifiée**. Une offre trop belle, qui prend ton passeport, est un piège.\n\n## À retenir\n\n- Transferts et compétences d'un côté, vides et drames de l'autre.\n- Le défi n'est pas d'empêcher toute migration, mais de la rendre sûre et choisie.",
+      "exercises": [
+        {
+          "title": "Départ ou accueil ?",
+          "statement": "a) Transferts d'argent reçus ; b) manque de logements ; c) fuite des cerveaux ; d) main-d'œuvre supplémentaire.",
+          "hint": "Qui le vit ?",
+          "solution": "Départ : a), c). Accueil : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Peser",
+          "statement": "Un médecin togolais part travailler en Europe. Conséquences pour lui, pour le Togo, pour le pays d'accueil.",
+          "hint": "Positif et négatif.",
+          "solution": "Lui : meilleur salaire, équipement ; éloignement. Togo : perte d'une formation coûteuse et de soins ; transferts, missions possibles. Accueil : soignant formé sans l'avoir payé. Solutions : meilleures conditions au pays, missions régulières, coopération.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commentaire de documents",
+          "statement": "Document 1 : « J'ai vendu le champ pour payer le passeur. » Document 2 : « Les envois des migrants paient la scolarité de mes trois frères. » (Phrases rédigées pour ce cours.) Commente-les ensemble.",
+          "hint": "Opposer, expliquer, dépasser.",
+          "solution": "Présentation des deux témoignages ; le premier montre le risque et l'endettement, le second l'aide à la famille ; tous deux montrent que la migration est un projet familial ; l'issue dépend des conditions (voie régulière ou non). Critique : deux cas, pas une statistique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Méthode : commentaire de documents et dissertation géographique",
+      "theme": "Population et mobilités",
+      "summary": "Raisonner dans l'espace.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne copie de géographie sans **lieu** précis, sans **chiffre** et sans **croquis**, c'est un plat sans sel.\n\n## 1. Le commentaire de documents\n\n1. **présenter** chaque document : nature, titre, auteur, source, date, unité\n2. dégager le **thème commun**\n3. **décrire** : tendance, extrêmes, chiffres calculés\n4. **expliquer** avec le cours\n5. **mettre en relation** les documents : se complètent-ils ? se contredisent-ils ?\n6. **critiquer** : date, échelle, source\n7. conclure\n\n## 2. La dissertation géographique\n\n**Analyser** : mots clés, **espace**, échelles, notion centrale.\n\n**Problématique** : un « comment » ou un « pourquoi là ».\n\n**Plans**\n\n- constat, facteurs, conséquences ou défis\n- atouts, contraintes, perspectives\n- **typologique** : par types d'espaces\n- par **échelles** : du mondial au local\n\n**Rédiger** : exemples **localisés**, chiffres datés, au moins un **croquis** ou schéma utile.\n\n## 3. Exemple\n\n*Sujet : « La croissance urbaine de Lomé : facteurs et défis. »*\n\n> **Introduction** : En 2022, plus d'un Togolais sur quatre vit dans le Grand Lomé. Capitale et port, l'agglomération grandit plus vite que ses équipements. Quels facteurs expliquent cette croissance, et quels défis pose-t-elle ? Nous étudierons d'abord ses moteurs, puis ses conséquences et les réponses apportées.\n\n## 4. Calculer pour décrire\n\n- **variation** en % = (arrivée − départ) ÷ départ × 100\n- **part** = partie ÷ total × 100\n- **rapport** : *trois fois plus*\n\n**Points et pourcentages** : passer de 50 % à 60 %, c'est **+10 points**, soit +20 %.\n\n## À retenir\n\n- Localiser, chiffrer, expliquer, dessiner.\n- Confronter les documents, pas les empiler.",
+      "exercises": [
+        {
+          "title": "Calculer",
+          "statement": "Une population passe de 400 000 à 500 000. Variation en % ?",
+          "hint": "Divise par le départ.",
+          "solution": "(500 000 − 400 000) ÷ 400 000 × 100 = 25 %.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Points ou pour cent ?",
+          "statement": "L'accès à l'électricité au Togo passe de 45,6 % (2019) à 77,2 % (juin 2026). Exprime la hausse en points, puis en pourcentage.",
+          "hint": "Différence ; puis divise par 45,6.",
+          "solution": "+31,6 points ; 31,6 ÷ 45,6 × 100 ≈ +69 %.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Bâtir un plan",
+          "statement": "« La jeunesse de la population togolaise : atout ou contrainte ? » Plan détaillé, un chiffre, une idée de croquis.",
+          "hint": "Évite deux listes sans lien.",
+          "solution": "I. Une contrainte : écoles, santé, emploi. II. Un atout : travail, marché, innovation. III. À quelles conditions ? Formation, santé, investissement, régions. Chiffre : 8,1 millions d'habitants en 2022. Croquis : pyramide simplifiée ou carte des flux vers Lomé.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le dynamisme urbain dans le monde",
+      "theme": "Urbanisation et numérique",
+      "summary": "Villes du Sud, villes du Nord.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDepuis les environs de **2007**, plus de la moitié des hommes vivent en ville. À **Tokyo**, on construit pour des vieux ; à **Lagos**, pour des nouveau-nés.\n\n## 1. Notions\n\n- **urbanisation** : augmentation de la part des citadins\n- **taux d'urbanisation** = population urbaine ÷ population totale × 100\n- **mégapole** : agglomération de plus de 10 millions d'habitants\n- **mégalopole** : ensemble de grandes villes reliées (nord-est des États-Unis)\n- **métropole** : ville qui **commande** par ses fonctions\n\n## 2. Les facteurs\n\n**Exode rural**, **accroissement naturel** des villes, emplois, services, image, annexion de villages.\n\n## 3. Deux mondes urbains\n\n**Pays en développement** : croissance **rapide**, souvent plus vite que l'emploi et les réseaux ; secteur **informel** ; quartiers précaires ; étalement ; une seule très grande ville. Exemples : Lagos, Kinshasa, Le Caire, Dacca.\n\n**Pays développés** : croissance **lente**, taux déjà élevés ; centres rénovés, *gentrification* ; banlieues et **périurbain** ; friches industrielles ; vieillissement ; villes qui rétrécissent (Détroit).\n\n![Taux d'urbanisation comparés](/cours/geographie-1re/urbain.svg)\n\n## 4. Les défis\n\n- **partout** : logement, transports, pollution, inégalités, climat\n- **au Sud** surtout : eau, assainissement, déchets, sécurité foncière, emploi\n- **au Nord** surtout : isolement, quartiers ségrégués, bâtiments à rénover\n\n## 5. Des projets écologiques\n\n- **Curitiba** (Brésil) : couloirs de bus dès les années 1970\n- **Copenhague** : vélo ; **Singapour** : façades végétales, eau recyclée\n- **Fribourg** (Allemagne) : écoquartier **Vauban**\n- **Dakar**, **Lagos**, **Dar es-Salaam** : bus rapides, trains urbains\n\nUne ville pauvre peut innover : le bus de Curitiba coûte bien moins qu'un métro.\n\n## À retenir\n\n- Au Sud, la ville croît vite ; au Nord, elle se transforme.\n- Une ville écologique est d'abord une ville où l'on peut se passer de voiture.",
+      "exercises": [
+        {
+          "title": "Définir",
+          "statement": "Mégapole, mégalopole, métropole.",
+          "hint": "Taille, chaîne, fonction.",
+          "solution": "Mégapole : plus de 10 millions d'habitants. Mégalopole : chaîne de grandes villes reliées. Métropole : ville qui exerce un pouvoir de commandement sur un territoire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare Lagos et Tokyo : rythme de croissance, population, défi principal.",
+          "hint": "Jeune, âgée.",
+          "solution": "Lagos : croissance rapide, population jeune ; défi : équiper, loger, donner du travail. Tokyo : immense mais stable ou en léger recul, population âgée ; défi : vieillissement, risques sismiques.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les villes des pays en développement : problèmes et solutions. » Plan détaillé avec exemples localisés.",
+          "hint": "Pas seulement des problèmes.",
+          "solution": "I. Une croissance rapide : facteurs, moteurs économiques. II. Des problèmes : logement, réseaux, déchets, emploi. III. Des solutions : planification, transports collectifs, régularisation foncière, villes secondaires ; exemples de Curitiba, Dakar, Lomé. Croquis : ville étalée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La métropolisation : l'exemple de Lomé",
+      "theme": "Urbanisation et numérique",
+      "summary": "Une ville qui commande.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn commerçant de Dapaong, un étudiant de Sokodé, un camionneur de Ouagadougou. Leur point commun ? Ils ont tous rendez-vous à Lomé.\n\n## 1. Définition\n\n**Métropolisation** : concentration de la population, des activités et surtout des **fonctions de commandement** dans une grande ville.\n\n## 2. Le rôle de Lomé\n\n- **politique** : institutions, ministères, ambassades\n- **économique** : port, zone franche, banques ; sièges de la **BOAD** et du groupe **Ecobank** ; Grand Marché (**Assigamé**)\n- **intellectuel** : université, grandes écoles\n- **religieux**, **culturel** ; **transports** : aéroport international Gnassingbé-Eyadéma, routes\n\n## 3. Les facteurs\n\n- **historiques** : capitale depuis **1897** ; wharf puis chemins de fer\n- **naturels** : façade maritime, port en **eau profonde** (1968), terrain plat\n- **démographiques** : exode rural, natalité, jeunesse\n- **économiques** et **politiques** : concentration des investissements\n\nLe **Grand Lomé** : **2 188 376** habitants en 2022.\n\n## 4. Les manifestations\n\n![Schéma de l'agglomération de Lomé](/cours/geographie-1re/lome.svg)\n\n- **étalement** vers le nord (Agoè, Adétikopé), l'est (Baguida) et l'ouest\n- **conurbation** : réunion de villes par leur croissance ; ici, avec **Aflao**, au Ghana, de l'autre côté de la frontière\n- quartiers **précaires** sur le cordon et dans les bas-fonds, à côté de quartiers aisés\n- immeubles, centres commerciaux, embouteillages\n\n## 5. Les défis\n\n- **environnement** : inondations, déchets, érosion côtière, air\n- **économie** : emploi des jeunes, secteur informel\n- **social** : logement, eau, insécurité, inégalités\n- **politique** : coordination des communes (**DAGL**, District autonome du Grand Lomé), moyens, foncier\n\n## 6. Lomé et le reste du pays\n\nElle **entraîne** (marché, services) mais **aspire** (jeunes, capitaux). Renforcer Kara, Sokodé, Atakpamé ou Dapaong rééquilibre.\n\n## À retenir\n\n- Commander, attirer, s'étaler.\n- La métropole est une chance si le reste du pays respire aussi.",
+      "exercises": [
+        {
+          "title": "Quelle fonction ?",
+          "statement": "a) Assigamé ; b) université ; c) ambassades ; d) aéroport.",
+          "hint": "Partie 2.",
+          "solution": "a) Économique ; b) intellectuelle ; c) politique (diplomatique) ; d) transports.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi parle-t-on de conurbation transfrontalière entre Lomé et Aflao ? Un avantage, une difficulté.",
+          "hint": "Deux États, une ville.",
+          "solution": "Les deux villes se touchent, séparées seulement par la frontière. Avantage : commerce, emplois, échanges familiaux. Difficulté : deux lois, deux monnaies, contrebande, services publics non coordonnés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Croquis et texte",
+          "statement": "Réalise un croquis légendé de l'agglomération de Lomé (pôles, axes, extensions, zones à risque), puis commente-le en quinze lignes.",
+          "hint": "Trois parties de légende.",
+          "solution": "I. Un centre qui commande : quartier administratif, Grand Marché, port. II. Des axes et des extensions : RN1, RN2, Agoè, Baguida, Aflao. III. Des fragilités : cordon littoral, lagune, bas-fonds. Commentaire : de l'organisation aux défis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "TIC et développement durable",
+      "theme": "Urbanisation et numérique",
+      "summary": "Un outil, pas une baguette magique.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne vendeuse reçoit 5 000 F sur son téléphone, vérifie le prix du maïs à Kara et envoie un message à sa sœur à Libreville. Trois minutes. Combien de temps en 1990 ?\n\n## 1. Définition\n\n**TIC** : technologies de l'information et de la communication ; radio, télévision, téléphone, ordinateur, internet, applications, satellites.\n\n## 2. Au Togo\n\n- plus d'abonnements mobiles que d'habitants depuis fin 2025 (**ARCEP**) ; attention, une personne peut avoir **deux cartes SIM**\n- **mobile money** : près de 59 abonnements pour 100 habitants fin 2025\n- câbles sous-marins, **fibre**, centre de données de Lomé\n- identité et services **en ligne**\n\n**Un chiffre peut en cacher un autre** : l'Autorité compte des **abonnements**, d'autres organismes des **personnes** réellement connectées, et trouvent beaucoup moins.\n\n## 3. TIC et développement\n\n- **économie** : paiement, commerce en ligne, emplois (développeurs, agents)\n- **agriculture** : prix, météo, conseils ; aides versées par téléphone\n- **santé** : télémédecine, rappels de vaccination\n- **éducation** : cours en ligne, recherche\n- **social** : **Novissi** (2020), aide versée par téléphone pendant la Covid-19\n- **environnement** : télétravail, suivi des forêts par satellite\n\n## 4. Les limites\n\n- **fracture numérique** : ville et campagne, riches et pauvres, hommes et femmes, générations\n- prix des données, électricité\n- **déchets électroniques** : plomb, mercure ; consommation d'énergie des serveurs\n- escroqueries, fausses nouvelles, dépendance, vie privée\n\n## 5. Quelle utilisation ?\n\nRéparer plutôt que jeter ; recycler ; former ; protéger ses données et ses **codes** ; vérifier avant de partager.\n\n## À retenir\n\n- Les TIC accélèrent le développement là où il y a courant, réseau et savoir.\n- Abonnement ne veut pas dire personne.",
+      "exercises": [
+        {
+          "title": "Quel domaine ?",
+          "statement": "a) Paiement mobile ; b) cours en ligne ; c) message de prix du maïs ; d) consultation à distance.",
+          "hint": "Partie 3.",
+          "solution": "a) Économie ; b) éducation ; c) agriculture ; d) santé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire un chiffre",
+          "statement": "« Le taux de pénétration mobile dépasse 100 %. » Un journaliste conclut : « Tous les Togolais ont un téléphone. » Corrige.",
+          "hint": "Double SIM.",
+          "solution": "Le taux rapporte le nombre de cartes actives à la population. Certaines personnes en ont deux ou trois, d'autres aucune, sans compter les enfants. Il faudrait une enquête auprès des ménages.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les TIC, facteur de développement durable au Togo ? » Introduction et plan détaillé.",
+          "hint": "Trois piliers.",
+          "solution": "I. Des apports économiques et sociaux. II. Des fractures et des nuisances. III. Des conditions : électricité, prix, formation, recyclage, protection des données. Conclusion : outil puissant, effet dépendant des choix.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'artisanat au Togo",
+      "theme": "Activités et littoral",
+      "summary": "Créer de ses mains.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nRegarde autour de toi : ton banc, ta tenue, la grille de la fenêtre, le mortier de la cuisine. Combien d'artisans dans une seule pièce ?\n\n## 1. Définition\n\nL'**artisanat** est la production de biens ou de services avec un travail surtout **manuel**, dans de petites entreprises, grâce à un **savoir-faire**.\n\n## 2. Les types\n\n- **de production** : menuiserie, forge, couture, tissage, transformation alimentaire (gari, huile, jus)\n- **de service** : coiffure, mécanique, plomberie, réparation de téléphones\n- **d'art** : sculpture, batik, poterie, bijoux, vannerie\n- **d'extraction** ou minier : sable, gravier, or, sel\n\n**Des lieux** : batiks de **Kloto** et de Lomé, centre artisanal de **Kpalimé**, pagne **kenté** et tissage, poterie du pays kabyè, forge de **Yadè** et Tcharé, Village artisanal de Lomé.\n\n## 3. L'importance\n\n- **économique** : revenus, exportations d'art, transformation des produits locaux\n- **sociale** : emplois, **apprentissage** de jeunes sortis de l'école, autonomie des femmes\n- **culturelle** : transmission, identité, tourisme\n\n## 4. Les défis\n\n- **financement** difficile, fonds de roulement faible\n- outils anciens ; coût de l'électricité\n- **concurrence** des produits importés\n- apprentissage parfois long, sans contrat ni diplôme\n- secteur informel, peu de protection sociale\n- accidents, déchets (huiles, teintures), extraction qui **détruit** plages et lits de rivières\n\n## 5. La promotion\n\n**Chambres de métiers**, **CFA**, CAP et formation duale ; **FAIEJ** et microcrédit ; foires (**MIATO**) ; coopératives ; qualité, **emballage**, marque ; vente en ligne ; commandes publiques (tables-bancs).\n\n## À retenir\n\n- Production, service, art, extraction.\n- Le savoir-faire est là ; il manque souvent crédit, qualité régulière et débouchés.",
+      "exercises": [
+        {
+          "title": "Quel type ?",
+          "statement": "Batik, coiffure, menuiserie, ramassage de gravier.",
+          "hint": "Quatre types.",
+          "solution": "Batik : art. Coiffure : service. Menuiserie : production. Gravier : extraction.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer un prix",
+          "statement": "Un menuisier dépense 18 000 F de bois et 2 000 F de quincaillerie pour une table. Il y passe 2 jours et veut gagner 4 000 F par jour. Prix minimum ? Que devrait-il encore compter ?",
+          "hint": "Matière, travail, le reste.",
+          "solution": "20 000 + 8 000 = 28 000 F. Il faut encore compter l'électricité, l'usure des outils, le loyer, le transport, les taxes et une marge.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude de terrain",
+          "statement": "Présente un atelier de ta localité : activité, organisation, clients, difficultés, un conseil réaliste. Joins un plan de l'atelier.",
+          "hint": "Demande l'accord de l'artisan.",
+          "solution": "On vérifie : observation exacte ; circuit des matières et des ventes ; difficulté principale et sa cause ; conseil faisable (livre de comptes, groupement d'achat, photos en ligne).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le littoral togolais : un espace convoité",
+      "theme": "Activités et littoral",
+      "summary": "Une cinquantaine de kilomètres stratégiques.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe Togo a une toute petite façade sur la mer : **50 à 55 km**. Pourtant, une grande partie de sa richesse passe par là.\n\n## 1. Une interface\n\nLe **littoral** est la zone de contact entre la **terre** et la **mer**. **Interface** : zone de contact et d'échanges entre deux espaces différents.\n\n![Coupe du littoral togolais](/cours/geographie-1re/littoral.svg)\n\nDu sud au nord : océan, **cordon sableux**, **lagunes** et lac **Togo**, plateau de **terre de barre**.\n\n## 2. Les potentialités\n\n- **portuaires** : port en eau profonde de **Lomé**, 30,6 millions de tonnes en 2024 ; 2,4 millions de conteneurs **EVP** en 2025 ; **transbordement** et transit vers le Burkina Faso, le Mali et le Niger\n- **industrielles** : zone franche, ciment, **phosphate** traité à **Kpémé** et exporté par son wharf ; **PIA** à Adétikopé, reliée au port\n- **commerciales** : marchés, Assigamé, axe Abidjan-Lagos\n- **halieutiques** : pêche en mer et en lagune, port de pêche\n- **ludiques** et touristiques : plages, hôtels, **Aného**, **Togoville**, sports\n\n## 3. Pourquoi convoité ?\n\nEmplois, terrains rares, position entre le Ghana et le Bénin, accès à la mer pour les pays **enclavés**. Pêcheurs, hôteliers, industriels, habitants veulent le **même** espace.\n\n## 4. L'organisation\n\n- **ouest** : Lomé, frontière, port\n- **centre** : Baguida, Agbodrafo, Kpémé\n- **est** : Aného, embouchure\n\nLa population y est très **dense** ; les marges y sont les villages qui perdent leurs terres.\n\n## À retenir\n\n- Une petite côte, un grand rôle : c'est le **poumon** du pays.\n- Interface : elle relie le Sahel et le monde.",
+      "exercises": [
+        {
+          "title": "Quelle potentialité ?",
+          "statement": "a) Conteneurs ; b) plage aménagée ; c) senneurs ; d) usine de Kpémé.",
+          "hint": "Cinq adjectifs du cours.",
+          "solution": "a) Portuaire ; b) ludique ; c) halieutique ; d) industrielle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Le port passe de 2,06 millions d'EVP en 2024 à 2,4 millions en 2025. Quelle est l'évolution en % ? Donne un avantage et un risque.",
+          "hint": "Écart divisé par le départ.",
+          "solution": "(2,4 − 2,06) ÷ 2,06 × 100 ≈ +16,5 %. Avantage : recettes, emplois. Risques : circulation des camions, dépendance au transbordement, donc aux choix des armateurs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conflits d'usage",
+          "statement": "Sur une même plage : pêcheurs, promoteur d'hôtel, extracteurs de sable, habitants. Présente leurs intérêts et propose un partage.",
+          "hint": "Qui dégrade ? Qui dépend ?",
+          "solution": "Tableau des intérêts ; l'extraction du sable nuit à tous et doit être interdite ; zones et horaires (débarquement, baignade) ; accès public maintenu ; emplois locaux à l'hôtel ; comité de gestion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Le littoral togolais : menaces et protection",
+      "theme": "Activités et littoral",
+      "summary": "Tenir face à la mer.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn cimetière, une route, une école : à certains endroits, la mer a tout pris. Elle avance parfois de dix à vingt mètres en **un an**.\n\n## 1. Les menaces\n\n- **érosion côtière** : jusqu'à 10 à 20 m par an aux points les plus touchés\n- **pollution** : rejets de **Kpémé**, eaux usées, plastiques, hydrocarbures\n- **surpêche** et filets interdits\n- montée de la **mer**, eau salée dans les nappes\n- urbanisation serrée ; destruction de **mangroves**\n\n## 2. Pourquoi l'érosion ?\n\nUn **courant** porte le sable de l'ouest vers l'est (*dérive littorale*).\n\n- le barrage d'**Akosombo** (Ghana, années 1960) retient les sédiments de la **Volta**\n- la digue du **port de Lomé** (1968) arrête le sable : il s'**accumule** à l'ouest, il **manque** à l'est\n- **extraction** de sable et de gravier\n- changement climatique\n\nL'homme a donc, sans le vouloir, coupé la route du sable.\n\n## 3. Les conséquences\n\nMaisons et terres perdues, familles déplacées, pêche en baisse, routes menacées, tourisme freiné, patrimoine détruit.\n\n## 4. Les réponses\n\n- **ouvrages** : **épis**, enrochements, **rechargement** en sable\n- projet régional **WACA**, avec la Banque mondiale : 22 épis entre **Gbodjomé** et Agbodrafo, 18 km d'ouvrages ; près de 60 % de la côte protégée fin 2025, contre 44 % en 2020\n- interdiction d'extraire le sable marin\n- mangroves replantées, surveillance de la pêche, traitement des rejets\n\n**Une solidarité obligée** : un épi protège ici et peut aggraver l'érosion **plus à l'est**. Ghana, Togo et Bénin doivent agir **ensemble**.\n\n## À retenir\n\n- Le port retient le sable qui manque à Aného.\n- Protéger la côte : une affaire régionale.",
+      "exercises": [
+        {
+          "title": "Cause ou conséquence ?",
+          "statement": "a) Extraction de sable ; b) maisons détruites ; c) barrage d'Akosombo ; d) familles déplacées.",
+          "hint": "Avant ou après l'érosion ?",
+          "solution": "Causes : a), c). Conséquences : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer avec un schéma",
+          "statement": "Dessine la côte vue du ciel, le port, le sens du courant, la zone d'accumulation et la zone d'érosion. Explique.",
+          "hint": "D'ouest en est.",
+          "solution": "Flèche ouest-est ; digue du port ; plage élargie à l'ouest de la digue ; recul à l'est. Le sable bloqué ne nourrit plus les plages orientales, que les vagues continuent de creuser.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le littoral togolais : atouts, menaces, perspectives. » Introduction, plan détaillé et croquis.",
+          "hint": "Chiffres du cours, datés.",
+          "solution": "I. Un espace stratégique : port, industrie, pêche, tourisme. II. Un espace menacé : érosion, pollution, conflits. III. Un espace à protéger : ouvrages, lois, coopération avec les voisins. Croquis : port, Kpémé, axes, zones d'érosion et d'accumulation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

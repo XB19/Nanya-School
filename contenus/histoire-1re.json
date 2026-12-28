@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "Histoire 1re",
+    "subjectCode": "HG",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re (séries A4, C et D), construit sur le programme officiel d'histoire (2024) : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'Afrique à la veille des poussées impérialistes",
+      "theme": "Impérialisme et résistances",
+      "summary": "Forces et faiblesses au XIXe siècle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nVers 1870, les Européens ne tiennent que quelques points de l'Afrique : moins d'un dixième du continent. Quarante ans plus tard, presque tout. Que s'est-il passé ? L'Afrique était-elle « vide » ou « endormie » ?\n\n## 1. Une carte variée\n\n**Au nord** : le **Maroc**, sultanat indépendant ; l'**Algérie**, attaquée par la France dès 1830 ; **Tunisie**, **Tripolitaine** et **Égypte**, liées à l'Empire **ottoman** mais autonomes.\n\n**À l'ouest** : le **Danhomè** (Dahomey), l'**Ashanti**, l'empire de **Sokoto**, l'empire toucouleur, bientôt l'empire de **Samory Touré**.\n\n**Au centre** : **Kanem-Bornou**, Kongo affaibli, royaumes **luba** et **lunda**.\n\n**À l'est** : l'**Éthiopie**, le sultanat de **Zanzibar**, le **Bouganda**, l'État mahdiste au Soudan.\n\n**Au sud** : le royaume **zoulou**, fondé par **Tchaka** ; républiques **boers**, colonie du Cap.\n\nEt beaucoup de sociétés **sans État central**, comme les Kabyè ou les Konkomba.\n\n## 2. Des forces\n\n- **politiques** : États bien organisés, réformes (Égypte de **Méhémet Ali**, Éthiopie, Samory)\n- **économiques** : or, ivoire, huile de palme, caoutchouc, cultures ; grands marchés et routes\n- **sociales** : solidarité, main-d'œuvre, savoirs\n- **culturelles** : universités musulmanes, arts, langues de commerce\n\n## 3. Des faiblesses\n\n- **politiques** : rivalités, guerres de succession, émiettement\n- **économiques** : effets de trois siècles de **traite** ; après son interdiction, crise des royaumes négriers ; **endettement** de l'Égypte et de la Tunisie\n- **sociales** : pertes humaines, insécurité, ressentiments entre razziés et razzieurs\n- **techniques** : pas de révolution industrielle ; fusils anciens face à la **mitrailleuse**\n\n## 4. Une proie ?\n\nLes faiblesses expliquent la **défaite**, elles ne **justifient** pas la conquête. Et l'écart décisif est surtout **récent** : il vient de la révolution industrielle européenne.\n\n## À retenir\n\n- L'Afrique de 1870 a des États, des échanges, des projets.\n- Division, traite, retard des armes : trois fragilités.",
+      "exercises": [
+        {
+          "title": "Localiser",
+          "statement": "Dans quelle partie de l'Afrique ? a) Ashanti ; b) Bouganda ; c) royaume zoulou ; d) Kanem-Bornou.",
+          "hint": "Quatre points cardinaux et centre.",
+          "solution": "a) Ouest ; b) est ; c) sud ; d) centre (région du lac Tchad).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La traite",
+          "statement": "Explique pourquoi la traite, puis son abolition, ont toutes deux affaibli certains royaumes.",
+          "hint": "Hommes, puis revenus.",
+          "solution": "La traite a vidé des régions de leurs forces vives et multiplié les guerres. Certains royaumes en tiraient leurs revenus et leurs armes : quand elle est interdite, ils perdent leur richesse et doivent se reconvertir, par exemple dans l'huile de palme.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'Afrique à la veille de la conquête coloniale : forces et faiblesses. » Introduction et plan détaillé.",
+          "hint": "Évite l'image d'un continent passif.",
+          "solution": "I. Des forces réelles : États, commerce, cultures. II. Des fragilités internes : divisions, traite, dettes. III. Un écart technique récent. Conclusion : la conquête s'explique par un rapport de forces, non par une infériorité des hommes. Exemples situés et datés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les poussées impérialistes et la conférence de Berlin",
+      "theme": "Impérialisme et résistances",
+      "summary": "Des comptoirs au partage.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nBerlin, 15 novembre 1884. Quatorze puissances s'assoient autour d'une grande carte de l'Afrique. Aucun Africain dans la salle.\n\n## 1. Définition et causes\n\n**Impérialisme** : politique d'expansion et de domination d'un État sur d'autres territoires.\n\n- **économiques** : matières premières, débouchés, placements\n- **politiques** : prestige, rivalités (France vaincue en 1871), positions stratégiques\n- **idéologiques** : racisme, prétendue « mission civilisatrice »\n- **démographiques** et religieuses\n\n## 2. Les positions avant 1880\n\n- **France** : Sénégal, Algérie, Gabon, comptoirs (Grand-Bassam, Porto-Novo)\n- **Royaume-Uni** : Gambie, Sierra Leone, **Côte de l'Or**, Lagos, Le Cap\n- **Portugal** : Angola, Mozambique, îles ; **Espagne** : Rio Muni, enclaves au Maroc\n- **Pays-Bas** : ils ont cédé leurs forts de la Côte de l'Or en 1872\n\n## 3. Les moyens de pénétration\n\n- **exploration** : **Livingstone**, **Stanley**, **Brazza**, **Nachtigal**\n- **évangélisation** : écoles, soins, langues écrites ; mais aussi rapprochement avec le colonisateur\n- **commerce** : compagnies ; **traités** souvent mal traduits ou trompeurs\n- **force** : expéditions militaires, soldats africains recrutés\n\n## 4. La conférence de Berlin (15 novembre 1884 - 26 février 1885)\n\nRéunie par le chancelier **Bismarck**. **Raisons** : rivalités au **Congo** (Léopold II, France, Portugal), commerce.\n\n**Décisions**\n\n- liberté de commerce dans le bassin du Congo, de navigation sur le Congo et le Niger\n- interdiction officielle de la traite\n- pour les côtes nouvelles : **occupation effective** et **notification** aux autres puissances\n\n**Attention** : la conférence n'a pas tracé toutes les frontières. Elle a fixé des **règles** qui ont **accéléré** la course.\n\n## 5. Les conséquences\n\nPartage presque complet vers **1900** ; frontières qui séparent des peuples ; tensions entre Européens (**Fachoda**, 1898 ; Maroc, 1905 et 1911) ; multiplication des **résistances**.\n\n**Au Togo** : le 5 juillet 1884, avant la conférence, **Gustav Nachtigal** signe à Baguida un traité de protectorat avec des représentants de **Togoville**. L'Allemagne s'en sert pour occuper bien plus que le village.\n\n## À retenir\n\n- Explorer, évangéliser, commercer, combattre.\n- Berlin : les règles du partage, sans les Africains.",
+      "exercises": [
+        {
+          "title": "Quel moyen ?",
+          "statement": "a) Un traité signé contre des tissus et de l'alcool. b) Une école de mission. c) Une colonne armée. d) La reconnaissance d'un fleuve.",
+          "hint": "Quatre moyens.",
+          "solution": "a) Commerce et diplomatie ; b) évangélisation ; c) intervention militaire ; d) exploration.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Vrai ou faux",
+          "statement": "« La conférence de Berlin a dessiné toutes les frontières de l'Afrique. » Corrige et explique.",
+          "hint": "Règles ou tracés ?",
+          "solution": "Faux. Elle a surtout réglé le commerce au Congo et les conditions d'occupation. Les frontières ont été tracées ensuite, par des traités entre puissances. Mais, en exigeant l'occupation effective, elle a précipité le partage.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commentaire",
+          "statement": "Texte (résumé de l'article 35 de l'Acte général de Berlin, 1885) : les puissances reconnaissent l'obligation d'assurer, dans les territoires qu'elles occupent sur les côtes d'Afrique, une autorité suffisante pour faire respecter les droits acquis. 1) Présente le document. 2) Explique « droits acquis ». 3) Quel silence remarques-tu ?",
+          "hint": "Les droits de qui ?",
+          "solution": "1) Résumé d'un traité international signé le 26 février 1885 ; contexte : rivalités coloniales. 2) Il s'agit des droits que les Européens s'attribuent (commerce, traités). 3) Les droits des peuples africains ne sont pas mentionnés : le texte organise l'ordre entre Européens. Conséquence : course à l'occupation militaire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les résistances en Afrique",
+      "theme": "Impérialisme et résistances",
+      "summary": "Souverains, peuples, victoire éthiopienne.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Je ne céderai pas un pouce de terre sans combattre. » Partout, sous des formes différentes, cette phrase a été dite. Pourquoi l'a-t-on si peu racontée ?\n\n## 1. Définition et causes\n\n**Résistance** : refus, armé ou non, de la domination étrangère.\n\n**Causes** : défense de l'indépendance, de la terre et du pouvoir ; refus de l'impôt, du **travail forcé**, des réquisitions ; atteintes aux croyances ; humiliations.\n\n## 2. Les résistances des souverains\n\n- **Samory Touré** (Guinée) : dix-sept ans de guerre mobile, armes fabriquées sur place, capturé en **1898**\n- **Béhanzin** (Danhomè) : deux guerres (1890, 1892-1894), avec les **amazones** ; déporté en Martinique\n- **Prempeh Ier** (Ashanti) : exilé en 1896 ; soulèvement mené par **Yaa Asantewaa** en 1900\n- **Cetshwayo** (Zoulou) : victoire d'**Isandhlwana** en 1879, puis défaite\n- **Abd el-Kader** (Algérie), dès les années 1830\n\n## 3. Les résistances des peuples\n\n- **Maji-Maji** (Afrique orientale allemande, **Tanzanie** actuelle, 1905-1907) : révolte contre la culture forcée du coton ; répression et famine terribles\n- **Herero** et **Nama** (Namibie, 1904-1908) : soulèvement suivi d'un **génocide**, reconnu comme tel par l'Allemagne en 2021\n- **Baoulé** (Côte d'Ivoire), **Kabyles** (Algérie, 1871)\n\n**Résistances sans armes** : fuite, refus de l'impôt, chansons, sabotage, mouvements religieux.\n\n## 4. Les causes des échecs\n\nSupériorité des **armes** ; **divisions** et rivalités ; **alliés** africains des Européens ; manque de munitions ; famines ; diplomatie trompeuse.\n\n## 5. L'exception : l'Éthiopie\n\n**Ménélik II** modernise l'armée, achète des fusils, unit les princes. Le **1er mars 1896**, à **Adoua**, il bat l'Italie, qui avait trahi le traité de Wuchale. L'indépendance est reconnue.\n\n**Raisons** : unité, armement, relief, habileté diplomatique.\n\n## 6. Les conséquences\n\nColonisation, chefs exilés, pertes humaines ; mais aussi **mémoire** : ces noms inspireront les nationalistes.\n\n## À retenir\n\n- Souverains, peuples, résistance passive : trois formes.\n- Adoua, 1896 : la victoire est possible quand l'unité et les armes sont réunies.",
+      "exercises": [
+        {
+          "title": "Relier",
+          "statement": "Samory, Béhanzin, Ménélik II, Yaa Asantewaa / Ashanti, Éthiopie, Danhomè, Guinée.",
+          "hint": "Partie 2 et 5.",
+          "solution": "Samory : Guinée ; Béhanzin : Danhomè ; Ménélik II : Éthiopie ; Yaa Asantewaa : Ashanti.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Pourquoi Ménélik a-t-il réussi là où Béhanzin a échoué ? Trois raisons.",
+          "hint": "Armes, alliés, terrain.",
+          "solution": "Ménélik dispose de beaucoup plus de fusils et de canons achetés, d'une grande armée unie et d'un relief montagneux ; il a joué des rivalités entre Européens. Béhanzin affronte une armée française bien ravitaillée et des voisins hostiles à cause d'anciennes guerres.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les résistances africaines à la conquête coloniale ont-elles été inutiles ? » Introduction et plan détaillé.",
+          "hint": "Défaite et héritage.",
+          "solution": "I. Un échec militaire presque général. II. Mais elles ont retardé la conquête, sauvé parfois des droits, et l'Éthiopie a gagné. III. Un héritage : dignité, mémoire, nationalismes. Conclusion : vaincues, non inutiles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Méthode : la dissertation et le commentaire dirigé",
+      "theme": "Impérialisme et résistances",
+      "summary": "S'entraîner avec un devoir guidé.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDeux copies, mêmes connaissances. L'une a 8, l'autre 14. Lis la suite pour savoir pourquoi.\n\n## 1. Rappel\n\n**Dissertation** : lire, délimiter, chercher, organiser, rédiger.\n\n**Commentaire dirigé** : présenter le document, puis répondre en s'appuyant sur lui **et** sur ses connaissances.\n\n## 2. Un paragraphe réussi\n\n> *(Idée)* L'infériorité de l'armement explique en grande partie l'échec des résistances. *(Explication)* Depuis la révolution industrielle, les Européens disposent de fusils à tir rapide, de mitrailleuses et de canons. *(Fait)* En 1892, les troupes de Béhanzin, pourtant courageuses et équipées de fusils récents, ne peuvent arrêter l'armée du colonel Dodds. *(Bilan)* Le courage ne suffit donc pas face à une telle puissance de feu.\n\nCompare avec : *« Les Africains ont perdu parce qu'ils n'avaient pas d'armes. »* C'est court, **faux** (ils en avaient) et sans preuve.\n\n## 3. La transition\n\n> Les armes n'expliquent cependant pas tout : encore fallait-il que les résistants soient unis.\n\n## 4. Commenter un document\n\n**Document (texte composé d'après les thèmes de la propagande coloniale de l'époque)** : « Nous apportons à ces populations la paix, la route et l'école. Elles nous en seront un jour reconnaissantes. »\n\n- **Présenter** : nature (discours), point de vue (un colonisateur), date (vers 1900), contexte (conquête)\n- **Expliquer** : *nous* s'oppose à *ces populations* ; image d'un bienfait\n- **Critiquer** : ce qui est **tu** : violence, impôt, travail forcé. *Reconnaissantes* : elles ne sont pas consultées\n- **Confronter** : routes et écoles ont existé ; pour quels besoins ? combien d'élèves ?\n\n## 5. Le vocabulaire juste\n\n*prétexte* (raison affichée) / *cause* (raison réelle) ; *colonisation* / *colonialisme* (doctrine) ; *protectorat* / *colonie* / *mandat*.\n\n## À retenir\n\n- Une affirmation = un fait précis.\n- Un document dit, et il **tait**.",
+      "exercises": [
+        {
+          "title": "Cause ou prétexte ?",
+          "statement": "a) « Apporter la civilisation » ; b) contrôler l'embouchure d'un fleuve ; c) « punir l'insulte faite au drapeau » ; d) trouver des matières premières.",
+          "hint": "Affiché ou réel ?",
+          "solution": "Prétextes : a), c). Causes : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Améliorer",
+          "statement": "Transforme en paragraphe : « Il y a eu des divisions entre Africains. »",
+          "hint": "Idée, explication, fait, bilan.",
+          "solution": "Exemple : « Les rivalités ont affaibli les résistances. Des peuples victimes de razzias ont parfois vu l'Européen comme un allié. Ainsi, dans le Danhomè, certains voisins ont fourni porteurs et renseignements aux Français. La conquête s'est donc appuyée sur des conflits plus anciens qu'elle. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Devoir complet",
+          "statement": "Rédige en deux heures : « Les moyens de la conquête coloniale en Afrique au XIXe siècle. »",
+          "hint": "Plan thématique ; quatre moyens.",
+          "solution": "On vérifie : bornes ; problématique (comment si peu d'Européens ont-ils soumis un continent ?) ; I. moyens pacifiques en apparence : exploration, missions, traités ; II. moyens militaires ; III. divisions et complicités ; faits datés ; conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "La collaboration : Djobo Boukari et Guidiguidi",
+      "theme": "Le Togo face à l'invasion coloniale",
+      "summary": "Pourquoi s'allier au conquérant ?",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn étranger armé arrive. Tu es chef. Tes voisins te menacent. Le combattre ? Le fuir ? T'en servir ?\n\n## 1. Collaborer : un mot à manier avec prudence\n\n**Collaboration** : ici, alliance d'un souverain avec la puissance coloniale. Le mot peut accuser. L'historien cherche d'abord à **comprendre** : quels choix avait-on ? que savait-on de la suite ?\n\n## 2. Djobo Boukari, Ouro-Esso du Tchaoudjo\n\n**Cadre** : pays **tem** (Kotokoli), capitale **Paratao**, près de Sokodé. Les cavaliers **Sémassi** font la force du royaume.\n\n**Raisons** (selon le programme)\n\n- **ambitions personnelles** : garder le pouvoir à Paratao, bâtir un grand royaume\n- **stratégiques** : s'appuyer sur les Allemands pour dominer les voisins\n- **politiques** : protéger ses intérêts, renforcer son prestige\n\n**Conséquences**\n\n- **administratives** : les Allemands s'installent facilement ; le Tchaoudjo passe peu à peu sous leur administration directe\n- **militaires** : des Sémassi participent à la conquête du nord (région de la **Kara**, « *Transkaragebiet* »)\n- **sociales** : les communautés qui contestaient Djobo Boukari se **résignent**, sans renoncer\n\n## 3. Guidiguidi d'Agomé-Kpalimé\n\n**Cadre** : région de **Kpalimé**, zone de commerce et de forêts, proche de la frontière britannique.\n\n**Raisons probables** : tirer profit du commerce, être reconnu comme chef, être protégé contre des rivaux.\n\n**Conséquences** : installation du poste allemand et d'une autorité coloniale durable dans la région, avec ses plantations ; renforcement du chef reconnu ; charges nouvelles (travail, impôt) pour la population.\n\n*(Le professeur complétera avec les ouvrages d'histoire du Togo.)*\n\n## 4. Bilan\n\n- à **court terme** : protection, prestige\n- à **long terme** : perte de l'indépendance. L'allié devient **auxiliaire**, puis simple exécutant\n\nLes Allemands ont pratiqué l'art de **diviser pour régner**.\n\n## À retenir\n\n- La collaboration a des raisons : elle ne se réduit pas à la trahison.\n- Le calcul des chefs s'est retourné contre eux.",
+      "exercises": [
+        {
+          "title": "Quel type de raison ?",
+          "statement": "a) Dominer le voisin ; b) garder son trône ; c) paraître puissant devant ses sujets.",
+          "hint": "Stratégique, personnelle, politique.",
+          "solution": "a) Stratégique ; b) personnelle ; c) politique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Court et long terme",
+          "statement": "Montre en deux colonnes les gains immédiats et les pertes finales de Djobo Boukari.",
+          "hint": "Que devient son pouvoir ?",
+          "solution": "Gains : pouvoir confirmé, alliés armés, influence sur des voisins. Pertes : administration allemande directe, guerriers au service d'autrui, contestation cachée, indépendance perdue.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Juger ?",
+          "statement": "« Djobo Boukari était un traître. » Discute en vingt lignes, en historien et non en juge.",
+          "hint": "Existait-il une « nation togolaise » en 1890 ?",
+          "solution": "On attend : le Togo n'existait pas comme nation ; on ne peut trahir ce qui n'existe pas encore ; il défendait son royaume ; ses choix ont eu des effets graves pour d'autres peuples ; il ignorait la suite. Conclusion : expliquer n'est ni excuser ni condamner.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Na Biema Asabiè et Aja Kpoyizoun",
+      "theme": "Le Togo face à l'invasion coloniale",
+      "summary": "Deux souverains qui ont dit non.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n**2 novembre 1897**, Sansanné-Mango. Des soldats entrent au palais pour arrêter un vieux roi. Quelques instants plus tard, il est mort.\n\n## 1. Na Biema Asabiè, roi des Anoufo\n\n**Biographie** : né vers **1840** à Djabou, huitième successeur et petit-fils de **Na Biema Bonsafo**, fondateur du royaume de Sansanné-Mango.\n\n**La discorde**\n\n- il a signé des traités avec les **Britanniques**, les **Allemands** et les **Français**, espérant jouer les uns contre les autres\n- les Allemands occupent Mango et y créent un poste\n- en 1896, **Gruner** verse une rente au roi et à ses dignitaires, pour contrer celle des Français\n\n**La résistance** : il ne remet au lieutenant **Thierry** que le traité et le drapeau britanniques, pas ceux des Français ; il refuse de se rendre à une réunion sur le conflit avec les **Sangbana**, soutenus par les Allemands ; les tambours de guerre résonnent.\n\n**La riposte** : la rente est supprimée ; un mandat d'arrêt est lancé ; le roi est **fusillé** le **2 novembre 1897**.\n\n**Conséquences** : morts, partisans bannis ; les Allemands choisissent désormais le roi (**Sérikin Yérima**) ; fin de l'indépendance anoufo.\n\n## 2. Aja Kpoyizoun, roi de Tado\n\n**Biographie** : né vers **1830** à Tado, fils du roi **Alowou** ; souverain respecté des Adja-Éwé.\n\n**La discorde** : les **Français** veulent occuper Tado avant les Allemands ; Kpoyizoun a soutenu **Béhanzin**.\n\n**La résistance** : il refuse de lever des troupes pour les Français, s'oppose à la destitution de chefs, n'obéit pas au résident de Savalou.\n\n**La riposte** : un détachement est envoyé en septembre **1900** ; il se rend le **8 novembre 1900** à Athiémé ; il est **déporté au Gabon** le 17 décembre 1900, où il meurt noyé en **1913**.\n\n**Conséquences** : pouvoir de **Dossou**, chef installé à Tohoun par les Français ; conflit avec le nouveau chef coutumier **Alokpéto** ; affaiblissement de Tado.\n\n## 3. Comparer\n\n- **points communs** : prestige, volonté de rester maîtres chez eux, diplomatie, élimination par le colonisateur, chefs nommés à leur place\n- **différences** : adversaire allemand ou français ; mort immédiate ou exil\n\n## À retenir\n\n- 1897 : mort de Na Biema Asabiè ; 1900 : déportation d'Aja Kpoyizoun.\n- Le colonisateur remplace le chef légitime par un chef **docile**.",
+      "exercises": [
+        {
+          "title": "Qui ?",
+          "statement": "a) Déporté au Gabon ; b) fusillé dans son palais ; c) allié de Béhanzin ; d) roi des Anoufo.",
+          "hint": "Deux souverains.",
+          "solution": "Aja Kpoyizoun : a), c). Na Biema Asabiè : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Jouer les uns contre les autres",
+          "statement": "Explique la stratégie de Na Biema Asabiè et pourquoi elle a échoué.",
+          "hint": "Trois traités.",
+          "solution": "En traitant avec trois puissances, il espérait qu'aucune ne serait maîtresse. Mais les Européens s'entendent entre eux sur les frontières ; l'accord franco-allemand de 1897 laisse Mango à l'Allemagne : il n'a plus de contrepoids.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commentaire",
+          "statement": "Rédige une page sur « Na Biema Asabiè et Aja Kpoyizoun : deux résistances, un même destin ? »",
+          "hint": "Points communs, différences, portée.",
+          "solution": "On vérifie : présentation exacte et datée ; comparaison organisée et non deux récits à la suite ; élimination du chef comme méthode coloniale ; mémoire actuelle (noms de rues, fêtes, enseignement) ; conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Les Tové et les Konkomba",
+      "theme": "Le Togo face à l'invasion coloniale",
+      "summary": "Quand des peuples résistent.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Il a fallu seize campagnes. » Qui était donc ce peuple que la mitrailleuse ne suffisait pas à soumettre ?\n\n## 1. Des sociétés sans roi\n\nChez les **Tové** (près de Kpalimé) et les **Konkomba** ou *Kpakpamba* (vallée de l'Oti), il n'y a pas de grand souverain à arrêter. **Difficulté pour le conquérant** : avec qui signer ? qui déporter ? Chaque village décide.\n\n## 2. Les formes de la résistance\n\n- refus de se **soumettre**\n- refus de l'**impôt**\n- refus du **travail forcé**\n- **affrontement** armé\n- **fuite** vers la Côte de l'Or\n\n## 3. Les Tové (1895)\n\n- insurrection contre les exigences allemandes\n- un soldat envoyé contre eux est tué\n- **répression** : dizaines d'otages, village incendié\n\n## 4. Les Konkomba (1896-1901, et au-delà)\n\n- décembre **1896** et juin **1897** : combats sanglants contre **Gruner**\n- novembre 1897 - janvier **1898** : campagnes de **von Massow**\n- postes fortifiés, notamment à **Kidjaboun** et Oripi\n- de décembre 1900 au 6 janvier **1901** : dernière grande campagne ; à **Iboubou**, plus de mille morts d'après le guide du programme ; un fortin est construit\n\nAvec des **arcs** et des flèches empoisonnées contre des mitrailleuses. La soumission ne fut jamais complète : des révoltes éclatent encore jusque sous l'administration française.\n\n## 5. Les conséquences\n\n- pertes humaines et matérielles\n- **exode** vers la Côte de l'Or ; familles séparées par la frontière\n- impôt et travaux imposés\n- image tenace, et injuste, d'un peuple « rebelle » : dans le vocabulaire colonial, défendre sa terre devient un crime\n\n## 6. Résistance d'un peuple, résistance d'un roi\n\n- **roi** : une tête, une capitale ; la chute est rapide\n- **peuple** : dispersé, sans centre ; la guerre est longue, la répression frappe les **civils**\n\n## À retenir\n\n- Tové : 1895. Konkomba : 1896-1901, et bien au-delà.\n- Une société sans État peut être plus difficile à vaincre qu'un royaume.",
+      "exercises": [
+        {
+          "title": "Tové ou Konkomba ?",
+          "statement": "a) Vallée de l'Oti ; b) région de Kpalimé ; c) bataille d'Iboubou ; d) insurrection de 1895.",
+          "hint": "Parties 3 et 4.",
+          "solution": "Tové : b), d). Konkomba : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi seize campagnes contre un peuple armé d'arcs ?",
+          "hint": "Terrain, organisation, mobilité.",
+          "solution": "Habitat dispersé, connaissance du terrain, absence de chef unique à capturer, attaques et replis, refus d'accepter la défaite d'un village comme celle de tous.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Les mots de l'histoire",
+          "statement": "Un rapport colonial parle de « pacification du pays konkomba ». Analyse ce mot en vingt lignes.",
+          "hint": "Paix pour qui ? Par quels moyens ?",
+          "solution": "*Pacifier* signifie apporter la paix ; ici, il désigne une guerre de conquête avec villages brûlés et civils tués. Le mot cache la violence et présente les résistants comme cause du désordre. Il faut le citer entre guillemets et le remplacer par *conquête*. Exemple actuel de mots qui adoucissent la guerre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le Togo sous mandat de la SDN (1922-1946)",
+      "theme": "Les statuts internationaux du Togo",
+      "summary": "Une colonie pas comme les autres.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n**26 août 1914**. À Kamina, près d'Atakpamé, les Allemands font sauter leur grande station de radio et se rendent. Le Togo est la première colonie allemande perdue. À qui le donner ?\n\n## 1. De la guerre au mandat\n\n- août 1914 : conquête franco-britannique\n- 1919, traité de **Versailles** : l'Allemagne perd ses colonies\n- accord franco-britannique du **10 juillet 1919** : partage. La **France** reçoit l'est, avec Lomé et la côte ; le **Royaume-Uni**, l'ouest\n- **20 juillet 1922** : la **Société des Nations** confie officiellement les deux parties sous **mandat**\n\n## 2. Le mandat B\n\n**Mandat** : charge confiée par la SDN à une puissance d'administrer un territoire dans l'intérêt de ses habitants.\n\n- **A** : Proche-Orient ; **B** : Afrique centrale et occidentale, dont **Togo** et **Cameroun** ; **C** : Sud-Ouest africain, Pacifique\n\n**Obligations** : bien-être matériel et moral, liberté de conscience, interdiction de la traite et des abus, pas de base militaire ni d'armée destinée à d'autres guerres, égalité commerciale, **rapport annuel** à la Commission des mandats, droit de **pétition**.\n\n## 3. L'attitude de la France\n\n**Réalisations** : chemin de fer prolongé vers Blitta, routes, écoles, dispensaires, lutte contre la maladie du sommeil, cultures d'exportation ; sous **Bonnecarrère** (1922-1931), création d'un **conseil des notables**.\n\n**Violations**\n\n- crise de **1929** : en 1934, l'administration du Togo est rattachée à celle du **Dahomey**\n- travail obligatoire, **indigénat**, impôts lourds\n- accès à l'école limité\n\n## 4. Les réactions des Togolais\n\n- **pétitions** à la SDN, notamment du mouvement germanophile **Bund der deutschen Togoländer**\n- **janvier 1933** : à **Lomé**, les nouvelles taxes et l'arrestation de deux meneurs, du groupe **Duawo**, provoquent une grande protestation où les **femmes** du marché sont en première ligne ; plus loin, la troupe tire et fait des morts\n- presse : ***Le Guide du Togo***\n\n**Prise de conscience** : grâce au mandat, les Togolais savent que la France doit rendre des **comptes**.\n\n![Les statuts du Togo de 1884 à 1960](/cours/histoire-1re/statuts.svg)\n\n## À retenir\n\n- 1914, 1919, 1922 : conquête, partage, mandat.\n- Le mandat B donne un droit : protester devant une instance internationale.",
+      "exercises": [
+        {
+          "title": "Dates",
+          "statement": "Associe : 26 août 1914, 10 juillet 1919, 20 juillet 1922, janvier 1933 / mandat, protestations de Lomé, capitulation allemande, partage.",
+          "hint": "Dans l'ordre.",
+          "solution": "1914 : capitulation ; 1919 : partage ; 1922 : mandat ; 1933 : protestations de Lomé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Colonie ou mandat ?",
+          "statement": "Donne trois différences entre une colonie et un territoire sous mandat B.",
+          "hint": "Qui contrôle ?",
+          "solution": "La colonie appartient à la puissance ; le mandat est une charge confiée par la SDN. La puissance mandataire doit un rapport annuel. Les habitants peuvent adresser des pétitions. En pratique, la vie quotidienne différait souvent peu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La France a-t-elle respecté son mandat au Togo ? » Plan détaillé.",
+          "hint": "Réalisations, violations, bilan.",
+          "solution": "I. Des obligations en partie remplies : santé, transports, écoles, rapports. II. Des violations : rattachement au Dahomey, indigénat, travail obligatoire, répression de 1933. III. Un contrôle faible, mais une arme pour les Togolais. Conclusion nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le Togo sous tutelle de l'ONU (1946-1960)",
+      "theme": "Les statuts internationaux du Togo",
+      "summary": "De la tutelle à l'indépendance.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nNew York, **1947**. Un homme de Lomé, **Sylvanus Olympio**, parle devant les Nations unies au nom des Éwé. Un colonisé interroge le monde. Est-ce possible ailleurs en Afrique de l'Ouest française ? Non.\n\n## 1. Pourquoi la tutelle ?\n\nLa SDN disparaît ; l'**ONU** (1945) remplace le mandat par la **tutelle**. L'accord est approuvé le **13 décembre 1946** : le Togo reste partagé entre tutelle **française** et tutelle **britannique**.\n\n**But** : conduire les populations vers la capacité à s'administrer elles-mêmes ou à l'**indépendance**.\n\n## 2. Les implications\n\n- **Conseil de tutelle**\n- **missions de visite** régulières\n- **pétitions** et **pétitionnaires** reçus à New York\n- droits : parole, presse, réunion\n- supervision d'élections\n\n## 3. L'attitude de la France\n\n**Réformes** : fin de l'indigénat et du travail forcé (1946), élections, Assemblée représentative.\n\n**Violations**, selon le programme : répression des nationalistes, limites à la presse et aux réunions, soutien aux partis favorables à la France.\n\n- **août 1951** : à **Vogan**, la force tire sur une foule ; plusieurs morts\n- **1956** : **République autonome** du Togo (30 août), avec **Nicolas Grunitzky** Premier ministre ; référendum d'octobre organisé sans contrôle de l'ONU, qui refuse de mettre fin à la tutelle\n\n## 4. Les Togolais\n\n**Partis**\n\n- **CUT** (Comité de l'unité togolaise), **Sylvanus Olympio** : unité, puis indépendance ; **Juvento** (1951)\n- **PTP** (Parti togolais du progrès), Grunitzky, et **UCPN** (Union des chefs et des populations du Nord) : évolution progressive, avec la France\n\n**Moyens** : pétitions, presse, meetings, chants, argent des **femmes** du marché.\n\n**La question éwé** : réunir un peuple séparé par la frontière. En **mai 1956**, le Togo **britannique** vote son rattachement à la Côte de l'Or, le futur **Ghana** (1957). La réunification échoue.\n\n## 5. L'aboutissement\n\n**27 avril 1958** : élections surveillées par l'ONU ; victoire du CUT. **27 avril 1960** : indépendance.\n\n## À retenir\n\n- 1946 : tutelle. 1956 : autonomie. 1958 : élections. 1960 : indépendance.\n- La tutelle a offert une **tribune** ; les Togolais s'en sont servis.",
+      "exercises": [
+        {
+          "title": "Quel parti ?",
+          "statement": "a) Indépendance rapide ; b) évolution lente avec la France ; c) chefs du nord ; d) jeunesse nationaliste.",
+          "hint": "CUT, PTP, UCPN, Juvento.",
+          "solution": "a) CUT ; b) PTP (et UCPN) ; c) UCPN ; d) Juvento.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mandat et tutelle",
+          "statement": "Compare : organisation, but, moyens de contrôle.",
+          "hint": "SDN, ONU.",
+          "solution": "Mandat : SDN, bien-être des habitants, rapport annuel et pétitions écrites. Tutelle : ONU, but explicite d'autonomie ou d'indépendance, missions sur place, pétitionnaires entendus, élections supervisées. Le contrôle est plus fort.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le statut international du Togo a-t-il favorisé son indépendance ? » Introduction et plan détaillé.",
+          "hint": "Atout, obstacles, acteurs.",
+          "solution": "I. Un atout : tribune, missions, élections de 1958. II. Des obstacles : partage, manœuvres de la puissance tutrice, échec de la réunification. III. L'action décisive des Togolais, qui ont fait vivre ces droits. Conclusion : le statut a ouvert une porte, il fallait des hommes et des femmes pour la franchir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

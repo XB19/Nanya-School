@@ -1,0 +1,444 @@
+{
+  "course": {
+    "title": "Géographie 2nde",
+    "subjectCode": "HG",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde (séries A4, C et D), construit sur le programme officiel de géographie (2024) : 14 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La géographie : objet, utilité, outils",
+      "theme": "Introduction à la géographie",
+      "summary": "Une science pour comprendre l'espace.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPourquoi un marché naît-il à ce carrefour et non à dix kilomètres ? Pourquoi ce quartier est-il inondé chaque année et pas le voisin ? Poser ces questions, c'est faire de la géographie.\n\n## 1. Définition\n\nDu grec *gê*, terre, et *graphein*, décrire. Aujourd'hui : science qui étudie l'**organisation de l'espace** et les **relations** entre les sociétés et leur milieu.\n\nSes questions : **Où ? Pourquoi là ? Comment ? Avec quels effets ?**\n\n## 2. Les branches\n\n- **physique** : relief (*géomorphologie*), climat (*climatologie*), eaux (*hydrologie*), sols et plantes (*biogéographie*)\n- **humaine et économique** : population, villes, campagnes, industries, transports, géopolitique\n- **régionale** : étude d'un ensemble (l'Afrique de l'Ouest, la Kara)\n\n## 3. Les sciences amies\n\nGéologie, météorologie, démographie, économie, sociologie, histoire, statistiques, informatique.\n\n## 4. Les outils et les méthodes\n\n- **observation** de terrain, croquis, enquêtes, entretiens\n- **cartes**, photographies aériennes, images **satellites** (*télédétection*)\n- **SIG** : systèmes d'information géographique, qui superposent des couches de données\n- **GPS**, statistiques, recensements\n\n## 5. Une science vivante\n\nAutrefois surtout descriptive, elle est devenue **explicative** et **utile** : prévoir les inondations, choisir l'emplacement d'une école ou d'un forage, réduire les inégalités entre régions.\n\n**Ses métiers** : urbaniste, cartographe, enseignant, spécialiste de l'environnement, géomaticien.\n\n## 6. La démarche\n\n1. observer, décrire\n2. localiser\n3. expliquer (causes naturelles **et** humaines)\n4. mesurer les conséquences\n5. proposer\n\n## À retenir\n\n- Où ? Pourquoi là ? Avec quels effets ?\n- Physique, humaine, régionale : trois branches, un seul objet, l'espace.",
+      "exercises": [
+        {
+          "title": "Quelle branche ?",
+          "statement": "Étudier : a) les pluies ; b) les quartiers de Lomé ; c) les sols ; d) les migrations.",
+          "hint": "Nature ou société ?",
+          "solution": "Physique : a), c). Humaine : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel outil ?",
+          "statement": "Quel outil pour : a) mesurer l'extension d'une ville depuis 1980 ; b) connaître le nombre d'habitants ; c) relever la position d'un forage ; d) comprendre pourquoi des familles s'installent en zone inondable ?",
+          "hint": "Du ciel, sur papier, sur place.",
+          "solution": "a) Images satellites et photos aériennes ; b) recensement ; c) GPS ; d) enquête et entretiens.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Choisis un lieu animé de ta localité. Réponds en une page : Où ? Pourquoi là ? Quels effets ? Joins un croquis.",
+          "hint": "Situation, facteurs, conséquences.",
+          "solution": "On vérifie : localisation précise ; au moins trois facteurs (route, eau, histoire, terrain) ; effets positifs et négatifs ; croquis avec titre, légende, orientation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La carte : lire et comprendre",
+      "theme": "Introduction à la géographie",
+      "summary": "Éléments, types, échelle.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSur ta carte, Lomé et Kara sont à 8 cm. Es-tu loin d'arriver ? Impossible de le dire… sans l'**échelle**.\n\n## 1. Définition\n\nUne **carte** est une représentation **plane**, **réduite**, **simplifiée** et **codée** de tout ou partie de la Terre.\n\n## 2. Les éléments obligatoires : TOLES\n\n- **T**itre : le sujet, le lieu, la date\n- **O**rientation : flèche du **nord**\n- **L**égende : explication des signes\n- **É**chelle\n- **S**ource\n\nEt souvent les **coordonnées** : latitude, longitude. Le Togo s'étend à peu près de 6° à 11° de latitude nord et de 0° à 2° de longitude est.\n\n## 3. L'échelle\n\nRapport entre la distance sur la carte et la distance **réelle**.\n\n- **numérique** : 1/100 000 signifie que 1 cm représente 100 000 cm, soit **1 km**\n- **graphique** : un segment gradué\n\n**Grande échelle** (1/5 000) : petit espace, beaucoup de détails. **Petite échelle** (1/5 000 000) : grand espace, peu de détails.\n\n**Calcul** : à 1/500 000, 8 cm valent 8 × 5 km = **40 km**.\n\n![Carte du Togo avec ses éléments](/cours/geographie-2nde/togo.svg)\n\n## 4. Les types de cartes\n\n- **topographique** : relief, routes, villages\n- **thématique** : un sujet (pluies, densités, cultures)\n- **politique** ou administrative\n- **historique**, touristique, marine\n\n## 5. Lire une carte\n\n1. **présenter** : titre, type, source, date\n2. **décrire** : du général au particulier\n3. **expliquer** avec ses connaissances\n4. **critiquer** : date ancienne ? choix des couleurs ? données manquantes ?\n\n## À retenir\n\n- TOLES : titre, orientation, légende, échelle, source.\n- Grande échelle, petit espace ; petite échelle, grand espace.",
+      "exercises": [
+        {
+          "title": "Convertir",
+          "statement": "À combien de kilomètres correspond 1 cm pour : 1/100 000 ; 1/250 000 ; 1/1 000 000 ?",
+          "hint": "1 km = 100 000 cm.",
+          "solution": "1 km ; 2,5 km ; 10 km.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "a) À 1/200 000, deux villages sont à 6,5 cm. Distance réelle ? b) 45 km réels : combien de centimètres à 1/500 000 ?",
+          "hint": "1 cm = 2 km ; 1 cm = 5 km.",
+          "solution": "a) 6,5 × 2 = 13 km. b) 45 ÷ 5 = 9 cm.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trouver l'échelle",
+          "statement": "Lomé et Atakpamé sont à environ 160 km. Sur une carte, elles sont à 8 cm. Quelle est l'échelle ? Est-elle grande ou petite par rapport à un plan de ville au 1/10 000 ?",
+          "hint": "Kilomètres par centimètre, puis centimètres.",
+          "solution": "160 ÷ 8 = 20 km par cm, soit 2 000 000 cm : 1/2 000 000. C'est une petite échelle comparée au 1/10 000.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le croquis de géographie",
+      "theme": "Introduction à la géographie",
+      "summary": "Construire une carte simple qui démontre.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn bon croquis se lit en dix secondes. Un mauvais ressemble à un coloriage. La différence ? La **légende**, pensée **avant** les couleurs.\n\n## 1. Carte, croquis, schéma\n\n- **carte** : précise, faite par un spécialiste\n- **croquis** : simplifié, sur un **fond** donné ; il répond à un sujet\n- **schéma** : très simplifié ; il montre une idée, sans respecter les distances\n\n## 2. Le langage : trois figurés\n\n- **ponctuels** : ville, port, usine, mine (cercle, carré, triangle)\n- **linéaires** : route, fleuve, frontière, flux (trait, flèche)\n- **de surface** : région, relief, densité (couleurs, hachures)\n\n**Variables** : la **taille** montre l'importance ; l'**intensité** de la couleur montre un ordre (clair, peu ; foncé, beaucoup) ; la **forme** montre la nature.\n\n**Couleurs habituelles** : bleu pour l'eau, vert pour la végétation, brun pour le relief, rouge pour ce qui est fort ou urbain.\n\n## 3. Les étapes\n\n1. analyser le **sujet**\n2. choisir **8 à 12** informations\n3. construire la **légende organisée** en 2 ou 3 parties titrées\n4. dessiner : surfaces, puis lignes, puis points\n5. écrire les **noms**, à l'horizontale ; mer en bleu\n6. **titre**, orientation, échelle, cadre\n\n## 4. Exemple de légende\n\n*Sujet : l'organisation de l'espace togolais*\n\n- **I. Un pays étiré** : océan, frontières, chaîne de l'Atakora et monts du Togo\n- **II. Un axe majeur** : route nationale 1, port, capitale\n- **III. Des déséquilibres** : zone littorale très peuplée, zones peu denses, villes relais (Atakpamé, Sokodé, Kara, Dapaong)\n\n## 5. Du texte au croquis\n\nSouligne dans le texte les **lieux**, les **activités** et les **liens** : ils deviennent points, surfaces et lignes.\n\n## À retenir\n\n- Points, lignes, surfaces.\n- La légende est un **plan** : elle organise les idées.",
+      "exercises": [
+        {
+          "title": "Quel figuré ?",
+          "statement": "Un port ; une zone cotonnière ; une route ; un flux de marchandises ; une ville.",
+          "hint": "Point, ligne, surface.",
+          "solution": "Port et ville : ponctuels. Zone cotonnière : surface. Route et flux : linéaires (la flèche pour le flux).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger",
+          "statement": "Un élève colorie les densités : 200 hab./km² en jaune pâle, 100 en rouge, 20 en violet foncé. Où est l'erreur ? Propose mieux.",
+          "hint": "Une couleur, trois intensités.",
+          "solution": "Les couleurs ne montrent pas l'ordre et la plus forte densité est la plus claire. Il faut un dégradé : 20 clair, 100 moyen, 200 foncé, dans une même famille de couleurs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Construire",
+          "statement": "À partir de ce texte, réalise une légende organisée puis un croquis : « Lomé, capitale et port, concentre les industries. La nationale 1 la relie au nord, en passant par Atakpamé, Sokodé et Kara. Le phosphate est exploité à Hahotoé. Les Savanes, au nord, sont moins équipées. »",
+          "hint": "Trois parties : pôle, axe, marges.",
+          "solution": "I. Un pôle : Lomé (gros carré rouge), port (ancre), industries. II. Un axe : RN1 (trait épais), villes relais (cercles). III. Ressources et marges : Hahotoé (triangle), Savanes (surface claire). Ajouter titre, nord, échelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Méthode : traiter des données et commenter un document",
+      "theme": "Introduction à la géographie",
+      "summary": "Du texte au tableau, du tableau au graphique.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« En 2022, le Grand Lomé comptait 2 188 376 habitants, les Savanes 1 143 520… » Au bout de six chiffres, tu es perdu. Range-les : tout devient clair.\n\n## 1. Du texte au tableau\n\n1. repérer **de quoi** l'on parle (les lignes)\n2. repérer **ce que l'on mesure** (les colonnes)\n3. donner un **titre**, les **unités**, la **source**\n\n**Exemple** (recensement de 2022, INSEED)\n\n- Grand Lomé : 2 188 376 habitants, soit 27,0 %\n- Maritime (sans Grand Lomé) : 1 346 615, soit 16,6 %\n- Plateaux : 1 635 946, soit 20,2 %\n- Centrale : 795 529, soit 9,8 %\n- Kara : 985 512, soit 12,2 %\n- Savanes : 1 143 520, soit 14,1 %\n- **Togo : 8 095 498**\n\n*Pourcentage = partie ÷ total × 100.*\n\n## 2. Choisir un graphique\n\n- **évolution** dans le temps : **courbe**\n- **comparaison** : **barres**\n- **parts** d'un tout : **secteurs** (1 % = 3,6°)\n\n![Population des régions du Togo en 2022](/cours/geographie-2nde/regions.svg)\n\n## 3. Commenter\n\n1. **présenter** : nature, titre, source, date, unité\n2. **décrire** : tendance générale, maximum, minimum, **chiffres** à l'appui\n3. **expliquer**\n4. **conclure**, limites\n\n**Exemple de commentaire**\n\n> Ce diagramme en barres, établi d'après le recensement de 2022, présente la population des régions du Togo. Elle est très inégalement répartie : le Grand Lomé compte 2,2 millions d'habitants, près de trois fois plus que la Centrale. Ce poids s'explique par les fonctions de capitale, le port et les emplois. Il faudrait connaître les superficies pour comparer les densités.\n\n## 4. Commentaire dirigé : conseils\n\nRépondre par des **phrases** ; citer le document ; ne pas tout recopier ; distinguer *augmenter de* et *augmenter à*.\n\n## À retenir\n\n- Courbe : temps. Barres : comparaison. Secteurs : parts.\n- Pas de description sans chiffre, pas de chiffre sans unité.",
+      "exercises": [
+        {
+          "title": "Quel graphique ?",
+          "statement": "a) La population de Lomé de 1960 à 2022 ; b) la part des cultures dans un village ; c) la production de cinq pays.",
+          "hint": "Temps, parts, comparaison.",
+          "solution": "a) Courbe ; b) secteurs ; c) barres.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "En 2022, 3 473 792 Togolais sur 8 095 498 vivent en ville. Calcule le taux d'urbanisation et l'angle du secteur.",
+          "hint": "Partie sur total ; multiplier par 3,6.",
+          "solution": "3 473 792 ÷ 8 095 498 × 100 ≈ 42,9 %. Angle : 42,9 × 3,6 ≈ 154°.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Du texte au tableau",
+          "statement": "« Fin juin 2026, l'accès à l'électricité atteint 77 % au Togo. Il est de 48 % dans les Savanes, 61 % dans les Plateaux, 67 % dans la Centrale et 70 % dans la Kara. » Fais un tableau, choisis un graphique, commente en huit lignes.",
+          "hint": "Compare à la moyenne nationale.",
+          "solution": "Tableau à deux colonnes : espace, taux en %, avec titre et date. Diagramme en barres, moyenne en trait. Commentaire : les quatre régions citées sont sous la moyenne ; celle-ci est donc tirée vers le haut par le sud (Grand Lomé, Maritime) ; les Savanes sont les moins servies ; causes : distance, dispersion de l'habitat, insécurité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Aménager le territoire : définition, échelles, acteurs",
+      "theme": "L'aménagement du territoire",
+      "summary": "Mieux répartir les hommes et les activités.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nOn peut construire un hôpital. Où ? À Lomé, où vit le plus de monde ? À Dapaong, où il manque le plus ? Aménager, c'est **choisir**.\n\n## 1. Définition\n\nL'**aménagement du territoire** est l'action volontaire, menée par la puissance publique et ses partenaires, pour **organiser** l'espace et **répartir** au mieux populations, activités et équipements.\n\n## 2. Pourquoi ?\n\n- réduire les **déséquilibres** : littoral et intérieur, villes et campagnes\n- valoriser les **ressources**\n- protéger l'**environnement**\n- renforcer l'**unité** nationale\n\n## 3. Les échelles\n\n- **supranationale** : corridor Lomé-Ouagadougou, autoroute Abidjan-Lagos, projets de l'**UEMOA** et de la **CEDEAO**\n- **nationale** : route nationale 1, plan national\n- **régionale** : pôle de développement de la **Kara**\n- **locale** : marché, école, plan d'une commune\n\n## 4. Les types\n\nAménagement **rural**, **urbain**, **industriel**, **touristique**, hydraulique, de transports, littoral.\n\n## 5. Les acteurs\n\n- **publics** : État (ministères), **régions**, **communes** (117 au Togo), sociétés d'État\n- **privés** : entreprises, banques, promoteurs, ONG\n- **internationaux** : Banque mondiale, **BOAD**, Union européenne, Chine…\n- **citoyens** : comités de développement (**CVD**, **CDQ**), chefs, associations\n\nLe **partenariat public-privé** associe État et entreprises.\n\n## 6. Quand les acteurs ne s'entendent pas\n\nL'entreprise vise le bénéfice, l'État l'intérêt général, l'habitant sa terre. L'aménagement est aussi une **négociation**.\n\n## À retenir\n\n- Organiser l'espace pour l'équilibre et le développement.\n- Quatre échelles, des acteurs publics, privés, internationaux et citoyens.",
+      "exercises": [
+        {
+          "title": "Quelle échelle ?",
+          "statement": "a) Une borne-fontaine ; b) l'autoroute Abidjan-Lagos ; c) la RN1 ; d) l'agropole de la Kara.",
+          "hint": "Du village à la sous-région.",
+          "solution": "a) Locale ; b) supranationale ; c) nationale ; d) régionale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Qui veut quoi ?",
+          "statement": "Un barrage est projeté. Donne l'intérêt et la crainte de : l'État, une entreprise d'électricité, un pêcheur, un agriculteur dont le champ sera inondé.",
+          "hint": "Gain, perte.",
+          "solution": "État : énergie, développement ; crainte du coût et des conflits. Entreprise : bénéfices ; risque financier. Pêcheur : lac poissonneux ; changement du fleuve. Agriculteur : irrigation possible ; perte de sa terre, crainte d'une faible indemnité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Choisir",
+          "statement": "Tu disposes d'un seul budget : un hôpital à Lomé ou à Dapaong. Défends ton choix en une page avec des critères géographiques.",
+          "hint": "Population, distance, équipement existant, effets.",
+          "solution": "On attend une grille de critères (besoins, population desservie, distance, équipement existant, effet d'entraînement, sécurité) et un choix cohérent, avec une mesure de compensation pour l'autre ville.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Les étapes et les enjeux d'un aménagement",
+      "theme": "L'aménagement du territoire",
+      "summary": "Du diagnostic à l'évaluation.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn marché tout neuf, avec toitures et boutiques. Vide. Les vendeuses sont restées au bord de la route. Qu'a-t-on oublié ?\n\n## 1. Les étapes\n\n![Les étapes d'un aménagement](/cours/geographie-2nde/etapes.svg)\n\n1. **bilan-diagnostic** : besoins, atouts, contraintes ; enquête auprès des habitants\n2. **définition** des objectifs\n3. **conception** : plans, étude d'**impact** environnemental et social\n4. **concertation** : débat, modifications\n5. **financement**\n6. **réalisation** : appel d'offres, travaux, contrôle\n7. **gestion** et entretien\n8. **évaluation** : résultats comparés aux objectifs\n\n## 2. Les enjeux\n\n- **économiques** : emplois, transports moins chers, attrait des investisseurs\n- **sociaux** : accès aux services, égalité ; mais expropriations, déplacements\n- **environnementaux** : ressources, déchets, biodiversité, climat\n- **politiques** : unité, décentralisation, sécurité\n\n## 3. Le développement durable\n\nRépondre aux besoins du **présent** sans compromettre ceux des **générations futures** (rapport **Brundtland**, 1987). Trois piliers : **économie, société, environnement**.\n\n## 4. Étude d'un cas : pourquoi le marché est vide\n\n- diagnostic incomplet : on n'a pas demandé aux **vendeuses**\n- trop loin de la route, donc des clients\n- taxes trop élevées\n\n**Leçon** : la concertation coûte moins cher que l'échec.\n\n## À retenir\n\n- Diagnostic, conception, concertation, réalisation, évaluation.\n- Rentable, juste, propre : les trois tests d'un bon projet.",
+      "exercises": [
+        {
+          "title": "Remettre en ordre",
+          "statement": "Travaux, évaluation, diagnostic, étude d'impact, entretien.",
+          "hint": "Avant, pendant, après.",
+          "solution": "Diagnostic, étude d'impact, travaux, entretien, évaluation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Classer",
+          "statement": "Enjeu économique, social ou environnemental ? a) créer 200 emplois ; b) couper une forêt ; c) déplacer 50 familles ; d) réduire le temps de transport des récoltes.",
+          "hint": "Certains en touchent deux.",
+          "solution": "a) Économique (et social) ; b) environnemental ; c) social ; d) économique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Monter un projet",
+          "statement": "Propose un aménagement pour ton quartier : fiche d'une page avec diagnostic, objectif, acteurs, étapes, enjeux et moyen d'évaluer.",
+          "hint": "Petit et précis.",
+          "solution": "On vérifie : besoin constaté et chiffré ; objectif mesurable ; acteurs nommés ; étapes ordonnées ; au moins un risque prévu ; indicateur d'évaluation (nombre d'utilisateurs, temps gagné).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "L'aménagement rural au Togo",
+      "theme": "L'aménagement du territoire",
+      "summary": "Terres communautaires, périmètres planifiés.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nD'un côté du chemin, des buttes d'igname, du maïs et du niébé mêlés. De l'autre, des rizières rectangulaires, des canaux, des pancartes. Deux façons d'aménager la même plaine.\n\n## 1. L'espace rural\n\nEn 2022, **57 %** des Togolais, 4,6 millions, vivent à la campagne. L'agriculture occupe environ 40 % de la main-d'œuvre selon l'OCDE.\n\n## 2. Un dualisme\n\n**L'aménagement communautaire** : fait par les paysans.\n\n- champs autour des cases, champs de brousse, **jachère**\n- **terrasses** en pays kabyè ; bois sacrés, mares, pistes\n- terres **coutumières** ; entraide\n- *atouts* : adapté, peu coûteux, solidaire ; *limites* : petites parcelles, faibles rendements, peu de sécurité juridique\n\n**L'aménagement planifié** : décidé par l'État ou des sociétés.\n\n- périmètres irrigués de la **vallée du Zio** (Mission-Tové), de l'Oti\n- **FED-Kara** : installation de paysans sur de nouvelles terres, dans les années 1970-1980\n- **ZAAP** : zones d'aménagement agricole planifiées ; **agropoles**\n- barrages, pistes, forages ; parcs nationaux\n- *atouts* : rendements, équipement ; *limites* : coût, dépendance, populations parfois peu consultées\n\n## 3. Les difficultés\n\n- **insécurité foncière** : terres vendues deux fois, héritages contestés\n- **accaparement** : achat de grandes surfaces par des citadins ou des sociétés\n- **agriculteurs et éleveurs** : couloirs de transhumance occupés, champs piétinés\n- femmes et jeunes ont moins accès à la terre\n- sols fatigués, pluies irrégulières, enclavement\n\n## 4. Des réponses\n\n**Code foncier et domanial** (juin 2018), écrits et titres ; commissions locales ; couloirs balisés, comités de **transhumance** ; intrants, crédit ; **agroforesterie** ; pistes.\n\n## À retenir\n\n- Communautaire et planifié : deux logiques à **associer**.\n- La terre est le premier enjeu : sans sécurité foncière, pas d'investissement.",
+      "exercises": [
+        {
+          "title": "Communautaire ou planifié ?",
+          "statement": "a) Terrasses kabyè ; b) ZAAP ; c) bois sacré ; d) canal d'irrigation du Zio.",
+          "hint": "Qui décide ?",
+          "solution": "Communautaire : a), c). Planifié : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi un paysan sans titre foncier plante-t-il rarement des arbres ?",
+          "hint": "Temps, risque.",
+          "solution": "Un arbre rapporte après des années. S'il peut perdre la terre entre-temps, il ne prend pas ce risque ; de plus, planter est parfois interprété comme une revendication de propriété. La sécurité foncière favorise donc l'investissement durable.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Régler un conflit",
+          "statement": "Un troupeau a détruit un champ de maïs. Rédige le compte rendu d'une réunion de conciliation : faits, arguments des deux parties, solution immédiate, solution durable.",
+          "hint": "Écouter les deux.",
+          "solution": "Faits constatés et dégâts évalués ; éleveur : couloir labouré, animaux assoiffés ; agriculteur : récolte perdue. Immédiat : indemnité. Durable : couloir rebalisé, point d'eau, calendrier, comité mixte. Ton neutre, sans accuser une ethnie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Les villes durables au Togo",
+      "theme": "L'aménagement du territoire",
+      "summary": "Loger, transporter, respirer.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSaison des pluies à Lomé : des rues deviennent des rivières. En 1960, la ville avait moins de 100 000 habitants. L'agglomération en compte aujourd'hui plus de deux millions.\n\n## 1. Une ville durable\n\nVille qui offre à **tous** un cadre de vie digne, consomme **peu** de ressources, limite ses déchets et résiste aux risques.\n\n## 2. Les principes\n\n- **logement** décent et accessible\n- **transports** collectifs, marche, vélo\n- **eau**, assainissement, gestion des **déchets**\n- **espaces verts**, bâtiments adaptés au climat\n- **énergies** propres\n- **participation** des habitants, sécurité, mixité sociale\n\n## 3. Des villes togolaises\n\nEn 2022, **43 %** des Togolais sont citadins. Le Grand Lomé réunit à lui seul près de deux citadins sur trois ; suivent **Sokodé**, **Kara**, **Atakpamé**, **Kpalimé**, **Dapaong**, Tsévié : c'est la **macrocéphalie**.\n\n**Des actions** : bassins de rétention et parc à **Lomé**, centre d'enfouissement d'**Aképé** (2018), rénovation de rues, lampadaires solaires, lignes de bus de la **SOTRAL**, motos électriques, collecte dans les quartiers.\n\n## 4. Les défis\n\n- étalement : la ville avance plus vite que les réseaux\n- **inondations** dans les zones basses\n- transport dominé par les **taxis-motos** : pratique, emploi, mais accidents et fumées\n- ordures, eaux usées ; bruit\n- terrains chers, constructions sans permis\n- moyens des communes limités\n\n## 5. Des solutions\n\nPlanifier **avant** de construire (**SDAU**, plans d'urbanisme), renforcer les villes **secondaires**, densifier, protéger les bas-fonds, trier et composter, faire vivre les CDQ.\n\n## À retenir\n\n- Durable : vivable pour tous, économe, résistante.\n- Développer Kara ou Dapaong, c'est aussi soulager Lomé.",
+      "exercises": [
+        {
+          "title": "Durable ou non ?",
+          "statement": "a) Construire dans une zone inondable ; b) bus en commun ; c) brûler les ordures ; d) planter des arbres d'alignement.",
+          "hint": "Quel effet dans dix ans ?",
+          "solution": "Durables : b), d). Non durables : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "En 2022, le Grand Lomé compte 2 188 376 habitants et la population urbaine 3 473 792. Quelle part des citadins y vit ? Que montre ce résultat ?",
+          "hint": "Hypothèse simple : tout le Grand Lomé est urbain.",
+          "solution": "2 188 376 ÷ 3 473 792 ≈ 63 %. Près de deux citadins sur trois : réseau urbain très déséquilibré, dominé par une seule ville. (Si une petite partie du Grand Lomé est rurale, la part est un peu plus faible.)",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Agir",
+          "statement": "Choisis un problème urbain et propose un plan sur cinq ans : diagnostic, trois actions, acteurs, coût ou moyens, résultat attendu.",
+          "hint": "Commence par les causes.",
+          "solution": "Exemple, inondations : caniveaux bouchés, bas-fonds bâtis. Actions : curage et collecte, bassins, interdiction de construire et relogement. Acteurs : commune, État, CDQ, habitants. Indicateur : nombre de ménages inondés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "L'atmosphère : structure et importance",
+      "theme": "Ressources et climat",
+      "summary": "La couverture invisible.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nSi la Terre était une orange, l'air respirable serait moins épais que sa peau. Et tout ce qui vit en dépend.\n\n## 1. Définition\n\nL'**atmosphère** est l'enveloppe gazeuse qui entoure la Terre, retenue par la **gravité**.\n\n## 2. Les couches\n\n![Les couches de l'atmosphère](/cours/geographie-2nde/atmosphere.svg)\n\n- **troposphère** (0 à 12 km environ ; jusqu'à 16-18 km à l'équateur) : l'air, les nuages, la pluie ; la température **baisse** d'environ 6,5 °C par kilomètre\n- **stratosphère** (jusqu'à 50 km) : elle contient la **couche d'ozone** ; la température remonte\n- **mésosphère** (jusqu'à 85 km) : très froide ; les météores y brûlent\n- **thermosphère**, puis **exosphère**\n\n## 3. La composition\n\nAir **sec** : **azote** 78 %, **oxygène** 21 %, argon 0,9 %, **dioxyde de carbone** environ 0,04 %, autres gaz. S'y ajoutent la **vapeur d'eau**, en quantité variable, et des poussières.\n\nLes plus rares comptent beaucoup : ozone, CO₂, vapeur d'eau.\n\n## 4. Son importance\n\n- **respirer** ; photosynthèse\n- **filtrer** les ultraviolets\n- **garder la chaleur** : sans effet de serre naturel, il ferait environ **−18 °C** en moyenne au lieu de **+15 °C**\n- **transporter** l'eau et la chaleur : climats, vents, pluies\n- brûler les météorites ; porter les sons, les avions ; fournir de l'énergie (vent)\n\n## À retenir\n\n- Troposphère : le temps qu'il fait. Stratosphère : l'ozone.\n- Azote 78 %, oxygène 21 %, CO₂ 0,04 %.",
+      "exercises": [
+        {
+          "title": "Quelle couche ?",
+          "statement": "a) Les nuages ; b) l'ozone ; c) les étoiles filantes ; d) l'avion de ligne, vers 11 km.",
+          "hint": "Altitudes.",
+          "solution": "a) Troposphère ; b) stratosphère ; c) mésosphère ; d) haut de la troposphère ou bas de la stratosphère.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Il fait 28 °C à Kpalimé, à 250 m. Quelle température au mont Agou, à 986 m, avec −6,5 °C par km ?",
+          "hint": "Différence d'altitude en km.",
+          "solution": "986 − 250 = 736 m = 0,736 km ; 0,736 × 6,5 ≈ 4,8 °C ; 28 − 4,8 ≈ 23 °C.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« L'effet de serre est mauvais. » Corrige cette phrase en dix lignes.",
+          "hint": "Naturel, renforcé.",
+          "solution": "L'effet de serre naturel est indispensable : sans lui, la Terre serait glacée. Ce qui pose problème, c'est son renforcement par les gaz que rejettent les activités humaines, qui réchauffe le climat trop vite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Ménager l'atmosphère : lutter contre la pollution",
+      "theme": "Ressources et climat",
+      "summary": "Causes, effets, solutions.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nCarrefour, 7 heures du matin. Des centaines de motos, une fumée bleue. Tu mets ta main devant la bouche. Elle n'arrête presque rien.\n\n## 1. La pollution atmosphérique\n\nPrésence dans l'air de substances **nocives** pour la santé ou l'environnement.\n\n- **naturelle** : volcans, poussières de l'**harmattan**\n- **humaine** : véhicules, usines, centrales, **feux de brousse**, brûlage d'ordures, cuisson au bois et au charbon, certains engrais\n\n## 2. Ses conséquences\n\n- **santé** : asthme, infections, maladies du cœur. L'Organisation mondiale de la santé l'associe à environ **7 millions** de décès prématurés par an dans le monde\n- **environnement** : pluies acides, baisse des récoltes, visibilité\n- **ozone** : amincie par les **CFC** ; le **protocole de Montréal** (1987) a permis un début de rétablissement\n- **climat** : gaz à effet de serre\n\n## 3. L'air des maisons\n\nLa fumée de cuisine touche surtout les **femmes** et les **enfants**. Solutions : **foyers améliorés**, gaz, aération, cuisine séparée.\n\n## 4. Protéger et résister\n\n- **réduire** : contrôle technique, carburant propre, transports collectifs, filtres, énergies propres\n- **interdire** le brûlage des plastiques ; limiter les feux de brousse\n- **reboiser** : l'arbre retient poussières et CO₂. Le Togo a annoncé **un milliard d'arbres** entre 2021 et 2030\n- **mesurer** la qualité de l'air et informer\n- **conventions** internationales\n\n**Résilience** : capacité d'une société à **supporter** un choc et à s'en remettre.\n\n## 5. À ta portée\n\nMarcher pour les petits trajets, ne pas brûler les ordures, entretenir sa moto, planter et **arroser**.\n\n## À retenir\n\n- Motos, feux, déchets, cuisson : des sources proches de nous.\n- L'ozone montre qu'un accord mondial peut réussir.",
+      "exercises": [
+        {
+          "title": "Naturel ou humain ?",
+          "statement": "Harmattan, pots d'échappement, volcan, brûlage de pneus.",
+          "hint": "Avec ou sans l'homme.",
+          "solution": "Naturels : harmattan, volcan. Humains : pots d'échappement, pneus.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Causes et remèdes",
+          "statement": "Pour chacun, une conséquence et une solution : fumée de cuisine ; motos anciennes ; feux de brousse.",
+          "hint": "Santé, environnement.",
+          "solution": "Cuisine : maladies respiratoires ; foyer amélioré, gaz. Motos : particules, bruit ; contrôle, moteurs électriques. Feux : sols nus, animaux tués, fumée ; feux précoces encadrés, sensibilisation.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation courte",
+          "statement": "« La protection de l'atmosphère : affaire des États ou des citoyens ? » Une page.",
+          "hint": "Complémentarité.",
+          "solution": "États : lois, accords (Montréal), transports, énergie. Citoyens : gestes, pression, choix. Limite : un geste isolé ne suffit pas si l'on n'a pas d'alternative ; une loi ne vaut que si elle est appliquée. Conclusion : responsabilités partagées, mais inégales selon les moyens.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Les changements climatiques : causes et manifestations",
+      "theme": "Ressources et climat",
+      "summary": "Une planète qui se réchauffe.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Avant, on semait à telle date. Maintenant, on ne sait plus. » Combien de fois as-tu entendu un ancien le dire ?\n\n## 1. Temps et climat\n\n- **temps** : état de l'atmosphère, ici et **maintenant**\n- **climat** : moyennes sur **30 ans** au moins\n\nUn jour froid ne contredit donc pas le réchauffement.\n\n**Changement climatique** : modification durable du climat. Depuis le XIXe siècle, la température moyenne a augmenté d'environ **1,1 °C** (GIEC, 2021) et continue de monter ; l'année 2024 a dépassé de 1,5 °C le niveau préindustriel.\n\n## 2. Les causes\n\n**Naturelles** : variations du Soleil et de l'orbite, volcans. Elles n'expliquent pas la rapidité actuelle.\n\n**Humaines** : renforcement de l'**effet de serre**.\n\n![L'effet de serre](/cours/geographie-2nde/serre.svg)\n\n- **dioxyde de carbone** : pétrole, charbon, gaz, déforestation\n- **méthane** : élevage, rizières, décharges\n- **protoxyde d'azote** : engrais\n\nLe **GIEC**, groupe d'experts de l'ONU, juge l'influence humaine **sans équivoque**.\n\n## 3. Les manifestations\n\n- hausse des **températures**, canicules\n- fonte des glaces, **montée des mers** (environ 20 cm depuis 1900)\n- pluies plus irrégulières et plus violentes ; **sécheresses**, **inondations**\n- océans plus acides ; déplacement d'espèces\n\n## 4. Une injustice\n\nL'Afrique entière émet environ **4 %** du CO₂ mondial, et le Togo une part infime. Pourtant, elle subit fortement les effets : dépendance à la pluie, moyens limités. C'est la **justice climatique**.\n\n## À retenir\n\n- Le climat se juge sur trente ans.\n- CO₂, méthane : l'effet de serre renforcé par l'homme.",
+      "exercises": [
+        {
+          "title": "Temps ou climat ?",
+          "statement": "a) Il pleut ce matin ; b) il tombe en moyenne 900 mm par an ; c) hier, il a fait 36 °C ; d) la petite saison sèche se situe en août.",
+          "hint": "Un moment ou une moyenne ?",
+          "solution": "Temps : a), c). Climat : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chaîne",
+          "statement": "Remets dans l'ordre : montée des eaux, combustion du pétrole, chaleur retenue, rejet de CO₂, fonte des glaces.",
+          "hint": "De la cause à l'effet.",
+          "solution": "Combustion du pétrole, rejet de CO₂, chaleur retenue, fonte des glaces, montée des eaux (à laquelle s'ajoute la dilatation de l'eau chaude).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Répondre",
+          "statement": "Un ami dit : « Le climat a toujours changé, l'homme n'y est pour rien. » Réponds en quinze lignes.",
+          "hint": "Vitesse, preuves.",
+          "solution": "Le climat a changé dans le passé, mais lentement et pour des causes connues. L'actuel réchauffement est très rapide, suit la hausse du CO₂ mesurée, et les causes naturelles seules ne l'expliquent pas. Le GIEC synthétise des milliers d'études. Ton respectueux ; distinguer opinion et résultat scientifique.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Les changements climatiques au Togo : impacts et réponses",
+      "theme": "Ressources et climat",
+      "summary": "Atténuer, s'adapter.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nÀ **Agbodrafo** ou à **Gbodjomé**, des anciens montrent la mer du doigt : « L'école était là-bas. »\n\n## 1. Les impacts\n\n- **agriculture** : pluies décalées, sécheresses, récoltes en baisse ; insécurité alimentaire\n- **eau** : puits taris au nord, eau salée près de la côte\n- **littoral** : montée de la mer, qui s'ajoute à l'érosion\n- **villes** : inondations à Lomé\n- **santé** : paludisme, choléra après les crues, chaleur\n- **société** : pertes, migrations, conflits pour l'eau et le pâturage\n\n## 2. Atténuer\n\n**Atténuation** : agir sur les **causes**, réduire les émissions.\n\n- énergie **solaire** (centrale de **Blitta**, 70 MW, 2021), foyers améliorés\n- **reboisement** ; lutte contre les feux\n- transports propres\n\n## 3. S'adapter\n\n**Adaptation** : réduire les **effets**.\n\n- semences à **cycle court**, zaï, paillage, irrigation, agroforesterie\n- **météo** diffusée par radio et téléphone ; alerte aux crues\n- digues, **épis**, drainage ; ne plus bâtir dans les bas-fonds\n- assurance agricole, réserves de grains\n\n## 4. Une action mondiale\n\n- **Rio** (1992), **Kyoto** (1997), **accord de Paris** (2015) : rester **nettement sous 2 °C**, si possible 1,5 °C\n- **COP** chaque année ; engagements nationaux (**CDN**)\n- argent promis aux pays pauvres, souvent en retard\n\n## 5. Comment choisir ?\n\nPlanter des arbres fait souvent **les deux** : atténuer et adapter. À condition de choisir l'espèce, le lieu, et de suivre les plants.\n\n## À retenir\n\n- Atténuer : les causes. S'adapter : les effets.\n- Au Togo, l'adaptation est l'urgence ; l'atténuation, une contribution.",
+      "exercises": [
+        {
+          "title": "Atténuer ou s'adapter ?",
+          "statement": "a) Panneau solaire ; b) semence à cycle court ; c) digue ; d) moins de feux de brousse.",
+          "hint": "Cause ou effet ?",
+          "solution": "Atténuation : a), d). Adaptation : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer un effet en chaîne",
+          "statement": "Montre comment des pluies tardives peuvent finir par augmenter la population de Lomé.",
+          "hint": "Récolte, revenu, départ.",
+          "solution": "Pluies tardives, semis ratés, mauvaise récolte, revenus en baisse, dettes, départ des jeunes vers la ville : c'est l'exode climatique, qui aggrave les problèmes urbains.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller une commune",
+          "statement": "Rédige pour une commune côtière ou des Savanes un plan d'adaptation : trois risques, trois réponses, acteurs, ordre de priorité justifié.",
+          "hint": "Du plus grave au moins grave, du faisable au coûteux.",
+          "solution": "On vérifie : risques propres au lieu ; réponses réalistes ; priorité justifiée par la gravité et le coût ; participation des habitants ; indicateur de suivi.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "L'énergie : sources et enjeux",
+      "theme": "Ressources et climat",
+      "summary": "Produire, distribuer, choisir.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nCoupure. Le congélateur de la vendeuse de glace s'arrête, le soudeur pose son poste, l'élève allume sa torche. L'énergie, on y pense quand elle manque.\n\n## 1. Classer les énergies\n\n- **non renouvelables** : pétrole, gaz, charbon, **uranium**. Stocks limités\n- **renouvelables** : soleil, vent, eau, chaleur de la Terre, **biomasse** (si l'on replante)\n\n**Primaire** : telle qu'on la trouve. **Secondaire** : transformée, comme l'**électricité**.\n\n## 2. Dans le monde\n\nEnviron **quatre cinquièmes** de l'énergie consommée viennent encore des énergies fossiles. Production inégalement répartie : Moyen-Orient, Russie, États-Unis, Chine. Des centaines de millions d'Africains n'ont pas l'électricité.\n\n## 3. Au Togo\n\n- **bois** et **charbon de bois** : la plus grande part de l'énergie des ménages\n- **produits pétroliers** : importés\n- **électricité** : production de 2024, d'après les chiffres du secteur\n  - ContourGlobal (Lomé) 47,7 % ; **Kékéli** 39,5 % ; **Blitta** 10,8 % ; Nangbéto 1,6 %\n- **importations** : 46,7 % de l'approvisionnement, surtout du **Nigeria** et du **Ghana**\n\n**Accès** : 45,6 % de la population en 2019, 77,2 % fin juin **2026** ; 48 % seulement dans les Savanes.\n\n![Accès à l'électricité au Togo, juin 2026](/cours/geographie-2nde/elec.svg)\n\n## 4. Les enjeux\n\n- **économiques** : sans courant, pas d'industrie ; facture des importations ; délestages de 2026 quand les voisins livrent moins\n- **sociaux** : études le soir, santé, sécurité\n- **environnementaux** : déforestation, CO₂, inondation de terres par les barrages\n- **géopolitiques** : dépendance, tensions pour le pétrole\n\n## 5. Quel avenir ?\n\n**Mélanger** les sources (*mix énergétique*), développer le solaire et les kits individuels, économiser, moderniser les réseaux, coopérer dans la sous-région (barrages, gazoduc ouest-africain).\n\n## À retenir\n\n- Près de la moitié de l'électricité du Togo est importée.\n- L'enjeu : pour **tous**, à bon prix, sans détruire.",
+      "exercises": [
+        {
+          "title": "Renouvelable ?",
+          "statement": "Pétrole, soleil, uranium, vent, gaz, eau des barrages.",
+          "hint": "Se reconstitue-t-elle vite ?",
+          "solution": "Renouvelables : soleil, vent, eau. Non renouvelables : pétrole, uranium, gaz.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire des chiffres",
+          "statement": "Avec les données du cours : a) quelle part de la production de 2024 est renouvelable ? b) De combien de points l'accès a-t-il progressé entre 2019 et juin 2026 ?",
+          "hint": "Blitta et Nangbéto.",
+          "solution": "a) 10,8 + 1,6 = 12,4 %. b) 77,2 − 45,6 = 31,6 points.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Conseiller",
+          "statement": "Un village isolé de 800 habitants n'a pas d'électricité. Réseau national, groupe électrogène ou mini-centrale solaire ? Compare et choisis.",
+          "hint": "Coût, entretien, usage, durée.",
+          "solution": "Réseau : puissant mais coûteux si le village est loin. Groupe : rapide, mais carburant cher et polluant. Solaire : propre, coût initial, batteries à remplacer, technicien à former. Choix souvent solaire pour un village éloigné, avec caisse d'entretien ; réseau si la ligne passe à proximité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "L'eau potable : accès, enjeux, gestion",
+      "theme": "Ressources et climat",
+      "summary": "Une ressource vitale à partager.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn sachet d'eau vide, puis deux, puis mille dans le caniveau. L'eau qui protège la santé peut-elle abîmer la ville ?\n\n## 1. Définitions\n\n- **eau potable** : eau que l'on peut boire sans danger pour la santé\n- **eau douce** : environ **2,5 %** de l'eau de la Terre, dont l'essentiel est gelé ou profond\n- **stress hydrique** : moins de 1 700 m³ d'eau disponible par habitant et par an\n\n## 2. Les sources\n\n- **eaux de surface** : rivières, lacs, retenues, à **traiter**\n- **eaux souterraines** : puits, **forages**, sources\n- **pluie** recueillie en citerne\n\n## 3. Au Togo\n\n**Acteurs** : État, **TdE** (Togolaise des eaux) en ville, communes, comités de gestion des forages, ONG, vendeurs privés.\n\n**Accès** : environ 60 % en 2020, autour de 72 % en 2025, avec des écarts selon les milieux. Difficultés : pompes en panne, quartiers périphériques, saison sèche au nord, eau salée sur la côte.\n\n## 4. Les enjeux\n\n- **santé** : choléra, typhoïde, diarrhées\n- **social** : corvée d'eau des **filles** et des femmes, école manquée\n- **économique** : prix souvent plus élevé pour les plus pauvres, qui achètent au bidon\n- **environnemental** : nappes épuisées ou polluées par fosses et engrais ; déchets\n- **politique** : partage de fleuves entre pays (**Mono**, **Volta**)\n\n## 5. L'eau en sachet\n\n**Avantages** : bon marché, pratique, emplois. **Inconvénients** : qualité parfois non contrôlée, vente au soleil, **plastique** dans les caniveaux, donc inondations.\n\n**Solutions** : contrôles et étiquettes, collecte et recyclage, bornes-fontaines, gourdes.\n\n## 6. Gérer durablement\n\nRéparer les **fuites**, protéger les points d'eau, éloigner les latrines (au moins 15 m, souvent plus), faire payer un prix juste, recueillir la pluie, former des réparateurs, associer les femmes aux décisions.\n\n**Rendre l'eau sûre** : faire bouillir, filtrer, chlorer selon la notice ; récipient propre et **couvert**.\n\n## À retenir\n\n- Potable : sans danger. Une eau claire ne l'est pas toujours.\n- Un forage sans comité ni pièces de rechange devient vite un souvenir.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Une eau transparente est potable. b) Un forage donne de l'eau souterraine. c) L'eau douce représente la moitié de l'eau de la Terre. d) Couvrir la jarre protège l'eau.",
+          "hint": "Deux fausses.",
+          "solution": "a) Faux ; b) vrai ; c) faux : environ 2,5 % ; d) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Une pompe villageoise fournit 800 litres par heure, 10 heures par jour. Le village compte 500 habitants. Chacun dispose-t-il de 20 litres par jour ?",
+          "hint": "Total, puis partage.",
+          "solution": "800 × 10 = 8 000 L ; 8 000 ÷ 500 = 16 L. Non : il manque 4 L par personne, soit 2 000 L par jour ; il faut un second point d'eau ou plus d'heures.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Débattre",
+          "statement": "« Faut-il interdire l'eau en sachet ? » Rédige une page avec arguments, contre-arguments et proposition.",
+          "hint": "Que boira-t-on le lendemain ?",
+          "solution": "Pour : déchets, contrôles difficiles. Contre : accès à l'eau, emplois, absence de solution de remplacement. Proposition : contrôle sanitaire, consigne ou collecte obligatoire, bornes-fontaines, puis réduction progressive.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

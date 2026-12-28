@@ -1,0 +1,413 @@
+{
+  "course": {
+    "title": "Géographie Terminale",
+    "subjectCode": "HG",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale (séries A4, C et D), construit sur le programme officiel de géographie (2024) : 13 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Le Togo : potentialités naturelles",
+      "theme": "Le Togo : économie et développement",
+      "summary": "Un petit pays, une grande variété.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPlus long que large : environ 600 km du nord au sud, 50 à 150 km d'est en ouest. En une journée de route, tu passes du cocotier au baobab. Un handicap ou une chance ?\n\n![Le Togo : villes et ressources](/cours/geographie-tle/togo.svg)\n\n## 1. La position\n\n- **56 785 km²** en général retenus (56 600 dans d'autres sources) ; entre Ghana, Bénin et Burkina Faso\n- façade maritime, porte des pays **enclavés** du Sahel\n\n## 2. Le relief et les sols\n\n- plaine côtière, **plateaux**, **monts du Togo** et Atakora (mont **Agou**, 986 m), plaine de l'**Oti**\n- **terre de barre** au sud, sols volcaniques et ferrugineux, vallées fertiles\n- environ 3,4 millions d'hectares **cultivables**, dont une partie seulement est exploitée\n\n## 3. Le climat et les eaux\n\n- au sud, climat **subéquatorial** à **quatre** saisons : deux récoltes possibles\n- au nord, climat **tropical** à **deux** saisons\n- bassins de l'**Oti** (Volta), du **Mono**, du lac **Togo** ; nappes souterraines\n- **soleil** abondant, surtout au nord\n\n## 4. La végétation et la faune\n\nForêts des Plateaux, savanes, mangroves ; parcs de **Fazao-Malfakassa** et de la **Kéran** ; plantes médicinales, bois ; paysages (**Koutammakou**, inscrit au patrimoine mondial en 2004, cascades de Kpalimé et de Badou).\n\n## 5. Le sous-sol\n\n- **phosphate** de **Hahotoé-Kpogamé** ; **calcaire** de Tabligbo (ciment)\n- **marbre** de Pagala, **fer** de Bandjéli, **manganèse** de Nayéga\n- or, sable, eaux minérales\n\n## 6. Attention au mot « potentialité »\n\nC'est une richesse **possible**. Il faut des capitaux, des techniques et des hommes pour en faire une richesse **réelle**.\n\n## À retenir\n\n- Position, climats variés, terres, phosphate, calcaire, soleil.\n- Une potentialité n'est pas encore une production.",
+      "exercises": [
+        {
+          "title": "Localiser",
+          "statement": "Relie : phosphate, calcaire, marbre, manganèse / Nayéga, Tabligbo, Hahotoé, Pagala.",
+          "hint": "Partie 5.",
+          "solution": "Phosphate : Hahotoé ; calcaire : Tabligbo ; marbre : Pagala ; manganèse : Nayéga.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Atout et limite",
+          "statement": "La forme allongée du Togo : deux avantages, deux inconvénients.",
+          "hint": "Climats, transports.",
+          "solution": "Avantages : diversité des climats et des cultures ; corridor naturel vers le Sahel. Inconvénients : distances et coûts vers le nord, frontières longues à surveiller, développement concentré au sud.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "De la potentialité à la richesse",
+          "statement": "Choisis une ressource togolaise. Montre ce qu'il faut pour qu'elle profite réellement à la population. Une page.",
+          "hint": "Extraire, transformer, partager.",
+          "solution": "Exemple du phosphate : capitaux, énergie, transport, transformation en engrais sur place, contrôle des contrats, protection de l'environnement, revenus consacrés aux services des régions minières.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Le Togo : potentialités humaines et bases de l'économie",
+      "theme": "Le Togo : économie et développement",
+      "summary": "Des hommes, des femmes, des secteurs.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLa première richesse d'un pays ne se trouve pas dans son sous-sol. Elle est assise à côté de toi.\n\n## 1. Une population\n\n- **8 095 498** habitants en 2022 ; **51,3 %** de femmes ; très jeune\n- population **active** nombreuse ; esprit d'entreprise ; **revendeuses**, dont les célèbres *Nana Benz*\n- **diaspora** : transferts et compétences\n- diversité culturelle : tourisme, artisanat, arts\n\n![Population des régions du Togo en 2022](/cours/geographie-tle/regions.svg)\n\n## 2. L'économie en chiffres\n\n- **PIB** : environ 11,9 milliards de dollars en 2025 (FMI)\n- **croissance** : 6,3 % en 2025, 5,2 % prévus en 2026 (Banque mondiale)\n- **pauvreté** : 61,7 % en 2006, 43,8 % en 2021 selon les enquêtes nationales\n\n**PIB** : valeur des biens et services produits en un an. Il ne dit rien du **partage**.\n\n## 3. Trois secteurs\n\n- **primaire** : agriculture, environ **20 %** du PIB et 40 % de la main-d'œuvre (OCDE) ; maïs, sorgho, manioc, igname ; coton, café, cacao, **soja**, anacarde\n- **secondaire** : phosphate, ciment, agroalimentaire, textile de la **PIA**\n- **tertiaire** : commerce, port, transports, banques, téléphone ; le premier par sa valeur\n\nUn secteur qui occupe 40 % des travailleurs pour 20 % de la valeur a une **productivité** faible : c'est là qu'il faut agir.\n\n## 4. Des atouts institutionnels\n\nAppartenance à l'**UEMOA** (franc CFA) et à la **CEDEAO** ; zone franche ; port ; sièges de banques régionales.\n\n## À retenir\n\n- Jeunesse, femmes commerçantes, diaspora.\n- Le tertiaire domine le PIB ; l'agriculture fait vivre le plus de familles rurales.",
+      "exercises": [
+        {
+          "title": "Quel secteur ?",
+          "statement": "Soja, ciment, port, cacao, banque, égrenage de coton.",
+          "hint": "Produire, transformer, servir.",
+          "solution": "Primaire : soja, cacao. Secondaire : ciment, égrenage. Tertiaire : port, banque.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "De 2006 à 2021, la pauvreté passe de 61,7 % à 43,8 %. Exprime la baisse en points. Peut-on dire que le nombre de pauvres a baissé dans la même proportion ?",
+          "hint": "La population a grandi.",
+          "solution": "−17,9 points. Non : la population a augmenté ; le nombre de pauvres a baissé beaucoup moins que le taux. Exemple : 61,7 % de 5,5 millions font 3,4 millions ; 43,8 % de 8 millions font 3,5 millions. Les deux nombres sont proches.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commenter",
+          "statement": "« La croissance est forte, mais je ne la mange pas. » Commente cette phrase en vingt lignes.",
+          "hint": "Moyenne, partage, emploi, prix.",
+          "solution": "La croissance mesure la production totale. Elle peut venir du port ou d'investissements qui créent peu d'emplois ; les prix peuvent monter plus vite que les revenus ; les régions en profitent inégalement. Conditions pour la ressentir : emplois, agriculture, services publics, redistribution.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les problèmes de développement du Togo",
+      "theme": "Le Togo : économie et développement",
+      "summary": "Des freins qui se tiennent la main.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDes tomates pourrissent à la Kara pendant que Lomé achète du concentré importé. Cherche le coupable. Il n'y en a pas un, il y en a six.\n\n## 1. La gouvernance\n\nLenteurs, **corruption**, projets mal suivis, statistiques incomplètes ; justice et foncier jugés peu sûrs par certains investisseurs. L'**impôt** rentre difficilement dans une économie surtout informelle.\n\n## 2. L'énergie et les infrastructures\n\n- près de la moitié de l'électricité **importée** ; délestages en 2026\n- pistes coupées en saison des pluies ; coût du transport ; peu de **stockage** et de froid\n\n## 3. Les finances\n\n- **crédit** cher, garanties exigées\n- **dette** publique ; peu d'épargne longue\n- dépendance envers l'aide et les prix mondiaux\n\n## 4. Les facteurs socioculturels\n\nAnalphabétisme, surtout des femmes adultes ; formation éloignée des besoins ; forte fécondité ; accès inégal des femmes à la **terre**. Dépenses de prestige lors des funérailles : un choix social respectable, mais qui pèse sur l'épargne.\n\n## 5. Les techniques et les débouchés\n\n- outils manuels, rendements bas, peu de transformation\n- petit **marché** intérieur ; concurrence étrangère ; contrebande ; normes de qualité\n\n## 6. L'environnement et la sécurité\n\nDéforestation, sols épuisés, érosion côtière, climat ; insécurité dans les **Savanes**, qui freine agriculture, élevage et école.\n\n## 7. Des cercles vicieux\n\n> Faible revenu → faible épargne → peu d'investissement → faible productivité → faible revenu.\n\nPour en sortir, il faut agir en **plusieurs** points à la fois.\n\n## À retenir\n\n- Gouvernance, énergie, finances, société, techniques, débouchés, environnement.\n- Les freins s'enchaînent : une seule réforme ne suffit pas.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "a) Délestage ; b) crédit à 24 % ; c) piste coupée ; d) analphabétisme ; e) sols épuisés.",
+          "hint": "Cherche la rubrique.",
+          "solution": "a) Énergie ; b) finances ; c) infrastructures ; d) socioculturel ; e) environnement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Les tomates",
+          "statement": "Explique le cas du début en reliant au moins quatre freins.",
+          "hint": "Du champ au marché.",
+          "solution": "Récolte au même moment (technique) ; pas de froid (énergie, stockage) ; route longue et chère (infrastructure) ; pas d'usine faute de crédit (finances) ; concentré importé moins cher (débouchés).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Hiérarchiser",
+          "statement": "Si tu devais commencer par un seul frein, lequel choisir ? Argumente en une page.",
+          "hint": "Lequel débloque les autres ?",
+          "solution": "Tout choix est recevable s'il est justifié par ses effets d'entraînement. Exemple, l'énergie : elle permet froid, ateliers, école le soir, numérique. Il faut reconnaître la limite : sans crédit ni routes, l'effet reste partiel.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les réformes : agriculture, industrie, commerce",
+      "theme": "Le Togo : économie et développement",
+      "summary": "Produire et transformer davantage.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn kilo de coton brut, une chemise. Même fibre, prix sans rapport. Entre les deux : tout ce que le Togo voudrait garder chez lui.\n\n## 1. L'agriculture\n\n- **PNIASA** (à partir de 2010), puis **PNIASAN**, tourné aussi vers la sécurité alimentaire\n- **ZAAP** et **agropoles** : terres aménagées, eau, tracteurs\n- engrais subventionnés ; **MIFA** (2018) : partage des risques pour faciliter le **crédit**\n- **PBVM** : aménagement de la basse vallée du **Mono** ; **PDPR-K** : production de **riz** dans la région de la **Kara**\n- filières coton, café-cacao, **soja** (bio, exporté puis transformé)\n\n**Bilan** : productions en hausse pour certaines filières ; rendements et accès des petits paysans encore insuffisants.\n\n## 2. L'industrie\n\n- **PIA**, plateforme industrielle d'**Adétikopé** (2021), avec le groupe **Arise** : textile, soja, noix de cajou, motos électriques\n- **zone franche** (1989) ; loi de 2011\n- **ITIE** : transparence des revenus miniers ; projets d'engrais phosphatés\n\n**Bilan** : usines et emplois ; dépendance envers quelques investisseurs, salaires et conditions de travail à surveiller.\n\n## 3. Le commerce\n\n- **SEGUCE** : guichet unique du commerce extérieur, formalités en ligne\n- modernisation de la douane et du **port** ; Office togolais des recettes (**OTR**)\n- reconstruction de marchés ; **ANADEB** : développement à la base\n- **ZLECAf**, zone de libre-échange continentale\n\n## 4. Transformer sur place\n\n**Valeur ajoutée** : ce que le travail ajoute à la matière. Exporter du soja brut, c'est aussi exporter des **emplois**.\n\n## À retenir\n\n- MIFA pour le crédit, ZAAP pour la terre, PIA pour l'usine, SEGUCE pour l'échange.\n- L'objectif commun : créer de la valeur **au Togo**.",
+      "exercises": [
+        {
+          "title": "Quel domaine ?",
+          "statement": "MIFA, PIA, SEGUCE, ZAAP, ITIE.",
+          "hint": "Champ, usine, échange.",
+          "solution": "Agriculture : MIFA, ZAAP. Industrie et mines : PIA, ITIE. Commerce : SEGUCE.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Valeur ajoutée",
+          "statement": "Une usine achète 100 000 F de noix de cajou et 20 000 F d'énergie et d'emballages, puis vend pour 210 000 F. Calcule la valeur ajoutée. Qui en profite ?",
+          "hint": "Ventes moins achats.",
+          "solution": "210 000 − 120 000 = 90 000 F. Elle paie les salaires, les impôts, les intérêts et le bénéfice.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Évaluer une réforme",
+          "statement": "Choisis une réforme. Présente le problème de départ, la mesure, les résultats et les limites. Une page, sources citées.",
+          "hint": "Site officiel et regard indépendant.",
+          "solution": "On vérifie : problème précis ; mesure exacte et datée ; résultats chiffrés avec source ; limites ; avis nuancé. Une source officielle seule ne suffit pas à évaluer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les réformes : services, finances, formation, environnement",
+      "theme": "Le Togo : économie et développement",
+      "summary": "Relier, financer, former, protéger.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne start-up togolaise a besoin de quatre choses : du réseau, un prêt, des techniciens, une ville où l'on respire. Quatre politiques publiques.\n\n## 1. Les transports et les télécommunications\n\n- dédoublement et réhabilitation de la **RN1**, ponts, contournements\n- nouveau terminal de l'**aéroport** (2016), hub de la compagnie **ASKY**\n- **ARCEP** : autorité de régulation ; **fibre** ; câble **Equiano** (2022) ; **CERT.tg** : réponse aux cyberattaques\n\n## 2. Le tourisme\n\nRoutes vers les sites, hôtels rénovés, fêtes traditionnelles, valorisation du **Koutammakou**, palais de Lomé (2019). Freins : promotion, prix, insécurité au nord.\n\n## 3. Les finances\n\n- **code des investissements** (**2019**) : avantages selon la taille, l'emploi et la région\n- création d'entreprise en quelques heures (**CFE**)\n- **FAIEJ** : jeunes entrepreneurs ; **FNFI** : microcrédit ; mobile money\n\n## 4. La formation\n\n- **IFAD** : instituts de formation en alternance (Elavagnon pour l'aquaculture, Barkoissi pour l'élevage…)\n- **CFMI** : centre de formation aux métiers de l'industrie\n- lycées techniques, universités de **Lomé** et de **Kara**\n\n## 5. L'environnement\n\nReboisement, interdiction de certains sachets, WACA, **mobilité électrique**, parcs, lampadaires solaires.\n\n## 6. Évaluer\n\nTrois questions : la mesure est-elle **appliquée** ? **Atteint-elle** les plus pauvres et les régions éloignées ? Durera-t-elle quand le **financement** extérieur s'arrêtera ?\n\n## À retenir\n\n- Une réforme réussie se voit dans la vie quotidienne, pas seulement dans un document.\n- Connaître les sigles ne suffit pas : à quel **problème** répondent-ils ?",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "ARCEP, FNFI, IFAD, code des investissements / microcrédit, régulation, formation, avantages aux entreprises.",
+          "hint": "Quatre paires.",
+          "solution": "ARCEP : régulation ; FNFI : microcrédit ; IFAD : formation ; code : avantages aux entreprises.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Problème et réponse",
+          "statement": "Pour chaque problème, trouve une réforme : crédit refusé à un jeune ; piratage d'un site public ; éleveurs mal formés ; plage qui recule.",
+          "hint": "Revois les sigles.",
+          "solution": "FAIEJ ou MIFA ; CERT.tg ; IFAD de Barkoissi ; WACA.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les réformes engagées au Togo répondent-elles aux problèmes de développement ? » Plan détaillé, ton neutre.",
+          "hint": "Croise les deux leçons.",
+          "solution": "I. Des réponses dans tous les secteurs. II. Des résultats : croissance, électricité, port, services en ligne. III. Des limites : pauvreté, écarts régionaux, dette, énergie importée. Conclusion : avancées réelles, effets à étendre. Données datées.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "La mondialisation : facteurs et acteurs",
+      "theme": "La mondialisation",
+      "summary": "Un monde relié.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTon téléphone : dessiné en Californie, puces de Taïwan, écran de Corée, cobalt du Congo, assemblage en Chine ou en Inde, vendu à Dékon. Où est-il « fabriqué » ?\n\n## 1. Définition\n\n**Mondialisation** : multiplication des **échanges** (biens, services, capitaux, informations, personnes) qui rend les économies et les sociétés **interdépendantes**.\n\n**Trois étapes** : grandes découvertes (XVe-XVIe siècles), révolution industrielle et colonisation (XIXe), accélération depuis 1945 puis 1990.\n\n## 2. Les facteurs\n\n- **techniques** : **conteneur**, porte-conteneurs géants, avion, fibre, internet\n- **économiques** : recherche de coûts bas, de marchés\n- **politiques** : **libre-échange** ; GATT (1947), **OMC** (1995) ; fin du bloc de l'Est\n- **culturels** : langues, médias\n\n## 3. Les acteurs\n\n- **firmes transnationales** (FTN) : Apple, Toyota, Nestlé, Dangote ; elles implantent, sous-traitent, **délocalisent**\n- **États** : ils attirent ou protègent\n- **organisations** : **OMC** (commerce), **FMI** (équilibre financier), **Banque mondiale** (développement)\n- groupes : **G7**, **G20**, **BRICS**\n- **ONG**, syndicats, consommateurs, migrants\n- acteurs **illégaux** : trafics\n\n## 4. La division internationale du travail\n\nAncienne : matières premières contre produits finis. Nouvelle : la production est **découpée** ; chaque pays réalise un morceau selon ses atouts.\n\n![La chaîne mondiale d'un produit](/cours/geographie-tle/chaine.svg)\n\n## À retenir\n\n- Conteneur, internet, libre-échange : les trois accélérateurs.\n- FTN, États, organisations, citoyens : les acteurs.",
+      "exercises": [
+        {
+          "title": "Qui fait quoi ?",
+          "statement": "OMC, FMI, FTN, ONG : donne le rôle de chacun.",
+          "hint": "Partie 3.",
+          "solution": "OMC : règles du commerce. FMI : aide aux pays en difficulté financière et conseils. FTN : produire et vendre dans plusieurs pays. ONG : défendre une cause (droits, environnement).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le conteneur",
+          "statement": "Pourquoi une simple boîte métallique a-t-elle changé le monde ?",
+          "hint": "Temps, coût, taille unique.",
+          "solution": "Dimensions standard : elle passe du navire au camion et au train sans être vidée. Chargement plus rapide, moins de vols et de casse, coûts très réduits ; il devient rentable de produire loin. Les ports équipés, comme Lomé, en profitent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Choisis un objet de ta maison. Reconstitue sa chaîne : matières, fabrication, transport, vente. Croquis avec flèches et commentaire.",
+          "hint": "Étiquettes, recherches.",
+          "solution": "On vérifie : informations sourcées, incertitudes signalées ; flèches légendées ; commentaire sur le partage de la valeur entre les étapes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "La mondialisation : flux et espaces",
+      "theme": "La mondialisation",
+      "summary": "Centres, relais, marges.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nRegarde une carte des navires en direct : d'épaisses autoroutes, et d'immenses vides. La mondialisation a sa géographie.\n\n## 1. Les flux\n\n- **marchandises** : environ **80 %** du volume par **mer** ; surtout des produits manufacturés\n- **services** : finance, tourisme, transports\n- **capitaux** : investissements directs, bourses, transferts des migrants\n- **informations** : 99 % des échanges intercontinentaux de données passent par des **câbles** sous-marins\n- **personnes** : touristes, migrants\n\n## 2. Les espaces moteurs\n\n- la **Triade** : Amérique du Nord, Europe occidentale, Asie de l'Est\n- **métropoles** : New York, Londres, Tokyo, Paris, Shanghai\n- **façades maritimes** : Asie de l'Est, *Northern Range* européen, nord-est des États-Unis\n- **passages** : Suez, Panama, Malacca, Ormuz ; un blocage touche tout le monde\n\n## 3. Les espaces intégrés\n\n**Émergents** : Chine, Inde, Brésil, Afrique du Sud, Turquie ; pays pétroliers ; **pays ateliers** (Bangladesh, Viêt Nam) ; paradis fiscaux.\n\n## 4. Les marges\n\n**PMA** (pays les moins avancés) : ils vendent peu de produits, à faible valeur. Exclus ? Non : **mal intégrés**. L'Afrique fait environ **3 %** du commerce mondial.\n\n## 5. Les zones d'échanges\n\n- **UE**, **ACEUM** (États-Unis, Mexique, Canada), **ASEAN**, **RCEP**, **MERCOSUR**\n- Afrique : **CEDEAO**, **UEMOA**, **CEEAC**, **SADC**, **ZLECAf** (échanges officiellement lancés en 2021)\n\n## À retenir\n\n- La mer et les câbles portent la mondialisation.\n- Centres, intégrés, marges : une hiérarchie qui bouge.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "New York, Bangladesh, canal de Suez, pays parmi les moins avancés : centre, atelier, passage ou marge ?",
+          "hint": "Un chacun.",
+          "solution": "New York : centre. Bangladesh : atelier (et PMA en transition). Suez : passage. PMA : marge.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer une crise",
+          "statement": "En mars 2021, un navire bloque le canal de Suez pendant six jours. Pourquoi des usines européennes ont-elles manqué de pièces ?",
+          "hint": "Flux tendus.",
+          "solution": "Une grande part du commerce Asie-Europe passe par le canal. Les usines travaillent sans stocks, à flux tendus. Le détour par le cap de Bonne-Espérance allonge le trajet de plus d'une semaine. Cela montre l'interdépendance et la fragilité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Croquis",
+          "statement": "Réalise un schéma « Les espaces de la mondialisation » avec une légende en trois parties et un commentaire de dix lignes.",
+          "hint": "Pôles, flux, marges.",
+          "solution": "I. Des pôles qui commandent (Triade, métropoles). II. Des flux et des passages. III. Des espaces inégalement intégrés (émergents, PMA). Titre et légende hiérarchisée exigés ; commentaire qui insiste sur l'inégalité et l'évolution.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La mondialisation : conséquences et contestations",
+      "theme": "La mondialisation",
+      "summary": "Gagnants, perdants, résistances.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne friperie bon marché, un tailleur sans clients. La même balle de vêtements a fait un heureux et un malheureux.\n\n## 1. Des effets positifs\n\n- croissance, baisse de l'extrême **pauvreté**, surtout en Asie\n- choix et prix pour les consommateurs\n- diffusion des techniques, des médicaments, des idées\n- rencontres culturelles, solidarité internationale\n\n## 2. Des effets négatifs\n\n- **inégalités** entre pays et dans les pays\n- **délocalisations**, chômage ; conditions de travail : l'effondrement du **Rana Plaza** au Bangladesh, en 2013, a fait plus de 1 100 morts\n- **environnement** : transport, déforestation, déchets exportés\n- **dépendance** : crises financières (2008), pandémie (2020), blé après 2022\n- **uniformisation** culturelle ; langues menacées\n- fuite des impôts\n\n## 3. Des contestations\n\n- **altermondialisme** : « un autre monde est possible » ; manifestations de **Seattle** (1999), Forum social mondial de **Porto Alegre** (2001)\n- agriculteurs, syndicats, écologistes\n- **protectionnisme** : retour des droits de douane, *Brexit* (2016-2020)\n- repli **identitaire**\n\n## 4. Des alternatives\n\n- **commerce équitable**, produits locaux\n- normes sociales et environnementales\n- imposition minimale des multinationales\n- intégration **régionale**\n- **relocalisation** de productions vitales\n\n## 5. Un débat\n\nFaut-il **moins** de mondialisation ou une mondialisation mieux **réglée** ? Les économistes et les citoyens sont partagés.\n\n## À retenir\n\n- La mondialisation enrichit le monde, mais partage mal.\n- Contester n'est pas toujours refuser : c'est souvent vouloir d'autres règles.",
+      "exercises": [
+        {
+          "title": "Positif ou négatif ?",
+          "statement": "a) Vaccins diffusés ; b) usine délocalisée ; c) prix plus bas ; d) langue qui disparaît.",
+          "hint": "Attention au point de vue.",
+          "solution": "Plutôt positifs : a), c). Plutôt négatifs : b), d). Mais b) est positif pour le pays qui reçoit l'usine.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La friperie",
+          "statement": "Faut-il interdire l'importation de friperie ? Donne deux arguments pour, deux contre, et une solution intermédiaire.",
+          "hint": "Client, tailleur, vendeur, déchets.",
+          "solution": "Pour : protéger la couture locale ; éviter les déchets textiles. Contre : vêtements accessibles aux pauvres ; emplois des revendeuses. Intermédiaire : tri et taxe progressive, aide aux tailleurs, tenues scolaires confiées aux ateliers locaux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La mondialisation : chance ou menace pour les pays pauvres ? » Introduction, plan, conclusion.",
+          "hint": "À quelles conditions ?",
+          "solution": "I. Des chances : marchés, capitaux, techniques, transferts. II. Des menaces : concurrence, dépendance, exploitation. III. Des conditions : État stratège, formation, transformation, union régionale. Exemples : Corée du Sud, Bangladesh, Togo.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Le Togo dans la mondialisation",
+      "theme": "La mondialisation",
+      "summary": "Un petit pays, un grand quai.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n2,4 millions de conteneurs EVP en 2025 pour un pays de huit à neuf millions d'habitants. À quoi peuvent-ils bien servir ?\n\n## 1. Une insertion par le port\n\n- port en eau profonde : chenal de plus de **18 m**, parmi les rares du golfe de Guinée à recevoir les plus grands navires\n- **30,6 millions de tonnes** en 2024 ; 91e port mondial pour les conteneurs selon un classement récent\n- **transbordement** : un grand navire décharge, de plus petits redistribuent vers la côte ; l'essentiel des conteneurs ne **reste** pas au Togo\n- **transit** : Burkina Faso, Mali, Niger\n\n![Lomé, plaque tournante](/cours/geographie-tle/port.svg)\n\n## 2. Les échanges du Togo\n\n- **exportations** : phosphate, coton, ciment et clinker, soja, cacao, café, réexportations\n- **importations** : produits pétroliers, machines, véhicules, riz, blé, médicaments\n- **partenaires** : pays de la CEDEAO (premiers clients), **Chine**, Inde, Union européenne\n- balance commerciale **déficitaire** : on achète plus qu'on ne vend\n\n## 3. Les autres formes\n\n- **capitaux** : investisseurs à la **PIA**, banques, aide\n- **personnes** : diaspora, tourisme, hub aérien\n- **information** : câbles, réseaux sociaux\n- **culture** : musique, mode, football ; pagnes **wax** des *Nana Benz*, longtemps fabriqués aux Pays-Bas\n- organisations : ONU, OMC, UEMOA, CEDEAO, Francophonie, **Commonwealth** (2022)\n\n## 4. Les limites\n\nProduits peu transformés, dépendance aux importations et aux armateurs, contrebande, dette, faible part mondiale.\n\n## 5. Mieux s'insérer\n\n**Transformer** (textile, soja, engrais) ; former ; énergie ; qualité et normes ; marché **africain** ; services numériques.\n\n## À retenir\n\n- Le Togo est bien **relié**, encore peu **producteur**.\n- Passer du quai à l'usine : tel est l'enjeu.",
+      "exercises": [
+        {
+          "title": "Import ou export ?",
+          "statement": "Phosphate, pétrole raffiné, soja, machines, coton, blé.",
+          "hint": "Partie 2.",
+          "solution": "Exportations : phosphate, soja, coton. Importations : pétrole raffiné, machines, blé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transbordement et transit",
+          "statement": "Quelle différence ? Lequel rapporte le plus à l'économie locale ? Justifie.",
+          "hint": "Mer-mer, mer-terre.",
+          "solution": "Transbordement : d'un navire à l'autre, sans sortir du port. Transit : débarquement puis route vers un autre pays. Le transit fait vivre camionneurs, garages, transitaires, commerces ; le transbordement apporte surtout des droits de port. Le transit use aussi les routes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le Togo, gagnant de la mondialisation ? » Plan détaillé avec des chiffres datés.",
+          "hint": "Atouts, limites, stratégies.",
+          "solution": "I. Une insertion réelle : port, hub, diaspora, institutions. II. Une insertion fragile : déficit, produits bruts, dépendance. III. Des stratégies : PIA, ZLECAf, formation. Conclusion : carrefour réussi, producteur en devenir.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La Corée du Sud : l'essor d'un dragon",
+      "theme": "Études de cas",
+      "summary": "Du pays ruiné à la puissance high-tech.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn **1960**, la Corée du Sud était aussi pauvre que beaucoup de pays africains qui devenaient indépendants. Aujourd'hui, tu as peut-être un **Samsung** dans la poche.\n\n![La Corée du Sud](/cours/geographie-tle/coree.svg)\n\n## 1. Présentation\n\n- péninsule d'Asie de l'Est ; environ **100 000 km²** ; montagnes sur près de 70 % ; plaines à l'ouest et au sud\n- climat **tempéré** à mousson, hivers froids\n- **51,7 millions** d'habitants ; 81 % de citadins ; **Séoul** et sa région en réunissent la moitié\n- PIB : environ **1 870 milliards** de dollars ; 36 200 dollars par habitant (2025)\n\n## 2. Les fondements de la réussite\n\n**Naturels** : peu de ressources, d'où le choix des hommes et de la mer ; ports de **Busan**, Incheon, Ulsan.\n\n**Humains** : **éducation** massive, discipline de travail, recherche (environ 5 % du PIB).\n\n**Historiques et politiques**\n\n- aide des **États-Unis** et du Japon ; **réforme agraire** après 1949\n- État **stratège** : plans quinquennaux dès **1962** sous **Park Chung-hee**, régime **autoritaire** ; crédit dirigé ; démocratie à partir de **1987**\n\n**Économiques**\n\n- **chaebols** : Samsung, Hyundai, LG, SK\n- **remontée de filière** : textile, puis acier et navires, puis automobiles, puis électronique\n- économie tournée vers l'**exportation**\n\n## 3. Le prix payé\n\nLongues journées, bas salaires, syndicats réprimés pendant des décennies : le « miracle » a aussi été fait de sueur.\n\n## À retenir\n\n- Peu de ressources, beaucoup d'école.\n- État stratège, chaebols, exportations, remontée de filière.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Classe : électronique, textile, automobile, acier.",
+          "hint": "Du simple au complexe.",
+          "solution": "Textile, acier, automobile, électronique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« Son sous-sol est pauvre, tant mieux. » Pourquoi un Coréen pourrait-il le dire ?",
+          "hint": "Que fait-on quand on n'a rien à vendre de brut ?",
+          "solution": "Le manque de matières premières a obligé à miser sur l'éducation, la transformation et l'exportation. Des pays riches en minerais se contentent parfois de la rente. Nuance : l'aide extérieure et la situation stratégique ont beaucoup compté.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer avec le Togo",
+          "statement": "Le Togo peut-il s'inspirer du modèle sud-coréen ? Réponds en une page : ce qui est transposable, ce qui ne l'est pas.",
+          "hint": "Époque, aide, régime, marché.",
+          "solution": "Transposable : priorité à l'école, transformation par étapes, port, planification suivie. Non transposable : contexte de guerre froide et aide massive, autoritarisme (à refuser), protection douanière plus difficile aujourd'hui. Adapter plutôt que copier.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "La Corée du Sud : place mondiale et limites",
+      "theme": "Études de cas",
+      "summary": "Une puissance fragile ?",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLa K-pop remplit des stades, des séries coréennes passent à la télévision togolaise. Et pourtant, dans des villages coréens, on n'entend plus un enfant.\n\n## 1. Une place importante\n\n- parmi les **quinze** premières économies ; membre du **G20** et de l'**OCDE** (1996)\n- parmi les premiers pour les **semi-conducteurs** (mémoires), les **navires**, les écrans, les batteries, l'automobile\n- grands partenaires : **Chine**, États-Unis, Viêt Nam, Union européenne, Japon\n- investissements à l'étranger, dont l'Afrique ; coopération (**KOICA**)\n- ***soft power*** : **Hallyu**, la vague coréenne (musique, cinéma, cuisine, taekwondo)\n\n## 2. Les limites\n\n- **démographie** : fécondité de **0,75** enfant par femme en 2024, parmi les plus basses du monde ; vieillissement rapide\n- **social** : pression scolaire, logement cher, inégalités femmes-hommes, emplois précaires\n- **économie** : dépendance aux **exportations**, à l'énergie importée, à quelques chaebols ; concurrence chinoise\n- **territoire** : concentration à Séoul\n- **environnement** : pollution de l'air, charbon\n- **géopolitique** : **Corée du Nord**, dotée de l'arme nucléaire ; pas de traité de paix depuis 1953\n\n## 3. Les réponses\n\nAides aux familles, robots, immigration contrôlée, ville administrative de **Sejong**, énergies nouvelles, diversification des partenaires.\n\n## 4. La leçon\n\nUne réussite économique ne règle pas tout. Le **bien-être** ne se mesure pas seulement au PIB.\n\n## À retenir\n\n- Puissance technologique, commerciale et culturelle.\n- Trois fragilités : naissances, dépendance, voisin du Nord.",
+      "exercises": [
+        {
+          "title": "Force ou faiblesse ?",
+          "statement": "a) Semi-conducteurs ; b) fécondité de 0,75 ; c) K-pop ; d) énergie importée.",
+          "hint": "Partie 1 ou 2.",
+          "solution": "Forces : a), c). Faiblesses : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer et déduire",
+          "statement": "Avec 0,75 enfant par femme, combien d'enfants auront 1 000 femmes ? Compare au seuil de remplacement (2,1). Quelles conséquences ?",
+          "hint": "Multiplie.",
+          "solution": "750 enfants, contre 2 100 nécessaires. La génération suivante sera près de trois fois moins nombreuse : écoles fermées, manque de travailleurs, retraites difficiles à payer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La Corée du Sud : fondements et limites d'une puissance économique. » Introduction et plan détaillé.",
+          "hint": "Réunis les deux leçons.",
+          "solution": "I. Des fondements solides : hommes, État, chaebols, exportations. II. Une place majeure : technologie, commerce, culture. III. Des limites : démographie, dépendances, tensions. Croquis possible : Séoul, axe vers Busan, ports.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "L'Afrique du Sud : fondements d'une puissance africaine",
+      "theme": "Études de cas",
+      "summary": "Mines, industrie, héritage de l'apartheid.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTrois capitales, onze langues officielles devenues douze, deux océans. Un seul pays… et, pour certains, deux mondes dans la même ville.\n\n![L'Afrique du Sud](/cours/geographie-tle/afsud.svg)\n\n## 1. Présentation\n\n- **1,22 million de km²**, à l'extrême sud du continent\n- plateau (*veld*) entouré du **Grand Escarpement**, désert du Kalahari au nord-ouest\n- climats : méditerranéen au Cap, tempéré ou tropical à l'est, aride à l'ouest\n- **64,7 millions** d'habitants en 2025 ; population noire très majoritaire, minorités blanche, métisse et indienne\n- capitales : **Pretoria** (exécutif), **Le Cap** (parlement), **Bloemfontein** (justice)\n- **Johannesburg** : capitale économique\n\n## 2. Les fondements\n\n**Naturels** : **or**, **platine** (premier producteur), diamant, chrome, manganèse, **charbon** ; terres et climats variés : maïs, fruits, vin, élevage ; situation entre Atlantique et océan Indien.\n\n**Humains** : main-d'œuvre nombreuse, universités, ingénieurs ; migrants des pays voisins.\n\n**Historiques** : découverte des diamants (**1867**) et de l'or (**1886**) ; colonisation ; **apartheid** (1948-1991), régime de séparation raciale qui a bâti une industrie sur l'**exploitation** de la majorité ; **1994** : premières élections pour tous, **Nelson Mandela** président.\n\n**Économiques** : industrie diversifiée (automobile, chimie), banques, bourse de **Johannesburg**, grandes entreprises (**MTN**, Shoprite, Sasol) ; ports de **Durban**, Richards Bay, Le Cap ; autoroutes, rail.\n\n## 3. L'organisation de l'espace\n\n- **cœur** : le **Gauteng** (Johannesburg, Pretoria)\n- **pôles littoraux** : Durban, Le Cap, Gqeberha\n- **marges** : anciens *bantoustans*, zones arides\n\n## À retenir\n\n- Sous-sol, industrie, infrastructures, position.\n- L'histoire de l'apartheid explique une grande partie de la géographie actuelle.",
+      "exercises": [
+        {
+          "title": "Relier",
+          "statement": "Johannesburg, Durban, Pretoria, Le Cap / parlement, grand port de l'océan Indien, capitale économique, gouvernement.",
+          "hint": "Partie 1 et 2.",
+          "solution": "Johannesburg : économie ; Durban : port ; Pretoria : gouvernement ; Le Cap : parlement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'héritage",
+          "statement": "Explique comment l'apartheid a façonné les villes sud-africaines.",
+          "hint": "Où logeait-on qui ?",
+          "solution": "La loi séparait les quartiers : centre et banlieues bien équipées pour les Blancs, *townships* éloignés comme Soweto pour les Noirs. La loi a disparu, mais les distances, les prix et les équipements inégaux restent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Croquis",
+          "statement": "Réalise un croquis « L'organisation de l'espace sud-africain » avec une légende en trois parties, puis commente-le.",
+          "hint": "Cœur, façades, marges.",
+          "solution": "I. Un cœur : Gauteng, mines. II. Des façades et des axes : Durban, Le Cap, corridors. III. Des marges : nord-ouest aride, anciens bantoustans. Commentaire : rôle des mines, puis de l'histoire et de la mer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "L'Afrique du Sud : place dans le monde et limites",
+      "theme": "Études de cas",
+      "summary": "Un géant aux pieds d'argile ?",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn même pays exporte des voitures vers l'Europe et compte des millions de jeunes sans emploi. Comment est-ce possible ?\n\n## 1. Une puissance\n\n- **en Afrique** : l'une des toutes premières économies, avec un PIB d'environ **410 milliards** de dollars selon des données publiées début 2026 ; entreprises présentes dans tout le continent ; rôle dans la **SADC** et l'Union africaine ; médiations\n- **dans le monde** : seul pays africain membre du **G20** à titre national (l'Union africaine y siège depuis 2023), membre des **BRICS** depuis 2011 ; platine, automobiles, fruits ; Coupe du monde de football **2010**\n- partenaires : **Chine**, Union européenne, États-Unis, Inde, voisins\n\n## 2. Les limites\n\n- **chômage** : **33,7 %** des actifs au troisième trimestre 2026, bien plus chez les jeunes\n- **inégalités** : parmi les plus fortes du monde ; **terres** encore très majoritairement détenues par des propriétaires blancs\n- **croissance** faible depuis plus de dix ans ; **délestages** électriques graves jusqu'en 2024 ; rail et ports à moderniser\n- **santé** : VIH, malgré de grands progrès des traitements ; **criminalité** élevée\n- **corruption** dénoncée par une commission d'enquête (*state capture*)\n- **xénophobie** : violences contre des migrants africains\n- **eau** : sécheresse du Cap en 2018\n\n## 3. Les réponses\n\n*Black Economic Empowerment*, réforme foncière débattue, aides sociales, énergie solaire et éolienne, investissements.\n\n## 4. Un « émergent » à deux vitesses\n\n**Dualisme** : une économie moderne, une majorité pauvre. La démocratie a donné l'égalité des **droits** ; l'égalité des **conditions** reste à bâtir.\n\n## 5. Corée du Sud et Afrique du Sud\n\n- Corée : peu de ressources, forte éducation, richesse mieux répartie, population qui vieillit\n- Afrique du Sud : beaucoup de ressources, héritage de l'exclusion, jeunesse sans emploi\n\nLes ressources ne font pas tout : comptent surtout les hommes et les **institutions**.\n\n## À retenir\n\n- Puissance africaine, G20 et BRICS.\n- Chômage, inégalités, énergie : trois freins.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) L'Afrique du Sud est membre des BRICS. b) Le chômage y est faible. c) Elle a accueilli la Coupe du monde 2010. d) L'apartheid y est encore une loi.",
+          "hint": "Deux fausses.",
+          "solution": "a) Vrai ; b) faux : environ un tiers des actifs ; c) vrai ; d) faux : aboli au début des années 1990.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare la Corée du Sud et l'Afrique du Sud : ressources, éducation, emploi, défi principal.",
+          "hint": "Quatre lignes.",
+          "solution": "Ressources : faibles en Corée, abondantes en Afrique du Sud. Éducation : très forte et générale / inégale, marquée par l'apartheid. Emploi : chômage d'environ 3 % / environ un tiers. Défi : natalité / inégalités et emploi des jeunes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« L'Afrique du Sud, une puissance émergente ? » Introduction, plan détaillé, conclusion.",
+          "hint": "Définis « puissance émergente ».",
+          "solution": "Émergent : pays à industrie et marché en croissance, influence en hausse. I. Des attributs de puissance. II. Une influence régionale et mondiale. III. Des fragilités qui freinent l'émergence. Conclusion : puissance africaine incontestable, émergence inachevée. Chiffres datés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

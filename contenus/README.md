@@ -24,14 +24,21 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `francais-6e.json` | Français 6e | 25 | 75 |
 | `francais-tle-a4.json` | Français Tle A4 : littérature et médias | 6 | 18 |
 | `francais-tle.json` | Français Tle | 14 | 42 |
+| `geographie-1re.json` | Géographie 1re | 11 | 33 |
+| `geographie-2nde.json` | Géographie 2nde | 14 | 42 |
 | `geographie-3e.json` | Géographie 3e | 12 | 36 |
 | `geographie-4e.json` | Géographie 4e | 7 | 21 |
 | `geographie-5e.json` | Géographie 5e | 10 | 30 |
 | `geographie-6e.json` | Géographie 6e | 8 | 24 |
+| `geographie-tle.json` | Géographie Terminale | 13 | 39 |
+| `histoire-1re.json` | Histoire 1re | 9 | 27 |
+| `histoire-2nde-a4.json` | Histoire 2nde A4 | 1 | 3 |
+| `histoire-2nde.json` | Histoire 2nde | 7 | 21 |
 | `histoire-3e.json` | Histoire 3e | 11 | 33 |
 | `histoire-4e.json` | Histoire 4e | 11 | 33 |
 | `histoire-5e.json` | Histoire 5e | 8 | 24 |
 | `histoire-6e.json` | Histoire 6e | 9 | 27 |
+| `histoire-tle.json` | Histoire Terminale | 16 | 48 |
 | `maths-1re-a4.json` | Mathématiques 1re A4 | 10 | 30 |
 | `maths-1re-c.json` | Mathématiques 1re C | 28 | 86 |
 | `maths-1re-d.json` | Mathématiques 1re D | 24 | 72 |
