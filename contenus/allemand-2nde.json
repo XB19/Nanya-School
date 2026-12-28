@@ -1,0 +1,414 @@
+{
+  "course": {
+    "title": "Allemand 2nde A4",
+    "subjectCode": "ALL",
+    "levelCode": "2ND",
+    "series": "A4",
+    "description": "Cours complet de 2nde A4, construit sur le programme officiel d'allemand (2025) : 13 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Guten Tag! (Saluer, se présenter, compter)",
+      "theme": "Identität und Bräuche",
+      "summary": "Tes premiers mots en allemand.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n*Guten Tag! Ich heiße Afi. Und du?* Tu as déjà tout compris. L'allemand et l'anglais sont cousins : *good day*, *guten Tag*.\n\n## 1. Saluer\n\n- **Guten Morgen!** (bonjour, le matin) ; **Guten Tag!** (bonjour) ; **Guten Abend!** (bonsoir) ; **Gute Nacht!** (bonne nuit)\n- **Hallo!** (salut) ; **Tschüss!** (salut, au revoir) ; **Auf Wiedersehen!** (au revoir)\n- **Wie geht's?** (ça va ?) ; **Gut, danke. Und dir?** (bien, merci, et toi ?)\n\n## 2. Se présenter\n\n- *Wie heißt du?* : **Ich heiße** *Kossi.* ou **Mein Name ist** *Kossi.*\n- *Woher kommst du?* : **Ich komme aus** *Togo.*\n- *Wo wohnst du?* : **Ich wohne in** *Lomé.*\n- *Wie alt bist du?* : **Ich bin** *16* **Jahre alt.**\n\n**Piège** : l'âge se dit avec **sein** (*être*), non avec *avoir*.\n\n## 3. Die Zahlen von 0 bis 20\n\nnull, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf, dreizehn, vierzehn, fünfzehn, **sechzehn**, **siebzehn**, achtzehn, neunzehn, zwanzig\n\nDe 13 à 19 : chiffre + **zehn**. *sechzehn* perd son **s**, *siebzehn* perd son **en**.\n\n## 4. In der Schule\n\n- **ein** Buch (un livre), **ein** Heft (un cahier), **ein** Kuli (un stylo), **ein** Tisch (une table), **ein** Schüler (un élève), **ein** Lehrer (un professeur)\n- **eine** Tasche (un sac), **eine** Tafel (un tableau), **eine** Schülerin, **eine** Lehrerin\n\n**Tous les noms** prennent une **majuscule**. Le féminin des personnes : **-in**.\n\n## 5. Prononcer\n\n**ch** dans *ich* : doux ; **ei** : « aï » (*heiße*) ; **ie** : « i » long (*vier*) ; **z** : « ts » (*zehn*) ; **ü** : « u » français (*fünf*) ; **w** : « v » (*wohne*) ; **v** : souvent « f » (*vier*) ; **ß** : « ss ».\n\n## Merke dir! (À retenir)\n\n- Ich heiße…, ich komme aus…, ich wohne in…, ich bin … Jahre alt.\n- Nom = majuscule.",
+      "exercises": [
+        {
+          "title": "Zahlen",
+          "statement": "Schreibe in Buchstaben: 7, 12, 16, 17, 20.",
+          "hint": "Deux nombres perdent des lettres.",
+          "solution": "sieben, zwölf, sechzehn, siebzehn, zwanzig.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dialog",
+          "statement": "Ordne den Dialog: a) Ich komme aus Kara. b) Hallo! Wie heißt du? c) Gut, danke. d) Ich heiße Essi. Wie geht's? e) Woher kommst du, Essi?",
+          "hint": "Salut d'abord.",
+          "solution": "b) – d) – c) – e) – a).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Stell dich vor!",
+          "statement": "Schreibe fünf Sätze über dich: Name, Herkunft, Wohnort, Alter, Gruß.",
+          "hint": "Reprends la partie 2.",
+          "solution": "Beispiel: Guten Tag! Ich heiße Kodjo Mensah. Ich komme aus Togo. Ich wohne in Atakpamé. Ich bin siebzehn Jahre alt. Auf Wiedersehen!",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Wer ist das? (Sein, haben, la place du verbe)",
+      "theme": "Identität und Bräuche",
+      "summary": "Rencontrer et présenter quelqu'un.",
+      "durationMinutes": 180,
+      "content": "## Der Dialog\n\n> **Nina:** Hallo Adama! Wer ist das?\n> **Adama:** Das ist Marie. Sie kommt aus Benin.\n> **Nina:** Spricht sie Deutsch?\n> **Adama:** Ja, sie spricht gut Deutsch. Und du, hast du ein Buch?\n> **Nina:** Nein, ich habe ein Heft.\n\n*(Wer ? qui ? ; spricht : parle)*\n\n## 1. Sein und haben\n\n**sein** (être) : ich **bin**, du **bist**, er/sie/es **ist**, wir **sind**, ihr **seid**, sie/Sie **sind**\n\n**haben** (avoir) : ich **habe**, du **hast**, er/sie/es **hat**, wir **haben**, ihr **habt**, sie/Sie **haben**\n\n## 2. Le présent des verbes réguliers\n\nRadical + terminaison : **wohn-en**\n\nich wohn**e**, du wohn**st**, er/sie/es wohn**t**, wir wohn**en**, ihr wohn**t**, sie/Sie wohn**en**\n\n*sprechen* change de voyelle : ich spreche, du spr**i**chst, er spr**i**cht.\n\n## 3. La place du verbe\n\n- phrase **affirmative** : verbe en **2e** position. *Ich **wohne** in Lomé.* / *Heute **bin** ich in Lomé.*\n- question avec **W-** : verbe en **2e**. *Wo **wohnst** du?*\n- question **oui/non** : verbe en **1re**. ***Wohnst** du in Lomé?*\n\n« 2e position » veut dire deuxième **élément**, pas deuxième mot.\n\n## 4. Mots interrogatifs\n\n**wer** (qui), **was** (quoi), **wo** (où), **woher** (d'où), **wie** (comment), **wann** (quand)\n\n## Merke dir!\n\n- -e, -st, -t, -en, -t, -en.\n- Le verbe conjugué : deuxième élément, sauf dans la question oui/non.",
+      "exercises": [
+        {
+          "title": "sein oder haben?",
+          "statement": "a) Ich … Schüler. b) Du … ein Heft. c) Marie … 15 Jahre alt. d) Wir … aus Togo. e) Ihr … ein Buch.",
+          "hint": "Être ou avoir ?",
+          "solution": "a) bin; b) hast; c) ist; d) sind; e) habt.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bilde Sätze",
+          "statement": "a) kommen / Adama / aus Mali. b) wo / wohnen / du / ? c) sprechen / Marie / Deutsch / ? d) heute / sein / ich / in Kara.",
+          "hint": "Où est le verbe ?",
+          "solution": "a) Adama kommt aus Mali. b) Wo wohnst du? c) Spricht Marie Deutsch? d) Heute bin ich in Kara.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interview",
+          "statement": "Schreibe vier Fragen und die Antworten für eine Person, die du nicht kennst.",
+          "hint": "Wie, woher, wo, wie alt.",
+          "solution": "Beispiel: Wie heißt du? — Ich heiße Yao. Woher kommst du? — Ich komme aus Ghana. Wo wohnst du? — Ich wohne in Lomé. Wie alt bist du? — Ich bin sechzehn Jahre alt.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Der, die, das; nicht und kein",
+      "theme": "Identität und Bräuche",
+      "summary": "Les articles et la négation.",
+      "durationMinutes": 180,
+      "content": "## 1. Trois genres\n\n- **der** (masculin) : der Tisch, der Kuli, der Schüler\n- **die** (féminin) : die Tasche, die Schule, die Lehrerin\n- **das** (neutre) : das Buch, das Heft, das Mädchen (la jeune fille !)\n\nLe genre n'est pas celui du français : *la table* → **der** Tisch. Apprends **toujours** le nom avec son article.\n\n**Indices** : **-in**, **-ung**, **-heit**, **-keit** : féminin ; **-chen** : neutre.\n\n## 2. Défini ou indéfini\n\n- *Das ist **ein** Tisch. **Der** Tisch ist neu.*\n- *Das ist **eine** Tasche. **Die** Tasche ist schön.*\n- *Das ist **ein** Buch. **Das** Buch ist gut.*\n\nLa première fois : *ein, eine*. Quand on sait de quoi on parle : *der, die, das*.\n\n## 3. Nicht\n\nNie un verbe, un adjectif, un lieu, un nom défini.\n\n- *Ich verstehe **nicht**.* : verbe seul, *nicht* à la **fin**\n- *Das ist **nicht** gut.* ; *Ich wohne **nicht** in Kara.* : **avant** l'adjectif ou le lieu\n\n## 4. Kein\n\nNie un nom avec **ein** ou sans article : *ne… pas de*.\n\n- *Ist das ein Heft? Nein, das ist **kein** Heft.* ; *Das ist **keine** Tasche.*\n- *Ich habe **keine** Zeit.* (je n'ai pas le temps)\n\n## Merke dir!\n\n- der, die, das : trois genres à apprendre avec le nom.\n- ein → **kein** ; le reste → **nicht**.",
+      "exercises": [
+        {
+          "title": "der, die oder das?",
+          "statement": "Buch, Lehrerin, Tisch, Tasche, Heft, Mädchen, Schüler.",
+          "hint": "-in, -chen.",
+          "solution": "das Buch, die Lehrerin, der Tisch, die Tasche, das Heft, das Mädchen, der Schüler.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "nicht oder kein?",
+          "statement": "a) Ich bin … müde. b) Das ist … Kuli. c) Wir wohnen … in Berlin. d) Er hat … Tasche. e) Sie kommt …",
+          "hint": "Y a-t-il un nom avec ein ?",
+          "solution": "a) nicht; b) kein; c) nicht; d) keine; e) nicht.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Nein!",
+          "statement": "Antworte mit „Nein\": a) Ist das eine Tafel? b) Sprichst du Chinesisch? c) Hast du ein Handy? d) Ist die Schule alt?",
+          "hint": "Une langue n'a pas d'article ici.",
+          "solution": "a) Nein, das ist keine Tafel. b) Nein, ich spreche kein Chinesisch. c) Nein, ich habe kein Handy. d) Nein, die Schule ist nicht alt.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Meine Familie (La famille, les possessifs)",
+      "theme": "Identität und Bräuche",
+      "summary": "Présenter les siens.",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> Das ist meine Familie. Mein Vater heißt Komlan. Er ist Bauer. Meine Mutter heißt Adjoa. Sie ist Händlerin. Ich habe zwei Brüder und eine Schwester. Mein Bruder Yao ist zwanzig Jahre alt und studiert in Lomé. Meine Schwester ist noch klein. Meine Großeltern wohnen auch bei uns. Wir sind acht Personen. Bei uns ist es nie still!\n\n*(Bauer : paysan ; Händlerin : commerçante ; Großeltern : grands-parents ; still : calme)*\n\n## 1. Der Wortschatz\n\n- der **Vater**, die **Mutter** : die **Eltern** (les parents)\n- der **Bruder**, die **Schwester** : die **Geschwister** (frères et sœurs)\n- der **Sohn**, die **Tochter** ; der **Großvater / Opa**, die **Großmutter / Oma**\n- der **Onkel**, die **Tante** ; der **Cousin**, die **Cousine**\n\n## 2. Les possessifs\n\nmein (mon), dein (ton), sein (son, à lui), **ihr** (son, à elle), unser (notre), euer (votre), ihr (leur), Ihr (votre, politesse)\n\nIls se terminent comme **ein** : *mein Vater, mein Kind* ; féminin et pluriel : **+ e** : *mein**e** Mutter, mein**e** Eltern*.\n\n**Son père** : à Yao, **sein** Vater ; à Afi, **ihr** Vater. L'allemand regarde le **possesseur**.\n\n## 3. Compter les frères et sœurs\n\n*Hast du Geschwister? — Ja, ich habe einen Bruder und zwei Schwestern. / Nein, ich habe keine Geschwister.*\n\n## Merke dir!\n\n- sein : à lui ; ihr : à elle.\n- mein Vater, meine Mutter, meine Eltern.",
+      "exercises": [
+        {
+          "title": "Wer ist das?",
+          "statement": "a) Der Vater von meinem Vater ist mein … b) Die Schwester von meiner Mutter ist meine … c) Meine Eltern sind mein … und meine …",
+          "hint": "von : de.",
+          "solution": "a) Großvater (Opa); b) Tante; c) Vater / Mutter.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "sein oder ihr?",
+          "statement": "a) Das ist Kossi. … Schwester heißt Ama. b) Das ist Akossiwa. … Bruder ist Lehrer. c) Afi und … Mutter wohnen in Tsévié.",
+          "hint": "À lui, à elle ; terminaison.",
+          "solution": "a) Seine; b) Ihr; c) ihre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Meine Familie",
+          "statement": "Schreibe acht Sätze über deine Familie.",
+          "hint": "Nom, âge, métier, lieu.",
+          "solution": "On vérifie : possessifs accordés ; verbe en 2e position ; majuscules aux noms ; âge avec sein. Beispiel: Meine Mutter heißt Rose. Sie ist Lehrerin…",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Mein Stundenplan (Emploi du temps, können)",
+      "theme": "In der Schule",
+      "summary": "Parler de sa journée de classe.",
+      "durationMinutes": 180,
+      "content": "## Der Dialog\n\n> **Lena:** Was hast du am Montag?\n> **Koffi:** Von sieben bis neun Uhr habe ich Mathe. Dann haben wir Deutsch.\n> **Lena:** Könnt ihr schon gut Deutsch sprechen?\n> **Koffi:** Wir können ein bisschen sprechen, aber wir können noch nicht gut schreiben.\n\n*(dann : ensuite ; ein bisschen : un peu ; noch nicht : pas encore)*\n\n## 1. Tage und Fächer\n\n- Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag : **am** Montag (*lundi*)\n- Mathematik, Deutsch, Englisch, Französisch, Geschichte (histoire), Erdkunde (géographie), Biologie, Physik, Chemie, Sport, Philosophie\n\n**von** sieben **bis** neun Uhr : de sept à neuf heures\n\n## 2. Farben\n\nrot, blau, grün, gelb, schwarz, weiß, braun, grau, orange, lila : *Der Kuli ist blau.*\n\n*Der Bleistift* (crayon), *das Lineal* (règle), *der Radiergummi* (gomme), *der Rucksack* (sac à dos)\n\n## 3. Le pluriel des verbes\n\nwir lern**en**, ihr lern**t**, sie lern**en** ; *Lernt ihr Deutsch? Ja, wir lernen Deutsch.*\n\n## 4. Können (pouvoir, savoir faire)\n\nich **kann**, du **kannst**, er/sie/es **kann**, wir **können**, ihr **könnt**, sie/Sie **können**\n\nLe verbe conjugué est en **2e** position, l'**infinitif à la fin** : la « pince » allemande.\n\n*Ich **kann** gut Fußball **spielen**.* / ***Kannst** du Gitarre **spielen**?*\n\n## Merke dir!\n\n- am Montag, von … bis …\n- Modal en 2e, infinitif à la fin.",
+      "exercises": [
+        {
+          "title": "können",
+          "statement": "a) Ich … schwimmen. b) … du kochen? c) Wir … Deutsch lesen. d) Ihr … gut singen.",
+          "hint": "Singulier : a.",
+          "solution": "a) kann; b) Kannst; c) können; d) könnt.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ordne",
+          "statement": "a) kann / tanzen / Afi / sehr gut. b) am Dienstag / Sport / haben / wir. c) ihr / Englisch / sprechen / könnt / ?",
+          "hint": "Verbe conjugué, infinitif.",
+          "solution": "a) Afi kann sehr gut tanzen. b) Am Dienstag haben wir Sport. (Wir haben am Dienstag Sport.) c) Könnt ihr Englisch sprechen?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Stundenplan",
+          "statement": "Beschreibe zwei Schultage und sage, was du gut kannst und was du nicht kannst.",
+          "hint": "von … bis ; kann … nicht.",
+          "solution": "Beispiel: Am Montag habe ich von sieben bis neun Uhr Mathe. Dann habe ich Englisch. Am Freitag haben wir Sport. Ich kann gut laufen, aber ich kann nicht schwimmen.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Das Alphabet; mein Lieblingsfach (Épeler, vouvoyer)",
+      "theme": "In der Schule",
+      "summary": "Alphabet, matière préférée, forme Sie.",
+      "durationMinutes": 180,
+      "content": "## 1. Das Alphabet\n\nA (a), B (bé), C (tsé), D (dé), E (é), F (èf), G (gué), H (ha), I (i), J (**yot**), K (ka), L, M, N, O, P (pé), Q (**kou**), R (èr), S (ès), T (té), U (**ou**), V (**fao**), W (**vé**), X (iks), Y (**üpsilonn**), Z (**tsèt**)\n\nEt : **Ä, Ö, Ü** (umlaut), **ß** (*Eszett*)\n\n*Wie schreibt man das? — A-F-I. / Können Sie das bitte buchstabieren?* (épeler)\n\n## 2. Mein Lieblingsfach\n\n- *Was ist dein **Lieblingsfach**? — **Mein Lieblingsfach ist** Biologie.*\n- *Ich **mag** Geschichte.* ; *Ich finde Mathe **schwer / leicht / interessant / langweilig**.*\n- justifier : ***denn** der Lehrer ist nett* ; *denn ich mag Tiere* (**denn** : car, l'ordre ne change pas)\n\n## 3. Du oder Sie?\n\n- **du** : ami, famille, enfant, camarade ; **ihr** : plusieurs personnes que l'on tutoie\n- **Sie** : adulte inconnu, professeur, une ou plusieurs personnes ; toujours une **majuscule** ; verbe comme *sie* pluriel : **-en**\n\n*Woher komm**st du**?* → *Woher komm**en Sie**?* / *Bist du…?* → *Sind Sie…?* / *dein* → *Ihr*\n\n*Guten Tag, **Frau** Müller. Guten Tag, **Herr** Lawson.*\n\n## Dialog\n\n> **Schüler:** Guten Tag, Herr Weber. Woher kommen Sie?\n> **Herr Weber:** Ich komme aus Hamburg.\n> **Schüler:** Wie finden Sie Togo?\n> **Herr Weber:** Sehr schön! Und das Essen ist gut.\n\n## Merke dir!\n\n- V se dit « fao », W « vé ».\n- Sie + -en, avec majuscule.",
+      "exercises": [
+        {
+          "title": "du oder Sie?",
+          "statement": "a) dein Bruder; b) die Direktorin; c) ein Kind; d) ein Polizist.",
+          "hint": "Proche ou non ?",
+          "solution": "du: a), c). Sie: b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Höflich!",
+          "statement": "Setze in die Sie-Form: a) Wo wohnst du? b) Bist du Lehrer? c) Hast du Kinder? d) Wie heißt du?",
+          "hint": "-en ; sind.",
+          "solution": "a) Wo wohnen Sie? b) Sind Sie Lehrer? c) Haben Sie Kinder? d) Wie heißen Sie?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Lieblingsfach",
+          "statement": "Schreibe sechs Sätze: zwei Fächer, die du magst, ein Fach, das du nicht magst, mit „denn\".",
+          "hint": "Ich mag … nicht, denn …",
+          "solution": "Beispiel: Mein Lieblingsfach ist Englisch, denn ich mag Musik. Ich mag auch Biologie, denn ich finde Tiere interessant. Ich mag Physik nicht, denn sie ist schwer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Eine E-Mail schreiben (Écrire un mail)",
+      "theme": "In der Schule",
+      "summary": "De l'objet à la signature.",
+      "durationMinutes": 120,
+      "content": "## Eine E-Mail\n\n> **An:** lena@beispiel.de\n> **Betreff:** Meine Schule\n>\n> Liebe Lena,\n>\n> wie geht es dir? Mir geht es gut. Ich bin in der zehnten Klasse. Meine Schule ist groß. Wir sind fünfzig Schüler in der Klasse! Mein Lieblingsfach ist Deutsch. Und du? Was sind deine Hobbys?\n>\n> Schreib mir bald!\n>\n> Viele Grüße\n> Kodjo\n\n*(bald : bientôt)*\n\n## 1. Die Teile\n\n1. **An** (à) et **Betreff** (objet)\n2. **Anrede** (formule d'appel) : **Liebe** Lena, (fille) / **Lieber** Paul, (garçon) / **Hallo** …\n3. **Text** : après la virgule, on continue en **minuscule**\n4. **Schluss** (fin) : *Schreib mir bald! Ich freue mich auf deine Antwort.*\n5. **Gruß** : **Viele Grüße**, **Liebe Grüße**\n6. **Name**\n\n**Formel** : *Sehr geehrte Frau Müller, / Sehr geehrter Herr Weber, … Mit freundlichen Grüßen*\n\n## 2. Mail et lettre\n\nMême structure ; dans la lettre, on écrit le **lieu** et la **date** en haut : *Lomé, den 15. Januar 2027*.\n\n## 3. Prudence\n\nÀ un correspondant inconnu, ne donne ni adresse précise, ni mot de passe, ni photo intime.\n\n## Merke dir!\n\n- Lieb**e** + fille, Lieb**er** + garçon.\n- Jamais de *Bonjour* sans fin : *Viele Grüße*.",
+      "exercises": [
+        {
+          "title": "Ergänze",
+          "statement": "a) … Paul, b) … Anna, c) Viele … d) Schreib mir …!",
+          "hint": "Garçon, fille.",
+          "solution": "a) Lieber; b) Liebe; c) Grüße; d) bald.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ordne die E-Mail",
+          "statement": "a) Viele Grüße, Ama. b) Liebe Sophie, c) Ich wohne in Sokodé und lerne Deutsch. d) Schreib mir bald! e) wie geht es dir?",
+          "hint": "Appel, question, texte, fin.",
+          "solution": "b) – e) – c) – d) – a).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Schreibe!",
+          "statement": "Schreibe eine E-Mail (etwa 60 Wörter) an Max in Berlin: Vorstellung, Schule, Familie, eine Frage.",
+          "hint": "Six parties.",
+          "solution": "On vérifie : objet ; Lieber Max, ; minuscule ensuite ; verbes bien placés ; au moins une question ; formule finale et nom.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Alles Gute zum Geburtstag! (Inviter, dater, féliciter)",
+      "theme": "Feste",
+      "summary": "L'anniversaire, les dates, accepter ou refuser.",
+      "durationMinutes": 180,
+      "content": "## Die Einladung\n\n> Liebe Freunde,\n> ich werde siebzehn! Ich lade euch zu meiner Party ein. Sie ist am 12. Mai, um 16 Uhr, bei mir zu Hause. Wir essen, trinken und tanzen. Könnt ihr kommen? Bitte antwortet bis Freitag!\n> Eure Marie\n\n*(ich werde : je vais avoir ; bis : jusqu'à)*\n\n## 1. Die Ordnungszahlen (ordinaux)\n\n- 1 à 19 : nombre + **-te** : zweite, vierte, zehnte ; irréguliers : **erste** (1er), **dritte** (3e), **siebte** (7e), **achte** (8e)\n- à partir de 20 : **-ste** : zwanzig**ste**, einunddreißig**ste**\n\n## 2. Das Datum\n\n- *Heute ist **der** erst**e** März.* ; *Welcher Tag ist heute?*\n- *Ich habe **am** zwölft**en** Mai Geburtstag.* : **am** + **-en**\n- mois : Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember ; **im** Mai\n\nOn écrit un **point** : 12. Mai.\n\n## 3. Inviter et répondre\n\n- **einladen** : *Ich lade dich ein. Hast du am Samstag Zeit?*\n- **zusagen** (accepter) : *Oh ja, danke! Ich komme gern. Das ist nett von dir.*\n- **absagen** (refuser) : *Schade! Leider kann ich nicht kommen. Ich muss lernen.*\n\n## 4. Freude und Wünsche\n\n*Alles Gute zum Geburtstag! Herzlichen Glückwunsch! Viel Spaß!* / *Super! Was für eine Überraschung! Wie schön! Ich freue mich.*\n\n## Merke dir!\n\n- der zwölfte Mai, **am** zwölf**ten** Mai.\n- Refuser : *leider* + une raison.",
+      "exercises": [
+        {
+          "title": "Ordinalzahlen",
+          "statement": "Schreibe: a) 1. b) 3. c) 7. d) 15. e) 21.",
+          "hint": "Irréguliers ; -ste après 20.",
+          "solution": "a) erste; b) dritte; c) siebte; d) fünfzehnte; e) einundzwanzigste.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Wann?",
+          "statement": "Antworte im Satz: Wann hast du Geburtstag? a) 8.3. b) 27.4. (jour de l'indépendance du Togo : Der Nationalfeiertag ist…)",
+          "hint": "am + -en.",
+          "solution": "a) Ich habe am achten März Geburtstag. b) Der Nationalfeiertag ist am siebenundzwanzigsten April.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Einladung und Antwort",
+          "statement": "Schreibe eine Einladung (Fest, Datum, Uhrzeit, Ort) und eine Absage.",
+          "hint": "einladen ; leider.",
+          "solution": "Beispiel: Lieber Yao, ich lade dich zu meinem Geburtstag ein. Die Party ist am 3. Juni um 15 Uhr in Bè. Kommst du? Viele Grüße, Afi. — Liebe Afi, vielen Dank für die Einladung! Leider kann ich nicht kommen, denn ich bin in Kara. Alles Gute! Yao.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Ein Geschenk für dich (L'accusatif)",
+      "theme": "Feste",
+      "summary": "Compléments, pronoms, verbes à particule.",
+      "durationMinutes": 240,
+      "content": "## Der Dialog\n\n> **Marie:** Kommt herein!\n> **Olivier:** Alles Gute, Marie! Wir haben ein Geschenk für dich.\n> **Marie:** Danke! Was ist das? Oh, einen Rucksack! Ich finde ihn super.\n> **Olivier:** Und wo ist der Kuchen?\n> **Marie:** Wir schneiden den Kuchen gleich an.\n\n*(Geschenk : cadeau ; gleich : tout de suite)*\n\n## 1. L'accusatif\n\nCas du **complément d'objet direct** (*wen? was?*). Seul le **masculin** change :\n\n- **der → den**, **ein → einen**, **kein → keinen**, **mein → meinen**\n- die, das, eine, ein (neutre) : inchangés\n\n*Ich habe **einen** Bruder. Ich sehe **den** Lehrer. Ich kaufe **das** Buch und **die** Tasche.*\n\n**Verbes** : haben, kaufen, essen, trinken, sehen, brauchen, finden, möchten. **Jamais** avec **sein** : *Das ist **ein** Bruder.*\n\n## 2. Prépositions + accusatif\n\n**für** (pour), **ohne** (sans), **durch** (à travers), **gegen** (contre), **um** (autour de, à) : *für mein**en** Vater, ohne mich*\n\n## 3. Pronoms à l'accusatif\n\nich → **mich**, du → **dich**, er → **ihn**, sie → **sie**, es → **es**, wir → **uns**, ihr → **euch**, sie/Sie → **sie/Sie**\n\n*Der Kuchen? Ich esse **ihn**.*\n\n## 4. Verbes à particule séparable\n\nLa particule va à la **fin** : **ein**laden, **an**rufen (téléphoner), **mit**bringen (apporter), **auf**stehen, **fern**sehen\n\n*Ich **lade** meine Freunde **ein**. / Marie **ruft** mich **an**.* Avec un modal : *Ich möchte dich **einladen**.*\n\n## 5. Verbes réfléchis\n\nsich freuen (se réjouir) : ich freue **mich**, du freust **dich**, er/sie freut **sich**, wir freuen **uns**, ihr freut **euch**, sie freuen **sich**\n\n## Merke dir!\n\n- Accusatif : seul **der** devient **den**.\n- La particule séparable ferme la phrase.",
+      "exercises": [
+        {
+          "title": "Akkusativ",
+          "statement": "a) Ich kaufe (ein) Kuli. b) Sie hat (eine) Schwester. c) Wir sehen (der) Direktor. d) Er isst (das) Brot. e) Ich habe (kein) Hund.",
+          "hint": "Masculin ?",
+          "solution": "a) einen; b) eine; c) den; d) das; e) keinen.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pronomen und Partikeln",
+          "statement": "a) Das Geschenk ist für (du). b) Wo ist der Kuchen? Ich sehe … nicht. c) anrufen: Afi / ihre Oma / am Sonntag. d) aufstehen: ich / um sechs Uhr.",
+          "hint": "Accusatif ; particule à la fin.",
+          "solution": "a) dich; b) ihn; c) Afi ruft am Sonntag ihre Oma an. (oder: ihre Oma am Sonntag an) d) Ich stehe um sechs Uhr auf.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Die Party",
+          "statement": "Schreibe acht Sätze über eine Geburtstagsparty. Benutze: einladen, mitbringen, sich freuen, für, einen.",
+          "hint": "Avant, pendant, après.",
+          "solution": "Beispiel: Ich lade meine Freunde ein. Yao bringt einen Kuchen mit. Afi hat ein Geschenk für mich. Ich freue mich sehr. Wir essen, singen und tanzen. Um acht Uhr rufe ich meine Oma an.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Feste in Deutschland und Togo (Les fêtes)",
+      "theme": "Feste",
+      "summary": "Comparer deux calendriers.",
+      "durationMinutes": 120,
+      "content": "## Der Text\n\n> In Deutschland feiert man am 24. Dezember Weihnachten. Die Familie kommt zusammen, es gibt einen Baum und Geschenke. Am 6. Dezember kommt der Nikolaus: Die Kinder stellen ihre Schuhe vor die Tür. An Ostern suchen sie Eier im Garten. In Togo feiern die Christen auch Weihnachten und Ostern. Die Muslime feiern Tabaski und das Ende vom Ramadan. Im Juli gibt es in Kara Evala: Die jungen Männer ringen. Im September feiern viele Menschen in Notsè Agbogbo-Za. Beim Yamsfest dankt man für die Ernte.\n\n*(feiern : fêter ; der Schuh : chaussure ; suchen : chercher ; ringen : lutter ; die Ernte : récolte)*\n\n## 1. Der Wortschatz\n\n- **Weihnachten** (Noël), **Ostern** (Pâques), **Neujahr** (Nouvel An), **Karneval**, **Hochzeit** (mariage), **Taufe** (baptême)\n- wünschen : *Frohe Weihnachten! Frohe Ostern! Ein gutes neues Jahr!*\n\n## 2. Man, es gibt\n\n- **man** + verbe à la 3e personne : *on*. *Man isst Fufu.*\n- **es gibt** + **accusatif** : *il y a*. *Es gibt **einen** Baum.*\n\n## 3. Vergleichen (comparer)\n\n- *In Deutschland …, **aber** in Togo …*\n- *In Togo feiert man **auch** …*\n- *Das ist **wie** bei uns.*\n\n## 4. Landeskunde (civilisation)\n\nLe **3 octobre** est la fête nationale allemande (réunification de 1990) ; le **27 avril**, celle du Togo. L'allemand est parlé en **Allemagne**, en **Autriche** et en **Suisse** notamment.\n\n## Merke dir!\n\n- man + 3e personne du singulier ; es gibt + accusatif.",
+      "exercises": [
+        {
+          "title": "Richtig oder falsch?",
+          "statement": "a) Der Nikolaus kommt am 6. Dezember. b) Evala ist in Lomé. c) An Ostern suchen Kinder Eier. d) Agbogbo-Za ist im Juli.",
+          "hint": "Relis le texte.",
+          "solution": "a) richtig; b) falsch (in Kara); c) richtig; d) falsch (im September).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "es gibt",
+          "statement": "Bilde Sätze: a) Markt (der) in Kpalimé; b) Schule (die) in unserem Dorf; c) Krankenhaus (das) in Kara.",
+          "hint": "einen, eine, ein.",
+          "solution": "a) Es gibt einen Markt in Kpalimé. b) Es gibt eine Schule in unserem Dorf. c) Es gibt ein Krankenhaus in Kara.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Lieblingsfest",
+          "statement": "Beschreibe dein Lieblingsfest (80 Wörter): Wann? Wo? Wer? Was macht man? Warum magst du es?",
+          "hint": "man, es gibt, denn.",
+          "solution": "On vérifie : date avec am ou im ; verbes en 2e position ; man + verbe au singulier ; justification avec denn ; respect des autres croyances.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Guten Appetit! (Repas, pluriel, wollen, möchten)",
+      "theme": "Essgewohnheiten",
+      "summary": "À table, en Allemagne et au Togo.",
+      "durationMinutes": 240,
+      "content": "## Der Dialog\n\n> **Mutter:** Das Essen ist fertig! Guten Appetit!\n> **Lena:** Danke, gleichfalls! Hm, das schmeckt gut. Was ist das?\n> **Mutter:** Das ist Fufu mit Soße. Möchtest du noch etwas?\n> **Lena:** Ja, gern. / Nein danke, ich bin satt.\n\n*(fertig : prêt ; gleichfalls : pareillement ; es schmeckt : c'est bon ; satt : rassasié)*\n\n## 1. Lebensmittel\n\n- der **Reis**, der **Fisch**, der **Mais**, der **Yams**, der **Saft** (jus) ; das **Brot**, das **Fleisch** (viande), das **Ei**, das **Wasser**, das **Gemüse** (légumes) ; die **Soße**, die **Tomate**, die **Kartoffel**, die **Milch**, die **Banane**\n- das **Frühstück** (petit déjeuner), das **Mittagessen**, das **Abendessen**\n\n## 2. Le pluriel des noms\n\nArticle pluriel : toujours **die**. Cinq types :\n\n- **-e**, souvent avec umlaut : der Tisch, die Tisch**e** ; der Stuhl, die St**ü**hl**e**\n- **-(e)n**, surtout féminins : die Tomate**n**, die Schwester**n**\n- **-er** : das Kind**er**, das Ei**er** ; das Buch, die B**ü**ch**er**\n- **sans** changement : der Lehrer, die Lehrer ; der Bruder, die Br**ü**der\n- **-s** : das Auto**s**, das Handy**s**\n\n## 3. Wollen, möchten, mögen\n\n- **wollen** (vouloir) : ich **will**, du willst, er will, wir wollen, ihr wollt, sie wollen\n- **möchten** (souhaiter, poli) : ich möchte, du möchtest, er **möchte**, wir möchten…\n- **mögen** (aimer) : ich **mag**, du magst, er mag, wir mögen…\n\n*Ich **möchte** einen Saft **trinken**.* / *Ich **mag** Fisch.*\n\n## 4. Verbes qui changent de voyelle\n\nSeulement avec **du** et **er/sie/es** : **essen** : du isst, er isst ; **nehmen** : du nimmst, er nimmt ; **sprechen** : du sprichst ; **fahren** : du f**ä**hrst ; **schlafen** : du schl**ä**fst\n\n## 5. Vergleich\n\n> In Deutschland isst man morgens oft Brot mit Käse oder Marmelade. Abends isst man oft kalt. In Togo isst man mittags und abends gern warm: Pâte, Fufu oder Reis. Viele essen mit der Hand. Vorher wäscht man sich die Hände.\n\n## Merke dir!\n\n- Pluriel : die ; à apprendre avec chaque nom.\n- *möchten* est plus poli que *wollen*.",
+      "exercises": [
+        {
+          "title": "Plural",
+          "statement": "a) das Buch; b) die Tomate; c) der Tisch; d) das Ei; e) das Auto.",
+          "hint": "Cinq types.",
+          "solution": "a) die Bücher; b) die Tomaten; c) die Tische; d) die Eier; e) die Autos.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Verben",
+          "statement": "a) Du (essen) viel Reis. b) Er (nehmen) Wasser. c) Ich (möchten) einen Tee. d) Sie (Sg., wollen) Fisch kaufen. e) (mögen) du Yams?",
+          "hint": "Voyelle ; modaux sans -t à la 3e personne.",
+          "solution": "a) isst; b) nimmt; c) möchte; d) will; e) Magst.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Essen bei uns",
+          "statement": "Schreibe 80 Wörter: Was isst man bei dir morgens, mittags, abends? Was magst du? Vergleiche mit Deutschland.",
+          "hint": "man, aber, auch.",
+          "solution": "On vérifie : man isst ; accusatif (einen Saft) ; pluriels ; comparaison avec aber ; phrase avec mögen.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Wie spät ist es? Zahlen ab 20 (Heure et nombres)",
+      "theme": "Essgewohnheiten",
+      "summary": "Compter plus loin, dire l'heure et le prix.",
+      "durationMinutes": 120,
+      "content": "## 1. Die Zahlen ab 20\n\nL'allemand dit l'**unité avant la dizaine**, avec **und** : 21 = **einundzwanzig** (un-et-vingt), 45 = **fünfundvierzig**\n\n20 zwanzig, 30 drei**ß**ig, 40 vierzig, 50 fünfzig, 60 **sechzig**, 70 **siebzig**, 80 achtzig, 90 neunzig, 100 (ein)hundert, 1 000 (ein)tausend\n\n235 : zweihundertfünfunddreißig. Un seul mot !\n\n## 2. Der Preis\n\n*Was kostet das Heft? — Es kostet dreihundert Francs.* / *Das ist zu teuer!* (trop cher) / *billig* (bon marché)\n\n## 3. Die Uhrzeit\n\n**Officielle** (gare, radio) : 15:05 = *fünfzehn Uhr fünf* ; 7:20 = *sieben Uhr zwanzig*\n\n**Courante**\n\n- 7:00 *sieben Uhr* ; 7:05 *fünf **nach** sieben* ; 7:15 ***Viertel nach** sieben*\n- **7:30 *halb acht*** : la moitié **vers huit** !\n- 7:45 ***Viertel vor** acht* ; 7:50 *zehn **vor** acht*\n\n*Wie spät ist es? — Es ist halb acht.* ; *Um wie viel Uhr isst du? — **Um** eins.*\n\n## 4. Der Tag\n\nam Morgen, am Vormittag, am Mittag, am Nachmittag, am Abend, **in der** Nacht\n\n*Ich stehe um halb sechs auf. Um sieben Uhr beginnt die Schule. Um Viertel nach zwölf esse ich.*\n\n## Merke dir!\n\n- 45 : fünf**und**vierzig.\n- *halb acht* = 7 h 30, pas 8 h 30.",
+      "exercises": [
+        {
+          "title": "Zahlen",
+          "statement": "Schreibe: a) 24; b) 37; c) 66; d) 99; e) 150.",
+          "hint": "Unité d'abord.",
+          "solution": "a) vierundzwanzig; b) siebenunddreißig; c) sechsundsechzig; d) neunundneunzig; e) (ein)hundertfünfzig.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Uhrzeit",
+          "statement": "Schreibe umgangssprachlich: a) 6:30; b) 8:15; c) 9:45; d) 10:10; e) 12:30.",
+          "hint": "halb + heure suivante.",
+          "solution": "a) halb sieben; b) Viertel nach acht; c) Viertel vor zehn; d) zehn nach zehn; e) halb eins.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Tag",
+          "statement": "Beschreibe deinen Tag mit sechs Uhrzeiten.",
+          "hint": "Heure en tête, verbe en deuxième.",
+          "solution": "Beispiel: Um halb sechs stehe ich auf. Um sechs Uhr esse ich. Um Viertel vor sieben gehe ich in die Schule. Um zwölf Uhr… On vérifie l'inversion et les particules séparables.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Was tut dir weh? (Santé, impératif, le médecin)",
+      "theme": "Gesundheit",
+      "summary": "Dire que l'on est malade et donner un conseil.",
+      "durationMinutes": 240,
+      "content": "## Der Dialog\n\n> **Arzt:** Guten Tag! Was fehlt Ihnen?\n> **Yao:** Ich habe Fieber und Kopfschmerzen. Mein Bauch tut weh.\n> **Arzt:** Seit wann?\n> **Yao:** Seit zwei Tagen.\n> **Arzt:** Wir machen einen Malariatest. Trinken Sie viel Wasser und bleiben Sie im Bett. Nehmen Sie die Tabletten genau nach Rezept.\n> **Yao:** Vielen Dank. Auf Wiedersehen!\n> **Arzt:** Gute Besserung!\n\n*(Was fehlt Ihnen? : qu'avez-vous ? ; Rezept : ordonnance ; Gute Besserung! : bon rétablissement)*\n\n## 1. Der Körper\n\nder **Kopf** (tête), das **Auge** / die Augen, das **Ohr** / die Ohren, die **Nase**, der **Mund**, der **Zahn** / die Zähne, der **Hals** (cou, gorge), der **Bauch**, der **Rücken** (dos), der **Arm**, die **Hand**, das **Bein** (jambe), der **Fuß** / die Füße\n\n## 2. Krank sein\n\n- *Ich bin krank / gesund / müde.* ; *Mir geht es schlecht.*\n- *Mein Kopf **tut** weh. Meine Augen **tun** weh.*\n- *Ich habe **Kopfschmerzen, Bauchschmerzen, Fieber, Husten** (toux), Schnupfen* (rhume)\n\n## 3. L'impératif\n\n- **du** : radical, sans *-st* ni *du* : *Trink Wasser! Geh zum Arzt! **Iss** Obst! **Nimm** die Tablette!*\n- **ihr** : *Trinkt! Geht!* (forme de *ihr*, sans pronom)\n- **Sie** : *Trinken **Sie**! Gehen **Sie**!*\n- **sein** : *Sei ruhig! Seid ruhig! Seien Sie ruhig!*\n\n*Steh **auf**! Rauch **nicht**!* ; plus poli avec **bitte**.\n\n## 4. Gesund bleiben\n\n*Schlaf genug! Wasch dir die Hände! Iss Obst und Gemüse! Mach Sport! Schlaf unter dem Moskitonetz!*\n\nEn cas de fièvre : **zum Arzt** ou au centre de santé, sans attendre.\n\n## Merke dir!\n\n- tut weh (un), tun weh (plusieurs).\n- du : Trink! ; Sie : Trinken Sie!",
+      "exercises": [
+        {
+          "title": "Der Körper",
+          "statement": "Womit …? a) sehen; b) hören; c) laufen; d) essen. (Mit den …/ dem …)",
+          "hint": "Yeux, oreilles, jambes, bouche.",
+          "solution": "a) mit den Augen; b) mit den Ohren; c) mit den Beinen (Füßen); d) mit dem Mund.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Imperativ",
+          "statement": "Setze in den Imperativ (du / Sie): a) viel Wasser trinken; b) die Tablette nehmen; c) früh aufstehen.",
+          "hint": "Voyelle de nehmen ; particule.",
+          "solution": "a) Trink viel Wasser! / Trinken Sie viel Wasser! b) Nimm die Tablette! / Nehmen Sie die Tablette! c) Steh früh auf! / Stehen Sie früh auf!",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Beim Arzt",
+          "statement": "Schreibe einen Dialog (zehn Zeilen) zwischen einem Arzt und einer Patientin.",
+          "hint": "Symptômes, durée, conseils, vœu.",
+          "solution": "On vérifie : forme Sie ; deux symptômes ; seit + durée ; deux impératifs ; Gute Besserung! Le médecin fait un test avant de donner un traitement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

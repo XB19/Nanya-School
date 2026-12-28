@@ -1,0 +1,413 @@
+{
+  "course": {
+    "title": "Anglais 1re",
+    "subjectCode": "ANG",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re (séries A4, C et D), construit sur le programme officiel d'anglais (2024) : 13 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "The Commonwealth (Le Commonwealth)",
+      "theme": "Governance",
+      "summary": "Décrire une organisation et résumer.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **member state**, **cultural ties** (liens culturels), **common language**, **former colony** (ancienne colonie), **headquarters** (siège)\n- **the rule of law** (l'État de droit), **human rights**, **good governance**, **individual liberty**, **free trade**, **prosperity**, **egalitarianism**, **multilateralism**, **world peace**\n- to **join** (adhérer), to **cooperate**, to **promote**\n\n## Read\n\n*The Commonwealth is a voluntary association of 56 independent countries. Most of them were once ruled by Britain, but some, such as Rwanda, Mozambique, Gabon and Togo, were not or were only partly. Togo and Gabon joined in 2022. The modern Commonwealth was born in 1949 with the London Declaration, which allowed republics to be members. King Charles III is its Head, but he has no power over the members. Its headquarters are in London. Member states share values: democracy, human rights, the rule of law and equality. They cooperate in education, trade, climate action and sport. The Commonwealth Games take place every four years.*\n\n## Describing: link words\n\n- **linguistic** : *They share a common language.*\n- **historical** : *Many of them used to be British colonies.*\n- **political** : *They promote democracy.* ; **economic** : *They trade with one another.*\n\n## Togo and the Commonwealth\n\n**Advantages** : bourses, échanges, anglais, marché. **Question** : comment renforcer l'anglais dans un pays francophone ?\n\n## Write: a summary paragraph\n\n1. phrase d'introduction : *The passage is about…* 2. trois idées clés. 3. phrase de conclusion. Un seul temps : le **présent**.\n\n## Remember\n\n- 56 members, one common language, shared values, no central government.",
+      "exercises": [
+        {
+          "title": "True or false?",
+          "statement": "a) The King of England rules all the member states. b) Togo joined in 2022. c) The headquarters are in New York. d) Membership is voluntary.",
+          "hint": "Deux fausses.",
+          "solution": "a) False: he is Head of the Commonwealth, without power over the members. b) True. c) False: in London. d) True.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Matching",
+          "statement": "Match: the rule of law, free trade, headquarters, to join / main office, to become a member, everybody obeys the law, commerce without barriers.",
+          "hint": "Vocabulaire.",
+          "solution": "the rule of law: everybody obeys the law; free trade: commerce without barriers; headquarters: main office; to join: to become a member.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Summarize",
+          "statement": "Summarize the passage in about 50 words.",
+          "hint": "Tes propres mots.",
+          "solution": "Exemple : *The passage is about the Commonwealth, a voluntary group of 56 countries, most of which used to be British colonies. Its members share values such as democracy and human rights, and they cooperate in many fields. The King is only its symbolic Head. Togo became a member in 2022.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Different types of regimes (Les types de régimes)",
+      "theme": "Governance",
+      "summary": "Nommer, écouter, résumer.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **monarchy**, **kingdom**, **king / queen** ; **democracy**, **president**, **parliament** ; **dictatorship**, **tyranny** ; **oligarchy** (pouvoir de quelques-uns) ; **theocracy** (pouvoir religieux)\n- **fair election** (juste) / **rigged election** (truquée), **vote**, **ballot box** (urne), **to rule** (gouverner), **to overthrow** (renverser), **freedom of speech**\n\n## Read\n\n*In an absolute monarchy, the king makes the laws. In a constitutional monarchy, like Britain or Japan, the king or queen reigns but does not rule: the Prime Minister governs. In a democracy, citizens choose their leaders in free and fair elections, courts are independent and newspapers can criticize. In a dictatorship, one person or a small group holds all the power. Elections may exist, but they are rigged; opponents are arrested. In an oligarchy, a few rich families decide. In a theocracy, religious leaders rule in the name of God. In real life, regimes are often mixed, and a democracy can slowly die if nobody protects it.*\n\n## Listening: strategy\n\n1. **Avant** : lis les questions, devine les mots. 2. **1re écoute** : idée générale. 3. **2e écoute** : détails, chiffres. 4. **3e** : vérifie.\n\nDemande à un camarade de te lire le texte à haute voix.\n\n## Interpret\n\n*The king reigns but does not rule.* → *Le roi règne mais ne gouverne pas.*\n\n**Faux amis** : *actually* = en fait ; *to pretend* = faire semblant ; *eventually* = finalement ; *politics* = la politique, *a policy* = une politique.\n\n## Remember\n\n- fair / rigged ; reign / rule.",
+      "exercises": [
+        {
+          "title": "Name the regime",
+          "statement": "a) One man has all the power. b) Citizens choose their leaders. c) A few rich people decide. d) Priests govern.",
+          "hint": "Cinq régimes.",
+          "solution": "a) Dictatorship; b) democracy; c) oligarchy; d) theocracy.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What is the difference between an absolute and a constitutional monarchy? b) Give three characteristics of a democracy. c) Why are elections not enough?",
+          "hint": "Relis le milieu.",
+          "solution": "a) In the first, the king makes the laws; in the second, he reigns but a Prime Minister governs. b) Fair elections, independent courts, free press. c) Because they can be rigged and opponents can be arrested.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Translate",
+          "statement": "*In a dictatorship, elections may exist, but they are rigged. Actually, the people have no choice.*",
+          "hint": "Attention au faux ami.",
+          "solution": "Dans une dictature, il peut y avoir des élections, mais elles sont truquées. En fait, le peuple n'a pas le choix.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Women and occupations (La femme et l'emploi)",
+      "theme": "Gender equity",
+      "summary": "Débattre et argumenter.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **occupation / job**, **employer / employee**, **wage / salary**, to **earn one's living** (gagner sa vie), to **hire** (embaucher), to **get fired** (être renvoyé), to **apply for** (postuler)\n- **sexual harassment** (harcèlement), **discrimination**, **equal pay**, **maternity leave** (congé de maternité), **glass ceiling** (plafond de verre)\n- **emancipation**, **fulfilment**, **achievement**\n\n## Grammar: however, yet, although, despite\n\n- ***However,*** *she got the job.* ; *She is qualified, **yet** she earns less.*\n- ***Although*** *she is qualified, she earns less.* (phrase)\n- ***Despite / In spite of*** *her diploma, she earns less.* (nom ou -ing)\n\n## Read\n\n*Mawuli repairs lorries in Kara. When she opened her garage, men laughed: \"A woman under a lorry!\" Despite the jokes, she stayed. She arrived first and left last. Today she employs four people, two of them women. Yet things are not easy. Banks trust her less than her male colleagues, and customers still ask to \"speak to the boss\". \"I am the boss,\" she smiles. Many jobs are called men's jobs only because women were kept away from them. A lorry does not know who is holding the spanner.*\n\n## Debate\n\n- donner la parole : *What do you think, Afi?*\n- argumenter : *First of all… / For instance…*\n- s'opposer : *I see your point, but…*\n- conclure : *To sum up…*\n\n## Remember\n\n- although + phrase ; despite + nom.",
+      "exercises": [
+        {
+          "title": "Choose",
+          "statement": "a) (Despite / Although) her age, she works hard. b) (Despite / Although) she is young, she manages the shop. c) She applied for the job; (however / despite), she was not hired.",
+          "hint": "Nom ou phrase ?",
+          "solution": "a) Despite; b) Although; c) however.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rephrase",
+          "statement": "a) Although it rained, she went to work. (Despite) b) Despite her talent, she was fired. (Although)",
+          "hint": "Transforme.",
+          "solution": "a) Despite the rain, she went to work. b) Although she was talented, she was fired.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argumentative text",
+          "statement": "\"Women should not do men's jobs.\" Discuss in 15 lines.",
+          "hint": "Opinion, raisons, objection, conclusion.",
+          "solution": "Vérifie : thèse ; exemples (mécanicienne, chirurgienne, pilote) ; réponse à l'objection de la force physique ou de la maternité ; connecteurs *however, although, despite* ; conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Pre-established gender roles (Les rôles pré-établis)",
+      "theme": "Gender equity",
+      "summary": "Lire à haute voix, écrire un « talk ».",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **stereotype**, **housework / chores**, **to bring up** (élever), **to be expected to** (être censé), **boyish / girlish**, **to blame**, **to break a rule**\n- **decision making**, **ruling** (direction), **role model** (modèle)\n\n## Grammar: to be expected to, to be supposed to\n\n*Girls **are expected to** cook. Boys **are not supposed to** cry.* : ce que la société attend, pas ce qui est juste.\n\n## Read\n\n*When Efua was born, people brought dolls. When her brother was born, they brought a ball. Nobody meant any harm. But little by little, the lessons entered: \"Girls don't climb trees.\" \"Boys don't cry.\" At ten, Efua swept while her brother played. At fifteen, he could not even boil an egg. When he left for university, he ate bread for a month, until he telephoned: \"Efua, how do you make rice?\" She laughed, then taught him. Gender roles are not written in our blood. They are habits, and habits can change.*\n\n## Reading aloud\n\n- **pauses** : virgule courte, point long\n- **accent** : on appuie sur les mots importants : *Nobody meant any **HARM**.*\n- questions ouvertes : voix qui **descend** ; questions oui/non : voix qui **monte**\n\n## Write: a talk\n\nDiscours **informel** : *Hi everybody! / Have you ever wondered why…? / Let me tell you a story. / So, next time…, / Thank you.* Phrases courtes, contractions (*don't, it's*), questions au public.\n\n## Remember\n\n- Le sexe est biologique ; les rôles sont appris.",
+      "exercises": [
+        {
+          "title": "Synonyms",
+          "statement": "Find in the text a word that means: a) toys that look like babies; b) cleaned the floor; c) phoned; d) things we do regularly.",
+          "hint": "Relis dans l'ordre.",
+          "solution": "a) dolls; b) swept; c) telephoned; d) habits.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expected to",
+          "statement": "Write three sentences about your community with *are expected to* and one personal comment for each.",
+          "hint": "Constat, puis avis.",
+          "solution": "Exemple : *Girls are expected to fetch water. I think that boys can do it too. Men are expected to pay for everything. This is unfair when the wife also has a salary.*",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A talk",
+          "statement": "Write a two-minute talk (15 lines) for your classmates on gender roles at home.",
+          "hint": "Question d'accroche, histoire, proposition.",
+          "solution": "Vérifie : ton oral ; une histoire vraie ou plausible ; une proposition concrète (tour de vaisselle) ; fin. Exemple d'accroche : *Hi everybody! Who washed the plates this morning? Hands up!*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Water pollution (La pollution de l'eau)",
+      "theme": "The environment",
+      "summary": "Comprendre et écrire une lettre formelle.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **germs**, **worms** (vers), **disease**, **cholera**, **typhoid**, **sewage** (eaux usées), **chemicals**, **fertilizer** (engrais), **latrine**\n- to **pollute**, to **contaminate**, to **boil**, to **filter**, to **disinfect**, **drinking water**, **borehole** (forage), **well**\n\n## Read\n\n*The river of our village looks clean, but it carries death. Upstream, people wash motorbikes and throw rubbish. Latrines are built too close to the wells. After the first rains, fertilizer from the cotton fields runs into the water. Last year, forty children had diarrhoea in one month. The nurse explained that germs are too small to be seen. \"Clear water is not always safe water,\" she said. She taught families to boil water, to cover the jars and to wash their hands with soap. The number of sick children fell by half.*\n\n## Role play\n\n*A: Why are you washing your motorbike in the river?*\n*B: It is only a little oil.*\n*A: A little oil, every day, from everybody. People drink this water downstream!*\n\n## Write: a formal letter\n\n*Your address, date (en haut à droite)*\n*The Director, … (adresse du destinataire, à gauche)*\n*Dear Sir or Madam,*\n*__Request for the disinfection of our wells__*\n*I am writing on behalf of… / Since January, … / We would be grateful if you could… / We look forward to your reply.*\n*Yours faithfully,* (nom inconnu) / *Yours sincerely,* (nom connu)\n*Signature, name*\n\nPas de contractions dans une lettre formelle.\n\n## Remember\n\n- Dear Sir or Madam → Yours **faithfully** ; Dear Mr Adjavon → Yours **sincerely**.",
+      "exercises": [
+        {
+          "title": "Vocabulary",
+          "statement": "Complete: boil, germs, borehole, sewage. a) … are too small to be seen. b) You should … water before drinking it. c) … must not run into the river. d) The new … gives clean water.",
+          "hint": "Sens.",
+          "solution": "a) Germs; b) boil; c) Sewage; d) borehole.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) Give three causes of pollution in the text. b) What did the nurse teach? c) What was the result?",
+          "hint": "Trois parties.",
+          "solution": "a) Washing motorbikes and rubbish, latrines near the wells, fertilizer. b) To boil water, cover jars, wash hands with soap. c) The number of sick children fell by half.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Formal letter",
+          "statement": "As the youth leader of your village, write to an NGO to ask for the disinfection of your wells.",
+          "hint": "Forme, faits, demande précise.",
+          "solution": "Vérifie : adresses, date, objet ; faits chiffrés ; demande polie *We would be grateful if you could…* ; engagement de la population ; *Yours faithfully*. Pas de contraction.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Hunting and national parks (La chasse et les parcs)",
+      "theme": "The environment",
+      "summary": "Traduire, résumer, convaincre.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- to **go hunting**, **hunter**, **poacher** (braconnier), **trap** (piège), **game** (gibier)\n- **fauna / flora**, **wildlife**, **endangered species** (espèce menacée), **savannah**, **forest ranger** (garde)\n- to **preserve**, to **destroy**, to **protect**, to **attract tourists**\n\n## Read\n\n*Uncle Abalou has always been a hunter, like his father. In those days, he says, there were antelopes behind the house. Now he walks all night and comes back with nothing. Part of the answer lies in the Fazao-Malfakassa National Park, where a few elephants still live. Poachers enter it with guns; herds and fields nibble its borders. Without parks, our children will know buffaloes only from banknotes and books. But parks must also feed people: villagers can work as guides, rangers or cooks, and sell honey. A living elephant earns money every year; a dead one earns money only once.*\n\n## Translate\n\n- *He walks all night and comes back with nothing.* → *Il marche toute la nuit et revient bredouille.* : **équivalence**, une expression pour une autre.\n- *Hunting is forbidden.* → *Il est interdit de chasser.* : nom → verbe, **transposition**.\n\n## Create: an advertisement\n\n- **slogan** court : *Come and hear the savannah breathe!*\n- **images** : éléphant au lever du soleil\n- **verbes** à l'impératif : *Discover, Listen, Protect*\n- **infos** : lieu, prix, contact\n\n## Remember\n\n- Une publicité : un slogan, une image, une action.",
+      "exercises": [
+        {
+          "title": "Definitions",
+          "statement": "Who or what is it? a) A person who hunts illegally. b) All the animals of a region. c) A person who guards the forest. d) An object used to catch animals.",
+          "hint": "Vocabulaire.",
+          "solution": "a) A poacher; b) fauna (wildlife); c) a (forest) ranger; d) a trap.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Translate into French",
+          "statement": "*Hunting is forbidden in national parks. Poachers destroy wildlife for quick money.*",
+          "hint": "Commence par « il est interdit ».",
+          "solution": "Il est interdit de chasser dans les parcs nationaux. Les braconniers détruisent la faune pour de l'argent facile.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Advertisement",
+          "statement": "Create a radio advertisement (30 seconds, about 70 words) to promote a park in Togo.",
+          "hint": "Sons, voix, slogan.",
+          "solution": "Exemple : *(Birds singing.) Voice: Close your eyes. What do you hear? No cars, no phones. Just the savannah. Come to Fazao! Walk with our guides, taste local honey, sleep under a million stars. Every ticket pays a ranger and protects an elephant. Fazao: come as a visitor, leave as a friend of nature.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "The Internet (L'internet)",
+      "theme": "Science and technology",
+      "summary": "Débattre de l'utilité d'internet.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **network**, **data**, **software** (logiciel), **virus**, **memory**, **password**, **search engine** (moteur de recherche), **link** (lien)\n- to **save** (enregistrer), to **delete** (supprimer), to **download / upload**, to **import / export**, to **lock**, to **log in / out**\n\n## Read\n\n*In 1995, a student who needed a book travelled from Dapaong to Lomé. Today, he opens a phone. The Internet is the largest library in the world, but it is a library without a librarian: nobody has checked every page. A clever user asks three questions. Who wrote this? When? Can I find it elsewhere? The Internet also sells, teaches, pays and connects. But it needs electricity, credit and good English. Those who have none of these are left behind. The digital divide may become the new illiteracy.*\n\n## Grammar: relative pronouns\n\n- **who** : personne ; **which** : chose ; **that** : les deux ; **whose** : dont (possession) ; **where** : lieu\n\n*a student **who** needed a book* ; *a tool **which** connects people* ; *a girl **whose** phone was stolen*\n\n## Debate: is the Internet good for pupils?\n\n- **for** : information, langues, cours, prix bas\n- **against** : distraction, copie, dangers, coût\n- **balance** : *It depends on how we use it.*\n\n## Translate\n\n*to be left behind* → *être laissé pour compte*. *digital* → *numérique* (et non *digital*).\n\n## Remember\n\n- Who? When? Elsewhere? : trois questions avant de croire.",
+      "exercises": [
+        {
+          "title": "Relative pronouns",
+          "statement": "a) The man … repaired my computer is my uncle. b) The site … I use is free. c) The pupil … password was stolen is crying.",
+          "hint": "Personne, chose, possession.",
+          "solution": "a) who / that; b) which / that; c) whose.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Odd one out",
+          "statement": "a) save, delete, sweep, download; b) password, kitchen, network, virus; c) to log in, to log out, to log on, to dance.",
+          "hint": "Un mot étranger à l'informatique.",
+          "solution": "a) sweep; b) kitchen; c) to dance.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Debate",
+          "statement": "\"The Internet makes pupils lazy.\" Write three arguments for, three against, and your conclusion.",
+          "hint": "Conclusion : it depends…",
+          "solution": "Exemple : pour : *copying homework, less reading, distraction* ; contre : *free lessons, videos for difficult subjects, practice of languages*. Conclusion : *The Internet does not make pupils lazy; it shows who already wants to learn. Teachers should show how to use it.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Cybercrime (La cybercriminalité)",
+      "theme": "Science and technology",
+      "summary": "Superlatifs ; un article pour dénoncer.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **cyber-attack**, **threat**, **fraud**, **scam** (arnaque), **scammer**, **hacker**, **target** (cible), **victim**, **detective**, **complaint** (plainte), **terrorist**\n- to **commit a crime**, to **trick / to cheat** (tromper), to **steal**, to **harm**, to **be at risk**, to **report** (signaler)\n\n## Grammar: superlatives\n\n- court : **the -est**. *the cheap**est***\n- long : **the most …**. ***the most** dangerous*\n- irréguliers : **the best**, **the worst**, **the least**\n- infériorité : **the least** + adjectif\n\n*It is **the most common** scam **in** the country.* (lieu : **in**)\n\n## Read\n\n*Amana's mother received a call. A man was crying: \"Your son has had an accident. Send money for the operation!\" In panic, she sent 80,000 francs. Ten minutes later, her son walked in, in perfect health. The scammer had used the oldest trick in the world: fear. Cybercriminals do not only attack machines; they attack feelings. Love, greed, pity, panic: these are their best weapons. The safest answer is also the simplest: hang up, breathe, and call the person yourself. Then keep the messages and report the case to the police.*\n\n## Write: an article\n\n- **headline** : court, au présent. *Fear Costs Mother 80,000 Francs*\n- **first paragraph** : who, what, when, where\n- **then** : how, why, une citation\n- **end** : advice\n\n## Remember\n\n- the + -est / the most ; the worst, the best.\n- Hang up, check, report.",
+      "exercises": [
+        {
+          "title": "Superlatives",
+          "statement": "a) This is (dangerous) site. b) It was (bad) day of my life. c) She is (clever) detective in the team. d) It is (good) solution.",
+          "hint": "Irréguliers : deux.",
+          "solution": "a) the most dangerous; b) the worst; c) the cleverest; d) the best.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What trick did the scammer use? b) What are cybercriminals' \"best weapons\"? c) What three things should you do?",
+          "hint": "Fin du texte.",
+          "solution": "a) Fear: he pretended that her son had had an accident. b) Feelings such as love, greed, pity and panic. c) Hang up, call the person yourself, report the case and keep the messages.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Article",
+          "statement": "Write an article (about 20 lines) to teach people how not to fall into the trap of scammers.",
+          "hint": "Titre, faits, conseils.",
+          "solution": "Vérifie : titre accrocheur ; exemple concret ; trois conseils à l'impératif (*Never give your code. Check the number. Talk to somebody.*) ; un superlatif ; phrase finale. Ne pas expliquer comment arnaquer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Love for the motherland (L'amour de la patrie)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Symboles, discours rapporté, discours.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **fatherland / motherland / homeland** (patrie), **flag**, **national anthem** (hymne), **coat of arms** (armoiries), **emblem**, **country motto** (devise), **glory**, **civism**\n- to **hoist the flag** (hisser), to **stand still** (se tenir immobile), to **be proud of** (être fier de), to **serve**\n\n**The motto of Togo** : *Work, Liberty, Homeland* (*Travail, Liberté, Patrie*).\n\n## Grammar: indirect speech (revision)\n\n- *\"I **love** my country,\" she said.* → *She said that she **loved** her country.*\n- *\"**Stand** up!\" he ordered.* → *He ordered us **to stand** up.*\n- verbes utiles : **promise, advise, warn, admit, explain**. *\"You should vote,\" she told me.* → *She **advised** me **to vote**.*\n\n## Read\n\n*On Monday morning, the flag was going up and two boys were laughing. The headmaster said nothing. After the anthem, he told them a story. He said that in 1960 his mother had walked thirty kilometres to see that flag rise for the first time. He explained that she could not read, but that she had cried. He did not punish the boys. He asked them to hoist the flag the next Monday. They did it slowly, and nobody laughed. Loving your country is not hating other countries. It is paying taxes, respecting the queue, telling the truth and doing your work well.*\n\n## Write: a speech\n\n*Ladies and gentlemen, dear friends, / Today, I would like to talk about… / First… Second… / Let me finish with… / Long live Togo! Thank you.*\n\nProcédés : **trois** termes, répétition (*We need… We need… We need…*), question.\n\n## Remember\n\n- advise / ask / order somebody **to** do.\n- Patriotism is what you do when nobody is watching.",
+      "exercises": [
+        {
+          "title": "Symbols",
+          "statement": "Match: flag, anthem, motto, coat of arms / song, drawing of symbols, piece of cloth, short sentence.",
+          "hint": "Quatre symboles.",
+          "solution": "flag: piece of cloth; anthem: song; motto: short sentence; coat of arms: drawing of symbols.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Reporting verbs",
+          "statement": "Rewrite with the verb given: a) \"I will serve my country.\" (promise) b) \"You should respect the flag.\" (advise / me) c) \"Don't cheat!\" (warn / us)",
+          "hint": "to / not to.",
+          "solution": "a) He promised to serve his country (or: that he would serve…). b) He advised me to respect the flag. c) He warned us not to cheat.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Speech",
+          "statement": "Write a speech (15 lines) on love for one's country for 27 April.",
+          "hint": "Trois actes concrets.",
+          "solution": "Vérifie : adresse, annonce, trois idées avec exemples, une répétition, fin. Exemple : *We need citizens who plant. We need citizens who pay. We need citizens who tell the truth…*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Preserving our cultural heritage (Notre héritage culturel)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Used to, would, no matter.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **forefathers** (ancêtres), **humility**, **respect**, **greetings**, to **bow**, **dressing** (habillement), **mask**, **drum**, **storyteller** (conteur), **community life**, **custom**\n- to **hand down** (transmettre), to **preserve**, to **fade away** (disparaître), **outdated** (dépassé)\n\n## Grammar: used to, would\n\n- **used to + verbe** : habitude ou état du passé, **terminé**. *We **used to** sleep on mats.* Négation : *didn't use to*.\n- **would + verbe** : action **répétée** du passé, pas un état. *Every evening, Grandma **would** tell stories.*\n\nNe confonds pas : *I **am used to** get**ting** up early* = je suis habitué à.\n\n## Grammar: no matter\n\n***No matter who** you are, **no matter where** you live, greet your elders.* : peu importe qui, où, comment, ce que.\n\n## Read\n\n*In the evening, my grandfather used to sit under the mango tree. Children would come from every house. He would begin: \"Once upon a time…\" and we would answer. Today the tree is still there, but each child holds a phone. Should we cry? My cousin Komi had another idea. He recorded forty tales, in Ewe and in French, and put them online. Now children in Paris listen to my grandfather. Preserving is not locking things in a box; it is keeping them alive. Some customs that hurt people must go. The others need new voices.*\n\n## Remember\n\n- used to : avant, plus maintenant.\n- to be used to + **-ing**.",
+      "exercises": [
+        {
+          "title": "Used to",
+          "statement": "Complete with *used to* or *didn't use to*: a) People … travel on foot. b) We … have phones in 1980. c) My aunt … weave cloth, but now she sells phones.",
+          "hint": "Vrai ou faux autrefois ?",
+          "solution": "a) used to; b) didn't use to; c) used to.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rephrase with *no matter*",
+          "statement": "a) It is not important where you live; respect your elders. b) It is not important how rich he is; he must obey the law. c) It is not important what they say; keep your language.",
+          "hint": "No matter + where / how / what.",
+          "solution": "a) No matter where you live, respect your elders. b) No matter how rich he is, he must obey the law. c) No matter what they say, keep your language.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Speech or essay",
+          "statement": "\"Traditional ceremonies are outdated.\" Answer in about 20 lines. Use *used to* and *no matter*.",
+          "hint": "Garder, adapter, abandonner.",
+          "solution": "Vérifie : distinction entre valeurs (respect, solidarité), formes à adapter et pratiques nuisibles à abandonner ; exemples précis (contes, Evala, Agbogbo-Za) ; respect des croyances ; deux structures du cours.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Women's inheritance problems in Togo (L'héritage des femmes)",
+      "theme": "Social injustice",
+      "summary": "Exposer un problème et rédiger un rapport.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **inheritance** (héritage), **heir / heiress**, **widow** (veuve), **land**, **property**, **will** (testament), **share** (part), **deed** (titre de propriété)\n- **injustice / unfairness**, **discrimination**, **threat**, **misunderstanding**, **civil rights**\n- to **inherit**, to **divide**, to **evict** (expulser), to **claim** (réclamer), to **go to court**\n\n## Read\n\n*When Akou's father died, her three brothers divided the land. \"You will marry,\" they told her. \"Your husband has land.\" Akou had cared for their father for six years. She did not shout. She went to a women's association, which explained that the Family Code gives daughters and sons equal rights. The chief called the family. The eldest brother argued that custom was custom. \"Custom also says that we thank those who care for our parents,\" answered the chief. Akou received her share and planted cashew trees. Two of her brothers now buy her nuts. The law existed; someone had to use it.*\n\n## Causes, consequences, solutions\n\n- **causes** : coutumes, ignorance de la loi, pas de testament, pauvreté\n- **consequences** : misère des veuves, conflits, terres mal utilisées\n- **solutions** : mariage à l'état civil, testament, information, aide juridique, médiation\n\n## Presenting (an exposé)\n\n*Good morning. My talk is about… / I have divided it into three parts. / Let us start with… / Let us now move on to… / In conclusion… / Do you have any questions?*\n\n## Write: a report\n\nTitre, date, source ; faits ; analyse ; recommandations. **Voix passive** utile : *Widows **are** often **evicted**.*\n\n## Remember\n\n- to inherit **from** somebody ; to **divide** into.",
+      "exercises": [
+        {
+          "title": "Word families",
+          "statement": "Give the noun: a) to inherit; b) unfair; c) to threaten; d) to misunderstand.",
+          "hint": "-ance, -ness, -ing.",
+          "solution": "a) inheritance; b) unfairness; c) threat; d) misunderstanding.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What argument did the brothers use? b) How did the chief answer? c) Explain: \"The law existed; someone had to use it.\"",
+          "hint": "Coutume contre coutume.",
+          "solution": "a) She would marry and her husband had land; and custom. b) Custom also says that we thank those who care for our parents. c) A right is useless if people do not know it or dare not claim it.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Report",
+          "statement": "Write a report (15 lines) on women's inheritance problems in your area: causes, consequences, two recommendations.",
+          "hint": "Neutre, sans noms de personnes réelles.",
+          "solution": "Vérifie : plan visible ; au moins une phrase passive ; faits et non insultes ; recommandations réalistes (séances d'information, enregistrement des mariages).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Parental irresponsibility (L'irresponsabilité parentale)",
+      "theme": "Social injustice",
+      "summary": "Inversion et phrases conditionnelles.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **irresponsible**, **duty**, **role**, **children's rights**, **pregnancy**, **neglect** (négligence), **support**, **agreement / disagreement**\n- to **refuse**, to **object to** (s'opposer à), to **reject**, to **abandon**, to **provide for** (subvenir aux besoins de), to **behave** (se comporter)\n\n## Grammar: inversion after negative adverbs\n\n**hardly, scarcely, seldom, rarely, never** en tête : **auxiliaire + sujet**.\n\n- *He **seldom comes** home.* → *__Seldom does__ he **come** home.*\n- *I **have never seen** such neglect.* → *__Never have__ I **seen** such neglect.*\n\n## Grammar: conditional type 3\n\nRegret, passé irréel : **if + past perfect, would have + participe passé**.\n\n*If he **had paid** the fees, she **would have finished** school.*\n\n## Read\n\n*Sena was seventeen when she became pregnant. The boy's father shut the door. Her own father shouted, then stopped speaking to her. Hardly had the baby been born when she left school. \"If somebody had listened to me,\" she says, \"I would have taken my exam.\" Parents are not only people who give life. They feed, protect, teach and listen. Some fathers disappear; some mothers leave everything to the grandmother. Money is not always the reason: seldom does a child ask for a car, often he asks for time. Irresponsibility is inherited, unless someone decides to stop it.*\n\n## Remember\n\n- Never have I… ; Seldom does he…\n- if + had + participe, would have + participe.",
+      "exercises": [
+        {
+          "title": "Type 3",
+          "statement": "a) If she (stay) at school, she (become) a nurse. b) If they (talk) together, they (not quarrel).",
+          "hint": "had + pp ; would have + pp.",
+          "solution": "a) had stayed / would have become; b) had talked / would not have quarrelled.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Inversion",
+          "statement": "Rewrite: a) He never helps his children. (Never…) b) They have rarely visited the school. (Rarely…) c) She seldom complains. (Seldom…)",
+          "hint": "Auxiliaire avant le sujet.",
+          "solution": "a) Never does he help his children. b) Rarely have they visited the school. c) Seldom does she complain.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Debate paragraph",
+          "statement": "Causes and consequences of parental irresponsibility: write a structured paragraph (15 lines), then translate its first sentence into French.",
+          "hint": "Ni accuser tous les parents, ni excuser tout.",
+          "solution": "Vérifie : causes (pauvreté, grossesses précoces, exemple reçu, alcool) ; conséquences (abandon scolaire, délinquance, tristesse) ; une inversion ; une solution ; traduction fidèle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Art and tourism (L'art et le tourisme)",
+      "theme": "Tourism and cultural values",
+      "summary": "Présenter un site et montrer son utilité.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **craft** (artisanat), **craftsman / craftswoman**, **carving** (sculpture sur bois), **pottery**, **weaving**, **batik**, **souvenir**\n- **tourist site**, **guide**, **waterfall** (cascade), **castle**, **landscape** (paysage), **world heritage site**\n- to **attract**, to **be located in** (être situé), to **be worth visiting** (valoir la visite)\n\n## Grammar: be worth + -ing ; passive\n\n*Koutammakou **is worth visiting**.* / *It **was listed** by UNESCO in 2004. The houses **are built** by hand.*\n\n**Passif** : **be + participe passé** ; le temps est porté par *be*.\n\n## Read\n\n*Koutammakou, the land of the Batammariba, is located in the north-east of Togo. Its tower-houses, called takienta, are built with earth, wood and straw. No architect has ever drawn them, yet architects travel from far away to see them. The site was added to the World Heritage List in 2004. Tourism brings money to guides, cooks and potters. But it can also hurt: when dances are sold every hour, they lose their soul. Good tourism asks for permission before it takes a photograph and pays a fair price for a pot.*\n\n## Presenting a place\n\n1. **location** ; 2. **history** ; 3. **description** ; 4. **activities** ; 5. **advice**.\n\n## Art, tourism, development\n\nemplois, routes, devises, fierté ; risques : déchets, folklore vide, inégal partage.\n\n## Remember\n\n- be worth + **-ing**.\n- passif : *are built, was listed, will be protected*.",
+      "exercises": [
+        {
+          "title": "Passive",
+          "statement": "a) They sell masks here. → Masks … b) Women make these pots. → These pots … c) UNESCO listed the site in 2004. → The site …",
+          "hint": "be au bon temps.",
+          "solution": "a) Masks are sold here. b) These pots are made by women. c) The site was listed by UNESCO in 2004.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What are the takienta made of? b) How can tourism hurt a culture? c) What does \"good tourism\" do?",
+          "hint": "Fin du texte.",
+          "solution": "a) Earth, wood and straw. b) When dances are sold all the time, they lose their meaning. c) It asks permission and pays fair prices.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Paragraph",
+          "statement": "Your friend thinks that art and tourist sites are useless. Write a paragraph (15 lines) with examples from Togo.",
+          "hint": "Économie, culture, éducation.",
+          "solution": "Vérifie : exemple situé (Koutammakou, cascades de Kpalimé, Aného) ; chaîne d'emplois ; fierté et transmission ; une limite ; une phrase avec *is worth visiting*.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

@@ -68,7 +68,11 @@ public class DataSeeder implements ApplicationRunner {
 
     @Override
     public void run(ApplicationArguments args) {
-        if (schoolRepository.count() > 0) return;
+        if (schoolRepository.count() > 0) {
+            // Base déjà remplie : on ajoute seulement les matières apparues depuis.
+            TenantContext.runAs(TenantContext.ROOT, () -> tx.executeWithoutResult(s -> addMissingSubjects()));
+            return;
+        }
 
         // Données communes (niveaux, matières), écoles et compte plateforme
         School[] schools = TenantContext.callAsRoot(() -> tx.execute(s -> seedPlatform()));
@@ -78,6 +82,12 @@ public class DataSeeder implements ApplicationRunner {
         log.info("Données de démo : superadmin@nanya.school, école NANYA (admin@ / prof@ / eleve@ / parent@ / "
                 + "comptable@nanya.school) et Lycée L'Espoir (admin@ / prof@ / eleve@ / parent@ / comptable@espoir.school) "
                 + "- mot de passe : password123");
+    }
+
+    private void addMissingSubjects() {
+        if (subjectRepository.findByCode("ALL").isEmpty()) {
+            subjectRepository.save(Subject.builder().code("ALL").name("Allemand").coefficient(2.0).build());
+        }
     }
 
     private School[] seedPlatform() {
@@ -96,7 +106,8 @@ public class DataSeeder implements ApplicationRunner {
         Object[][] subjects = {
                 {"MATH", "Mathématiques", 4.0}, {"FR", "Français", 4.0}, {"ANG", "Anglais", 2.0},
                 {"HG", "Histoire-Géographie", 2.0}, {"SVT", "Sciences de la Vie et de la Terre", 2.0},
-                {"PC", "Physique-Chimie", 3.0}, {"PHILO", "Philosophie", 2.0}, {"ECM", "Éducation civique", 1.0}};
+                {"PC", "Physique-Chimie", 3.0}, {"PHILO", "Philosophie", 2.0}, {"ECM", "Éducation civique", 1.0},
+                {"ALL", "Allemand", 2.0}};
         for (Object[] s : subjects) {
             subjectRepository.save(Subject.builder().code((String) s[0]).name((String) s[1])
                     .coefficient((Double) s[2]).build());

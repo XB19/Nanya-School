@@ -1,0 +1,258 @@
+{
+  "course": {
+    "title": "ECM 2nde",
+    "subjectCode": "ECM",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde (séries A4, C et D), construit sur le programme officiel d'éducation civique et morale (2024) : 8 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La vie au lycée",
+      "theme": "Lycée",
+      "summary": "Un nouvel établissement, de nouvelles exigences.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nAu collège, on te disait souvent quoi faire et quand. Au lycée, on te le dira une fois. Qu'est-ce que cela change ?\n\n## 1. Le fonctionnement\n\n- **administration** : proviseur, censeur, surveillant général, intendance, secrétariat\n- **corps enseignant** : professeurs, professeurs principaux\n- **élèves** : délégués, comités, clubs\n- **conseils** : conseil des professeurs, conseil de discipline\n- **parents** : association des parents d'élèves\n\n## 2. Ce qui change\n\n- **séries** : A4, C, D ; **coefficients** différents selon la série\n- leçons plus longues, prise de **notes**\n- évaluations plus difficiles : analyser, justifier, rédiger\n- davantage d'**autonomie**\n\n## 3. S'orienter\n\nLe choix de la série engage la suite : études littéraires, scientifiques, de santé, techniques… **Trois questions** : Qu'est-ce que je réussis ? Qu'est-ce qui m'intéresse ? Quels débouchés existent ?\n\nAprès le **bac 2** : université, grandes écoles, BTS, formation professionnelle, entreprise.\n\n## 4. Les exigences\n\n- effort **régulier** ; **assiduité**, ponctualité\n- participation au cours, travail en groupe\n- respect du **règlement intérieur**\n- honnêteté : pas de tricherie\n\n**Méthode** : relire le cours le **soir même**, un planning simple, un cahier d'erreurs, assez de sommeil.\n\n## À retenir\n\n- Autonomie ne veut pas dire solitude : on peut demander de l'aide.\n- Une série se choisit avec ses goûts **et** ses résultats.",
+      "exercises": [
+        {
+          "title": "Qui fait quoi ?",
+          "statement": "Associe : proviseur, professeur principal, délégué / représenter la classe, diriger le lycée, suivre une classe.",
+          "hint": "Trois rôles.",
+          "solution": "Proviseur : diriger le lycée. Professeur principal : suivre une classe. Délégué : représenter la classe.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conseiller",
+          "statement": "Sena aime la biologie, a 13 en SVT, 7 en maths et ses amis vont en A4. Que lui conseilles-tu ?",
+          "hint": "Goût, notes, amis.",
+          "solution": "Ne pas choisir selon les amis. Son goût l'oriente vers la série D, mais il doit renforcer ses maths : soutien, travail régulier. Il peut en parler avec le professeur principal et ses parents.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon plan",
+          "statement": "Établis ton plan de travail hebdomadaire et justifie-le en dix lignes.",
+          "hint": "Réaliste, avec du repos.",
+          "solution": "On vérifie : créneaux précis ; matières fortes et faibles ; tâches à la maison prises en compte ; repos, sport ; un moment de bilan. Un plan tenable vaut mieux qu'un plan parfait.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Déconcentration et décentralisation",
+      "theme": "Décentralisation au Togo",
+      "summary": "Rapprocher l'État et donner le pouvoir aux habitants.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe préfet et le maire veulent parler de la même route. L'un représente l'**État**, l'autre les **habitants**. Lequel des deux as-tu élu, par tes conseillers ?\n\n## 1. La déconcentration\n\nL'État **délègue** des pouvoirs à ses **représentants** sur le territoire. Ils restent sous ses ordres.\n\n- **structures** : région (gouverneur), **préfecture** (préfet), sous-préfecture, **canton**, village, quartier ; services techniques\n- **but** : appliquer partout les décisions, rapprocher l'administration\n\nLe programme cite surtout la **préfecture** et le **canton**.\n\n## 2. La décentralisation\n\nL'État **transfère** des pouvoirs à des **collectivités territoriales**, gérées par des **élus**, avec un budget propre.\n\n- **collectivités** : la **commune** (117 au Togo) et la **région**\n- **organes** : conseil municipal et maire ; conseil régional et son président\n- **but** : démocratie locale, développement\n\n**Loi de référence** : loi du 13 mars 2007, modifiée en 2018 et **2019**. Dates clés : élections municipales de **2019**, régionales de **2024**.\n\n## 3. Les attributions\n\n**Préfecture** : représenter l'État, maintenir l'ordre, coordonner les services, contrôler la **légalité**. **Canton** : le chef de canton, gardien des coutumes, relaie l'administration, concilie, informe.\n\n**Commune** : état civil, urbanisme, marchés, ordures, écoles primaires avec l'État. **Région** : aménagement, lycées et collèges avec l'État, équipements régionaux.\n\n## 4. Ne pas confondre\n\n- déconcentré : **nommé**, obéit à l'État ; décentralisé : **élu**, répond aux citoyens\n- l'État **contrôle la légalité**, il ne commande pas le maire\n\n## À retenir\n\n- Déconcentrer : l'État se rapproche. Décentraliser : l'État partage.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Préfet, maire, gouverneur, conseil régional, chef de service de santé préfectoral.",
+          "hint": "Nommé ou élu ?",
+          "solution": "Déconcentration : préfet, gouverneur, chef de service. Décentralisation : maire, conseil régional.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Un maire refuse un ordre du préfet de nommer son cousin à la mairie. A-t-il raison ? Et si sa commune vote une taxe illégale ?",
+          "hint": "Commander, contrôler.",
+          "solution": "Oui : le maire n'est pas le subordonné du préfet, et cet ordre serait abusif. Pour la taxe illégale, le représentant de l'État doit saisir le juge, qui peut l'annuler : c'est le contrôle de légalité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Schéma commenté",
+          "statement": "Fais un schéma des deux structures (État, région, préfecture, commune) et explique-le en dix lignes.",
+          "hint": "Deux colonnes, deux couleurs.",
+          "solution": "Colonne État : gouvernement, gouverneur, préfet, chef de canton. Colonne citoyens : conseil régional, conseil municipal. Flèche pointillée de contrôle de légalité. La région figure dans les deux colonnes : elle a une double identité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Les enjeux de la décentralisation",
+      "theme": "Décentralisation au Togo",
+      "summary": "Politiques, économiques, socioculturels.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Avant, pour un caniveau bouché, on attendait Lomé. Maintenant, on attend la mairie. » Progrès ou pas ? Cela dépend de quoi ?\n\n## 1. Enjeux politiques\n\n- **démocratie locale** : élire, demander des comptes, participer\n- former des **responsables**\n- stabilité et dialogue\n\n## 2. Enjeux économiques\n\n- projets adaptés aux besoins : marché, piste, gare\n- emplois, valorisation des ressources\n- **recettes** locales : taxes, tickets de marché ; fonds d'appui aux collectivités (**FACT**)\n\n## 3. Enjeux socioculturels\n\n- meilleurs services : école, santé, eau\n- valorisation des **langues**, fêtes et patrimoines\n- place des **femmes** et des **jeunes**\n\n## 4. Les difficultés\n\n- peu de **moyens** et de personnel formé\n- citoyens mal informés ; impôt mal accepté\n- risque de favoritisme ; écarts entre communes riches et pauvres\n- conflits de compétences\n\n## 5. Le rôle du citoyen\n\nVoter, assister aux séances **publiques** du conseil, payer ses taxes, proposer, **contrôler** poliment : *Où est passé l'argent du marché ?* Rejoindre un **CDQ** ou un **CVD**.\n\n## À retenir\n\n- Pas de développement local sans impôt local, ni d'impôt accepté sans transparence.\n- La décentralisation réussit si les citoyens participent.",
+      "exercises": [
+        {
+          "title": "Quel enjeu ?",
+          "statement": "a) Élire son conseil ; b) construire un marché ; c) soutenir un festival ; d) créer des emplois.",
+          "hint": "Politique, économique, socioculturel.",
+          "solution": "a) Politique ; b) et d) économique ; c) socioculturel.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Convaincre",
+          "statement": "Une vendeuse refuse de payer le ticket du marché : « Ça ne sert à rien. » Réponds-lui, puis dis ce que la mairie doit faire.",
+          "hint": "Droit et devoir, transparence.",
+          "solution": "Le ticket finance nettoyage, éclairage, toilettes. Mais elle a le droit de voir l'usage : la mairie doit afficher recettes et dépenses, délivrer des reçus et entretenir le marché.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Projet communal",
+          "statement": "Propose un projet à ta commune : besoin, solution, coût estimé, financement, participation des habitants. Une page.",
+          "hint": "Petit, utile, durable.",
+          "solution": "On vérifie : compétence de la commune ; besoin constaté ; budget simple et équilibré ; contribution locale ; entretien prévu ; indicateur de réussite.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Entreprendre : comprendre et réussir",
+      "theme": "Développement, santé et bien-être",
+      "summary": "De l'idée au projet.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nCinq vendeuses de beignets devant le lycée. Quatre vivotent, une a une file d'attente. Qu'a-t-elle compris ?\n\n## 1. L'entrepreneuriat\n\n**Entreprendre** : créer et gérer une activité en prenant un **risque** calculé pour répondre à un **besoin**.\n\n**Importance** : emplois, revenus, secteur privé, richesse locale et nationale, innovation.\n\n## 2. Les domaines\n\n- **agricole** : vivrier, maraîchage, élevage\n- **artisanat** : production, service, art\n- **économie verte** : plantations fruitières, pépinières, énergie solaire\n- **économie bleue** : pêche, aquaculture, logistique maritime\n- **économie circulaire** : recyclage du plastique, des métaux ; compost\n- numérique, services\n\n## 3. Les types d'entreprises\n\n- selon la **taille** : micro, petite, moyenne, grande\n- selon la **propriété** : privée, publique, mixte, **coopérative**\n- selon la **forme** : entreprise individuelle ou société\n\n## 4. Les facteurs de réussite\n\n1. un **besoin** réel ; étude des **clients**\n2. des **débouchés**\n3. connaître la **concurrence**\n4. un **approvisionnement** sûr\n5. un **plan d'affaires**\n6. le groupement, l'échange d'informations sur les prix\n7. des **comptes** tenus chaque jour\n\n## 5. Un plan d'affaires en sept lignes\n\n*Idée ; clients ; concurrents ; moyens ; dépenses ; recettes ; risques.*\n\n**Exemple** : 100 beignets coûtent 3 000 F de matières et 500 F de charbon. Vendus 50 F pièce : 5 000 F. **Bénéfice** : 1 500 F, avant de compter son temps et le transport.\n\n## À retenir\n\n- On ne vend pas ce qu'on aime faire, mais ce dont quelqu'un a besoin.\n- Bénéfice = recettes − **toutes** les dépenses.",
+      "exercises": [
+        {
+          "title": "Quel domaine ?",
+          "statement": "a) Pisciculture ; b) bouteilles recyclées en pavés ; c) pépinière de manguiers ; d) couture.",
+          "hint": "Vert, bleu, circulaire, artisanat.",
+          "solution": "a) Économie bleue ; b) circulaire ; c) verte ; d) artisanat.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "Un groupe produit 60 savons. Matières : 9 000 F ; emballage : 1 500 F ; transport : 1 500 F. Prix de vente : 300 F. a) Bénéfice si tout est vendu ? b) Combien faut-il en vendre pour ne rien perdre ?",
+          "hint": "Dépenses divisées par le prix.",
+          "solution": "a) 60 × 300 = 18 000 ; 18 000 − 12 000 = 6 000 F. b) 12 000 ÷ 300 = 40 savons : c'est le seuil de rentabilité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon plan d'affaires",
+          "statement": "Rédige le plan d'affaires d'une petite activité (une page). Prévois un risque et sa réponse.",
+          "hint": "Sept lignes, chiffres honnêtes.",
+          "solution": "On vérifie : besoin prouvé par une petite enquête ; dépenses complètes ; prix comparé à la concurrence ; bénéfice réaliste ; risque (invendus, vol, panne) et solution.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les problèmes environnementaux",
+      "theme": "Développement, santé et bien-être",
+      "summary": "Un droit menacé.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nL'eau du puits sent mauvais. L'air pique la gorge. Le bas-fond est couvert de sachets. Est-ce seulement désagréable, ou est-ce une **injustice** ?\n\n## 1. Le droit à un environnement sain\n\nC'est un droit **fondamental** : sans eau propre, sans air respirable, le droit à la **vie** et à la **santé** n'a plus de sens. La Constitution togolaise le proclame ; la **Charte africaine** (article 24) et l'Assemblée générale de l'ONU, en **2022**, le reconnaissent aussi.\n\n## 2. Nos besoins\n\nEspace pour bâtir, cultiver et élever ; matériaux ; nourriture variée ; déplacements ; ressources du sous-sol et de la mer. Chaque besoin **prélève** sur la nature.\n\n## 3. Les problèmes causés par l'homme\n\n- **déforestation**, feux de brousse, **désertification**\n- **pollution** de l'eau, de l'air, du sol\n- dépotoirs sauvages, plastiques\n- réchauffement, inondations aggravées par les constructions dans les bas-fonds\n\n## 4. Les phénomènes naturels\n\nSéismes, **volcans**, **tsunamis**, avalanches, certaines tempêtes. L'homme ne les cause pas, mais il peut réduire leurs dégâts : construire autrement, alerter, évacuer.\n\n**Frontière floue** : une forte pluie est naturelle ; l'inondation d'un quartier bâti sur un bas-fond l'est beaucoup moins.\n\n## 5. L'interdépendance\n\nL'homme dépend de la nature ; la nature subit l'homme.\n\n> Forêt coupée → sol nu → terre emportée → récolte faible → nouveaux champs → forêt coupée.\n\nProtéger l'environnement, c'est protéger l'**humanité**.\n\n## À retenir\n\n- Environnement sain : un droit, donc aussi un devoir.\n- Une catastrophe est souvent un phénomène naturel **plus** une imprudence humaine.",
+      "exercises": [
+        {
+          "title": "Homme ou nature ?",
+          "statement": "Séisme, dépotoir, éruption, feu de brousse, tsunami, pollution d'une rivière.",
+          "hint": "Qui en est l'origine ?",
+          "solution": "Homme : dépotoir, feu de brousse (le plus souvent), pollution. Nature : séisme, éruption, tsunami.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chaîne",
+          "statement": "Construis une chaîne de cinq étapes à partir de : « On jette des sachets dans le caniveau. »",
+          "hint": "Eau, moustiques, santé, argent.",
+          "solution": "Caniveau bouché → eau stagnante et inondation → moustiques → paludisme → dépenses de santé, absences à l'école et au travail.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plaider",
+          "statement": "Rédige une lettre au maire : un atelier déverse son huile usée dans le ruisseau. Appuie-toi sur le droit et propose une solution qui sauve aussi les emplois.",
+          "hint": "Faits, droit, solution.",
+          "solution": "On vérifie : faits observés et datés ; droit à un environnement sain ; conséquences ; solution (fût de récupération, collecte, délai, contrôle) ; ton respectueux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Protéger l'environnement",
+      "theme": "Développement, santé et bien-être",
+      "summary": "Des lois, des gens, des gestes.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn arbre planté le **1er juin**, photographié, oublié. En septembre, il est mort. Combien d'arbres avons-nous vraiment plantés ?\n\n## 1. Les instruments\n\n- **nationaux** : Constitution, **loi-cadre sur l'environnement** (2008), **code forestier** (2008), études d'**impact** obligatoires pour les grands projets ; **ANGE**, Agence nationale de gestion de l'environnement\n- **régionaux** : convention d'**Abidjan** sur le littoral, politique environnementale de la CEDEAO, projet WACA\n- **internationaux** : Rio (1992) et ses conventions sur le climat, la biodiversité, la désertification ; **CITES** sur le commerce d'espèces ; accord de **Paris** (2015)\n\nUne loi sans contrôle reste un papier.\n\n## 2. La mobilisation sociale\n\n**ONG**, associations, syndicats, écoles, chefs, médias, groupements de femmes. Rôles : informer, surveiller, alerter, agir.\n\n## 3. Les actions\n\n- **reboisement** : bonne espèce, bonne saison, **arrosage** et suivi\n- **feux précoces** : allumés tôt, sous contrôle et autorisation, ils évitent les grands feux\n- **pare-feu** : bande nettoyée qui arrête les flammes\n- foyers améliorés, tri, compost, réparation\n\n**Sécurité** : on n'allume jamais un feu seul, par grand vent, ni sans les responsables.\n\n## 4. Évaluer une action\n\nNombre d'arbres **vivants** après un an ; sacs collectés ; propreté après trois mois.\n\n## À retenir\n\n- Instruments, mobilisation, actions.\n- Compter les arbres vivants, pas les photos.",
+      "exercises": [
+        {
+          "title": "Quel niveau ?",
+          "statement": "a) Code forestier togolais ; b) convention d'Abidjan ; c) accord de Paris.",
+          "hint": "Pays, région, monde.",
+          "solution": "a) National ; b) régional ; c) international.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Quelle différence entre un feu précoce et un feu tardif ? Pourquoi le premier est-il moins dangereux ?",
+          "hint": "Humidité de l'herbe.",
+          "solution": "Le feu précoce est allumé au début de la saison sèche, quand l'herbe est encore un peu humide : flammes basses, faciles à contrôler. Le feu tardif brûle une herbe très sèche, avec du vent ; il détruit tout. Le premier demande une autorisation et une équipe.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Campagne",
+          "statement": "Prépare une campagne de reboisement de ton lycée : calendrier d'un an, responsables, budget, suivi, indicateur.",
+          "hint": "Que se passe-t-il pendant les vacances ?",
+          "solution": "On vérifie : espèces adaptées ; plantation au début des pluies ; tours d'arrosage, y compris pendant les congés ; protection contre les animaux ; taux de survie mesuré.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Jeunes, TIC et cyberdélinquance",
+      "theme": "Jeunesse et société",
+      "summary": "Reconnaître, résister, signaler.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Félicitations ! Vous avez gagné 500 000 F. Envoyez le code reçu par SMS. » Relis lentement. Combien de pièges ?\n\n## 1. Définition\n\nLa **cyberdélinquance** : ensemble des actes interdits commis au moyen des réseaux et des outils numériques.\n\n## 2. Ses formes\n\n- **cyberharcèlement** : insultes, menaces, moqueries répétées\n- **cyberarnaque** : faux gains, faux amoureux, faux emplois\n- **cyberattaque** : piratage de comptes ou de systèmes\n- **cyberviolence** : chantage, diffusion d'images intimes, haine\n- **cybercriminalité** organisée\n\n## 3. Le lien avec l'extrémisme violent\n\nMêmes **canaux** : réseaux, messageries. Mêmes **méthodes** : désinformation, flatterie, isolement, promesse d'argent. Certains groupes **recrutent** et se **financent** en ligne.\n\n## 4. La lutte\n\n**Instruments** : loi du **7 décembre 2018** sur la cybersécurité et la lutte contre la cybercriminalité ; loi du **29 octobre 2019** sur la protection des données personnelles ; convention africaine de **Malabo** (2014).\n\n**Organes** : police et gendarmerie, justice ; **ANCy**, Agence nationale de la cybersécurité ; **CERT.tg**, qui traite les incidents ; **IPDCP**, pour les données personnelles.\n\n## 5. Se protéger\n\n- ne **jamais** donner un code ou un mot de passe\n- ne pas étaler sa vie privée ; ne pas envoyer d'image intime\n- se méfier des inconnus et de l'**urgence**\n- vérifier avant de partager\n- mots de passe longs, double vérification\n\n**Si tu es victime** : ne paie pas, ne supprime pas les **preuves**, bloque, parle à un adulte, porte plainte. La honte doit être du côté de l'auteur, pas de la victime.\n\n## À retenir\n\n- Derrière l'écran, la loi s'applique.\n- Urgence + secret + argent = piège.",
+      "exercises": [
+        {
+          "title": "Quelle forme ?",
+          "statement": "a) Un groupe se moque chaque jour d'une élève. b) Un inconnu pirate un compte. c) Un « héritier » demande des frais. d) Une personne menace de publier une photo.",
+          "hint": "Quatre formes.",
+          "solution": "a) Cyberharcèlement ; b) cyberattaque ; c) cyberarnaque ; d) cyberviolence (chantage).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analyser le message",
+          "statement": "Relève trois indices de fraude dans le message du début et dis quoi faire.",
+          "hint": "Gain, code, qui écrit ?",
+          "solution": "On gagne sans avoir joué ; on demande un code secret ; l'expéditeur n'est pas identifié. Ne pas répondre, ne pas envoyer le code, bloquer, prévenir ses proches et signaler.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Aider un ami",
+          "statement": "Un ami reçoit : « Rejoins-nous, on paie bien, n'en parle à personne. » Rédige ce que tu lui dis et ce que tu fais.",
+          "hint": "Écouter, alerter.",
+          "solution": "Rester calme, l'écouter, montrer les signes : argent facile, secret, isolement. Ne pas répondre au recruteur, garder le message, aller ensemble voir un adulte de confiance, puis les autorités. Alerter n'est pas trahir : c'est protéger.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Sexualité responsable : valeurs et droits",
+      "theme": "Jeunesse et société",
+      "summary": "Respect, consentement, protection.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\n« Si tu m'aimais, tu accepterais. » Est-ce une preuve d'amour ou une **pression** ?\n\n## 1. Le rôle des valeurs\n\nRespect de soi et de l'autre, **responsabilité**, fidélité, honnêteté, maîtrise de soi. Familles et religions transmettent des repères : attendre, se préserver, s'engager. Ils aident à **choisir** sans suivre le groupe.\n\nCes valeurs ne justifient jamais la violence, l'humiliation ou le mariage forcé.\n\n## 2. Les droits sexuels\n\n**Notion** : droits de toute personne concernant son corps, sa santé et sa vie affective.\n\n- **disposer de son corps** : dire non\n- être **informé** et soigné\n- choisir librement son conjoint\n- être **protégé** contre les violences\n\n## 3. Le consentement\n\nAccord **libre**, **clair**, donné par une personne en âge et en état de le donner.\n\n- se taire, céder à la peur, être ivre ou endormi : **ce n'est pas** consentir\n- il n'est **pas définitif** : on peut changer d'avis à tout moment\n- un enfant ne peut pas consentir à un acte sexuel avec un adulte\n\n## 4. Les textes\n\n**Code pénal** de 2015 : viol, harcèlement, mariage forcé, **mutilations génitales féminines** punis ; **Code de l'enfant** (2007) ; loi de **2022** (n° 2022-020) sur la protection des apprenants contre les violences sexuelles ; convention sur les droits de l'enfant ; protocole de **Maputo**.\n\n## 5. Se protéger, chercher de l'aide\n\nInformer sans avoir honte : infections, VIH, grossesses précoces. S'adresser à un centre de santé, à un parent, à un enseignant de confiance. En cas de violence : **la victime n'est jamais coupable** ; aller vite au centre de santé, garder les preuves, appeler le **1011** (Allô 1011, protection de l'enfance).\n\n## À retenir\n\n- Non veut dire non. Le silence n'est pas un oui.\n- Valeurs et droits vont ensemble : respecter l'autre.",
+      "exercises": [
+        {
+          "title": "Consentement ou non ?",
+          "statement": "a) Elle a dit oui par peur. b) Il a changé d'avis. c) Elle dort. d) Deux fiancés adultes sont d'accord, librement.",
+          "hint": "Libre, clair, présent.",
+          "solution": "Seul d) est un consentement. En b), il n'y en a plus : on doit s'arrêter.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Répondre à la pression",
+          "statement": "Propose trois réponses à la phrase : « Si tu m'aimais, tu accepterais. »",
+          "hint": "Fermes et respectueuses.",
+          "solution": "« Si tu m'aimes, tu respectes mon non. » « L'amour n'est pas un examen. » « Je ne suis pas prêt(e), n'insiste pas. » Si l'insistance continue, s'éloigner et en parler.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Réfléchir",
+          "statement": "« Les valeurs morales suffisent : pas besoin de lois. » Discute en vingt lignes.",
+          "hint": "Prévenir, protéger.",
+          "solution": "Les valeurs guident les conduites et préviennent ; mais tous ne les respectent pas, et certaines coutumes ont couvert des violences. La loi protège les plus faibles et sanctionne. Conclusion : l'éducation et la loi se complètent.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

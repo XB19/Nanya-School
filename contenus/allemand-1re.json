@@ -1,0 +1,383 @@
+{
+  "course": {
+    "title": "Allemand 1re A4",
+    "subjectCode": "ALL",
+    "levelCode": "1ER",
+    "series": "A4",
+    "description": "Cours complet de 1re A4, construit sur le programme officiel d'allemand (2024) : 12 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Meine Großfamilie (Présenter, accueillir, weil, deshalb)",
+      "theme": "Familie – Familienleben",
+      "summary": "Recevoir un hôte et expliquer une cause.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Toky kommt aus Madagaskar. Heute besucht er die Familie Adjavon in Lomé. Die Mutter öffnet die Tür: „Herzlich willkommen! Setz dich, bitte. Möchtest du Wasser trinken?\" In Togo bekommt der Gast zuerst Wasser, denn er hat vielleicht eine lange Reise gemacht. Erst dann fragt man: „Wie war die Reise?\" Toky freut sich, weil alle so freundlich sind. Er hat Geschenke mitgebracht, deshalb tanzen die Kinder um ihn herum.\n\n*(der Gast : hôte ; zuerst : d'abord ; vielleicht : peut-être ; freundlich : aimable)*\n\n## 1. Die Familie\n\ndie Großfamilie, das Kind / die **Enkelkinder** (petits-enfants), der **Neffe**, die **Nichte**, der **Schwager** / die **Schwägerin** (beau-frère, belle-sœur), die **Schwiegereltern** (beaux-parents) ; **verheiratet**, **ledig** (célibataire), **geschieden** (divorcé), **verwitwet**\n\n## 2. Einen Gast empfangen\n\n*Herzlich willkommen! Komm herein! Setz dich! Fühl dich wie zu Hause! Hast du Hunger? Wie war die Reise?*\n\n## 3. Révision : le présent\n\nmachen, kaufen ; **sehen** : du s**ie**hst ; **fahren** : du f**ä**hrst ; **sprechen** : er spr**i**cht\n\n## 4. Exprimer la cause\n\n- **weil** (parce que) : subordonnée, verbe conjugué **à la fin**. *Er freut sich, **weil** alle freundlich **sind**.*\n- **denn** (car) : ordre normal. *Er freut sich, **denn** alle **sind** freundlich.*\n- **deshalb** (c'est pourquoi) : verbe juste après. *Alle sind freundlich, **deshalb freut** er sich.*\n\n**Virgule** obligatoire devant *weil*, *denn*, *deshalb* (quand elles relient deux phrases).\n\n## Merke dir!\n\n- weil → verbe à la fin ; denn → rien ne change ; deshalb → verbe tout de suite.",
+      "exercises": [
+        {
+          "title": "Wer ist das?",
+          "statement": "a) Der Sohn von meinem Bruder ist mein … b) Die Frau von meinem Bruder ist meine … c) Die Kinder von meinen Kindern sind meine …",
+          "hint": "Partie 1.",
+          "solution": "a) Neffe; b) Schwägerin; c) Enkelkinder.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Verbinde",
+          "statement": "Ama ist müde. Sie hat viel gearbeitet. a) mit „weil\"; b) mit „denn\"; c) mit „deshalb\".",
+          "hint": "Cause, conséquence.",
+          "solution": "a) Ama ist müde, weil sie viel gearbeitet hat. b) Ama ist müde, denn sie hat viel gearbeitet. c) Ama hat viel gearbeitet, deshalb ist sie müde.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Der Gast",
+          "statement": "Schreibe einen Dialog (12 Zeilen): Du empfängst eine deutsche Freundin zu Hause. Erkläre ihr eine togolesische Sitte mit „weil\".",
+          "hint": "Eau, salutations, repas.",
+          "solution": "On vérifie : formules d'accueil ; tutoiement ; explication correcte (Du bekommst Wasser, weil die Reise lang war.) ; proposition de repas ; conclusion chaleureuse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Obwohl, trotzdem, aber (Exprimer l'opposition)",
+      "theme": "Familie – Familienleben",
+      "summary": "Dire le contraire de ce qu'on attend.",
+      "durationMinutes": 120,
+      "content": "## Beispiele\n\n> Harena schreibt morgen eine Prüfung, **aber** sie hat keine Angst.\n> Harena schreibt morgen eine Prüfung. **Trotzdem** hat sie keine Angst.\n> **Obwohl** Harena morgen eine Prüfung schreibt, hat sie keine Angst.\n\n*(die Prüfung : examen ; die Angst : peur)*\n\n## 1. Trois outils, trois places\n\n- **aber** (mais) : relie deux principales, verbe en **2e** position\n- **trotzdem** (malgré cela) : adverbe. En tête, le verbe le **suit** ; ou après le verbe : *Sie hat **trotzdem** keine Angst.*\n- **obwohl** (bien que) : subordonnée, verbe **à la fin**\n\n## 2. Si la subordonnée est en tête\n\nElle compte pour le premier élément ; le verbe principal vient **juste après** la virgule : deux verbes se touchent.\n\n*Obwohl es **regnet**, **gehen** wir auf den Markt.*\n\n## 3. Obwohl et weil, deux contraires\n\n- *Er kommt, **weil** er Zeit hat.* : raison\n- *Er kommt, **obwohl** er keine Zeit hat.* : obstacle dépassé\n\n## 4. Eine kleine Geschichte\n\n> Opa Kwami ist achtzig Jahre alt. Trotzdem arbeitet er jeden Morgen im Garten. „Obwohl meine Beine alt sind\", sagt er, „ist mein Herz jung.\" Er hört schlecht, aber er hört immer, wenn das Essen fertig ist.\n\n## Merke dir!\n\n- aber : 2e ; trotzdem + verbe ; obwohl … verbe à la fin.",
+      "exercises": [
+        {
+          "title": "Welches Wort?",
+          "statement": "aber, trotzdem oder obwohl? a) … er krank ist, geht er zur Schule. b) Sie ist arm, … sie ist glücklich. c) Es ist spät. … arbeitet er noch.",
+          "hint": "Place du verbe.",
+          "solution": "a) Obwohl; b) aber; c) Trotzdem.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Umformen",
+          "statement": "Das Auto ist alt. Es fährt gut. a) mit „obwohl\"; b) mit „trotzdem\"; c) mit „aber\".",
+          "hint": "Deux verbes qui se touchent.",
+          "solution": "a) Obwohl das Auto alt ist, fährt es gut. b) Das Auto ist alt. Trotzdem fährt es gut. c) Das Auto ist alt, aber es fährt gut.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Meine Familie",
+          "statement": "Schreibe sechs Sätze über deine Familie: zwei mit „weil\", zwei mit „obwohl\", zwei mit „trotzdem\".",
+          "hint": "Vérifie chaque verbe.",
+          "solution": "Beispiel: Meine Mutter steht früh auf, weil sie auf dem Markt arbeitet. Obwohl sie müde ist, hilft sie uns. Mein Bruder ist klein. Trotzdem kocht er gern.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Wer macht was im Haushalt? (Tâches, journée, dass)",
+      "theme": "Familie – Familienleben",
+      "summary": "Partager le travail et rapporter une idée.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Bei Familie Lawson steht Mama um fünf Uhr auf. Sie holt Wasser und kocht. Papa bringt die Kleinen zur Schule. Früher hat Ama allein geputzt und gewaschen. Jetzt gibt es einen Plan an der Küchentür. Am Montag spült Kossi das Geschirr, am Dienstag fegt Yao den Hof. Kossi findet, dass Spülen langweilig ist. Mama meint, dass er trotzdem spülen muss. Papa sagt, dass er am Sonntag kocht. Die Kinder hoffen, dass das Essen diesmal nicht verbrennt.\n\n*(holen : aller chercher ; putzen : nettoyer ; verbrennen : brûler ; diesmal : cette fois)*\n\n## 1. Die Hausarbeit\n\nkochen, putzen, **fegen** (balayer), Wäsche **waschen**, **bügeln** (repasser), Geschirr **spülen**, **aufräumen** (ranger), **einkaufen**, auf die Kinder **aufpassen** (garder)\n\n## 2. Der Tagesablauf\n\n**zuerst** (d'abord), **dann**, **danach**, **später**, **zum Schluss** (pour finir)\n\n*Zuerst **stehe** ich auf, dann **wasche** ich mich, danach **frühstücke** ich.* : verbe juste après.\n\n## 3. Dass\n\n**dass** (que) : verbe **à la fin**. Après **sagen, meinen, denken, glauben, finden, behaupten** (affirmer), **merken** (remarquer), **hoffen, wissen**\n\n*Ich glaube, **dass** Jungen auch kochen **können**.* : l'infinitif précède le modal conjugué.\n\n**das** (article, pronom) ≠ **dass** (conjonction). Test : si l'on peut dire *dieses* ou *welches*, un seul **s**.\n\n## 4. Diskutieren\n\n*Ich finde, dass alle helfen sollen.* / *Ich bin (nicht) einverstanden.* / *Das ist (un)gerecht.* (injuste)\n\n## Merke dir!\n\n- dass + … + verbe à la fin.\n- Zuerst, dann, danach : le verbe suit.",
+      "exercises": [
+        {
+          "title": "das oder dass?",
+          "statement": "a) Ich weiß, … du recht hast. b) … Haus ist sauber. c) Er sagt, … er spült. d) Ist … dein Zimmer?",
+          "hint": "Peut-on dire « dieses » ?",
+          "solution": "a) dass; b) Das; c) dass; d) das.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Bilde dass-Sätze",
+          "statement": "a) Ama denkt: „Der Plan ist gut.\" b) Papa verspricht: „Ich koche am Sonntag.\" c) Ich glaube: „Yao kann bügeln.\"",
+          "hint": "Pronoms et fin de phrase.",
+          "solution": "a) Ama denkt, dass der Plan gut ist. b) Papa verspricht, dass er am Sonntag kocht. c) Ich glaube, dass Yao bügeln kann.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Alltag",
+          "statement": "Beschreibe deinen Alltag in der Familie (100 Wörter): Wer macht was? Ist die Arbeit gerecht verteilt?",
+          "hint": "Connecteurs de temps, dass, weil.",
+          "solution": "On vérifie : quatre connecteurs avec inversion ; particules séparables à la fin ; deux phrases avec dass ; opinion justifiée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Verkehrsmittel (Transports, Perfekt)",
+      "theme": "Verkehrsmittel – Tourismus",
+      "summary": "Raconter un trajet au passé.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Gestern ist Nina von Lomé nach Kara gefahren. Sie hat um sechs Uhr ein Moped-Taxi genommen und ist zum Busbahnhof gekommen. Dort hat sie eine Fahrkarte gekauft. Der Bus hat zweimal gehalten. In Atakpamé hat Nina Bananen gegessen. Unterwegs hat sie mit einer alten Frau gesprochen. Nach sieben Stunden ist sie angekommen. „Ich habe viel gesehen\", hat sie ihrer Mutter geschrieben, „aber ich habe nicht geschlafen!\"\n\n## 1. Die Verkehrsmittel\n\n- **Straße** : das Auto, der Bus, das Taxi, das Moped, das Fahrrad (vélo), der Lastwagen (camion)\n- **Schiene** (rail) : der Zug, die Straßenbahn, die U-Bahn ; **Luft** : das Flugzeug ; **Wasser** : das Schiff, die Fähre (bac), das Boot\n\n***mit** dem Bus fahren* ; ***zu Fuß** gehen* ; ***fliegen*** ; der **Bahnhof** (gare), die **Haltestelle** (arrêt), der **Flughafen** (aéroport)\n\n## 2. Das Perfekt\n\nPassé de la **conversation** : **haben** ou **sein** au présent (2e place) + **participe II** à la **fin**.\n\n**Participe**\n\n- **faibles** : ge + radical + **t** : ge-kauf-**t**, ge-mach-t, ge-arbeit-**et**\n- **forts** : ge + radical (souvent modifié) + **en** : ge-fahr-**en**, ge-komm-en, ge-**nomm**-en, ge-**sproch**-en, ge-**gess**-en\n- **mixtes** : ge + radical modifié + **t** : ge**dach**t, ge**kann**t, ge**wuss**t, ge**brach**t\n- **séparables** : an**ge**kommen, ein**ge**kauft ; **inséparables** (be-, ge-, er-, ver-, ent-) et **-ieren** : **sans ge** : besucht, verstanden, studiert\n\n## 3. Haben oder sein?\n\n- **sein** : **déplacement** d'un lieu à un autre (fahren, gehen, kommen, fliegen), **changement d'état** (aufstehen, einschlafen, sterben), et **sein, bleiben, werden**\n- **haben** : tous les autres\n\n## Merke dir!\n\n- Auxiliaire en 2e place, participe à la fin.\n- Je bouge ou je change : **sein**.",
+      "exercises": [
+        {
+          "title": "haben oder sein?",
+          "statement": "a) Ich … nach Ghana gefahren. b) Wir … Fufu gegessen. c) Sie (Sg.) … früh aufgestanden. d) Er … ein Heft gekauft.",
+          "hint": "Mouvement, changement ?",
+          "solution": "a) bin; b) haben; c) ist; d) hat.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Partizip II",
+          "statement": "Gib das Partizip: machen, kommen, nehmen, einkaufen, besuchen, telefonieren, denken.",
+          "hint": "Avec ou sans ge- ?",
+          "solution": "gemacht, gekommen, genommen, eingekauft, besucht, telefoniert, gedacht.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Meine Reise",
+          "statement": "Erzähle eine Reise im Perfekt (100 Wörter).",
+          "hint": "Transport, arrêts, rencontre, arrivée.",
+          "solution": "On vérifie : auxiliaire juste ; participe à la fin ; chronologie (zuerst, dann, danach) ; mit dem Bus ; une phrase avec weil.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Als Kind war ich… (Prétérit de sein et haben, wenn)",
+      "theme": "Verkehrsmittel – Tourismus",
+      "summary": "Dire comment c'était, et ce qui arrive quand.",
+      "durationMinutes": 180,
+      "content": "## Der Dialog\n\n> **Nina:** Na, Marie? Wie war deine Party?\n> **Marie:** Toll! Wir hatten viel Spaß.\n> **Nina:** Wo wart ihr?\n> **Marie:** Wir waren im Garten. Zwei Spieler aus Burkina Faso waren auch da. Und du? Warum warst du nicht da?\n> **Nina:** Ich hatte Fieber.\n\n## 1. Das Präteritum von sein und haben\n\n**sein** : ich **war**, du **warst**, er/sie/es **war**, wir **waren**, ihr **wart**, sie/Sie **waren**\n\n**haben** : ich **hatte**, du **hattest**, er/sie/es **hatte**, wir **hatten**, ihr **hattet**, sie/Sie **hatten**\n\nÀ l'oral, on préfère *ich **war** müde* à *ich bin müde gewesen*, et *ich **hatte** Zeit* à *ich habe Zeit gehabt*. **Pas de -t** à la 3e personne : *er war, er hatte*.\n\n## 2. Mit fünf Jahren…\n\n*Mit fünf Jahren **war** Koffi klein. Er **hatte** ein rotes Fahrrad und keine Angst.*\n\n## 3. Wenn\n\n**wenn** : quand (chaque fois) ou **si**. Verbe à la **fin**.\n\n- *Ich nehme den Bus, **wenn** ich zur Schule **gehe**.*\n- ***Wenn** ich nach Deutschland **reise**, **nehme** ich das Flugzeug.*\n- *Welches Verkehrsmittel benutzt du, **wenn** du auf den Markt gehst?*\n\n## 4. Verkehr und Umwelt\n\n> Wenn alle mit dem Auto fahren, gibt es Stau und schlechte Luft. Wenn der Weg kurz ist, kann man zu Fuß gehen. Wenn man Moped fährt, muss man einen Helm tragen.\n\n*(der Stau : embouteillage ; der Helm : casque)*\n\n## Merke dir!\n\n- war, hatte : passé de l'oral.\n- wenn … verbe à la fin ; puis verbe principal.",
+      "exercises": [
+        {
+          "title": "war oder hatte?",
+          "statement": "a) Gestern … ich krank. b) Wir … keine Zeit. c) … du in Kpalimé? d) Mein Opa … ein Pferd.",
+          "hint": "Être ou avoir ?",
+          "solution": "a) war; b) hatten; c) Warst; d) hatte.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "wenn-Sätze",
+          "statement": "a) Es regnet. Ich nehme ein Taxi. b) Ich habe Ferien. Ich fahre ins Dorf. (Commence par « wenn ».)",
+          "hint": "Deux verbes côte à côte.",
+          "solution": "a) Wenn es regnet, nehme ich ein Taxi. b) Wenn ich Ferien habe, fahre ich ins Dorf.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Früher und heute",
+          "statement": "Vergleiche dich mit sechs und mit sechzehn Jahren (80 Wörter).",
+          "hint": "war / hatte ; bin / habe.",
+          "solution": "Beispiel: Mit sechs Jahren war ich klein und hatte Angst vor Hunden. Ich hatte ein altes Fahrrad. Heute bin ich groß und habe einen Hund. Wenn ich in die Schule gehe, …",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Auf der Straße (Wechselpräpositionen, adjectif)",
+      "theme": "Verkehrsmittel – Tourismus",
+      "summary": "Situer, se déplacer, décrire.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Es ist sieben Uhr. Auf der breiten Straße fahren viele Autos. Ein roter Bus hält an der Haltestelle. Die Schüler steigen ein. Das kleine Taxi steht zwischen dem Lastwagen und dem Bus. Ein Polizist steht mitten auf der Kreuzung. Der alte Lastwagen fährt über die lange Brücke. Plötzlich läuft eine Ziege auf die Straße! Alle bremsen. Die Ziege geht langsam weiter.\n\n*(breit : large ; die Kreuzung : carrefour ; bremsen : freiner ; die Ziege : chèvre)*\n\n## 1. Le datif (rappel)\n\n**dem** (m., n.), **der** (f.), **den … -n** (pluriel) ; einem, einer. Toujours après **aus, bei, mit, nach, seit, von, zu** : *mit **dem** Bus, zu**r** Schule*.\n\n## 2. Neuf prépositions mixtes\n\n**an** (contre, au bord de), **auf** (sur), **hinter** (derrière), **in** (dans), **neben** (à côté de), **über** (au-dessus de), **unter** (sous), **vor** (devant), **zwischen** (entre)\n\n- **Wo?** lieu où l'on est → **datif** : *Das Auto steht vor **dem** Haus.*\n- **Wohin?** lieu où l'on va → **accusatif** : *Der Bus fährt in **die** Stadt.*\n\n![Wo oder wohin?](/cours/allemand-1re/wowohin.svg)\n\nContractions : in dem = **im**, in das = **ins**, an dem = **am**, an das = **ans**\n\n## 3. L'adjectif après l'article défini\n\nL'adjectif **épithète** prend **-e** ou **-en** :\n\n- **-e** : nominatif singulier (*der alte Bus, die lange Brücke, das kleine Taxi*) et accusatif féminin et neutre\n- **-en** : **partout ailleurs** (*den alten Bus, mit dem alten Bus, die alten Busse*)\n\n**Attribut** : invariable. *Der Bus ist **alt**.*\n\n## Merke dir!\n\n- wo → Dativ ; wohin → Akkusativ.\n- -e dans cinq cases, -en dans les autres.",
+      "exercises": [
+        {
+          "title": "Dativ oder Akkusativ?",
+          "statement": "a) Der Bus steht an (die) Haltestelle. b) Wir gehen in (die) Schule. c) Das Fahrrad ist hinter (das) Haus. d) Er stellt den Stuhl neben (der) Tisch.",
+          "hint": "Wo? Wohin?",
+          "solution": "a) der; b) die; c) dem; d) den.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Adjektive",
+          "statement": "a) der (neu) Zug; b) Ich sehe den (neu) Zug. c) mit dem (klein) Auto; d) die (lang) Straßen; e) Das Taxi ist (gelb).",
+          "hint": "-e, -en ou rien ?",
+          "solution": "a) neue; b) neuen; c) kleinen; d) langen; e) gelb.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Beschreibe!",
+          "statement": "Beschreibe eine Kreuzung in deiner Stadt mit sechs Präpositionen und vier Adjektiven.",
+          "hint": "Commence par situer, puis fais bouger.",
+          "solution": "On vérifie : trois wo et trois wohin corrects ; terminaisons ; vocabulaire de la rue ; verbes stehen (datif) et fahren, gehen (souvent accusatif de direction).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Der Mann, der… (Les relatives)",
+      "theme": "Verkehrsmittel – Tourismus",
+      "summary": "Préciser de qui ou de quoi l'on parle.",
+      "durationMinutes": 240,
+      "content": "## Beispiele\n\n> Das ist der Fahrer, **der** jeden Morgen den Bus lenkt.\n> Das ist der Zug, **den** wir gestern gesehen haben.\n> Das ist die Dame, **der** der Schaffner das Ticket gibt.\n\n*(lenken : conduire ; der Schaffner : contrôleur)*\n\n## 1. Le principe\n\n- le relatif prend le **genre** et le **nombre** de l'**antécédent**\n- son **cas** dépend de sa **fonction** dans la relative\n- le **verbe** est à la **fin** ; **virgule** avant et après\n\n## 2. Les formes\n\n**Nominatif** (sujet) : der, die, das, die\n\n**Accusatif** (COD) : **den**, die, das, die\n\n**Datif** (COI) : **dem**, **der**, **dem**, **denen**\n\nComme l'article défini, sauf **denen** au datif pluriel.\n\n## 3. Trouver le cas : poser la question\n\n- *der Bus. Er fährt nach Kara.* → sujet → *der Bus, **der** nach Kara fährt*\n- *der Bus. Ich nehme ihn.* → COD → *der Bus, **den** ich nehme*\n- *der Fahrer. Ich danke ihm.* → datif → *der Fahrer, **dem** ich danke*\n\n**Verbes avec datif** : danken, helfen, geben, gehören (appartenir), gefallen (plaire), vertrauen (faire confiance), antworten\n\n## 4. Avec une préposition\n\nLa préposition passe **devant** le relatif et décide du cas.\n\n*Das ist der Junge, **mit dem** ich trainiere.* / *das Mädchen, **für das** ich eine Party organisiere* / *die Freunde, **mit denen** ich ins Kino gehe*\n\n## Merke dir!\n\n- Genre : l'antécédent. Cas : la fonction.\n- Datif pluriel : **denen**.",
+      "exercises": [
+        {
+          "title": "Nominativ oder Akkusativ?",
+          "statement": "a) Das ist das Flugzeug, … nach Lomé fliegt. b) Das ist der Bus, … ich nehme. c) Das ist die Frau, … Tickets verkauft. d) Das sind die Räder, … wir mieten.",
+          "hint": "Sujet ou COD ?",
+          "solution": "a) das; b) den; c) die; d) die.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dativ",
+          "statement": "a) Der Fahrer, … die Schüler danken, ist nett. b) Die Frau, … ich helfe, ist alt. c) Die Kinder, … er eine Geschichte erzählt, lachen. d) Der Freund, mit … ich reise, heißt Yao.",
+          "hint": "dem, der, denen.",
+          "solution": "a) dem; b) der; c) denen; d) dem.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Verbinde",
+          "statement": "a) Das Fahrrad ist neu. Viele Touristen mieten es. b) Die Busse sind bunt. Die Kinder vertrauen ihnen. c) Der Bus fährt nach Kara. Er ist schön.",
+          "hint": "La relative s'insère après le nom.",
+          "solution": "a) Das Fahrrad, das viele Touristen mieten, ist neu. b) Die Busse, denen die Kinder vertrauen, sind bunt. c) Der Bus, der nach Kara fährt, ist schön.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "In der Stadt (Prétérit, als, chemin)",
+      "theme": "In der Stadt – auf dem Lande",
+      "summary": "Présenter une ville et indiquer un itinéraire.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Lomé liegt am Atlantik. Es ist die Hauptstadt von Togo und hat mehr als zwei Millionen Einwohner in der Region. Als meine Großmutter jung war, gab es hier nur wenige Straßen. Sie ging zu Fuß auf den Markt und verkaufte Tomaten. Am Abend saß sie mit den Nachbarn vor dem Haus. Heute stehen hier Hochhäuser, Banken und Hotels. Es gibt Arbeit, Schulen und Krankenhäuser, aber auch Lärm und Stau.\n\n*(der Einwohner : habitant ; das Hochhaus : immeuble ; der Lärm : bruit)*\n\n## 1. Das Präteritum\n\nPassé du **récit écrit**.\n\n- **faibles** : radical + **te** : ich verkauf**te**, du verkauf**test**, er verkauf**te**, wir verkauf**ten**\n- **forts** : radical modifié, **sans terminaison** à *ich* et *er* : gehen, **ging** ; kommen, **kam** ; geben, **gab** ; sehen, **sah** ; fahren, **fuhr** ; sitzen, **saß** ; schreiben, **schrieb**\n- **mixtes** : denken, **dachte** ; bringen, **brachte** ; wissen, **wusste** ; **modaux** : können, **konnte** ; müssen, **musste**\n\n## 2. Als oder wenn?\n\n- **als** : quand, **une seule fois** ou une période du **passé**. *Als ich klein **war**, …*\n- **wenn** : présent, futur, ou **chaque fois** dans le passé. *Wenn ich ins Dorf fahre, …*\n\n## 3. Der Weg\n\n- *Entschuldigung, wo ist die Post? Wie komme ich zum Bahnhof?*\n- *Gehen Sie **geradeaus**, dann **links** / **rechts**. An der **Ampel** (feu) … An der **ersten Kreuzung** … Überqueren Sie die Straße.*\n- *Es ist **gegenüber** der Schule.* (en face de) ; ***zur** Post, **zum** Markt*\n\n## 4. Zwei Ergänzungen\n\n**Datif puis accusatif** : *Akuvi schenkt **dem Freund ein Buch**.* Si l'accusatif est un **pronom**, il passe **devant** : *Sie schenkt **es dem Freund**. Sie schenkt **es ihm**.*\n\n## Merke dir!\n\n- er ging, er kam, er sah : pas de -t.\n- als : une fois dans le passé.",
+      "exercises": [
+        {
+          "title": "als oder wenn?",
+          "statement": "a) … ich sechs war, kam ich in die Schule. b) … es regnet, bleibe ich zu Hause. c) … Nina krank ist, geht sie zum Arzt. d) … er 1990 nach Lomé kam, war er jung.",
+          "hint": "Une fois dans le passé ?",
+          "solution": "a) Als; b) Wenn; c) Wenn; d) Als.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Präteritum",
+          "statement": "a) Er (gehen) auf den Markt. b) Wir (kaufen) Fisch. c) Sie (Sg., sehen) ihren Lehrer. d) Ich (müssen) warten.",
+          "hint": "Fort, faible, modal.",
+          "solution": "a) ging; b) kauften; c) sah; d) musste.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Wie komme ich…?",
+          "statement": "Schreibe einen Dialog: Ein Tourist sucht in deiner Stadt den Markt. Erkläre den Weg (mindestens fünf Angaben).",
+          "hint": "Forme Sie ; repères.",
+          "solution": "On vérifie : politesse ; geradeaus, links, rechts ; eine Ampel ou eine Kreuzung ; zum Markt ; remerciement. Beispiel: Gehen Sie hier geradeaus bis zur Kirche…",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Stadt oder Dorf? (Comparer, ob, adjectif)",
+      "theme": "In der Stadt – auf dem Lande",
+      "summary": "Avantages, inconvénients et préférences.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Bea lebt in Berlin, ihre Cousine in einem kleinen Dorf. „Bei uns ist es ruhiger als bei dir\", schreibt die Cousine. „Die Luft ist besser und das Gemüse ist frischer.\" Bea antwortet: „Das stimmt. Aber in der Stadt gibt es mehr Arbeit und das größte Kino. Ich frage mich, ob ich im Dorf leben könnte.\" Am schönsten findet sie die Ferien: Dann sind beide zusammen.\n\n*(ruhig : calme ; das stimmt : c'est vrai ; beide : toutes les deux)*\n\n## 1. Komparativ und Superlativ\n\n- égalité : **so … wie** : *Kara ist nicht **so** groß **wie** Lomé.*\n- comparatif : **-er als** : *Lomé ist größ**er als** Kara.* (jamais *mehr groß*)\n- superlatif : **am -sten** ou **der/die/das -ste** : *Lomé ist **am größten**. Das ist **die größte** Stadt.*\n\nUmlaut fréquent : alt, **ä**lter ; groß, gr**ö**ßer ; jung, j**ü**nger ; kurz, k**ü**rzer\n\n**Irréguliers** : gut, **besser**, am **besten** ; viel, **mehr**, am **meisten** ; gern, **lieber**, am **liebsten** ; hoch, **höher**, am **höchsten**\n\n## 2. Vorteile und Nachteile\n\n- **Stadt** : Arbeit, Schulen, Krankenhäuser, Kino / Lärm, Stau, teuer, schmutzig (sale)\n- **Dorf** : Ruhe, frische Luft, Solidarität / wenig Arbeit, weite Wege, manchmal kein Strom\n\n*Ein Vorteil ist, dass … / Ein Nachteil ist, dass …*\n\n## 3. Ob\n\n**ob** : *si* dans une question **indirecte**, verbe à la fin. *Sie fragt, **ob** ihr Fufu **mögt**. / Ich weiß nicht, ob er kommt.*\n\n**wenn** : *si* de condition. *Wenn du kommst, koche ich.*\n\n## 4. L'adjectif après ein\n\nL'adjectif montre le genre que *ein* ne montre pas :\n\n- nominatif : ein klein**er** Markt, eine klein**e** Stadt, ein klein**es** Dorf\n- accusatif masculin : einen klein**en** Markt ; datif : **-en** : *in einem klein**en** Dorf*\n\n## Merke dir!\n\n- größer **als**, so groß **wie**, am größten.\n- ob : question indirecte ; wenn : condition.",
+      "exercises": [
+        {
+          "title": "Vergleiche",
+          "statement": "a) Lomé ist (groß) … Dapaong. b) Der Bus ist (billig) … das Taxi. c) Mein Bruder ist so alt … ich. d) Fufu schmeckt mir (gut, superlatif).",
+          "hint": "als, wie, am …sten.",
+          "solution": "a) größer als; b) billiger als; c) wie; d) am besten.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "ob oder wenn? + Adjektive",
+          "statement": "a) Ich frage, … du Zeit hast. b) … ich Zeit habe, komme ich. c) Das ist ein (alt) Dorf. d) Er wohnt in einer (groß) Stadt. e) Sie hat einen (klein) Garten.",
+          "hint": "Question ou condition ; genre et cas.",
+          "solution": "a) ob; b) Wenn; c) altes; d) großen; e) kleinen.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Wo möchtest du lieber leben?",
+          "statement": "Schreibe 120 Wörter: Vorteile, Nachteile, deine Wahl mit Gründen.",
+          "hint": "Zwei Komparative, ein Superlativ, weil, obwohl.",
+          "solution": "On vérifie : plan (Stadt, Dorf, Meinung) ; comparatifs justes ; dass à la fin ; conclusion : Ich möchte lieber …, weil …",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Jugend, Hobbys und Vorlieben (Portraits, goûts)",
+      "theme": "Jugend – Freizeit – Hobbys",
+      "summary": "Parler de soi et des autres.",
+      "durationMinutes": 180,
+      "content": "## Zwei Porträts\n\n> **Akuvi**, 17, wohnt in Kpalimé. In ihrer Freizeit fotografiert sie Vögel. Sie interessiert sich für Natur und möchte Biologin werden. Die Gruppe, mit der sie arbeitet, hat schon zweihundert Bäume gepflanzt.\n>\n> **Matteo**, 18, kommt aus Leipzig. Am liebsten spielt er Basketball. Er verbringt zu viel Zeit am Handy, das sagt jedenfalls seine Mutter. Nach dem Abitur will er ein freiwilliges Jahr in Westafrika machen.\n\n*(der Vogel : oiseau ; verbringen : passer (du temps) ; jedenfalls : en tout cas ; freiwillig : volontaire)*\n\n## 1. Sich vorstellen\n\n**Name, Alter, Wohnort, Schule, Hobbys, Eigenschaften, Pläne**\n\n- *Ich heiße … / Ich bin … Jahre alt / Ich besuche das Gymnasium …*\n- **Eigenschaften** : fleißig (travailleur), faul (paresseux), lustig (drôle), schüchtern (timide), neugierig (curieux), geduldig (patient), ehrlich (honnête)\n- **Pläne** : *Später möchte ich … werden.* (**werden** : devenir, sans article)\n\n## 2. Vorlieben ausdrücken\n\n- **gern, lieber, am liebsten** : *Ich lese **gern**. Ich tanze **lieber**. **Am liebsten** singe ich.*\n- *Mein **Lieblings**hobby ist …* ; *Ich **interessiere mich für** Musik.* (+ accusatif) ; *Ich **mag** …*\n- *Ich finde das **spannend** (passionnant) / langweilig, weil …*\n- *Das **gefällt mir** (gut).* : cela me plaît (datif)\n\n## 3. Freizeit\n\nMusik hören, **lesen**, ins Kino gehen, Freunde treffen, tanzen, zeichnen (dessiner), nähen (coudre), Theater spielen, im Internet **surfen**, programmieren\n\n## 4. Gib mir einen Like!\n\n> Ein Foto bekommt hundert Likes. Aber wer hilft dir, wenn du traurig bist? Echte Freunde brauchen kein Herz auf dem Bildschirm.\n\n## Merke dir!\n\n- gern, lieber, am liebsten.\n- sich interessieren **für** + accusatif.",
+      "exercises": [
+        {
+          "title": "gern, lieber, am liebsten",
+          "statement": "Fußball +, Basketball ++, Tanzen +++ : Bilde drei Sätze.",
+          "hint": "Place après le verbe, ou en tête.",
+          "solution": "Ich spiele gern Fußball. Ich spiele lieber Basketball. Am liebsten tanze ich.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Fragen zum Text",
+          "statement": "a) Wofür interessiert sich Akuvi? b) Was will Matteo nach dem Abitur machen? c) Was sagt seine Mutter?",
+          "hint": "Reprends la structure de la question.",
+          "solution": "a) Sie interessiert sich für (die) Natur. b) Er will ein freiwilliges Jahr in Westafrika machen. c) Sie sagt, dass er zu viel Zeit am Handy verbringt.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Porträt",
+          "statement": "Schreibe das Porträt einer Mitschülerin oder eines Mitschülers (100 Wörter), mit zwei Relativsätzen.",
+          "hint": "Demande son accord ; reste bienveillant.",
+          "solution": "On vérifie : ordre (nom, âge, lieu, goûts, projets) ; adjectifs de caractère ; deux relatives correctes (…, die gern singt ; …, mit der ich lerne) ; ton respectueux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Gute Reise! (Préparatifs, vêtements, futur)",
+      "theme": "Reisen – Kleidung",
+      "summary": "Projeter un voyage.",
+      "durationMinutes": 240,
+      "content": "## Der Dialog\n\n> **Marie:** Rate mal! Wir fahren nach Ouidah!\n> **Matteo:** Wirklich? Das ist ja toll! Wann denn?\n> **Marie:** Nächste Woche. Olivier wird die Zimmer reservieren. Ich werde die Koffer packen.\n> **Matteo:** Und was werden wir dort machen?\n> **Marie:** Wir werden am Strand baden und den Python-Tempel besuchen.\n> **Matteo:** Schlangen?! Ich werde am Eingang warten …\n\n*(raten : deviner ; der Koffer : valise ; die Schlange : serpent ; der Eingang : entrée)*\n\n## 1. Neugier, Freude, Überraschung\n\n- **curiosité** : *Erzähl mal! Was ist los? Ich bin neugierig.*\n- **joie** : *Super! Ich freue mich **auf** die Reise.* (à venir) / *… **über** das Geschenk.* (présent)\n- **surprise** : *Wirklich? Das gibt's doch nicht! Was für eine Überraschung!*\n\n## 2. Reisevorbereitungen\n\nein Ziel **wählen** (choisir), ein Zimmer **reservieren**, Fahrkarten **kaufen**, den Koffer **packen**, den **Pass** und das Visum nicht vergessen, Geld **wechseln** (changer), sich **impfen lassen** (se faire vacciner)\n\n## 3. Kleidung\n\n- das **Hemd** (chemise), die **Hose** (pantalon), das **Kleid** (robe), der **Rock** (jupe), die **Jacke**, der **Mantel**, der **Pullover**, die **Schuhe**, die **Mütze** (bonnet), der **Hut**\n- *Was **trägst** du, wenn es kalt ist? — Ich trage einen Mantel.* ; **anziehen** (mettre) ; *Das **steht** dir gut!* (cela te va bien)\n\n## 4. Das Futur I\n\n**werden** + **infinitif à la fin** : ich **werde**, du **wirst**, er/sie/es **wird**, wir **werden**, ihr **werdet**, sie/Sie **werden**\n\n*Ich **werde** dich **besuchen**.* Avec un mot de temps, le **présent** suffit souvent : *Morgen **fahre** ich nach Ouidah.*\n\n**Attention** : *werden* + adjectif ou nom = **devenir** : *Es wird kalt.*\n\n## Merke dir!\n\n- werden (2e place) … infinitif (fin).\n- sich freuen **auf** : l'avenir ; **über** : ce qui est là.",
+      "exercises": [
+        {
+          "title": "Futur I",
+          "statement": "a) Ich (besuchen) meine Tante. b) Du (sehen) das Meer. c) Wir (fliegen) nach Berlin. d) Er (kommen) morgen.",
+          "hint": "werden + infinitif.",
+          "solution": "a) Ich werde meine Tante besuchen. b) Du wirst das Meer sehen. c) Wir werden nach Berlin fliegen. d) Er wird morgen kommen.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Was trägst du, wenn…?",
+          "statement": "a) es ist kalt; b) du machst Sport; c) du gehst auf eine Hochzeit. (phrases complètes)",
+          "hint": "wenn : verbe à la fin ; accusatif.",
+          "solution": "Beispiel: a) Wenn es kalt ist, trage ich einen Mantel. b) Wenn ich Sport mache, trage ich eine kurze Hose. c) Wenn ich auf eine Hochzeit gehe, trage ich ein schönes Kleid / ein schönes Hemd.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Reiseplan",
+          "statement": "Plane eine Klassenreise im Futur (100 Wörter): Ziel, Vorbereitungen, Kleidung, Aktivitäten.",
+          "hint": "Zuerst, dann, danach.",
+          "solution": "On vérifie : werden conjugué ; infinitifs à la fin ; ordre logique ; accusatif des vêtements ; une expression de joie.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Sehenswürdigkeiten (Génitif, zu, um… zu, damit)",
+      "theme": "Reisen – Kleidung",
+      "summary": "Présenter un lieu et dire son but.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Ouidah liegt im Süden Benins, vierzig Kilometer westlich von Cotonou. Die Geschichte der Stadt ist auch die Geschichte des Sklavenhandels: Viele Touristen kommen, um die „Straße der Sklaven\" zu gehen. Am Ende des Weges steht am Strand ein großes Tor, das „Tor ohne Wiederkehr\". In der Mitte der Stadt liegt der Python-Tempel. Unser Führer spricht langsam, damit alle ihn verstehen. Es ist wichtig, diese Geschichte zu kennen.\n\n*(der Sklavenhandel : traite des esclaves ; das Tor : porte ; ohne Wiederkehr : sans retour ; der Führer : guide)*\n\n## 1. Der Genitiv\n\nLe complément du nom : *de*.\n\n- masculin, neutre : **des** + **-(e)s** : *das Ende **des** Weg**es**, die Farbe **des** Auto**s***\n- féminin, pluriel : **der** : *die Geschichte **der** Stadt, das Zimmer **der** Kinder*\n- noms propres : **-s** devant : *Marie**s** Koffer, Togo**s** Hauptstadt*\n- à l'oral : souvent **von** + datif : *die Hauptstadt **von** Togo*\n\n## 2. Einen Ort vorstellen\n\n- *… **liegt** im Norden / Süden / Osten / Westen von …* ; *hat … Einwohner* ; *wurde … gegründet* (a été fondé)\n- *Man kann … **besichtigen**.* ; *Die **Sehenswürdigkeit** ist berühmt **für** …* ; *Ich **empfehle** …* (je recommande)\n\n**In Togo** : Koutammakou, die Wasserfälle von Kpalimé, der Togosee, Aného, der Berg Agou\n\n## 3. Infinitif avec zu\n\nAprès *es ist wichtig, ich habe Lust, ich hoffe, ich versuche, die Idee…* : **zu + infinitif à la fin**.\n\n*Ich habe Lust, nach Ouidah **zu fahren**. / Wir versuchen, früh auf**zu**stehen.* (particule : **zu** au milieu)\n\n**Sans zu** : après les modaux et *werden*.\n\n## 4. Le but\n\n- **um … zu** : **même** sujet. *Marie fährt nach Ouidah, **um** den Tempel **zu besichtigen**.*\n- **damit** : sujets **différents**, verbe à la fin. *Der Führer spricht langsam, **damit** wir ihn **verstehen**.*\n\n## Merke dir!\n\n- des Weg**es**, der Stadt.\n- um … zu : un sujet ; damit : deux.",
+      "exercises": [
+        {
+          "title": "Genitiv",
+          "statement": "a) die Tür (das Haus); b) die Farbe (die Tasche); c) das Ende (der Film); d) die Hefte (die Schüler, pl.).",
+          "hint": "des + s ; der.",
+          "solution": "a) die Tür des Hauses; b) die Farbe der Tasche; c) das Ende des Films; d) die Hefte der Schüler.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "um … zu oder damit?",
+          "statement": "a) Ich lerne Deutsch. Ich möchte in Berlin studieren. b) Olivier hilft uns. Wir finden das Museum. c) Er geht ans Meer. Er will baden.",
+          "hint": "Un ou deux sujets ? Le verbe vouloir disparaît.",
+          "solution": "a) Ich lerne Deutsch, um in Berlin zu studieren. b) Olivier hilft uns, damit wir das Museum finden. c) Er geht ans Meer, um zu baden.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ein Ort in Togo",
+          "statement": "Stelle einen touristischen Ort in Togo vor (120 Wörter): Lage, Geschichte, Sehenswürdigkeiten, Tipps.",
+          "hint": "Zwei Genitive, um … zu, es ist wichtig … zu.",
+          "solution": "On vérifie : situation exacte ; faits vérifiés ; génitif ; but ; conseil de respect (demander avant de photographier).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

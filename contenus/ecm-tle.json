@@ -1,0 +1,258 @@
+{
+  "course": {
+    "title": "ECM Terminale",
+    "subjectCode": "ECM",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale (séries A4, C et D), construit sur le programme officiel d'éducation civique et morale (2024) : 8 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Génocides et violences de masse : les notions",
+      "theme": "Génocides et violences de masse",
+      "summary": "Des mots précis pour des crimes immenses.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nEn 1941, Winston Churchill parle d'un « crime sans nom ». En 1944, un juriste, **Raphael Lemkin**, lui en donne un : *génocide*. Pourquoi nommer est-il important ?\n\n*Leçon grave. On parle de victimes réelles : pas de plaisanterie, pas de surenchère.*\n\n## 1. Le génocide\n\n*Genos*, race ou peuple ; *cide*, tuer. **Convention de l'ONU du 9 décembre 1948** : actes commis dans l'**intention** de détruire, en tout ou en partie, un groupe **national, ethnique, racial ou religieux**, comme tel. L'intention distingue le génocide.\n\n**Exemples** : génocide des **Juifs** par les nazis (environ six millions de morts), celui des **Tutsi** au **Rwanda** (avril-juillet **1994** ; de 800 000 à plus d'un million de morts), des **Arméniens** (à partir de 1915), des **Herero et Nama** (1904-1908).\n\n## 2. Les autres notions\n\n- **crime contre l'humanité** : meurtres, esclavage, torture, viols, déportations, commis dans une attaque **généralisée ou systématique** contre des civils\n- **crime de guerre** : violation grave des lois de la guerre (tuer des prisonniers, viser des civils)\n- **violences de masse** : violences touchant un grand nombre de personnes\n- **conflit identitaire** : fondé sur l'ethnie, la religion, la langue\n- **terrorisme** : violence destinée à répandre la **terreur** pour un but politique ou idéologique\n- **extrémisme violent** : idéologie qui justifie la violence\n\n## 3. Juger\n\nTribunal de **Nuremberg** (1945-1946), Tribunal pénal international pour le **Rwanda**, **Cour pénale internationale** (statut de Rome, 1998 ; en activité depuis 2002). Ces crimes sont en principe **imprescriptibles**.\n\n## 4. Employer les mots justes\n\nTout massacre n'est pas un génocide ; mais ne pas l'être n'enlève rien à la souffrance. **Nier** un génocide établi, c'est blesser une seconde fois.\n\n## À retenir\n\n- Génocide : l'**intention** de détruire un groupe.\n- Nommer permet de juger, de se souvenir et de prévenir.",
+      "exercises": [
+        {
+          "title": "Quelle notion ?",
+          "statement": "a) Bombarder volontairement un hôpital. b) Exterminer un peuple. c) Poser une bombe dans un marché pour effrayer. d) Réduire des civils en esclavage de façon systématique.",
+          "hint": "Quatre termes.",
+          "solution": "a) Crime de guerre ; b) génocide ; c) terrorisme ; d) crime contre l'humanité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi l'intention est-elle si importante, et si difficile à prouver ?",
+          "hint": "Ordres, discours, listes.",
+          "solution": "Elle distingue le projet d'anéantir un groupe d'une guerre meurtrière. Elle se prouve par des discours, des listes, des ordres, une organisation ; or les auteurs cachent souvent les preuves.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Réfléchir",
+          "statement": "« À quoi bon juger, cela ne rend pas les morts. » Réponds en vingt lignes.",
+          "hint": "Vérité, victimes, avenir.",
+          "solution": "Juger établit la vérité, reconnaît les victimes, distingue des coupables individuels d'un peuple entier, évite la vengeance et dissuade. Limites : lenteur, justice jugée inégale. Le jugement ne suffit pas : mémoire, réparations, éducation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Causes, manifestations, conséquences",
+      "theme": "Génocides et violences de masse",
+      "summary": "Comment une société bascule.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nRwanda, 1994. Une radio appelle des voisins « **cafards** ». Pourquoi commence-t-on toujours par changer les **mots** ?\n\n## 1. Les causes\n\n- **idéologiques** : prétendue supériorité d'une ethnie, d'une race, d'une religion ; propagande\n- **politiques** : régime qui supprime les libertés, opposition étouffée, élections opaques, calcul de dirigeants\n- **sociales** : discrimination, intolérance, misère, corruption, impunité des violences passées\n- **économiques** : richesses mal partagées, terres disputées, spoliation\n\nAucune cause ne suffit. Il faut aussi des **organisateurs** : un génocide est **préparé**, il n'est pas une « colère spontanée ».\n\n## 2. Un engrenage\n\n![Un engrenage que l'on peut arrêter](/cours/ecm-tle/engrenage.svg)\n\nClasser, **déshumaniser**, organiser, isoler, tuer, nier. À chaque étape, des hommes peuvent dire **non** : des Rwandais ont caché des voisins au risque de leur vie.\n\n## 3. Les manifestations\n\nDésinformation, discours **haineux**, appels à la violence, listes, barrages, chasses à l'homme, arrestations arbitraires, exécutions, viols, déplacements.\n\n## 4. Les conséquences\n\n- **humaines** : morts, blessés, orphelins, **traumatismes** sur plusieurs générations\n- **politiques** : instabilité, coups d'État, groupes armés\n- **sociales** : méfiance, familles brisées, réfugiés\n- **économiques** : pillage, pauvreté, écoles et hôpitaux détruits, trafics\n\n## 5. Et après ?\n\nJustice, vérité, réparations, **mémoire** : au Rwanda, tribunaux **gacaca**, commémoration chaque 7 avril.\n\n## À retenir\n\n- Les mots de haine précèdent les armes.\n- Un génocide se prépare ; il peut donc se **prévenir**.",
+      "exercises": [
+        {
+          "title": "Classer les causes",
+          "statement": "a) Radio qui prêche la supériorité d'une ethnie ; b) élections truquées ; c) terres confisquées ; d) mépris quotidien d'un groupe.",
+          "hint": "Quatre types.",
+          "solution": "a) Idéologique ; b) politique ; c) économique ; d) sociale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Déshumaniser",
+          "statement": "Explique le rôle de mots comme « cafards » et cite deux réactions possibles d'un citoyen.",
+          "hint": "Tue-t-on un insecte avec remords ?",
+          "solution": "Présenter des hommes comme des bêtes nuisibles fait tomber l'interdit de tuer. Réactions : refuser de répéter, contredire, signaler le message, soutenir les personnes visées.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Comment des hommes ordinaires peuvent-ils participer à des violences de masse ? »",
+          "hint": "Peur, obéissance, propagande, intérêt ; et ceux qui refusent.",
+          "solution": "I. Un conditionnement : propagande, préjugés. II. Des pressions : ordre, groupe, peur, gain. III. Une responsabilité qui demeure : des Justes ont refusé. Conclusion : l'esprit critique et le courage s'apprennent. Expliquer n'est pas excuser.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Prévenir les violences de masse",
+      "theme": "Génocides et violences de masse",
+      "summary": "Esprit critique, vivre-ensemble, justice.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nUn message circule : « Ils préparent quelque chose contre nous. Partagez vite ! » Tu as dix secondes. Que fais-tu ?\n\n## 1. Développer l'esprit critique\n\n- **Qui** parle ? D'où vient l'image ? De quand date-t-elle ?\n- *Ils*, *eux*, *tous* : qui exactement ?\n- quel **intérêt** à me faire peur ?\n- **ne pas partager** ce qu'on n'a pas vérifié\n\n## 2. Cultiver le vivre-ensemble\n\nAmitiés mixtes, sport, fêtes partagées, mariages, langues apprises, **parenté à plaisanterie** dans certaines régions. Dialogue entre religions.\n\n## 3. Éduquer à la paix\n\nMédiation scolaire, histoire enseignée sans haine, écoute, non-violence. L'UNESCO le dit : les guerres naissent dans l'**esprit** des hommes ; c'est là qu'il faut élever les défenses de la paix.\n\n## 4. Bien gouverner\n\nÉlections crédibles, justice **indépendante**, presse libre et responsable, transparence, forces de sécurité au service de tous, place pour l'opposition.\n\n## 5. Pratiquer la justice sociale\n\nPartage équitable des écoles, routes et emplois entre régions ; lutte contre la corruption ; protection des minorités ; réparation des torts.\n\n## 6. Des outils\n\n- **alerte précoce** : la CEDEAO surveille les signes de crise (**ECOWARN**)\n- **responsabilité de protéger** (ONU, 2005)\n- conseils et commissions de paix locaux\n- lois contre l'**incitation à la haine**\n\n## 7. À mon niveau\n\nChanger de voisin de table ; interrompre une insulte ; présenter des excuses ; aider à régler un conflit avant qu'il ne grandisse.\n\n## À retenir\n\n- Vérifier, rencontrer, éduquer, gouverner justement, partager.\n- La paix n'est pas l'absence de désaccord, mais une façon de le traiter.",
+      "exercises": [
+        {
+          "title": "Quel moyen ?",
+          "statement": "a) Vérifier une vidéo ; b) match interquartiers mixte ; c) construire une école dans une zone oubliée ; d) publier les comptes de la commune.",
+          "hint": "Cinq moyens.",
+          "solution": "a) Esprit critique ; b) vivre-ensemble ; c) justice sociale ; d) bonne gouvernance.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le message",
+          "statement": "Réponds au message du début en trois phrases, dans le groupe, sans insulter celui qui l'a envoyé.",
+          "hint": "Question, fait, proposition.",
+          "solution": "Exemple : « Qui est \"ils\" et d'où vient cette information ? Je n'ai trouvé aucune source sérieuse. Évitons de la partager : elle peut faire du mal à des innocents. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan de prévention",
+          "statement": "Des tensions opposent deux quartiers après un match. Rédige un plan sur un mois : urgences, médiateurs, activités, suivi.",
+          "hint": "Calmer, comprendre, réparer, prévenir.",
+          "solution": "Jour 1 : appel au calme, démenti des rumeurs. Semaine 1 : écoute séparée. Semaine 2 : rencontre, excuses, réparation. Semaine 3 : équipe mixte, tournoi. Semaine 4 : comité et règles. Indicateur : absence d'incident, matchs repris.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le débat démocratique à l'école",
+      "theme": "Démocratie et développement",
+      "summary": "Des adversaires, pas des ennemis.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nFaut-il interdire le téléphone au lycée ? Lève la main. Regarde ton voisin : il pense le contraire. Est-ce un problème ?\n\n## 1. Débattre\n\nÉchanger des **arguments** sur une question où plusieurs réponses sont possibles, selon des **règles**. Une **dispute** cherche à vaincre ; un débat cherche à **éclairer**.\n\n## 2. Adversaire ou ennemi ?\n\n- **adversaire** : je combats son **idée**, je respecte sa **personne** et son droit de parler\n- **ennemi** : je veux le détruire\n\nLa démocratie a besoin d'adversaires et meurt des ennemis.\n\n## 3. Les règles\n\n1. un **modérateur**, un gardien du temps, un rapporteur\n2. parole **demandée**, temps égal\n3. écouter, **reformuler** avant de répondre\n4. attaquer l'idée, jamais la personne\n5. prouver ; reconnaître une erreur\n6. décision et **compte rendu**\n\n## 4. Le compromis\n\nAccord où chacun **cède** un peu pour préserver l'essentiel. **Consensus** : accord de tous. **Compromission** : renoncer à ses principes.\n\n**Méthode** : chercher les **besoins** derrière les positions.\n\n*Téléphones* : les uns veulent la concentration, les autres joindre leur famille. **Compromis** : éteints en classe, autorisés à la pause, un numéro d'urgence à l'administration.\n\n## 5. Un débat en comité\n\nGroupes de cinq ou six ; vingt minutes ; un tableau *pour, contre, propositions* ; mise en commun ; vote ; règle **respectée par tous**, même par la minorité, qui garde le droit de la rediscuter.\n\n## À retenir\n\n- Je peux respecter quelqu'un sans partager son avis.\n- Derrière deux positions opposées se cachent souvent deux besoins conciliables.",
+      "exercises": [
+        {
+          "title": "Correct ou non ?",
+          "statement": "a) « Tu es bête. » b) « Je comprends, mais ce chiffre me semble faux. » c) Couper la parole. d) « Si je résume ton idée… »",
+          "hint": "Personne ou idée ?",
+          "solution": "Correct : b), d). Incorrect : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trouver le compromis",
+          "statement": "La classe de Tle A veut le terrain le mercredi pour le théâtre, la Tle D pour le football. Besoins et compromis ?",
+          "hint": "Espace, temps, matériel.",
+          "solution": "Théâtre : espace calme, régulier ; foot : grand terrain. Compromis : alternance, ou théâtre dans la grande salle le mercredi et sur le terrain une fois par mois avant le spectacle. Calendrier écrit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mener un débat",
+          "statement": "Prépare un débat sur « Les notes sont-elles utiles ? » : rôles, trois arguments de chaque côté, questions de relance, compromis possible.",
+          "hint": "Les deux camps aussi solides l'un que l'autre.",
+          "solution": "Pour : repères, motivation, équité des examens. Contre : stress, comparaison, on apprend pour la note. Relances : « Que voulez-vous mesurer ? » Compromis : notes et commentaires, droit à une seconde évaluation.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Gérer le patrimoine de l'établissement",
+      "theme": "Démocratie et développement",
+      "summary": "Ce qui est à tous est aussi à moi.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nCompte les bancs cassés de ta classe. Combien l'étaient à ton arrivée ? Combien le seront pour ton petit frère ?\n\n## 1. Le patrimoine\n\nEnsemble de **biens** hérités, possédés ou à transmettre.\n\n- **matériel** : terres, bâtiments, objets ; **immatériel** : langues, chants, savoirs\n- **naturel** et **culturel**\n- **privé**, **public**, **mondial** (Koutammakou, 2004)\n\n## 2. Le patrimoine du lycée\n\n- **domaine** scolaire : terrain, arbres, limites\n- **immobilier** : salles, laboratoire, latrines, clôture\n- **mobilier** : tables, armoires\n- **matériel** pédagogique : cartes, ordinateurs, ballons\n- **archives** et documents, bibliothèque\n- et un trésor immatériel : la **réputation**\n\n## 3. Les menaces\n\nDégradation, vol, négligence, intempéries, occupation du terrain par des voisins, manque d'entretien, papiers perdus.\n\n## 4. Protéger\n\n- ne pas graver, casser, salir ; **rendre** les livres\n- **signaler** vite : un boulon coûte moins qu'un banc\n- nettoyer, planter, peindre\n- obtenir des **titres** pour le terrain\n- **inventaire** annuel, registre des prêts, numérisation des archives\n\n## 5. Gérer avec transparence\n\nUn petit **comité** (administration, enseignants, parents, élèves) : inventaire, budget d'entretien affiché, réparations, bilan.\n\n**Calcul** : 10 bancs réparés à 3 000 F valent mieux que 10 bancs neufs à 25 000 F : 220 000 F économisés, soit une petite bibliothèque.\n\n## À retenir\n\n- Domaine, immobilier, mobilier, matériel, archives.\n- Entretenir coûte moins cher que remplacer.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Registre d'inscription, terrain de foot, armoire, microscope, salle de classe.",
+          "hint": "Cinq catégories.",
+          "solution": "Archives ; domaine ; mobilier ; matériel ; immobilier.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Réagir",
+          "statement": "Tu vois un ami graver son nom sur une table neuve. Que dis-tu ? Que faites-vous ensuite ?",
+          "hint": "Sans humilier, avec réparation.",
+          "solution": "Lui parler en privé : la table servira à d'autres et coûte l'argent de nos parents. Proposer de poncer et vernir ensemble. S'il continue, en parler à un responsable.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan d'entretien",
+          "statement": "Fais l'inventaire d'une salle (état : bon, à réparer, hors d'usage) et propose un plan d'entretien chiffré.",
+          "hint": "Priorité à la sécurité.",
+          "solution": "On vérifie : inventaire exact ; priorités (sécurité, usage, coût) ; budget ; part des élèves et de l'administration ; calendrier ; contrôle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Réaliser une petite entreprise au lycée",
+      "theme": "Démocratie et développement",
+      "summary": "Choisir, monter, mettre en œuvre.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTrente élèves, 15 000 F, trois mois. Que pouvez-vous créer d'utile, de légal et de rentable ?\n\n## 1. Choisir\n\nRemue-méninges, puis **grille** notée sur 5 : utilité, coût, compétences, clients, sécurité, environnement.\n\n**Idées** : savon liquide, cahiers décorés, jardin scolaire, impression, sacs en tissu, jus (avec hygiène stricte), compost.\n\n**Accord** de l'administration et respect des cours : **indispensables**.\n\n## 2. Monter\n\n- **équipe** : coordination, production, vente, **trésorerie**, contrôle\n- **capital** : cotisations égales, inscrites\n- **plan** : prix, quantités, calendrier\n- **règles** écrites : partage du bénéfice, absences, pertes\n\n**Exemple : savon liquide**, 40 bouteilles\n\n- matières 9 000 F ; bouteilles 2 400 F ; étiquettes 600 F ; **total 12 000 F**\n- coût unitaire : 12 000 ÷ 40 = **300 F**\n- prix : 450 F ; recettes : 18 000 F ; **bénéfice : 6 000 F**\n- **seuil** : 12 000 ÷ 450 ≈ 26,7, soit **27** bouteilles\n\n*Sécurité* : gants, lunettes, adulte présent ; la soude brûle, on ne la manipule **pas** sans formation.\n\n## 3. Mettre en œuvre\n\n1. **test** sur dix clients\n2. production, contrôle de qualité\n3. vente ; **cahier de caisse** tenu chaque jour, à deux signatures\n4. réunion hebdomadaire\n\n## 4. Conclure\n\nBilan : comptes affichés, partage selon les règles, une part pour le lycée. **Leçon** : qu'avons-nous appris ? Une perte expliquée vaut un cours.\n\n## À retenir\n\n- Petite taille, vraies règles.\n- Deux signatures protègent aussi le trésorier honnête.",
+      "exercises": [
+        {
+          "title": "Qui s'en charge ?",
+          "statement": "Tenir la caisse ; fabriquer ; convaincre les clients ; vérifier les comptes.",
+          "hint": "Les rôles.",
+          "solution": "Trésorerie ; production ; vente ; contrôle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Calculer",
+          "statement": "On produit 50 sacs. Tissu 20 000 F, fil 2 500 F, transport 2 500 F. Prix : 800 F. a) Coût unitaire ; b) bénéfice si 45 sont vendus ; c) seuil de rentabilité.",
+          "hint": "25 000 F de dépenses.",
+          "solution": "a) 25 000 ÷ 50 = 500 F. b) 45 × 800 = 36 000 ; 36 000 − 25 000 = 11 000 F. c) 25 000 ÷ 800 = 31,25, soit 32 sacs.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le dossier complet",
+          "statement": "Présente ton entreprise scolaire : grille de choix, équipe, budget, règles, calendrier, risques, bilan prévu.",
+          "hint": "Reprends les leçons de 2nde et de 1re.",
+          "solution": "On vérifie : choix justifié par la grille ; dépenses complètes ; seuil calculé ; règles de partage ; risque (impayés, invendus, accident) et réponse ; accord de l'administration.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Territorialités et répartition des compétences",
+      "theme": "Décentralisation au Togo",
+      "summary": "Plusieurs pouvoirs sur un même sol.",
+      "durationMinutes": 240,
+      "content": "## Pour commencer\n\nTu es debout devant ton lycée. Tu te trouves à la fois dans un quartier, une commune, une préfecture, une région et un État. Qui doit réparer le toit ?\n\n## 1. Territorialité\n\n**Territorialité** : lien entre un territoire et l'autorité qui y exerce ses pouvoirs. **Juxtaposition des territorialités** : plusieurs autorités s'exercent sur le **même** espace, chacune dans son domaine.\n\n![Des territoires qui se superposent](/cours/ecm-tle/territoires.svg)\n\n**Principes** : libre administration des collectivités ; **pas de tutelle** d'une collectivité sur une autre ; contrôle de légalité par l'État ; **subsidiarité** : confier la tâche au niveau le plus proche qui peut bien la faire.\n\n## 2. Quatre sortes de compétences\n\n**a) De l'État seul** : défense, sécurité, justice, diplomatie, monnaie, nationalité.\n\n**b) Propres** aux collectivités : exercées dans les limites de leurs ressources.\n\n- *commune* : état civil, programme communal, certains permis de construire, marchés, gares routières, déchets, cimetières\n- *région* : programme régional, services régionaux, foires\n\n**c) Partagées** avec l'État\n\n- *commune* : écoles maternelles et primaires, dispensaires, voirie, logement social\n- *région* : collèges et lycées, hôpitaux régionaux, routes régionales, faune et flore\n\n**d) Transférées** par l'État : culture, bibliothèques, musées, tourisme.\n\n**Réponse au début** : le lycée relève surtout de la **région avec l'État** ; la commune peut aider.\n\n## 3. Éviter les conflits\n\nLois claires, transferts de **ressources** avec les compétences, conventions, **intercommunalité**, dialogue, et le **juge** administratif en dernier recours.\n\n## 4. Les difficultés réelles\n\nCompétences confiées sans argent, citoyens qui ignorent à qui s'adresser, dépendance envers l'État, rivalités.\n\n## À retenir\n\n- Propres, partagées, transférées, réservées à l'État.\n- Superposer n'est pas confondre : à chacun son domaine.",
+      "exercises": [
+        {
+          "title": "À qui ?",
+          "statement": "a) Armée ; b) marché ; c) lycée ; d) école primaire ; e) passeport.",
+          "hint": "État, commune, région.",
+          "solution": "a) et e) État ; b) commune ; c) région avec l'État ; d) commune avec l'État.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résoudre",
+          "statement": "Une route relie trois communes et s'effondre. Chacune dit : « Ce n'est pas moi. » Que faire ?",
+          "hint": "Statut de la route.",
+          "solution": "Chercher son classement : communale, régionale, nationale. Si elle est régionale, la région agit avec l'État ; si elle est communale, convention entre les trois communes. En attendant, chacune sécurise ; les citoyens demandent une réponse écrite.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La décentralisation affaiblit-elle l'État ? » Plan détaillé.",
+          "hint": "Partager n'est pas perdre.",
+          "solution": "I. Des craintes : morcellement, inégalités, repli. II. Un État recentré : missions essentielles, contrôle, solidarité entre territoires. III. Des conditions : ressources, formation, transparence. Conclusion : un État fort peut être un État qui partage.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Environnement, santé et développement",
+      "theme": "Développement durable, santé et bien-être",
+      "summary": "Le lien entre nos vies et la planète.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nUne usine ouvre : 300 emplois. Trois ans plus tard, l'eau est polluée, 400 malades. Développement ?\n\n## 1. Les notions\n\n- **croissance** : augmentation de la production ; **développement** : amélioration des conditions de vie, de la santé, du savoir, des libertés\n- **droit au développement** : Déclaration de l'ONU de **1986** ; droit de participer au développement et d'en bénéficier ; Charte africaine, article 22\n- **développement durable** : répondre aux besoins présents sans compromettre ceux des générations futures (**Brundtland**, 1987)\n\n**Lien** : le développement est un **droit** ; la durabilité garantit ce droit à ceux qui **naîtront**.\n\n## 2. Un triangle\n\n- un environnement dégradé rend **malade** : eau sale, fumée, moustiques\n- la maladie freine le **développement** : absences, dépenses\n- la pauvreté pousse à dégrader l'**environnement** : charbon, bas-fonds\n\nOn peut le parcourir dans l'autre sens : eau propre → santé → école et travail → moyens de protéger la nature.\n\n## 3. La justice sociale\n\nSituation où chacun reçoit une part **équitable** des droits, des chances et des richesses. **Portée** : paix, confiance, dignité, emploi décent, solidarité (assurance maladie universelle, bourses).\n\n**Entre pays** : ceux qui ont le plus pollué doivent aider davantage. **Entre générations** : ne pas laisser une dette écologique.\n\n## 4. Les conditions\n\n- **paix** et sécurité ; bonne **gouvernance**\n- **éducation** et santé pour tous\n- égalité femmes-hommes\n- économie sobre et créatrice d'emplois ; énergies propres\n- participation des citoyens\n- les **17 ODD** de l'ONU, à atteindre d'ici 2030\n\n## 5. Juger un projet\n\nQuatre questions : **Utile** à qui ? **Juste** ? **Propre** ? **Durera-t-il** ?\n\n## À retenir\n\n- L'usine du début apporte de la croissance, pas encore du développement.\n- Environnement, santé, économie : on soigne les trois ou aucun.",
+      "exercises": [
+        {
+          "title": "Croissance ou développement ?",
+          "statement": "a) Le PIB augmente de 6 %. b) La mortalité infantile baisse. c) Plus de filles au lycée. d) Les exportations doublent.",
+          "hint": "Produire ou mieux vivre ?",
+          "solution": "Croissance : a), d). Développement : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le triangle",
+          "statement": "Applique le triangle environnement, santé, développement à un dépotoir au milieu d'un quartier, puis montre comment inverser le cercle.",
+          "hint": "Deux sens.",
+          "solution": "Dépotoir → mouches, fumée, eau souillée → maladies → dépenses et absences → pas d'argent pour assainir. Inverse : collecte et compost → moins de maladies et quelques emplois → revenus → entretien du quartier.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Étude de cas",
+          "statement": "Faut-il fermer l'usine du début ? Rédige l'avis d'une commission : intérêts, droit, options, recommandation.",
+          "hint": "Fermer, laisser, transformer.",
+          "solution": "On vérifie : droits à la santé et au travail reconnus ; option intermédiaire (arrêt des rejets, station d'épuration, délai, indemnisation, contrôle indépendant) ; fermeture si l'usine refuse ; participation des habitants ; durabilité.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

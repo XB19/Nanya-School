@@ -1,0 +1,413 @@
+{
+  "course": {
+    "title": "Anglais 2nde",
+    "subjectCode": "ANG",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde (séries A4, C et D), construit sur le programme officiel d'anglais (2024) : 13 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Chieftaincy in Togo (La chefferie au Togo)",
+      "theme": "Governance",
+      "summary": "Saluer un chef, avertir et conseiller.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **chief / traditional ruler** (chef), **queen mother** (reine mère), **notables**, **elders** (anciens), **subjects** (sujets)\n- **palace**, **stool** (siège royal), **crown** (couronne), **walking stick** (canne), **pearls / beads** (perles), **bracelet**, **ring**, **talking drum** (tambour parlant)\n- to **bow** (s'incliner), to **settle a dispute** (régler un litige), to **judge**, to **fine** (infliger une amende)\n\n## Greeting a chief\n\n- *Good morning, **Your Highness** / **honourable chief**.*\n- *We come in peace. May we speak?*\n- *Thank you for receiving us, distinguished chief.*\n\nOn ôte son chapeau, on s'incline et l'on parle souvent par un **porte-parole** (*spokesperson*).\n\n## Grammar: conditional types 1 and 2\n\n- **Type 1**, possible : **if + présent, will + verbe**. *If you **steal** again, you **will pay** a fine.*\n- **Type 2**, imaginaire : **if + prétérit, would + verbe**. *If I **were** you, I **would apologize**.*\n\nAvertir : type 1. Conseiller : *If I were you…*, *You **should**…*, *You **ought to**…*\n\n## Read\n\n*Last Tuesday, two farmers came to the palace. \"Kossi's goats have eaten my maize,\" said Ayao. The chief sat on his stool and listened to both men. The talking drum fell silent. Then he spoke: \"Kossi, if you do not tie your goats, you will pay for every field they destroy. Ayao, you should not insult your neighbour.\" Kossi bowed and apologized. He promised to give Ayao two bags of maize. The two men shook hands and everybody went home in peace.*\n\n## Write: a narrative text\n\n1. **who, where, when** ; 2. **the problem** ; 3. **what each person said** ; 4. **the judgment** ; 5. **the end**. Temps : **simple past**.\n\n## Remember\n\n- if + présent → will ; if + prétérit → would.\n- **If I were you** : *were* à toutes les personnes.",
+      "exercises": [
+        {
+          "title": "Conditionals",
+          "statement": "Put the verbs into the correct form. a) If you (break) the law, you (go) to jail. b) If I (be) the chief, I (listen) to women. c) If it (rain), the ceremony (be) inside.",
+          "hint": "Réel ou imaginaire ?",
+          "solution": "a) break / will go; b) were / would listen; c) rains / will be.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Why did Ayao come to the palace? b) What warning did the chief give Kossi? c) How did the story end?",
+          "hint": "Relis les paroles du chef.",
+          "solution": "a) Because Kossi's goats had eaten his maize. b) He would pay for every field they destroyed if he did not tie them. c) Kossi apologized, promised two bags of maize, and they shook hands.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Writing",
+          "statement": "Write a short narrative text (12-15 lines) about a judgment at the royal court. Use at least one conditional.",
+          "hint": "Cinq étapes, prétérit.",
+          "solution": "Vérifie : lieu, date, personnages ; litige clair ; dialogue ; jugement avec *If you…, you will…* ; prétérit correct (went, said, gave) ; fin. Exemple de début : *One Monday morning, a widow came to the palace with her two children…*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Chieftaincy in Africa (La chefferie en Afrique)",
+      "theme": "Governance",
+      "summary": "Accuser, nuancer, résumer.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **kingdom**, **throne** (trône), **heir** (héritier), **custom** (coutume), **custodian** (gardien)\n- **strengths** (forces), **weaknesses / limits**, **unwritten law**, **court**, **witness** (témoin)\n- **guilty** (coupable), **innocent**, **to swear** (jurer), **to deny** (nier)\n\n## Grammar: preposition + verb-ing\n\n- to be **accused of** steal**ing** ; to be **charged with** ly**ing** ; to be **guilty of** insult**ing** an elder\n\nAprès une **préposition**, le verbe prend **-ing**.\n\n## Grammar: although, though, even though\n\nBien que. Elles introduisent une proposition avec **sujet + verbe**.\n\n*__Although__ he is young, the chief is wise.* = *He is young, **but** he is wise.* Jamais *although* et *but* ensemble.\n\n## Read\n\n*Long before colonization, African kings ruled large kingdoms such as Ashanti or Dahomey. Although some of them were powerful, they had to listen to their elders. Today, chiefs no longer make laws, but they still play an important role. They settle land and family disputes, protect customs and speak to the government for their people. Their justice is close, quick and cheap. However, chieftaincy has limits. In many places, women cannot become chiefs. Some chiefs are accused of taking bribes or of selling the same land twice. A modern chief should be fair, literate and open to young people.*\n\n## Write: a summary\n\n1. Souligne les idées clés. 2. Réduis à environ **un tiers**. 3. Utilise **tes** mots. 4. Ni exemple, ni opinion.\n\n**Summary** : *African chiefs no longer make laws, but they still settle disputes and protect customs. Their justice is cheap and quick. Yet women are often excluded and some chiefs are corrupt.*\n\n## Remember\n\n- of, with, for, without… + **-ing**.\n- *Although* remplace *but*.",
+      "exercises": [
+        {
+          "title": "Gerund",
+          "statement": "Complete: a) He is accused of (steal) a cow. b) She is guilty of (tell) lies. c) They were charged with (fight) in the market.",
+          "hint": "-ing.",
+          "solution": "a) stealing; b) telling; c) fighting.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rephrase",
+          "statement": "Rewrite with *although*: a) He was innocent, but he paid the fine. b) The king is old, but he works hard. c) It was late, but the elders continued the discussion.",
+          "hint": "Supprime but.",
+          "solution": "a) Although he was innocent, he paid the fine. b) Although the king is old, he works hard. c) Although it was late, the elders continued the discussion.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discussion",
+          "statement": "Is chieftaincy still useful today? Give two strengths, two limits and your opinion in about ten lines.",
+          "hint": "In my opinion… However…",
+          "solution": "Exemple : *In my opinion, chieftaincy is still useful. Chiefs settle disputes quickly and they know the people. They also protect our customs. However, some of them are accused of selling land, and women are rarely chosen. I think that chiefs should be trained and controlled.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Girls' education (L'éducation de la jeune fille)",
+      "theme": "Gender equity",
+      "summary": "Comparer, opposer, argumenter.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **female / male**, **gender**, **access to** (accès à), **emancipation**, **fulfilment** (épanouissement), **achievement** (réussite)\n- **employer / employee**, **teenage pregnancy** (grossesse précoce), **sex education**, **early marriage**\n- to **drop out of school** (abandonner), to **enrol** (inscrire), to **succeed**, **skills** (compétences)\n\n## Grammar: comparing\n\n- adjectif court : **-er than**. *smart**er than***\n- adjectif long : **more … than**. ***more** ambitious **than***\n- égalité : **as … as** ; infériorité : **less … than** ou **not as … as**\n- irréguliers : good, **better** ; bad, **worse** ; far, **farther/further**\n\n## Grammar: however, yet\n\nCependant, pourtant. *Girls work hard at school. **However**, many of them drop out.* / *She is poor, **yet** she pays her daughter's fees.*\n\n**However** se place souvent en tête, suivi d'une virgule.\n\n## Read\n\n*In many villages, when money is short, the boy goes to school and the girl stays at home. Yet girls are as intelligent as boys. An educated girl marries later, earns more money and has healthier children. She can read a prescription, open a bank account and defend her rights. Educating girls is therefore good for the whole country. Parents, teachers and the State must work together: fewer chores at home, safer schools and sex education to prevent teenage pregnancies.*\n\n## Translate\n\n*Educating girls is good for the whole country.* → *Instruire les filles est bénéfique pour tout le pays.*\n\nAttention : **educated** veut dire *instruit*, pas *bien élevé* (*well-mannered*).\n\n## Write: an argumentative text\n\n- **Opinion** : *I strongly believe that…*\n- **Reasons** : *First, … Moreover, … For example, …*\n- **Counter-argument** : *Some people say that… However, …*\n- **Conclusion** : *That is why…*\n\n## Remember\n\n- court : -er ; long : more ; égalité : as… as.",
+      "exercises": [
+        {
+          "title": "Comparatives",
+          "statement": "a) A diploma is (useful) than a phone. b) Afi is (good) at maths than Koffi. c) The new school is (big) than the old one.",
+          "hint": "Court, long, irrégulier.",
+          "solution": "a) more useful; b) better; c) bigger.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Translate into French",
+          "statement": "*Girls are as intelligent as boys. However, they have less free time because of the house chores.*",
+          "hint": "as… as : aussi… que.",
+          "solution": "Les filles sont aussi intelligentes que les garçons. Cependant, elles ont moins de temps libre à cause des travaux ménagers.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argue",
+          "statement": "« Sending a girl to school is a waste of money. » Answer in 12 to 15 lines.",
+          "hint": "Suis le plan du cours.",
+          "solution": "Vérifie : opinion claire ; deux raisons avec exemples (revenus, santé, droits) ; réponse à l'argument adverse (*Some parents say…, However…*) ; conclusion ; au moins un comparatif.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Women's place in the family today (La place de la femme)",
+      "theme": "Gender equity",
+      "summary": "Idée générale, préfixes, jeu de rôle.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **household** (foyer), **house chores** (tâches ménagères), **decision making** (prise de décision), **breadwinner** (soutien de famille)\n- **to share** (partager), **to support** (soutenir), **to raise children** (élever), **to earn a living** (gagner sa vie)\n- **housewife**, **husband / wife**, **equal**, **head of the family**\n\n## Word building\n\n- **préfixes** négatifs : **un**fair, **in**equality, **dis**agree, **ir**responsible, **im**possible\n- **suffixes** : employ**ment**, equal**ity**, happi**ness**, help**ful**, care**less**, employ**er** / employ**ee**\n\n## Read\n\n*Thirty years ago, my grandmother cooked, washed, fetched water and worked on the farm. She never took part in decisions. Today, my mother is a nurse. She earns a salary and pays half of our school fees. At home, my father cooks on Sundays and my brothers wash the dishes. My parents discuss everything before they decide. Some neighbours laugh at my father. \"I am not helping my wife,\" he answers. \"I live here too.\"*\n\n## Main idea and supporting ideas\n\n- **Main idea** : women's role in the family has changed and responsibilities can be shared.\n- **Supporting ideas** : the grandmother had no voice ; the mother works ; the men do chores ; the couple decides together.\n\n*Skimming* : lecture rapide pour l'idée générale. *Scanning* : recherche d'un détail.\n\n## Role play\n\n*Husband: I am the head of the family and I am the one to decide.*\n*Wife: I understand, but I also bring money home. Shouldn't we decide together?*\n*Husband: My father never did that.*\n*Wife: Times have changed. Two heads are better than one.*\n\n## Remember\n\n- un-, in-, dis-, ir-, im- : le contraire.\n- Partager les tâches, ce n'est pas « aider ».",
+      "exercises": [
+        {
+          "title": "Opposites",
+          "statement": "Give the opposite: fair, agree, equal, responsible, possible, happy.",
+          "hint": "Préfixes.",
+          "solution": "unfair, disagree, unequal, irresponsible, impossible, unhappy.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Main idea",
+          "statement": "Choose the best title for the text and justify: a) My grandmother's farm; b) A family that shares; c) The life of a nurse.",
+          "hint": "Quel titre couvre tout ?",
+          "solution": "b) : les autres ne concernent qu'un détail. Le texte montre une famille où travail, argent, tâches et décisions sont partagés.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Role play",
+          "statement": "Continue the dialogue with six more lines. End with an agreement.",
+          "hint": "Politesse : I see your point, but… What if we…?",
+          "solution": "Exemple : *Husband: Then who will cook? — Wife: What if we took turns? — Husband: I can only cook rice! — Wife: I will teach you. — Husband: And the school fees? — Wife: Let's make a budget together tonight. — Husband: All right. We will decide together.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Bushfires and deforestation (Feux de brousse)",
+      "theme": "The environment",
+      "summary": "Comprendre, dialoguer, plaider.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **bushfire**, **blaze** (brasier), **flame**, **ashes** (cendres), **smoke**\n- **woodcutter** (bûcheron), **forester** (forestier), **hunter**, **saw** (scie), **axe** (hache), **firewood**, **charcoal**\n- to **cut down** (abattre), to **set fire to** (mettre le feu à), to **spread** (se propager), to **put out** (éteindre), **reforestation**\n- **soil**, **wildlife**, **desertification**\n\n## Read\n\n*Every dry season, thousands of hectares of savannah burn in our country. Hunters set fire to the grass to catch rats. Farmers burn their fields because it is quick. Then the wind blows and nobody can stop the blaze. Trees, animals, granaries and sometimes houses disappear. The soil becomes poor and the rain washes it away. At the same time, woodcutters cut down trees to make charcoal. When there are no trees left, springs dry up. We can act: early controlled fires, firebreaks around villages, improved stoves and tree planting.*\n\n## Role play: a forester and a woodcutter\n\n*Forester: Good morning. Do you have a permit to cut this tree?*\n*Woodcutter: No, but I must feed my family.*\n*Forester: I understand. But if you cut everything today, what will your children cut tomorrow?*\n*Woodcutter: What can I do, then?*\n*Forester: Plant fast-growing trees and join the village group. We give free seedlings.*\n\n## Write: a plea (un plaidoyer)\n\n- s'adresser au public : *Dear villagers,*\n- alerter : *Our forest is dying.*\n- demander poliment : ***Would you mind*** *stopp**ing** the fires?* ; ***What if*** *we **planted** trees?* ; *Please…*\n- conclure par un appel : *Let us act now!*\n\n## Remember\n\n- would you mind + **-ing** ; what if + **prétérit**.",
+      "exercises": [
+        {
+          "title": "Matching",
+          "statement": "Match: woodcutter, charcoal, forester, blaze / a big fire, a person who protects the forest, a person who cuts trees, burnt wood used for cooking.",
+          "hint": "Vocabulaire.",
+          "solution": "woodcutter: cuts trees; charcoal: burnt wood used for cooking; forester: protects the forest; blaze: a big fire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) Why do hunters and farmers use fire? b) Give two consequences. c) Give two solutions.",
+          "hint": "Trois parties du texte.",
+          "solution": "a) To catch rats; because it is quick. b) Animals and houses disappear, the soil becomes poor, springs dry up. c) Early controlled fires, firebreaks, improved stoves, tree planting.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A plea",
+          "statement": "Write a plea (12 lines) to the hunters of your village against bushfires. Use *would you mind* and *what if*.",
+          "hint": "Alerter, expliquer, proposer, appeler.",
+          "solution": "Exemple : *Dear hunters, our bush is dying. Last year, the fire destroyed three granaries. Without grass, there will be no animals to hunt. Would you mind stopping the fires? What if we organized controlled fires in November? Please, think of your children. Let us protect our land together!*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Dumping grounds in our communities (Les dépotoirs sauvages)",
+      "theme": "The environment",
+      "summary": "Donner son opinion et traduire.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **rubbish / garbage / waste** (ordures), **dumping ground** (dépotoir), **dustbin** (poubelle), **plastic bag**, **gutter** (caniveau)\n- to **throw away** (jeter), to **dump** (déverser), to **collect**, to **sort** (trier), to **recycle**, to **block**\n- **smell** (odeur), **flies** (mouches), **mosquitoes**, **disease**, **flood**\n\n## Giving your opinion\n\n- *I think that… / I believe that… / In my opinion, … / As for me, … / From my point of view, …*\n- d'accord : *I agree with you.* ; pas d'accord : *I'm afraid I don't agree.*\n\nOn ne dit pas *I am agree*, mais ***I agree***.\n\n## Read\n\n*Behind our market there is a mountain of rubbish. People dump it there at night because the town truck is rare and dustbins are expensive. Goats eat plastic bags and die. Children look for metal and cut their feet. When it rains, the gutters are blocked and water enters the houses. In my opinion, everybody is responsible. The council should collect waste regularly, and families should sort it. Leaves and peelings can become compost. What we call rubbish is sometimes money.*\n\n## Translate\n\n- *The gutters are blocked.* → *Les caniveaux sont bouchés.* La voix passive se rend souvent par *être* ou *on*.\n- *What we call rubbish is sometimes money.* → *Ce que nous appelons ordures est parfois de l'argent.*\n\n**Transposition** : changer la catégorie du mot. *before the rain falls* → *avant la tombée de la pluie*.\n\n## Remember\n\n- In my opinion, I think that : l'opinion s'annonce.\n- **waste**, **rubbish** : indénombrables, jamais de *s*.",
+      "exercises": [
+        {
+          "title": "Fill in",
+          "statement": "Use: dustbin, gutters, recycle, flies. a) Put your paper in the … b) … bring diseases. c) Plastic in the … causes floods. d) We can … bottles.",
+          "hint": "Le sens de chaque phrase.",
+          "solution": "a) dustbin; b) Flies; c) gutters; d) recycle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Translate into English",
+          "statement": "« À mon avis, chacun est responsable. La mairie devrait ramasser les ordures chaque semaine. »",
+          "hint": "devrait : should.",
+          "solution": "In my opinion, everybody is responsible. The council should collect the rubbish every week.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discussion",
+          "statement": "Some people say: \"Cleaning is the council's job, not mine.\" Give your opinion in ten lines.",
+          "hint": "Accord partiel, puis objection.",
+          "solution": "Exemple : *I partly agree. The council receives our taxes and must provide trucks. However, no truck can follow every person who drops a sachet. From my point of view, cleanliness begins at home. We should use dustbins, sort our waste and clean the gutters before the rainy season.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "The effects of WhatsApp on the youth (WhatsApp et les jeunes)",
+      "theme": "Science and technology",
+      "summary": "Lire et conseiller.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **social network**, **data**, **credit**, **to be online**, **a voice note**, **a status**, **a group**, **to forward** (transférer), **to block**, **to charge** (recharger)\n- **addicted to** (accro à), **waste of time**, **fake news**, **privacy** (vie privée), **a stranger** (un inconnu)\n\n## Giving advice\n\n- ***You'd better*** *(= had better) **turn off** your phone.* : verbe **sans to**\n- ***You'd better not*** *share your password.*\n- ***Don't you think it would be a good idea to*** *study first?*\n- ***Why don't you*** *mute the group?*\n\n## Read\n\n*Yao is sixteen. He has nine WhatsApp groups and sleeps four hours a night. \"I only check my messages,\" he says. But his marks have fallen. His sister Dédé uses the same application differently. Her class group shares lessons and corrects exercises. She switches off her data at nine o'clock. WhatsApp is neither good nor bad. It brings families together and it is cheap. But it can steal your time, spread rumours and expose your private life. The tool is in your hand; do not let it hold your hand.*\n\n## Good habits\n\n- Vérifier avant de transférer.\n- Ne jamais donner un **code** reçu par message.\n- Ne pas envoyer de photo intime : une image envoyée ne t'appartient plus.\n- Parler à un adulte en cas de menace.\n\n## Remember\n\n- had better + verbe **nu**.",
+      "exercises": [
+        {
+          "title": "Had better",
+          "statement": "Give advice: a) (go to bed) It is midnight. b) (not / answer) A stranger is calling you. c) (charge) Your battery is low.",
+          "hint": "You'd better / You'd better not.",
+          "solution": "a) You'd better go to bed. b) You'd better not answer. c) You'd better charge your phone.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What is the consequence of Yao's habit? b) How does Dédé use WhatsApp? c) Explain the last sentence.",
+          "hint": "La dernière phrase est une image.",
+          "solution": "a) He sleeps little and his marks have fallen. b) For lessons, and she stops at nine. c) We must control the tool and not let it control us.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A letter of advice",
+          "statement": "Your friend spends the whole night on WhatsApp. Write a message of 10 lines with three pieces of advice.",
+          "hint": "Ton amical.",
+          "solution": "Exemple : *Hi Koffi, I am worried about you. You always sleep in class. You'd better switch off your phone at nine. Why don't you mute the groups during the week? Don't you think it would be a good idea to revise with me on Saturday? You are clever, don't let a phone decide for you.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Solar energy in Africa (L'énergie solaire)",
+      "theme": "Science and technology",
+      "summary": "Exprimer une préférence, écrire un e-mail.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **solar panel** (panneau), **sunlight**, **power / electricity**, **renewable**, **generator** (groupe électrogène), **battery**, **bulb** (ampoule), **power cut** (coupure)\n- to **generate** (produire), to **switch on / off**, to **store** (stocker), to **install**, **expensive / cheap**\n\n## Grammar: expressing preference\n\n- ***would rather*** *+ verbe nu **than** + verbe nu* : *I **would rather use** the sun **than buy** petrol.*\n- ***would prefer to*** *+ verbe **rather than*** : *I would prefer to wait rather than pay.*\n- ***prefer*** *+ nom ou -ing **to** + nom ou -ing* : *I **prefer** solar lamps **to** candles. She **prefers** walk**ing** **to** driv**ing**.*\n\n## Read\n\n*Africa receives more sunlight than any other continent. Yet hundreds of millions of Africans still live without electricity. In Togo, the solar plant of Blitta has been producing power since 2021. In small villages, a panel on the roof is enough for three bulbs, a radio and a phone. Pupils can study at night, nurses can keep vaccines cold and tailors can work longer. A panel is expensive at first, but the sun sends no bill. The main problems are the batteries, which must be replaced, and the lack of trained technicians.*\n\n## Write: an e-mail\n\n*To: … / Subject: Solar lamps*\n*Dear Ama, / How are you? I am writing to tell you about… / First, … Besides, … / I look forward to hear**ing** from you. / Best wishes, / Essi*\n\n## Remember\n\n- would rather + verbe nu + **than** ; prefer … **to**.",
+      "exercises": [
+        {
+          "title": "Than or to?",
+          "statement": "a) I prefer tea … coffee. b) She would rather walk … drive. c) They prefer reading … watching TV.",
+          "hint": "rather than, prefer to.",
+          "solution": "a) to; b) than; c) to.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rephrase",
+          "statement": "a) I prefer studying at school to studying at home. (would rather) b) He would rather sell panels than candles. (prefer)",
+          "hint": "Verbe nu après would rather.",
+          "solution": "a) I would rather study at school than (study) at home. b) He prefers selling panels to (selling) candles.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "E-mail",
+          "statement": "Write an e-mail to a friend about the importance of solar energy today (12 lines).",
+          "hint": "Objet, salutation, deux arguments, fin.",
+          "solution": "Vérifie : objet ; *Dear…* ; un exemple précis ; une préférence avec *would rather* ; une limite ; formule finale. Exemple : *Since we bought a solar lamp, I have been studying until ten. I would rather use the sun than breathe the smoke of a petrol lamp…*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "The youth and the law (La jeunesse et la loi)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Rapporter des paroles.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **citizenship**, **lawful / unlawful** (légal, illégal), **rights and duties** (droits et devoirs), **privilege**, **age of majority**\n- to **obey** (obéir), to **break the law** (enfreindre), to **be arrested**, **fine**, **jail / prison**, **driving licence** (permis)\n\n## Grammar: direct and indirect speech\n\n*He said: \"I **respect** the law.\"* → *He said (that) **he respected** the law.*\n\n- présent → **prétérit** ; prétérit ou present perfect → **past perfect** ; will → **would** ; can → **could** ; must → **had to**\n- *I* → *he/she* ; *my* → *his/her* ; *today* → *that day* ; *tomorrow* → *the next day* ; *yesterday* → *the day before* ; *here* → *there*\n\n**Ordres** : *\"**Stop**!\"* → *He told us **to stop**.* / *\"**Don't run**!\"* → *He told them **not to run**.*\n\n**Questions** : *\"Are you a pupil?\"* → *She asked **if** I was a pupil.* / *\"Where do you live?\"* → *She asked **where I lived**.* (sans *do*, sans inversion)\n\n## Read\n\n*A policeman visited our school last month. He said that the law protected young people first. He told us not to ride a motorbike without a helmet or a licence. Yawa asked him if a minor could go to jail. He answered that minors were judged by special judges. He added that no one could say: \"I didn't know.\"*\n\n## Remember\n\n- say **something** ; tell **somebody** something.\n- « Nul n'est censé ignorer la loi » : *Ignorance of the law is no excuse.*",
+      "exercises": [
+        {
+          "title": "Report",
+          "statement": "a) \"I am a citizen,\" said Afi. b) \"We will vote,\" they said. c) \"I can help you,\" he told me.",
+          "hint": "Un temps en arrière.",
+          "solution": "a) Afi said that she was a citizen. b) They said that they would vote. c) He told me that he could help me.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Orders and questions",
+          "statement": "a) \"Wear your helmet!\" he told Koffi. b) \"Don't throw stones!\" she told us. c) \"Do you have a licence?\" the officer asked me. d) \"Where is the school?\" she asked.",
+          "hint": "to / not to ; if ; ordre sujet-verbe.",
+          "solution": "a) He told Koffi to wear his helmet. b) She told us not to throw stones. c) The officer asked me if I had a licence. d) She asked where the school was.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A letter",
+          "statement": "Write a letter to a friend who thinks that laws are only for adults (12-15 lines). Report what a teacher or an officer told you.",
+          "hint": "Indirect speech at least twice.",
+          "solution": "Vérifie : forme de la lettre ; deux phrases rapportées correctes ; droits **et** devoirs ; un exemple (casque, bagarre, dégradation). Exemple : *Our teacher told us that rights and duties go together…*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Communal labour (Les travaux communautaires)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Conseiller et décrire.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **volunteer** (bénévole), **voluntary**, **broom** (balai), **to sweep** (balayer), **to collect rubbish**, **to plant trees**, **to dig** (creuser), **to draw water** (puiser), **gutter**, **well** (puits)\n- **clean / dirty / damp** (humide), **together**, **unity**\n\n## Grammar: modal verbs\n\n- **must** : obligation du locuteur ; **have to** : obligation extérieure\n- **mustn't** : interdiction ; **don't have to** : pas nécessaire\n- **should / ought to** : conseil ; **can** : capacité ; **may / might** : permission, possibilité\n\n*You **mustn't** throw rubbish here.* (interdit) ≠ *You **don't have to** bring a broom.* (inutile)\n\n## Read\n\n*On the first Saturday of the month, the whole village of Zafi works together. At six o'clock, the drum calls everybody. Men repair the road, women and young people sweep the market and children collect plastic bags. Nobody is paid, yet everybody comes. At noon, people eat from the same pots and laugh. \"The road is ours,\" says the oldest man. \"If we wait for the government, we may wait for a long time.\" Since communal labour started, there have been fewer mosquitoes and fewer quarrels.*\n\n## Write: a descriptive text\n\n- plan : **place, time, people, actions, atmosphere, result**\n- temps : **simple present** (habitude)\n- sens : *The brooms sing on the ground; the smell of hot beans fills the air.*\n\n## Remember\n\n- mustn't : interdit ; don't have to : pas obligé.",
+      "exercises": [
+        {
+          "title": "Modals",
+          "statement": "Choose: a) You (mustn't / don't have to) pay, it is free. b) You (mustn't / don't have to) burn plastic, it is dangerous. c) You (should / can't) wash your hands after cleaning.",
+          "hint": "Interdit ou inutile ?",
+          "solution": "a) don't have to; b) mustn't; c) should.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) When does the village work together? b) What does each group do? c) Give two results of communal labour.",
+          "hint": "Relis début et fin.",
+          "solution": "a) On the first Saturday of every month, from six o'clock. b) Men repair the road; women and young people sweep the market; children collect plastic bags. c) Fewer mosquitoes, fewer quarrels.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Describe",
+          "statement": "Describe a communal labour day in your school or neighbourhood (12-15 lines) and show its advantages.",
+          "hint": "Six points du plan.",
+          "solution": "Vérifie : présent simple ; lieu et heure ; trois actions ; un détail sonore ou une odeur ; au moins deux avantages (propreté, amitié, économie).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Conflicts among communities (Les conflits)",
+      "theme": "Social injustice",
+      "summary": "Causes, conséquences, solutions ; faire un compte rendu.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **conflict**, **quarrel**, **fight**, **injury** (blessure), **threat** (menace), **misunderstanding** (malentendu), **injustice / unfairness**, **civil rights**\n- **herder** (éleveur), **farmer**, **border** (limite), **refugee**\n- to **reconcile**, to **forgive** (pardonner), to **negotiate**, **peace talks**, **mediator**\n\n## Linking causes and consequences\n\n- cause : **because** + phrase ; **because of / due to** + nom\n- conséquence : **so**, **therefore**, **as a result**, **that is why**\n\n*They fought **because of** a well.* / *The well was closed. **As a result**, women walked five kilometres.*\n\n## Read\n\n*Two villages shared one well for fifty years. One dry season, a girl from the first village was pushed and broke her jar. A rumour said that she had been beaten. Young men came with sticks. Six people were injured and the market closed for two months. In the end, a retired teacher brought the elders together. They discovered that the jar had simply fallen. The two villages agreed on a timetable for the well and formed a mixed committee. \"The rumour had more legs than the truth,\" said the teacher.*\n\n## Write: a report\n\n1. **title, date, author** ; 2. **facts**, in order, past tense ; 3. **causes** ; 4. **consequences** ; 5. **recommendations**.\n\nPas de *I think* dans les faits ; style neutre.\n\n## Remember\n\n- because + verbe ; because of + nom.\n- Vérifier une rumeur, c'est parfois éviter une guerre.",
+      "exercises": [
+        {
+          "title": "Because or because of?",
+          "statement": "a) They left … the fighting. b) They left … they were afraid. c) The road is closed … the rain.",
+          "hint": "Verbe ou nom après ?",
+          "solution": "a) because of; b) because; c) because of.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Causes and consequences",
+          "statement": "From the text: a) What was the real cause of the conflict? b) Give two consequences. c) What two solutions were found?",
+          "hint": "La jarre, la rumeur.",
+          "solution": "a) A misunderstanding: a rumour about a broken jar. b) Six people injured, the market closed. c) A timetable and a mixed committee.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Report",
+          "statement": "Write a report (15 lines) on a conflict between farmers and herders. Do not accuse any ethnic group.",
+          "hint": "Cinq parties.",
+          "solution": "Vérifie : faits au passé et neutres ; causes multiples (couloir cultivé, manque d'eau) ; conséquences chiffrées ; recommandations (couloirs, comité mixte, dédommagement) ; connecteurs variés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Child labour (Le travail des enfants)",
+      "theme": "Social injustice",
+      "summary": "So… that ; lettre semi-formelle.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **child labour**, **child labourer**, **to exploit**, **to deprive somebody of** (priver de), **harmful** (nuisible), **hazardous work** (travail dangereux), **mine**, **factory**, **income** (revenu), **illiteracy** (analphabétisme), **age group**\n- **to empower somebody with** (donner à quelqu'un les moyens de)\n\n**Attention** : aider à la maison après l'école n'est pas du *child labour*. Le travail qui **prive** l'enfant d'école, ou qui met sa **santé** en danger, oui.\n\n## Grammar: so … that\n\n**so + adjectif ou adverbe + that** : si… que. *The bags are **so heavy that** he can't sleep.* / *She works **so late that** she misses school.*\n\nAutres conséquences : *consequently, as a result.*\n\n## Read\n\n*Abla is eleven. At five in the morning she is already carrying water in a house that is not hers. Her aunt promised school; school never came. She is so tired that she falls asleep while standing. According to the ILO and UNICEF, about 138 million children were working in 2024, many of them in dangerous jobs, and sub-Saharan Africa has the highest number. Poverty is the main cause, but silence helps it. One day a teacher asked Abla a simple question: \"Why aren't you at school?\" That question changed her life.*\n\n## Write: a semi-formal letter\n\n*Dear Mr and Mrs Adjo, / I hope you are well. I am writing to you about your son Kodjo… / I know that times are hard. However, … / Could you please…? / Yours sincerely, / your name*\n\n## Remember\n\n- so + adjectif + that.\n- deprive somebody **of** something.",
+      "exercises": [
+        {
+          "title": "So … that",
+          "statement": "Join: a) He is weak. He can't stand up. b) The work is dangerous. The law forbids it. c) She works hard. She has no time to play.",
+          "hint": "so … that.",
+          "solution": "a) He is so weak that he can't stand up. b) The work is so dangerous that the law forbids it. c) She works so hard that she has no time to play.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Translate into French",
+          "statement": "*Child labour deprives children of their childhood. Consequently, many of them remain illiterate.*",
+          "hint": "priver de ; rester.",
+          "solution": "Le travail des enfants prive ceux-ci de leur enfance. Par conséquent, beaucoup d'entre eux restent analphabètes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Letter",
+          "statement": "Your friend no longer comes to school: he breaks stones to earn money. Write a respectful semi-formal letter to his parents (12-15 lines).",
+          "hint": "Compréhension, conséquences, solution.",
+          "solution": "Vérifie : formules ; respect ; conséquences (santé, avenir) avec *so… that* ; proposition concrète (parler au directeur, demander une aide, travail léger pendant les vacances) ; pas d'insulte ni de menace.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Traditional values (Les valeurs traditionnelles)",
+      "theme": "Cultural values",
+      "summary": "Ago, during, since, for ; une recette.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **traditional festival**, **ancestors**, **founder** (fondateur), **gods**, **sacrifice**, **spirit**, **thanksgiving** (action de grâce), **naming ceremony** (baptême traditionnel), **ritual**\n- **to celebrate**, **to migrate**, **southwards** (vers le sud), **exodus**, **harvest** (récolte)\n\n## Grammar: ago, during, for, since\n\n- **ago** : il y a. *They left Notsé centuries **ago**.* (prétérit)\n- **during** + nom : pendant. ***during** the festival*\n- **for** + durée ; **since** + point de départ. *We **have celebrated** it **for** fifty years / **since** 1975.* (present perfect)\n\n## Read\n\n*Every September, the Ewe people of Notsé celebrate Agbogbo-Za. The festival recalls the exodus of their ancestors, who fled from the cruel king Agokoli. According to tradition, women threw water on the thick wall for many days. When it became soft, the people pushed it down and walked backwards so that nobody could follow their footprints. During the festival, there are prayers, dances and a procession. It is a day of memory, but also of thanksgiving for the harvest.*\n\n## Write: a recipe\n\n**Bean and gari (serves 4)**\n\n- *Ingredients: 500 g of beans, 2 onions, 3 tomatoes, palm oil, salt, chilli, gari*\n- *Time: 1 hour 30 minutes*\n- *Method: **Wash** the beans. **Boil** them until they are soft. **Slice** and **fry** the onions. **Add** the tomatoes and **stir**. **Mix** with the beans. **Serve** hot with gari.*\n\n**Verbes à l'impératif** : wash, peel, cut, boil, fry, add, stir, pound, serve.\n\n## Remember\n\n- for + durée ; since + date ; ago + prétérit.",
+      "exercises": [
+        {
+          "title": "For, since, ago, during",
+          "statement": "a) They have lived here … 1990. b) He arrived two days … c) We danced … three hours. d) Nobody slept … the ceremony.",
+          "hint": "Durée, date, passé, événement.",
+          "solution": "a) since; b) ago; c) for; d) during.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions on the text",
+          "statement": "a) What does Agbogbo-Za recall? b) How did the people pass the wall? c) Why did they walk backwards?",
+          "hint": "According to tradition…",
+          "solution": "a) The exodus of the ancestors from Notsé. b) Women threw water on it and the people pushed it down. c) So that nobody could follow their footprints.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "A recipe",
+          "statement": "Write the recipe of a dish from your community: number of people, ingredients, time, method (at least six steps).",
+          "hint": "Impératif ; quantités.",
+          "solution": "Vérifie : quantités précises ; temps ; six verbes à l'impératif dans un ordre logique ; *until, then, after that*. Exemple : *Peel the yams. Boil them until they are soft. Pound them in a mortar…*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

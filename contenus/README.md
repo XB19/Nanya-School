@@ -5,14 +5,26 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 
 | Fichier | Cours | Leçons | Exercices |
 |---|---|---|---|
+| `allemand-1re.json` | Allemand 1re A4 | 12 | 36 |
+| `allemand-2nde.json` | Allemand 2nde A4 | 13 | 39 |
+| `allemand-tle.json` | Allemand Terminale A4 | 11 | 33 |
+| `anglais-1re.json` | Anglais 1re | 13 | 39 |
+| `anglais-2nde.json` | Anglais 2nde | 13 | 39 |
 | `anglais-3e.json` | Anglais 3e | 16 | 48 |
 | `anglais-4e.json` | Anglais 4e | 19 | 57 |
 | `anglais-5e.json` | Anglais 5e | 18 | 54 |
 | `anglais-6e.json` | Anglais 6e | 19 | 57 |
+| `anglais-tle-a4.json` | Anglais Terminale A4 | 7 | 21 |
+| `anglais-tle-c.json` | Anglais Terminale C | 3 | 9 |
+| `anglais-tle-d.json` | Anglais Terminale D | 3 | 9 |
+| `anglais-tle.json` | Anglais Terminale | 5 | 15 |
+| `ecm-1re.json` | ECM 1re | 9 | 27 |
+| `ecm-2nde.json` | ECM 2nde | 8 | 24 |
 | `ecm-3e.json` | ECM 3e | 12 | 36 |
 | `ecm-4e.json` | ECM 4e | 15 | 45 |
 | `ecm-5e.json` | ECM 5e | 15 | 45 |
 | `ecm-6e.json` | ECM 6e | 17 | 51 |
+| `ecm-tle.json` | ECM Terminale | 8 | 24 |
 | `francais-1re-a4.json` | Français 1re A4 : littérature et langue | 6 | 18 |
 | `francais-1re.json` | Français 1re | 19 | 57 |
 | `francais-2nde-a4.json` | Français 2nde A4 : littérature et langue | 9 | 27 |

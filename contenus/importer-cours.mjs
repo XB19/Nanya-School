@@ -34,6 +34,12 @@ const subjects = await call('GET', '/subjects');
 
 for (const file of files) {
   const { course, lessons } = JSON.parse(await readFile(file, 'utf8'));
+  if (!subjects.some((s) => s.code === course.subjectCode)) {
+    console.error(`Non importé : « ${course.title} », la matière ${course.subjectCode} n'existe pas encore. `
+      + 'Redémarrez le backend (il ajoute les nouvelles matières de démo) ou créez-la avec le compte super-administrateur (POST /api/subjects).');
+    process.exitCode = 1;
+    continue;
+  }
   const levelId = byCode(levels, course.levelCode, 'Niveau');
   const subjectId = byCode(subjects, course.subjectCode, 'Matière');
 

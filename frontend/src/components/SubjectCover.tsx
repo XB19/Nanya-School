@@ -1,5 +1,5 @@
 import {
-  Atom, BookOpen, Brain, FlaskConical, Globe2, Landmark, Languages, Leaf, Sigma, type LucideIcon,
+  Atom, BookOpen, Brain, FlaskConical, Globe2, Landmark, Languages, Leaf, MessagesSquare, Sigma, type LucideIcon,
 } from 'lucide-react';
 import type { Subject } from '../api/types';
 
@@ -12,6 +12,7 @@ const THEMES: Record<string, { icon: LucideIcon; from: string; to: string }> = {
   SVT: { icon: Leaf, from: '#1f7a4f', to: '#19aeea' },
   PC: { icon: FlaskConical, from: '#2b3f8f', to: '#7c6cf0' },
   PHILO: { icon: Brain, from: '#4b3c8f', to: '#5b8fe0' },
+  ALL: { icon: MessagesSquare, from: '#8a5a00', to: '#d9a21b' },
   ECM: { icon: Landmark, from: '#1d4e89', to: '#2e9e6a' },
 };
 const FALLBACK = [

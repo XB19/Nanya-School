@@ -1,0 +1,352 @@
+{
+  "course": {
+    "title": "Allemand Terminale A4",
+    "subjectCode": "ALL",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Cours complet de Terminale A4, construit sur le programme officiel d'allemand (2024) : 11 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Wiederholung (Révision générale)",
+      "theme": "Wiederholung",
+      "summary": "Temps, relatives, déclinaison, connecteurs.",
+      "durationMinutes": 240,
+      "content": "## 1. Die Zeiten\n\n- **Präsens** : *ich fahre* ; **Perfekt** : *ich bin gefahren* (oral) ; **Präteritum** : *ich fuhr* (écrit, et *war, hatte, konnte* partout) ; **Futur I** : *ich werde fahren*\n- **Plusquamperfekt** : *ich **war** gefahren, ich **hatte** gegessen* (une action avant une autre du passé)\n\n## 2. Die Deklination\n\n- **Nominativ** : der, die, das, die ; **Akkusativ** : **den**, die, das, die\n- **Dativ** : **dem**, **der**, **dem**, **den -n** ; **Genitiv** : **des -s**, **der**, **des -s**, **der**\n\nQuatre questions : **wer?** (sujet), **wen? was?** (COD), **wem?** (COI), **wessen?** (de qui)\n\n## 3. Relativsätze\n\n*der Freund, **der** mir hilft / **den** ich kenne / **dem** ich vertraue / **mit dem** ich lerne / **dessen** Bruder krank ist* (**dessen** : dont, masculin et neutre ; **deren** : féminin et pluriel)\n\n## 4. Konjunktionen und Konnektoren\n\n**Verbe à la fin** : weil, **da** (comme, puisque), dass, ob, wenn, als, **bevor** (avant que), **während** (pendant que), obwohl, **nachdem** (après que), damit\n\n**Verbe juste après** : deshalb, trotzdem, dann, danach\n\n**Rien ne change** : und, aber, oder, denn, **sondern** (mais au contraire)\n\n## 5. Nachdem\n\nL'action de *nachdem* est **antérieure** :\n\n- principale au présent : *nachdem* + **Perfekt**. *Nachdem ich gegessen **habe**, **lerne** ich.*\n- principale au passé : *nachdem* + **Plusquamperfekt**. *Nachdem ich gegessen **hatte**, **lernte** ich.*\n\n## Kleiner Text\n\n> Bevor Yao nach Deutschland flog, hatte er drei Jahre Deutsch gelernt. Während er im Flugzeug saß, wiederholte er Vokabeln. Da er sehr müde war, schlief er ein. Als er in Frankfurt ankam, sagte er zum Polizisten: „Gute Nacht!\" Es war neun Uhr morgens.\n\n## Merke dir!\n\n- Une subordonnée = une virgule + un verbe à la fin.",
+      "exercises": [
+        {
+          "title": "Welche Konjunktion?",
+          "statement": "bevor, während, nachdem, da: a) … ich schlafen gehe, putze ich mir die Zähne. b) … er krank ist, kommt er nicht. c) … sie gegessen hat, spült sie. d) … ich koche, höre ich Musik.",
+          "hint": "Avant, pendant, après, cause.",
+          "solution": "a) Bevor; b) Da; c) Nachdem; d) Während.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ergänze",
+          "statement": "a) Das ist die Frau, mit … ich arbeite. b) Ich helfe (mein) Vater. c) Nachdem wir (ankommen, Perfekt), rufen wir an. d) Das ist der Junge, … Mutter Ärztin ist.",
+          "hint": "Datif ; auxiliaire à la fin ; dont.",
+          "solution": "a) der; b) meinem; c) angekommen sind; d) dessen.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein letztes Jahr",
+          "statement": "Schreibe 120 Wörter über dein letztes Schuljahr. Benutze: als, obwohl, nachdem, weil, deshalb und einen Relativsatz.",
+          "hint": "Souligne chaque verbe conjugué.",
+          "solution": "On vérifie : temps du passé cohérents ; place des verbes ; six outils utilisés ; Plusquamperfekt ou Perfekt correct après nachdem.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Freundschaft (Importance de l'amitié, le passif)",
+      "theme": "Freundschaft",
+      "summary": "Pourquoi des amis, et lesquels ?",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> „Ein guter Freund ist ein Schatz\", sagt meine Großmutter. Akuvi und Katrin haben sich noch nie gesehen. Trotzdem sind sie Freundinnen, denn sie schreiben sich seit zwei Jahren. Katrin weiß jetzt, wie Evala gefeiert wird, und Akuvi kennt den Karneval in Köln. „Ich mag Katrin, weil sie ehrlich ist\", schreibt Akuvi. „Als ich schlechte Noten hatte, hat sie mich nicht ausgelacht.\" Freunde müssen nicht gleich sein. Sie müssen sich vertrauen.\n\n*(der Schatz : trésor ; auslachen : se moquer de ; gleich : pareil ; vertrauen : faire confiance)*\n\n## 1. Vorteile\n\nvon anderen lernen, andere Sprachen lernen, sich **austauschen** (échanger), **erfahren** (apprendre, découvrir), wie Jugendliche in anderen Ländern leben, nicht **allein** sein\n\n*Ich habe Brieffreunde, **denn ich möchte** andere Sprachen lernen.* / *… **weil** ich andere Sprachen lernen **möchte**.*\n\n## 2. Eigenschaften : nom et adjectif\n\ndie **Ehrlichkeit** (ehrlich), die **Intelligenz** (intelligent), die **Zärtlichkeit** (zärtlich, tendre), der **Humor** (humorvoll), die **Hilfsbereitschaft** (hilfsbereit, serviable), die **Toleranz** (tolerant), die **Großzügigkeit** (großzügig, généreux), die **Offenheit** (offen)\n\n**-heit, -keit, -schaft, -anz** : toujours **féminins**. Accent sur le radical : *EHRlichkeit, HILFSbereitschaft*, mais *ToleRANZ, IntelliGENZ*.\n\n## 3. Das Passiv\n\nL'action compte plus que l'auteur : **werden** + **participe II**.\n\n- **présent** : *Das Fest **wird gefeiert**.*\n- **prétérit** : *Das Fest **wurde gefeiert**.*\n- **Perfekt** : *Das Fest **ist gefeiert worden**.*\n- **modal** : *Das muss **gemacht werden**.*\n- agent : **von** + datif : *Der Brief wird **von Katrin** geschrieben.*\n\n*In manchen Ländern wird kein Weihnachten wie bei uns gefeiert.*\n\n## Merke dir!\n\n- werden + participe = passif ; werden + infinitif = futur.",
+      "exercises": [
+        {
+          "title": "Nomen und Adjektive",
+          "statement": "Gib das Adjektiv: a) die Ehrlichkeit; b) die Toleranz; c) der Humor; d) die Offenheit; e) die Hilfsbereitschaft.",
+          "hint": "Retire le suffixe.",
+          "solution": "a) ehrlich; b) tolerant; c) humorvoll; d) offen; e) hilfsbereit.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Passiv",
+          "statement": "a) Man feiert das Fest im Juli. b) Akuvi schreibt eine E-Mail. c) Man muss Freunde respektieren.",
+          "hint": "L'objet devient sujet.",
+          "solution": "a) Das Fest wird im Juli gefeiert. b) Eine E-Mail wird von Akuvi geschrieben. c) Freunde müssen respektiert werden.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ein guter Freund",
+          "statement": "Wie muss ein guter Freund sein? Schreibe 120 Wörter mit Beispielen.",
+          "hint": "Drei Eigenschaften, ein Erlebnis, ein Relativsatz.",
+          "solution": "On vérifie : trois qualités justifiées par weil ou denn ; un exemple au passé ; une relative (ein Freund, dem ich vertraue) ; conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Freundschaft pflegen (Entretenir l'amitié, prépositions + génitif)",
+      "theme": "Freundschaft",
+      "summary": "Garder le contact.",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> Wegen der großen Entfernung treffen sich Katrin und Akuvi nicht. Trotz des Zeitunterschieds telefonieren sie jeden Sonntag. Während der Ferien schicken sie sich Fotos. Statt langer Briefe schreiben sie heute kurze Nachrichten. Mithilfe dieser Freundschaft hat Katrin vieles über Sitten und Bräuche in Togo erfahren. Letzten Monat haben sie sich gestritten: Aufgrund eines Missverständnisses hat Akuvi drei Tage nicht geantwortet. Dann hat Katrin geschrieben: „Es tut mir leid. Du fehlst mir.\"\n\n*(die Entfernung : distance ; der Zeitunterschied : décalage horaire ; sich streiten : se disputer ; das Missverständnis : malentendu ; du fehlst mir : tu me manques)*\n\n## 1. Prépositions suivies du génitif\n\n- **während** (pendant), **wegen** (à cause de), **trotz** (malgré), **statt / anstatt** (au lieu de), **mithilfe** (à l'aide de), **aufgrund** (en raison de), **laut** (selon ; souvent aussi avec le datif)\n\n*während **des** Unterricht**s**, wegen **der** Arbeit, trotz **des** Regen**s**, statt **eines** Brief**es***\n\n**Während** : préposition + nom (*pendant*) ou conjonction + phrase (*pendant que*).\n\n**Trotz** + nom = **obwohl** + phrase : *trotz des Regens* = *obwohl es regnet*. **Wegen** + nom = **weil** + phrase.\n\n## 2. Themen und Kanäle\n\n- **über** interessante Themen **diskutieren** : Schule, Berufe, Ausbildung, Liebe, Hobbys, Feste\n- SMS, E-Mails, Telefonate, Postkarten, Besuche, Reisen\n\n## 3. Sich entschuldigen, sich versöhnen\n\n*Es tut mir leid. Entschuldige bitte. Das war mein Fehler. / Schon gut. Kein Problem. Vergessen wir es!*\n\n## Merke dir!\n\n- während, wegen, trotz, statt + **Genitiv**.",
+      "exercises": [
+        {
+          "title": "Genitiv",
+          "statement": "a) während (die Ferien); b) wegen (der Lärm); c) trotz (das Wetter); d) statt (ein Buch).",
+          "hint": "des … s, der.",
+          "solution": "a) während der Ferien; b) wegen des Lärms; c) trotz des Wetters; d) statt eines Buches (Buchs).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Umformen",
+          "statement": "a) Obwohl es regnet, spielen wir. (trotz) b) Weil er krank ist, bleibt er zu Hause. (wegen + die Krankheit) c) Trotz der Hitze arbeitet sie. (obwohl + es ist heiß)",
+          "hint": "Nom ou phrase.",
+          "solution": "a) Trotz des Regens spielen wir. b) Wegen seiner (der) Krankheit bleibt er zu Hause. c) Obwohl es heiß ist, arbeitet sie.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Entschuldigung!",
+          "statement": "Du hast den Geburtstag deiner Freundin vergessen. Schreibe eine E-Mail (100 Wörter): Entschuldigung, Grund, Vorschlag.",
+          "hint": "Sincère, avec wegen ou weil.",
+          "solution": "On vérifie : Liebe … ; excuse simple, sans se justifier trop ; raison avec wegen + génitif ; proposition concrète au futur ou avec können ; formule finale.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Sport und Gesundheit (But et conséquence)",
+      "theme": "Sport und Gesundheit",
+      "summary": "Sports, bienfaits, um… zu, so dass.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> Jeden Morgen um halb sechs joggt Herr Agbodjan am Strand. „Früher war ich dick und immer müde\", erzählt er. „Der Arzt hat gesagt: Bewegen Sie sich! Also habe ich angefangen.\" Am ersten Tag war er so müde, dass er nach zweihundert Metern stehen blieb. Heute läuft er fünf Kilometer. Er läuft nicht, um zu gewinnen, sondern um gesund zu bleiben. Inzwischen laufen zwölf Nachbarn mit, sodass eine kleine Gruppe entstanden ist. Nach dem Sport trinken alle zusammen Tee. Sport verbindet.\n\n*(sich bewegen : bouger ; stehen bleiben : s'arrêter ; inzwischen : entre-temps ; verbinden : relier)*\n\n## 1. Sportarten\n\njoggen, Fußball, Handball, Volleyball, Basketball **spielen**, reiten (équitation), Krafttraining (musculation), boxen, schwimmen, Rad fahren, ringen\n\n**Schulsport** : der **Hochsprung** (saut en hauteur), der **Weitsprung** (longueur), das **Kugelstoßen** (poids), der **100-Meter-Lauf**, der **1000-Meter-Lauf**, klettern (grimper)\n\nMots composés : le **dernier** donne le genre ; l'accent est sur le **premier** : *der HOCHsprung*.\n\n## 2. Vorteile\n\ngesund / fit bleiben, sich **entspannen** (se détendre), Freunde treffen, stark werden, Spaß haben, Geld verdienen, **Völker verbinden**, Toleranz und Fairplay lernen, **Integration** ermöglichen\n\n**Risiken** : Verletzungen (blessures), Doping, zu viel Training\n\n## 3. Le but\n\n- *Ich spiele Fußball, **um** gesund **zu bleiben**.* ; *Der Trainer schreit, **damit** wir schneller laufen.*\n\n## 4. La conséquence\n\n- **also** (donc) : verbe juste après. *Er war dick, **also hat** er angefangen.*\n- **so** + adjectif…, **dass** : *Er war **so** müde, **dass** er stehen **blieb**.*\n- **sodass** (si bien que) : *Viele laufen mit, **sodass** eine Gruppe **entstanden ist**.*\n\n## Merke dir!\n\n- um … zu : but ; sodass : résultat.",
+      "exercises": [
+        {
+          "title": "Sportarten",
+          "statement": "Was ist das? a) Man springt über eine Latte (barre). b) Man fährt auf zwei Rädern. c) Man läuft langsam, um fit zu bleiben. d) Man spielt mit sechs Spielern und einem Netz.",
+          "hint": "Vocabulaire.",
+          "solution": "a) Hochsprung; b) Rad fahren; c) Joggen; d) Volleyball.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Verbinde",
+          "statement": "a) Er trainiert viel. Er will gewinnen. (um … zu) b) Das Spiel war spannend. Alle schrien. (so … dass) c) Es regnete stark. Das Spiel fiel aus. (sodass)",
+          "hint": "But ou conséquence ; verbe à la fin.",
+          "solution": "a) Er trainiert viel, um zu gewinnen. b) Das Spiel war so spannend, dass alle schrien. c) Es regnete stark, sodass das Spiel ausfiel.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Lieblingssport",
+          "statement": "Stelle deinen Lieblingssport vor (120 Wörter): Regeln, Vorteile, Risiken, Meinung.",
+          "hint": "weil, um … zu, sodass, Passiv.",
+          "solution": "On vérifie : présentation claire ; deux avantages et un risque ; trois outils différents ; conclusion personnelle. Beispiel: Fußball wird von elf Spielern pro Mannschaft gespielt…",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Wohnen (Décrire une maison)",
+      "theme": "Wohnen und Familienleben",
+      "summary": "Pièces, meubles, situation.",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> Unser Haus liegt am Stadtrand von Sokodé. Es ist nicht groß, aber gemütlich. Im Wohnzimmer stehen ein altes Sofa und zwei Sessel. An der Wand hängt ein Bild von meinem Großvater. In der Küche kocht meine Tante, aber oft kochen wir draußen im Hof. Es gibt drei Schlafzimmer. Ich teile mein Zimmer mit zwei Brüdern. Hinter dem Haus ist ein Garten, wo wir Gemüse anbauen. Unter dem Mangobaum steht eine Bank. Dort wird gelernt, gelacht und gestritten. Eigentlich ist sie unser wahres Wohnzimmer.\n\n*(gemütlich : confortable, chaleureux ; draußen : dehors ; anbauen : cultiver ; die Bank : banc)*\n\n## 1. Das Haus und die Zimmer\n\n- das **Wohnzimmer** (fernsehen, sich ausruhen), die **Küche** (kochen), das **Esszimmer** (essen), das **Schlafzimmer** (schlafen), das **Badezimmer** (duschen), der **Garten**, der **Hof** (cour), die **Garage**\n- *Im Schlafzimmer **schläft man**.* / *Die Küche ist der Raum, **in dem** man kocht.*\n\n## 2. Die Einrichtung (meubles)\n\ndas Sofa / die Couch, der Stuhl, der Tisch, der **Sessel** (fauteuil), der **Fernseher**, das Bild, das Bett, der **Kühlschrank** (réfrigérateur), der **Schrank** (armoire), die Lampe\n\n## 3. Stehen, liegen, hängen\n\n- **stehen** (debout) : *Der Schrank **steht** an der Wand.* ; **liegen** (à plat) : *Das Buch **liegt** auf dem Tisch.* ; **hängen** : *Das Bild **hängt** …* : **datif**\n- poser : **stellen, legen, hängen** + **accusatif** : *Ich **lege** das Buch auf **den** Tisch.*\n\n## 4. Lage und Aussehen\n\nin einer Großstadt, im Zentrum, am **Stadtrand** (périphérie), in einer Kleinstadt, im Dorf, auf dem Land ; schön, modern, neu, alt, hell (clair), dunkel, altmodisch\n\n**Miete** (loyer), **Mieter** (locataire), **Vermieter** (propriétaire)\n\n## Merke dir!\n\n- stehen, liegen + datif ; stellen, legen + accusatif.",
+      "exercises": [
+        {
+          "title": "Welches Zimmer?",
+          "statement": "a) Hier duscht man. b) Hier steht der Kühlschrank. c) Hier schläft man. d) Hier parkt man das Auto.",
+          "hint": "Partie 1.",
+          "solution": "a) das Badezimmer; b) die Küche; c) das Schlafzimmer; d) die Garage.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Verben und Fälle",
+          "statement": "a) Die Lampe … auf (der) Tisch. (stehen) b) Ich … die Lampe auf (der) Tisch. (stellen) c) Das Heft … unter (das) Bett. (liegen) d) Er … das Bild an (die) Wand. (hängen)",
+          "hint": "Position ou mouvement.",
+          "solution": "a) steht … dem; b) stelle … den; c) liegt … dem; d) hängt … die.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mein Traumhaus",
+          "statement": "Beschreibe dein Zimmer oder dein Traumhaus (120 Wörter).",
+          "hint": "Lage, Räume, Möbel, warum.",
+          "solution": "On vérifie : es gibt + accusatif ; prépositions et datif ; adjectifs déclinés ; une relative avec in dem ; justification.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Konflikte in der Familie (Le Konjunktiv II)",
+      "theme": "Wohnen und Familienleben",
+      "summary": "Souhait, irréel, solutions.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> **Yao, 17:** „Mein Vater ruft: ‚Schon wieder eine Fünf! Und dein Zimmer!' Er fragt nie, wie es mir geht. Wenn er mehr Vertrauen zu mir hätte, würde ich mich mehr anstrengen.\"\n>\n> **Der Vater:** „Yao kommt spät nach Hause und sagt kein Wort. Wenn er doch ehrlich wäre! Ich habe Angst um ihn. Aber wenn ich Angst habe, werde ich laut.\"\n>\n> **Die Tante:** „Ihr sagt beide das Gleiche: ‚Ich wäre dir gern näher.' Setzt euch hin. Einer spricht, der andere hört zu.\"\n\n*(eine Fünf : note insuffisante en Allemagne ; das Vertrauen : confiance ; sich anstrengen : faire des efforts ; laut werden : hausser le ton)*\n\n## 1. Quellen der Konflikte\n\ndie **Unordnung** (désordre), schlechte Noten, die **Unpünktlichkeit**, rauchen, spät nach Hause kommen, die **Unhöflichkeit** (impolitesse), die **Gleichgültigkeit** (indifférence), die **Faulheit**\n\n**un-** : contraire.\n\n## 2. Der Konjunktiv II\n\nL'**irréel**, le souhait, la politesse.\n\n- **sein** : ich **wäre**, du wärst, er wäre, wir wären ; **haben** : ich **hätte**, du hättest, er hätte, wir hätten\n- modaux : ich **könnte**, ich **müsste**, ich **dürfte** ; *ich sollte*\n- autres verbes : **würde** + infinitif : *ich **würde** kommen*\n\n**Condition irréelle** : *Wenn ich Zeit **hätte**, **würde** ich dir **helfen**.* (jamais *würde haben* ni *würde sein* : *hätte, wäre*)\n\n**Souhait** : *Wenn er **doch** ehrlich **wäre**!* ou *Wäre er doch ehrlich!*\n\n**Politesse** : *Könnten Sie mir helfen?*\n\n**Passé** : *Wenn ich das gewusst **hätte**, **wäre** ich **gekommen**.*\n\n## 3. Konflikte lösen\n\ngeduldig sein, **zuhören** (écouter), diskutieren, Verständnis haben, positive Seiten **loben** (complimenter), tolerant sein, mit **Takt** kritisieren\n\n*Ich-Botschaft* : *„**Ich** mache mir Sorgen, wenn du spät kommst\"* plutôt que *„**Du** bist faul!\"*\n\n## Merke dir!\n\n- wenn … hätte / wäre, … würde + infinitif.",
+      "exercises": [
+        {
+          "title": "Konjunktiv II",
+          "statement": "a) Wenn ich reich (sein), … b) Wenn sie Zeit (haben), … c) Er (kommen), wenn er könnte. d) (können) Sie mir helfen?",
+          "hint": "wäre, hätte, würde, könnte.",
+          "solution": "a) wäre; b) hätte; c) würde kommen; d) Könnten.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Irreale Bedingungen",
+          "statement": "Bilde Sätze: a) Ich habe kein Geld. Ich kaufe das Buch nicht. b) Er ist nicht hier. Er hilft uns nicht. c) Wunsch: Meine Eltern hören nicht zu.",
+          "hint": "L'inverse de la réalité.",
+          "solution": "a) Wenn ich Geld hätte, würde ich das Buch kaufen. b) Wenn er hier wäre, würde er uns helfen. c) Wenn meine Eltern doch zuhören würden!",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ein Rat",
+          "statement": "Eine Freundin streitet jeden Tag mit ihrer Mutter. Schreibe ihr 120 Wörter mit Ratschlägen.",
+          "hint": "An deiner Stelle würde ich …",
+          "solution": "On vérifie : An deiner Stelle würde ich… (à ta place) ; du könntest, du solltest ; compréhension pour les deux ; si violence, conseiller un adulte de confiance ; ton amical.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Familienformen (Participes adjectifs)",
+      "theme": "Wohnen und Familienleben",
+      "summary": "Mille façons de vivre ensemble.",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> Früher lebten in Deutschland oft drei Generationen unter einem Dach. Heute gibt es viele Kleinfamilien. Lisa lebt mit ihrer alleinerziehenden Mutter in Bremen. Tim hat zwei Väter im Herzen: seinen Vater und den neuen Mann seiner Mutter, der zwei Töchter mitgebracht hat. So eine Familie nennt man Patchwork-Familie. Studenten teilen sich oft eine Wohnung; das ist eine Wohngemeinschaft, kurz WG. In Togo lebt man häufig in der Großfamilie: Großeltern, Tanten und Cousins helfen mit. Auch hier ändern sich die Zeiten, besonders in der Stadt. Wichtig ist nicht die Form, sondern dass jemand auf dich wartet.\n\n*(das Dach : toit ; sich ändern : changer ; nicht … sondern : non pas… mais)*\n\n## 1. Definitionen\n\n- **die Großfamilie** besteht aus mehr als zwei Generationen.\n- **die Kleinfamilie** besteht aus Eltern und Kindern.\n- **alleinerziehend** : qui élève seul(e) ses enfants.\n- **die Wohngemeinschaft (WG)** : eine Wohnung, die sich mehrere Personen teilen.\n- **die Patchwork-Familie** : mindestens ein Partner hat ein Kind aus einer früheren Beziehung.\n\n***bestehen aus*** + datif : se composer de.\n\n## 2. Partizip I und II als Adjektive\n\n- **Partizip I** = infinitif + **d** : action **en cours**, sens **actif**. *das spielen**d**e Kind* : l'enfant qui joue\n- **Partizip II** : action **achevée**, souvent **passif**. *das **gekochte** Essen* : le repas cuit ; *der **geschriebene** Brief*\n\nIls se **déclinent** comme des adjectifs : *ein alleinerziehend**er** Vater, eine alleinerziehend**e** Mutter*.\n\n**Transformer** : *die Frau, die arbeitet* → *die **arbeitende** Frau* ; *das Geld, das gestohlen wurde* → *das **gestohlene** Geld*\n\n## 3. Diskutieren: Großfamilie, Vor- und Nachteile\n\nSolidarität, Hilfe, nie allein / wenig Ruhe, viele Meinungen, finanzielle Last\n\n## Merke dir!\n\n- -end : en train de ; participe II : fait.\n- Aucune forme de famille n'est ridicule.",
+      "exercises": [
+        {
+          "title": "Welche Familie?",
+          "statement": "a) Oma, Eltern, Kinder, Onkel zusammen; b) drei Studenten, eine Küche; c) Vater und Sohn, ohne Mutter; d) neue Partner mit Kindern aus früheren Beziehungen.",
+          "hint": "Partie 1.",
+          "solution": "a) Großfamilie; b) Wohngemeinschaft; c) alleinerziehender Vater; d) Patchwork-Familie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Partizipien",
+          "statement": "a) das Kind, das schläft → das … Kind; b) die Tür, die geschlossen ist → die … Tür; c) die Leute, die lachen → die … Leute; d) das Auto, das repariert wurde → das … Auto.",
+          "hint": "Actif ou achevé ? Terminaison.",
+          "solution": "a) schlafende; b) geschlossene; c) lachenden; d) reparierte.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Vergleich",
+          "statement": "Vergleiche das Familienleben in Togo und in Deutschland (120 Wörter), ohne zu verallgemeinern.",
+          "hint": "oft, manchmal, viele : nuancer.",
+          "solution": "On vérifie : nuances (oft, viele, in der Stadt) ; während, aber, dagegen ; un comparatif ; aucune moquerie ; opinion finale.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Schulsysteme und Pläne (L'école, les projets)",
+      "theme": "Schule und Pläne fürs Leben",
+      "summary": "Comparer deux systèmes, parler d'avenir.",
+      "durationMinutes": 240,
+      "content": "## Der Text\n\n> In Deutschland kommen die Kinder mit etwa sechs Jahren in die Grundschule. Sie dauert meistens vier Jahre. Danach gibt es verschiedene Wege: die Hauptschule, die Realschule, das Gymnasium oder die Gesamtschule. Am Ende des Gymnasiums macht man das Abitur. Jedes Bundesland entscheidet selbst, deshalb ist das System nicht überall gleich. Viele Jugendliche machen eine duale Ausbildung: drei Tage im Betrieb, zwei Tage in der Berufsschule. Sie verdienen schon Geld. In Togo macht man nach der Grundschule das CEPD, nach dem Collège das BEPC und nach dem Lycée das BAC II.\n\n*(dauern : durer ; das Bundesland : Land ; der Betrieb : entreprise ; die Berufsschule : école professionnelle)*\n\n## 1. Zwei Systeme\n\n- **Deutschland** : Kindergarten, **Grundschule** (4 ans, 6 à Berlin), **Hauptschule**, **Realschule**, **Gymnasium**, Gesamtschule ; **Abitur**. Notes : **1** (très bien) à **6**\n- **Togo** : Kindergarten, Grundschule (**CEPD**), Collège (**BEPC**), Lycée (**BAC II**). Notes sur 20\n\nL'Allemagne compte **16** Länder.\n\n## 2. Pläne\n\n- das **Studium** (studieren) ; die **Ausbildung** ; einen Beruf **erlernen** ; sofort **arbeiten** ; eine Firma **gründen** (fonder)\n- *Ich möchte Ingenieurin **werden**.*\n\n**Gründe** : *Ich bin noch jung. / Eine Ausbildung ist sicherer. / Ich möchte schnell Geld verdienen. / Für meinen Traumberuf brauche ich ein Studium.*\n\n## 3. Möchten und wollen\n\n- **möchten** : souhait poli ; **wollen** : volonté ferme. *Nach dem Abitur **möchte** ich Medizin **studieren**.*\n- autres modaux : **müssen** (devoir, obligation), **sollen** (devoir, ordre d'autrui), **dürfen** (avoir le droit)\n\n## 4. Diskutieren\n\n*Meiner Meinung nach ist die duale Ausbildung …* / *Einerseits …, andererseits …* (d'un côté, de l'autre)\n\n## Merke dir!\n\n- studieren : à l'université ; lernen : apprendre, réviser.\n- 1 est la **meilleure** note en Allemagne !",
+      "exercises": [
+        {
+          "title": "Richtig oder falsch?",
+          "statement": "a) In Deutschland ist die 1 die beste Note. b) Das Abitur macht man in der Grundschule. c) Bei der dualen Ausbildung arbeitet man auch im Betrieb. d) Das System ist in ganz Deutschland gleich.",
+          "hint": "Relis le texte.",
+          "solution": "a) richtig; b) falsch (am Ende des Gymnasiums); c) richtig; d) falsch (jedes Bundesland entscheidet).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Modalverben",
+          "statement": "a) Ich (möchten) Arzt werden. b) Schüler (müssen) lernen. c) Hier (dürfen) man nicht rauchen. d) Der Arzt sagt, ich (sollen) viel trinken. e) Sie (Sg., wollen) reisen.",
+          "hint": "Pas de -t à la 3e personne.",
+          "solution": "a) möchte; b) müssen; c) darf; d) soll; e) will.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Meine Pläne",
+          "statement": "Studium, Ausbildung oder Arbeit? Schreibe 130 Wörter über deine Pläne nach dem BAC und begründe.",
+          "hint": "weil, um … zu, einerseits, Plan B.",
+          "solution": "On vérifie : projet précis ; deux raisons ; une difficulté prévue et une solution ; modaux corrects ; Futur I ou présent ; structure claire.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Sprachen lernen (Apprendre les langues)",
+      "theme": "Schule und Pläne fürs Leben",
+      "summary": "Pourquoi et comment.",
+      "durationMinutes": 120,
+      "content": "## Der Text\n\n> Komlan spricht Ewe mit seiner Mutter, Mina auf dem Markt, Französisch in der Schule und Deutsch mit seinem Lehrer. „Ich habe vier Schlüssel in der Tasche\", sagt er. Mit jeder Sprache öffnet er eine andere Tür. Zurzeit lernt er zehn Wörter pro Tag. Er schreibt sie auf kleine Karten und klebt sie an den Kühlschrank, an die Tür, sogar an die Ziege. Er macht viele Fehler, aber das stört ihn nicht. „Wer nie einen Fehler macht\", sagt sein Lehrer, „der hat nie etwas gelernt.\"\n\n*(der Schlüssel : clé ; kleben : coller ; sogar : même ; der Fehler : faute ; stören : déranger)*\n\n## 1. Sprachen\n\nEnglisch, Deutsch, Spanisch, Französisch, Arabisch, Italienisch, Haoussa, Portugiesisch, Chinesisch, Suaheli, Ewe, Kabiyè\n\n*Ich spreche **Deutsch**. / **auf** Deutsch* (en allemand) / *die **Muttersprache*** (langue maternelle), *die **Fremdsprache*** (langue étrangère)\n\n## 2. Wozu?\n\nkommunizieren, sich informieren, studieren, reisen, arbeiten, Geschäfte machen, Länder und Kulturen **näherbringen** (rapprocher), Integration ermöglichen, sich überall **zu Hause** fühlen\n\n*Man lernt Sprachen, **um** zu …* / ***Je mehr** Sprachen man spricht, **desto mehr** Türen öffnen sich.* (**je** + comparatif, verbe à la fin ; **desto** + comparatif, verbe juste après)\n\n## 3. Wie?\n\n- cinq à dix mots par jour, **avec l'article** et le pluriel\n- lire à voix haute, écouter, chanter\n- parler dès le début ; noter ses fautes\n- revoir après 1 jour, 1 semaine, 1 mois\n\n## 4. Und unsere Sprachen?\n\nApprendre l'allemand n'oblige pas à abandonner l'éwé ou le kabyè : une langue ne prend pas la place d'une autre, elle en ajoute une.\n\n## Merke dir!\n\n- je …, desto … ; auf Deutsch.",
+      "exercises": [
+        {
+          "title": "Wo spricht man…?",
+          "statement": "Ordne zu: Portugiesisch, Suaheli, Deutsch, Arabisch / Österreich, Brasilien, Ägypten, Tansania.",
+          "hint": "Géographie.",
+          "solution": "Portugiesisch: Brasilien; Suaheli: Tansania; Deutsch: Österreich; Arabisch: Ägypten.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Je … desto",
+          "statement": "a) Ich übe viel. Ich spreche gut. b) Man liest oft. Man versteht schnell.",
+          "hint": "Comparatifs : mehr, besser, öfter, schneller.",
+          "solution": "a) Je mehr ich übe, desto besser spreche ich. b) Je öfter man liest, desto schneller versteht man.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Warum Deutsch?",
+          "statement": "Überzeuge einen jüngeren Schüler, Deutsch zu lernen (120 Wörter).",
+          "hint": "Trois raisons, une méthode, humour permis.",
+          "solution": "On vérifie : adresse directe (du) ; um … zu ; je … desto ; un exemple personnel ; réponse à l'objection « Deutsch ist schwer ».",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Wetter und Umweltprobleme (Météo, problèmes)",
+      "theme": "Wetter – Umwelt(schutz)",
+      "summary": "Quel temps fait-il à la planète ?",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> „Es ist April und es regnet immer noch nicht\", sagt Bauer Tchalla. Der Himmel ist blau, der Boden ist trocken wie altes Brot. Früher wusste man, wann der Regen kommt. Heute kommt er spät, dafür aber so stark, dass die Straßen zu Flüssen werden. An der Küste steigt das Meer. In den Savannen wird die Hitze größer. Die Ursachen sind bekannt: Abgase, Abholzung, zu viel Müll. Wer am wenigsten verschmutzt, leidet oft am meisten.\n\n*(der Boden : sol ; dafür : en revanche ; steigen : monter ; leiden : souffrir)*\n\n## 1. Das Wetter\n\n- *Es **regnet**. Es ist **regnerisch**. Es **schneit**.* (il neige) *Es ist **sonnig, heiter** (beau), **warm, heiß, kühl** (frais), **kalt, eisig, trocken, windig, schwül** (lourd), **neblig** (brumeux).*\n- *Es sind dreißig **Grad**.* ; der **Harmattan** ; die **Regenzeit**, die **Trockenzeit**\n\n## 2. Die Umwelt\n\n*Umwelt ist alles in unserer **Umgebung**: Tiere, Menschen, Gebäude, Wälder, Flüsse, Luft.*\n\n## 3. Die Probleme\n\ndie **Dürre** (sécheresse), die **Überschwemmung** (inondation), die **Hitze**, der **Anstieg des Meeresspiegels**, das **Waldsterben**, mehr **Müll**, mehr Krankheiten, das **Ozonloch** (une autre question que le réchauffement ; il se referme peu à peu)\n\n## 4. Die Ursachen\n\ndie **Abholzung** (déboisement), **Abgase** und Treibhausgase, **Plastiktüten**, mehr Fahrzeuge, **Dünger** (engrais), Pestizide, Massenproduktion, industrielle Tierhaltung\n\n*Die Ursache **für** … ist … / … **führt zu** Überschwemmungen* (mène à, + datif) */ **Durch** die Abholzung …* (+ accusatif)\n\n## Merke dir!\n\n- Es + verbe de météo.\n- führen **zu** + datif ; durch + accusatif.",
+      "exercises": [
+        {
+          "title": "Wie ist das Wetter?",
+          "statement": "a) 35 Grad, Sonne; b) Wasser fällt vom Himmel; c) man sieht nichts, alles ist weiß-grau; d) 2 Grad.",
+          "hint": "Adjectifs du temps.",
+          "solution": "a) Es ist heiß und sonnig. b) Es regnet. c) Es ist neblig. d) Es ist kalt.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ursache und Folge",
+          "statement": "Verbinde mit „führt zu\": Abholzung / Erosion; viele Autos / schlechte Luft; Müll in den Kanälen / Überschwemmungen.",
+          "hint": "Datif : schlechter Luft.",
+          "solution": "Die Abholzung führt zu Erosion. Der starke Autoverkehr (Die Zahl der Autos) führt zu schlechter Luft. Müll in den Kanälen führt zu Überschwemmungen.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Früher und heute",
+          "statement": "Interviewe eine ältere Person über das Wetter früher und heute und schreibe 120 Wörter auf Deutsch.",
+          "hint": "Präteritum pour autrefois, dass pour rapporter.",
+          "solution": "On vérifie : prétérit (war, regnete, kam) ; comparaison ; propos rapportés (Sie sagt, dass…) ; causes nuancées ; temps et climat non confondus.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Umweltschutz (Protéger l'environnement)",
+      "theme": "Wetter – Umwelt(schutz)",
+      "summary": "Des solutions, à toutes les tailles.",
+      "durationMinutes": 180,
+      "content": "## Der Text\n\n> In der Schule von Tabligbo stand früher ein Berg Müll neben dem Sportplatz. „Jemand sollte etwas tun\", sagten alle. Eines Tages sagte Dédé: „Jemand, das sind wir.\" Zuerst wurde der Müll getrennt: Plastik, Papier, Blätter. Aus den Blättern wurde Kompost gemacht. Die Plastikflaschen wurden verkauft. Mit dem Geld kaufte die Gruppe dreißig junge Bäume. Ein Jahr später leben noch fünfundzwanzig. „Fünf sind gestorben, weil in den Ferien niemand gegossen hat\", gibt Dédé zu. „Diesmal gibt es einen Plan.\"\n\n*(der Berg : montagne ; trennen : trier ; das Blatt : feuille ; gießen : arroser ; zugeben : reconnaître)*\n\n## 1. Maßnahmen (mesures)\n\n- Menschen **sensibilisieren** ; Bäume **pflanzen** ; den Müll **trennen** ; **recyceln**\n- **Solarenergie** fördern (encourager) ; Strom, Benzin **sparen** (économiser) ; Energieverbrauch **reduzieren**\n- Pflanzen und Tiere **schützen** ; Abholzung **vermeiden** (éviter)\n\n## 2. Vorschläge machen\n\n- *Man **sollte** …* ; *Wir **könnten** …* ; *Es wäre gut, … **zu** …* ; *Lasst uns Bäume pflanzen!*\n- **passif avec modal** : *Der Müll **muss getrennt werden**. Bäume **sollten gepflanzt werden**.*\n- **statt … zu**, **ohne … zu** : ***Statt** alles **wegzuwerfen**, kann man reparieren.*\n\n## 3. Wer macht was?\n\n- **ich** : Licht ausmachen, Stofftasche benutzen ; **Schule** : Garten, Mülltrennung ; **Staat** : Gesetze, Busse, Kontrollen ; **Industrie** : weniger Abgase ; **reiche Länder** : mehr Verantwortung\n\n**Landeskunde** : en Allemagne, on rapporte les bouteilles contre une consigne, le **Pfand**, et les poubelles ont des **couleurs** différentes.\n\n## 4. Eine Rede schreiben\n\n*Liebe Mitschülerinnen und Mitschüler, … / Zuerst möchte ich … / Zweitens … / Zum Schluss … / Vielen Dank!*\n\n## Merke dir!\n\n- muss … werden : passif avec modal.\n- Bäume pflanzen **und gießen**!",
+      "exercises": [
+        {
+          "title": "Verben",
+          "statement": "Ergänze: pflanzen, trennen, sparen, schützen. a) Müll …; b) Bäume …; c) Tiere …; d) Strom …",
+          "hint": "Chaque verbe une fois.",
+          "solution": "a) trennen; b) pflanzen; c) schützen; d) sparen.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Passiv mit Modalverb",
+          "statement": "a) Man muss den Müll trennen. b) Man sollte Wasser sparen. c) Man darf Plastik nicht verbrennen.",
+          "hint": "Participe + werden à la fin.",
+          "solution": "a) Der Müll muss getrennt werden. b) Wasser sollte gespart werden. c) Plastik darf nicht verbrannt werden.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rede",
+          "statement": "Schreibe eine Rede (150 Wörter) für eine Umweltwoche an deiner Schule: Problem, Ursachen, drei Maßnahmen, Appell.",
+          "hint": "Un exemple local, un plan de suivi.",
+          "solution": "On vérifie : adresse et remerciement ; connecteurs ; un Konjunktiv II ; un passif ; trois mesures réalistes dont une à la portée des élèves ; appel final.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

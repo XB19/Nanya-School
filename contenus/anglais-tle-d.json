@@ -1,0 +1,104 @@
+{
+  "course": {
+    "title": "Anglais Terminale D",
+    "subjectCode": "ANG",
+    "levelCode": "TLE",
+    "series": "D",
+    "description": "Leçons réservées à la Terminale D, en plus du cours commun, construites sur le programme officiel d'anglais (2024) : 3 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Renewable energies (Les énergies renouvelables)",
+      "theme": "The environment",
+      "summary": "Conseiller et prononcer un discours.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **solar, wind, hydroelectric, geothermal power**, **biomass**, **biogas**, **dam** (barrage), **wind turbine** (éolienne), **grid** (réseau), **battery**, **output** (production), **efficiency** (rendement)\n- **fossil fuels**, **emissions**, to **run out** (s'épuiser), to **harness** (capter), to **store**\n\n## Grammar: had better, should, would\n\n- *We **had better invest** in the sun.* (verbe nu)\n- *Every school **should have** a panel.*\n- *If I were the minister, I **would train** technicians.*\n\n## Read\n\n*Fossil fuels took millions of years to form, and we are burning them in a few centuries. Renewable sources do not run out. The sun, the wind, rivers, plants and the heat of the Earth can all produce power. They emit little carbon dioxide during use, reduce imports and create local jobs. They have limits too. The sun sets, the wind drops and dams can flood villages. Batteries are expensive and must be recycled. So the best solution is a mix, connected by a good grid. In Togo, sunlight is abundant, especially in the north, where many families still have no electricity. The poorest region has the richest sky.*\n\n## Scientific English\n\n- *power is measured in **watts**, energy in **kilowatt-hours***\n- *a 70-megawatt plant* : pas de *s* dans l'adjectif composé\n- *0.5* se lit *zero point five* ; *10³* : *ten cubed*\n\n## Discuss\n\n*Which source would suit your region? What about rivers? How about biogas from animal waste?* : *what about / how about* + nom ou -ing.\n\n## Write: a formal speech\n\nSalutations, chiffre, problème, solutions (*we should…, we had better…*), appel, remerciements.\n\n## Remember\n\n- had better + verbe nu ; a 70-megawatt plant.",
+      "exercises": [
+        {
+          "title": "Renewable or not?",
+          "statement": "Coal, wind, biogas, oil, sunlight, natural gas.",
+          "hint": "S'épuise ou non ?",
+          "solution": "Renewable: wind, biogas, sunlight. Not renewable: coal, oil, natural gas.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Advantages and limits",
+          "statement": "From the text, give three advantages and three limits of renewable energies.",
+          "hint": "Milieu du texte.",
+          "solution": "Advantages: they do not run out, low emissions, fewer imports, local jobs. Limits: irregular sun and wind, dams that flood villages, expensive batteries.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Speech",
+          "statement": "Write a formal speech (20 lines) to the town council on the need to develop renewable energies.",
+          "hint": "Une proposition chiffrée.",
+          "solution": "Vérifie : forme ; argument économique et écologique ; limite reconnue ; *should* et *had better* ; proposition réaliste (lampadaires, école, centre de santé) ; appel final.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Artificial intelligence and modern society (L'intelligence artificielle)",
+      "theme": "Science and technology",
+      "summary": "If clauses, débat, CV.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **artificial intelligence (AI)**, **algorithm**, **data**, **machine learning**, **chatbot**, **facial recognition**, **bias** (biais), **to train a model**, **to replace**, **to predict**\n- **reliable**, **accurate** (exact), **ethical**, **privacy**\n\n## Read\n\n*An AI system learns from examples. Show it thousands of pictures of healthy and sick leaves, and it can help a farmer recognize a disease with a phone. In medicine, it reads X-rays; in banks, it detects fraud; in schools, it can explain a lesson at midnight. But it does not understand as we do: it calculates what is probable. It can therefore invent a false answer in perfect English. If its data come mostly from rich countries, it will know little about our languages and faces: that is bias. Some jobs will disappear, others will be born. The real danger may not be machines that think, but people who stop thinking.*\n\n## Grammar: if clauses\n\n- *If you **give** it bad data, you **will get** bad answers.*\n- *If AI **spoke** Ewe and Kabyè, more people **would use** it.*\n- *If they **had checked** the answer, they **would have found** the mistake.*\n\n## Debate\n\n*AI will do more good than harm.* Pour : santé, agriculture, temps gagné. Contre : emplois, triche, surveillance, énergie consommée.\n\n## Using AI honestly\n\n- demander une **explication**, pas un devoir à recopier\n- **vérifier** dans un livre\n- ne pas donner d'informations **privées**\n- dire quand on l'a utilisée\n\n## Write: a CV with AI skills\n\n*__Skills__: Python (basic); data collection for a leaf-disease project; checking and improving AI-generated texts; spreadsheets.* Seulement ce que tu sais **vraiment** faire.\n\n## Remember\n\n- bias, data, accurate ; *advice, information, equipment* sont indénombrables, sans *s*.",
+      "exercises": [
+        {
+          "title": "Vocabulary",
+          "statement": "a) An error caused by unbalanced data is called … b) A program that chats is a … c) An answer without mistakes is … d) … is the raw material of AI.",
+          "hint": "Vocabulaire.",
+          "solution": "a) bias; b) chatbot; c) accurate; d) Data.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "If clauses",
+          "statement": "a) If I (have) a computer, I would learn coding. b) If you copy without thinking, you (learn) nothing. c) If he had read the lesson, he (notice) the error.",
+          "hint": "Types 2, 1, 3.",
+          "solution": "a) had; b) will learn; c) would have noticed.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Debate",
+          "statement": "\"Pupils should not be allowed to use AI.\" Write two arguments for, two against and your conclusion (15 lines).",
+          "hint": "Quel usage, à quel moment ?",
+          "solution": "Exemple : pour : paresse, triche, erreurs ; contre : tuteur disponible, futur métier, inégalité si on l'interdit. Conclusion : *It should be allowed as a teacher, not as a ghostwriter, and pupils should learn to check its answers.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Phytotherapy and health (Les plantes et la santé)",
+      "theme": "Science and technology",
+      "summary": "Voix passive, exposé, publicité honnête.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **medicinal plant**, **herb**, **leaf / leaves**, **root** (racine), **bark** (écorce), **seed**, **infusion**, **decoction**, **remedy**, **dose**, **side effect** (effet secondaire), **healer** (guérisseur)\n- to **cure** (guérir), to **relieve** (soulager), to **boil**, to **grind** (moudre), to **prescribe**\n\n## Grammar: the passive\n\n- *Plants **have been used** for centuries.*\n- *Aspirin **was inspired by** willow bark.*\n- *The dose **must be respected**.*\n\n## Read\n\n*Long before pharmacies, people healed with plants. Ginger is used against nausea, and mint tea after a heavy meal. Some modern drugs were born from plants: artemisinin, a major medicine against malaria, was discovered in a Chinese herb. Plants are close, familiar and often cheaper. But natural does not mean harmless. A leaf can contain poison, a wrong dose can damage the liver or kidneys, and some plants are dangerous during pregnancy or when mixed with medicines. That is why healers and scientists should work together: plants must be identified, tested and dosed. For malaria, a test and the treatment recommended by a health centre save lives; a herbal tea cannot replace them.*\n\n## Describe a plant\n\nname (local, scientific), part used, preparation, traditional use, **what science says**, precautions. *It is traditionally used to… / Studies suggest that…*\n\n## Presenting: advantages and conditions\n\naccès, coût, savoirs, emplois ; à condition de : identification, hygiène, dose, avis d'un soignant.\n\n## Write: an honest advert\n\n*GINGER GARDEN: the warm taste of home. Grown in Tabligbo, dried in the sun. Enjoy a cup after dinner. This product is not a medicine; ask your doctor if you are pregnant or ill.*\n\nInterdit : *cures cancer, 100 % safe, miracle.*\n\n## Remember\n\n- must be + participe ; *have been used*.\n- Natural ≠ harmless.",
+      "exercises": [
+        {
+          "title": "Passive",
+          "statement": "a) People use ginger against nausea. b) Scientists tested the plant. c) You must respect the dose.",
+          "hint": "is / was / must be.",
+          "solution": "a) Ginger is used against nausea. b) The plant was tested by scientists. c) The dose must be respected.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "True or false?",
+          "statement": "a) Natural products are always safe. b) Artemisinin comes from a plant. c) A herbal tea can replace malaria treatment. d) Some plants are dangerous during pregnancy.",
+          "hint": "Deux fausses.",
+          "solution": "a) False: some are poisonous. b) True. c) False: a test and proper treatment are necessary. d) True.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Presentation",
+          "statement": "Prepare a talk (15-20 lines) on a medicinal plant of your area, with its limits.",
+          "hint": "Six points ; sources.",
+          "solution": "Vérifie : plante bien identifiée ; usage **traditionnel** distingué des preuves ; précautions ; renvoi au centre de santé pour les maladies graves ; passif utilisé trois fois ; aucune promesse de guérison.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

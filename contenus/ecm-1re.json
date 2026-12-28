@@ -1,0 +1,289 @@
+{
+  "course": {
+    "title": "ECM 1re",
+    "subjectCode": "ECM",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re (séries A4, C et D), construit sur le programme officiel d'éducation civique et morale (2024) : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Citoyenneté et nationalité",
+      "theme": "Citoyenneté",
+      "summary": "Devenir togolais, le prouver.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nKodjo est né à Kpalimé d'une mère togolaise et d'un père étranger. Est-il togolais ? Et sa voisine, née à Accra de parents togolais ?\n\n## 1. Deux notions\n\n- **nationalité** : lien juridique entre une personne et un État\n- **citoyenneté** : qualité de la personne qui a des **droits civils et politiques** et des **devoirs** dans cet État\n\nUn enfant a la nationalité ; il exerce ses droits politiques à la **majorité** (18 ans pour voter).\n\n## 2. Avoir la nationalité togolaise\n\n**Textes** : Constitution ; Code de la nationalité (ordonnance du **7 septembre 1978**), complété par d'autres lois. Une partie du code de 1978 est ancienne : en cas de doute, on suit la Constitution et l'on demande conseil au tribunal.\n\n**Attribution** (dès l'origine)\n\n- par la **filiation** (*droit du sang*) : la Constitution l'attribue aux enfants nés de **père ou de mère** togolais\n- par la **naissance** au Togo (*droit du sol*), notamment pour celui qui n'aurait aucune autre nationalité\n\n**Acquisition** (plus tard)\n\n- par le **mariage**, dans les conditions de la loi\n- par la **naissance et la résidence** : personne née au Togo de parents étrangers, à sa majorité, sous conditions\n- par **décision de l'autorité** : *naturalisation*, après des années de résidence et une enquête\n\n## 3. Le certificat de nationalité\n\nIl **prouve** la nationalité. Délivré par la **justice**.\n\n- **parent ayant déjà le certificat** : demande, acte de naissance de l'enfant, certificat du parent, pièces d'identité, photos, frais\n- **parents sans certificat** : pièces établissant leur nationalité (actes de naissance, parfois ceux des grands-parents), témoignages ou enquête selon les cas\n\nLes pièces et les frais **changent** : se renseigner auprès du service avant de se déplacer.\n\n## 4. Les privilèges\n\nVoter, être éligible, passer les **concours** nationaux, entrer dans la **fonction publique**, obtenir passeport et carte d'identité, être protégé à l'étranger.\n\n## À retenir\n\n- Kodjo et sa voisine sont togolais par filiation.\n- Déclarer les naissances à temps : sans acte, pas de preuve.",
+      "exercises": [
+        {
+          "title": "Attribution ou acquisition ?",
+          "statement": "a) Né de mère togolaise ; b) naturalisé après dix ans au Togo ; c) enfant trouvé à Sokodé sans parents connus ; d) mariage.",
+          "hint": "À l'origine ou plus tard ?",
+          "solution": "Attribution : a), c). Acquisition : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conseiller",
+          "statement": "Afi, 17 ans, n'a pas d'acte de naissance et veut passer un concours national. Quelles démarches, dans quel ordre ?",
+          "hint": "Acte, certificat, dossier.",
+          "solution": "1) Obtenir un jugement supplétif d'acte de naissance au tribunal ; 2) réunir les pièces des parents ; 3) demander le certificat de nationalité ; 4) constituer le dossier. Commencer longtemps avant la date limite et éviter les intermédiaires douteux.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Débat",
+          "statement": "« On naît togolais, on ne le devient pas. » Discute en vingt lignes.",
+          "hint": "Loi, volonté de vivre ensemble.",
+          "solution": "La loi permet la naturalisation ; la nation est aussi une volonté de vivre ensemble. La filiation donne un lien immédiat, mais des étrangers installés contribuent. Exiger des conditions n'est pas exclure. Conclusion : naître togolais est un fait, être bon citoyen un choix quotidien.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Droits et responsabilités du citoyen togolais",
+      "theme": "Citoyenneté",
+      "summary": "Recevoir et donner.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« J'ai le droit de mettre ma musique à fond, c'est ma maison ! » Le bébé du voisin ne dort pas. Où s'arrête un droit ?\n\n## 1. Les notions\n\n- **droit** : possibilité reconnue par la loi, que l'on peut faire respecter\n- **liberté** : pouvoir d'agir sans contrainte, dans les limites de la loi\n- **devoir** : obligation\n- **responsabilité** : répondre de ses actes\n\nIl n'y a pas de droit sans devoir : mon droit à l'école suppose que quelqu'un paie l'impôt.\n\n## 2. Droits et libertés\n\nLa Constitution de **2024** les énonce dans une **déclaration** annexée, qui en fait partie.\n\n- **civils** : vie, dignité, égalité, vie privée, procès équitable, propriété, interdiction de la torture\n- **politiques** : voter, être élu, s'associer, manifester pacifiquement\n- **économiques et sociaux** : éducation, santé, travail, grève, environnement sain\n- **culturels** : langue, création, religion\n\n## 3. Devoirs et responsabilités\n\n- respecter la Constitution et les **lois**\n- **défendre** la patrie et l'intégrité du territoire\n- payer l'**impôt**\n- respecter les **droits d'autrui**, promouvoir la tolérance\n- protéger les **biens publics** ; participer à la vie de la cité\n\n## 4. Les limites\n\nUne liberté peut être limitée par la loi pour protéger l'ordre, la santé ou les droits d'autrui, sans être **supprimée**. L'injure et l'appel à la haine ne sont pas protégés par la liberté d'expression.\n\n## 5. Défendre ses droits\n\nDialogue, recours administratif, **justice**, **Protecteur du citoyen**, **CNDH**, associations. Se faire justice soi-même est interdit.\n\n## À retenir\n\n- Ma liberté s'arrête où commence celle d'autrui.\n- Droits et devoirs sont les deux faces d'une même pièce.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "Voter ; payer l'impôt ; aller à l'école ; respecter la loi ; s'exprimer ; défendre la patrie.",
+          "hint": "Droit ou devoir ?",
+          "solution": "Droits : voter, école, s'exprimer. Devoirs : impôt, loi, défense. Voter est aussi un devoir moral.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Conflit de droits",
+          "statement": "Une église et un bar ont une sonorisation puissante ; un élève révise. Quels droits s'opposent ? Quelle solution ?",
+          "hint": "Culte, commerce, repos, éducation.",
+          "solution": "Liberté de culte, liberté d'entreprendre, droit au repos et à l'éducation. Solution : horaires et volume limités pour **tous** de la même façon, dialogue, puis mairie ou autorité si nécessaire.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "« Un citoyen qui ne connaît pas ses droits est un citoyen sans défense ; un citoyen qui oublie ses devoirs est un danger. » Commente.",
+          "hint": "Deux parties et un lien.",
+          "solution": "I. Connaître ses droits permet d'éviter les abus (exemple). II. Oublier ses devoirs détruit les droits des autres (exemple). III. L'éducation civique unit les deux. Conclusion personnelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La région, circonscription administrative",
+      "theme": "Décentralisation au Togo",
+      "summary": "Le gouverneur et l'État.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nDans la même ville, deux bureaux portent le mot *région* : celui du **gouverneur** et celui du **président du conseil régional**. Erreur ? Non : la région a **deux** identités.\n\n## 1. Double identité\n\n- **circonscription administrative** : l'État y agit par ses représentants (*déconcentration*)\n- **collectivité territoriale** : les habitants s'y gouvernent par des élus (*décentralisation*)\n\nCinq régions : **Savanes, Kara, Centrale, Plateaux, Maritime** ; le **Grand Lomé** a un statut particulier.\n\n## 2. Définition\n\nIci, la région est une **subdivision** du territoire qui regroupe plusieurs **préfectures**. Elle n'a pas de personnalité propre : elle est un morceau de l'administration de l'État.\n\n## 3. Organisation\n\n- le **gouverneur**, nommé en Conseil des ministres\n- le **secrétaire général**\n- les **services techniques** régionaux : santé, éducation, agriculture, travaux publics\n- la **conférence administrative régionale**, qui réunit les responsables\n\n## 4. Les attributions du gouverneur\n\nReprésenter le gouvernement ; **coordonner** les services ; veiller à l'**ordre public** ; contrôler l'application des décisions ; gérer les crises.\n\n## 5. Son rôle dans la décentralisation\n\n- suivre les délibérations du conseil régional\n- **contrôle de légalité** : si un acte lui paraît illégal, il saisit le **juge administratif**\n- accompagner les projets locaux\n\nIl ne décide pas **à la place** des élus.\n\n## À retenir\n\n- Gouverneur : nommé, représente l'État.\n- Contrôler la légalité n'est pas commander.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) Le gouverneur est élu. b) La région regroupe des préfectures. c) Le gouverneur coordonne les services de l'État. d) Il vote le budget du conseil régional.",
+          "hint": "Deux fausses.",
+          "solution": "a) Faux : nommé ; b) vrai ; c) vrai ; d) faux : le conseil régional vote son budget.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Situation",
+          "statement": "Une épidémie touche trois préfectures. Que fait le gouverneur ? Que peut faire le conseil régional ?",
+          "hint": "Coordonner, appuyer.",
+          "solution": "Le gouverneur coordonne santé, sécurité et information, applique les mesures du gouvernement. Le conseil régional appuie : moyens, sensibilisation, soutien aux hôpitaux régionaux, dans ses compétences.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "« Il y a trop de chefs dans la région. » Réponds en quinze lignes en montrant le rôle de chacun et un risque réel.",
+          "hint": "Complémentarité, conflit.",
+          "solution": "Le gouverneur garantit l'unité et la loi ; le conseil régional exprime les besoins des habitants. Ensemble, ils évitent l'éloignement et l'arbitraire. Risque : confusion, rivalité, dépenses en double ; remède : compétences claires et réunions communes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La région, collectivité territoriale, et le DAGL",
+      "theme": "Décentralisation au Togo",
+      "summary": "Des élus pour développer.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nLe 29 avril **2024**, pour la première fois, les Togolais élisent des **conseillers régionaux**. À quoi servent-ils ?\n\n## 1. Définition\n\nCollectivité dotée de la **personnalité morale** et de l'**autonomie financière**, administrée par un conseil **élu**. Elle couvre plusieurs communes, mais n'est pas leur supérieure : **pas de tutelle** d'une collectivité sur une autre.\n\n## 2. Organisation\n\n- **conseil régional** : il délibère et vote le budget ; conseillers élus pour six ans selon la loi de 2019\n- **bureau exécutif** : président, vice-président, rapporteur ; il prépare et exécute\n- **commissions** : affaires économiques, sociales, environnement…\n- **services** techniques\n\n## 3. Attributions\n\n- **aménagement** du territoire, programme de développement régional\n- développement **économique**, foires, tourisme\n- **formation** professionnelle, **lycées** et collèges, hôpitaux régionaux, **avec l'État**\n- transports, routes régionales, environnement\n\n## 4. Stratégies de développement\n\n1. **inventorier** les ressources\n2. adopter un **plan** régional\n3. associer population, **ressortissants**, diaspora\n4. nouer des **partenariats** : ONG, autres régions, coopération décentralisée\n5. **évaluer**\n\n## 5. Le District autonome du Grand Lomé (DAGL)\n\n- **définition** : entité particulière, mêlant décentralisation et déconcentration, où le pouvoir central garde une forte influence\n- **composition** : deux préfectures, **Golfe** et **Agoè-Nyivé**, et leurs **13 communes** (7 et 6)\n- **organes** : conseil du district (en partie élu, en partie nommé), **gouverneur** nommé, bureau\n- **domaines** : urbanisme, assainissement, déchets, transports, environnement\n\n**Pourquoi un statut spécial ?** Plus de deux millions d'habitants : une inondation ou un embouteillage ne s'arrête pas à la limite d'une commune.\n\n## À retenir\n\n- Conseil régional : élu, il décide pour le développement.\n- DAGL : deux préfectures, treize communes, un gouverneur.",
+      "exercises": [
+        {
+          "title": "Élu ou nommé ?",
+          "statement": "Gouverneur de région, conseiller régional, président du conseil régional, gouverneur du DAGL.",
+          "hint": "Deux et deux.",
+          "solution": "Nommés : les deux gouverneurs. Élus : le conseiller régional (par les citoyens), le président du conseil régional (par le conseil).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "À qui s'adresser ?",
+          "statement": "a) Réfection d'un lycée ; b) acte de naissance ; c) grand collecteur d'eau traversant quatre communes de Lomé ; d) sécurité d'une manifestation.",
+          "hint": "Région, commune, DAGL, État.",
+          "solution": "a) Région, avec l'État ; b) commune ; c) DAGL ; d) représentant de l'État (préfet, gouverneur).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan régional",
+          "statement": "Pour ta région, propose un mini-plan : trois ressources, deux faiblesses, trois actions, partenaires, indicateur.",
+          "hint": "Pars des ressources réelles.",
+          "solution": "On vérifie : ressources exactes (soja, tourisme, artisanat, élevage…) ; actions liées ; compétences respectées ; partenaires crédibles ; indicateur mesurable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Créer son entreprise au Togo",
+      "theme": "Genre et développement",
+      "summary": "Formalités et opportunités.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEfua vend du jus depuis deux ans. Un hôtel veut 200 bouteilles par semaine, mais exige une **facture**. Sans entreprise déclarée, elle perd le marché.\n\n## 1. Pourquoi se formaliser ?\n\nFactures, marchés publics, crédit bancaire, protection de la marque, sécurité ; en échange : **impôts**, comptabilité, règles.\n\n## 2. Personne physique ou morale\n\n- **entreprise individuelle** (personne **physique**) : simple, un seul propriétaire ; ses biens personnels sont engagés\n- **société** (personne **morale**) : SARL, SAS, SA, coopérative ; elle a sa propre existence ; responsabilité souvent limitée aux **apports**\n\n## 3. Les formalités\n\nGuichet unique : le **CFE**, Centre de formalités des entreprises, aussi en ligne.\n\n**Personne physique** : formulaire, pièce d'identité valide, photos, déclaration sur l'honneur, frais.\n\n**Personne morale** : en plus, **statuts**, identité des associés et du gérant, adresse du siège, capital déclaré.\n\n**Résultat** : carte unique avec numéros au registre du commerce et aux impôts. Délai annoncé : environ une journée pour un dossier complet ; frais de l'ordre de **25 000 à 30 000 F** selon la forme, d'après une étude de 2026 citant le CFE. **À vérifier** sur place : les tarifs changent.\n\nCertaines activités exigent en plus une **autorisation** (aliments, santé, transport).\n\n## 4. Les opportunités\n\n- **agricole** : soja, volaille, transformation\n- **artisanale** : mobilier, mode, cosmétiques naturels\n- **industrielle** : sous-traitance, emballage\n- **commerciale**, numérique, **touristique**\n\n**Appuis** : **FAIEJ**, **FNFI**, MIFA, incubateurs, chambres de métiers et de commerce.\n\n## 5. Avant de se lancer\n\nÉtude de marché, plan d'affaires, petite épreuve, **séparer** l'argent de l'entreprise et le sien.\n\n## À retenir\n\n- CFE : une seule porte.\n- Se déclarer ouvre des marchés, à condition de tenir ses comptes.",
+      "exercises": [
+        {
+          "title": "Physique ou morale ?",
+          "statement": "a) Efua seule ; b) SARL de trois amis ; c) coopérative de productrices de soja ; d) mécanicien à son compte.",
+          "hint": "Une personne ou une structure ?",
+          "solution": "Physique : a), d). Morale : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Décider",
+          "statement": "Efua doit-elle se déclarer ? Donne trois avantages, deux contraintes et ton conseil.",
+          "hint": "Le contrat de l'hôtel.",
+          "solution": "Avantages : factures, contrat, crédit. Contraintes : impôts, comptes à tenir. Conseil : oui, en entreprise individuelle d'abord ; vérifier aussi l'autorisation sanitaire pour les boissons.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dossier",
+          "statement": "Prépare le dossier d'une société de deux associés : objet, apports, partage des bénéfices, rôle de chacun, règle en cas de désaccord.",
+          "hint": "Prévoir la dispute avant qu'elle arrive.",
+          "solution": "On vérifie : objet clair ; apports en argent et en travail évalués ; partage écrit ; décisions importantes à deux ; sortie d'un associé prévue ; liste des pièces à fournir au CFE.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Genre et condition de la femme",
+      "theme": "Genre et développement",
+      "summary": "Comprendre pour corriger.",
+      "durationMinutes": 180,
+      "content": "## Pour commencer\n\nClasse : *porter un enfant, porter de l'eau*. L'un dépend du corps. L'autre, d'une habitude. Lequel peut changer ?\n\n## 1. Sexe et genre\n\n- **sexe** : différences **biologiques** entre l'homme et la femme\n- **genre** : rôles, comportements et attentes que la **société** attribue aux hommes et aux femmes ; ils varient selon les lieux et les époques\n\n## 2. Les vulnérabilités\n\n- **biologiques** : grossesse, accouchement, règles, plus grande exposition à certaines infections\n- **politiques** : moins de femmes élues ou cheffes\n- **culturelles** : mariage précoce, mutilations, veuvage douloureux, préférence pour les garçons\n- **socioéconomiques** : double journée, accès limité à la terre et au crédit, analphabétisme plus fréquent\n\nÊtre vulnérable ne signifie pas être **faible** : ce sont les conditions qui fragilisent.\n\n## 3. Les moyens\n\n- **égalité** des chances ; **équité** : donner à chacun selon ses besoins\n- non-discrimination ; **mixité**, **parité**\n- **complémentarité** dans la famille et le travail\n- **discrimination positive** : quotas, bourses, frais réduits\n- lois : **Code des personnes et de la famille** (2012, révisé en 2014 et 2022), code foncier de **2018**\n- éducation des garçons **comme** des filles\n\n## 4. Les impacts\n\n- **économie** : plus de travailleurs et d'entrepreneures\n- **social** : enfants mieux soignés, charges **partagées**\n- **politique** : décisions qui tiennent compte de tous\n- **culture** : traditions qui se transmettent sans blesser\n\nAu Togo, des femmes ont présidé l'Assemblée nationale et dirigé le gouvernement.\n\n## 5. Égalité ou équité ?\n\nTrois élèves regardent un match derrière un mur. Même caisse pour tous : le plus petit ne voit rien. Une caisse adaptée à chacun : tous voient. Voilà l'**équité**.\n\n## À retenir\n\n- Le sexe est donné, le genre s'apprend.\n- Promouvoir le genre ne se fait pas contre les hommes : tout le monde y gagne.",
+      "exercises": [
+        {
+          "title": "Sexe ou genre ?",
+          "statement": "a) Allaiter ; b) faire la cuisine ; c) muer à la puberté ; d) être chef de famille.",
+          "hint": "Corps ou société ?",
+          "solution": "Sexe : a), c). Genre : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Égalité ou équité ?",
+          "statement": "a) Même sujet d'examen pour tous. b) Bourse pour filles de zones rurales. c) Rampe pour un élève en fauteuil. d) Un vote par personne.",
+          "hint": "Pareil ou adapté ?",
+          "solution": "Égalité : a), d). Équité : b), c).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Débat",
+          "statement": "« La discrimination positive est injuste pour les garçons. » Discute en vingt lignes.",
+          "hint": "Point de départ, durée, limites.",
+          "solution": "Objection sérieuse : on peut écarter un candidat meilleur. Réponse : les points de départ sont inégaux ; la mesure corrige un retard. Conditions : provisoire, transparente, compétence exigée, évaluation. Conclusion personnelle et nuancée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Discrimination, injustice, ethnocentrisme",
+      "theme": "Droits humains",
+      "summary": "Quand on classe les êtres humains.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Ces gens-là sont tous pareils. » Remplace *ces gens-là* par ton propre groupe. Toujours d'accord ?\n\n## 1. La discrimination\n\nTraiter **moins bien** une personne à cause de son sexe, de son origine, de sa religion, d'un handicap, d'une maladie…\n\n**Droit atteint** : l'**égalité**. Article 1er de la Déclaration de 1948 : tous les êtres humains naissent libres et égaux.\n\n**Exemples** : refuser un logement à une veuve séropositive, un emploi à cause d'un nom.\n\n## 2. L'injustice\n\nSituation où l'on prive quelqu'un de ce qui lui est **dû** : procès truqué, salaire non versé, héritage volé.\n\n**Droits atteints** : procès équitable, propriété, travail.\n\n## 3. L'ethnocentrisme\n\nJuger les autres cultures d'après la **sienne**, tenue pour supérieure.\n\n- *degré faible* : moquerie ; *degré fort* : exclusion, **haine**, violence\n\n**Différence** : aimer sa culture est légitime ; mépriser celle des autres ne l'est pas.\n\n## 4. Le mécanisme\n\n> stéréotype → préjugé → discrimination → violence\n\nOn peut arrêter la chaîne à **chaque** étape.\n\n## 5. Que faire ?\n\n- vérifier ses idées toutes faites ; rencontrer\n- refuser de rire d'une blague qui humilie\n- soutenir la victime, témoigner\n- saisir l'école, la **CNDH**, la justice\n\n## À retenir\n\n- Ces problèmes attaquent la même chose : l'**égale dignité**.\n- Le contraire de l'ethnocentrisme n'est pas d'oublier sa culture, mais d'être curieux des autres.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) Un élève handicapé est refusé à l'école. b) Un ouvrier n'est pas payé. c) « Notre cuisine est civilisée, la leur est sale. »",
+          "hint": "Trois notions.",
+          "solution": "a) Discrimination ; b) injustice ; c) ethnocentrisme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Casser la chaîne",
+          "statement": "Pour chaque étape (stéréotype, préjugé, discrimination, violence), propose une action.",
+          "hint": "Pensée, jugement, acte.",
+          "solution": "Stéréotype : demander des preuves. Préjugé : rencontrer, travailler ensemble. Discrimination : rappeler la règle, signaler. Violence : protéger, alerter, justice.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Situation",
+          "statement": "Pour une élection de délégué, on dit : « Votez pour celui de chez nous. » Rédige ton intervention devant la classe.",
+          "hint": "Compétence, unité, respect.",
+          "solution": "On vérifie : ton calme ; rappel du rôle du délégué ; critères (sérieux, écoute, programme) ; refus du repli sans insulter ; proposition (présentation des candidats, vote secret).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Pauvreté, maltraitance, environnement, extrémisme",
+      "theme": "Droits humains",
+      "summary": "Quatre menaces sur la dignité.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Tu as le droit de voyager », dit-on à celui qui n'a pas de quoi manger. Que vaut un droit que l'on ne peut pas exercer ?\n\n## 1. La pauvreté\n\nManque de ressources pour vivre dignement. Selon les enquêtes, plus de quatre Togolais sur dix vivaient sous le seuil national en 2021.\n\n**Droits atteints** : alimentation, logement, santé, éducation, et parfois la justice elle-même. La pauvreté n'est pas une **faute** ; la combattre est une obligation de solidarité.\n\n## 2. La maltraitance\n\nViolences **physiques**, **psychologiques**, sexuelles, **négligence**, exploitation. Victimes : enfants, femmes, personnes âgées, domestiques, personnes handicapées, malades mentaux.\n\n**Droits atteints** : intégrité, dignité. *« C'est pour l'éduquer »* n'excuse pas les coups.\n\n**Aide** : **1011** pour les enfants, action sociale, police, centre de santé.\n\n## 3. La dégradation de l'environnement\n\nEau polluée, terres détruites : **santé**, **alimentation**, **vie** menacées. Les plus pauvres, et les générations futures, paient le plus.\n\n## 4. L'extrémisme violent\n\nIl nie le droit à la **vie**, à la liberté de **conscience**, à l'**éducation**. La réponse doit elle aussi respecter les droits : torturer un suspect, c'est renoncer à ce que l'on défend.\n\n## 5. Des droits liés\n\n> pauvreté → abandon scolaire → recrutement ou exploitation → violence → plus de pauvreté\n\nLes droits humains sont **universels**, **inaliénables** et **indivisibles**.\n\n## À retenir\n\n- Sans pain, la liberté est fragile ; sans liberté, le pain peut être confisqué.\n- Lutter contre la violence, oui ; par la violence illégale, non.",
+      "exercises": [
+        {
+          "title": "Quel droit ?",
+          "statement": "a) Enfant battu ; b) rivière empoisonnée ; c) école brûlée ; d) malade refusé faute d'argent.",
+          "hint": "Intégrité, santé, éducation, soins.",
+          "solution": "a) Intégrité et dignité ; b) santé, environnement sain ; c) éducation ; d) santé.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Agir",
+          "statement": "Ta voisine de 10 ans, domestique, porte des traces de coups. Que fais-tu ? Que ne fais-tu pas ?",
+          "hint": "Protéger sans la mettre en danger.",
+          "solution": "Faire : lui parler avec douceur, prévenir un adulte sûr, appeler le 1011 ou l'action sociale. Ne pas faire : affronter seul l'auteur, diffuser sa photo, promettre le secret, la juger.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédaction",
+          "statement": "« Les droits humains sont un luxe de pays riches. » Discute en une page.",
+          "hint": "Indivisibles.",
+          "solution": "I. L'argument : urgence de manger, moyens limités. II. La réponse : la liberté permet de dénoncer la faim et la corruption ; bien des droits coûtent peu (ne pas torturer, écouter). III. Les progrès peuvent être graduels, sans renoncer. Exemples.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les organisations de défense des droits humains",
+      "theme": "Droits humains",
+      "summary": "S'unir pour protéger.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn prisonnier inconnu reçoit deux mille lettres du monde entier. Quelques mois plus tard, il est libéré. Qui a écrit ?\n\n## 1. Des organisations variées\n\n- **institutions publiques** : **CNDH** au Togo ; Commission et Cour **africaines** des droits de l'homme et des peuples ; Conseil des droits de l'homme de l'**ONU**\n- **ONG internationales** : Amnesty International, FIDH, Human Rights Watch, **Croix-Rouge** (action humanitaire)\n- **associations nationales** : LTDH (Ligue togolaise des droits de l'homme), associations de femmes juristes (**WiLDAF**), de personnes handicapées, d'enfants\n\n## 2. Leurs buts\n\nFaire **connaître**, **respecter** et **progresser** les droits ; aider les victimes ; empêcher l'impunité.\n\n## 3. Leurs actions\n\n**Éduquer** ; **enquêter** et publier ; **alerter** ; assistance **juridique** ; plaidoyer pour de meilleures lois ; médiation ; visites de prisons.\n\n**Limites** : moyens, pressions, accès difficile, parfois manque de neutralité. Leurs rapports se lisent avec esprit critique, comme toute source.\n\n## 4. Développement et droits\n\nUne association qui creuse un **puits** défend le droit à l'eau ; celle qui ouvre une école, le droit à l'éducation. **Développer**, c'est réaliser des droits. En retour, sans droits, le développement profite à quelques-uns.\n\n## 5. S'engager\n\n**Bénéfices** : culture des droits, dialogue, prise de parole, rencontres, utilité.\n\n**Prudence** : vérifier que l'association est **déclarée**, connaître ses buts et l'usage de l'argent ; ne pas se laisser instrumentaliser.\n\n**Au lycée** : club des droits humains, journal, médiation, journée du **10 décembre**.\n\n## À retenir\n\n- Informer, enquêter, assister, plaider.\n- Un puits, une école, un procès équitable : trois manières de défendre des droits.",
+      "exercises": [
+        {
+          "title": "Classer",
+          "statement": "CNDH, Amnesty International, LTDH, Commission africaine des droits de l'homme.",
+          "hint": "Publique ou privée, nationale ou internationale ?",
+          "solution": "CNDH : publique nationale. Commission africaine : publique régionale. Amnesty : ONG internationale. LTDH : association nationale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Relier",
+          "statement": "Montre le droit défendu : a) forage ; b) alphabétisation ; c) vaccination ; d) avocat gratuit.",
+          "hint": "Un droit chacun.",
+          "solution": "a) Eau et santé ; b) éducation ; c) santé ; d) accès à la justice.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Créer un club",
+          "statement": "Rédige la charte et le programme trimestriel d'un club des droits humains dans ton lycée.",
+          "hint": "Buts, règles, trois activités.",
+          "solution": "On vérifie : buts clairs ; règles de respect, neutralité politique, parité ; activités réalistes (exposé, sketch, médiation) ; accord de l'administration ; bilan prévu.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

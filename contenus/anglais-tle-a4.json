@@ -1,0 +1,228 @@
+{
+  "course": {
+    "title": "Anglais Terminale A4",
+    "subjectCode": "ANG",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Leçons réservées à la Terminale A4, en plus du cours commun, construites sur le programme officiel d'anglais (2024) : 7 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Democracy in the USA (La démocratie américaine)",
+      "theme": "Governance",
+      "summary": "Lire, traduire, juger avec nuance.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **Congress**, **Senate**, **House of Representatives**, **Supreme Court**, **amendment**, **Electoral College** (grands électeurs), **ballot**, **campaign**, **lobby**\n- **federal**, **checks and balances**, **freedom of speech**, **majority / minority**\n\n## Read\n\n*The United States adopted its Constitution in 1787; it is still in force. Power is divided among three branches. The President leads the executive, Congress makes the laws and the Supreme Court can strike down a law that violates the Constitution. Each branch watches the others. The fifty states also have their own laws. The President is elected for four years and cannot be elected more than twice. He is not chosen directly: voters choose 538 electors, so a candidate can win more votes and still lose, as happened in 2000 and 2016. American democracy has inspired many nations. But it was born with slavery, and Black citizens in the South could not vote freely until 1965. Money weighs heavily on campaigns and political divisions are deep. A democracy is never finished.*\n\n## Discuss: strengths and weaknesses\n\n- **Strengths** : vieille Constitution, contre-pouvoirs, presse libre, États autonomes\n- **Weaknesses** : argent, polarisation, inégalités, système électoral discuté\n\n*On the one hand… On the other hand… / It is true that…, but…*\n\n## Translate\n\n- *is still in force* → *est toujours en vigueur* (et non *en force*)\n- *strike down a law* → *annuler une loi*\n- *watches the others* → *surveille les autres* : **modulation**, changer de point de vue si besoin.\n\n## Remember\n\n- three branches, checks and balances, 538 electors, two elected terms at most.",
+      "exercises": [
+        {
+          "title": "Who does what?",
+          "statement": "Match: Congress, the President, the Supreme Court / leads the executive, makes laws, checks that laws respect the Constitution.",
+          "hint": "Trois branches.",
+          "solution": "Congress: makes laws; the President: leads the executive; the Supreme Court: checks the laws.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) How can a candidate win more votes and still lose? b) Why is 1965 important? c) Explain \"A democracy is never finished.\"",
+          "hint": "Electors, voting rights.",
+          "solution": "a) Because electors, not voters directly, choose the President. b) The Voting Rights Act allowed Black citizens in the South to vote freely. c) It must always be corrected and defended.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Translate",
+          "statement": "*Each branch watches the others. Money weighs heavily on campaigns, but the press remains free to criticize.*",
+          "hint": "branch : pouvoir.",
+          "solution": "Chaque pouvoir surveille les autres. L'argent pèse lourd dans les campagnes, mais la presse reste libre de critiquer.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Global warming (Le réchauffement climatique)",
+      "theme": "The environment",
+      "summary": "Conseiller ; discours formel.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **greenhouse effect / gases**, **carbon dioxide**, **fossil fuels**, **drought** (sécheresse), **flooding**, **sea level**, **heatwave** (canicule), **ozone layer**, **renewable**\n- to **warm**, to **rise** (monter, intransitif) / to **raise** (élever), to **melt**, to **trap heat**\n\n**Attention** : le trou dans la couche d'ozone et le réchauffement sont deux problèmes **différents**.\n\n## Grammar: had better, should, would\n\n- *We **had better plant** trees now.* : conseil pressant, verbe nu\n- *We **should** save energy.*\n- *If I were the mayor, I **would** ban plastic bags.*\n\n## Read\n\n*The Earth has warmed by about 1.1 degrees since the nineteenth century. One degree sounds small, but in the human body it is the difference between health and fever. When we burn oil, coal and gas, or cut down forests, greenhouse gases build up and trap heat like a blanket. Rains come late, then all at once. On the Togolese coast, the sea swallows houses. Africa produces only a small part of these gases, yet it pays a high price. Rich countries must cut their emissions first and help others adapt. We can act too: solar energy, trees, better stoves, drought-resistant seeds.*\n\n## Describe effects orally\n\n***As a result of** warming, … / This **leads to** … / Consequently, …*\n\n## Write: a formal speech\n\n**Title, greetings, message, closing.**\n\n*Honourable guests, ladies and gentlemen, / It is an honour for me to address you on… / Let me begin with a figure. / I therefore call on you to… / Thank you for your kind attention.*\n\n## Remember\n\n- had better + verbe nu ; rise, rose, risen.",
+      "exercises": [
+        {
+          "title": "Had better",
+          "statement": "Give advice: a) The river is rising. (leave the house) b) The forest is dying. (not / cut trees) c) There is no rain. (save water)",
+          "hint": "had better (not).",
+          "solution": "a) You had better leave the house. b) You had better not cut trees. c) We had better save water.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rise or raise?",
+          "statement": "a) The sea level is … b) The government will … taxes on fuel. c) Temperatures have … by one degree.",
+          "hint": "Avec ou sans complément d'objet.",
+          "solution": "a) rising; b) raise; c) risen.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Speech",
+          "statement": "You are invited to speak on tree planting day. Write a formal speech (20 lines) on protecting the environment.",
+          "hint": "Quatre parties, un chiffre, trois appels.",
+          "solution": "Vérifie : salutations ; chiffre daté ; causes et effets locaux ; *had better / should* ; appel ; clôture. Respecter les croyances des villageois tout en proposant des actes efficaces.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "E-commerce (Le commerce en ligne)",
+      "theme": "Science and technology",
+      "summary": "Avantages, inconvénients, publicité.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **online shop**, **purchase** (achat), **cart / basket** (panier), **delivery** (livraison), **payment on delivery**, **mobile money**, **refund** (remboursement), **review** (avis), **stock**, **warranty** (garantie)\n- to **order** (commander), to **ship**, to **pay by card**, to **return**\n\n## Read\n\n*Two years ago, Mensah sold shoes from a table by the road. Now his shop is a page on his phone. He posts pictures at night, takes orders in the morning and sends them by motorbike. His customers live in Lomé, Kara and even Cotonou. He pays no rent, yet he has new worries: false orders, late deliveries and buyers who say the red looked redder on the screen. \"Online, trust is your only shop window,\" he says. He shows the real price, answers within an hour and accepts returns within three days. For buyers, the rules are simple: read the reviews, distrust miracles and prefer to pay on delivery.*\n\n## Debate\n\n- **advantages** : temps, choix, clients lointains, petits frais\n- **drawbacks** : arnaques, livraison, produit non vu, magasins fermés, internet nécessaire\n\n*The main advantage is that… / The drawback is that…*\n\n## Write: an advert\n\n1. **slogan** ; 2. **product** : matière, taille, couleur ; 3. **benefit** ; 4. **price** ; 5. **how to order**.\n\n*Tired of hot feet? Try SAVANE, sandals made in Kpalimé from real leather. Light as a leaf, strong as a baobab. 6,500 F, delivered to your door. Message us today!*\n\n**Honnêteté** : une publicité mensongère est interdite par la loi.\n\n## Remember\n\n- to order, to deliver, to refund ; pay **on** delivery.",
+      "exercises": [
+        {
+          "title": "Matching",
+          "statement": "Match: refund, delivery, review, cart / opinion of a customer, list of things you want to buy, money given back, bringing goods to your home.",
+          "hint": "Vocabulaire.",
+          "solution": "refund: money given back; delivery: bringing goods; review: opinion; cart: list of things to buy.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What are Mensah's \"new worries\"? b) Explain: \"Trust is your only shop window.\" c) Give the three rules for buyers.",
+          "hint": "Vitrine.",
+          "solution": "a) False orders, late deliveries, disappointed buyers. b) Online, customers cannot see the shop, so they judge the seller by his honesty. c) Read reviews, distrust miracles, prefer payment on delivery.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Advert",
+          "statement": "Write an advert (60-80 words) for a local product sold online.",
+          "hint": "Slogan et informations vraies.",
+          "solution": "Vérifie : slogan avec image ou rythme ; bénéfice pour le client ; prix, livraison, contact ; impératifs ; aucune promesse impossible (*cures all diseases*).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "E-learning (Étudier en ligne)",
+      "theme": "Science and technology",
+      "summary": "No sooner… than ; le CV.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **synchronous learning** (en direct), **asynchronous learning** (en différé), **screen sharing**, **screenshot**, **bundle** (forfait), **database**, **forum**, **certificate**, **webinar**\n- to **upload / download**, to **register / enrol**, to **attend a class** (assister à)\n\n**Attention** : *to attend* = assister à ; *to assist* = aider.\n\n## Grammar: no sooner … than, hardly … when\n\nÀ peine… que. En tête : **inversion**.\n\n- ***No sooner had** the lesson started **than** the power went off.*\n- ***Hardly had** I registered **when** I received the link.*\n\n**had + sujet + participe passé**, puis **prétérit**.\n\n## Read\n\n*Rose lives eighty kilometres from the nearest university. She is studying accounting on a second-hand phone. The videos are asynchronous: she downloads them at night, when data is cheaper, and listens while she shells peas. On Saturdays she attends a live class. E-learning gives her freedom, but it demands discipline. Nobody knows if she sleeps. Many students register; far fewer finish. Her secret is a group of five who call one another every evening. \"The course is online,\" she says, \"but courage comes from people.\"*\n\n## Write: a CV\n\n- **Personal details** : name, phone, e-mail (date de naissance si demandée)\n- **Profile** : une phrase\n- **Education** : du plus **récent** au plus ancien\n- **Experience**, même bénévole\n- **Skills** : languages, computer\n- **Interests**, **Referees**\n\nPas de mensonge, pas de faute, une page.\n\n## Remember\n\n- No sooner… **than** ; Hardly… **when**.",
+      "exercises": [
+        {
+          "title": "Than or when?",
+          "statement": "a) No sooner had he logged in … the teacher began. b) Hardly had she downloaded the file … the phone died.",
+          "hint": "Deux couples.",
+          "solution": "a) than; b) when.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rephrase",
+          "statement": "a) As soon as I opened the link, the video started. (No sooner) b) As soon as the class ended, we took the test. (Hardly)",
+          "hint": "had + sujet + pp.",
+          "solution": "a) No sooner had I opened the link than the video started. b) Hardly had the class ended when we took the test.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "CV",
+          "statement": "Write your CV to apply for an online scholarship.",
+          "hint": "Du récent à l'ancien, résultats concrets.",
+          "solution": "Vérifie : rubriques ; ordre inverse ; une expérience scolaire ou associative avec un chiffre ; niveau de langue honnête ; e-mail sérieux ; une page.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Respect of State property (Le respect des biens publics)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Compte rendu et résumé.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **public property / State property**, **facilities** (équipements), **streetlight**, **bench**, **maintenance**, **vandalism**, **embezzlement** (détournement), **accountable** (responsable, qui rend compte)\n- to **damage**, to **waste**, to **repair**, to **take care of**, to **belong to**\n\n## Read\n\n*A new streetlight was installed in our street in March. In May, its battery was stolen. In June, a motorbike hit a child in the dark. The thief had sold the battery for 10,000 francs; how much did it cost all of us? People say: \"It belongs to the State,\" as if that meant \"It belongs to nobody.\" But the State is a purse that we all fill. Breaking a desk is tearing up our parents' money. Those who manage public goods have an even greater duty: an official who uses a public car for his farm steals fuel from an ambulance. Before touching a public good, ask yourself: would I do this in my mother's house?*\n\n## Grammar: the passive (revision)\n\n*was installed, was stolen, has been repaired, must be protected.*\n\n## Oral report\n\n*Last Friday, I attended a conference on… The speaker, Mr…, explained that… He insisted on… He gave the example of… In the end, he recommended…* \n\nDiscours **rapporté**, ordre des idées, aucune opinion personnelle avant la fin.\n\n## Oral summary: taking notes\n\nAbréviations (*gov., bc, →, ≠*), mots clés, un titre par idée. Puis reformuler **sans lire**.\n\n## Remember\n\n- belong **to** ; insist **on** ; take care **of**.",
+      "exercises": [
+        {
+          "title": "Meaning",
+          "statement": "Match: vandalism, embezzlement, maintenance, accountable / regular repair, stealing money you manage, destroying on purpose, having to explain your acts.",
+          "hint": "Vocabulaire.",
+          "solution": "vandalism: destroying on purpose; embezzlement: stealing money you manage; maintenance: regular repair; accountable: having to explain.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Passive",
+          "statement": "a) Somebody stole the battery. b) They have repaired the pump. c) We must protect the library.",
+          "hint": "was / has been / must be.",
+          "solution": "a) The battery was stolen. b) The pump has been repaired. c) The library must be protected.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Report",
+          "statement": "Write the report of a talk given at your school on respect of public property (15 lines).",
+          "hint": "Rapporter, non inventer des opinions.",
+          "solution": "Vérifie : date, lieu, orateur, thème ; trois idées rapportées avec *explained that, insisted on, recommended* ; concordance ; phrase finale d'appréciation séparée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Land issues (Les problèmes fonciers)",
+      "theme": "Social injustice",
+      "summary": "Voix passive et lettre administrative.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **land title / deed**, **plot** (parcelle), **boundary** (limite), **landowner**, **tenant** (locataire), **surveyor** (géomètre), **heir**, **court**, **witness**, **trial** (procès)\n- to **claim**, to **evict**, to **inherit**, to **deprive of**, to **sell twice**\n\n## Grammar: the passive, all tenses\n\n- présent : *Women **are denied** land.* ; en cours : *A plot **is being sold**.*\n- prétérit : *She **was evicted**.* ; present perfect : *The land **has been divided**.*\n- modal : *The title **must be registered**.*\n- **deux compléments** : *They gave **her** nothing.* → ***She was given** nothing.*\n\n## Read\n\n*\"This is Father's land, and Father's land goes to sons.\" Mawuena had heard this sentence all her life. When her father died, the plot was sold in one week. She was not informed. She was offered a goat. In many villages, women grow most of the food, yet few of them hold a title in their own name. Without a title, they are refused loans; without loans, they cannot buy seeds. An association helped Mawuena write to the authorities. The sale was suspended and the family was invited to a mediation. \"I did not want war,\" she says. \"I wanted my name on a piece of paper.\"*\n\n## Role play: brother and sister\n\n*Brother: You are married. What do you need land for?*\n*Sister: For the same reason as you: to live.*\n*Brother: Our custom is clear.*\n*Sister: So is the law. Let us ask the elders and the land office together.*\n\n## Write: an administrative letter\n\n*The President of the NGO \"…\" to the Minister of Justice / Subject: Injustice against women in land matters / Dear Minister, / I have the honour to draw your attention to… / Every year, … / We respectfully request that… / Yours faithfully,*\n\n## A skit\n\ndécor, personnages, didascalies (*in brackets*), conflit, solution.\n\n## Remember\n\n- She was given / refused / offered… : le passif met la **victime** en sujet.",
+      "exercises": [
+        {
+          "title": "Passive",
+          "statement": "a) They refused her a loan. (She…) b) They are selling the plot. (The plot…) c) They have divided the land. (The land…)",
+          "hint": "Garde le temps.",
+          "solution": "a) She was refused a loan. b) The plot is being sold. c) The land has been divided.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) What was Mawuena offered instead of land? b) What is the link between land titles and loans? c) What did she really want?",
+          "hint": "Relis.",
+          "solution": "a) A goat. b) Without a title, women are refused loans, so they cannot invest. c) Her name on a title, recognition, not a war.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Letter",
+          "statement": "As the head of an NGO, write to the Minister of Justice about injustice against women in land matters.",
+          "hint": "Objet, faits, demandes.",
+          "solution": "Vérifie : forme administrative ; faits généraux au passif ; deux demandes précises (information dans les villages, aide juridique) ; ton respectueux et ferme.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "The value of traditional arts in Togo (L'art traditionnel)",
+      "theme": "Cultural values",
+      "summary": "If clauses et exposé.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **carving**, **sculptor**, **weaver** (tisserand), **potter**, **blacksmith** (forgeron), **mask**, **loom** (métier à tisser), **pattern** (motif), **clay** (argile), **bead**\n- **skill**, **meaning**, **identity**, **heritage**, to **hand down**, to **die out** (s'éteindre)\n\n## Grammar: if clauses, three types\n\n- **1** réel : *If we **buy** local art, craftsmen **will earn** a living.*\n- **2** imaginaire : *If schools **taught** weaving, young people **would value** it.*\n- **3** passé irréel : *If our elders **had written** everything down, we **would have lost** less.*\n- **unless** = if… not : *Unless we act, this skill will die out.*\n\nJamais *will* ni *would* juste après *if*.\n\n## Read\n\n*In Assahoun and Kpalimé, looms still sing. A weaver can read a cloth as we read a page: this pattern means unity, that one warns against pride. In the north, women potters build jars without a wheel, turning around the clay as if they were dancing. These objects are not only beautiful; they carry memory. Yet a plastic bucket costs less than a jar, and a printed copy less than a real kente. If we see art only as a souvenir, it will become one. If designers, schools and museums work with craftsmen, old forms can enter new houses, new clothes and new screens.*\n\n## Presenting your research\n\nintroduction, sources, trois parties, objet montré, conclusion, questions. *This object comes from… It is made of… It is used for… It symbolizes…*\n\n## Translate\n\n*to die out* → *s'éteindre* ; *hand down* → *transmettre* ; *as if they were dancing* → *comme si elles dansaient*.\n\n## Remember\n\n- if + présent / will ; if + prétérit / would ; if + had pp / would have pp.",
+      "exercises": [
+        {
+          "title": "If clauses",
+          "statement": "a) If tourists (come), potters will sell more. b) If I (be) a designer, I would use kente. c) If they had protected the masks, they (not disappear).",
+          "hint": "Trois types.",
+          "solution": "a) come; b) were; c) would not have disappeared.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Unless",
+          "statement": "Rephrase with *unless*: a) If we don't train young people, weaving will die out. b) If you don't ask permission, you can't take pictures.",
+          "hint": "Supprime la négation.",
+          "solution": "a) Unless we train young people, weaving will die out. b) Unless you ask permission, you can't take pictures.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Exposé",
+          "statement": "Choose a traditional object. Present it in 15-20 lines: origin, materials, making, use, meaning, future.",
+          "hint": "Interroge un artisan.",
+          "solution": "Vérifie : informations recueillies et source citée ; vocabulaire précis ; passif (*is carved, was used*) ; une phrase avec *if* sur l'avenir ; respect si l'objet est sacré.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

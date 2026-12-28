@@ -1,0 +1,165 @@
+{
+  "course": {
+    "title": "Anglais Terminale",
+    "subjectCode": "ANG",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale (séries A4, C et D), construit sur le programme officiel d'anglais (2024) : 5 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Different political regimes (Les régimes politiques)",
+      "theme": "Governance",
+      "summary": "Comparer les forces et les limites.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **presidential / parliamentary regime**, **constitutional monarchy**, **military regime** (régime militaire), **one-party state**\n- **executive, legislative, judiciary** ; **separation of powers** ; **checks and balances** (contre-pouvoirs)\n- **head of state**, **head of government**, **term of office** (mandat), **to be elected**, **to resign** (démissionner), **vote of no confidence** (motion de censure)\n\n## Read\n\n*There is no perfect regime, but there are different ways of sharing power. In a presidential regime, like the United States, citizens choose the president, who leads the government and cannot be dismissed by Congress for political reasons alone. In a parliamentary regime, the government comes from parliament and must keep its trust: a vote of no confidence can bring it down. This makes change easier, but governments may fall often. Military regimes promise order; they usually take away freedom first. In a one-party state, decisions are fast because nobody can disagree. Whatever the regime, three questions reveal its health. Can citizens criticize it? Do judges obey the law or the leader? And can power change hands peacefully?*\n\n## Strengths and limits\n\n- **Presidential** : exécutif stable / risque de concentration du pouvoir, blocage avec le parlement\n- **Parliamentary** : contrôle du gouvernement / instabilité possible\n- **Monarchy (constitutional)** : symbole d'unité / chef d'État non élu\n\nDepuis la Constitution de **2024**, le Togo a adopté un régime parlementaire. Cette réforme a été débattue et contestée ; en classe, on la **décrit** sans faire campagne.\n\n## Debate: a round table\n\n*moderator, speakers, audience* — *As far as I am concerned… / You have a point, but… / Could you give an example? / Let me finish, please.*\n\n## Summary: method\n\nLis deux fois ; note un mot clé par phrase ; relie avec *whereas, however, therefore* ; un tiers du texte.\n\n## Remember\n\n- whereas = alors que ; whatever = quel que soit.",
+      "exercises": [
+        {
+          "title": "Find the word",
+          "statement": "a) The period during which a president governs. b) To leave office voluntarily. c) A vote that brings down a government. d) The power that judges.",
+          "hint": "Vocabulaire.",
+          "solution": "a) term of office; b) to resign; c) a vote of no confidence; d) the judiciary.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compare",
+          "statement": "Write three sentences with *whereas* to compare a presidential and a parliamentary regime.",
+          "hint": "Qui choisit ? Qui peut renverser ? Stabilité ?",
+          "solution": "Exemple : *In a presidential regime, citizens elect the head of the executive, whereas in a parliamentary regime the government comes from parliament. Congress cannot easily dismiss the president, whereas a parliament can vote no confidence. The first is more stable, whereas the second is easier to control.*",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Summary",
+          "statement": "Summarize the passage in about 60 words.",
+          "hint": "Idée, trois régimes, critère final.",
+          "solution": "Exemple : *No regime is perfect. In presidential regimes, a stable president leads the executive, whereas parliamentary governments depend on parliament's trust. Military regimes and one-party states offer order or speed but reduce freedom. A healthy regime allows criticism, has independent judges and lets power change hands peacefully.*",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Women's roles in entrepreneurship (Les femmes entrepreneures)",
+      "theme": "Gender equity",
+      "summary": "Interview et article de journal.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **entrepreneur**, **business**, **start-up**, **loan** (prêt), **collateral** (garantie), **savings** (épargne), **profit / loss**, **customer**, **market**, **income**\n- to **run a business** (gérer), to **invest**, to **hire**, to **expand**, to **overcome** (surmonter)\n\n## Read\n\n*In Lomé's great market, women once built a small empire with wax cloth. They were nicknamed the Nana Benz because of the cars they drove. Today's businesswomen sell cloth, but also solar lamps, cosmetics and applications. Adjo makes juice from local fruit. She started with 15,000 francs from a savings group. \"The bank asked for a land title. I had only my hands,\" she recalls. Three years later, she employs nine people and buys from forty farmers. When a woman earns, she often spends her money on food, health and school fees, so the whole community gains. However, double workdays, small loans and prejudice still slow women down.*\n\n## Interview: the question forms\n\n- **Wh-** : *What made you start? How did you find the money?*\n- **Yes/No** : *Did your family support you?*\n- **suivi** : *Could you tell me more about…?*\n- fin : *Is there anything you would like to add? Thank you for your time.*\n\n## Write: a newspaper article\n\n- **Headline** : *From 15,000 Francs to Nine Jobs*\n- **Lead** : who, what, where, when, en deux phrases\n- **Body** : histoire, chiffres, **citation** entre guillemets\n- **Ending** : ouverture\n\n## Remember\n\n- to **make somebody do** (sans *to*) : *What made you start?*",
+      "exercises": [
+        {
+          "title": "Ask the question",
+          "statement": "Find the question: a) … ? — I started in 2021. b) … ? — Because I needed an income. c) … ? — Nine people work for me.",
+          "hint": "When, why, how many.",
+          "solution": "a) When did you start? b) Why did you start (your business)? c) How many people work for you?",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) Why did the bank refuse Adjo? b) How does the community benefit? c) Give two obstacles.",
+          "hint": "Garantie, dépenses, fin du texte.",
+          "solution": "a) She had no land title (no collateral). b) Jobs, purchases from farmers, money spent on food, health and school. c) Small loans, prejudice, double workdays.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Article",
+          "statement": "Write an article (20 lines) on a woman entrepreneur of your area, real (with her consent) or imagined.",
+          "hint": "Titre, attaque, citation, chiffres.",
+          "solution": "Vérifie : titre au présent ou sans verbe ; cinq W dans les premières lignes ; une citation ; chiffres plausibles ; pas de flatterie vide ; fin ouverte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Farming in modern society (L'agriculture aujourd'hui)",
+      "theme": "The environment",
+      "summary": "Tradition, machines, pesticides.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **hoe** (houe), **cutlass** (coupe-coupe), **plough** (charrue), **tractor**, **irrigation**, **seeds**, **inputs** (intrants), **yield** (rendement), **crop**, **harvest**\n- **fertilizer**, **manure** (fumier), **pesticide**, **weedkiller** (herbicide), **organic farming** (agriculture bio), **soil**\n\n## Comparing two worlds\n\n- **Traditional** : hoe, family labour, manure, rain ; faible rendement, peu de pollution\n- **Modern** : tractor, improved seeds, fertilizer, irrigation ; rendement élevé, coût, risques\n\n*Modern farming produces **more** food, **whereas** traditional farming is **less** harmful to the soil.* / ***The more** chemicals you use, **the poorer** the soil becomes.*\n\n## Read\n\n*Pesticides kill insects that eat crops. They have saved many harvests. But they do not read labels: they also kill bees, fish and useful worms. In some villages, farmers spray without gloves or masks, against the wind, then keep drinking water in the empty bottles. Headaches and skin problems follow; heavy exposure can cause serious diseases. Insects, meanwhile, become resistant, so farmers use more. There are other ways: rotating crops, mixing plants, using natural enemies and neem extracts. Modern farming is not the farming that uses the most chemicals. It is the one that uses the most knowledge.*\n\n## Translate\n\n- *They do not read labels* → *Ils ne lisent pas les étiquettes* (image : ils ne font pas de tri).\n- *Farmers spray against the wind.* → *Les agriculteurs pulvérisent contre le vent.*\n\n## Write: to the Minister\n\n*Dear Minister, / **Promotion of organic farming** / I have the honour to… / We would like to suggest that… / Yours faithfully*\n\nDemandes : formation, compost, label, marchés.\n\n## Remember\n\n- the more… the more / the poorer ; whereas.",
+      "exercises": [
+        {
+          "title": "Traditional or modern?",
+          "statement": "Hoe, tractor, manure, chemical fertilizer, irrigation pump, family labour.",
+          "hint": "Deux listes.",
+          "solution": "Traditional: hoe, manure, family labour. Modern: tractor, chemical fertilizer, irrigation pump.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) Give one advantage and two dangers of pesticides. b) Name two mistakes made by farmers. c) What are the alternatives?",
+          "hint": "Relis dans l'ordre.",
+          "solution": "a) They save harvests; they kill useful animals and make people ill. b) Spraying without protection, reusing bottles for water. c) Crop rotation, mixed crops, natural enemies, neem.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Translate",
+          "statement": "« Plus on utilise de pesticides, plus les insectes deviennent résistants. L'agriculture bio respecte le sol, mais elle demande davantage de travail. »",
+          "hint": "The more… the more…",
+          "solution": "The more pesticides we use, the more resistant insects become. Organic farming respects the soil, but it requires more work.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Patriotic acts (Les actes patriotiques)",
+      "theme": "Citizenship and patriotism",
+      "summary": "Comprendre et écrire une lettre de motivation.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **patriot**, **sacrifice**, **loyalty**, **to defend**, **to be willing to** (être prêt à), **taxpayer** (contribuable), **community service**, **to donate blood** (donner son sang), **whistleblower** (lanceur d'alerte)\n- **job offer**, **applicant** (candidat), **experience**, **skills**, **reliable** (fiable)\n\n## Read\n\n*People often imagine a patriot with a weapon. Yet most patriotic acts make no noise. A nurse who refuses a bribe at three in the morning is a patriot. So is the pupil who picks up a plastic bag, the trader who pays taxes, the driver who stops at a red light when nobody is there. Patriotism is not shouting that our country is the best; it is working so that it becomes better. A true patriot may even criticize his country, as a mother corrects a child she loves. What he never does is sell it, steal from it or teach others to hate.*\n\n## Group discussion\n\n*I would say that… / What do you mean by…? / Exactly! / I'm not so sure. / So we all agree that…*\n\n## Write: a cover letter\n\n*Lomé, 12 January 2027*\n*The Director, National Volunteering Agency*\n*Dear Sir or Madam,*\n*I am writing to apply for the position of community volunteer advertised in…*\n*I am a final-year student at… In 2026, I organized… This experience taught me to…*\n*I am reliable, … and willing to work in any region.*\n*I would be glad to discuss my application. Please find enclosed my CV.*\n*Yours faithfully,*\n\n**Trois paragraphes** : le poste ; moi (preuves) ; la suite.\n\n## Remember\n\n- to apply **for** a job ; to be willing **to**.\n- Prouve : un fait vaut mieux que trois adjectifs.",
+      "exercises": [
+        {
+          "title": "Patriotic or not?",
+          "statement": "Classify: donating blood, dodging taxes, voting, destroying a school desk, helping flood victims.",
+          "hint": "Utile au pays ?",
+          "solution": "Patriotic: donating blood, voting, helping flood victims. Not patriotic: dodging taxes, destroying a desk.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "General idea and translation",
+          "statement": "a) Give the general idea of the passage in one sentence. b) Translate: *Patriotism is not shouting that our country is the best; it is working so that it becomes better.*",
+          "hint": "Discret, quotidien.",
+          "solution": "a) Patriotism lies in honest, everyday acts rather than in loud words. b) Le patriotisme, ce n'est pas crier que notre pays est le meilleur, c'est travailler pour qu'il devienne meilleur.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Cover letter",
+          "statement": "An association is recruiting young people to teach citizens how to protect public property. Write your cover letter.",
+          "hint": "Trois paragraphes, une preuve.",
+          "solution": "Vérifie : forme ; poste cité ; un fait précis (*I led a team of ten pupils to repaint our library*) ; qualités liées au poste ; disponibilité ; *Yours faithfully* ; aucune contraction.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Violent extremism (L'extrémisme violent)",
+      "theme": "Cultural values vs extremism",
+      "summary": "Rapporter, décrire, argumenter.",
+      "durationMinutes": 240,
+      "content": "## Vocabulary\n\n- **violent extremism**, **terrorist group**, **attack**, **hostage** (otage), **recruit**, **propaganda**, **hatred** (haine), **tolerance**, **border**, **displaced people** (déplacés)\n- to **radicalize**, to **threaten**, to **flee** (fuir), to **join**, to **prevent**, to **report**\n\n## Read\n\n*Bintou, 17, left her village in the Sahel at night. \"The men came on motorbikes,\" she said. \"They burned the school because it taught girls.\" Extremists use religion or politics as a mask, but most of their victims in Africa are ordinary believers. They recruit young people who feel forgotten: some want money, others revenge or a place in the world. A video, a promise and a new \"brother\" are sometimes enough. Soldiers can protect a village; they cannot give it a future alone. Schools, jobs, fair justice and dialogue between religions close the door to recruiters. In a new classroom, Bintou has written on her notebook: \"I will be a teacher.\"*\n\n## Grammar: reporting\n\n- *\"The men **came** at night.\"* → *She said that the men **had come** at night.*\n- *\"Do not **leave**!\"* → *They ordered them **not to leave**.*\n- *\"Will you come back?\"* → *He asked her **if she would** come back.*\n\n## Describe an act\n\nplace, time, victims, reaction. Ton sobre : pas de détail cruel, pas d'admiration, pas d'accusation d'un peuple ou d'une religion.\n\n## Write: an argumentative text\n\n1. définir ; 2. dangers pour les **vies**, l'**école**, l'**économie**, l'**unité** ; 3. comment prévenir ; 4. appel.\n\n## If you are worried\n\nUn ami change, reçoit de l'argent d'inconnus, parle de haine : préviens un **adulte** de confiance ou les autorités.\n\n## Remember\n\n- said that + past perfect ; ordered … (not) to.\n- Extremism has no religion.",
+      "exercises": [
+        {
+          "title": "Reported speech",
+          "statement": "a) \"They burned the school,\" she said. b) \"Do not go to the market!\" the chief told us. c) \"Are you afraid?\" he asked her.",
+          "hint": "had + pp ; not to ; if.",
+          "solution": "a) She said that they had burned the school. b) The chief told us not to go to the market. c) He asked her if she was afraid.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Questions",
+          "statement": "a) Why was the school burned? b) Why do some young people join these groups? c) What can prevent extremism besides soldiers?",
+          "hint": "Trois passages.",
+          "solution": "a) Because it taught girls. b) They feel forgotten, want money, revenge or a place in the world. c) Schools, jobs, fair justice, dialogue between religions.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argue",
+          "statement": "Write an argumentative text (20 lines) on the dangers of violent extremism and ways to prevent it.",
+          "hint": "Quatre dangers, deux moyens.",
+          "solution": "Vérifie : définition ; dangers illustrés ; distinction entre croyants et extrémistes ; prévention par l'école, l'emploi, le dialogue, la vigilance en ligne ; connecteurs variés ; ton digne.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
