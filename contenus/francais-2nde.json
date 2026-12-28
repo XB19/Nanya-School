@@ -1,0 +1,723 @@
+{
+  "course": {
+    "title": "Français 2nde",
+    "subjectCode": "FR",
+    "levelCode": "2ND",
+    "description": "Cours complet de 2nde, commun aux séries A4 et CD, construit sur le programme officiel de français (2023-2024) : 23 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "L'homme et son environnement",
+      "theme": "L'homme et son environnement",
+      "summary": "Milieu physique, milieu social : le thème et ses mots.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> La lagune sentait le plastique brûlé. Pourtant, chaque soir, les voisins s'y asseyaient ensemble pour partager le poisson et les nouvelles.\n\nCombien d'« environnements » vois-tu dans ces deux phrases ?\n\n## 1. Deux environnements\n\n- **physique** : sol, eau, air, plantes, animaux, climat, constructions\n- **social** : famille, voisins, école, coutumes, institutions\n\nIls agissent l'un sur l'autre : une source polluée crée des disputes ; un village solidaire protège sa forêt.\n\n## 2. Le vocabulaire\n\n**Physique** : *écosystème, faune, flore, littoral, érosion, déforestation, réchauffement, assainissement, biodégradable, énergie renouvelable, reboisement*\n\n**Social** : *solidarité, entraide, fraternité, hospitalité, voisinage, cohésion, exclusion, incivilité, exode, esprit communautaire*\n\n**Familles utiles** : *pollu-er, pollu-tion, pollu-ant, dépollu-er ; solid-aire, solid-arité, se solid-ariser*\n\n## 3. L'environnement dans un texte\n\nOn relève :\n\n- les **lieux** et les éléments naturels\n- les **relations** entre les personnages\n- le **jugement** de l'auteur : admiration, inquiétude, colère\n\nDans l'extrait du début : *plastique brûlé* (pollution) s'oppose à *ensemble, partager* (solidarité). *Pourtant* marque ce contraste.\n\n**Dans les œuvres** : Aimé Césaire chante et pleure son île ; Jean Pliya, dans la nouvelle *L'Arbre fétiche*, montre un arbre sacré menacé d'abattage pour faire passer une route.\n\n## 4. Protéger\n\n*Chacun* (trier, économiser) ; *la communauté* (reboiser, nettoyer) ; *l'État* (lois, contrôles).\n\n## À retenir\n\n- Environnement physique et social sont liés.\n- Dans un texte : lieux, relations, jugement.",
+      "exercises": [
+        {
+          "title": "Physique ou social ?",
+          "statement": "a) hospitalité ; b) nappe phréatique ; c) exclusion ; d) déforestation ; e) voisinage.",
+          "hint": "Nature ou relations humaines ?",
+          "solution": "Physique : b), d). Social : a), c), e).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Relever et interpréter",
+          "statement": "« Depuis que l'usine fume, les manguiers ne donnent plus, et les vieux ne s'assoient plus à leur ombre. » Quel lien l'auteur établit-il ?",
+          "hint": "Deux conséquences.",
+          "solution": "La pollution (usine) tue l'arbre (environnement physique), et la perte de l'arbre détruit un lieu de rencontre (environnement social). La répétition « ne… plus » exprime le regret.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Paragraphe",
+          "statement": "Décris en quinze lignes ton quartier : cinq mots du milieu physique, cinq du milieu social, et un contraste.",
+          "hint": "Emploie pourtant, tandis que, malgré.",
+          "solution": "On vérifie : dix mots précis bien employés ; un point de vue ; un contraste marqué par un connecteur ; un détail sensible (odeur, bruit) ; accords corrects.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Comprendre un texte : contexte, énonciation, idées",
+      "theme": "L'homme et son environnement",
+      "summary": "Une méthode de lecture pour toute l'année.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nOuvre une lettre trouvée par terre. Avant même de la comprendre, tu te demandes : **qui** écrit ? **à qui** ? **quand** ?\n\n## 1. Avant de lire : le paratexte\n\nAuteur, titre, œuvre, date, genre. Ils font naître des **hypothèses**.\n\n## 2. Les marques de l'énonciation\n\n- **indices de personne** : *je, tu, nous, mon* / *il, ils*\n- **indices de lieu et de temps** : *ici, demain* / *là-bas, le lendemain*\n- **temps verbaux** : présent, passé composé, futur (ancré) / passé simple, imparfait (coupé)\n\n## 3. Thème, idées, thèse\n\n- **contexte** : circonstances d'écriture\n- **thème** : ce dont on parle\n- **idée principale** : ce qu'on en dit\n- **idées secondaires** : elles appuient la principale\n- **exemples** : ils illustrent\n\n## 4. Une lecture guidée\n\n> Hier encore, j'ai compté douze charrettes de sable quittant notre plage. On me dit : « Il faut bien construire ! » Soit. Mais que construirons-nous quand la mer aura pris nos maisons ? Chaque pelletée enlevée aujourd'hui est un mur qui tombera demain.\n\n- **Énonciation** : *je, notre, hier, aujourd'hui, demain* : l'auteur s'engage.\n- **Thème** : l'extraction du sable.\n- **Thèse** : prélever le sable, c'est préparer la destruction des maisons.\n- **Concession** : *Soit. Mais…*\n- **Procédés** : question oratoire ; antithèse *construire / tombera*.\n- **Intention** : alerter.\n\n## 5. Répondre à une question\n\nPhrase complète + citation courte + explication.\n\n## À retenir\n\n- Qui parle ? à qui ? de quoi ? pour quoi faire ?\n- Une réponse sans citation ne convainc pas.",
+      "exercises": [
+        {
+          "title": "Énonciation",
+          "statement": "« Demain, nous irons voir ma tante ici même. » / « Le lendemain, ils allèrent voir leur tante au même endroit. » Quel énoncé est ancré dans la situation ? Donne trois indices.",
+          "hint": "Personnes, temps, lieux.",
+          "solution": "Le premier : *demain, nous, ma, ici*, futur. Le second est coupé : *le lendemain, ils*, passé simple.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Thème et thèse",
+          "statement": "« On accuse la pluie. Mais la pluie tombait déjà du temps de nos pères, et leurs maisons tenaient. Ce sont nos caniveaux bouchés qui inondent. » Thème ? Thèse ? Argument ?",
+          "hint": "Que rejette l'auteur ?",
+          "solution": "Thème : les inondations. Thèse : elles viennent de notre négligence, non de la pluie. Argument : autrefois, il pleuvait autant et les maisons résistaient. *Mais* rejette l'opinion courante.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyse",
+          "statement": "Écris un texte de dix lignes contre les déchets plastiques, puis rédige son analyse : énonciation, thème, thèse, deux procédés, intention.",
+          "hint": "Imite la partie 4.",
+          "solution": "On vérifie : texte engagé avec *je* ou *nous* ; thèse nette ; procédés réellement présents et correctement nommés ; analyse en phrases complètes avec citations.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La dissertation littéraire : l'introduction",
+      "theme": "Techniques d'expression",
+      "summary": "Comprendre le sujet et l'introduire.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSujet : « On ne peut se réaliser qu'en ville. » Partages-tu cet avis ? Tu as déjà envie de répondre. Attends ! Un sujet se **déplie** avant de se traiter.\n\n## 1. Qu'est-ce qu'une dissertation littéraire ?\n\nUn devoir organisé qui examine une **question** à l'aide d'**arguments** et d'**exemples tirés d'œuvres** et de l'expérience.\n\n## 2. Comprendre le sujet\n\n1. **Thème** : ici, la migration vers la ville\n2. **Mots clés** : *se réaliser* (réussir, devenir soi) ; *ne… que* (seulement !)\n3. **Reformulation** : la ville serait le seul lieu de réussite\n4. **Problématique** : la ville est-elle vraiment indispensable à l'épanouissement, ou peut-on aussi s'accomplir au village ?\n\n## 3. La structure\n\n1. **Mise en contexte** : du général au sujet\n2. **Pose du sujet** : le citer\n3. **Problématique**\n4. **Annonce du plan**\n\n> *(1)* Chaque année, des milliers de jeunes quittent leur village, un sac à la main et la capitale en tête. *(2)* Pour beaucoup, comme le déclare un camarade, « on ne peut se réaliser qu'en ville ». *(3)* La ville est-elle pourtant l'unique chemin vers la réussite ? *(4)* Nous verrons d'abord les chances qu'elle offre, puis les pièges qu'elle cache et les ressources du village, avant de chercher de quoi dépend vraiment l'accomplissement de soi.\n\n## 4. À éviter\n\n- *De tout temps, l'homme…*\n- donner la réponse\n- *Je vais vous parler de…*\n- oublier de citer le sujet\n\n## À retenir\n\n- Contexte, sujet, problème, plan.\n- Les petits mots (*ne… que, toujours, seulement*) cachent le problème.",
+      "exercises": [
+        {
+          "title": "Les mots clés",
+          "statement": "Souligne les mots décisifs : « Un bon livre doit toujours divertir. »",
+          "hint": "Obligation, sans exception…",
+          "solution": "*doit*, *toujours*, *divertir* (et *bon*). Le problème : divertir est-il l'obligation constante de tout bon livre, ou peut-il instruire, émouvoir, déranger ?",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remettre en ordre",
+          "statement": "a) « Est-ce vraiment le rôle du théâtre ? » b) « Nous étudierons… puis… » c) « Dès l'Antiquité, on riait des puissants sur la scène. » d) « Molière affirme que la comédie corrige les hommes par le rire. »",
+          "hint": "Contexte, sujet, problème, plan.",
+          "solution": "c), d), a), b).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "Rédige l'introduction : « Le progrès a rendu l'homme plus malheureux. » Qu'en penses-tu ?",
+          "hint": "Définis progrès ; pense à deux réponses.",
+          "solution": "On vérifie : contexte concret ; sujet cité ; problématique qui oppose confort et bonheur ; annonce de deux ou trois étapes ; un seul paragraphe ; pas de réponse prématurée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "La dissertation littéraire : développement et conclusion",
+      "theme": "Techniques d'expression",
+      "summary": "Plan, paragraphes, transition, conclusion.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn mur solide : des briques bien taillées (paragraphes), du ciment (transitions), un toit (conclusion).\n\n## 1. Le plan\n\n*« On ne peut se réaliser qu'en ville. »*\n\n**I. La ville attire et offre des chances** : études, emplois, soins, loisirs.\n\n**II. Mais elle peut briser, et le village a ses richesses** : chômage, solitude, logement ; terre, solidarité, projets.\n\n**III. (en option) La réussite dépend surtout de la personne et des moyens** : formation, volonté, services partout.\n\n## 2. Une partie\n\n- **introduction partielle** : l'idée générale\n- deux ou trois **paragraphes**\n- **conclusion partielle** et **transition**\n\n## 3. Un paragraphe\n\n> *(Idée)* La ville peut briser celui qui arrive sans appui. *(Explication)* Sans famille ni métier, il dépend de travaux précaires et découvre la solitude au milieu de la foule. *(Exemple littéraire)* Dans *Les Soleils des indépendances* d'Ahmadou Kourouma, Fama, prince dans son village, vit dans la capitale en courant les funérailles pour se nourrir. *(Bilan)* La ville ne donne donc pas la dignité à tous ceux qui la cherchent.\n\n## 4. La transition\n\n> La ville offre donc des moyens que le village n'a pas toujours. Mais ces promesses sont-elles tenues pour tous ?\n\n## 5. La conclusion\n\n1. **Bilan** du chemin\n2. **Réponse** nette\n3. **Ouverture**, si elle est utile\n\n> La ville donne des outils, mais aussi des blessures ; le village manque de services, mais non d'avenir. On peut donc se réaliser ailleurs qu'en ville, pourvu que l'école, l'eau et le travail y soient accessibles. N'est-ce pas à la société de rendre ce choix possible ?\n\n## À retenir\n\n- Une idée par paragraphe, avec un exemple précis.\n- Conclure, c'est répondre.",
+      "exercises": [
+        {
+          "title": "Quel élément ?",
+          "statement": "a) « Ainsi, dans *L'Avare*, Harpagon… » b) « Nous avons vu que…, mais… ? » c) « L'argent peut détruire une famille. »",
+          "hint": "Exemple, transition, idée.",
+          "solution": "a) Exemple ; b) transition ; c) idée.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Compléter",
+          "statement": "Idée : « La lecture permet de voyager sans bouger. » Ajoute explication, exemple, bilan.",
+          "hint": "Quel livre t'a fait voyager ?",
+          "solution": "Exemple : « En effet, les mots font naître des images que nos yeux n'ont jamais vues. En lisant *Vingt Mille Lieues sous les mers* de Jules Verne, un élève de Dapaong descend au fond des océans. Le livre abolit donc les distances. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un plan complet",
+          "statement": "Sujet : « Le progrès a rendu l'homme plus malheureux. » Plan de trois parties, deux arguments chacune, et une transition.",
+          "hint": "La troisième partie pose une condition.",
+          "solution": "I. Le progrès a ses victimes : pollution, armes ; travail répétitif, isolement. II. Il a allégé la vie : santé, savoir, temps gagné. Transition : si l'outil sert et détruit, est-ce lui qu'il faut juger ? III. Tout dépend de l'usage et du partage : éducation, règles communes. Exemples précis attendus.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les connecteurs logiques",
+      "theme": "Étude de la langue",
+      "summary": "Addition, opposition, comparaison, cause, conséquence.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il est riche. Il est malheureux. » Ajoute *donc*. Puis *pourtant*. Le monde a changé !\n\n## 1. Les relations\n\n- **addition** : *et, de plus, en outre, par ailleurs, non seulement… mais encore*\n- **opposition** : *mais, or, cependant, en revanche, tandis que* ; **concession** : *certes… mais, bien que, malgré*\n- **comparaison** : *comme, de même que, ainsi que, tel, à l'instar de*\n- **cause** : *car, en effet, parce que, puisque, étant donné que, faute de*\n- **conséquence** : *donc, ainsi, par conséquent, si bien que, au point que, d'où*\n- **illustration** : *par exemple, notamment* ; **conclusion** : *en somme, bref*\n\n## 2. Trois natures\n\n- **conjonctions** : *mais, car, parce que*\n- **adverbes** : *cependant, ainsi, donc*\n- **prépositions** + nom : *malgré, à cause de, grâce à*\n\n*Il pleut, **cependant** il sort. / **Bien qu'il pleuve**, il sort. / **Malgré la pluie**, il sort.*\n\n## 3. Les pièges\n\n- *par contre* est courant ; *en revanche* est plus soutenu\n- *en effet* **explique** ce qui précède ; *en fait* **rectifie**\n- *or* introduit un fait nouveau qui prépare la conclusion\n- *puisque* : cause connue de l'autre ; *parce que* : cause nouvelle\n\n## 4. La relation sans mot\n\nLes **deux-points** et la **juxtaposition** suffisent parfois : *Il a faim : il n'a rien mangé.* (cause)\n\n## À retenir\n\n- Un connecteur est une promesse : la suite doit la tenir.\n- Varier la nature : conjonction, adverbe, préposition.",
+      "exercises": [
+        {
+          "title": "Quelle relation ?",
+          "statement": "a) faute de ; b) en revanche ; c) de même que ; d) si bien que ; e) en outre.",
+          "hint": "Cinq relations.",
+          "solution": "a) Cause (manque) ; b) opposition ; c) comparaison ; d) conséquence ; e) addition.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Remplacer les deux-points",
+          "statement": "« Il faut, autant qu'on peut, obliger tout le monde : on a souvent besoin d'un plus petit que soi. » (La Fontaine) Par quoi remplacer les deux-points : *au contraire, par conséquent, en effet, c'est pourquoi* ? Justifie.",
+          "hint": "La seconde partie explique-t-elle ou conclut-elle ?",
+          "solution": "*En effet* (ou *car*) : la seconde partie donne la raison du conseil.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Relier",
+          "statement": "Relie de quatre façons, en changeant la nature de l'outil : « Les pluies sont tardives. Les paysans sèment. »",
+          "hint": "Concession : adverbe, conjonction, préposition, avoir beau.",
+          "solution": "Les pluies sont tardives, pourtant les paysans sèment. Bien que les pluies soient tardives, les paysans sèment. Malgré les pluies tardives, les paysans sèment. Les pluies ont beau être tardives, les paysans sèment.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le sens des mots et les locutions",
+      "theme": "Étude de la langue",
+      "summary": "Dénotation, connotation, locutions.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n*Maison, case, demeure, taudis, foyer* : cinq mots pour un toit. Dans lequel veux-tu vivre ?\n\n## 1. Dénotation\n\nC'est le sens **objectif**, celui du dictionnaire. *Baobab : arbre d'Afrique au tronc très épais.*\n\n## 2. Connotation\n\nCe sont les valeurs qui **s'ajoutent** : sentiments, idées, culture. *Baobab : ancienneté, force, palabre, ancêtres.*\n\n- **méliorative** : *demeure* ; **péjorative** : *taudis*\n- elle varie selon les cultures : le blanc évoque la pureté pour les uns, le deuil pour d'autres\n\n**Dans un texte**, les connotations créent l'atmosphère. *Le soleil **saignait** sur la lagune* : la couleur, mais aussi la blessure.\n\n## 3. Les locutions\n\nGroupe de mots figé qui joue le rôle d'un seul mot.\n\n- **nominales** : *chemin de fer, point de vue, coup d'œil*\n- **verbales** : *avoir besoin, prendre part, faire face, avoir lieu*\n- **adverbiales** : *tout à coup, à tort et à travers, sans cesse, peu à peu*\n- **prépositives** : *afin de, à cause de, le long de*\n- **conjonctives** : *bien que, dès que*\n\nBeaucoup ont un sens **figuré** : *mettre la main à la pâte, avoir le cœur sur la main*.\n\n**Confusions** : *à l'attention de* (lettre) / *à l'intention de* (pour) ; *près de* (sur le point de) / *prêt à* (disposé à).\n\n## À retenir\n\n- Dénotation : ce que le mot désigne. Connotation : ce qu'il évoque.\n- Une locution ne se découpe pas.",
+      "exercises": [
+        {
+          "title": "Mélioratif, péjoratif, neutre ?",
+          "statement": "a) paperasse ; b) document ; c) chef-d'œuvre ; d) gribouillage.",
+          "hint": "Quel jugement ?",
+          "solution": "a) Péjoratif ; b) neutre ; c) mélioratif ; d) péjoratif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Locutions",
+          "statement": "Donne la nature : a) *tout de suite* ; b) *faire peur* ; c) *au-dessus de* ; d) *pomme de terre* ; e) *pourvu que*.",
+          "hint": "Par quel mot simple les remplacer ?",
+          "solution": "a) Adverbiale ; b) verbale ; c) prépositive ; d) nominale ; e) conjonctive.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Changer l'atmosphère",
+          "statement": "Décris le même marché en cinq lignes, une fois avec des connotations joyeuses, une fois avec des connotations inquiétantes. Les faits ne changent pas.",
+          "hint": "Mêmes couleurs, mêmes bruits, autres mots.",
+          "solution": "Exemple : « Les pagnes dansaient, les rires roulaient entre les étals, l'odeur du piment chatouillait le nez. » / « Les pagnes claquaient, les cris fusaient entre les étals, l'odeur du piment prenait à la gorge. » On vérifie que les faits sont identiques.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Sagesse et humanisme africains",
+      "theme": "Sagesse et humanisme",
+      "summary": "L'homme, le sacré et la parole.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Un vieux fut surpris à planter un baobab. « Tu ne le verras jamais grand ! » rirent les enfants. « Celui où vous jouez, qui l'a planté ? » répondit-il.\n\n(Conte rédigé pour ce cours.)\n\n## 1. L'humanisme africain\n\nIl met l'**homme** et la **relation** au centre.\n\n- **solidarité** : l'enfant est celui de tous\n- **hospitalité** : l'étranger est un hôte\n- **respect** des anciens et des ancêtres\n- **palabre** : chercher l'accord par la parole\n- **harmonie** avec la nature\n\nEn Afrique australe, on dit *ubuntu* : je suis parce que nous sommes.\n\n**Attention à l'image idéale** : les écrivains montrent aussi les poids de la tradition, l'exclusion, la place faite aux femmes et aux jeunes.\n\n## 2. Le surnaturel\n\nRêves prémonitoires, génies, revenants, métamorphoses. Dans les contes de **Birago Diop**, les morts restent présents parmi les vivants. Dans *L'Enfant noir* de **Camara Laye** (1953), un petit serpent noir est le génie du forgeron.\n\n## 3. Le sacré\n\nForêts, arbres, fleuves, masques, objets, **interdits** (totems). Le sacré **protège** et **effraie**.\n\n*L'Arbre fétiche* de Jean Pliya raconte l'affrontement entre un arbre vénéré et ceux qui veulent l'abattre. La nouvelle demande : la modernité peut-elle avancer sans respect ?\n\n## 4. L'expression de la sagesse\n\n- **proverbes** : *C'est au bout de l'ancienne corde qu'on tisse la nouvelle.*\n- **contes** : l'animal rusé donne une leçon\n- **devinettes**, **épopées** (Soundjata), chants\n- le **griot**, mémoire vivante. **Amadou Hampâté Bâ** a consacré sa vie à recueillir cette parole\n\n## À retenir\n\n- Solidarité, hospitalité, palabre, harmonie.\n- La littérature africaine admire la tradition **et** l'interroge.",
+      "exercises": [
+        {
+          "title": "Quelle manifestation ?",
+          "statement": "a) Un génie habite la rivière. b) On partage le repas avec un inconnu. c) Nul ne coupe cet arbre. d) « Un seul doigt ne lave pas la figure. »",
+          "hint": "Surnaturel, humanisme, sacré, sagesse.",
+          "solution": "a) Surnaturel ; b) humanisme (hospitalité) ; c) sacré ; d) sagesse (proverbe).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La leçon du vieux",
+          "statement": "Quelle valeur exprime le conte du début ? Montre comment la réponse du vieux persuade.",
+          "hint": "Une question vaut mieux qu'un sermon.",
+          "solution": "Valeur : la solidarité entre générations. Le vieux ne fait pas la morale : sa question oblige les enfants à découvrir qu'ils profitent eux-mêmes du travail d'un inconnu.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "« La sagesse des anciens n'a plus rien à dire aux jeunes d'aujourd'hui. » Développe un argument pour, un argument contre et une conclusion, avec deux exemples littéraires.",
+          "hint": "Kourouma, Laye, Diop, Pliya…",
+          "solution": "Pour : certaines règles ne répondent plus aux problèmes actuels ; elles ont parfois servi à dominer. Contre : solidarité, respect de la nature, art de la parole restent utiles. Conclusion : recevoir l'héritage en le triant. On vérifie l'exactitude des exemples.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "La ponctuation",
+      "theme": "Étude de la langue",
+      "summary": "Virgule, point-virgule, deux-points, parenthèses, exclamation.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Le maire dit le voleur est un menteur. » Ponctue de deux façons : tu changeras de menteur !\n\n## 1. La virgule\n\n- sépare des **éléments de même fonction** : *du riz, du maïs, des haricots*\n- isole un **complément** déplacé : *Ce matin-là, il partit.*\n- encadre une **apposition** ou une explication : *Yao, mon cousin, rit.*\n- **jamais** entre le sujet et le verbe\n\n## 2. Le point-virgule\n\nSépare deux propositions complètes **liées par le sens**. *Le père semait ; la mère vendait.*\n\n## 3. Les deux-points\n\nAnnoncent une **citation**, une **énumération**, une **explication** ou une conséquence.\n\n## 4. Les parenthèses et les tirets\n\nAjoutent une information **secondaire**, parfois ironique. *Il promit (une fois de plus) d'être à l'heure.*\n\n## 5. Le point d'exclamation, les points de suspension\n\n- **!** : joie, colère, ordre, ironie\n- **…** : silence, hésitation, sous-entendu\n\n## 6. Un outil d'expression\n\n> Il ouvrit la porte. Rien. Il appela. Rien.\n\nPhrases courtes et points : l'angoisse. Une longue phrase à virgules peut au contraire imiter la marche ou l'accumulation.\n\n## À retenir\n\n- La ponctuation organise le sens **et** le souffle.\n- Pas de virgule entre sujet et verbe.",
+      "exercises": [
+        {
+          "title": "Deux menteurs",
+          "statement": "Ponctue la phrase du début de deux façons.",
+          "hint": "Qui parle ?",
+          "solution": "« Le maire dit : \"Le voleur est un menteur.\" » / « \"Le maire, dit le voleur, est un menteur.\" »",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ponctuer",
+          "statement": "« ce matin là akossi la plus jeune des sœurs ouvrit le coffre des lettres des photos une bague tout était intact »",
+          "hint": "Apposition, énumération, deux-points.",
+          "solution": "Ce matin-là, Akossi, la plus jeune des sœurs, ouvrit le coffre : des lettres, des photos, une bague ; tout était intact.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ponctuation et émotion",
+          "statement": "Raconte en six lignes l'attente d'un résultat d'examen, d'abord avec des phrases courtes, puis en une seule longue phrase. Compare les effets.",
+          "hint": "Souffle coupé ou flot de pensées.",
+          "solution": "On vérifie : ponctuation correcte ; première version haletante ; seconde version qui imite le flot des pensées ; commentaire de deux ou trois lignes sur la différence.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Les noms composés",
+      "theme": "Étude de la langue",
+      "summary": "Le pluriel, règle par règle.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Des porte-monnaie, des portes-fenêtres, des portemanteaux* : trois « portes », trois pluriels !\n\n## 1. La clé\n\nJe cherche la **nature** de chaque élément. Seuls le **nom** et l'**adjectif** peuvent varier.\n\n- **nom + nom** apposés : les deux. *des choux-fleurs*\n- **nom + nom** complément : le premier. *des timbres-poste, des arcs-en-ciel*\n- **nom + adjectif** : les deux. *des coffres-forts, des grands-pères*\n- **verbe + nom** : le verbe est invariable, le nom suit le sens. *des tire-bouchons, des porte-monnaie*\n- **verbe + verbe** : invariable. *des savoir-faire, des laissez-passer*\n- **adverbe ou préposition + nom** : le nom varie. *des avant-gardes, des haut-parleurs, des sous-sols*\n\n**Soudés** : pluriel ordinaire. *des passeports, des portemanteaux.* Mais *des bonshommes, mesdames, messieurs*.\n\n## 2. Cas à connaître\n\n*des après-midi* (ou *après-midis*), *des gueules-de-loup, des gardes-malades, des garde-manger, des chefs-d'œuvre, des tête-à-tête*\n\n**Garde** varie s'il désigne une **personne** : *des gardes-malades* ; non pour une **chose** : *des garde-robes*.\n\n## 3. L'orthographe rectifiée de 1990\n\nElle admet, pour verbe + nom, *un tire-bouchon, des tire-bouchons ; un porte-monnaie, des porte-monnaies*. Les deux orthographes sont acceptées ; il faut rester **cohérent**.\n\n## À retenir\n\n- Verbe et adverbe : jamais d'accord.\n- « Des savoirs-faire » est une faute.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) des savoirs-faire ; b) des gueules-de-loup ; c) des coffre-forts ; d) des grands-mères.",
+          "hint": "Nature des éléments.",
+          "solution": "a) Faux : des savoir-faire. b) Vrai. c) Faux : des coffres-forts. d) Vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Au pluriel",
+          "statement": "a) un chou-fleur ; b) un ouvre-boîte ; c) un avant-poste ; d) un chef-d'œuvre ; e) un sourd-muet ; f) un laissez-passer.",
+          "hint": "Nom, verbe, adverbe, adjectif.",
+          "solution": "a) des choux-fleurs ; b) des ouvre-boîtes ; c) des avant-postes ; d) des chefs-d'œuvre ; e) des sourds-muets ; f) des laissez-passer.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi écrit-on *des timbres-poste* mais *des bateaux-mouches* ? *des gardes-chasse* mais *des garde-fous* ?",
+          "hint": "Développe chaque mot.",
+          "solution": "*Timbres pour la poste* : *poste* reste au singulier. *Bateaux-mouches* : deux noms apposés, les deux varient. *Gardes-chasse* : personnes qui gardent la chasse. *Garde-fous* : choses ; *garde* est un verbe, et l'on protège des fous (les personnes imprudentes).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Les verbes : transitifs, intransitifs, attributifs",
+      "theme": "Étude de la langue",
+      "summary": "Construire correctement ses phrases.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Je me rappelle de lui. » « Il a pallié au manque. » Deux phrases que l'on entend partout… et deux fautes. Pourquoi ?\n\n## 1. Transitif direct\n\nIl se construit avec un **COD**, sans préposition. *Elle lit **un roman**.* Il peut passer au **passif**.\n\n## 2. Transitif indirect\n\nIl exige une **préposition**, *à* ou *de*. *Il ressemble **à son père**. Je me souviens **de ce jour**.* Pas de passif (sauf *obéir, pardonner*).\n\n**Double transitif** : *Il donne **un livre à Afi**.*\n\n## 3. Intransitif\n\nAucun complément d'objet. *L'enfant dort. Le jour naît.* Un complément circonstanciel est possible : *Il dort **sous l'arbre**.*\n\n## 4. Attributif\n\n*être, sembler, devenir, rester* : ils relient le sujet à un **attribut**.\n\n## 5. Un même verbe, plusieurs constructions\n\n- *Il **sort** le chien* (transitif) / *Il **sort*** (intransitif)\n- *manquer un train* (le rater), *manquer de sel* (ne pas en avoir assez), *manquer à sa parole* (la trahir)\n- *Elle **sert** le repas ; il **sert à** table ; cela **sert à** couper*\n\n## 6. Fautes fréquentes\n\n- *se rappeler **quelque chose*** ; *se souvenir **de** quelque chose*\n- *pallier **un** manque* (sans *à*)\n- *demander **à** quelqu'un, l'interroger*\n\n## À retenir\n\n- La construction change le sens.\n- Se rappeler : direct ; se souvenir : indirect.",
+      "exercises": [
+        {
+          "title": "Quelle construction ?",
+          "statement": "a) Il nuit à sa santé. b) Les étoiles brillent. c) Elle cueille des tomates. d) Il devient sage.",
+          "hint": "COD, COI, rien, attribut.",
+          "solution": "a) Transitif indirect ; b) intransitif ; c) transitif direct ; d) attributif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger",
+          "statement": "a) Je me rappelle de cette fête. b) Il faut pallier à ce problème. c) Le livre que j'ai besoin. d) Je lui ai aidé.",
+          "hint": "Quelle préposition ?",
+          "solution": "a) Je me rappelle cette fête. b) Il faut pallier ce problème. c) Le livre **dont** j'ai besoin. d) Je **l'ai** aidé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Jouer avec le sens",
+          "statement": "Emploie *tenir* de quatre façons : *tenir*, *tenir à*, *tenir de*, *se tenir*. Donne le sens.",
+          "hint": "Objet, attachement, ressemblance, attitude.",
+          "solution": "Exemples : « Elle tient la corde » (avoir en main) ; « Il tient à sa grand-mère » (être attaché à) ; « Elle tient de son père » (lui ressembler) ; « Tiens-toi droit » (garder une position).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "Conditionnel et subjonctif : formes et valeurs",
+      "theme": "Étude de la langue",
+      "summary": "Les modes du possible.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il viendra. » « Il viendrait. » « Qu'il vienne ! » De la certitude au souhait, tout est dans la terminaison.\n\n## 1. Le conditionnel\n\n**Présent** : radical du futur + terminaisons de l'imparfait. *je viend**rais***. **Passé** : *je serais venu*.\n\n**Valeurs**\n\n- **futur dans le passé** : *Il disait qu'il viendrait.*\n- **hypothèse** : *Si j'avais le temps, je lirais.*\n- **politesse** : *Je voudrais un renseignement.*\n- **information non confirmée** : *Deux villages seraient isolés.*\n- **souhait**, rêve : *J'aimerais voir la mer.*\n- **conseil** ou **reproche** : *Tu devrais… Tu aurais pu…*\n\n**Jamais** de conditionnel après *si* d'hypothèse.\n\n## 2. Le subjonctif\n\n**Présent** : *que je vienne, que nous venions*. **Passé** : *que je sois venu*. **Imparfait** (soutenu, littéraire) : *qu'il vînt, qu'il fût*.\n\n**Valeurs en phrase simple**\n\n- **ordre** : *Qu'il entre !* ; **souhait** : *Puisse-t-il réussir !* ; **indignation** : *Moi, que je mente !*\n\n**En subordonnée**\n\n- après *vouloir, craindre, regretter, douter, il faut que*\n- après *bien que, pour que, avant que, à condition que, sans que*\n- après un superlatif : *le plus beau conte que je **connaisse***\n\n**Indicatif ou subjonctif ?** *Je cherche une maison qui **a** un jardin* (elle existe) / *qui **ait** un jardin* (je ne sais pas si elle existe).\n\n## À retenir\n\n- Conditionnel : -rais. Futur : -rai.\n- Subjonctif : l'action est pensée, voulue ou crainte, pas constatée.",
+      "exercises": [
+        {
+          "title": "Quelle valeur ?",
+          "statement": "a) Pourriez-vous répéter ? b) Le voleur aurait fui en pirogue. c) Il promit qu'il écrirait. d) Tu aurais dû m'appeler !",
+          "hint": "Six valeurs possibles.",
+          "solution": "a) Politesse ; b) information non confirmée ; c) futur dans le passé ; d) reproche.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le bon mode",
+          "statement": "a) Je crains qu'il (être) malade. b) Si tu (vouloir), nous partirions. c) Bien qu'elle (savoir) nager, elle hésite. d) Après qu'il (partir, passé), on rit.",
+          "hint": "Après que : indicatif.",
+          "solution": "a) soit ; b) voulais ; c) sache ; d) fut parti (ou est parti).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rêver",
+          "statement": "Écris douze lignes : « Si j'étais maire de ma commune… » Six conditionnels, trois subjonctifs.",
+          "hint": "Je voudrais que…, pour que…",
+          "solution": "On vérifie : *si* + imparfait, conditionnel ensuite ; subjonctifs justes (*pour que chacun ait*…) ; idées réalisables ; progression.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Arts et loisirs : lire une image",
+      "theme": "Arts et loisirs",
+      "summary": "Regarder, décrire, interpréter.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne publicité montre une famille souriante autour d'une boisson. Personne ne dit : « Buvez, et vous serez aimés. » L'image, si !\n\n## 1. Art et loisir\n\n**Art** : création, technique, recherche d'émotion ou de sens. *Peinture, sculpture, musique, danse, littérature, cinéma.*\n\n**Loisir** : activité **choisie** pendant le temps libre, pour le repos, le plaisir, la découverte.\n\nIls se rejoignent : danser est un loisir pour l'un, un art ou un métier pour l'autre.\n\n## 2. Décrire une image\n\n1. **Contexte** : auteur, date, lieu de publication, nature (photo, affiche, tableau)\n2. **Paratexte** : titre, slogan, logo, légende\n3. **Composition** : premier plan, arrière-plan, centre, lignes\n4. **Cadrage** : gros plan (émotion), plan large (décor) ; **angle** : plongée (écrase), contre-plongée (grandit)\n5. **Couleurs, lumière**\n6. **Personnages** : gestes, regards, vêtements\n\n## 3. Interpréter\n\n- **Dénoté** : ce que je vois. *Un enfant lit sous un lampadaire.*\n- **Connoté** : ce que l'image suggère. *La soif de savoir, le manque d'électricité, l'espoir.*\n\n## 4. L'image publicitaire\n\nElle veut **attirer**, **séduire**, **faire acheter**. Questions : à qui s'adresse-t-elle ? quel besoin éveille-t-elle ? que **cache**-t-elle ?\n\n## 5. Écrire à partir d'une image\n\nAvant la photo : que s'est-il passé ? Hors du cadre : qui regarde ? Après ?\n\n## À retenir\n\n- Décrire d'abord, interpréter ensuite.\n- Plongée : diminue ; contre-plongée : grandit.",
+      "exercises": [
+        {
+          "title": "Dénoté ou connoté ?",
+          "statement": "a) « Un homme en costume tient une clé. » b) « Il a réussi. » c) « Le fond est vert. » d) « La nature, la santé. »",
+          "hint": "Vu ou suggéré ?",
+          "solution": "Dénoté : a), c). Connoté : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Démonter une publicité",
+          "statement": "Choisis une affiche de ta ville. Décris-la en cinq lignes, puis dis ce qu'elle promet et ce qu'elle ne dit pas.",
+          "hint": "Slogan, regard, couleurs.",
+          "solution": "On vérifie : description ordonnée ; vocabulaire de l'image ; promesse cachée (beauté, amour, réussite) ; information absente (prix, danger pour la santé, quantité de sucre).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Hors cadre",
+          "statement": "Une photo : une chaise vide devant une école fermée. Écris vingt lignes de récit qui l'expliquent.",
+          "hint": "Qui s'asseyait là ? Pourquoi est-elle vide ?",
+          "solution": "On vérifie : lien constant avec l'image ; un personnage lié à la chaise ; une cause révélée peu à peu ; une atmosphère ; une fin qui revient à la chaise.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Le personnage de théâtre et la saynète",
+      "theme": "Arts et loisirs",
+      "summary": "Analyser un caractère, écrire un dialogue de sourds.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> — Docteur, ma femme n'entend plus rien.\n>\n> — Vos poules pondent bien ?\n>\n> — Depuis mardi. Elle ne répond pas.\n>\n> — Alors changez le grain !\n\nQui est sourd, en réalité ?\n\n## 1. Identifier un personnage\n\n- **identité** : nom, âge, métier, rang\n- **apparence** : costume, accessoires\n- **paroles** : niveau de langue, longueur des répliques, ton\n- **actions** : gestes, entrées, décisions\n- **ce que les autres** disent de lui\n- **intention** : que veut-il ?\n\nAu théâtre, pas de narrateur : on **déduit** le caractère.\n\n> HARPAGON. — *(Il crie au voleur dès le jardin.)* Au voleur ! au voleur ! à l'assassin ! au meurtrier !\n\n(Molière, *L'Avare*, IV, 7, 1668.) *Assassin* pour un vol : l'exagération révèle que son argent est sa **vie**.\n\n## 2. Le dialogue de sourds\n\nChacun suit **son idée** sans écouter l'autre. Causes : malentendu, obsession, refus d'entendre. Effet : **comique**, parfois **tragique**.\n\n## 3. Écrire une saynète\n\n1. une situation **simple**, un seul lieu\n2. deux ou trois personnages qui veulent des choses **différentes**\n3. un **conflit** qui monte\n4. une **chute**\n\nRègles : nom en majuscules, didascalies en italique, phrases que l'on peut **dire**.\n\n## 4. Jouer\n\nArticuler, regarder, laisser des silences. Une réplique sans intention est une réplique morte.\n\n## À retenir\n\n- Un personnage se révèle par ce qu'il dit, fait et tait.\n- Conflit + chute = saynète.",
+      "exercises": [
+        {
+          "title": "Que révèle la réplique ?",
+          "statement": "a) « Moi, je n'attends jamais ! » b) « Si vous voulez… comme vous voudrez… » c) « Combien ? »",
+          "hint": "Un trait de caractère.",
+          "solution": "a) Orgueil, impatience ; b) timidité ou soumission ; c) avarice ou sens pratique, selon le contexte.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Dialogue de sourds",
+          "statement": "Écris dix répliques entre un élève qui veut avouer une bêtise et un père qui ne pense qu'au football.",
+          "hint": "Chaque réplique du père semble répondre… à côté.",
+          "solution": "On vérifie : deux obsessions distinctes ; malentendu entretenu par des mots à double sens (*carton, faute, but*) ; chute où l'aveu est enfin entendu, ou ne l'est jamais.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une saynète",
+          "statement": "Écris une saynète de trente répliques sur un loisir de ton choix : trois personnages, conflit, didascalies, chute.",
+          "hint": "Un téléphone, un ballon, un livre à partager…",
+          "solution": "On vérifie : exposition rapide ; intentions opposées ; langage propre à chacun ; didascalies utiles ; progression ; chute surprenante ; texte jouable en cinq minutes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Décrire : l'espace, le temps, les sensations",
+      "theme": "Arts et loisirs",
+      "summary": "Un vocabulaire pour faire voir.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« C'était beau. » Vraiment ? Je n'ai rien vu, rien entendu, rien senti.\n\n## 1. L'espace\n\n*au premier plan, à l'horizon, en contrebas, de part et d'autre, à perte de vue, au ras du sol ; s'étendre, se dresser, surplomber, longer, serpenter*\n\nUn **ordre** : du proche au lointain, de haut en bas, ou en suivant un regard qui bouge.\n\n## 2. Le temps\n\n*à l'aube, au crépuscule, jadis, naguère, sur-le-champ, peu à peu, de temps à autre, le lendemain*\n\n***Jadis*** : il y a longtemps ; ***naguère*** : il y a peu.\n\n## 3. Les sensations\n\n- **vue** : *chatoyant, terne, scintiller*\n- **ouïe** : *bourdonner, strident, feutré, grondement*\n- **odorat** : *effluve, relent, embaumer*\n- **toucher** : *rugueux, moite, soyeux*\n- **goût** : *âcre, suave, pimenté*\n\n**Synesthésie** : mêler deux sens. *un silence **moite**, une voix **chaude***\n\n## 4. Un exemple\n\n> À l'aube, la place dort encore sous une brume laiteuse. Un coq raie le silence. Peu à peu, de la rue basse, montent des effluves de maïs grillé ; une première bâche claque, rugueuse ; et soudain, sans que l'on sache qui a commencé, le marché bourdonne.\n\n*Progression* du silence au bruit ; quatre sens ; verbes d'action.\n\n## 5. Raconter un loisir\n\nBut, déroulement, impressions, ce qu'il m'apporte.\n\n## À retenir\n\n- Un ordre, des verbes précis, trois sens au moins.\n- Remplacer « il y a » et « c'était beau ».",
+      "exercises": [
+        {
+          "title": "Quel sens ?",
+          "statement": "a) relent ; b) strident ; c) rugueux ; d) chatoyant ; e) âcre.",
+          "hint": "Nez, oreille, peau, œil, langue.",
+          "solution": "a) Odorat ; b) ouïe ; c) toucher ; d) vue ; e) goût (ou odorat).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Enrichir",
+          "statement": "Récris sans « il y a » : « Il y a une colline. En bas, il y a une rivière. Il y a du brouillard. »",
+          "hint": "Se dresser, serpenter, envelopper.",
+          "solution": "Exemple : « Une colline se dresse au nord. À ses pieds serpente une rivière qu'enveloppe un brouillard pâle. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon loisir",
+          "statement": "Raconte en vingt-cinq lignes un moment de ton loisir préféré : trois sens, trois repères d'espace, trois de temps, une synesthésie.",
+          "hint": "Un seul moment, vu de près.",
+          "solution": "On vérifie : moment unique et non résumé général ; ordre clair ; vocabulaire précis ; synesthésie juste ; impression finale qui dit pourquoi ce loisir compte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Le triomphe de l'esprit critique au XVIIIe siècle",
+      "theme": "L'esprit critique",
+      "summary": "Les Lumières.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n1762, Toulouse. Un commerçant protestant, **Jean Calas**, est exécuté pour un crime qu'il n'a pas commis. **Voltaire** enquête, écrit, alerte l'Europe. Trois ans plus tard, Calas est réhabilité. Une plume a battu un tribunal.\n\n## 1. L'esprit critique\n\nC'est le refus d'admettre une idée **sans l'examiner** : ni par habitude, ni par peur, ni parce qu'un puissant l'affirme.\n\n**Origines**\n\n- l'**humanisme** du XVIe siècle (Montaigne)\n- **Descartes** : le doute méthodique\n- les **savants** : Galilée, Newton\n- les **voyages**, qui montrent d'autres mœurs\n- l'exemple de l'Angleterre, où le pouvoir du roi est limité\n\n## 2. Ses domaines\n\n- **religion** : contre le fanatisme, pour la **tolérance** (Voltaire)\n- **politique** : contre l'absolutisme ; séparation des pouvoirs (**Montesquieu**), contrat social (**Rousseau**)\n- **société** : contre les privilèges et l'**esclavage**\n- **savoir** : l'***Encyclopédie*** (1751-1772), dirigée par **Diderot** et d'Alembert\n- **éducation** : *Émile* de Rousseau\n\n**Ses limites** : plusieurs penseurs des Lumières ont gardé des préjugés sur les femmes ou sur les Africains ; quelques-uns ont profité du commerce colonial.\n\n## 3. Ses armes\n\n- l'**ironie** : dire le contraire de ce que l'on pense\n- le **regard étranger** : dans les *Lettres persanes* (1721), deux Persans s'étonnent de Paris\n- le **conte philosophique** : *Candide* (1759)\n- le **théâtre** : dans *Le Mariage de Figaro* (1784) de **Beaumarchais**, un valet défie son maître : *« Vous vous êtes donné la peine de naître, et rien de plus. »*\n- le dictionnaire, la lettre, le pamphlet\n\n## 4. Un exemple\n\nDans *Candide*, un esclave mutilé de Surinam dit : *« C'est à ce prix que vous mangez du sucre en Europe. »* Pas de cris. Une phrase calme, et le lecteur devient **complice**.\n\n## À retenir\n\n- Raison, tolérance, liberté, savoir.\n- L'ironie fait participer le lecteur.",
+      "exercises": [
+        {
+          "title": "Qui a écrit ?",
+          "statement": "a) *Candide* ; b) *Lettres persanes* ; c) *Du contrat social* ; d) *Le Mariage de Figaro*.",
+          "hint": "Quatre auteurs.",
+          "solution": "a) Voltaire ; b) Montesquieu ; c) Rousseau ; d) Beaumarchais.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi la phrase de l'esclave de Surinam est-elle si forte ?",
+          "hint": "Qui est « vous » ?",
+          "solution": "*Vous* met en cause le lecteur. *À ce prix* oppose un plaisir banal (le sucre) à une mutilation. Le ton calme rend l'horreur plus grande : l'esclave constate, le lecteur juge.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Un regard étranger",
+          "statement": "Imagine la lettre d'un voyageur venu de très loin, qui décrit nos habitudes avec le téléphone. Vingt lignes, avec ironie.",
+          "hint": "Il ignore le mot « téléphone ».",
+          "solution": "On vérifie : naïveté feinte ; description étrange d'un geste banal ; ironie comprise sans être expliquée ; critique visée identifiable ; forme de la lettre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Types de textes et argumentation",
+      "theme": "L'esprit critique",
+      "summary": "Reconnaître l'intention, suivre le raisonnement.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne recette, un conte, une notice, un discours : même langue, cinq **intentions**.\n\n## 1. Les types de textes\n\n- **narratif** : raconter ; verbes d'action, repères de temps\n- **descriptif** : montrer ; imparfait ou présent, adjectifs, repères de lieu\n- **argumentatif** : convaincre ; thèse, connecteurs\n- **explicatif** : faire comprendre ; présent, définitions, *en effet*\n- **injonctif** : faire agir ; impératif, infinitif\n\nOn y ajoute le **dialogue**. Un même texte en mêle souvent plusieurs : on cherche le type **dominant**.\n\n## 2. L'enchaînement des idées\n\n1. **thèse** : l'idée défendue\n2. **arguments** : les raisons\n3. **exemples** : les preuves concrètes\n4. **conclusion**\n\nOn peut y ajouter la **thèse adverse** et sa **réfutation**.\n\n## 3. Un texte annoté\n\n> *(thèse)* Il faut ouvrir une bibliothèque dans chaque quartier. *(argument 1)* D'abord, lire coûte cher : *(exemple)* un roman vaut plusieurs repas. *(argument 2)* Ensuite, beaucoup d'élèves n'ont chez eux ni table ni silence. *(thèse adverse)* On répondra que tout est sur le téléphone. *(réfutation)* Mais un écran qui sonne n'a jamais appris à personne à se concentrer. *(conclusion)* Une salle, des tables, des livres : c'est peu, et cela change une vie.\n\n## 4. Types d'arguments\n\n- d'**expérience** ; d'**autorité** (un spécialiste) ; **logique** ; par **analogie** ; par les **conséquences**\n\n**Argument ou exemple ?** L'argument est général ; l'exemple est un cas.\n\n## À retenir\n\n- Le type dépend de l'intention.\n- Thèse, arguments, exemples, conclusion.",
+      "exercises": [
+        {
+          "title": "Quel type ?",
+          "statement": "a) « Ajoutez l'eau, remuez. » b) « La photosynthèse est… » c) « Il courut, tomba, se releva. » d) « Au fond, une case blanche luisait. »",
+          "hint": "Intention.",
+          "solution": "a) Injonctif ; b) explicatif ; c) narratif ; d) descriptif.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Argument ou exemple ?",
+          "statement": "a) « Le sport unit les peuples. » b) « En 1995, l'équipe de rugby d'Afrique du Sud a rassemblé Noirs et Blancs. » c) « Le sport coûte cher aux États. »",
+          "hint": "Général ou particulier ?",
+          "solution": "a) et c) sont des arguments (opposés) ; b) est un exemple qui soutient a).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Argumenter",
+          "statement": "Rédige un texte de vingt lignes : thèse, deux arguments, deux exemples, une objection réfutée. Sujet : l'uniforme à l'école.",
+          "hint": "Choisis ton camp.",
+          "solution": "On vérifie : thèse dès le début ; arguments distincts ; exemples précis ; objection présentée honnêtement puis réfutée ; connecteurs variés ; conclusion qui ne répète pas.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Le résumé de texte et la discussion",
+      "theme": "Techniques d'expression",
+      "summary": "La contraction de texte.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn ami a raté le match. Tu as trente secondes. Tu gardes quoi ? Tu viens de résumer.\n\n## 1. Les règles\n\n- **réduire** au **quart** en général (la consigne le précise), avec une marge de 10 %\n- garder l'**ordre** des idées\n- garder l'**énonciation** : si l'auteur dit *je*, je dis *je*\n- **reformuler** : ne pas recopier\n- **ne rien ajouter** : ni avis, ni « l'auteur dit que »\n- indiquer le **nombre de mots**\n\n## 2. La méthode\n\n1. lire deux fois ; dégager **thème** et **thèse**\n2. découper en parties\n3. pour chacune, noter l'**idée essentielle** ; écarter exemples et répétitions\n4. repérer les **liens** logiques\n5. rédiger, puis **compter**\n\n## 3. Les stratégies de reformulation\n\n- **mot englobant** : *les tables, les chaises, les armoires* → *les meubles*\n- **nominalisation** : *parce que les prix ont augmenté* → *à cause de la hausse des prix*\n- **synonyme**\n- **voix, structure** : *Il est regrettable que…* → *Hélas,…*\n\n## 4. Exemple\n\n> **Texte (87 mots).** On répète que les jeunes ne lisent plus. C'est faux. Ils lisent du matin au soir : des messages, des légendes de photos, des paroles de chansons, des règles de jeux. Mais cette lecture est rapide, hachée, vite oubliée. Lire un roman demande autre chose : du silence, de la patience, l'acceptation de ne pas tout comprendre tout de suite. Ce n'est donc pas l'envie de lire qui manque à la jeunesse ; c'est l'habitude de la durée. Et une habitude, cela s'apprend.\n\n> **Résumé (21 mots).** Les jeunes lisent sans cesse, mais vite et superficiellement. Il leur manque non l'envie, mais une patience qui s'apprend.\n\n## 5. La discussion\n\nAprès le résumé, on discute **une idée** du texte : introduction, deux parties, conclusion. Même méthode que la dissertation, en plus court.\n\n## À retenir\n\n- Essentiel, ordre, énonciation, mes mots.\n- On compte *l'arbre* pour deux mots, *c'est-à-dire* pour quatre.",
+      "exercises": [
+        {
+          "title": "Reformuler",
+          "statement": "Remplace par un seul mot : a) *les mères, les pères, les tuteurs* ; b) *ne pas tenir sa promesse* ; c) *des mangues, des oranges, des papayes*.",
+          "hint": "Mot englobant ou précis.",
+          "solution": "a) les parents (les responsables) ; b) trahir (se dédire) ; c) des fruits.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger un résumé",
+          "statement": "« Dans ce texte, l'auteur dit que les jeunes lisent des messages, des légendes, des chansons, et je suis d'accord avec lui. » Trouve trois fautes de méthode.",
+          "hint": "Énonciation, exemples, avis.",
+          "solution": "1) « l'auteur dit que » est interdit ; 2) les exemples ne doivent pas être énumérés ; 3) on ne donne pas son avis dans le résumé.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Résumer",
+          "statement": "Résume en 25 mots (± 10 %) : « On admire les héros des films, qui sauvent le monde en deux heures. On oublie ceux qui le sauvent chaque jour sans musique : l'infirmière de nuit, le balayeur de l'aube, la mère qui saute un repas. Leur courage n'a pas de spectateurs. C'est peut-être le plus grand, car il n'attend rien. »",
+          "hint": "Un mot englobant pour les trois exemples.",
+          "solution": "Proposition (27 mots) : « Nous admirons les héros spectaculaires du cinéma, mais négligeons les courageux anonymes du quotidien. Leur bravoure, invisible et désintéressée, est sans doute la plus grande de toutes. » On compte selon l'usage indiqué.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Les figures de style",
+      "theme": "Richesses stylistiques",
+      "summary": "Analogie, substitution, opposition, insistance, omission.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« J'ai attendu longtemps. » « J'ai attendu mille ans. » La seconde phrase est fausse… et plus vraie.\n\n## 1. Figures d'analogie\n\n- **comparaison** : avec un outil. *fort **comme** un baobab*\n- **métaphore** : sans outil. *Cet homme est un baobab.*\n- **personnification** : *La nuit **marchait** pieds nus.*\n- **allégorie** : une idée devient personnage. *La Mort et sa faux.*\n\n## 2. Figures de substitution\n\n- **métonymie** : le contenant pour le contenu, le lieu pour les gens. *boire **un verre** ; **Lomé** s'éveille*\n- **synecdoque** : la partie pour le tout. *cent **têtes** de bétail*\n- **périphrase** : *le roi des animaux*\n- **euphémisme** : atténuer. *Il **s'est éteint**.*\n\n## 3. Figures d'opposition\n\n- **antithèse** : deux idées opposées. *Petit pays, grand cœur*\n- **oxymore** : deux mots contraires unis. *« Cette obscure clarté qui tombe des étoiles »* (Corneille, *Le Cid*)\n- **antiphrase**, ironie : *Bravo ! Quel succès !* (devant un échec)\n- **paradoxe** : idée contraire à l'opinion\n\n## 4. Figures d'insistance\n\n- **hyperbole** : *mourir de rire* ; **anaphore** : répétition en tête ; **gradation** : *Va, cours, vole*\n- **accumulation** ; **litote** : dire moins pour suggérer plus. *« Va, je ne te hais point »* (Corneille)\n\n## 5. Figures d'omission et de construction\n\n- **ellipse** : *L'un partit, l'autre non.* ; **chiasme** (croisé) : *Il faut manger pour vivre et non vivre pour manger* ; **parallélisme** ; **asyndète** : pas de lien. *Je suis venu, j'ai vu, j'ai vaincu.*\n\n## 6. Analyser\n\nNommer, **citer**, dire l'**effet**. *Une figure sans effet expliqué ne rapporte rien.*\n\n## À retenir\n\n- Comparaison : outil présent ; métaphore : outil absent.\n- Euphémisme : atténuer ; litote : dire moins pour plus.",
+      "exercises": [
+        {
+          "title": "Apparier",
+          "statement": "a) « Les morts ne sont pas morts. » b) Ce sac pesait une tonne ! c) Le vent gémissait. d) l'astre du jour.",
+          "hint": "Paradoxe, hyperbole, personnification, périphrase.",
+          "solution": "a) Paradoxe ; b) hyperbole ; c) personnification ; d) périphrase.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Nommer et expliquer",
+          "statement": "a) « Toute la classe a ri. » b) « un silence assourdissant » c) « Ce n'est pas mauvais ! » (devant un plat excellent)",
+          "hint": "Effet ?",
+          "solution": "a) Métonymie : la classe pour les élèves ; effet d'unité. b) Oxymore : silence si fort qu'il gêne. c) Litote : on dit moins pour louer davantage.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Écrire et analyser",
+          "statement": "Décris un orage en huit lignes avec cinq figures différentes. Numérote-les, nomme-les et explique l'effet de deux d'entre elles.",
+          "hint": "Anaphore, métaphore, gradation…",
+          "solution": "On vérifie : figures réellement présentes et bien nommées ; variété ; effet expliqué (peur, grandeur, mouvement) ; texte cohérent, et non catalogue.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Tonalités et musique des mots",
+      "theme": "Richesses stylistiques",
+      "summary": "Registres, rimes, assonances, allitérations.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> Il pleure dans mon cœur\n>\n> Comme il pleut sur la ville\n\n(Verlaine, *Romances sans paroles*, 1874.) Lis à voix haute. Qu'entends-tu tomber ?\n\n## 1. Les tonalités (registres)\n\n- **lyrique** : sentiments personnels ; *je*, exclamations, nature\n- **pathétique** : susciter la pitié ; souffrance, larmes\n- **tragique** : un destin écrase l'homme ; fatalité, mort, dilemme\n- **comique** : faire rire ; gestes, mots, situations\n- **satirique** : se moquer pour critiquer ; ironie, caricature\n- **épique** : exploits grandis ; hyperboles, foules\n\n**Pathétique ou tragique ?** Dans le tragique, il n'y a **pas d'issue**.\n\n## 2. Les sons\n\n- **allitération** : répétition d'une **consonne**. *« Pour qui sont ces serpents qui sifflent sur vos têtes ? »* (Racine, *Andromaque*)\n- **assonance** : répétition d'une **voyelle**. *Les sanglots longs / Des violons* (Verlaine)\n- **rimes** : *plates* AABB, *croisées* ABAB, *embrassées* ABBA\n\n**Interpréter** : [s] peut suggérer un sifflement ou un souffle, [r] la dureté, [o] la gravité. Mais un son n'a pas de sens **par lui-même** : c'est le contexte qui décide.\n\n## 3. Verlaine, une analyse\n\n*pleure / pleut* : la même suite de sons unit le chagrin et la pluie. *Il pleure*, tournure impersonnelle : le poète subit sa tristesse sans en connaître la cause. **Lyrique** et mélancolique.\n\n## À retenir\n\n- Une tonalité se prouve par des indices.\n- Allitération : consonne ; assonance : voyelle.",
+      "exercises": [
+        {
+          "title": "Quelle tonalité ?",
+          "statement": "a) « Ô mes amis, quel bonheur de vous revoir ! » b) « Le ministre coupa trois rubans et inaugura le trou. » c) « L'enfant serrait la photo de sa mère absente. »",
+          "hint": "Émotion, moquerie, pitié.",
+          "solution": "a) Lyrique ; b) satirique ; c) pathétique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Entendre",
+          "statement": "« Le vent voilé vole vers la ville. » Nomme le procédé et propose un effet.",
+          "hint": "Quelle consonne ?",
+          "solution": "Allitération en [v] : elle imite le souffle léger et continu du vent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Changer de tonalité",
+          "statement": "Raconte la perte d'une chaussure en cinq lignes tragiques, puis en cinq lignes satiriques. Explique tes moyens.",
+          "hint": "Fatalité d'un côté, ironie de l'autre.",
+          "solution": "On vérifie : vocabulaire du destin et exclamations (le contraste avec un sujet banal crée un effet héroï-comique) ; ironie et caricature ; explication de deux procédés par version.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "title": "Le participe passé et l'accord du verbe",
+      "theme": "Étude de la langue",
+      "summary": "Les accords qui coûtent des points.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Les lettres que j'ai *reçu*… » Stop. Où est le COD ?\n\n## 1. Sans auxiliaire\n\nAccord comme un **adjectif**. *Des portes ferm**ées***. En tête, invariables : *vu, excepté, ci-joint, étant donné*.\n\n## 2. Avec être\n\nAccord avec le **sujet**. *Elles sont part**ies**.*\n\n## 3. Avec avoir\n\n- pas de COD, ou COD **après** : invariable. *Elles ont chant**é**. J'ai reç**u** des lettres.*\n- COD **avant** : accord avec le COD. *Les lettres que j'ai reç**ues**. Je les ai l**ues**.*\n\n**Cas particuliers**\n\n- *en* : invariable. *Des fruits, j'en ai mang**é**.*\n- verbes impersonnels : *les pluies qu'il y a **eu***\n- *coûté, valu, pesé, duré* + complément de mesure : invariables. *les mille francs que ce livre a **coûté***\n\n## 4. L'accord du verbe\n\n- **sujet inversé** : *Au loin brill**ent** deux feux.*\n- **plusieurs sujets** : pluriel ; personnes mêlées : *Toi et moi **partons**.*\n- ***ou*, *ni*** : pluriel, ou singulier si l'un exclut l'autre. *Yao ou Koffi **sera** président.*\n- **qui** : accord avec l'antécédent. *C'est moi qui **suis** venu.*\n- **collectif** + complément pluriel : selon le sens. *Une foule d'enfants **couraient** (ou courait).*\n- ***on, chacun, tout le monde*** : singulier ; ***la plupart, beaucoup*** : pluriel\n\n## À retenir\n\n- Avoir : je cherche le COD et sa **place**.\n- « C'est moi qui **ai** raison », jamais « qui a ».",
+      "exercises": [
+        {
+          "title": "Accorder",
+          "statement": "a) Les robes qu'elle a (cousu). b) Ils sont (revenu). c) Elle a (vendu) ses poules. d) Des enfants (endormi).",
+          "hint": "COD avant, être, COD après, adjectif.",
+          "solution": "a) cousues ; b) revenus ; c) vendu ; d) endormis.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le verbe",
+          "statement": "a) C'est toi qui (avoir) la clé. b) La plupart (savoir). c) Sous l'arbre (dormir) trois chiens. d) Ni lui ni elle ne (venir).",
+          "hint": "Présent.",
+          "solution": "a) as ; b) savent ; c) dorment ; d) viennent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Corriger et justifier",
+          "statement": "« Des histoires, ma grand-mère m'en a raconté beaucoup. Celles que j'ai préféré étaient celles qui faisait peur. C'est moi qui les a noté dans un cahier. »",
+          "hint": "Quatre erreurs ; en a raconté est correct.",
+          "solution": "Celles que j'ai **préférées** (COD *que* = celles) ; qui **faisaient** (antécédent pluriel) ; c'est moi qui les **ai** **notées** (1re personne ; COD *les* avant). *En a raconté* : invariable avec *en*.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "title": "Les substituts du nom",
+      "theme": "Étude de la langue",
+      "summary": "Éviter les répétitions, assurer la cohérence.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Afi appelle Rose. Elle lui dit qu'elle a perdu son livre. » Qui a perdu le livre de qui ?\n\n## 1. Les substituts grammaticaux\n\n- **pronoms personnels** : *il, le, lui, en, y*\n- **démonstratifs** : *celui-ci, celle-là, cela, ce*\n- **possessifs** : *le mien, la sienne, le leur*\n- **relatifs** : *qui, que, dont, où, lequel*\n- **indéfinis** : *certains, chacun, d'autres*\n\n## 2. Les substituts lexicaux\n\n- **synonyme** : *le garçon, le gamin*\n- **mot englobant** : *le manguier → l'arbre*\n- **périphrase** : *Lomé → la capitale togolaise*\n- **mot qui juge** : *le voleur → ce misérable*\n- **nominalisation** : *Il partit. **Ce départ** surprit tout le monde.*\n\n## 3. Éviter l'ambiguïté\n\n*Afi appelle Rose. **Celle-ci** a perdu son livre.* → *celle-ci* reprend le dernier nom, Rose.\n\n## 4. *Leur* ou *leurs* ?\n\n- devant un verbe : pronom, invariable. *Je **leur** parle.*\n- devant un nom : déterminant. ***leurs** amis*\n- *le leur, les leurs* : pronoms possessifs\n\n## 5. *Dont*\n\n*La fille **dont** je connais le frère* (et non *dont je connais son frère*).\n\n## À retenir\n\n- Un pronom doit avoir un référent clair.\n- Un substitut lexical apporte une information ou un jugement.",
+      "exercises": [
+        {
+          "title": "Nature",
+          "statement": "a) *la mienne* ; b) *celui-là* ; c) *dont* ; d) *lui* ; e) *chacun*.",
+          "hint": "Cinq classes.",
+          "solution": "a) Possessif ; b) démonstratif ; c) relatif ; d) personnel ; e) indéfini.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Supprimer les répétitions",
+          "statement": "« Le chasseur vit un lion. Le lion dormait. Le chasseur s'approcha du lion. Le lion ouvrit un œil. »",
+          "hint": "Alterne pronoms et périphrases.",
+          "solution": "Exemple : « Le chasseur vit un lion qui dormait. Il s'en approcha. Le fauve ouvrit un œil. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Substituts et jugement",
+          "statement": "Écris un portrait de dix lignes d'un personnage public imaginaire. Désigne-le par six substituts lexicaux : trois flatteurs, trois critiques. Que remarques-tu ?",
+          "hint": "Le bâtisseur, le bavard…",
+          "solution": "On vérifie : six reprises variées ; référent toujours clair ; remarque : le choix du substitut oriente le lecteur sans argument explicite, d'où la vigilance devant un article de presse.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "title": "Lire une œuvre intégrale",
+      "theme": "Œuvres au programme",
+      "summary": "La fiche de lecture ; Kourouma, Pliya, Sartre, Barrigah.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nSix mois après, que reste-t-il d'un livre ? Une fiche bien faite, et tout revient.\n\n## 1. La fiche de lecture\n\n1. **Présentation** : auteur, titre, genre, édition, date\n2. **Résumé** : vingt lignes, au présent, sans commentaire\n3. **Personnages** : identité, caractère, **relations** (un schéma aide)\n4. **Thèmes**, avec une page de référence\n5. **Écriture** : narrateur, langue, tonalité\n6. **Portée** : que veut dire l'auteur ? est-ce encore actuel ?\n7. **Citations** : trois, avec la page\n8. **Mon avis**, justifié\n\n## 2. *Les Soleils des indépendances* (1968)\n\n**Ahmadou Kourouma** (Côte d'Ivoire, 1927-2003).\n\n**Fama Doumbouya**, dernier prince du Horodougou, est ruiné et déclassé après les indépendances. Dans la capitale, il vit des funérailles. Sa femme **Salimata**, blessée par la vie, travaille et espère en vain un enfant. Arrêté pour des raisons politiques puis libéré, Fama veut rentrer mourir chez lui et trouve une frontière fermée.\n\n**Thèmes** : désillusion, fin d'un monde, stérilité, condition des femmes, frontières coloniales. **Écriture** : un français travaillé par le rythme et les images du **malinké** ; *soleils* signifie ici *époque*.\n\n## 3. *L'Arbre fétiche* (1971)\n\n**Jean Pliya** (Bénin, 1931-2015). La nouvelle qui donne son titre au recueil oppose un arbre sacré et les agents chargés de l'abattre. **Thèmes** : tradition et modernité, sacré, orgueil, courage.\n\n## 4. *La P… respectueuse* (1946)\n\n**Jean-Paul Sartre** (France, 1905-1980). Pièce sur le racisme dans le sud des États-Unis. Un homme noir est accusé à tort. **Lizzie**, une femme méprisée par la société, connaît la vérité. Une famille puissante fait pression sur elle pour qu'elle mente. **Thèmes** : racisme, justice, pouvoir de la respectabilité, mauvaise foi, liberté de dire non.\n\n## 5. *Le Trône royal* (1993)\n\nPièce de théâtre de Mgr **Nicodème Barrigah-Benissan** (Togo), autour du pouvoir et des traditions africaines. *(À lire en classe : le professeur complétera les personnages et l'action.)*\n\n## À retenir\n\n- Résumer n'est pas commenter.\n- Une citation se note avec sa page.",
+      "exercises": [
+        {
+          "title": "Vérifier",
+          "statement": "a) Qui est Fama ? b) Que signifie *soleils* dans le titre ? c) Quel conflit oppose *L'Arbre fétiche* ?",
+          "hint": "Relis les parties 2 et 3.",
+          "solution": "a) Le dernier prince des Doumbouya, ruiné. b) L'époque, l'ère. c) Le respect du sacré et la modernité.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Résumé ou commentaire ?",
+          "statement": "a) « Fama quitte la prison. » b) « Kourouma dénonce ici l'arbitraire. » c) « Salimata prépare de la bouillie à vendre. » d) « Ce personnage incarne le courage des femmes. »",
+          "hint": "Fait ou interprétation ?",
+          "solution": "Résumé : a), c). Commentaire : b), d).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mentir pour vivre ?",
+          "statement": "Dans *La P… respectueuse*, des gens « respectables » demandent un mensonge. En vingt lignes : la respectabilité garantit-elle l'honnêteté ? Appuie-toi sur la pièce et sur un exemple actuel.",
+          "hint": "L'ironie du titre.",
+          "solution": "On attend : l'ironie du titre (qui est vraiment respectable ?) ; la pression du rang et de l'argent ; la distinction entre réputation et valeur morale ; un exemple actuel précis ; une conclusion nette. Le professeur vérifie les références au texte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "title": "Écriture d'invention : défendre une cause",
+      "theme": "Techniques d'expression",
+      "summary": "Du problème à la solution.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn mur sépare deux quartiers. Tu as une page pour convaincre qu'il faut l'abattre. Par quoi commences-tu : un chiffre, une histoire, une question ?\n\n## 1. Lire la consigne\n\n- **genre** : lettre, discours, article, dialogue, récit ?\n- **qui** parle, **à qui** ?\n- **but** et **ton**\n- **contraintes** : longueur, procédés, faits à reprendre\n\nUne « invention » hors consigne est hors sujet.\n\n## 2. Construire\n\n1. **Problème** : un fait concret\n2. **Position**\n3. **Arguments** et **exemples**\n4. **Objection** et réponse\n5. **Solution** réaliste\n6. **Appel**\n\n## 3. Émouvoir et convaincre\n\nQuestions oratoires, anaphore, image forte, adresse directe. Mais aussi des **faits**.\n\n> Madame le Maire,\n>\n> Chaque matin, Essi, huit ans, traverse la route nationale entre deux camions. Hier, une moto l'a frôlée. Faudra-t-il qu'elle tombe pour que nous agissions ? Deux bandes blanches et un ralentisseur coûtent moins cher qu'un regret. On nous dira que le budget est voté. Qu'on nous donne la peinture : les parents tiendront le pinceau.\n\n*Un cas, une question, une comparaison, une objection, une solution.*\n\n## 4. Relire\n\nLe destinataire est-il respecté ? La solution est-elle possible ? Le ton reste-t-il le même ?\n\n## À retenir\n\n- Un visage touche plus qu'une statistique ; les deux ensemble convainquent.\n- Finir par ce que l'on demande.",
+      "exercises": [
+        {
+          "title": "Analyser une consigne",
+          "statement": "« Vous écrivez au directeur, au nom de votre classe, pour demander un club de lecture. » Genre, auteur, destinataire, ton ?",
+          "hint": "Vouvoiement.",
+          "solution": "Lettre ; un porte-parole de la classe (*nous*) ; le directeur ; ton respectueux et convaincant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'accroche",
+          "statement": "Écris trois ouvertures différentes pour un discours contre le gaspillage de l'eau : un fait, une question, un petit récit.",
+          "hint": "Deux phrases chacune.",
+          "solution": "Exemples : « Un robinet qui goutte remplit un seau par nuit. » « Et si demain, rien ne coulait ? » « Ma grand-mère comptait les gorgées. Je n'ai compris pourquoi qu'à la saison sèche. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Vivre ensemble",
+          "statement": "Écris un discours de trente lignes contre toutes les discriminations, devant ton lycée. Cinq procédés, une objection, une proposition.",
+          "hint": "Commence par un visage.",
+          "solution": "On vérifie : situation de parole respectée ; exemple concret ; deux arguments ; objection traitée ; proposition réalisable (tutorat, journée des cultures…) ; anaphore ou autre figure efficace ; fin mémorable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

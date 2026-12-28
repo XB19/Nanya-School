@@ -1,0 +1,599 @@
+{
+  "course": {
+    "title": "Français 1re",
+    "subjectCode": "FR",
+    "levelCode": "1ER",
+    "description": "Cours complet de 1re, commun aux séries A4, C et D, construit sur le programme officiel de français (2024) : 19 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Science, technologie et morale",
+      "theme": "Science et technologie",
+      "summary": "Progrès, dangers, responsabilité.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« L'homme a marché sur la Lune, et un enfant marche encore cinq kilomètres pour de l'eau. » Que reproche cette phrase : à la science, ou à nous ?\n\n## 1. Définitions\n\n- **Science** : ensemble de connaissances vérifiées par une méthode\n- **Technologie** : mise en œuvre de ces connaissances dans des outils et des procédés\n\n## 2. Les impacts positifs\n\n- **santé** : vaccins, antibiotiques, imagerie\n- **communication** : téléphone, internet\n- **production** : semences, machines, énergie\n- **savoir** : espace, océans, histoire de la vie\n\n## 3. Les impacts négatifs\n\n- **armes** : gaz de 1915, Hiroshima en 1945\n- **environnement** : pollution, climat, déchets\n- **emploi** : métiers supprimés\n- **vie privée** : surveillance, données, fausses images\n- **inégalités** : le progrès des uns, l'attente des autres\n\n## 4. Science et morale\n\nLa science dit **ce qui est** et **ce qui est possible**. La morale demande **ce qui est bon**.\n\n*« Science sans conscience n'est que ruine de l'âme »* (**Rabelais**, *Pantagruel*, 1532).\n\n**Le décalage** : la technique avance vite, la réflexion et la loi suivent lentement. On sait modifier un embryon avant d'avoir décidé si on le doit.\n\n**Qui est responsable ?** Le chercheur, l'entreprise, l'État, l'utilisateur : chacun à son niveau.\n\n## 5. Dans la littérature\n\n- **Jules Verne** : l'enthousiasme, mais aussi l'inquiétude du capitaine Nemo\n- **Mary Shelley**, *Frankenstein* (1818) : le savant abandonne la créature qu'il a faite ; la faute n'est pas de créer, mais de ne pas **répondre** de sa création\n- **la science-fiction** imagine les conséquences pour nous alerter\n\n## À retenir\n\n- Possible n'est pas synonyme de permis.\n- Le progrès a besoin d'un gouvernail.",
+      "exercises": [
+        {
+          "title": "Science ou morale ?",
+          "statement": "a) « Comment cloner une brebis ? » b) « A-t-on le droit de cloner un être humain ? » c) « Quel est le risque d'erreur ? »",
+          "hint": "Ce qui est possible, ce qui est bon.",
+          "solution": "a) et c) science ; b) morale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La faute de Frankenstein",
+          "statement": "Pourquoi dit-on que la faute du savant est l'abandon ? Applique cette idée à une technologie actuelle.",
+          "hint": "Que devient une invention lâchée sans règles ?",
+          "solution": "Il crée puis fuit ses responsabilités : c'est le rejet qui rend la créature violente. De même, lancer un réseau social sans prévoir le harcèlement, c'est abandonner sa création.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plan",
+          "statement": "« La science suffit-elle au bonheur de l'homme ? » Plan détaillé en trois parties avec deux références littéraires.",
+          "hint": "Suffit-elle…",
+          "solution": "I. Elle y contribue : santé, temps, savoir. II. Elle n'y suffit pas : elle peut détruire ; elle ne donne ni sens ni amitié (*Frankenstein*, Rabelais). III. Associée à la morale, à la justice et aux arts, elle devient un moyen du bonheur. Exemples précis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La versification : vers, syllabes, rimes",
+      "theme": "Poésie",
+      "summary": "Compter juste, nommer juste.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Un vers, c'est une ligne qui rime. » Faux deux fois : un vers peut ne pas rimer, et une phrase peut courir sur trois vers.\n\n## 1. Le vers\n\nUnité du poème, marquée par le **retour à la ligne** et par un **rythme**.\n\n- **alexandrin** : 12 syllabes ; **décasyllabe** : 10 ; **octosyllabe** : 8 ; vers **impairs** : 5, 7, 9, aimés de Verlaine pour leur légèreté\n\n## 2. Le e muet\n\n- devant une **consonne** : il compte. *cett**e** nuit* : 3\n- devant une **voyelle** ou un *h* muet : il s'élide. *cett(e) ombre* : 2\n- en **fin de vers** : il ne compte pas\n\n## 3. Diérèse et synérèse\n\n- **diérèse** : deux voyelles en **deux** syllabes. *li-on, vi-o-lon* : ralentit, met en relief\n- **synérèse** : en **une**. *lion* : 1\n\n*Les sanglots longs / Des vi-o-lons* : 4 syllabes, il **faut** la diérèse.\n\n## 4. Vers et phrase\n\n- **enjambement** : la phrase continue au vers suivant sans pause\n- **rejet** : un mot court passe **au début** du vers suivant\n- **contre-rejet** : un mot court est placé **à la fin** du vers et annonce la suite\n\nChez Rimbaud :\n\n> Accrochant follement aux herbes des haillons\n>\n> D'argent ; où le soleil, de la montagne fière,\n>\n> Luit : c'est un petit val qui mousse de rayons.\n\n*D'argent* et *Luit* sont des **rejets** : la lumière jaillit en tête de vers.\n\n## 5. Les rimes\n\n- **nature** (genre) : **féminine** si elle finit par un *e* muet ; **masculine** sinon\n- **disposition** : **plates** AABB ; **croisées** ABAB ; **embrassées** ABBA\n- **qualité**, selon les sons communs : **pauvre** 1 (*beau / mot*) ; **suffisante** 2 (*cheval / fatal*) ; **riche** 3 et plus (*rivière / fière* : [jɛR])\n\n## 6. Strophes et formes\n\ndistique 2, tercet 3, quatrain 4, quintil 5, sizain 6. **Sonnet** : deux quatrains, deux tercets. **Ballade**, **ode**, **fable**, **vers libres**.\n\n## À retenir\n\n- Rejet : au début du vers suivant ; contre-rejet : à la fin du vers.\n- La technique n'a d'intérêt que pour son **effet**.",
+      "exercises": [
+        {
+          "title": "Compter",
+          "statement": "a) « C'est un trou de verdure où chante une rivière » ; b) « Pâle dans son lit vert où la lumière pleut ».",
+          "hint": "E devant voyelle, e devant consonne.",
+          "solution": "a) C'est-un-trou-de-ver-du-r(e)où-chan-t(e)u-ne-ri-vière = 12. b) Pâ-le-dans-son-lit-vert-où-la-lu-miè-re-pleut = 12.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rejet",
+          "statement": "Dans l'extrait de Rimbaud, quel est l'effet des deux rejets ?",
+          "hint": "Que met-on en lumière ?",
+          "solution": "*D'argent* et *Luit* se détachent en tête de vers : l'éclat de la rivière et du soleil frappe l'œil. La phrase déborde comme l'eau. Cette lumière prépare le contraste avec la fin.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyser une strophe",
+          "statement": "Étudie la versification du deuxième quatrain du *Dormeur du val* (leçon « Analyser un poème ») : mètre, rimes (nature, disposition, qualité), rejets, effets.",
+          "hint": "nue / bleu / nue / pleut.",
+          "solution": "Alexandrins. Rimes croisées : *nue / nue* (féminine, mots homonymes : *tête nue*, *la nue* = le ciel) ; *bleu / pleut* (masculine ; deux sons communs, [l] et [ø] : suffisante). Rejet de *Dort* : le verbe isolé surprend, et inquiète après relecture.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Figures de style et registres",
+      "theme": "Richesses stylistiques",
+      "summary": "Les outils du commentaire.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n« Cette figure de style montre bien la beauté du texte. » Zéro point. Pourquoi ?\n\n## 1. Opposition\n\n- **antithèse**, **oxymore**, **paradoxe**, **antiphrase**\n\n*« Je vis, je meurs ; je me brûle et me noie »* (**Louise Labé**, 1555) : antithèses qui disent le désordre de l'amour.\n\n## 2. Insistance\n\n- **anaphore**, **répétition**, **gradation**, **accumulation**, **hyperbole**, **pléonasme** expressif, **litote**\n\n## 3. Construction\n\n- **parallélisme** : même structure ; **chiasme** : structure croisée\n- **ellipse**, **asyndète** ; **polysyndète** : répétition du lien (*et… et… et*)\n- **anacoluthe** : rupture de construction. *« Le nez de Cléopâtre, s'il eût été plus court, toute la face de la terre aurait changé »* (Pascal)\n- **zeugme** : *Il prit son chapeau et la fuite.*\n- **interrogation oratoire**, **apostrophe**\n\n## 4. Les registres\n\n- **réaliste** : donner l'illusion du vrai ; détails précis, chiffres, milieux, langue des personnages\n- **tragique** : fatalité, impuissance, mort ; vocabulaire du destin, interrogations, invocations\n- **pathétique** : émouvoir ; souffrance, faiblesse, larmes\n- *lyrique, comique, satirique, épique, fantastique*\n\n## 5. La méthode en trois temps\n\n1. **citer**\n2. **nommer**\n3. **interpréter**\n\n> *(1)* « Il est étendu dans l'herbe, sous la nue » : *(2)* par le choix d'un vocabulaire calme, proche de l'euphémisme, *(3)* le poète laisse croire au sommeil et rend la découverte finale plus brutale.\n\n## À retenir\n\n- Citer, nommer, interpréter.\n- Une figure se juge à son effet dans **ce** texte.",
+      "exercises": [
+        {
+          "title": "Nommer",
+          "statement": "a) « Il prit la porte et ses jambes à son cou. » b) « Et la mer, et le vent, et la nuit. » c) « Un silence éloquent. » d) « Va, cours, vole, et nous venge. »",
+          "hint": "Construction, opposition, insistance.",
+          "solution": "a) Zeugme ; b) polysyndète ; c) oxymore ; d) gradation.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel registre ?",
+          "statement": "a) « La chambre mesurait trois mètres. Un poêle, deux chaises, une odeur de chou. » b) « Ô ciel ! où que je fuie, ton arrêt me poursuit ! »",
+          "hint": "Détails ; destin.",
+          "solution": "a) Réaliste ; b) tragique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interpréter",
+          "statement": "Analyse en huit lignes le vers de Louise Labé : « Je vis, je meurs ; je me brûle et me noie. »",
+          "hint": "Quatre verbes, deux couples.",
+          "solution": "Deux antithèses (*vis / meurs*, *brûle / noie*) en parallélisme ; présent ; *je* répété. L'accumulation de verbes opposés rend sensible un être déchiré par l'amour ; le feu et l'eau, éléments ennemis, coexistent en lui. Registre lyrique. Décasyllabe : la coupe après *meurs* accentue le choc.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Les champs : lexical, sémantique, dérivationnel",
+      "theme": "Étude de la langue",
+      "summary": "Trois manières de regrouper les mots.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Terre, terrien, atterrir, enterrer* / *terre, mer, ciel, montagne* / *la terre, une terre, par terre*. Trois listes, trois logiques.\n\n## 1. Le champ lexical\n\nMots qui se rapportent à un même **thème**, quelle que soit leur nature. *Guerre : soldat, combattre, sanglant, tranchée.*\n\nDans un texte, il révèle un thème, parfois **caché**. Deux champs qui s'opposent créent une **tension**.\n\n## 2. Le champ sémantique\n\nEnsemble des **sens** d'un même mot. ***Cœur*** : organe ; centre (*au cœur de la ville*) ; courage (*avoir du cœur*) ; sentiment ; couleur aux cartes.\n\n- **sens propre** / **sens figuré** ; mot **polysémique** / mot **monosémique** (*oxygène*)\n\n## 3. Le champ morphologique (famille de mots)\n\nMots formés sur un même **radical**. *Port : porter, transport, apport, portable, importer.*\n\n- **préfixe** + radical + **suffixe**. *in-**fatig**-able*\n- radical **savant** ou **populaire** : *mère, maternel ; œil, oculaire ; eau, aquatique*\n\n**Attention** : la ressemblance trompe. *Terrible* n'est pas de la famille de *terre*.\n\n## 4. S'en servir dans un commentaire\n\n> Le champ lexical de la nature (*verdure, rivière, soleil, herbe, cresson*) installe un décor paisible ; quelques mots discrets (*pâle, malade, froid*) forment un second réseau, celui de la mort.\n\nOn ne se contente pas de **lister** : on dit ce que le réseau **construit**.\n\n## À retenir\n\n- Lexical : un thème. Sémantique : un mot, ses sens. Morphologique : un radical.\n- Un second champ discret est souvent le plus important.",
+      "exercises": [
+        {
+          "title": "Quel champ ?",
+          "statement": "a) *lait, laitier, allaiter, lactique* ; b) *hôpital, soigner, fièvre, médecin* ; c) *feuille* d'arbre, de papier, de présence.",
+          "hint": "Trois logiques.",
+          "solution": "a) Morphologique ; b) lexical ; c) sémantique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Radicaux savants",
+          "statement": "Trouve l'adjectif savant : a) *père* ; b) *nuit* ; c) *ville* ; d) *cheval* ; e) *enfant*.",
+          "hint": "Le latin.",
+          "solution": "a) paternel ; b) nocturne ; c) urbain ; d) équestre (ou équin, hippique) ; e) infantile (ou puéril, avec une nuance).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux réseaux",
+          "statement": "Écris un paragraphe de dix lignes sur une fête, où un champ lexical discret laisse deviner un malheur. Souligne les deux réseaux.",
+          "hint": "Un verre qui tombe, une chaise vide…",
+          "solution": "On vérifie : champ dominant de la joie ; cinq mots au moins du second réseau, glissés sans explication ; montée de l'inquiétude ; soulignements exacts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Le commentaire composé : analyser un poème",
+      "theme": "Techniques d'expression",
+      "summary": "Du premier regard aux axes de lecture.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\n> C'est un trou de verdure où chante une rivière,\n>\n> Accrochant follement aux herbes des haillons\n>\n> D'argent ; où le soleil, de la montagne fière,\n>\n> Luit : c'est un petit val qui mousse de rayons.\n>\n> Un soldat jeune, bouche ouverte, tête nue,\n>\n> Et la nuque baignant dans le frais cresson bleu,\n>\n> Dort ; il est étendu dans l'herbe, sous la nue,\n>\n> Pâle dans son lit vert où la lumière pleut.\n>\n> Les pieds dans les glaïeuls, il dort. Souriant comme\n>\n> Sourirait un enfant malade, il fait un somme :\n>\n> Nature, berce-le chaudement : il a froid.\n>\n> Les parfums ne font pas frissonner sa narine ;\n>\n> Il dort dans le soleil, la main sur sa poitrine,\n>\n> Tranquille. Il a deux trous rouges au côté droit.\n\n**Arthur Rimbaud**, *Le Dormeur du val*, octobre 1870\n\nRelis le poème maintenant que tu connais la fin. Qu'est-ce qui a changé ?\n\n## 1. Le commentaire composé\n\nUne étude **organisée** autour de deux ou trois **axes**, qui montre **comment** la forme produit le sens. Il ne suit pas le texte ligne à ligne et ne sépare jamais le **fond** de la **forme**.\n\n## 2. Observer\n\n- **situation** : octobre 1870, guerre entre la France et la Prusse ; Rimbaud a **16 ans**\n- **forme** : sonnet, alexandrins\n- **énonciation** : troisième personne ; un appel à la *Nature*\n- **mouvement** : de la vallée au soldat, puis au corps, puis à la blessure, comme une caméra qui s'approche\n\n## 3. Relever\n\nUn tableau à trois colonnes au brouillon : **citation / procédé / effet**.\n\n- *chante, fière, berce* : personnifications ; nature vivante, maternelle\n- *haillons d'argent, mousse de rayons* : métaphores ; lumière\n- *Dort, il dort, il fait un somme, il dort* : répétition ; insistance suspecte\n- *bouche ouverte, pâle, malade, froid* : indices de mort\n- *ne font pas frissonner sa narine* : il ne respire plus\n- *Tranquille.* : rejet ; puis phrase brève\n- *deux trous rouges* : couleur violente ; *trou* reprend *trou de verdure*\n\n## 4. Grouper en axes\n\n1. **Une nature lumineuse et maternelle**\n2. **Un sommeil inquiétant**\n3. **Une dénonciation silencieuse de la guerre**\n\n## À retenir\n\n- Citation, procédé, effet : toujours les trois.\n- Un axe est une idée sur le texte, pas un procédé.",
+      "exercises": [
+        {
+          "title": "Indices",
+          "statement": "Relève quatre indices qui annoncent la mort avant le dernier vers.",
+          "hint": "Corps, couleur, température, immobilité.",
+          "solution": "*bouche ouverte*, *pâle*, *malade*, *il a froid*, *ne font pas frissonner sa narine* (il ne respire plus). Quatre au choix.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un bon axe ?",
+          "statement": "Lesquels sont de bons axes ? a) « Les métaphores » ; b) « Une nature protectrice » ; c) « Les rimes et les rejets » ; d) « La mort cachée sous le sommeil ».",
+          "hint": "Idée ou procédé ?",
+          "solution": "b) et d) : ce sont des idées sur le texte. a) et c) sont des procédés, qui serviront de preuves dans les axes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Compléter le tableau",
+          "statement": "Analyse, selon citation, procédé, effet : a) « Souriant comme / Sourirait un enfant malade » ; b) « Nature, berce-le chaudement ».",
+          "hint": "Contre-rejet ; apostrophe.",
+          "solution": "a) Comparaison et contre-rejet de *comme* : la phrase hésite ; l'enfant dit la jeunesse, *malade* fissure la douceur. b) Apostrophe et impératif, personnification : la nature devient mère ; *chaudement* s'oppose à *froid* : la berceuse arrive trop tard.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Le commentaire composé : rédiger",
+      "theme": "Techniques d'expression",
+      "summary": "Introduction, développement, conclusion.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nTu as les axes et les preuves. Reste à construire une maison, pas un tas de pierres.\n\n## 1. L'introduction\n\n1. **Mise en contexte** : époque, mouvement, thème\n2. **Présentation** du texte : auteur, titre, recueil, date, nature, idée générale\n3. **Annonce** des axes\n\n> La guerre de 1870 jette sur les routes des milliers de jeunes gens. Arthur Rimbaud, qui n'a alors que seize ans, compose un sonnet, « Le Dormeur du val », où un soldat semble se reposer au bord d'une rivière. Le dernier vers révèle qu'il est mort. Nous verrons comment le poète peint d'abord une nature lumineuse et maternelle, puis comment ce sommeil devient inquiétant, avant de montrer que cette douceur porte une accusation contre la guerre.\n\n## 2. La structure d'un axe\n\n- phrase d'**introduction** de l'axe\n- deux ou trois **paragraphes** : idée, citation, procédé, interprétation\n- **bilan** et **transition**\n\n## 3. Un paragraphe rédigé\n\n> Ce sommeil n'est pourtant pas aussi paisible qu'il paraît. Le verbe « dormir » revient trois fois, renforcé par « il fait un somme » : une telle insistance finit par éveiller le soupçon. Le rejet de « Dort » au début du vers 7 isole le mot, comme s'il fallait le regarder de plus près. En même temps, des détails troublants se glissent dans la description : la « bouche ouverte », le teint « pâle », la comparaison avec un « enfant malade ». Enfin, le vers 12 constate que les parfums « ne font pas frissonner sa narine » : sous l'apparence d'une notation délicate, le poète nous dit que l'homme ne respire plus.\n\n## 4. La transition\n\n> Le lecteur attentif a donc deviné. Reste à comprendre pourquoi Rimbaud a tant retardé la vérité.\n\n## 5. La conclusion\n\n1. **Bilan** des axes\n2. **Jugement** : originalité, force\n3. **Ouverture** : autre œuvre, autre art\n\n> En cachant la mort sous les couleurs du sommeil, Rimbaud ne crie pas : il montre, et la dernière phrase suffit. Ce contraste entre la vie de la nature et la mort d'un presque enfant condamne la guerre plus sûrement qu'un discours. D'autres poètes, plus tard, retrouveront cette arme de la simplicité.\n\n## 6. Erreurs fréquentes\n\nParaphrase ; fond et forme séparés ; procédés sans effet ; *« Dans ce texte, l'auteur nous parle de… »* ; vers cités sans barre oblique (/) entre eux.\n\n## À retenir\n\n- Les citations s'intègrent à la phrase.\n- Du plus évident au plus profond.",
+      "exercises": [
+        {
+          "title": "Remettre en ordre",
+          "statement": "Introduction : a) annonce des axes ; b) contexte ; c) présentation du texte.",
+          "hint": "Du large au précis.",
+          "solution": "b), c), a).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Intégrer une citation",
+          "statement": "Corrige : « Il y a une métaphore : \"mousse de rayons\". C'est beau. »",
+          "hint": "Phrase, procédé, effet.",
+          "solution": "Exemple : « Grâce à la métaphore du val \"qui mousse de rayons\", la lumière devient une matière vivante et légère, presque de l'écume, qui remplit tout le décor. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger un axe",
+          "statement": "Rédige entièrement le premier axe : « Une nature lumineuse et maternelle ». Deux paragraphes, quatre citations, une transition.",
+          "hint": "Lumière ; soins maternels.",
+          "solution": "Paragraphe 1 : lumière (*haillons d'argent, luit, mousse de rayons, la lumière pleut*), rejets, couleurs. Paragraphe 2 : personnifications (*chante, fière, berce-le*), le *lit vert*, le berceau. Transition : mais pourquoi demander à la nature de réchauffer un dormeur en plein soleil ?",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Mutations de la société africaine et migrations",
+      "theme": "Littérature africaine",
+      "summary": "Conflits, nouveaux modes de vie, départs.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDans la même cour, une grand-mère bénit le repas, un oncle regarde la bourse sur son téléphone, une cousine appelle de Libreville. Combien d'Afriques sous ce manguier ?\n\n## 1. Les conflits\n\n- **de générations** : mariage, métier, religion\n- **de cultures** : école étrangère, langue, vêtement\n- **sociaux** : ville et village, riches et pauvres, hommes et femmes\n- **politiques** : colonisation, dictatures, guerres civiles\n- **intérieurs** : le personnage est divisé. Samba Diallo, dans *L'Aventure ambiguë* de Cheikh Hamidou Kane, ne sait plus où est sa place\n\n## 2. Les mutations\n\n*familiales* (de la grande famille au couple), *économiques* (salaire, commerce, chômage), *religieuses*, *techniques*, *linguistiques*, *politiques*.\n\n## 3. Les migrations\n\n**Avantages** : travail, études, transferts d'argent, échanges culturels, projets au retour.\n\n**Inconvénients** : voyages mortels, exploitation, racisme, solitude, perte de compétences pour le pays, familles éclatées.\n\n**Solutions** : formation et emploi sur place ; voies légales et sûres ; lutte contre les trafiquants ; information honnête par ceux qui sont partis ; accueil digne.\n\n## 4. Étudier un texte\n\n1. **Idée générale** et thème\n2. **Manifestations** : relever les faits\n3. **Procédés** : champs lexicaux opposés, dialogues, ironie\n4. **Portée** : que veut faire comprendre l'auteur ?\n\n> Au pays, on l'appelait « le Parisien ». À Paris, on l'appelait « l'Africain ». Il rêvait parfois qu'on l'appelait par son nom.\n\n*Parallélisme* et *antithèse* : partout, il est l'autre. *Chute* : le besoin d'être reconnu comme **personne**. Registre pathétique discret.\n\n## 5. Trois romans\n\n*L'Aventure ambiguë* (Kane, 1961), *Une si longue lettre* (Mariama Bâ, 1979), *Le Ventre de l'Atlantique* (Fatou Diome, 2003).\n\n## À retenir\n\n- Le conflit extérieur devient souvent un conflit intérieur.\n- Informer, former, protéger : trois réponses aux migrations dangereuses.",
+      "exercises": [
+        {
+          "title": "Quel conflit ?",
+          "statement": "a) Un père refuse que sa fille soit mécanicienne. b) Un étudiant a honte de son accent. c) Un village s'oppose à un maire corrompu.",
+          "hint": "Générations, intérieur, politique.",
+          "solution": "a) Générations (et rapport entre hommes et femmes) ; b) intérieur, culturel ; c) politique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analyser",
+          "statement": "Dans l'extrait « Au pays, on l'appelait… », montre comment la construction exprime la solitude.",
+          "hint": "Deux phrases symétriques, une troisième différente.",
+          "solution": "Le parallélisme des deux premières phrases enferme le personnage entre deux étiquettes, chacune fausse. *On* reste anonyme. La troisième phrase rompt la symétrie : *rêvait* montre que la simple reconnaissance est devenue un rêve.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux axes",
+          "statement": "Sur le même extrait, propose deux axes de commentaire et rédige un paragraphe de l'un d'eux.",
+          "hint": "Exil ; identité.",
+          "solution": "Axes possibles : « Un homme étranger partout » ; « Le désir d'exister par soi-même ». On vérifie : citation, procédé, effet ; pas de paraphrase ; lien avec le thème de la migration.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Noms et adjectifs composés",
+      "theme": "Étude de la langue",
+      "summary": "Pluriels et accords.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Des couche-tard, des nouveau-nés, des jupes bleu marine.* Rien ne va comme on croit !\n\n## 1. Les noms composés\n\n- **verbe + verbe** : invariable. *des va-et-vient, des laissez-passer*\n- **nom + verbe** ou **verbe + nom** : le verbe est invariable. *des porte-drapeaux* (ou *porte-drapeau*), *des tire-bouchons*\n- **adverbe + nom** : le nom varie. *des arrière-boutiques, des avant-scènes*\n- **nom + nom**, **nom + adjectif** : voir le sens. *des wagons-restaurants, des timbres-poste, des sourds-muets*\n\n## 2. Les adjectifs composés\n\n- **adjectif + adjectif** : les deux varient. *des filles sourd**es**-muett**es**, des sauces aigr**es**-douc**es***\n- **élément invariable + adjectif** : le second seul. *des contes **franco**-africain**s**, des lois **anti**sociales, l'**avant**-dernièr**e** page, des peuples **ouest**-africain**s***\n- **adjectif employé comme adverbe** : invariable. *des enfants **court**-vêtu**s**, des **nouveau**-né**s*** ; mais *des nouve**aux** venus, des fleurs fraîch**es** écloses*\n- **dérivé d'un nom composé** : seul le second varie. *extrême-oriental → des arts **extrême**-orientaux ; moyen-âge → des églises moyen**âgeuses***\n- **sans aucun adjectif** : invariable. *des tissus **bon marché**, des gens **comme il faut**, une allure **bon enfant***\n\n## 3. Les couleurs\n\n- simple : accord. *vertes* ; nom de chose : invariable. *des pagnes **indigo**, **crème***\n- composée : invariable. *des yeux **gris-vert**, des chemises **bleu ciel***\n\n## À retenir\n\n- Préfixes en *-o* (franco-, socio-) et adverbes : invariables.\n- Couleur composée : invariable.",
+      "exercises": [
+        {
+          "title": "Accorder",
+          "statement": "a) des arts (gréco-romain) ; b) des chemises (vert olive) ; c) des paroles (aigre-doux) ; d) des prix (bon marché).",
+          "hint": "Quatre règles.",
+          "solution": "a) gréco-romains ; b) vert olive ; c) aigres-douces ; d) bon marché.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Au pluriel",
+          "statement": "a) un arrière-goût ; b) un va-et-vient ; c) un nouveau-né ; d) une avant-première ; e) un porte-parole.",
+          "hint": "Verbe, adverbe, nouveau = nouvellement.",
+          "solution": "a) des arrière-goûts ; b) des va-et-vient ; c) des nouveau-nés ; d) des avant-premières ; e) des porte-parole (ou porte-paroles, orthographe rectifiée).",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Rédiger",
+          "statement": "Décris une cérémonie en dix lignes avec quatre noms composés et quatre adjectifs composés, tous au pluriel.",
+          "hint": "Pagnes bleu nuit, porte-drapeaux…",
+          "solution": "On vérifie les huit accords, leur justification orale, et la cohérence de la description.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Cause, conséquence, locutions et cohérence",
+      "theme": "Étude de la langue",
+      "summary": "Tenir le fil d'un texte.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il a plu. Mon frère aime le riz. Le chat est donc parti. » Trois phrases justes, un texte fou. Que manque-t-il ?\n\n## 1. Exprimer la cause\n\n- **conjonctions** : *parce que, puisque, comme, étant donné que, d'autant plus que, sous prétexte que* ; *non que* + subjonctif\n- **prépositions** : *à cause de, grâce à, en raison de, faute de, à force de, sous l'effet de*\n- **participe** : *Étant malade, il resta.* ; **deux-points**\n\n## 2. Exprimer la conséquence\n\n- **conjonctions** : *si bien que, de sorte que, au point que, tellement… que* ; *assez… pour que* + subjonctif\n- **adverbes** : *donc, ainsi, par conséquent, dès lors, c'est pourquoi* ; *aussi* + inversion : *Aussi **partit-il***\n\n## 3. Les locutions\n\n- **prépositives** + nom ou infinitif : *afin de, au lieu de, à l'insu de, quant à* (et non *tant qu'à*)\n- **conjonctives** + verbe conjugué : *afin que, à mesure que, à moins que, de peur que*\n\n## 4. La cohérence textuelle\n\n1. **reprise** : pronoms, substituts ; chaque pronom a un référent clair\n2. **progression** : chaque phrase apporte du nouveau\n3. **non-contradiction**\n4. **connexion** : connecteurs, repères de temps et de lieu\n5. **temps** verbaux homogènes ; même **personne**, même **registre**\n\n**Trois progressions** : thème **constant**, **linéaire** (le propos devient thème), **éclatée** (un thème général puis ses parties).\n\n## À retenir\n\n- *Aussi* en tête, au sens de *donc*, entraîne l'inversion.\n- Un texte cohérent reprend **et** avance.",
+      "exercises": [
+        {
+          "title": "Prépositive ou conjonctive ?",
+          "statement": "a) de peur que ; b) à l'insu de ; c) à mesure que ; d) au lieu de.",
+          "hint": "Que ou de ?",
+          "solution": "Conjonctives : a), c). Prépositives : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger",
+          "statement": "a) « Malgré qu'il pleut, il sort. » b) « Tant qu'à moi, je reste. » c) « Il était absent, aussi nous sommes partis. »",
+          "hint": "Mode, locution, inversion.",
+          "solution": "a) Bien qu'il pleuve, il sort. b) Quant à moi, je reste. c) … aussi sommes-nous partis.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Réparer un texte",
+          "statement": "Réécris de façon cohérente : « Ama aime lire. Le livre est cher. Il va à la bibliothèque. Elle ferme à midi. Il est déçu. Il revient demain. »",
+          "hint": "Qui est « il » ? Quels liens ?",
+          "solution": "Exemple : « Ama aime lire, mais les livres sont chers. Elle va donc à la bibliothèque. Comme celle-ci ferme à midi, la jeune fille, arrivée trop tard, repart déçue. Elle reviendra le lendemain. » On vérifie référents, liens, temps.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "La dissertation littéraire",
+      "theme": "Techniques d'expression",
+      "summary": "Traiter un sujet sur la littérature.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nSujet : « Un roman doit être utile. » Partagez-vous ce point de vue ? Attention : on ne te demande pas si tu aimes les romans.\n\n## 1. Analyser\n\n- **thème** : la fonction du roman\n- **mots clés** : *doit* (obligation) ; *utile* (instruire ? changer la société ?)\n- **présupposé** : l'œuvre se juge à son service\n- **contraire** : beauté, plaisir, évasion\n- **problème** : le roman vaut-il par son utilité ou par lui-même ?\n\n## 2. Chercher des exemples\n\nAu moins **quatre œuvres**, d'époques et de pays différents. Pour chacune : auteur, titre, **un épisode précis**, ce qu'il prouve.\n\n## 3. Le plan\n\n**I. Le roman peut servir.** 1) Il instruit. 2) Il dénonce : *Les Misérables* de Hugo ; *Les Bouts de bois de Dieu* de **Sembène Ousmane** (1960), sur la grève des cheminots.\n\n**II. Mais il n'est pas un outil.** 1) Il plaît et fait rêver. 2) Un message trop visible étouffe l'histoire ; l'art pour l'art (Gautier).\n\n**III. Il est utile parce qu'il est un art.** 1) En nous faisant vivre d'autres vies, il élargit notre humanité. 2) C'est par sa **langue** que Kourouma nous fait sentir un monde.\n\n## 4. L'introduction\n\n> Quand Victor Hugo publie *Les Misérables* en 1862, il espère que son livre ne sera pas « inutile ». Beaucoup de lecteurs pensent comme lui qu'« un roman doit être utile ». Est-ce pourtant à ses services qu'on mesure une œuvre ? Nous verrons que le roman peut instruire et combattre, puis qu'il perd son âme s'il n'est qu'un outil, avant de montrer que sa véritable utilité tient à son art.\n\n## 5. La conclusion\n\nBilan, **réponse**, ouverture.\n\n## À retenir\n\n- Un exemple = un épisode, pas un titre.\n- La synthèse déplace la question : *de quelle utilité parle-t-on ?*",
+      "exercises": [
+        {
+          "title": "Bon exemple ?",
+          "statement": "a) « Dans beaucoup de livres africains, on parle de la tradition. » b) « Dans *Une si longue lettre*, Ramatoulaye refuse d'épouser son beau-frère. »",
+          "hint": "Précis ?",
+          "solution": "b) : œuvre, personnage, épisode. a) est vague et inutilisable.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Problématiser",
+          "statement": "Sujet : « Le théâtre est fait pour être vu, non pour être lu. » Mots clés, présupposé, problème.",
+          "hint": "Fait pour, non.",
+          "solution": "*Fait pour* (destination), *vu / lu* (opposés). Présupposé : la lecture trahirait le théâtre. Problème : la pièce existe-t-elle pleinement sans la scène, ou le texte a-t-il une valeur propre ?",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une dissertation",
+          "statement": "Sur ce sujet, rédige l'introduction, un paragraphe complet et la conclusion, avec le plan détaillé au brouillon.",
+          "hint": "Molière, didascalies, Musset.",
+          "solution": "Plan possible : I. La scène l'accomplit : voix, corps, public (Molière). II. La lecture a ses droits : style, liberté d'imaginer ; Musset appelait ses pièces *Un spectacle dans un fauteuil*. III. Lire en metteur en scène : le lecteur joue la pièce dans sa tête. On vérifie la qualité du paragraphe.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "L'accord du verbe et la conduite d'un dialogue",
+      "theme": "Étude de la langue",
+      "summary": "Écrire juste, écouter juste.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« C'est nous qui *a* gagné ! » crie l'équipe. Et la grammaire perd.\n\n## 1. Le sujet *qui*\n\nLe verbe s'accorde avec l'**antécédent**, y compris en personne. *moi qui **suis**, toi qui **as**, nous qui **avons**, vous qui **êtes***\n\nAprès *le premier qui, le seul qui* : troisième personne. *Tu es le seul qui **sache**.*\n\n## 2. Les sujets indéfinis\n\n- *chacun, aucun, personne, nul, tout le monde* : **singulier**. *Aucun des élèves n'**est** venu.*\n- *la plupart, beaucoup, bien des, peu* : **pluriel**\n- *plus d'un* : **singulier** ; *moins de deux* : **pluriel**\n- *un des… qui* : souvent pluriel. *C'est un des livres qui m'**ont** marqué.*\n- **collectif** : *Une dizaine de personnes **attendent*** ; *Le groupe d'élèves **chante*** : selon l'élément qui domine\n\n## 3. Autres cas\n\n- sujets résumés par *tout, rien* : singulier. *Les rires, les chants, tout **cessa**.*\n- *ainsi que, comme* : pluriel si le sens est *et* ; singulier entre virgules. *Le lion, comme le léopard, **chasse**.*\n- *c'est / ce sont* : *Ce **sont** mes amis* ; *C'est nous*\n\n## 4. Conduire un dialogue\n\n**Écouter** la question jusqu'au bout ; repérer le **mot interrogatif** ; distinguer question **ouverte** et **fermée** ; faire **répéter** ou reformuler : *Voulez-vous dire que… ?* ; répondre à **toute** la question ; **relancer**.\n\n**Implicite** : *« Vous habitez loin ? »* peut vouloir dire : *Serez-vous à l'heure ?*\n\n## À retenir\n\n- C'est moi qui **ai** ; c'est toi qui **as**.\n- Bien répondre commence par bien écouter.",
+      "exercises": [
+        {
+          "title": "Accorder",
+          "statement": "a) C'est vous qui (dire, présent) cela. b) Aucun ne (répondre). c) Bien des gens (penser). d) Plus d'un (échouer, passé composé).",
+          "hint": "Antécédent, indéfinis.",
+          "solution": "a) dites ; b) répond ; c) pensent ; d) a échoué.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'implicite",
+          "statement": "Que veut vraiment savoir le recruteur ? a) « Vous avez beaucoup d'activités ? » b) « Où vous voyez-vous dans cinq ans ? »",
+          "hint": "Disponibilité, projet.",
+          "solution": "a) Serez-vous disponible, organisé ? b) Avez-vous un projet, resterez-vous ? On répond à la question **et** à l'inquiétude.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Interview",
+          "statement": "Écris une interview de seize répliques d'un artisan de ta ville : deux questions fermées, quatre ouvertes, une relance, une reformulation.",
+          "hint": "Comment, pourquoi, racontez-moi…",
+          "solution": "On vérifie : types de questions identifiés dans la marge ; enchaînement naturel ; accords ; portrait de l'artisan qui se dessine.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "Résumé de texte et discussion",
+      "theme": "Techniques d'expression",
+      "summary": "La contraction de texte à l'examen.",
+      "durationMinutes": 150,
+      "content": "## Pour commencer\n\nLe résumé vaut 6 points, la discussion 6. Beaucoup d'élèves choisissent ce sujet « parce qu'il est facile », et oublient de compter les mots.\n\n## 1. Rappel de la méthode\n\nLire, dégager la thèse, découper, garder l'essentiel et les liens, reformuler, compter. Marge : **10 %**.\n\n## 2. Le texte (environ 230 mots)\n\n> Nous accusons volontiers le téléphone de voler le temps de nos enfants. L'accusation est commode : elle innocente les parents. Regardons pourtant une table familiale un soir ordinaire. Le père fait défiler les nouvelles, la mère répond à un message, l'aîné regarde un match, et le plus jeune, qui n'a pas encore d'appareil, regarde les autres. Qui lui a appris que l'écran vaut mieux qu'un visage ?\n>\n> Je ne crois pas que la machine soit mauvaise. Elle m'a permis d'entendre la voix d'un frère parti depuis dix ans ; elle a sauvé, dans mon village, une femme dont l'accouchement tournait mal. Un outil capable de cela mérite mieux que nos malédictions.\n>\n> Mais un outil se pose. On ne dort pas avec sa houe. Ce qui nous manque n'est donc pas la force d'interdire, c'est le courage de donner l'exemple. Une heure sans écran, chaque soir, pour toute la maison, parents compris : voilà une loi qu'aucun parlement ne votera et que chacun peut appliquer dès demain.\n>\n> On me dira que c'est peu. Je réponds que les grandes habitudes ont toujours commencé par de petites heures. L'enfant à qui l'on a parlé saura parler. Celui que l'on a regardé saura regarder. Les autres apprendront, eux aussi : ils apprendront ce que nous leur montrons.\n\n(Texte rédigé pour ce cours.)\n\n## 3. Le découpage\n\n1. Accuser le téléphone, c'est oublier l'exemple des adultes.\n2. L'outil est utile.\n3. Il faut un usage limité par tous.\n4. Les petites habitudes éduquent.\n\n## 4. Le résumé au quart (57 mots, à 10 % près)\n\n> On accuse le téléphone pour mieux oublier la responsabilité des parents, qui donnent l'exemple. Je ne condamne pas cet outil : il rapproche et sauve. Encore faut-il savoir s'en séparer. Plutôt qu'interdire, imposons-nous chaque soir, adultes compris, un moment sans écran. L'effort paraît modeste, mais les enfants imitent ce qu'ils voient : notre attention leur enseignera l'attention.\n\n*(63 mots : c'est la limite haute de la marge, qui va de 52 à 63.)*\n\n## 5. La discussion\n\nSujet : *« Ce qui nous manque […], c'est le courage de donner l'exemple. » L'exemple des parents suffit-il à éduquer ?*\n\n- introduction : citer l'auteur, reformuler, problème, plan\n- I. La force de l'exemple\n- II. Ses limites : amis, école, écrans, règles\n- conclusion\n\n## À retenir\n\n- L'énonciation du texte (*je*) reste celle du résumé.\n- Une métaphore se traduit : *On ne dort pas avec sa houe* → il faut savoir s'en séparer.",
+      "exercises": [
+        {
+          "title": "Vrai ou faux ?",
+          "statement": "a) On peut citer le texte dans le résumé. b) On garde l'ordre des idées. c) On écrit « l'auteur pense que ». d) On indique le nombre de mots.",
+          "hint": "Règles.",
+          "solution": "a) Faux ; b) vrai ; c) faux ; d) vrai.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Condenser",
+          "statement": "Réduis en dix mots environ : « Le père fait défiler les nouvelles, la mère répond à un message, l'aîné regarde un match, et le plus jeune regarde les autres. »",
+          "hint": "Mot englobant.",
+          "solution": "« Toute la famille s'absorbe dans ses écrans devant le benjamin. » (11 mots, en comptant *s'* à part)",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discuter",
+          "statement": "Rédige la discussion de la partie 5 : trente lignes, deux parties, trois exemples dont un littéraire.",
+          "hint": "Suffit-il : ni oui ni non trop vite.",
+          "solution": "On vérifie : thèse de l'auteur citée et expliquée ; I : l'enfant imite (exemple vécu) ; II : l'exemple ne remplace ni la parole, ni les règles, ni l'école ; exemple littéraire exact ; réponse nette en conclusion.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Paix et sécurité dans le monde",
+      "theme": "Paix et sécurité",
+      "summary": "Le thème et les poèmes de la paix.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n*« La guerre, c'est la paix »* : c'est l'un des slogans mensongers du roman *1984* de **George Orwell**. Quand les mots se retournent, le danger n'est pas loin.\n\n## 1. Définitions\n\n- **Paix** : absence de guerre, mais aussi rapports **justes** et confiance entre les hommes\n- **Sécurité** : situation où l'on est à l'abri des menaces : violence, faim, maladie, catastrophe. On parle de **sécurité humaine**\n\n## 2. Les causes de l'insécurité\n\n- **politiques** : dictature, élections contestées, frontières\n- **économiques** : pauvreté, ressources (eau, terre, minerais), trafics\n- **idéologiques** : fanatisme, racisme, extrémisme violent\n- **sociales** : chômage, exclusion, sentiment d'injustice\n- **environnementales** : sécheresse, terres perdues\n\n## 3. Bâtir la paix\n\nDialogue, justice, éducation, partage ; au niveau mondial, l'**ONU** (1945) ; en Afrique, l'**Union africaine** et la **CEDEAO**. Les **femmes** et les **jeunes** y ont un rôle majeur.\n\n## 4. Étudier un poème sur la paix\n\n1. **Idée générale**\n2. **Indices de la violence** : champ lexical, sons durs, images de destruction\n3. **Tonalités** : pathétique, tragique, lyrique, polémique\n4. **Moyens** pour évoquer la paix : contraste, symboles (colombe, rameau, enfant, blé), futur d'espoir, impératif\n\nDans *Le Dormeur du val*, la paix est le **décor** ; la guerre, une seule ligne. **Agrippa d'Aubigné**, pendant les guerres de Religion, compare la France à une mère dont les deux enfants se battent sur son sein.\n\n## 5. Un poème\n\n> On a compté les ponts, les blés et les maisons.\n>\n> On n'a pas su compter la chaise restée vide.\n>\n> Posez vos vieux fusils au pied de la raison :\n>\n> l'enfant qui vient a soif, et le puits est limpide.\n\n(Écrit pour ce cours.) *Anaphore* (*on a compté / on n'a pas su compter*), *métonymie* de la chaise, *impératif*, *symbole* du puits.\n\n## À retenir\n\n- La paix est plus que le silence des armes.\n- Un poème montre la perte et ouvre un avenir.",
+      "exercises": [
+        {
+          "title": "Quelle cause ?",
+          "statement": "a) Deux villages se disputent un puits. b) Un groupe veut imposer sa croyance par la force. c) Des jeunes sans travail rejoignent des trafiquants.",
+          "hint": "Trois familles.",
+          "solution": "a) Économique et environnementale (ressource) ; b) idéologique ; c) sociale et économique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La chaise vide",
+          "statement": "Explique le deuxième vers du poème. Pourquoi est-il plus fort qu'un nombre de morts ?",
+          "hint": "Une chose pour une personne.",
+          "solution": "La chaise vide désigne l'absent (métonymie) : chacun imagine le sien. Un nombre se compte, une absence se vit. L'opposition *compté / pas su compter* montre que les bilans officiels manquent l'essentiel.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Commenter",
+          "statement": "Rédige deux paragraphes de commentaire sur ce quatrain : « Le bilan impossible de la guerre » ; « Un appel à l'avenir ».",
+          "hint": "Vers 1-2, puis 3-4.",
+          "solution": "1) Anaphore, énumération, métonymie, ton grave. 2) Impératif, *raison* personnifiée ou lieu sacré où l'on dépose les armes, présent de l'enfant *qui vient*, symboles de l'eau pure. Forme : alexandrins, rimes croisées. Citations intégrées.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "Du poème au discours : argumenter pour la paix",
+      "theme": "Paix et sécurité",
+      "summary": "Marques de subjectivité et texte argumentatif.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Trois mille personnes ont fui. » « Trois mille malheureux ont **hélas** dû tout abandonner. » Mêmes faits. Deux voix.\n\n## 1. Les marques de la subjectivité (modalisation)\n\n- **verbes** : *croire, sembler, prétendre, regretter*\n- **adverbes** : *peut-être, sans doute, heureusement, hélas*\n- **conditionnel** : *il serait*\n- **vocabulaire** mélioratif ou péjoratif\n- **ponctuation** : ! ? … guillemets de distance\n- **figures** : ironie, hyperbole\n- **pronoms** : *je, nous*\n\n**Degré de certitude** : *il est certain > probable > possible > douteux*. ***Sans doute*** signifie *probablement* ; *sans **aucun** doute* : certainement.\n\n## 2. Attention à l'objectivité apparente\n\nUn texte sans *je* peut être très orienté : par le **choix** des faits, des chiffres, des mots (*rebelles / résistants*), par ce qu'il **tait**.\n\n## 3. Transformer un poème en texte argumentatif\n\n1. **Thème** du poème\n2. **Idée** cachée sous l'image\n3. **Arguments** qui la soutiennent\n4. **Exemples** réels\n5. **Lexique** : *réconciliation, dialogue, désarmer, tolérance, cohésion*\n\n> *Vers* : « On n'a pas su compter la chaise restée vide. »\n>\n> *Argument* : Les pertes humaines d'une guerre ne se réparent pas. On reconstruit un pont en deux ans ; on ne remplace ni un père, ni une institutrice. C'est pourquoi un compromis, même imparfait, vaut mieux qu'une victoire qui laisse des milliers d'absents.\n\n## 4. Construire\n\nThèse ; deux ou trois arguments ; objection (*Et la justice ?*) ; réponse ; appel.\n\n## À retenir\n\n- Modaliser, c'est montrer sa position par rapport à ce que l'on dit.\n- L'image touche, l'argument explique.",
+      "exercises": [
+        {
+          "title": "Relever",
+          "statement": "Relève les marques de subjectivité : « Ce prétendu accord n'est, je le crains, qu'un malheureux chiffon de papier. »",
+          "hint": "Cinq indices.",
+          "solution": "*prétendu* (doute), *je le crains* (verbe, *je*), *ne… que* (restriction), *malheureux* (péjoratif), *chiffon de papier* (métaphore dépréciative).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Neutraliser",
+          "statement": "Réécris cette phrase de façon neutre, puis de façon enthousiaste.",
+          "hint": "Accord signé.",
+          "solution": "Neutre : « Un accord a été signé ; son application reste incertaine. » Enthousiaste : « Cet accord historique ouvre enfin un chemin d'espoir ! »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Transposer",
+          "statement": "Transforme « Posez vos vieux fusils au pied de la raison » en texte argumentatif de vingt-cinq lignes, destiné à des jeunes tentés par la violence.",
+          "hint": "Que gagne-t-on à dialoguer ?",
+          "solution": "On vérifie : idée dégagée (préférer la discussion à la force) ; arguments (la violence appelle la violence ; le dialogue protège aussi celui qui parle) ; exemple réel (Mandela, une réconciliation locale) ; objection traitée ; ton respectueux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "title": "Écrire la suite d'un récit",
+      "theme": "Techniques d'expression",
+      "summary": "Schéma narratif et cohérence.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> La lettre était arrivée un mardi. Maman l'avait posée contre la lampe, sans l'ouvrir. Au bout de trois jours, la poussière commençait à s'y déposer, et personne, à la maison, n'osait plus allumer.\n\nQue contient cette lettre ? Et surtout : pourquoi ne pas l'ouvrir ?\n\n## 1. Lire le début comme un enquêteur\n\n- **narrateur** : *Maman* : un enfant, première personne probable\n- **temps** : plus-que-parfait, imparfait ; récit au passé\n- **lieu, objets** : la lampe, la lettre\n- **ton** : inquiétude, silence\n- **énigme** à résoudre\n\nTout ce que l'on ajoute doit **respecter** ces données.\n\n## 2. Le schéma narratif\n\n1. **situation initiale**\n2. **élément perturbateur**\n3. **péripéties**\n4. **résolution**\n5. **situation finale**\n\nJe repère où s'arrête le début : ici, la perturbation est posée. Je dois écrire péripéties, résolution, fin.\n\n## 3. Garder la voix\n\nMêmes temps, même personne, même registre, phrases de même longueur. **Reprendre** un détail du début (la lampe) donne de l'unité.\n\n## 4. Inventer sans facilité\n\nÀ éviter : *« Soudain, il se réveilla : c'était un rêve »* ; une avalanche d'événements ; un personnage qui sort de nulle part.\n\n**Une bonne suite** choisit **une** piste et la creuse.\n\n> C'est ma petite sœur qui alluma. Elle avait quatre ans, elle avait peur du noir plus que des lettres. L'enveloppe, devant l'ampoule, devint transparente…\n\n## À retenir\n\n- Respecter personne, temps, ton, données.\n- Un détail repris vaut mieux que dix inventés.",
+      "exercises": [
+        {
+          "title": "Compatible ?",
+          "statement": "Peut-on écrire à la suite ? a) « Papa ouvre la lettre et rit. » b) « Le quatrième soir, je pris l'enveloppe. » c) « La famille Durand n'avait pas d'enfants. »",
+          "hint": "Temps, narrateur.",
+          "solution": "a) Non : présent, rupture de temps ; b) oui ; c) non : contredit *Maman* et le narrateur enfant.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le schéma",
+          "statement": "Imagine en cinq lignes le schéma complet de cette histoire.",
+          "hint": "Que craint la mère ?",
+          "solution": "Exemple : 1) famille qui attend des nouvelles du père parti ; 2) une lettre arrive, la mère a peur ; 3) la fillette allume, l'enveloppe laisse voir une photo ; 4) on ouvre : le père annonce son retour, avec une mauvaise nouvelle ; 5) la lampe reste allumée chaque soir.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "La suite",
+          "statement": "Écris la suite en quarante lignes. La lampe doit revenir à la fin avec un sens nouveau.",
+          "hint": "Une seule piste.",
+          "solution": "On vérifie : cohérence des données ; temps ; tension ; dialogue bref ; résolution crédible ; reprise de la lampe chargée de sens ; langue soignée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "title": "Société et mass media",
+      "theme": "Société et mass media",
+      "summary": "Les médias, leurs effets, l'article de presse.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« J'ai vu la vidéo, c'est vrai ! » Qui l'a filmée ? Quand ? Où ? Une vieille image avec une légende neuve suffit à mentir.\n\n## 1. Définition et types\n\n**Mass media** : moyens de diffuser une information à un **très grand nombre** de personnes.\n\n- **écrits** : journaux, magazines, livres\n- **audiovisuels** : radio, télévision, cinéma\n- **numériques** : sites, réseaux sociaux, messageries\n- **affichage**\n\nEn Afrique, la **radio** reste essentielle : peu chère, dans les langues locales, sans besoin de savoir lire.\n\n## 2. Impacts positifs\n\nInformer, instruire, divertir, alerter, contrôler le pouvoir, donner la parole, faire connaître une culture.\n\n## 3. Impacts négatifs\n\nFausses nouvelles, propagande, violence banalisée, uniformisation, dépendance, atteinte à la vie privée, publicité cachée.\n\n## 4. Vérifier une information\n\n**Source**, **date**, **auteur**, **autre source**, **image** (recherche de l'origine), **intention**. Dans le doute, je ne partage pas.\n\n## 5. Le vocabulaire de la presse\n\n- **la une**, **la manchette** (gros titre), **le chapeau**, **l'éditorial**, **la dépêche** (texte bref d'une **agence**), **le reportage**, **l'enquête**, **la légende**, **le billet**\n- *quotidien, hebdomadaire, mensuel* ; **revue** (spécialisée), **magazine** (illustré)\n- *rédacteur en chef, correspondant, pigiste ; tirage, droit de réponse*\n\n## 6. Écrire un article de sensibilisation\n\n1. **Problème** social précis\n2. **Cible**\n3. **Titre** court, **chapeau** (qui, quoi, où, quand)\n4. **Corps** : faits, témoignage, chiffre sourcé, solution\n5. **Chute**\n\n> **Le caniveau n'est pas une poubelle**\n>\n> *Quartier des Palmiers. Trois heures de pluie ont suffi pour inonder douze maisons.*\n>\n> « L'eau est entrée par la cuisine », raconte Afi, couturière. En cause : des sacs plastiques…\n\n(Exemple fictif.)\n\n## À retenir\n\n- Un média diffuse ; un journaliste **vérifie**.\n- Source, date, recoupement.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) Titre principal de la première page ; b) texte bref d'une agence ; c) article qui donne l'avis du journal ; d) texte sous une photo.",
+          "hint": "Vocabulaire.",
+          "solution": "a) La manchette ; b) la dépêche ; c) l'éditorial ; d) la légende.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Un message dit : « URGENT ! Boire de l'eau salée protège de la maladie X. Partagez à 20 contacts ! » Donne quatre raisons de se méfier.",
+          "hint": "Ton, source, demande.",
+          "solution": "Aucune source ni auteur ; ton d'urgence ; demande de partage massif ; conseil de santé sans avis médical ; pas de date. On vérifie auprès d'un centre de santé ou du ministère, et l'on ne partage pas.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon article",
+          "statement": "Écris un article de trente lignes sur un fait social de ton choix : manchette, chapeau, corps, deux paroles rapportées, une solution.",
+          "hint": "Interroge vraiment quelqu'un, avec son accord.",
+          "solution": "On vérifie : cinq questions traitées dès le chapeau ; faits séparés des opinions ; propos exacts et autorisés ; personnes fragiles protégées (pas de nom) ; source du chiffre ; chute.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "title": "Le participe passé : pronominaux et infinitif",
+      "theme": "Étude de la langue",
+      "summary": "Les deux accords les plus redoutés.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n*Elles se sont lavé**es**. Elles se sont lavé les mains.* Une seule question sépare ces deux phrases.\n\n## 1. Les verbes pronominaux\n\n**Je demande : *se* est-il COD ?**\n\n- **se = COD** : accord. *Elles se sont lav**ées*** (elles ont lavé elles-mêmes)\n- **se = COI**, COD **après** : pas d'accord. *Elles se sont lav**é** les mains.*\n- **se = COI**, COD **avant** : accord avec le COD. *Les mains qu'elles se sont lav**ées***\n- **se = COI**, sans COD : invariable. *Elles se sont parl**é**, souri, succédé, nui, plu, menti, rendu compte.*\n\n**Essentiellement pronominaux** (*s'enfuir, se souvenir, s'évanouir, s'absenter*) : accord avec le **sujet**. *Elles se sont enfui**es**.* Exception : *s'arroger*.\n\n**Sens passif** : accord avec le sujet. *Les mangues se sont bien vendu**es**.*\n\n## 2. Le participe suivi d'un infinitif\n\n- **le COD placé avant fait l'action** de l'infinitif : accord. *La chanteuse que j'ai entendu**e** chanter*\n- **il ne la fait pas** : invariable. *La chanson que j'ai entend**u** chanter*\n- ***fait*** + infinitif : toujours **invariable**. *La robe qu'elle s'est **fait** faire*\n- ***laissé*** + infinitif : l'orthographe rectifiée admet l'invariabilité. *Elle s'est laissé tomber.*\n- *dû, pu, voulu, cru* + infinitif (parfois sous-entendu) : invariable. *J'ai fait tous les efforts que j'ai **pu***\n\n## 3. Une démarche\n\n1. Auxiliaire ? 2. Pronominal ? 3. COD ? où ? 4. Infinitif : qui agit ?\n\n![Accord du participe passé des verbes pronominaux](/cours/francais-1re/pronominaux.svg)\n\n## À retenir\n\n- *Se rendre compte* : jamais d'accord avec le sujet.\n- Fait + infinitif : invariable.",
+      "exercises": [
+        {
+          "title": "Accorder",
+          "statement": "a) Elles se sont (téléphoner). b) Ils se sont (blesser). c) Elle s'est (couper) le doigt. d) Les voleurs se sont (enfuir).",
+          "hint": "À qui ? Qui ?",
+          "solution": "a) téléphoné ; b) blessés ; c) coupé ; d) enfuis.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Avec infinitif",
+          "statement": "a) Les enfants que j'ai (voir) jouer. b) Les maisons que j'ai (voir) démolir. c) Les ouvriers qu'il a (faire) venir.",
+          "hint": "Qui fait l'action ?",
+          "solution": "a) vus ; b) vu ; c) fait.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Justifier",
+          "statement": "Corrige et justifie : « Elles se sont rendues compte que les erreurs qu'elles s'étaient reprochés n'étaient pas si graves, et elles se sont souris. »",
+          "hint": "Trois fautes.",
+          "solution": "Elles se sont **rendu** compte (*se* COI, COD *compte* après) ; les erreurs qu'elles s'étaient **reprochées** (COD *que* = erreurs, avant) ; elles se sont **souri** (sourire à : COI, pas de COD).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "title": "Musset, *On ne badine pas avec l'amour*",
+      "theme": "Œuvres au programme",
+      "summary": "Un drame romantique de 1834.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux jeunes gens s'aiment et sont trop fiers pour le dire. Pour se rendre jaloux, ils jouent avec le cœur d'une troisième personne. Le titre avait prévenu.\n\n## 1. L'auteur et la pièce\n\n**Alfred de Musset** (1810-1857), poète et dramaturge **romantique**. Après l'échec d'une pièce en 1830, il écrit pour la **lecture** : *Un spectacle dans un fauteuil*. *On ne badine pas avec l'amour* paraît en **1834** et n'est jouée qu'en 1861.\n\n## 2. L'action\n\n**Acte I.** Perdican, qui vient de finir ses études, et sa cousine **Camille**, sortie du couvent, se retrouvent au château. Le Baron veut les marier. Camille est froide.\n\n**Acte II.** Camille annonce son retour au couvent. Des religieuses blessées par la vie l'ont mise en garde contre les hommes. Perdican lui répond que l'amour fait souffrir, mais qu'il est ce qui donne sens à la vie.\n\n**Acte III.** Perdican découvre une lettre de Camille ; blessé, il courtise **Rosette**, une jeune paysanne, et promet de l'épouser. Camille et Perdican finissent par s'avouer leur amour ; Rosette, cachée, entend tout et meurt. Camille s'en va : *« Elle est morte. Adieu, Perdican ! »*\n\n## 3. Les personnages\n\n- **Camille** : orgueilleuse, inquiète, sincère\n- **Perdican** : tendre et cruel par dépit\n- **Rosette** : innocente **victime**\n- **Le Baron, Blazius, Bridaine, dame Pluche** : pantins **comiques**, occupés de vin et de convenances\n- **Le chœur** des paysans : il commente, comme dans le théâtre antique\n\n## 4. Thèmes\n\nL'**orgueil** contre l'amour ; l'éducation religieuse et la peur de souffrir ; la jeunesse ; les différences **sociales** : on joue avec Rosette parce qu'elle est pauvre.\n\n*« On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime. »* (II, 5)\n\n## 5. Une pièce romantique\n\n- **mélange** du comique et du tragique\n- lieux et temps variés : les règles classiques sont abandonnées\n- **lyrisme** : nature, souvenir, enfance\n\n## À retenir\n\n- Les mots que l'on joue finissent par tuer.\n- Mélange des tons : signe du drame romantique.",
+      "exercises": [
+        {
+          "title": "Qui est-ce ?",
+          "statement": "a) Elle meurt derrière une porte. b) Elle a été élevée au couvent. c) Il veut un mariage de famille. d) Ils commentent l'action.",
+          "hint": "Partie 3.",
+          "solution": "a) Rosette (cachée dans la galerie) ; b) Camille ; c) le Baron ; d) le chœur.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Pantins",
+          "statement": "À quoi servent les personnages comiques dans une histoire qui finit mal ? Deux raisons.",
+          "hint": "Contraste, critique.",
+          "solution": "Ils font rire et allègent ; leur vide fait ressortir la profondeur des jeunes gens ; ils montrent un monde d'adultes incapables de voir le drame qui se prépare. C'est le mélange des tons voulu par les romantiques.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Coupables ?",
+          "statement": "Camille et Perdican sont-ils coupables de la mort de Rosette ? Réponds en vingt-cinq lignes, avec deux références précises.",
+          "hint": "Intention, légèreté, rang social.",
+          "solution": "On attend : ils n'ont pas voulu sa mort, mais l'ont traitée comme un instrument ; la promesse de mariage faite par dépit ; son rang la rend « sans importance » à leurs yeux ; l'orgueil des deux ; conclusion nuancée ; lien avec le titre.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "title": "Alem, Labou Tansi, Atakora, Anaté",
+      "theme": "Œuvres au programme",
+      "summary": "Quatre œuvres africaines contemporaines.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn maître des rituels, conseiller d'un roi, se réveille enchaîné dans la cale d'un navire. Tout ce qu'il savait ne lui sert plus à rien. Ou bien si ?\n\n## 1. *Esclaves*, de Kangni Alem (2009)\n\n**Kangni Alem** (Togo), romancier et dramaturge.\n\n- **cadre** : le royaume du **Danhomè** (Abomey), au début du XIXe siècle, puis le **Brésil**\n- **histoire** : le roi **Adandozan**, qui s'oppose à la traite, est renversé avec l'aide du négrier **Francisco Félix de Souza**, dit **Chacha**. Un prêtre proche du roi est vendu et envoyé au Brésil\n- **thèmes** : complicités africaines et européennes, mémoire, identité, résistance, retour\n- **intérêt** : un roman **historique** qui rouvre une page que l'on préfère taire, et qui rend un nom et une voix aux esclaves\n\n## 2. *La Parenthèse de sang*, de Sony Labou Tansi (1981)\n\n**Sony Labou Tansi** (Congo, 1947-1995). Des soldats cherchent **Libertashio**, un opposant. On leur répète qu'il est **mort** ; mais la capitale interdit de le croire. Ceux qui disent la vérité deviennent coupables.\n\n- **thèmes** : dictature, absurdité de l'ordre, mort, liberté (cachée dans le nom de l'absent)\n- **écriture** : farce et horreur mêlées, langue inventive ; on rit, puis le rire s'étrangle\n- **portée** : un pouvoir qui refuse la réalité peut tuer sans fin\n\n## 3. *Frontières du jour*, de Kouméalo Anaté\n\nUn recueil de **nouvelles** (première édition 2004) d'une écrivaine togolaise née à Kazaboua, chercheuse en communication. Le programme le cite pour ses **figures de femmes**.\n\n**Lire une nouvelle** : récit bref, peu de personnages, une crise, une **chute**.\n\n## 4. *Traces de parcours*, d'Anas Atakora\n\n**Poète** togolais contemporain. Le programme signale son écriture **fragmentaire** : phrases coupées, blancs, éclats.\n\n**Lire un poème fragmentaire** : ne pas chercher d'abord une histoire ; relever les mots qui reviennent, les ruptures, les silences ; lire à voix haute.\n\n*(Pour ces deux recueils, le professeur choisira les textes à étudier en classe.)*\n\n## 5. Fiche commune\n\nPrésentation, résumé, personnages, thèmes, écriture, portée, trois citations avec la page, avis.\n\n## À retenir\n\n- *Esclaves* : mémoire de la traite. *La Parenthèse de sang* : absurdité de la dictature.\n- Nouvelle : brièveté et chute ; poésie fragmentaire : ruptures et silences.",
+      "exercises": [
+        {
+          "title": "Associer",
+          "statement": "a) Adandozan ; b) Libertashio ; c) recueil de nouvelles ; d) écriture fragmentaire.",
+          "hint": "Quatre œuvres.",
+          "solution": "a) *Esclaves* ; b) *La Parenthèse de sang* ; c) *Frontières du jour* ; d) *Traces de parcours*.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'absurde",
+          "statement": "Pourquoi est-il absurde, et terrible, d'interdire de croire à la mort de Libertashio ?",
+          "hint": "Que devient la vérité ?",
+          "solution": "Le pouvoir place son ordre au-dessus des faits : la vérité devient un crime. C'est comique, car on cherche un mort ; terrible, car la recherche n'aura jamais de fin et chacun peut être puni pour avoir dit vrai.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mémoire",
+          "statement": "« À quoi bon raconter l'esclavage aujourd'hui ? » Réponds en vingt-cinq lignes, en t'appuyant sur *Esclaves* et un autre exemple.",
+          "hint": "Connaître, réparer, comprendre le présent.",
+          "solution": "On attend : rendre leur humanité aux victimes ; dire toutes les responsabilités, même gênantes ; reconnaître les formes actuelles d'exploitation ; danger d'entretenir la haine, et réponse ; second exemple exact (*Candide*, un monument, un autre roman).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

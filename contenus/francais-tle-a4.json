@@ -1,0 +1,197 @@
+{
+  "course": {
+    "title": "Français Tle A4 : littérature et médias",
+    "subjectCode": "FR",
+    "levelCode": "TLE",
+    "series": "A4",
+    "description": "Leçons réservées à la Terminale A4, en plus du cours commun, construites sur le programme officiel de français (2024) : 6 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Société et mass media",
+      "theme": "Société et mass media",
+      "summary": "Fonctions, économie, critique.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Si c'est gratuit, c'est toi le produit. » Que vendent les réseaux qui ne te demandent rien ?\n\n## 1. Les types\n\nPresse écrite, radio, télévision, cinéma, internet, réseaux sociaux. Chaque média a sa **force** : la radio va partout, l'écrit approfondit, l'image frappe, le réseau répond.\n\n## 2. Les fonctions\n\n**Des médias** : informer, instruire, divertir, relier, alerter, faire débattre, vendre.\n\n**Du journalisme** : **chercher**, **vérifier**, **hiérarchiser**, **expliquer**, **surveiller** les pouvoirs. On parle de **quatrième pouvoir**.\n\n**Déontologie** : vérifier, séparer faits et commentaires, protéger ses sources, rectifier ses erreurs, respecter la vie privée et la présomption d'innocence.\n\n## 3. L'aspect économique\n\n- **ressources** : vente, abonnement, **publicité**, aide publique, propriétaire\n- celui qui paie peut **influencer**\n- les réseaux vivent de l'**attention** : leurs algorithmes favorisent ce qui choque, car cela retient\n\n## 4. L'aspect social\n\n*Positif* : accès au savoir, mobilisation, voix des oubliés.\n\n*Négatif* : fausses nouvelles, **bulles** où l'on n'entend que son camp, harcèlement, modèles de réussite irréels, propagande.\n\n## 5. L'écrivain face aux médias\n\n- il s'en **sert** : Couchoro publie en feuilleton, Zola lance *J'accuse…!* dans *L'Aurore*\n- il les **critique** : Maupassant, dans *Bel-Ami* (1885), montre un journaliste sans scrupules qui monte par la presse\n- il **avertit** : *Le Mirage des réseaux sociaux* d'Inandjo\n\n## 6. Étudier un texte\n\nIdée générale ; impacts relevés, positifs et négatifs ; position de l'auteur ; procédés ; jugement.\n\n## À retenir\n\n- Un média diffuse, un journaliste vérifie.\n- Demander toujours : qui paie ?",
+      "exercises": [
+        {
+          "title": "Fonction",
+          "statement": "a) Un bulletin annonce une inondation. b) Une enquête révèle un détournement. c) Un feuilleton du soir. d) Un cours à la radio.",
+          "hint": "Quatre fonctions.",
+          "solution": "a) Alerter ; b) surveiller les pouvoirs ; c) divertir ; d) instruire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'algorithme",
+          "statement": "Explique pourquoi une fausse nouvelle choquante circule plus vite qu'un démenti.",
+          "hint": "Émotion, partage, gain.",
+          "solution": "Elle provoque peur ou colère, donc des réactions et des partages ; l'algorithme la montre davantage ; le démenti, plus calme, retient moins. Celui qui partage se croit utile. Il faut donc ralentir avant de partager.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Les médias nous informent-ils ou nous déforment-ils ? » Introduction et plan détaillé, avec un exemple littéraire.",
+          "hint": "Le jeu de mots est une piste.",
+          "solution": "I. Ils ouvrent le monde. II. Ils le déforment : choix, vitesse, argent (*Bel-Ami*). III. Tout dépend du travail journalistique et de l'éducation du lecteur : pluralité, vérification, temps. Exemples récents et sourcés.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les nouvelles écritures togolaises",
+      "theme": "Littérature togolaise",
+      "summary": "Thèmes, styles, formes depuis les années 1990.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne phrase commence, s'arrête, repart dans une autre langue, laisse un blanc. Erreur d'imprimerie ? Non : une manière de dire un monde en morceaux.\n\n## 1. L'éclosion\n\nÀ partir des années **1990** : démocratisation difficile, exils, nouvelles maisons d'édition, prix internationaux. Une génération refuse d'être seulement « la voix de l'Afrique » : elle veut être **lue comme littérature**.\n\n## 2. Le renouvellement des thèmes\n\n- **exil** et errance\n- **violence** politique, mémoire, guerre\n- **histoire** relue : la traite, dans *Esclaves* de Kangni Alem\n- **corps**, amour, solitude\n- **citoyenneté**, identité, panafricanisme\n\n## 3. Le renouvellement du style\n\nD'après le guide du programme :\n\n- **oralité** et langues mêlées au français : Kangni Alem\n- écriture **fragmentaire** : Anas Atakora, Sami Tchak, Edem Awumey\n- français **usuel**, simple et direct : Moïse Inandjo, Théo Ananissoh\n- **hermétisme** : Kossi Efoui, dont les textes demandent une lecture patiente\n\n## 4. Les innovations esthétiques\n\n- **mélange des genres** : roman, théâtre, conte, essai\n- narrateurs multiples, peu sûrs\n- chronologie brisée\n- lieux **inventés** : la *TiBrava* de Kangni Alem ressemble au Togo sans l'être\n- humour, parodie\n\n## 5. Un débat\n\n**Pour qui écrire ?** Beaucoup vivent et publient en Europe ou en Amérique. Les livres arrivent chers au pays. **Dans quelle langue ?** Le français, langue de l'école et de la colonisation, est aussi devenu un matériau que l'on transforme.\n\n## 6. Lire un texte difficile\n\n1. accepter de **ne pas tout comprendre** d'abord\n2. relever ce qui **revient**\n3. repérer les **voix** : qui parle ?\n4. chercher l'**effet** du désordre\n\n## À retenir\n\n- Exil, mémoire, violence : thèmes. Fragment, oralité, mélange : formes.\n- La forme brisée dit une réalité brisée.",
+      "exercises": [
+        {
+          "title": "Thème ou forme ?",
+          "statement": "a) l'exil ; b) le fragment ; c) la mémoire de la traite ; d) le mélange des genres.",
+          "hint": "Quoi ? Comment ?",
+          "solution": "Thèmes : a), c). Formes : b), d).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Un pays inventé",
+          "statement": "Pourquoi situer un roman dans un pays imaginaire qui ressemble au sien ? Trois raisons.",
+          "hint": "Liberté, prudence, portée.",
+          "solution": "Critiquer sans désigner ni se mettre en danger ; inventer librement ; donner à l'histoire une portée générale : le lecteur d'un autre pays s'y reconnaît aussi.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Écrire en fragments",
+          "statement": "Raconte un départ ou un retour en huit fragments séparés par des blancs. Mêle au moins un mot de ta langue maternelle. Explique ensuite tes choix en dix lignes.",
+          "hint": "Une image par fragment.",
+          "solution": "On vérifie : fragments autonomes mais liés par un motif ; blancs porteurs de sens ; mot maternel compris grâce au contexte ; commentaire qui justifie l'effet recherché.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "La femme dans la littérature togolaise",
+      "theme": "Littérature togolaise",
+      "summary": "Autrices et personnages.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nPendant longtemps, dans les romans, la femme était **décrite**. Puis elle a pris le stylo.\n\n## 1. La production féminine\n\nDes autrices cités par le programme ou reconnues :\n\n- **Kouméalo Anaté**, *Frontières du jour* (nouvelles)\n- **Koutchoukalo Tchassim**, *Ma maison d'initiation*, également universitaire à Lomé\n- **Sybil Tchédré**, *Caviar mou*\n- **Jeannette Ahonsou**, romancière\n\n**Pourquoi si tard ?** Scolarisation moindre des filles, travail domestique, peu d'éditeurs, préjugés : on demandait à une femme si son livre était **sa vie**, jamais à un homme.\n\n## 2. L'image de la femme\n\nLe guide du programme distingue :\n\n- la **femme brimée** : soumise à des règles injustes\n- la **femme battante** : elle lutte, travaille, décide\n- la **femme épanouie**\n- la **femme fatale** : séductrice et dangereuse\n\n**Attention** : ces catégories sont des **clichés** utiles pour commencer. Un grand personnage les dépasse. La « femme fatale » dit souvent plus sur le regard de l'homme que sur la femme.\n\n**Œuvres à explorer** : *Nawir* de Koffi Boko ; *Place des fêtes* de Sami Tchak ; *Les Larmes au crépuscule* de Steve Bodjona.\n\n## 3. Étudier la psychologie d'un personnage\n\n1. **Paroles** : que dit-elle, à qui, sur quel ton ? quand se tait-elle ?\n2. **Pensées** : monologue intérieur, discours indirect libre\n3. **Actes** : décisions, refus\n4. **Regard** des autres, et du narrateur\n5. **Évolution** : quel moment la change ?\n\n> Elle compta l'argent deux fois. Il manquait la moitié. Son mari dormait. Elle remit les billets dans le bol, exactement comme avant, et sortit chercher une autre cachette.\n\n(Texte rédigé pour ce cours.) *Aucun adjectif de sentiment.* Mais : prudence (*deux fois, exactement*), lucidité, stratégie. Elle ne crie pas : elle **agit**.\n\n## 4. Comparer\n\nLa Salimata de Kourouma, la Ramatoulaye de Mariama Bâ : souffrance et force ne s'excluent pas.\n\n## À retenir\n\n- Écrire a permis aux femmes de passer d'objet à sujet du récit.\n- Un personnage se juge à ses actes autant qu'à ses malheurs.",
+      "exercises": [
+        {
+          "title": "Quelle image ?",
+          "statement": "a) Elle ouvre un atelier et forme dix apprenties. b) On lui interdit d'aller à l'école. c) « Tous les hommes se perdaient pour elle. »",
+          "hint": "Partie 2.",
+          "solution": "a) Battante (et épanouie) ; b) brimée ; c) fatale.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Lire l'implicite",
+          "statement": "Que nous apprend « exactement comme avant » dans l'extrait ?",
+          "hint": "Que craint-elle ?",
+          "solution": "Elle ne veut pas que le mari sache qu'elle a découvert le vol : elle est habituée, prudente, peut-être menacée. Le détail révèle une intelligence de la situation sans que le narrateur la commente.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Portrait psychologique",
+          "statement": "Choisis un personnage féminin d'une œuvre au programme. Rédige son étude en trente lignes, selon les cinq points, avec quatre citations et leurs pages.",
+          "hint": "Cherche le moment du changement.",
+          "solution": "On vérifie : citations exactes ; analyse au-delà des clichés ; évolution montrée ; jugement personnel fondé ; aucune information inventée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le XXe siècle français : contexte et courants",
+      "theme": "Littérature française",
+      "summary": "Guerres, ruptures, inventions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n1916, Zurich. Des artistes crient des poèmes sans mots pendant que l'Europe s'entretue. « Si la raison mène à cela, essayons la folie. »\n\n## 1. Le contexte\n\n- **1914-1918** : dix millions de morts militaires ; des soldats africains y combattent\n- **1917** : révolution russe ; montée des **totalitarismes**\n- **1939-1945** : génocide des Juifs, bombe atomique\n- **décolonisation**, guerre d'Algérie (1954-1962)\n- vote des femmes en France (1944), société de consommation, mai 1968\n\n## 2. Les courants\n\n**Dada et le surréalisme** (à partir de 1924) : **André Breton**. Libérer l'esprit par le **rêve**, l'inconscient, l'**écriture automatique**. Éluard, Aragon, Desnos. *Influence sur Césaire.*\n\n**La littérature engagée et la Résistance** : poèmes clandestins ; Aragon, Éluard, Desnos, mort en déportation.\n\n**L'existentialisme** : **Sartre**, **Simone de Beauvoir**. L'homme se définit par ses actes.\n\n**L'absurde** : **Camus** ; au théâtre, **Beckett** (*En attendant Godot*, 1953), **Ionesco** (*La Cantatrice chauve*, 1950). Langage vide, attente, rire inquiet.\n\n**Le Nouveau Roman** (années 1950) : Robbe-Grillet, Sarraute, Butor. Refus du héros et de l'intrigue classique.\n\n**L'Oulipo** (1960) : écrire sous **contrainte** ; Queneau, Perec, qui compose un roman sans la lettre *e*.\n\n**La négritude** (dès les années 1930) : Césaire, Senghor, Damas, nés hors de France, transforment la poésie de langue française.\n\n## 3. Hors des courants\n\n**Marcel Proust**, *À la recherche du temps perdu* ; Colette ; Saint-Exupéry ; Marguerite Yourcenar, première femme élue à l'Académie française (1980).\n\n## 4. Trois fils conducteurs\n\n- **crise du sens** : à quoi croire après les guerres ?\n- **crise du langage** : les mots mentent\n- **crise des formes** : on casse pour réinventer\n\n![Les courants littéraires du XXe siècle](/cours/francais-tle-a4/xxe.svg)\n\n## À retenir\n\n- Surréalisme : rêve. Existentialisme : liberté. Absurde : silence du monde. Nouveau Roman : refus du récit classique.",
+      "exercises": [
+        {
+          "title": "Quel courant ?",
+          "statement": "a) Deux hommes attendent quelqu'un qui ne vient pas. b) Un poème écrit sans contrôle de la raison. c) Un roman écrit sans une lettre. d) « L'homme est ce qu'il se fait. »",
+          "hint": "Quatre courants.",
+          "solution": "a) Absurde ; b) surréalisme ; c) Oulipo ; d) existentialisme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Guerre et langage",
+          "statement": "Pourquoi les guerres ont-elles poussé des écrivains à se méfier des mots ?",
+          "hint": "Honneur, gloire, patrie…",
+          "solution": "De grands mots avaient servi à envoyer des millions d'hommes à la mort ; la propagande les avait vidés. D'où le non-sens de Dada, le rêve surréaliste, le langage creux des personnages de l'absurde.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Une œuvre qui refuse de raconter une histoire claire peut-elle nous toucher ? » Plan détaillé, avec deux œuvres françaises et une africaine.",
+          "hint": "Godot, Efoui, Atakora…",
+          "solution": "I. L'histoire claire aide à s'identifier. II. L'obscurité peut décourager, mais elle fait vivre une expérience (attente, désordre). III. On est touché par une **vérité** de sensation, non par la clarté seule. Exemples lus réellement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Écrire un récit : les techniques romanesques",
+      "theme": "Genres littéraires",
+      "summary": "De la lecture à l'atelier.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il était triste. » Le lecteur hausse les épaules. « Il mit deux assiettes, puis en rangea une. » Le lecteur s'arrête.\n\n## 1. Le roman\n\nRécit de **fiction** en prose, assez long, qui fait vivre des personnages dans un temps et un espace.\n\n**Types** : historique, d'aventures, policier, épistolaire, d'apprentissage, autobiographique, de science-fiction, social.\n\n**Genres voisins** : **nouvelle** (bref, une crise, une chute), **conte** (merveilleux), **autobiographie** (*je* réel), **autofiction**, **journal**, **chronique**.\n\n## 2. Montrer plutôt que dire\n\nRemplacer le sentiment par un **geste**, un **objet**, une **parole**.\n\n## 3. Choisir un narrateur\n\n- ***je*** : proche, limité, peut-être menteur\n- **il / elle**, point de vue interne : on suit une conscience\n- **omniscient** : vue large\n- ***tu*** : rare, troublant\n\n## 4. Construire\n\n- **incipit** : lancer une question\n- **personnage** : un désir, une peur, un secret\n- **obstacles** croissants\n- **scènes** pour les moments forts, **sommaires** pour le reste\n- **chute** ou fin ouverte\n\n> Le jour où mon père a cessé de siffler, j'avais neuf ans et une dent qui bougeait.\n\n*Pourquoi a-t-il cessé ? Qui parle ? Quel âge ? Un détail inutile (la dent) donne la vie.*\n\n## 5. Les approches de lecture\n\n*Thématique*, *psychologique*, *sociologique* (quelle société ?), *structurale* (comment est-ce construit ?), *biographique* (avec prudence : l'auteur n'est pas le narrateur). Une bonne lecture en **croise** plusieurs.\n\n## À retenir\n\n- Un personnage : désir, peur, secret.\n- Montrer un geste, et se taire.",
+      "exercises": [
+        {
+          "title": "Dire ou montrer ?",
+          "statement": "a) « Elle avait honte. » b) « Elle plia sa copie en quatre, puis en huit. » c) « Il était pauvre. »",
+          "hint": "Geste ou étiquette ?",
+          "solution": "Dire : a), c). Montrer : b).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Montre sans nommer le sentiment : a) « Il était impatient. » b) « Elle l'aimait en secret. »",
+          "hint": "Un geste chacun.",
+          "solution": "Exemples : a) « Il regarda sa montre, la secoua, la regarda encore. » b) « Elle connaissait l'heure où son vélo passait. Ce jour-là, elle arrosa trois fois les mêmes fleurs. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une nouvelle",
+          "statement": "Écris une nouvelle de deux pages. Trois objets imposés : une clé, un reçu, une calebasse fendue. Une seule crise, une chute préparée.",
+          "hint": "La chute doit éclairer le début.",
+          "solution": "On vérifie : incipit qui intrigue ; objets utiles à l'histoire ; point de vue tenu ; alternance scène et sommaire ; indices semés ; chute surprenante mais juste.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Écrire et commenter un poème",
+      "theme": "Genres littéraires",
+      "summary": "L'atelier de poésie.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Ma langue a deux maisons.\n>\n> Dans l'une, on m'appelle par mon nom.\n>\n> Dans l'autre, on me demande de l'épeler.\n\n(Poème écrit pour ce cours.) Combien de mots difficiles ? Aucun. Combien de choses dites ?\n\n## 1. Ce qui fait un poème\n\n- une **attention** au mot, au son, au blanc\n- une **image** juste, neuve\n- un **rythme**\n- une part de **silence** : ne pas tout expliquer\n\n## 2. Écrire : une méthode\n\n1. **Partir** d'une sensation, d'un objet, d'une phrase entendue\n2. **Amasser** : vingt mots, sans trier\n3. **Associer** deux mots qui ne se rencontrent jamais\n4. **Choisir** une forme : sonnet, quatrains, vers libres, versets, calligramme\n5. **Enlever** : adjectifs faciles, explications, dernier vers moralisateur\n6. **Dire** à voix haute, corriger\n\n**Contraintes utiles** : un vers sur deux commence par *Je me souviens* ; chaque strophe perd un vers ; un poème sans *je*.\n\n## 3. Commenter le poème\n\n**Axe 1. Une identité partagée** : métaphore *deux maisons* ; parallélisme *Dans l'une / Dans l'autre* ; *ma langue* : organe et parole.\n\n**Axe 2. Une inégalité discrète** : *on m'appelle* (reconnu) s'oppose à *on me demande de l'épeler* (étranger) ; *on* anonyme ; un geste administratif, banal, suffit à dire l'exclusion. Pas de plainte : litote.\n\n**Paragraphe**\n\n> Le poème ne crie pas l'exclusion, il la fait entendre dans un détail. Que l'on demande à quelqu'un d'épeler son nom n'a rien de cruel ; mais, placé en face de « on m'appelle par mon nom », ce geste mesure toute la distance entre deux mondes. Dans la première maison, le nom suffit ; dans la seconde, il devient une difficulté. Le parallélisme rend la comparaison inévitable, et l'absence de tout commentaire laisse au lecteur le soin de ressentir l'injustice.\n\n## 4. Lire les poètes togolais\n\nLe programme invite à étudier des poèmes du **répertoire togolais**. Avec ton professeur, choisis-en un et applique : première impression, forme, réseaux d'images, sons, axes.\n\n## À retenir\n\n- Un poème gagne à ce qu'on lui enlève.\n- Commenter, c'est expliquer comment si peu de mots en disent tant.",
+      "exercises": [
+        {
+          "title": "Cliché ou image neuve ?",
+          "statement": "a) « ses yeux brillent comme des étoiles » ; b) « le matin a une voix de balai » ; c) « blanc comme neige ».",
+          "hint": "Déjà entendu ?",
+          "solution": "Clichés : a), c). Image neuve : b), qui fait entendre le balayage des cours à l'aube.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Enlever",
+          "statement": "Allège ce poème : « Oh ! que je suis triste, infiniment triste, car ma grand-mère que j'aimais tant est partie pour toujours, et sa chaise est vide, ce qui me fait pleurer. »",
+          "hint": "Garde l'objet.",
+          "solution": "Exemple : « Sa chaise. / Personne ne l'a déplacée. / Le soleil s'y assied vers cinq heures. » On a gardé l'objet et supprimé les explications ; l'émotion augmente.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Poème et commentaire",
+          "statement": "Écris un poème de vingt vers au plus sur un thème du programme. Échange-le avec un camarade : chacun rédige le commentaire (deux axes) du poème de l'autre. Comparez avec vos intentions.",
+          "hint": "Accepte qu'on y voie autre chose que toi.",
+          "solution": "On vérifie : unité d'image et de rythme ; axes fondés sur le texte ; procédés et effets ; échange respectueux ; remarque finale sur l'écart entre intention et lecture : un poème appartient aussi à ses lecteurs.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

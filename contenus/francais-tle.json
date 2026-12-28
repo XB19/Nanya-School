@@ -1,0 +1,444 @@
+{
+  "course": {
+    "title": "Français Tle",
+    "subjectCode": "FR",
+    "levelCode": "TLE",
+    "description": "Cours complet de Terminale, commun aux séries A4, C et D, construit sur le programme officiel de français (2024) : 14 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Développement humain durable et environnement",
+      "theme": "Développement et environnement",
+      "summary": "Le thème, ses piliers, sa lecture dans un texte.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n> Un pêcheur jette son filet. Il remonte trois poissons et onze sachets. « Bonne pêche ! » dit son fils. Le père ne rit pas.\n\n## 1. Définitions\n\n- **Environnement** : ensemble des éléments **naturels** (eau, air, sol, êtres vivants) et **socio-économiques** qui forment le cadre de vie\n- **Développement durable** : il répond aux besoins du présent sans empêcher les générations futures de répondre aux leurs (rapport **Brundtland**, 1987)\n- **Développement humain durable** : il met en plus l'accent sur les **capacités** des personnes : santé, éducation, liberté, participation\n\n## 2. Trois piliers\n\n![Les piliers du développement humain durable](/cours/francais-tle/piliers.svg)\n\n- **environnemental** : préserver\n- **social** : partager\n- **économique** : produire\n\nUn projet rentable qui pollue l'eau du village oublie deux piliers.\n\n## 3. Lire un texte sur l'environnement\n\n1. **Contexte** : auteur, date, type de texte\n2. **Thème** et **thèse**\n3. **Caractéristiques** de l'environnement : champs lexicaux\n4. **Rapport** de l'homme à la nature : domination, harmonie, destruction, soin\n5. **Procédés** et tonalité\n\n## 4. L'analyse critique\n\n- les **faits** sont-ils exacts et sourcés ?\n- le raisonnement est-il **cohérent** ?\n- que **manque**-t-il ? (qui profite, qui paie ?)\n- la **solution** est-elle réaliste ?\n\n**Sur l'extrait du début** : chiffres simples (*trois / onze*) ; antiphrase naïve ou ironique de l'enfant ; silence du père, plus fort qu'un discours. L'homme récolte ce qu'il a jeté.\n\n## À retenir\n\n- Économie, société, environnement : aucun pilier ne tient seul.\n- Analyser, puis juger.",
+      "exercises": [
+        {
+          "title": "Quel pilier manque ?",
+          "statement": "a) Une mine enrichit l'État, mais ses ouvriers meurent jeunes. b) Une forêt est protégée, mais les habitants n'ont plus de bois ni de revenu. c) Une école gratuite ferme, faute d'argent.",
+          "hint": "Trois piliers.",
+          "solution": "a) Social ; b) social et économique ; c) économique (financement).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Commenter l'extrait",
+          "statement": "Explique « Bonne pêche ! » et « Le père ne rit pas. »",
+          "hint": "Deux générations, un même filet.",
+          "solution": "L'enfant plaisante : pour lui, les sachets sont ordinaires. Le père a connu une mer propre ; son silence dit la perte et l'inquiétude pour le métier et pour son fils. La phrase brève et négative ferme le récit sur une gravité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Analyse critique",
+          "statement": "Trouve un article de presse sur l'environnement au Togo. Résume-le en huit lignes, puis critique-le en quinze lignes avec les quatre questions de la partie 4.",
+          "hint": "Note la source et la date.",
+          "solution": "On vérifie : source complète ; résumé fidèle ; critique appuyée sur des passages précis ; distinction entre faits et opinions ; proposition personnelle.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Figures, registres et jugement : la boîte à outils",
+      "theme": "Étude de la langue",
+      "summary": "Révision pour le commentaire.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLe jour de l'examen, on ne découvre pas ses outils. On les sort.\n\n## 1. Figures : la fiche\n\n- **analogie** : comparaison, métaphore (filée), personnification, allégorie\n- **substitution** : métonymie, synecdoque, périphrase, euphémisme\n- **opposition** : antithèse, oxymore, paradoxe, antiphrase\n- **insistance** : anaphore, hyperbole, gradation, accumulation, litote\n- **construction** : chiasme, parallélisme, ellipse, asyndète, anacoluthe\n- **énonciation** : interrogation oratoire, apostrophe, prétérition (*Je ne dirai rien de sa paresse*)\n\n## 2. Registres : la fiche\n\nlyrique (*je*, émotion), élégiaque (plainte), pathétique (pitié), tragique (fatalité), comique, ironique, satirique, polémique (combat), didactique (enseigner), épique, fantastique, réaliste.\n\n## 3. Le vocabulaire du jugement\n\n- **objectif** / **subjectif**\n- **mélioratif** : *majestueux* / **péjoratif** : *prétentieux*\n- **appréciatif** : *savoureux* / **dépréciatif** : *infect*\n- **évaluatif** : il mesure selon une norme (*grand, cher, tardif*)\n\n*Une maison vaste* (évaluatif) ; *une maison splendide* (mélioratif) ; *une maison de 200 m²* (objectif).\n\n## 4. Dire l'effet\n\nRemplacer *« montre que »* par : *suggère, souligne, renforce, traduit, dénonce, oppose, met en relief, rend sensible, crée une tension*.\n\n## 5. Un exemple\n\n> « Souvent, pour s'amuser, les hommes d'équipage / Prennent des albatros, vastes oiseaux des mers »\n\n(**Baudelaire**, *L'Albatros*, 1859.) *Pour s'amuser* dénonce une cruauté légère ; l'apposition *vastes oiseaux des mers* grandit la victime ; l'enjambement imite le geste qui capture. L'oiseau sera le symbole du **poète**.\n\n## À retenir\n\n- Nommer ne suffit jamais : dire l'effet.\n- Évaluatif : je mesure. Mélioratif : j'admire.",
+      "exercises": [
+        {
+          "title": "Objectif ou subjectif ?",
+          "statement": "a) un discours interminable ; b) un discours de deux heures ; c) un excellent discours ; d) un long discours.",
+          "hint": "Mesure exacte, jugement, norme.",
+          "solution": "b) objectif. a) péjoratif et c) mélioratif : subjectifs. d) évaluatif : subjectif aussi, car « long » dépend d'une norme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Citer, nommer, interpréter",
+          "statement": "« Je ne parlerai ni de ses mensonges, ni de ses dettes, ni de ses trahisons. »",
+          "hint": "Que fait celui qui dit qu'il ne dira pas ?",
+          "solution": "Prétérition, avec énumération et anaphore de *ni* : l'orateur accuse en feignant de se taire ; l'attaque paraît modérée et n'en est que plus forte. Registre polémique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'albatros",
+          "statement": "Lis la strophe finale du poème dans ton manuel ou en bibliothèque. Montre en quinze lignes comment l'oiseau devient l'image du poète.",
+          "hint": "Le ciel et le pont du navire.",
+          "solution": "On attend : comparaison explicite dans la dernière strophe ; opposition entre le ciel (grandeur) et le sol (maladresse) ; les hommes d'équipage, figure de la foule moqueuse ; ailes à la fois puissance et gêne ; registre pathétique et fier.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le commentaire composé au baccalauréat (1)",
+      "theme": "Techniques d'expression",
+      "summary": "Plan et introduction, sur un poème de Baudelaire.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Ô toi que j'eusse aimée, ô toi qui le savais !\n\nC'est le dernier vers d'un poème. Un homme a croisé une femme, une seconde, dans la foule. Il ne la reverra jamais.\n\n## 1. Le texte\n\n> La rue assourdissante autour de moi hurlait.\n>\n> Longue, mince, en grand deuil, douleur majestueuse,\n>\n> Une femme passa, d'une main fastueuse\n>\n> Soulevant, balançant le feston et l'ourlet ;\n>\n> Agile et noble, avec sa jambe de statue.\n>\n> Moi, je buvais, crispé comme un extravagant,\n>\n> Dans son œil, ciel livide où germe l'ouragan,\n>\n> La douceur qui fascine et le plaisir qui tue.\n>\n> Un éclair… puis la nuit ! — Fugitive beauté\n>\n> Dont le regard m'a fait soudainement renaître,\n>\n> Ne te verrai-je plus que dans l'éternité ?\n>\n> Ailleurs, bien loin d'ici ! trop tard ! jamais peut-être !\n>\n> Car j'ignore où tu fuis, tu ne sais où je vais,\n>\n> Ô toi que j'eusse aimée, ô toi qui le savais !\n\n**Charles Baudelaire**, « À une passante », *Les Fleurs du mal*, édition de 1861\n\n## 2. Observer\n\n- sonnet, alexandrins ; lyrisme ; ville moderne\n- **mouvement** : bruit, apparition, choc, perte, adieu\n- **temps** : imparfait (*hurlait, buvais*), passé simple (*passa*), puis conditionnel passé à valeur d'irréel (*j'eusse aimée*)\n- **pronoms** : *une femme*, puis *tu* : elle devient proche au moment où elle disparaît\n\n## 3. Relever\n\n- *assourdissante, hurlait* : hyperbole, personnification ; la ville agresse\n- *Longue, mince, en grand deuil…* : énumération, rythme lent\n- *jambe de statue* : métaphore ; beauté immobile, parfaite\n- *Un éclair… puis la nuit !* : antithèse, points de suspension, tiret ; coup de foudre\n- *Ailleurs, bien loin d'ici ! trop tard ! jamais peut-être !* : gradation, rythme haché\n- *tu fuis / je vais* : parallélisme des destins qui se séparent\n\n## 4. Le plan\n\n**I. Une apparition dans la ville** : 1) un décor violent ; 2) une beauté noble et endeuillée.\n\n**II. Un choc amoureux** : 1) la fascination du poète ; 2) entre vie et mort.\n\n**III. Le regret de l'impossible** : 1) la fuite du temps ; 2) un amour qui n'existe que par le poème.\n\n## 5. L'introduction\n\n> Dans la grande ville du XIXe siècle, on croise mille visages que l'on ne reverra pas. De cette expérience nouvelle, Baudelaire tire l'un des plus beaux sonnets des *Fleurs du mal*, « À une passante ». Le poète y raconte la rencontre, le temps d'un regard, d'une inconnue en deuil. Nous étudierons d'abord cette apparition au cœur du tumulte, puis le choc qu'elle provoque, enfin le regret qui transforme un instant perdu en poème.\n\n## À retenir\n\n- Le plan va du **visible** au **sens**.\n- Ici : décor, émotion, portée.",
+      "exercises": [
+        {
+          "title": "Les temps",
+          "statement": "Pourquoi l'imparfait au vers 1 et le passé simple au vers 3 ?",
+          "hint": "Fond et événement.",
+          "solution": "L'imparfait peint le bruit continu de la rue ; le passé simple fait surgir la femme, événement unique et bref.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le pronom",
+          "statement": "Explique le passage de « une femme » à « tu ».",
+          "hint": "Quand devient-elle « tu » ?",
+          "solution": "D'abord inconnue parmi d'autres, elle est tutoyée quand elle a disparu : l'intimité naît dans l'absence et dans l'imagination. La poésie permet de parler à celle qu'on n'a pas abordée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Trois analyses",
+          "statement": "Rédige citation, procédé, effet, en phrases complètes, pour : a) « Un éclair… puis la nuit ! » ; b) « La douceur qui fascine et le plaisir qui tue » ; c) le dernier vers.",
+          "hint": "Antithèse ; parallélisme ; apostrophe.",
+          "solution": "a) Phrase nominale, antithèse de la lumière et de l'ombre, silence des points : la rencontre et la perte se confondent. b) Parallélisme : beauté attirante et dangereuse ; allitérations. c) Double apostrophe, irréel du passé : certitude d'un amour partagé, à jamais impossible.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Le commentaire composé au baccalauréat (2)",
+      "theme": "Techniques d'expression",
+      "summary": "Rédiger le développement et la conclusion.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nLe plan est prêt. Il reste deux heures. L'ennemi s'appelle maintenant… la phrase molle.\n\n## 1. Un axe entièrement rédigé (axe II)\n\n> Cette apparition ne laisse pas le poète spectateur : elle le frappe. *(phrase d'axe)*\n>\n> D'emblée, le pronom « Moi », détaché en tête de vers, oppose son trouble à la noblesse tranquille de la passante. Elle avance, il est « crispé » ; elle est « statue », il est « extravagant ». La comparaison le rend presque ridicule, et le verbe « buvais », métaphore de la soif, dit une avidité qu'il ne maîtrise pas. L'imparfait étire ce regard, comme si le temps s'arrêtait pour lui seul.\n>\n> Mais ce que le poète boit est aussi un danger. L'œil de l'inconnue est un « ciel livide où germe l'ouragan » : l'image de la tempête en préparation mêle la vie, contenue dans « germe », et la destruction. Le vers suivant condense cette ambiguïté en un parallélisme parfait, « La douceur qui fascine et le plaisir qui tue ». La beauté, chez Baudelaire, attire et menace d'un même mouvement ; le « grand deuil » de la femme l'annonçait déjà.\n>\n> L'amour est donc ici une foudre. Encore faut-il survivre à l'éclair. *(bilan et transition)*\n\n**À observer** : citations courtes, **intégrées** ; procédés nommés en passant ; interprétation toujours présente ; paragraphes liés.\n\n## 2. La conclusion\n\n> « À une passante » fait donc tenir en quatorze vers une rencontre, un amour et un adieu. Du vacarme de la rue naît une vision, de la vision un choc, du choc un regret que seul le poème peut garder. Baudelaire invente ainsi une poésie de la ville moderne, où la beauté passe et ne s'arrête pas. Bien des chansons d'aujourd'hui racontent encore cette seconde où tout aurait pu commencer.\n\n## 3. Améliorer son style\n\n- *Il y a une métaphore* → *La métaphore de… suggère…*\n- *L'auteur veut dire que* → *L'image laisse entendre…*\n- *C'est très beau* → *L'effet de grandeur vient de…*\n- éviter *on* et *nous* à chaque ligne\n\n## 4. Grille d'autoévaluation (12 points)\n\n- **pertinence** (4) : axes justes, texte compris\n- **langue** (4)\n- **cohérence** (3) : plan, transitions\n- **perfectionnement** (1) : présentation, originalité\n\n## 5. Un texte en prose\n\nMême méthode. On regarde de plus : narrateur, point de vue, rythme des phrases, dialogue, description.\n\n## À retenir\n\n- Une citation dépasse rarement six mots.\n- Le lecteur doit pouvoir suivre sans relire le poème.",
+      "exercises": [
+        {
+          "title": "Retrouver",
+          "statement": "Dans l'axe rédigé, relève deux procédés nommés et l'effet indiqué pour chacun.",
+          "hint": "Métaphore, parallélisme, comparaison.",
+          "solution": "Exemples : métaphore de la soif (*buvais*) : avidité non maîtrisée ; parallélisme : beauté qui attire et menace.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger une phrase molle",
+          "statement": "Améliore : « Dans ce vers il y a une antithèse avec éclair et nuit et c'est pour montrer que c'est rapide. »",
+          "hint": "Citation intégrée, verbe précis.",
+          "solution": "« L'antithèse entre l'\"éclair\" et la \"nuit\", à peine séparés par des points de suspension, rend sensible la brièveté de la rencontre : la lumière s'éteint aussitôt née. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "L'axe III",
+          "statement": "Rédige l'axe III (« Le regret de l'impossible ») en deux paragraphes et une phrase de bilan.",
+          "hint": "Gradation du vers 12 ; irréel ; éternité.",
+          "solution": "Paragraphe 1 : question oratoire, gradation *Ailleurs… jamais peut-être*, exclamations, vers haché : le temps échappe. Paragraphe 2 : parallélisme *tu fuis / je vais*, irréel *j'eusse aimée*, apostrophe : l'amour n'existe que dit. On évalue selon la grille.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Littérature et société : à quoi sert la littérature ?",
+      "theme": "Littérature et société",
+      "summary": "Définition et fonctions.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nPendant un siège, quand on manque de pain, des gens se réunissent pour écouter un poème. Folie, ou besoin ?\n\n## 1. Définition\n\n**Littérature** : ensemble des œuvres écrites ou orales qui ont une **valeur esthétique**. Ce n'est pas seulement *ce qui est dit*, mais *comment*. Elle se distingue du document : un horaire de bus informe, il ne s'invente pas une langue.\n\n**Oraliture** : contes, épopées, proverbes. Un **griot** est un homme de littérature.\n\n## 2. Connaître le monde et l'homme\n\n- peindre une **époque** : Balzac, Sembène Ousmane\n- explorer le **cœur** : jalousie, ambition, deuil\n- faire **voyager** dans une autre culture\n\nUn historien dit combien ont souffert ; un romancier fait sentir **comment**.\n\n## 3. Interroger\n\nLa littérature pose des questions sans toujours répondre. *Qui est coupable ? Qu'est-ce qu'une vie réussie ?* Pour l'écrivain **Milan Kundera**, le roman apprend au lecteur à saisir le monde comme **question**.\n\n## 4. Former\n\n- **l'intelligence** : vocabulaire, logique, imagination\n- **la morale** : La Fontaine, contes. *« Je me sers d'animaux pour instruire les hommes. »*\n- **l'empathie** : vivre d'autres vies que la sienne\n\n## 5. S'engager\n\nL'écrivain prend **position**.\n\n- Voltaire et Calas ; Hugo contre la misère ; **Zola**, *J'accuse…!* (1898), pour le capitaine Dreyfus\n- Césaire, Mongo Beti contre le colonialisme\n- pour **Sartre**, écrire, c'est agir ; se taire est aussi un choix\n\n**Risques** : prison, exil, ou œuvre sacrifiée au slogan.\n\n## 6. Plaire et créer la beauté\n\n- **divertir** : rire, suspense, évasion\n- **l'art pour l'art** : pour Gautier, il n'y a de vraiment **beau** que ce qui ne peut servir à rien\n\n## 7. Le statut de l'écrivain\n\nConteur, protégé d'un prince, professionnel vivant de ses droits, exilé, témoin, voix des sans-voix. Aujourd'hui, bien peu vivent de leur plume.\n\n## À retenir\n\n- Connaître, interroger, former, s'engager, plaire.\n- Une grande œuvre remplit plusieurs fonctions à la fois.",
+      "exercises": [
+        {
+          "title": "Quelle fonction ?",
+          "statement": "a) « J'ai ri du début à la fin. » b) « Ce roman m'a fait comprendre la vie des mineurs. » c) « Ce poème a été interdit par le régime. »",
+          "hint": "Divertir, connaître, s'engager.",
+          "solution": "a) Divertissement ; b) connaissance du monde ; c) engagement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'historien et le romancier",
+          "statement": "Explique la différence avec un sujet de ton choix (l'esclavage, une guerre, l'exode).",
+          "hint": "Le nombre, le visage.",
+          "solution": "L'historien établit les faits, les causes, les chiffres ; le romancier invente un être et nous fait partager sa peur, ses choix. Le premier vise l'exactitude, le second une vérité humaine. *Esclaves* de Kangni Alem unit documentation et fiction.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« La littérature n'a jamais empêché un enfant de mourir de faim. » Que répondre ? Introduction et plan détaillé, quatre œuvres.",
+          "hint": "Action directe, action lente. Cette idée est proche d'une remarque de Sartre.",
+          "solution": "I. Le constat est juste : un livre ne nourrit pas ; l'urgence appelle d'autres actes. II. Mais il change les consciences : Hugo, Zola, Sembène. III. Il répond à une autre faim, celle de sens, de beauté, de liberté, sans laquelle l'homme n'est qu'un corps à nourrir. Exemples précis.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Littérature et science ; le plaidoyer",
+      "theme": "Littérature et science",
+      "summary": "Deux cultures, une même curiosité ; défendre la nature.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nEn 1865, **Jules Verne** envoie trois hommes vers la Lune, dans un obus tiré de Floride. En 1969, une fusée part… de Floride.\n\n## 1. Les rapports\n\n**Oppositions** : preuve / émotion ; objectivité / subjectivité ; langage à un seul sens / mots aux sens multiples.\n\n**Rencontres**\n\n- la littérature **imagine** ce que la science réalisera (Verne)\n- elle en emprunte la **méthode** (Zola)\n- elle **vulgarise** : **Fontenelle** explique l'astronomie à une marquise (1686)\n- elle **avertit** : *Frankenstein*, *Le Meilleur des mondes* d'**Aldous Huxley** (1932)\n- la science **éclaire** les textes : datation, statistiques\n\n**Conclusion** : la science explique le monde, la littérature l'habite.\n\n## 2. Le plaidoyer\n\nDiscours qui **défend** une personne ou une cause. Son contraire : le **réquisitoire**.\n\n**Plan**\n\n1. **exorde** : capter l'attention\n2. **exposé** des faits\n3. **arguments** : raison et émotion\n4. **réfutation**\n5. **péroraison** : appel final\n\n## 3. Un plaidoyer pour l'environnement\n\n> Mesdames et Messieurs,\n>\n> L'accusé n'est pas venu. Il ne peut pas marcher : c'est un arbre. Permettez-moi de parler pour lui.\n>\n> On lui reproche de gêner la route. Il était là avant elle. Il a donné de l'ombre à trois écoles, retenu la terre à chaque orage, abrité des oiseaux qui mangeaient vos moustiques. Quel fonctionnaire a servi cent ans sans salaire ?\n>\n> « Il faut bien se développer », dira-t-on. Certes. Mais une route peut tourner ; un arbre abattu ne se relève pas. Déplacez le tracé de dix mètres, et vous aurez la route **et** l'ombre.\n>\n> Je ne demande pas la grâce d'un arbre. Je demande celle de vos petits-enfants, qui auront chaud.\n\n*Procédés* : allégorie judiciaire, question oratoire, concession, solution, chute.\n\n## À retenir\n\n- Exorde, faits, arguments, réfutation, péroraison.\n- Une solution concrète vaut dix lamentations.",
+      "exercises": [
+        {
+          "title": "Les parties",
+          "statement": "Dans le plaidoyer, repère l'exorde, la réfutation et la péroraison.",
+          "hint": "Début, Certes. Mais, fin.",
+          "solution": "Exorde : « L'accusé n'est pas venu… » ; réfutation : « Il faut bien se développer… » ; péroraison : « Je ne demande pas la grâce d'un arbre… ».",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Verne et Shelley",
+          "statement": "Oppose la vision de la science chez Verne et chez Mary Shelley.",
+          "hint": "Conquête, faute.",
+          "solution": "Verne célèbre l'audace, le calcul et l'exploration, avec parfois une ombre (Nemo). Shelley montre un savant orgueilleux qui refuse de répondre de sa création. L'un regarde ce que la science **peut**, l'autre ce qu'elle **doit**.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plaidoyer",
+          "statement": "Écris un plaidoyer de trente lignes pour une plage, une rivière, une forêt sacrée ou un animal menacé de ta région.",
+          "hint": "Donne-lui une voix ou un avocat.",
+          "solution": "On vérifie : cinq parties ; faits vérifiés avec source ; émotion sans excès ; objection sérieuse ; solution réaliste ; péroraison mémorable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Science, technologie et bioéthique",
+      "theme": "Science et technologie",
+      "summary": "Domaines, limites, questions.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Voulez-vous choisir la couleur des yeux de votre enfant ? » Ce n'est pas encore une offre commerciale. Faut-il attendre qu'elle le devienne pour y réfléchir ?\n\n## 1. Les domaines\n\n**Sciences** : *formelles* (mathématiques, logique), *de la nature* (physique, chimie, biologie, géologie), *humaines et sociales* (histoire, économie, psychologie).\n\n**Technologies** : information et communication, santé, énergie, transports, agriculture, matériaux, biotechnologies, intelligence artificielle.\n\n## 2. La bioéthique\n\nRéflexion sur les questions **morales** posées par les sciences de la vie.\n\n**Enjeux** : procréation assistée, tests génétiques, clonage, don d'organes, essais de médicaments, modification du vivant, fin de vie.\n\n**Principes** : respect de la **dignité** ; **consentement** ; ne pas **nuire** ; **justice** ; le corps humain ne se vend pas.\n\n## 3. Les limites de la science\n\n- elle ne répond pas à tout : sens, beauté, bien\n- elle se trompe et se corrige\n- elle dépend de **financements**\n- ses applications peuvent échapper à ses auteurs\n\n## 4. Lire un texte documentaire\n\n1. **idée générale** en une phrase\n2. **questions soulevées**, explicites et implicites\n3. **position** de l'auteur\n4. mon **jugement**\n\n> Une entreprise propose, pour le prix d'un téléphone, de lire vos gènes. Des milliers de clients envoient leur salive. Ils découvrent un cousin, une origine, un risque de maladie. Ils oublient souvent de lire la page 12 du contrat : leurs données peuvent être vendues.\n\n(Texte rédigé pour ce cours.)\n\n- *Idée* : les tests génétiques vendus au public cachent un commerce des données.\n- *Questions* : à qui appartiennent mes gènes ? et ceux de ma famille, qui n'a rien signé ? que faire d'un risque que l'on ne sait pas soigner ?\n- *Position* : critique, par le contraste entre découverte et *page 12*.\n\n## À retenir\n\n- Peut-on ? Doit-on ? Qui décide ?\n- Lire un document, c'est aussi chercher ce qu'il ne demande pas.",
+      "exercises": [
+        {
+          "title": "Domaine",
+          "statement": "a) étudier les volcans ; b) démontrer un théorème ; c) interroger des électeurs ; d) fabriquer un vaccin.",
+          "hint": "Nature, formelles, humaines, biotechnologie.",
+          "solution": "a) Sciences de la nature ; b) sciences formelles ; c) sciences humaines et sociales ; d) technologie de santé, biotechnologie.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La page 12",
+          "statement": "Quel est l'effet de « page 12 » dans le texte ?",
+          "hint": "Précision, ironie.",
+          "solution": "Le détail précis fait vrai et suggère que l'essentiel est caché là où personne ne lit. L'auteur accuse sans insulter : le lecteur se demande s'il lit lui-même les contrats.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discussion",
+          "statement": "« La science doit être libre de tout chercher. » Discute en trente lignes, avec deux exemples.",
+          "hint": "Chercher, expérimenter, appliquer.",
+          "solution": "I. La liberté de chercher est féconde : beaucoup de découvertes étaient imprévues. II. Mais les méthodes doivent respecter les personnes (Nuremberg, Tuskegee) et les applications être discutées. III. Libre de **questionner**, responsable de ses **moyens** et de ses **effets**. Exemples exacts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Rédiger un projet entrepreneurial",
+      "theme": "Techniques d'expression",
+      "summary": "De l'idée au dossier.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« J'ai une idée géniale ! » Le banquier répond : « Combien de personnes en ont besoin, et combien paieront ? »\n\n## 1. Définitions\n\n- **Projet** : ensemble d'actions organisées pour atteindre un **but**, dans un **temps** et avec des **moyens** donnés\n- **Entreprendre** : créer une activité en acceptant un **risque**\n- **Entrepreneur** ; **entreprise individuelle**, **société**, **coopérative**\n\n## 2. Les étapes\n\n1. **l'idée**, née d'un **besoin** observé\n2. **l'étude de marché** : clients, concurrents, prix\n3. **les moyens** : matériel, personnes, compétences, lieu\n4. **le budget** : dépenses, recettes, financement\n5. **les démarches** administratives\n6. **le lancement**, le suivi, la correction\n\n## 3. Le dossier\n\n- **page de titre**, **résumé** d'une demi-page\n- **présentation** du porteur\n- **contexte et besoin**\n- **produit ou service** : ce qui le distingue\n- **marché**, **communication**\n- **organisation**, **calendrier**\n- **budget** prévisionnel\n- **risques** et solutions\n- **impact** social et environnemental\n\n## 4. Un extrait\n\n> **Mangues Soleil** — transformation de mangues séchées, à Atakpamé\n>\n> **Besoin.** En avril, une grande partie des mangues pourrit faute d'acheteurs ; dès août, on n'en trouve plus.\n>\n> **Solution.** Sécher les fruits au soleil, dans des séchoirs protégés, et vendre des sachets toute l'année.\n>\n> **Budget de départ (exemple).** Deux séchoirs : 150 000 F ; emballages : 40 000 F ; fruits : 60 000 F ; communication : 20 000 F ; imprévus : 30 000 F. **Total : 300 000 F.**\n>\n> **Risque.** L'humidité. *Réponse* : séchoir couvert, contrôle de chaque lot.\n\n(Chiffres imaginés pour l'exercice.)\n\n## 5. Le style\n\nClair, précis, chiffré. Pas de promesse impossible. *« Nous visons 200 sachets par mois »* convainc mieux que *« Nous allons conquérir le monde »*.\n\n## À retenir\n\n- Partir du besoin, pas de l'envie.\n- Prévoir les risques rassure le lecteur.",
+      "exercises": [
+        {
+          "title": "Dans l'ordre",
+          "statement": "Classe : budget, idée, lancement, étude de marché, démarches.",
+          "hint": "Partie 2.",
+          "solution": "Idée, étude de marché, budget, démarches, lancement.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rentable ?",
+          "statement": "Pour Mangues Soleil, un sachet coûte 350 F et se vend 500 F. Combien de sachets faut-il vendre pour récupérer les 210 000 F de matériel et de frais fixes (séchoirs, communication, emballages de départ) ?",
+          "hint": "Marge par sachet.",
+          "solution": "Marge : 150 F. 210 000 ÷ 150 = 1 400 sachets. À 200 sachets par mois, il faut 7 mois.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon projet",
+          "statement": "Rédige un dossier de deux pages pour un projet répondant à un besoin de ton quartier. Toutes les rubriques, un budget juste, deux risques.",
+          "hint": "Interroge cinq clients possibles.",
+          "solution": "On vérifie : besoin prouvé par une petite enquête ; service bien défini ; additions exactes ; risques réalistes ; impact ; langue soignée. Avant tout vrai lancement, se renseigner auprès des services compétents.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Lire un roman : méthode et analyse critique",
+      "theme": "Genres littéraires",
+      "summary": "Techniques romanesques et jugement.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nDeux élèves ont lu le même roman. L'un sait « ce qui se passe ». L'autre sait **comment** on le lui a raconté. Le second a une longueur d'avance.\n\n## 1. Présentation de l'œuvre\n\nAuteur et contexte ; titre (sens, attente) ; structure (chapitres, parties) ; **incipit** (premières lignes) et **explicit** (dernières).\n\n## 2. Les techniques\n\n- **histoire** (les événements) / **narration** (la façon de les raconter)\n- **narrateur** : dans ou hors de l'histoire\n- **point de vue** : omniscient, interne, externe\n- **ordre** : chronologique, **retour en arrière**, **anticipation**\n- **rythme** : scène, sommaire, pause, ellipse\n- **espace** : réel, symbolique\n- **paroles** : direct, indirect, indirect libre\n\n## 3. Les personnages\n\nPortrait, fonction (**schéma actantiel** : sujet, objet, destinateur, destinataire, adjuvant, opposant), évolution, valeur symbolique.\n\n## 4. Thèmes, sens et portée\n\nUn thème se prouve par **plusieurs** passages. La **portée** : ce que l'œuvre dit au-delà de son histoire.\n\n## 5. Le jugement critique\n\nCritères : **originalité**, **vraisemblance** ou cohérence, **langue**, **force** des personnages, **intérêt** des idées, **effet** sur moi.\n\n> *Jugement faible* : « J'ai adoré, c'est intéressant. »\n>\n> *Jugement solide* : « La force du livre tient à sa langue : en laissant ses personnages parler comme dans la rue, l'auteur nous fait entendre leur colère. En revanche, la fin, trop rapide, laisse deux intrigues sans réponse. »\n\n## 6. Les romans au programme\n\n***Nawir***, de **Koffi Boko** (Togo) : le guide du programme le cite parmi les œuvres qui mettent en avant un personnage de **femme**. Question de lecture : quelle image de la femme le roman construit-il, et par quels moyens ?\n\n***Le Mirage des réseaux sociaux***, de **Moïse O. Inandjo** (Togo) : l'auteur, qui écrit pour alerter les jeunes, y met en garde contre le mauvais usage des réseaux. Question : un roman peut-il avertir sans faire la leçon ?\n\n***Mea culpa, mea maxima culpa***, d'**Irène Dembé** : le titre reprend une formule latine de l'aveu (*c'est ma faute, ma très grande faute*). Question : qui avoue, et quelle faute ?\n\n*(Résumé et personnages à compléter en classe, livre en main.)*\n\n## À retenir\n\n- Histoire : quoi ? Narration : comment ?\n- Juger, c'est donner des critères.",
+      "exercises": [
+        {
+          "title": "Rythme",
+          "statement": "a) « Dix ans passèrent. » b) Un dialogue rapporté mot à mot. c) Trois pages pour décrire une chambre. d) « Cet hiver-là, il travailla dur. »",
+          "hint": "Ellipse, scène, pause, sommaire.",
+          "solution": "a) Ellipse (ou sommaire très bref) ; b) scène ; c) pause ; d) sommaire.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Schéma actantiel",
+          "statement": "Applique-le à un conte ou à un roman que tu connais.",
+          "hint": "Qui veut quoi ? Qui aide ? Qui gêne ?",
+          "solution": "Exemple, *Une si longue lettre* : sujet Ramatoulaye ; objet : la dignité, l'indépendance ; destinateur : sa conscience, son éducation ; adjuvants : Aïssatou, ses enfants, l'école ; opposants : la polygamie imposée, le poids du groupe ; destinataires : elle-même, les femmes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Critique",
+          "statement": "Rédige la critique (vingt-cinq lignes) d'un roman au programme : présentation brève, deux qualités et une réserve, chacune prouvée par une citation avec la page.",
+          "hint": "Critères de la partie 5.",
+          "solution": "On vérifie : pas de résumé interminable ; critères nommés ; citations exactes ; réserve argumentée ; conclusion qui conseille ou non le livre, et à qui.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "title": "Le théâtre : formes, texte et représentation",
+      "theme": "Genres littéraires",
+      "summary": "Du papier à la scène.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nLe rideau se lève. Une chaise. Rien d'autre. Et déjà, le public invente quelqu'un.\n\n## 1. Les types\n\n- **tragédie** : personnages élevés, fatalité, mort ; terreur et pitié\n- **comédie** : gens ordinaires, défauts, fin heureuse. *Comique de mots, de gestes, de situation, de caractère, de mœurs*\n- **drame** : mélange des tons (romantique, bourgeois)\n- **tragi-comédie**, **farce**, **vaudeville**, **mélodrame**\n- **théâtre de l'absurde** (XXe siècle) : Beckett, Ionesco\n- **formes africaines** : **concert-party** (Togo, Ghana), **kotéba** (Mali), théâtre rituel, **théâtre-forum**, où le public intervient\n\n## 2. Les composantes du texte\n\n- **répliques**, **tirades**, **monologues**, **apartés**, **stichomythies** (répliques brèves en duel)\n- **didascalies**\n- **actes**, **scènes**, tableaux\n- **exposition, nœud, péripéties, dénouement**\n- **quiproquo**, **coup de théâtre**\n\n## 3. La double énonciation\n\nLe personnage parle à un **autre personnage** et, en même temps, l'auteur parle au **public**. Quand le public en sait plus que le héros, naît l'**ironie dramatique**.\n\n## 4. Du texte à la scène\n\n**Metteur en scène, comédiens, scénographe** : décor, lumière, costumes, son, voix, silence. Une même pièce peut devenir cent spectacles.\n\n## 5. Les conditions d'une bonne pièce\n\nUn conflit clair ; des personnages qui **veulent** ; des paroles **jouables** ; une progression ; une image finale.\n\n> *Une salle d'attente. Deux hommes. Une seule chaise.*\n>\n> LE VIEUX. — Asseyez-vous, jeune homme.\n>\n> LE JEUNE. — Après vous.\n>\n> LE VIEUX. — J'insiste.\n>\n> LE JEUNE. — Moi aussi.\n>\n> *(Entre une femme avec un paquet. Elle s'assied. Silence.)*\n\n*Politesse qui devient lutte ; coup de théâtre muet.*\n\n## À retenir\n\n- Un personnage parle ; deux publics écoutent.\n- Montrer un conflit vaut mieux que l'expliquer.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) Parole que les autres personnages n'entendent pas ; b) malentendu sur une personne ; c) indication de jeu ; d) longue réplique.",
+          "hint": "Vocabulaire du théâtre.",
+          "solution": "a) Aparté ; b) quiproquo ; c) didascalie ; d) tirade.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Mettre en scène",
+          "statement": "Pour la scène de la salle d'attente, propose lumière, costumes, rythme et sens de la chaise.",
+          "hint": "Que représente l'unique chaise ?",
+          "solution": "Exemples : lumière froide sur la chaise ; vieux en costume usé, jeune en tenue de sport ; répliques de plus en plus rapides, puis long silence. La chaise figure la place dans la société : pendant que deux hommes se disputent l'honneur de la céder, une autre la prend, parce qu'elle en a besoin.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une scène",
+          "statement": "Écris une scène de quarante répliques sur le thème « une place pour deux ». Conflit, ironie dramatique, didascalies, image finale.",
+          "hint": "Un secret connu du public.",
+          "solution": "On vérifie : exposition en trois répliques ; le public sait ce qu'un personnage ignore ; montée ; variété des répliques ; image finale parlante ; scène réellement jouable.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "title": "*Le Malentendu*, d'Albert Camus",
+      "theme": "Œuvres au programme",
+      "summary": "Une tragédie moderne de 1944.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUn homme rentre chez lui après vingt ans d'absence. Sa mère et sa sœur ne le reconnaissent pas. Il pourrait dire : « C'est moi. » Il décide d'attendre un peu.\n\n## 1. L'auteur\n\n**Albert Camus** (1913-1960), né en Algérie dans une famille pauvre ; journaliste, résistant, prix **Nobel** en 1957. *L'Étranger* et *Le Mythe de Sisyphe* (1942), *Caligula*, *La Peste* (1947). Il explore d'abord l'**absurde** : le choc entre notre besoin de sens et le silence du monde. Puis la **révolte** et la solidarité.\n\n## 2. L'action\n\n**Acte I.** **Jan**, devenu riche, revient en Europe avec sa femme **Maria**. Il loge dans l'auberge tenue par sa **mère** et sa sœur **Martha**, sans dire qui il est : il veut les observer. Or les deux femmes tuent les voyageurs riches et seuls pour les voler. Martha rêve de partir vers le soleil et la mer.\n\n**Acte II.** Jan essaie de parler, cherche ses mots. On lui apporte un thé qu'il n'avait pas demandé.\n\n**Acte III.** Le vieux domestique rend le passeport : les femmes découvrent son identité. La mère ne peut survivre à cette vérité. Martha, seule et sans regret, affronte Maria, puis disparaît à son tour. Maria appelle à l'aide ; le vieux domestique, jusque-là muet, répond : *« Non ! »*\n\n## 3. Les personnages\n\n- **Jan** : généreux, maladroit ; il croit aux mots justes et les cherche trop tard\n- **Martha** : dure, assoiffée de bonheur, enfermée dans un pays gris\n- **la mère** : usée, dont l'amour se réveille trop tard\n- **Maria** : la simplicité ; elle avait dit qu'il suffisait de se nommer\n- **le vieux** : silence du monde, ou de Dieu\n\n## 4. Thèmes et portée\n\n- **parole** manquée : un mot simple aurait tout sauvé\n- **absurde** et solitude\n- **bonheur** impossible bâti sur le crime\n- **exil**, mer et soleil contre pluie et ombre\n\nCamus y voyait une leçon : dans un monde injuste ou indifférent, l'homme peut se sauver, et sauver les autres, par la **sincérité** et le mot juste.\n\n## 5. Une tragédie moderne\n\nPeu de personnages, un lieu, une journée ou presque ; **ironie tragique** : le public sait ce que tous ignorent. Mais pas de dieux ni de rois : le destin est fait de silences humains.\n\n*Cette pièce est sombre. Si elle réveille en toi quelque chose de difficile, parles-en à ton professeur ou à un adulte de confiance.*\n\n## À retenir\n\n- Un malentendu naît d'un mot que l'on n'ose pas dire.\n- Ironie tragique, absurde, sincérité.",
+      "exercises": [
+        {
+          "title": "Vérifier",
+          "statement": "a) Pourquoi Jan cache-t-il son identité ? b) De quoi rêve Martha ? c) Quel objet révèle la vérité ?",
+          "hint": "Trois actes.",
+          "solution": "a) Pour observer les siens et trouver le bon moment. b) De la mer et du soleil, d'une vie ailleurs. c) Le passeport.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Ironie tragique",
+          "statement": "Montre comment le public souffre plus que les personnages pendant les deux premiers actes.",
+          "hint": "Que savons-nous ?",
+          "solution": "Le public connaît l'identité de Jan et devine le projet des deux femmes. Chaque politesse devient cruelle, chaque hésitation de Jan un pas vers sa perte. On voudrait crier la vérité : cette impuissance crée la tension.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Destin ou responsabilité ?",
+          "statement": "« Dans *Le Malentendu*, personne n'est coupable, c'est le destin. » Discute en trente lignes, avec trois références précises.",
+          "hint": "Jan, Martha, le hasard, le silence.",
+          "solution": "I. Tout semble fatal : coïncidences, passeport vu trop tard, silence du vieux. II. Mais chacun choisit : Jan de se taire, les femmes de tuer. III. Camus déplace le tragique : non les dieux, mais le manque de parole ; d'où une morale de la sincérité. Références vérifiées dans le texte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "title": "*Larmes de crocodile, sourire de croque-mort*",
+      "theme": "Œuvres au programme",
+      "summary": "Hubert Madôhona Arouna : rire de ceux qui vivent de la mort.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUne couronne de fleurs trop grande, un haut-parleur trop fort, un orateur trop ému. Aux funérailles, qui pleure le mort, et qui compte la recette ?\n\n## 1. L'auteur\n\n**Hubert Madôhona Arouna**, homme de théâtre togolais, metteur en scène, responsable de la compagnie **Oriki**. Il a présenté *Les Larmes de crocodile* au Festival panafricain d'Alger, en 2009. Son spectacle mêle texte, **danse** traditionnelle et message social.\n\n## 2. Le sujet\n\nLa pièce met en scène des **croque-morts** et des entrepreneurs de pompes funèbres, et les jeux auxquels ils se livrent pour s'arracher les corps des défunts.\n\n## 3. Le titre\n\n- **larmes de crocodile** : larmes **feintes**\n- **sourire de croque-mort** : celui qui devrait être grave se réjouit\n\n*Antithèse* larmes / sourire, qui se rejoignent dans l'**hypocrisie**. Le comique est **noir** : on rit d'un sujet grave pour mieux voir le scandale.\n\n## 4. Pistes de lecture\n\n1. Quels **intérêts** se cachent derrière la compassion ?\n2. Que deviennent les **vivants** : la famille endettée, les enfants ?\n3. À quoi sert la **danse** ?\n4. Qui la satire vise-t-elle : un métier, ou une société qui transforme tout en **commerce** ?\n\n## 5. La satire\n\nElle **grossit** les défauts pour les corriger. Procédés : caricature, répétition, contraste entre les mots nobles et les actes bas, situations absurdes. Molière déjà : corriger les mœurs en riant.\n\n## 6. Fiche à compléter, livre en main\n\nPersonnages et relations ; découpage ; trois répliques avec la page ; scène la plus drôle, scène la plus grave ; sens du dénouement.\n\n## 7. Un sujet de société\n\nAu Togo comme ailleurs, les funérailles honorent les morts et réunissent les familles ; elles coûtent parfois si cher que les vivants s'endettent. La pièce permet d'en **parler**.\n\n## À retenir\n\n- Un titre peut être une clé : larmes feintes, sourire indécent.\n- La satire rit **contre** un abus, non contre la douleur.",
+      "exercises": [
+        {
+          "title": "Le titre",
+          "statement": "Explique l'expression *larmes de crocodile* et le sens du mot *croque-mort*.",
+          "hint": "Vraies larmes ?",
+          "solution": "Larmes hypocrites, versées pour tromper. Un croque-mort est un employé des pompes funèbres (mot familier).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Rire de la mort ?",
+          "statement": "Peut-on rire d'un sujet aussi grave ? Donne une raison pour et une condition.",
+          "hint": "De qui rit-on ?",
+          "solution": "Oui : le rire démasque l'hypocrisie et libère de la peur. Condition : viser ceux qui profitent, jamais ceux qui souffrent.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Comparer",
+          "statement": "Compare l'usage du comique dans cette pièce et dans une comédie de Molière que tu connais. Vingt-cinq lignes, exemples précis dans les deux œuvres.",
+          "hint": "Le Malade imaginaire se moque des médecins.",
+          "solution": "On attend : même cible (ceux qui vivent de la peur ou du malheur : médecins, croque-morts) ; procédés communs (jargon, répétition, caricature) ; différences (danse et contexte togolais, comique plus noir) ; conclusion sur la fonction sociale du rire. Références vérifiées dans les textes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "title": "Résumé, discussion et dissertation : la dernière ligne droite",
+      "theme": "Techniques d'expression",
+      "summary": "S'entraîner dans les conditions de l'épreuve.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nTrois sujets au choix. Cinq minutes pour choisir. Bien choisir, c'est déjà gagner deux points.\n\n## 1. L'épreuve écrite\n\n- **Partie A**, 8 points : questions de cours, de langue, de littérature, et une petite écriture d'invention. Environ **1 h**\n- **Partie B**, 12 points : résumé et discussion, **ou** commentaire composé, **ou** dissertation. Environ **3 h**\n\n*(D'après le programme officiel ; longueur du texte à résumer : 800 mots en série littéraire, 600 en séries scientifiques.)*\n\n## 2. Choisir\n\n- **résumé** : si je comprends vite et reformule bien\n- **commentaire** : si le texte me parle et si j'ai trois procédés dès la première lecture\n- **dissertation** : si j'ai au moins **quatre œuvres** précises en tête\n\n## 3. Partie A : réponses efficaces\n\n> *Question* : « Présente en quatre phrases un personnage qui t'a marqué. »\n>\n> *Réponse* : « Martha, dans *Le Malentendu* de Camus, m'a marqué par sa dureté. Elle tient une auberge avec sa mère et tue pour pouvoir partir vers la mer. Son crime est affreux, mais sa soif de soleil est humaine. Elle montre jusqu'où peut mener un bonheur que l'on veut sans les autres. »\n\n## 4. Une introduction de dissertation\n\nSujet : *« Le théâtre est une école de vie. »*\n\n> On sort parfois d'une salle de théâtre en regardant autrement son voisin. Est-ce à dire que « le théâtre est une école de vie » ? Une école instruit et corrige ; la scène, elle, fait d'abord rire ou trembler. Peut-on apprendre à vivre devant des personnages qui n'existent pas ? Nous verrons ce que le théâtre enseigne, puis pourquoi il résiste au rôle de maître, avant de montrer qu'il éduque justement par le jeu.\n\n## 5. Un carnet d'œuvres\n\nPour chacune des **huit** œuvres que tu connais le mieux : auteur, date, genre, trois épisodes, deux thèmes, une citation courte. Relis-le chaque semaine.\n\n## 6. Relire en dix minutes\n\nTitres soulignés ; accords ; homophones ; majuscules ; phrases sans verbe ; nombre de mots.\n\n## À retenir\n\n- Choisir son sujet selon ses **munitions**.\n- Un épisode précis vaut dix généralités.",
+      "exercises": [
+        {
+          "title": "Gérer le temps",
+          "statement": "Répartis les 3 heures de la partie B pour une dissertation.",
+          "hint": "Analyse, plan, rédaction, relecture.",
+          "solution": "Exemple : 20 min d'analyse, 40 min de plan et d'exemples, 1 h 45 de rédaction, 15 min de relecture. Total : 3 h.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quatre phrases",
+          "statement": "Présente en quatre phrases un personnage d'une œuvre au programme, sur le modèle de la partie 3.",
+          "hint": "Qui, que fait-il, ambiguïté, sens.",
+          "solution": "On vérifie : œuvre et auteur cités ; action précise ; regard nuancé ; portée ; exactement quatre phrases correctes.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Épreuve blanche",
+          "statement": "Traite entièrement « Le théâtre est une école de vie » en 3 heures : plan détaillé puis devoir rédigé. Évalue-toi : pertinence 4, langue 4, cohérence 3, perfectionnement 1.",
+          "hint": "Molière, Camus, Arouna, une pièce vue.",
+          "solution": "Plan possible : I. Il instruit : défauts corrigés (Molière), abus dénoncés (Arouna). II. Il n'est pas un cours : plaisir, ambiguïté, absence de leçon claire (Camus). III. Il éduque par l'expérience : se mettre à la place d'autrui, ressentir, discuter. On vérifie trois œuvres et des épisodes exacts.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "title": "L'entretien oral du baccalauréat",
+      "theme": "Expression orale",
+      "summary": "Convaincre en quinze minutes.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\nLe jury a déjà entendu vingt candidats. Tu entres. Tu souris, tu salues, tu t'assieds quand on t'y invite. Tu viens de gagner des points sans avoir parlé.\n\n## 1. L'épreuve\n\nQuinze minutes de **préparation**, quinze d'**entretien**, sur un texte, un thème ou une **œuvre au programme**. Notation : contenu **6**, expression **8**, attitude **4**, présentation **2**.\n\n## 2. Préparer (15 minutes)\n\n1. lire deux fois ; situer\n2. trouver l'**idée générale** et deux **axes**\n3. relever six citations avec leur procédé\n4. noter la **première** et la **dernière** phrase\n5. prévoir trois questions possibles\n\n## 3. L'explication\n\n- **introduction** : auteur, œuvre, passage, idée, axes\n- **lecture** expressive, si on la demande\n- **analyse** : linéaire ou par axes\n- **conclusion**\n\n## 4. Répondre\n\n- écouter **toute** la question ; reformuler si besoin\n- répondre d'abord, expliquer ensuite\n- si l'on ne sait pas : *« Je ne connais pas la réponse exacte, mais je peux dire que… »*. Ne jamais inventer une date ou une citation\n- accepter la contradiction : *« En effet, je n'avais pas vu cet aspect. »*\n\n## 5. La voix et le corps\n\nVoix posée, fins de phrases audibles ; regard sur les **deux** examinateurs ; mains calmes ; pas de *euh…* : un silence vaut mieux.\n\n## 6. Hors du bac : entretien de bourse ou d'embauche\n\nMaîtriser son **sujet** (son projet, l'organisme), donner des **preuves**, préparer deux questions à poser.\n\n## À retenir\n\n- L'expression compte plus que le contenu : s'entraîner **à voix haute**.\n- Dire « je ne sais pas » avec intelligence est une qualité.",
+      "exercises": [
+        {
+          "title": "À faire ou à éviter ?",
+          "statement": "a) Lire ses notes les yeux baissés. b) Saluer et attendre l'invitation à s'asseoir. c) Inventer une citation. d) Demander de répéter la question.",
+          "hint": "Attitude et honnêteté.",
+          "solution": "À faire : b), d). À éviter : a), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Trois questions",
+          "statement": "Imagine trois questions que le jury pourrait poser sur *Le Malentendu*, et une réponse de quatre phrases pour l'une d'elles.",
+          "hint": "Personnage, titre, genre, langue.",
+          "solution": "Exemples : Pourquoi ce titre ? Martha est-elle un monstre ? En quoi est-ce une tragédie ? On vérifie une réponse directe, un exemple précis, une phrase de portée.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Oral blanc",
+          "statement": "Avec deux camarades dans le rôle du jury, passe un oral complet sur un texte tiré au sort. Faites remplir la grille : 6, 8, 4, 2. Rédige ensuite trois objectifs de progrès.",
+          "hint": "Chronomètre, enregistre-toi si c'est possible.",
+          "solution": "On vérifie : temps respectés ; grille remplie avec des remarques précises ; objectifs concrets (*finir mes phrases, regarder le second examinateur*…) et non vagues (*parler mieux*).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

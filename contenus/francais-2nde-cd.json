@@ -1,0 +1,104 @@
+{
+  "course": {
+    "title": "Français 2nde CD : sciences et santé",
+    "subjectCode": "FR",
+    "levelCode": "2ND",
+    "series": "CD",
+    "description": "Leçons réservées à la 2nde CD, en plus du cours commun, construites sur le programme officiel de français (2023) : 3 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Sciences et technologie",
+      "theme": "Sciences et technologie",
+      "summary": "Le thème, la démarche et les mots.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nEn 1928, **Alexander Fleming** retrouve une culture de bactéries gâchée par une moisissure. Il aurait pu la jeter. Il regarde. La **pénicilline** vient de cette curiosité.\n\n## 1. Définitions\n\n- **Science** : connaissance rationnelle et vérifiable des phénomènes\n- **Technologie** : application des connaissances à la fabrication d'outils et de procédés\n\n## 2. Les qualités du chercheur\n\n- **curiosité** : s'étonner\n- **rigueur** : mesurer, répéter\n- **honnêteté** : publier aussi ce qui contredit son idée ; ne pas inventer de résultats\n- **patience**, esprit d'équipe\n\n**La démarche** : observer, se poser une question, supposer, expérimenter, conclure, faire vérifier.\n\n## 3. Science et société\n\n**Apports** : santé, communications, agriculture, énergie.\n\n**Risques** : armes, pollution, surveillance, inégalité d'accès.\n\nLa société finance, oriente et doit **contrôler** ; la science **éclaire**, elle ne décide pas à la place des citoyens.\n\n## 4. Le vocabulaire\n\n**Sciences** : *hypothèse, protocole, variable, échantillon, analyse, synthèse, laboratoire, découverte*\n\n**Technologie** : *prototype, brevet, innovation, automatisation, logiciel, numérique, maintenance*\n\n**Racines grecques** : *bio-* (vie), *géo-* (terre), *hydro-* (eau), *thermo-* (chaleur), *télé-* (loin), *-logie* (étude), *-mètre* (mesure), *-graphie* (écriture)\n\n**Découverte ou invention ?** On **découvre** ce qui existait (un virus) ; on **invente** ce qui n'existait pas (le vaccin).\n\n## 5. Le texte scientifique\n\nPrésent de vérité générale, tournures impersonnelles ou passives, définitions, chiffres, peu d'adjectifs affectifs. *On observe que… ; Il a été montré que…*\n\n## À retenir\n\n- Curiosité, rigueur, honnêteté.\n- Découvrir : ce qui existe. Inventer : ce qui n'existait pas.",
+      "exercises": [
+        {
+          "title": "Découvrir ou inventer ?",
+          "statement": "a) l'Amérique ; b) le téléphone ; c) la gravitation ; d) la roue.",
+          "hint": "Existait-il avant ?",
+          "solution": "a) Découvrir (pour les Européens, car elle était habitée) ; b) inventer ; c) découvrir ; d) inventer.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Racines",
+          "statement": "Donne le sens d'après les racines : a) *thermomètre* ; b) *hydrologie* ; c) *biographie* ; d) *géothermie*.",
+          "hint": "Deux éléments chacun.",
+          "solution": "a) Mesure de la chaleur ; b) étude de l'eau ; c) écriture d'une vie ; d) chaleur de la terre.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Deux textes",
+          "statement": "Décris un orage en six lignes comme un scientifique, puis en six lignes comme un poète. Explique trois différences de langue.",
+          "hint": "Temps, personne, images.",
+          "solution": "On vérifie : premier texte objectif (décharge, tension, présent, *on*) ; second subjectif (images, *je*, sensations) ; différences bien nommées. Aucun n'est « meilleur » : l'intention diffère.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "La santé : vocabulaire et prise de position",
+      "theme": "La santé",
+      "summary": "Parler de santé avec des mots justes.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Il est fou. » « Il souffre d'un trouble psychique. » Laquelle de ces phrases donne envie de se faire soigner ?\n\n## 1. Trois santés liées\n\n- **publique** : celle de toute la population. *Vaccination, eau potable, hygiène*\n- **mentale** : équilibre psychique, émotions, relations. *Stress, dépression, soutien*\n- **environnementale** : effets du milieu. *Air, bruit, déchets*\n\nPour l'**OMS**, la santé est un état de complet bien-être physique, mental et social, et non la seule absence de maladie.\n\n## 2. Le vocabulaire\n\n**Personnes** : *généraliste, sage-femme, infirmier, psychologue, pharmacien, patient*\n\n**Actions** : *diagnostiquer, prescrire, dépister, vacciner, opérer, prévenir, guérir*\n\n**Maladie** : *symptôme, contagion, épidémie, endémie, chronique, bénin, grave, rechute*\n\n- **épidémie** : hausse rapide dans une population ; **endémie** : présence habituelle ; **pandémie** : à l'échelle du monde\n- **curatif** (soigner) / **préventif** (éviter)\n\n**Expressions** : *se porter comme un charme, couver une maladie, être sur pied, reprendre des forces*\n\n## 3. Des mots qui respectent\n\nOn dit *une personne **qui vit avec** une maladie*, plutôt que de réduire quelqu'un à son mal. Un mot peut isoler ou aider.\n\n## 4. Défendre une cause de santé\n\n1. **Point de vue** clair\n2. **Arguments** : humain, économique, scientifique\n3. **Exemples** et source\n4. **Objection** et réponse\n5. **Action** demandée\n\n> Parler de santé mentale n'est pas un luxe. Une jambe cassée se voit ; une tristesse qui dure se cache. On dit : « Sois fort ! » Mais demande-t-on à un paludéen d'être fort ? On l'accompagne au centre de santé. Faisons de même : écoutons, et orientons vers un professionnel.\n\n## À retenir\n\n- Prévenir, dépister, soigner.\n- Un mot juste peut ouvrir la porte des soins.",
+      "exercises": [
+        {
+          "title": "Le mot juste",
+          "statement": "a) Maladie présente en permanence dans une région ; b) signe d'une maladie ; c) rechercher une maladie avant les signes ; d) qui dure longtemps.",
+          "hint": "Quatre mots de la partie 2.",
+          "solution": "a) Endémie ; b) symptôme ; c) dépister ; d) chronique.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer l'analogie",
+          "statement": "Dans le texte de la partie 4, à quoi compare-t-on la tristesse qui dure ? Est-ce efficace ?",
+          "hint": "Visible, invisible.",
+          "solution": "À une jambe cassée puis au paludisme : des maux que l'on soigne sans honte. L'analogie montre qu'une souffrance invisible mérite la même attention. Efficace, car le lecteur connaît ces situations.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Mon plaidoyer",
+          "statement": "Rédige un texte de vingt-cinq lignes en faveur de l'une de ces causes : don de sang, moustiquaires, lutte contre le bruit, écoute des élèves en difficulté. Suis les cinq étapes.",
+          "hint": "Une source fiable au moins.",
+          "solution": "On vérifie : cause précise ; arguments de deux types ; source citée ; objection traitée ; appel concret ; aucun conseil médical inventé ; vocabulaire exact.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "L'accord de l'adjectif",
+      "theme": "Étude de la langue",
+      "summary": "Épithète, attribut, apposé.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Fatiguées, les joueuses rentrent, silencieuses, dans un vestiaire froid. » Trois adjectifs, trois places.\n\n## 1. Les fonctions\n\n- **épithète** : collé au nom. *un vestiaire **froid***\n- **attribut du sujet** : après *être, sembler, devenir*. *Elles sont **fières**.* **Du COD** : *Je la trouve **courageuse**.*\n- **apposé** (détaché) : séparé par une virgule. ***Fatiguées**, elles rentrent.*\n\n## 2. La règle\n\nAccord en **genre** et en **nombre** avec le nom. Plusieurs noms : pluriel ; **masculin** si les genres sont mêlés. *une jupe et un pull **verts***\n\n## 3. Les cas particuliers\n\n- **couleurs** : adjectif simple, accord (*vertes*) ; nom employé comme couleur, invariable (*des robes **orange**, **marron***), sauf *rose, mauve, fauve, pourpre, écarlate* ; couleur composée, invariable (*des yeux **bleu clair***)\n- ***demi*** : devant, invariable (*une **demi**-heure*) ; après, genre seulement (*deux heures et **demie***)\n- ***nu*** : ***nu**-tête* ; *la tête **nue***\n- **adjectif-adverbe** : invariable. *Elles parlent **fort**. Ces sacs coûtent **cher**.*\n- ***tout*** adverbe : *elles sont **tout** étonnées, **toutes** surprises* (accord devant une consonne au féminin)\n- ***possible*** : *le moins d'erreurs **possible*** ; *toutes les erreurs **possibles***\n\n## 4. Un effet de style\n\nL'adjectif **apposé** en tête met en valeur. *Seul, il avançait.* Placé avant le nom, il peut changer de sens : *un **grand** homme / un homme **grand** ; un **pauvre** homme / un homme **pauvre***.\n\n## À retenir\n\n- Épithète, attribut, apposé : même accord.\n- *Coûter cher, parler fort* : invariables.",
+      "exercises": [
+        {
+          "title": "Fonction",
+          "statement": "a) *Inquiète*, elle attend. b) La nuit est *longue*. c) une *vieille* photo.",
+          "hint": "Virgule, verbe, collé.",
+          "solution": "a) Apposé ; b) attribut du sujet ; c) épithète.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Accorder",
+          "statement": "a) des chemises (marron) et (bleu) ; b) trois heures et (demi) ; c) des yeux (vert foncé) ; d) Ces mangues coûtent (cher).",
+          "hint": "Noms de couleur, composés, adverbes.",
+          "solution": "a) marron, bleues ; b) demie ; c) vert foncé ; d) cher.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Place et sens",
+          "statement": "Emploie avant puis après le nom : *ancien, propre, seul, brave*. Explique la différence.",
+          "hint": "Une ancienne école, une école ancienne…",
+          "solution": "*un ancien élève* (il ne l'est plus) / *un meuble ancien* (vieux) ; *ma propre chambre* (à moi) / *ma chambre propre* (nettoyée) ; *une seule femme* (unique) / *une femme seule* (sans compagnie) ; *un brave homme* (gentil) / *un homme brave* (courageux).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

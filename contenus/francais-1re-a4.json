@@ -1,0 +1,197 @@
+{
+  "course": {
+    "title": "Français 1re A4 : littérature et langue",
+    "subjectCode": "FR",
+    "levelCode": "1ER",
+    "series": "A4",
+    "description": "Leçons réservées à la 1re A4, en plus du cours commun, construites sur le programme officiel de français (2024) : 6 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "Souveraineté des peuples",
+      "theme": "Littérature africaine",
+      "summary": "Être maître de son destin.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn drapeau, un hymne, une date : 27 avril 1960. Est-ce assez pour être **souverain** ?\n\n## 1. Définitions\n\n- **Peuple** : ensemble de personnes unies par une histoire, un territoire, une volonté commune\n- **Souveraineté** : pouvoir suprême de décider pour soi-même, sans dépendre d'une autorité extérieure\n\n## 2. Ses caractères\n\n- **politique** : choisir ses lois et ses dirigeants\n- **économique** : maîtriser ses ressources, produire\n- **culturelle** : parler ses langues, écrire son histoire\n- **alimentaire**, **numérique** : questions d'aujourd'hui\n\nLa souveraineté est **une**, **indivisible**, et dans une démocratie, elle appartient au **peuple**.\n\n## 3. Ses menaces\n\nOccupation, dette, corruption, dépendance économique, divisions internes, et la **domination des esprits**.\n\n## 4. Dans la littérature\n\n- **la négritude** : **Aimé Césaire**, *Cahier d'un retour au pays natal* (1939) ; **Léopold Sédar Senghor** ; **Léon-Gontran Damas**. Retrouver la fierté est un premier pas vers la liberté\n- **la lutte** : *Les Bouts de bois de Dieu* de Sembène Ousmane\n- **la désillusion** : *Les Soleils des indépendances* ; les pièces de Sony Labou Tansi\n- **la mémoire** : *Esclaves* de Kangni Alem\n\n## 5. Lire un texte d'actualité\n\n1. **Faits** : qui, quoi, où, quand\n2. **Thèse** de l'auteur\n3. **Arguments** : lesquels sont prouvés ?\n4. **Jugement critique** : ce que j'approuve, ce que je conteste, ce qui manque\n\n## À retenir\n\n- Indépendance politique, économique, culturelle : trois étapes, jamais tout à fait finies.\n- Juger un texte, c'est séparer faits et opinions.",
+      "exercises": [
+        {
+          "title": "Quelle souveraineté ?",
+          "statement": "a) Voter son budget. b) Cultiver ce que l'on mange. c) Enseigner l'histoire du pays.",
+          "hint": "Trois domaines.",
+          "solution": "a) Politique ; b) alimentaire et économique ; c) culturelle.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Expliquer",
+          "statement": "Pourquoi la fierté culturelle peut-elle précéder l'indépendance politique ? Appuie-toi sur la négritude.",
+          "hint": "Peut-on se battre si l'on se croit inférieur ?",
+          "solution": "Celui qui a intériorisé le mépris ne revendique pas. En proclamant la valeur des cultures noires, les poètes ont rendu la confiance nécessaire à la revendication. On peut nuancer : l'estime de soi ne suffit pas sans action politique.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Discussion",
+          "statement": "« Un peuple qui ne lit pas ses propres écrivains n'est pas vraiment libre. » Discute en trente lignes.",
+          "hint": "Souveraineté culturelle.",
+          "solution": "I. Lire les siens, c'est se voir de ses propres yeux. II. Mais ne lire que les siens enferme ; et la liberté dépend aussi des droits et du pain. Conclusion : s'enraciner et s'ouvrir. Exemples précis d'œuvres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "L'émergence de la littérature togolaise",
+      "theme": "Littérature togolaise",
+      "summary": "Pourquoi là, pourquoi alors ?",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn livre ne naît pas seulement d'un talent. Il lui faut une école, un journal, un éditeur, des lecteurs. Et parfois, un exil.\n\n## 1. Un contexte particulier\n\n- **trois administrations** : allemande (1884-1914), puis partage entre Britanniques et Français ; indépendance en 1960\n- **plusieurs langues** : éwé, kabyè et bien d'autres ; allemand, anglais, français\n- un pays **divisé** par les frontières coloniales, thème qui revient\n\n## 2. Les facteurs de l'émergence\n\n- l'**école** : missions, écoles publiques ; formation d'instituteurs et de commis\n- la **presse** : journaux de Lomé, où paraissent les feuilletons de **Couchoro**\n- la **tradition orale**, réserve de récits et de formes\n- la **lutte politique** pour l'indépendance\n- les **concours**, troupes de théâtre, **radio**\n- plus tard, l'**université** (1970) et les maisons d'**édition** locales\n\n## 3. Les étapes\n\n- **naissance** (1929-1960) : Couchoro, Ananou ; peinture des mœurs\n- **affirmation** (1960-1990) : poésie, théâtre de Zinsou\n- **éclosion** (depuis 1990) : Efoui, Alem, Tchak, Ananissoh, Awumey ; exil, violence politique, écriture éclatée ; essor des autrices\n\n## 4. Couchoro, un cas\n\nNé au Dahomey, il s'installe à Aného puis à Lomé. Il écrit pour des lecteurs **d'ici**, dans un journal **d'ici**. Il est longtemps resté absent des histoires littéraires écrites ailleurs.\n\n**Question** : qui décide qu'un auteur est « grand » ? Les jurys lointains, ou les lecteurs proches ?\n\n## 5. Freins\n\nPrix du livre, distribution, peu de critiques et de bibliothèques, départ des auteurs.\n\n## À retenir\n\n- École, presse, oralité, politique : quatre sources.\n- Naissance, affirmation, éclosion.",
+      "exercises": [
+        {
+          "title": "Quel facteur ?",
+          "statement": "a) Un feuilleton dans un journal ; b) un conte de veillée ; c) un tract pour l'indépendance ; d) une école normale.",
+          "hint": "Quatre sources.",
+          "solution": "a) Presse ; b) tradition orale ; c) lutte politique ; d) école.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Frontières",
+          "statement": "Pourquoi le thème de la frontière revient-il souvent dans la littérature togolaise ?",
+          "hint": "Géographie, histoire.",
+          "solution": "Le découpage colonial a séparé des familles et des langues entre plusieurs pays ; le Togo est étroit et proche de ses voisins ; beaucoup d'auteurs vivent en exil. La frontière est donc réelle et intérieure.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Enquête",
+          "statement": "Va dans une bibliothèque ou une librairie : relève cinq livres d'auteurs togolais (auteur, titre, genre, année, éditeur). Rédige vingt lignes sur ce que tu constates.",
+          "hint": "Genres, dates, prix, éditeurs.",
+          "solution": "On vérifie : références exactes ; classement ; constat fondé sur le relevé (genres dominants, part des femmes, lieu d'édition) ; hypothèse prudente, car cinq livres ne suffisent pas pour conclure.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Le XIXe siècle français : le romantisme",
+      "theme": "Littérature française",
+      "summary": "Histoire, sensibilité, liberté.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n25 février 1830. À la première d'***Hernani***, de Victor Hugo, la salle hurle dès le premier vers. Pourquoi ? Un mot est **coupé** entre deux vers. On se bat pour un enjambement !\n\n## 1. Un siècle agité\n\n- Premier Empire (1804-1815), Restauration, révolution de **1830**, monarchie de Juillet, révolution de **1848** (abolition de l'esclavage), Second Empire (1852-1870), Troisième République\n- **industrialisation**, chemins de fer, misère ouvrière\n- **colonisation** de l'Afrique\n- progrès de l'école, de la presse, du roman-feuilleton\n\n## 2. Un mouvement littéraire\n\nGroupe d'auteurs d'une époque qui partagent des **idées**, des **thèmes** et des **choix d'écriture**, souvent exprimés dans un **manifeste**. Les étiquettes simplifient : un auteur peut en traverser plusieurs.\n\n## 3. Le romantisme (vers 1800-1850)\n\n**Contre** la raison sèche et les règles classiques.\n\n- le ***moi***, les sentiments, le lyrisme\n- le **mal du siècle** : ennui, mélancolie\n- la **nature**, miroir de l'âme\n- le **rêve**, le passé, l'ailleurs, le fantastique\n- la **liberté** : dans l'art et en politique ; le poète guide les peuples\n\n**Auteurs** : **Chateaubriand**, **Lamartine**, **Vigny**, **Musset**, **Hugo**, **George Sand**\n\n*« Ô temps, suspends ton vol ! »* (Lamartine, *Le Lac*, 1820)\n\n## 4. Le drame romantique\n\nHugo, préface de *Cromwell* (1827) : mêler le **sublime** et le **grotesque**, refuser l'unité de temps et de lieu, au nom de la vérité.\n\n## 5. Le poète engagé\n\nHugo s'exile dix-neuf ans plutôt que d'accepter Napoléon III. Il combat la **peine de mort** (*Le Dernier Jour d'un condamné*, 1829) et la misère. *« Je ne suis pas de ceux qui croient qu'on peut supprimer la souffrance en ce monde ; […] je suis de ceux qui pensent et qui affirment qu'on peut détruire la misère »*, dit-il aux députés en 1849.\n\n## À retenir\n\n- Moi, nature, liberté, mélange des tons.\n- Romantique ne veut pas dire « amoureux ».",
+      "exercises": [
+        {
+          "title": "Romantique ?",
+          "statement": "a) « Un seul être vous manque, et tout est dépeuplé. » b) « La pièce mesurait quatre mètres sur trois. » c) Un héros solitaire devant la tempête.",
+          "hint": "Moi, nature.",
+          "solution": "a) Oui (Lamartine) ; b) non, plutôt réaliste ; c) oui.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La nature miroir",
+          "statement": "Explique comment, dans *Le Lac*, la demande adressée au temps traduit l'état du poète.",
+          "hint": "Apostrophe, impératif impossible.",
+          "solution": "Le poète a perdu la femme aimée. L'apostrophe et l'impératif personnifient le temps ; demander l'impossible montre la force du regret. Le lac, témoin immobile, garde le souvenir que l'homme voit fuir.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Le poète et la cité",
+          "statement": "« Le poète doit-il s'occuper de politique ? » Plan détaillé, avec Hugo, Gautier et un poète africain.",
+          "hint": "Guide, artisan, témoin.",
+          "solution": "I. Oui : Hugo ; Césaire. II. Le danger : la poésie devient discours ; Gautier. III. Le poète agit par la **beauté** de sa langue : il change les regards avant les lois. Références exactes.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Réalisme, naturalisme, Parnasse, symbolisme",
+      "theme": "Littérature française",
+      "summary": "Quatre réponses au romantisme.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n**Flaubert** passe cinq jours sur une page. **Zola** descend dans une mine avec un carnet. **Verlaine** réclame de la musique avant toute chose. Même siècle, trois métiers ?\n\n## 1. Le réalisme (vers 1850)\n\n**Peindre la société telle qu'elle est**, sans idéaliser.\n\n- sujets **ordinaires** : province, argent, mariage\n- **documentation**, descriptions précises\n- narrateur qui s'efface\n\n**Balzac** (*La Comédie humaine*) ouvre la voie ; **Stendhal** ; **Flaubert**, *Madame Bovary* (1857) ; **Maupassant**.\n\nPeut-on être parfaitement réaliste ? Maupassant répond que le romancier choisit : le réaliste est un **illusionniste**.\n\n## 2. Le naturalisme (vers 1870-1890)\n\n**Émile Zola** veut appliquer au roman la **méthode expérimentale** de Claude Bernard : observer l'effet de l'**hérédité** et du **milieu**.\n\n- *Les Rougon-Macquart*, vingt romans ; ***Germinal*** (1885), sur les mineurs en grève\n- monde ouvrier, misère, corps\n\nSon souffle épique dépasse sa théorie.\n\n## 3. Le Parnasse (vers 1860)\n\nContre le lyrisme débordant : **l'art pour l'art**, perfection de la forme, impersonnalité. **Gautier**, **Leconte de Lisle**, **Heredia**. Le poète est un **sculpteur**.\n\n## 4. Baudelaire, le tournant\n\n*Les Fleurs du mal* (1857) : extraire la **beauté du mal** ; la ville, le **spleen** et l'**idéal** ; les **correspondances** entre sensations. Le livre est condamné par un tribunal.\n\n## 5. Le symbolisme (vers 1880)\n\n**Suggérer** plutôt que dire : symboles, musicalité, mystère, vers impairs ou libres. **Verlaine**, **Rimbaud** (inclassable), **Mallarmé**.\n\n*« De la musique avant toute chose, / Et pour cela préfère l'Impair »* (Verlaine, *Art poétique*).\n\n## 6. Les genres\n\nLe **roman** triomphe ; **poésie** renouvelée ; **drame** puis vaudeville ; **nouvelle** (Maupassant).\n\n![Les mouvements littéraires du XIXe siècle](/cours/francais-1re-a4/mouvements.svg)\n\n## À retenir\n\n- Romantisme : le moi. Réalisme : la société. Naturalisme : la science. Parnasse : la forme. Symbolisme : la suggestion.",
+      "exercises": [
+        {
+          "title": "Quel mouvement ?",
+          "statement": "a) « Le romancier est un observateur et un expérimentateur. » b) « Le vers doit être un marbre poli. » c) « Peindre la vie ordinaire d'une petite ville. » d) « Suggérer un paysage intérieur. »",
+          "hint": "Quatre mouvements.",
+          "solution": "a) Naturalisme ; b) Parnasse ; c) réalisme ; d) symbolisme.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "L'illusionniste",
+          "statement": "Pourquoi un romancier réaliste ne peut-il pas « tout dire » ? Que fait-il alors ?",
+          "hint": "Une journée entière dans un livre ?",
+          "solution": "Le réel est infini, plein de détails inutiles ; il faut choisir, ordonner, grossir. Le romancier compose donc une **illusion** du vrai, plus claire que la réalité.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Identifier un courant",
+          "statement": "Écris la description d'un marché en huit lignes à la manière d'un romantique, puis d'un naturaliste. Explique tes choix.",
+          "hint": "Moi et émotion ; milieu et corps.",
+          "solution": "On vérifie : *je*, exclamation, nature et souvenir d'un côté ; détails physiques, métiers, argent, odeurs, déterminisme de l'autre ; explication appuyée sur les traits du mouvement.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Gérondif, participe présent, adjectif verbal ; l'infinitif",
+      "theme": "Étude de la langue",
+      "summary": "Trois formes en -ant.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« En fatiguant ses élèves, le professeur fatigant ne fait que les fatiguer. » Un *u* apparaît et disparaît. Pourquoi ?\n\n## 1. Le participe présent\n\nRadical de *nous* + **-ant**. **Invariable**. Il garde sa valeur de **verbe** : on peut lui ajouter un complément ou *ne… pas*. *Des élèves **parlant** fort ; **ne sachant pas**…*\n\n## 2. Le gérondif\n\n***en*** + participe présent. **Invariable**. Même **sujet** que le verbe principal.\n\n**Valeurs** : **temps** (*En entrant, il salua*), **manière** (*Il répondit en riant*), **moyen** (*En lisant, on apprend*), **cause**, **condition** (*En partant tôt, tu arriveras*), **concession** avec *tout* (*Tout en souriant, il refusa*).\n\n**Aspect** : action **en cours**, simultanée à l'autre.\n\n**Faute** : *En sortant, la porte claqua.* (La porte ne sort pas !) → *Comme je sortais, la porte claqua.*\n\n## 3. L'adjectif verbal\n\nIl **s'accorde** ; il exprime un **état**. *des histoires passionn**antes***\n\n**Orthographe différente**\n\n- -guant / **-gant** : *fatiguant / fatigant ; naviguant / navigant*\n- -quant / **-cant** : *provoquant / provocant ; convainquant / convaincant*\n- -ant / **-ent** : *différant / différent ; négligeant / négligent ; précédant / précédent ; adhérant / adhérent*\n\n## 4. Les emplois de l'infinitif\n\n- **nominaux** : sujet, attribut, COD, complément du nom (*la joie de **vivre***), apposition\n- **verbaux** : ordre, question, exclamation (*Moi, **mentir** !*), narration (*Et tous de **rire***), proposition infinitive (*J'entends les oiseaux **chanter***)\n\n## À retenir\n\n- Test : je mets au féminin. Si ça change, c'est l'adjectif verbal.\n- Gérondif : même sujet que le verbe principal.",
+      "exercises": [
+        {
+          "title": "Choisir",
+          "statement": "a) des arguments (convainquant / convaincant) ; b) (Négligeant / Négligent) ses devoirs, il échoua ; c) le jour (précédant / précédent) ; d) des enfants (obéissant / obéissants) à leur mère.",
+          "hint": "Verbe ou état ?",
+          "solution": "a) convaincants ; b) Négligeant ; c) précédent ; d) obéissant (complément : participe présent, invariable).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Corriger",
+          "statement": "a) « En rentrant, la pluie m'a surpris. » b) « Une route glissant. » c) « Les personnes habitantes Kara. »",
+          "hint": "Sujet du gérondif, accord, invariabilité.",
+          "solution": "a) Comme je rentrais, la pluie m'a surpris. b) Une route glissante. c) Les personnes habitant Kara.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Six gérondifs",
+          "statement": "Emploie six gérondifs avec six valeurs différentes dans un récit de quinze lignes. Nomme-les en marge.",
+          "hint": "Temps, manière, moyen, cause, condition, concession.",
+          "solution": "On vérifie : six valeurs réellement distinctes ; sujet commun à chaque fois ; *tout en* pour la concession ; récit naturel, sans accumulation lourde.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Relatifs, verbes intransitifs et récit au présent",
+      "theme": "Étude de la langue",
+      "summary": "Relier, construire, raconter.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« C'est la raison que je suis venu. » On comprend. Mais on ne te mettra pas la moyenne !\n\n## 1. Les relatifs simples\n\n- ***qui*** : sujet ; ou complément après une préposition, pour une personne (*à qui*)\n- ***que*** : COD ; ***quoi*** : après une préposition, antécédent vague (*ce à quoi je pense*)\n- ***dont*** : remplace *de* + nom ; ***où*** : lieu et temps\n\n*la raison **pour laquelle** je suis venu ; le jour **où** ; la façon **dont***\n\n## 2. Les relatifs composés\n\n*lequel, auquel, duquel* et leurs formes. Ils s'accordent avec l'antécédent.\n\n- après une **préposition**, pour une chose : *le stylo **avec lequel** j'écris*\n- ***duquel*** après une locution avec *de* : *l'arbre **au pied duquel** il dort*\n- pour éviter une ambiguïté : *la mère de Paul, **laquelle** est médecin*\n\n## 3. Les verbes intransitifs\n\nPas de complément d'objet : *briller, naître, partir, tomber, éternuer*. Ils peuvent avoir un complément circonstanciel. *Elle part **demain**.*\n\nCertains deviennent transitifs avec un COD de même sens : *vivre **sa vie**, pleurer **toutes les larmes de son corps***.\n\n**Faute** : *tomber quelque chose* → *faire tomber, laisser tomber*.\n\n## 4. Le récit au présent\n\n- **présent de narration** : au milieu d'un récit au passé, il rend une action **vive**. *Il marchait depuis une heure. Soudain, un chien **surgit**.*\n- **récit entier au présent** : impression de **direct** ; on découvre avec le personnage\n- à distinguer du présent de **vérité générale** (*L'homme est un roseau*) et d'**énonciation** (*Je vous raconte*)\n\n**Pour une suite** : si le début est au présent, on y reste ; les retours en arrière sont au **passé composé** ou à l'imparfait.\n\n## À retenir\n\n- Un verbe + *de* : dont ; + *à* : auquel ; + *pour* : pour lequel.\n- Présent de narration : un gros plan.",
+      "exercises": [
+        {
+          "title": "Compléter",
+          "statement": "a) le projet … je tiens ; b) l'ami … je t'ai parlé ; c) la maison devant … il passe ; d) l'année … elle est née.",
+          "hint": "À, de, devant, temps.",
+          "solution": "a) auquel ; b) dont ; c) laquelle ; d) où.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Quel présent ?",
+          "statement": "a) « Je vous écris de Dapaong. » b) « Il dormait. Un cri retentit. » c) « Qui sème le vent récolte la tempête. »",
+          "hint": "Trois valeurs.",
+          "solution": "a) Énonciation ; b) narration ; c) vérité générale.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Relier",
+          "statement": "Réunis en une seule phrase, avec deux relatifs composés : « Le vieil homme s'assit sous un arbre. Des oiseaux chantaient dans cet arbre. Il s'appuyait sur un bâton. Son père avait marché avec ce bâton. »",
+          "hint": "Dans lequel, avec lequel.",
+          "solution": "« Le vieil homme, appuyé sur le bâton avec lequel son père avait marché, s'assit sous un arbre dans lequel chantaient des oiseaux. »",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}

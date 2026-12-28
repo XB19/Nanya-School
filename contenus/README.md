@@ -13,10 +13,17 @@ Cours prêts à importer dans NANYA SCHOOL, rédigés avec l'aide d'une IA d'apr
 | `ecm-4e.json` | ECM 4e | 15 | 45 |
 | `ecm-5e.json` | ECM 5e | 15 | 45 |
 | `ecm-6e.json` | ECM 6e | 17 | 51 |
+| `francais-1re-a4.json` | Français 1re A4 : littérature et langue | 6 | 18 |
+| `francais-1re.json` | Français 1re | 19 | 57 |
+| `francais-2nde-a4.json` | Français 2nde A4 : littérature et langue | 9 | 27 |
+| `francais-2nde-cd.json` | Français 2nde CD : sciences et santé | 3 | 9 |
+| `francais-2nde.json` | Français 2nde | 23 | 69 |
 | `francais-3e.json` | Français 3e | 20 | 60 |
 | `francais-4e.json` | Français 4e | 19 | 57 |
 | `francais-5e.json` | Français 5e | 22 | 66 |
 | `francais-6e.json` | Français 6e | 25 | 75 |
+| `francais-tle-a4.json` | Français Tle A4 : littérature et médias | 6 | 18 |
+| `francais-tle.json` | Français Tle | 14 | 42 |
 | `geographie-3e.json` | Géographie 3e | 12 | 36 |
 | `geographie-4e.json` | Géographie 4e | 7 | 21 |
 | `geographie-5e.json` | Géographie 5e | 10 | 30 |

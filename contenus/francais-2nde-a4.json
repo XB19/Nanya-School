@@ -1,0 +1,290 @@
+{
+  "course": {
+    "title": "Français 2nde A4 : littérature et langue",
+    "subjectCode": "FR",
+    "levelCode": "2ND",
+    "series": "A4",
+    "description": "Leçons réservées à la 2nde A4, en plus du cours commun, construites sur le programme officiel de français (2024) : 9 leçons avec exercices et solutions."
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "title": "La société française vers 1750",
+      "theme": "Littérature française",
+      "summary": "Ordres, privilèges et idées nouvelles.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\nUn paysan courbé porte sur son dos un prêtre et un noble. Cette caricature circule en 1789. Tout l'Ancien Régime tient dans ce dessin.\n\n## 1. L'héritage du XVIIe siècle\n\n- monarchie **absolue** de Louis XIV, mort en 1715\n- **classicisme** : ordre, raison, bienséance ; Molière, Racine, La Fontaine\n- la **Cour**, centre de tout. **La Bruyère** en dénonce déjà les ridicules\n\n## 2. Trois ordres\n\n- le **clergé** : prie, enseigne ; il perçoit la **dîme**\n- la **noblesse** : combat, possède ; elle est largement dispensée d'impôt\n- le **tiers état** : plus de 95 % de la population. Paysans, artisans, mais aussi **bourgeois** riches et instruits, sans privilèges\n\nL'appartenance vient surtout de la **naissance**.\n\n## 3. Une société qui bouge\n\n- la bourgeoisie s'enrichit par le commerce, y compris la **traite** et le sucre des colonies\n- les idées circulent : **salons** tenus par des femmes comme Mme Geoffrin, **cafés**, académies, correspondances\n- la **censure** poursuit les livres : on imprime en Hollande ou à Genève\n\n## 4. L'Europe se regarde\n\n- l'Angleterre, modèle de liberté : Voltaire, *Lettres philosophiques* (1734)\n- le regard de l'autre : Montesquieu, *Lettres persanes*. À Paris, on s'étonne : *« Comment peut-on être Persan ? »* La question ridiculise celui qui la pose\n- des rois « éclairés » écrivent aux philosophes : Frédéric II, Catherine II\n\n## 5. Vers 1789\n\nImpôts injustes, mauvaises récoltes, idées de liberté : la Révolution éclate. Les Lumières l'ont **préparée** sans l'avoir toutes voulue.\n\n## À retenir\n\n- Clergé, noblesse, tiers état.\n- La critique passe par le détour : lettres, contes, voyages.",
+      "exercises": [
+        {
+          "title": "Quel ordre ?",
+          "statement": "a) un avocat ; b) un évêque ; c) un comte ; d) une paysanne.",
+          "hint": "Trois ordres.",
+          "solution": "a) Tiers état ; b) clergé ; c) noblesse ; d) tiers état.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "La question des Parisiens",
+          "statement": "Pourquoi « Comment peut-on être Persan ? » est-elle comique et critique ?",
+          "hint": "Et comment peut-on être Français ?",
+          "solution": "Le Parisien croit que sa manière de vivre est la seule naturelle. La question révèle son étroitesse d'esprit : c'est de l'ethnocentrisme. Le lecteur rit de lui-même.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Détours",
+          "statement": "Pourquoi les écrivains du XVIIIe siècle ont-ils préféré le conte ou la lettre fictive à l'attaque directe ? Quinze lignes, deux exemples.",
+          "hint": "Censure, plaisir, efficacité.",
+          "solution": "Pour échapper à la censure ; pour plaire ; pour faire réfléchir en laissant le lecteur conclure. Exemples : *Lettres persanes*, *Candide*. On peut ajouter que le conte africain use du même détour avec les animaux.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "title": "Les mutations de la société africaine",
+      "theme": "Littérature africaine",
+      "summary": "Tradition, modernité, désillusion.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Le grand-père lit l'heure dans l'ombre du mur. Le petit-fils la lit sur un écran. Tous deux sont en retard.\n\n## 1. Les causes\n\n- la **colonisation** : école, impôt, nouvelles frontières\n- l'**école** et l'écriture\n- l'**argent**, le travail salarié, la **ville**\n- les **religions** venues d'ailleurs\n- les **indépendances** et les espoirs qu'elles ont portés\n- aujourd'hui, la **mondialisation** et le numérique\n\n## 2. Les manifestations\n\n- **conflit de générations** : *Sous l'orage* de **Seydou Badian** (1957), une jeune fille refuse le mari choisi par son père\n- **choc des cultures** : *L'Aventure ambiguë* de **Cheikh Hamidou Kane** (1961) ; envoyer les enfants à l'école étrangère, est-ce apprendre ou oublier ?\n- **condition des femmes** : *Une si longue lettre* de **Mariama Bâ** (1979)\n- **désenchantement politique** : *Les Soleils des indépendances* de Kourouma\n- **exode** et solitude\n\n## 3. Trois attitudes\n\n- **refus** : tout changement est une trahison\n- **imitation** : tout ce qui est nouveau est bon\n- **synthèse** : choisir. La plupart des romans mettent en scène la **difficulté** de cette synthèse\n\n## 4. Étudier un texte sur ce thème\n\n1. Relever deux **champs lexicaux** : l'ancien, le nouveau.\n2. Observer les **personnages** : qui représente quoi ?\n3. Chercher la **position** de l'auteur : ironie, tendresse, colère ?\n\n## 5. La cause et l'explication dans un texte\n\n*en effet, car, c'est-à-dire, ainsi ; à la suite de, sous l'effet de.* Ils montrent comment l'auteur **explique** le changement.\n\n## À retenir\n\n- École, argent, ville, politique : moteurs du changement.\n- Le roman africain pose la question : que garder, que changer ?",
+      "exercises": [
+        {
+          "title": "Auteurs",
+          "statement": "Relie : Badian, Kane, Bâ, Kourouma / *Une si longue lettre*, *Sous l'orage*, *Les Soleils des indépendances*, *L'Aventure ambiguë*.",
+          "hint": "Partie 2.",
+          "solution": "Badian : *Sous l'orage* ; Kane : *L'Aventure ambiguë* ; Bâ : *Une si longue lettre* ; Kourouma : *Les Soleils des indépendances*.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Analyser l'extrait",
+          "statement": "Dans l'extrait du début, quels sont les deux mondes opposés ? Que suggère la dernière phrase ?",
+          "hint": "Humour.",
+          "solution": "L'ombre (nature, tradition) et l'écran (technique). « Tous deux sont en retard » met les générations à égalité : le changement d'outil ne change pas les hommes. Ton humoristique, sans jugement.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Dissertation",
+          "statement": "« Le progrès a détruit les valeurs africaines. » Plan détaillé en trois parties, avec trois œuvres.",
+          "hint": "Quelles valeurs ? Détruit ou transformé ?",
+          "solution": "I. Des valeurs reculent : solidarité, autorité des anciens (Kourouma). II. Mais certaines coutumes pesaient, et le changement libère (Badian, Bâ). III. Les valeurs se transforment : associations de quartier, entraide par téléphone ; c'est aux hommes de choisir (Kane). Références exactes exigées.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "title": "Naissance et évolution de la littérature togolaise",
+      "theme": "Littérature togolaise",
+      "summary": "Des pionniers à aujourd'hui.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n1929. Un instituteur publie un roman de plus de trois cents pages, *L'Esclave*. Il s'appelle **Félix Couchoro**. C'est l'un des tout premiers romanciers africains de langue française. Combien de tes camarades le connaissent ?\n\n## 1. Avant l'écrit\n\nContes, chants, proverbes, récits de migration (Notsè), textes sacrés, dans toutes les langues du pays. Une littérature en **éwé** s'écrit aussi tôt, grâce à l'école et aux missions ; le théâtre populaire de la **cantate** et du **concert-party** mêle chant, danse et improvisation.\n\n## 2. Les pionniers\n\n**Félix Couchoro** (1900-1968), né au Dahomey, installé au Togo. *L'Esclave* (1929), puis de nombreux romans publiés en **feuilleton** dans la presse de Lomé. Amour, argent, coutumes, vie quotidienne : une littérature **populaire**.\n\n**David Ananou**, *Le Fils du fétiche* (1955) : la vie d'une famille entre religion traditionnelle et christianisme.\n\n## 3. Après l'indépendance (1960)\n\n- **poésie** : Paul Akakpo Typamm, Yves-Emmanuel Dogbé, qui fonde aussi une maison d'édition, Akpagnon\n- **théâtre** : **Sénouvo Agbota Zinsou**, *On joue la comédie* (1972), marqué par le concert-party\n\n## 4. Les voix d'aujourd'hui\n\n- **Kossi Efoui**, **Kangni Alem**, **Sami Tchak**, **Théo Ananissoh**, **Edem Awumey** : exil, mémoire, violence, langue libre\n- **femmes** : Kouméalo Anaté, Jeannette Ahonsou, Koutchoukalo Tchassim\n- **jeunes auteurs** : Anas Atakora, Moïse Inandjo\n\n**Trois traits** : dialogue entre l'oral et l'écrit ; ouverture sur d'autres pays ; regard critique sur la société.\n\n## 5. Difficultés\n\nPeu d'éditeurs, livres chers, peu de bibliothèques. Lire et faire lire un auteur togolais, c'est aider cette littérature à vivre.\n\n## À retenir\n\n- 1929 : *L'Esclave*. 1955 : *Le Fils du fétiche*. 1972 : *On joue la comédie*.\n- Tradition orale, pionniers, renouvellement.",
+      "exercises": [
+        {
+          "title": "Dates et œuvres",
+          "statement": "Classe dans l'ordre : *On joue la comédie*, *L'Esclave*, *Le Fils du fétiche*. Donne les auteurs.",
+          "hint": "Trois dates.",
+          "solution": "*L'Esclave* (Couchoro, 1929), *Le Fils du fétiche* (Ananou, 1955), *On joue la comédie* (Zinsou, 1972).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le feuilleton",
+          "statement": "Pourquoi publier un roman en feuilleton dans un journal ? Donne deux avantages et une conséquence sur l'écriture.",
+          "hint": "Prix, suspense.",
+          "solution": "Avantages : le journal coûte moins cher qu'un livre ; il touche plus de lecteurs. Conséquence : chaque épisode doit finir sur une attente, d'où rebondissements et langage accessible.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une affiche",
+          "statement": "Présente en vingt lignes un auteur togolais à des élèves de 6e : vie, œuvre, une raison de le lire. Vérifie tes informations et cite ta source.",
+          "hint": "Bibliothèque, professeur, site de l'éditeur.",
+          "solution": "On vérifie : auteur réel ; faits exacts avec source ; vocabulaire adapté ; accroche ; aucune citation inventée.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "title": "Liberté et assujettissement",
+      "theme": "Littérature française",
+      "summary": "Formes de la domination, formes du refus.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\nUne chaîne de fer se voit. Une dette, une peur, une habitude enchaînent aussi. Lesquelles sont les plus difficiles à briser ?\n\n## 1. Définitions\n\n- **Liberté** : pouvoir de penser, de dire et d'agir sans être soumis à la volonté d'un autre, dans le respect des autres\n- **Assujettissement** : état de celui qui est soumis (*sujet*)\n\n## 2. Formes et manifestations\n\n- **politique** : la **dictature** concentre le pouvoir et fait taire ; la **démocratie** le partage\n- **sociale** : le **conservatisme** refuse de changer un ordre, même injuste\n- **l'esclavage** : traite, colonies ; dénoncé par Montesquieu avec ironie, par Voltaire, par **Olympe de Gouges**\n- **la condition des femmes** : Olympe de Gouges écrit en 1791 la *Déclaration des droits de la femme et de la citoyenne* : *« La femme naît libre et demeure égale à l'homme en droits. »* Elle est guillotinée en 1793\n- **aujourd'hui** : trafic d'êtres humains, travail forcé, mariage imposé, enfants placés et exploités\n\n## 3. La société civile\n\nAssociations, syndicats, presse, ligues : des citoyens qui s'organisent **hors** de l'État pour défendre des droits.\n\n## 4. La littérature, une arme\n\n- **ironie** : elle retourne le discours de l'oppresseur\n- **témoignage** : elle donne un visage aux victimes\n- **fable** : *Le Loup et le Chien* de **La Fontaine**. Le chien est bien nourri, mais son cou est pelé par le collier. Le loup s'enfuit : il préfère la faim à la chaîne\n\n## 5. Une liberté sans limite ?\n\n**Lacordaire** (1848) disait qu'entre le fort et le faible, c'est la liberté qui **opprime** et la loi qui **affranchit**. La liberté a donc besoin de règles.\n\n## À retenir\n\n- Dominer, c'est aussi faire croire que la domination est normale.\n- Ironie, témoignage, fable : trois façons de libérer les esprits.",
+      "exercises": [
+        {
+          "title": "Quelle forme ?",
+          "statement": "a) On interdit un journal. b) Une fille est mariée de force. c) Un homme travaille sans salaire, ses papiers confisqués.",
+          "hint": "Politique, sociale, esclavage moderne.",
+          "solution": "a) Politique (censure) ; b) condition des femmes, sociale ; c) esclavage moderne.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Le loup et le chien",
+          "statement": "Résume le choix du loup et celui du chien. Lequel approuves-tu ? Existe-t-il une troisième voie ?",
+          "hint": "Sécurité et liberté.",
+          "solution": "Le chien échange sa liberté contre la nourriture ; le loup refuse. Réponse personnelle argumentée. Troisième voie : obtenir la sécurité **sans** le collier, par le travail libre et le droit.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Plaidoyer",
+          "statement": "Rédige un plaidoyer de vingt-cinq lignes en faveur d'enfants exploités comme domestiques. Un cas, deux arguments, une objection, des solutions.",
+          "hint": "« Mais on les nourrit ! »",
+          "solution": "On vérifie : cas concret sans voyeurisme ; droit à l'école et à l'enfance ; réponse à l'objection (nourrir n'est pas aimer ni instruire) ; solutions : signalement au 1014 (Allô 10-14, ligne togolaise de protection de l'enfant), école, aide aux familles.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "title": "Les migrations et le récit",
+      "theme": "Thèmes généraux",
+      "summary": "Comprendre les départs, inventer un voyage.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Il avait tout mis dans le sac : deux chemises, une photo, l'adresse d'un cousin. Le reste, la mangue du matin, la voix de sa mère, n'entrait pas.\n\n## 1. Le thème\n\n**Formes** : **exode rural** (village vers ville), migration **régionale**, **internationale** ; volontaire ou **forcée** ; légale ou clandestine.\n\n**Causes** : pauvreté, chômage, guerre, climat, études. **Facteurs d'attraction** : emploi, sécurité, famille installée, image de réussite.\n\n**Conséquences**\n\n- *positives* : argent envoyé, compétences, rencontres des cultures\n- *négatives* : dangers, exploitation, familles séparées, départ des plus formés\n\nLa plupart des migrants africains se déplacent **à l'intérieur** de l'Afrique.\n\n## 2. Dans la littérature\n\n*Le Cauchemar d'un immigré* de **Ruben Atayi** (au programme) ; *Le Ventre de l'Atlantique* de **Fatou Diome** (2003), où une sœur émigrée tente d'expliquer à son frère la réalité derrière le rêve. On parle parfois de **migritude** pour ces écrivains entre deux pays.\n\n## 3. Construire un récit de migration\n\n1. **La raison** du départ : un manque, un espoir\n2. **L'organisation** : argent, mensonges, adieux\n3. **Le voyage** : épreuves, rencontres\n4. **Les impressions** : rêve contre réalité\n\n## 4. Mêler narration, description et dialogue\n\n- la **description** fait une pause et crée l'atmosphère ; on l'introduit par un regard : *Il leva les yeux.*\n- le **dialogue** accélère et révèle ; quelques répliques suffisent\n- le **récit** avance\n\n> Le camion s'arrêta. *(récit)* Autour d'eux, rien : du sable, un pneu, un ciel blanc. *(description)* « On repart quand ? » demanda-t-il. L'homme compta les bidons et ne répondit pas. *(dialogue et silence)*\n\n## À retenir\n\n- Raison, organisation, voyage, impressions.\n- Un silence bien placé vaut une longue plainte.",
+      "exercises": [
+        {
+          "title": "Cause ou conséquence ?",
+          "statement": "a) sécheresse ; b) envoi d'argent à la famille ; c) villages sans jeunes ; d) guerre ; e) études.",
+          "hint": "Avant ou après le départ ?",
+          "solution": "Causes : a), d), e). Conséquences : b), c).",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Insérer",
+          "statement": "Ajoute à ce récit une description de trois lignes et un dialogue de quatre répliques : « Il arriva à la gare de nuit. Un homme l'attendait. »",
+          "hint": "Regard, puis paroles.",
+          "solution": "On vérifie : description introduite par un verbe de perception, à l'imparfait ; répliques ponctuées ; verbe introducteur ; inquiétude ou espoir qui progresse.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Récit",
+          "statement": "Écris un récit de quarante lignes : une personne part, puis revient. Les quatre étapes, une description, un dialogue, une fin ouverte.",
+          "hint": "Qu'est-ce qui a changé : le pays ou elle ?",
+          "solution": "On vérifie : personnage crédible ; temps du récit maîtrisés ; épreuves sans clichés ni violence gratuite ; objet qui revient au début et à la fin ; fin ouverte.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "title": "Valeurs et aspects des temps ; l'infinitif",
+      "theme": "Étude de la langue",
+      "summary": "Situer et montrer l'action.",
+      "durationMinutes": 90,
+      "content": "## Pour commencer\n\n« Quand j'entrai, il mangeait. » « Quand j'entrai, il mangea. » Dans quel cas ma visite l'a-t-elle mis à table ?\n\n## 1. Temps et aspect\n\n- **temps** : *quand* (passé, présent, futur)\n- **aspect** : *comment* l'action se présente\n  - **accompli** (temps composés : *il a mangé*) / **non accompli** (*il mange*)\n  - **limité** (passé simple : *il mangea*) / **non limité** (imparfait : *il mangeait*)\n\n## 2. Les temps simples de l'indicatif\n\n- **présent** : actualité, habitude, vérité générale, passé proche, futur proche, **narration** (*Soudain, il tombe*)\n- **imparfait** : décor, habitude, durée, action interrompue ; hypothèse après *si* ; politesse (*Je voulais vous demander…*)\n- **passé simple** : actions successives, premier plan\n- **futur** : avenir, ordre (*Tu viendras*), supposition (*Ce sera le facteur*)\n\n**Réponse au début** : *il mangeait* déjà ; *il mangea* : il se mit à manger.\n\n## 3. L'infinitif\n\n- **après une préposition** : *pour parti**r**, sans parle**r***\n- **second de deux verbes** : *Il veut parti**r**. Je l'entends chante**r**.*\n- **sujet** : ***Lire** ouvre l'esprit.* ; **attribut** : *Vouloir, c'est **pouvoir**.* ; **COD** : *J'aime **marcher**.*\n- **verbe principal** : ordre (*Ne pas **fumer***), question (*Que **faire** ?*), récit (*Et lui de **rire***)\n\n**-er ou -é ?** Je remplace par *vendre*. *Il a (vendu) mang**é** ; il va (vendre) mang**er**.*\n\n## À retenir\n\n- L'imparfait peint, le passé simple avance.\n- Après une préposition (sauf *en*) : infinitif.",
+      "exercises": [
+        {
+          "title": "-er ou -é ?",
+          "statement": "a) Il faut travaill… b) Elle a chant… c) Sans hésit…, il plonge. d) Un livre oubli…",
+          "hint": "Vendre ou vendu ?",
+          "solution": "a) travailler ; b) chanté ; c) hésiter ; d) oublié.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Valeur du présent",
+          "statement": "a) L'eau bout à 100 °C. b) J'arrive dans une minute. c) 1960 : le Togo devient indépendant. d) Tous les jours, il court.",
+          "hint": "Quatre valeurs.",
+          "solution": "a) Vérité générale ; b) futur proche ; c) présent historique (narration) ; d) habitude.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Récrire",
+          "statement": "Raconte une chute en huit lignes au passé, puis au présent de narration. Compare l'effet.",
+          "hint": "Ralenti ou direct ?",
+          "solution": "On vérifie : alternance imparfait et passé simple correcte ; transposition complète ; commentaire : le présent rapproche et dramatise, le passé organise les plans.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "title": "Verbes difficiles",
+      "theme": "Étude de la langue",
+      "summary": "-ger, -ayer, -oyer, -uyer, -eter, -eler, -aindre, -oir.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n*Il jete, il jette, il jète ?* Un seul est juste.\n\n## 1. Premier groupe\n\n- **-ger** : *e* devant *a* et *o*. *nous man**ge**ons, il man**ge**ait*\n- **-cer** : *ç* devant *a* et *o*. *nous lan**ç**ons*\n- **-ayer** : *y* ou *i* devant *e* muet. *je paie* ou *je paye*\n- **-oyer, -uyer** : **toujours** *i* devant *e* muet. *il netto**i**e, il essu**i**e*. **Envoyer** : futur *j'enver**rai***\n- **-eler, -eter** : la plupart prennent *è*, d'après l'orthographe rectifiée. *il g**è**le, il ach**è**te*. **Appeler, jeter** et leurs composés **doublent** : *il appe**ll**e, il je**tt**e*\n- **é + consonne + er** (*céder*) : *je c**è**de*\n\nÀ l'imparfait et au subjonctif : *nous pay**i**ons, que vous envoy**i**ez*. Ne pas oublier le *i*.\n\n## 2. -aindre, -eindre, -oindre\n\n*crai**ndre*** : *je crain**s**, il crain**t**, nous crai**gn**ons* ; *je crai**gn**is* ; *crain**t***. De même *peindre, joindre*.\n\n## 3. -oir\n\n- **recevoir** : *je re**ç**ois, nous recevons, je re**ç**us*\n- **devoir** : *je dois ; dû, due*\n- **pouvoir** : *je peux, je pou**rr**ai* ; **vouloir** : *je veux, veuillez*\n- **savoir** : *sachant, que je sache* ; **voir** : *je ve**rr**ai* ; **valoir** : *il vaut, que je vaille*\n- **s'asseoir** : *je m'assieds* ou *je m'assois*\n- **falloir** : *il faut, il faudra, qu'il faille*\n\n## À retenir\n\n- -oyer, -uyer : *i* obligatoire ; -ayer : au choix.\n- Craindre : *je crains*, sans *d*.",
+      "exercises": [
+        {
+          "title": "Au présent",
+          "statement": "a) il (essuyer) ; b) nous (partager) ; c) tu (jeter) ; d) je (craindre) ; e) elle (acheter).",
+          "hint": "Règles 1 et 2.",
+          "solution": "a) essuie ; b) partageons ; c) jettes ; d) crains ; e) achète.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Futur et imparfait",
+          "statement": "a) je (envoyer, futur) ; b) nous (payer, imparfait) ; c) il (pouvoir, futur) ; d) vous (peindre, imparfait) ; e) je (recevoir, passé simple).",
+          "hint": "Double r ; -ions.",
+          "solution": "a) enverrai ; b) payions ; c) pourra ; d) peigniez ; e) reçus.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Une lettre",
+          "statement": "Écris dix lignes en employant : *joindre, appeler, envoyer, falloir, s'asseoir, recevoir, nettoyer* à des temps différents.",
+          "hint": "Varie : présent, imparfait, futur, subjonctif.",
+          "solution": "On vérifie : sept verbes, quatre temps ou modes au moins, orthographe exacte, texte qui a un sens (par exemple une lettre à un cousin).",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "title": "Le rythme du vers et l'écriture d'un poème",
+      "theme": "Poésie",
+      "summary": "Compter, couper, créer.",
+      "durationMinutes": 120,
+      "content": "## Pour commencer\n\n> Demain, dès l'aube, à l'heure où blanchit la campagne,\n>\n> Je partirai. Vois-tu, je sais que tu m'attends.\n\n(Victor Hugo, *Les Contemplations*, 1856.) Pourquoi ce point après « Je partirai » ?\n\n## 1. Le vers\n\nOn compte les **syllabes**. Le *e* final d'un mot se prononce devant une consonne, s'efface devant une voyelle et en fin de vers.\n\n*De/main/, dès/ l'au/b(e), à/ l'heu/r(e) où/ blan/chit/ la/ cam/pagn(e)* : **12**, un **alexandrin**. 10 : décasyllabe ; 8 : octosyllabe.\n\n## 2. La coupe et la césure\n\n- **césure** : coupe au milieu de l'alexandrin (6 // 6)\n- **hémistiche** : chaque moitié\n\n## 3. L'enjambement\n\nLa phrase **déborde** sur le vers suivant. Chez Hugo, *Je partirai* est **rejeté** au début du vers, puis un point : la décision tombe, simple et ferme.\n\n## 4. Le vers libre\n\nNi nombre fixe ni rime obligatoire ; le **rythme** vient des répétitions, des blancs, des retours. Beaucoup de poètes africains l'emploient.\n\n## 5. Écrire un poème\n\n1. **Thème** au programme : migration, environnement, liberté\n2. **Mots** : dix mots concrets, trois sensations\n3. **Image** centrale : le sac, l'arbre, la route\n4. **Forme** : strophes, refrain, ou vers libres\n5. **Relire** à voix haute, **couper** l'inutile\n\n> Ma mère a plié la mer\n>\n> dans un mouchoir de coton.\n>\n> Je l'ouvre quand il fait froid :\n>\n> il en tombe un peu de sel.\n\n(Poème écrit pour ce cours.) *Image centrale, mots simples, chute sensible.*\n\n## À retenir\n\n- Alexandrin : 12 ; césure après la 6e.\n- Un poème montre, il n'explique pas.",
+      "exercises": [
+        {
+          "title": "Compter",
+          "statement": "Combien de syllabes ? a) « Il pleure dans mon cœur » ; b) « Comme il pleut sur la ville ».",
+          "hint": "E muet devant consonne ou voyelle.",
+          "solution": "a) Il/ pleu/re/ dans/ mon/ cœur : 6. b) Com/m(e) il/ pleut/ sur/ la/ vill(e) : 6.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Commenter la chute",
+          "statement": "Explique le poème « Ma mère a plié la mer » : image centrale, sentiment, dernier vers.",
+          "hint": "Sel de la mer, sel des larmes.",
+          "solution": "La mer pliée dans un mouchoir : l'impossible dit l'amour et la séparation. *Mouchoir* annonce les larmes. *Un peu de sel* unit la mer et les pleurs sans les nommer. Lyrisme discret.",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Ton poème",
+          "statement": "Écris un poème de seize vers au moins sur un thème du programme, avec une image centrale, une anaphore et une allitération ou une assonance. Ajoute cinq lignes pour expliquer tes choix.",
+          "hint": "Du concret avant tout.",
+          "solution": "On vérifie : unité de l'image ; musicalité ; absence de clichés (*ô ma belle Afrique*…) ; procédés présents ; commentaire lucide. Le poème peut être en vers libres.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "title": "Prendre la parole",
+      "theme": "Expression orale",
+      "summary": "Débat, entretien, exposé.",
+      "durationMinutes": 60,
+      "content": "## Pour commencer\n\n« Laisse-moi finir ! » À cet instant, plus personne n'écoute. Le débat est mort.\n\n## 1. Écouter\n\n- regarder celui qui parle, ne pas couper\n- **reformuler** : *Si je comprends bien, tu penses que…*\n- noter un mot, pas une phrase\n\n## 2. Parler\n\n- **voix** : volume, articulation, débit ; oser le **silence**\n- **corps** : debout, stable, mains libres\n- **regard** : circulaire\n- **mimique** : elle confirme ou trahit\n- **cohérence** : une idée, une raison, un exemple\n\n## 3. Dans un débat\n\n*Je voudrais ajouter que… ; Je ne partage pas ce point, car… ; Vous avez raison sur…, mais…*\n\nOn attaque les **idées**, jamais la personne.\n\n## 4. L'exposé d'une œuvre\n\n1. accroche ; 2. présentation ; 3. résumé sans dévoiler la fin ; 4. personnages ; 5. thèmes ; 6. un passage lu ; 7. avis\n\n**Dix minutes**, des **notes** et non un texte lu.\n\n## 5. L'oral du baccalauréat\n\nD'après le programme : **15 minutes** de préparation, **15 minutes** d'entretien. Sont notés le contenu, l'expression (le plus de points), l'attitude, la présentation.\n\n**Le trac** est normal : respirer lentement, préparer sa **première phrase** par cœur, puis parler à une personne, pas à une salle.\n\n## À retenir\n\n- Écouter est la moitié de la parole.\n- Des mots clés sur la fiche, jamais de phrases.",
+      "exercises": [
+        {
+          "title": "Bon ou mauvais ?",
+          "statement": "a) Lire son texte mot à mot. b) Reformuler l'avis de l'autre. c) Répondre « N'importe quoi ! »",
+          "hint": "Écoute, respect, naturel.",
+          "solution": "a) Mauvais ; b) bon ; c) mauvais : attaque sans argument.",
+          "difficulty": "FACILE"
+        },
+        {
+          "title": "Transformer",
+          "statement": "Rends ces phrases acceptables dans un débat : a) « Tu dis des bêtises. » b) « Tout le monde sait que j'ai raison. »",
+          "hint": "Idée, raison, politesse.",
+          "solution": "a) « Je ne suis pas d'accord, car… » b) « Il me semble que…, et voici pourquoi. »",
+          "difficulty": "MOYEN"
+        },
+        {
+          "title": "Exposé",
+          "statement": "Prépare la fiche d'un exposé de dix minutes sur une œuvre au programme : dix lignes de mots clés, ta première et ta dernière phrase rédigées. Présente-le et fais-toi évaluer sur cinq critères.",
+          "hint": "Contenu, voix, regard, organisation, temps.",
+          "solution": "On vérifie : mots clés seulement ; accroche ; passage choisi ; respect du temps ; grille remplie par un camarade avec un point fort et un conseil.",
+          "difficulty": "DIFFICILE"
+        }
+      ]
+    }
+  ]
+}
