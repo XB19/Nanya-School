@@ -1,5 +1,5 @@
 import { AlertCircle, Inbox, X } from 'lucide-react';
-import type { ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 
 export function Loader({ label = 'Chargement…' }: { label?: string }) {
   return (
@@ -83,7 +83,7 @@ export function Modal({ title, onClose, children, footer }: {
           <button className="icon-btn" onClick={onClose} aria-label="Fermer"><X size={18} /></button>
         </div>
         {children}
-        {footer && <div className="row mt-3" style={{ justifyContent: 'flex-end' }}>{footer}</div>}
+        {footer && <div className="modal-foot">{footer}</div>}
       </div>
     </div>
   );
@@ -113,6 +113,39 @@ export function StatCard({ icon, value, label, tone = '' }: {
       </div>
     </div>
   );
+}
+
+/** Choisit entre tableau et fiches selon la place disponible. */
+function fit(table: HTMLTableElement) {
+  const box = table.parentElement!;
+  table.classList.remove('cards');
+  if (window.innerWidth <= 760 || box.scrollWidth > box.clientWidth + 1) table.classList.add('cards');
+}
+
+/**
+ * Tableau. Sur téléphone, ou dès qu'il ne tient pas en largeur, chaque ligne devient une fiche où le titre
+ * de colonne est repris devant chaque valeur (`compact` : reste un tableau, pour 2 ou 3 colonnes courtes).
+ */
+export function Table({ children, className = '', compact }: { children: ReactNode; className?: string; compact?: boolean }) {
+  const ref = useRef<HTMLTableElement>(null);
+  useLayoutEffect(() => {
+    if (compact || !ref.current) return;
+    const titles = [...(ref.current.tHead?.rows[0]?.cells ?? [])].map((c) => c.textContent?.trim() ?? '');
+    [...ref.current.tBodies].forEach((b) => [...b.rows].forEach((r) => [...r.cells].forEach((c, i) => {
+      if (c.tagName === 'TD' && c.colSpan === 1) c.dataset.label = titles[i] ?? '';
+    })));
+    fit(ref.current);
+  });
+  useEffect(() => {
+    const table = ref.current;
+    if (compact || !table) return;
+    let live = true;
+    const watch = new ResizeObserver(() => fit(table));
+    watch.observe(table.parentElement!);
+    document.fonts?.ready.then(() => { if (live) fit(table); });
+    return () => { live = false; watch.disconnect(); };
+  }, [compact]);
+  return <div className={`table-scroll ${className}`}><table ref={ref} className="table">{children}</table></div>;
 }
 
 export function Avatar({ first, last, size = '' }: { first?: string; last?: string; size?: '' | 'sm' | 'lg' }) {

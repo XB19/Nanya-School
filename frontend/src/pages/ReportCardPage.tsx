@@ -2,7 +2,7 @@ import { ArrowLeft, Printer } from 'lucide-react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api/client';
 import type { ReportCard } from '../api/types';
-import { Badge, Card, ErrorBox, Loader } from '../components/ui';
+import { Badge, Card, ErrorBox, Loader, Table } from '../components/ui';
 import { fmtDate, fmtScore, mention, termLabel } from '../utils/format';
 import { useFetch } from '../utils/useFetch';
 
@@ -31,16 +31,16 @@ export default function ReportCardPage() {
               <div className="muted">{r.studentName} · {r.levelName ?? ''}</div>
             </div>
           </div>
-          <div style={{ textAlign: 'right' }}>
+          <div className="avg-box">
             <div className="big-number" style={{ fontSize: 48 }}>{fmtScore(r.generalAverage)}<small> /20</small></div>
-            <div className="row" style={{ justifyContent: 'flex-end' }}>
+            <div className="row wrap">
               <Badge tone={m.tone}>{m.label}</Badge>
               {r.rank && <Badge tone="info">Rang : {r.rank} / {r.classSize}</Badge>}
             </div>
           </div>
         </div>
 
-        <table className="table mt-3">
+        <Table className="mt-3">
           <thead>
             <tr><th>Matière</th><th className="num">Coef.</th><th className="num">Moyenne</th><th className="num">Min / Max niveau</th><th>Appréciation</th></tr>
           </thead>
@@ -59,7 +59,7 @@ export default function ReportCardPage() {
               <td className="num strong">{fmtScore(r.generalAverage)}</td><td /><td />
             </tr>
           </tbody>
-        </table>
+        </Table>
 
         {r.generalAppreciation && (
           <div className="alert info mt-3"><div><strong>Appréciation générale : </strong>{r.generalAppreciation}</div></div>

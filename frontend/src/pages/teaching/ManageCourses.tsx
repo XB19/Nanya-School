@@ -5,7 +5,7 @@ import { api } from '../../api/client';
 import type { CourseSummary } from '../../api/types';
 import { useUser } from '../../auth/AuthContext';
 import { FilterSelect, FilterTabs, SearchBox } from '../../components/Filters';
-import { Badge, Card, Empty, ErrorBox, Loader, PageHeader } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, Table } from '../../components/ui';
 import { groupBy, options, useUrlFilters } from '../../utils/filters';
 import { searchCourses } from '../../utils/search';
 import { useFetch } from '../../utils/useFetch';
@@ -66,8 +66,7 @@ export default function ManageCourses() {
         ) : list.length === 0 ? (
           <Empty title="Aucun cours ne correspond" icon={<BookOpen />}><button className="link" onClick={clear}>Afficher tous les cours</button></Empty>
         ) : (
-          <div className="table-scroll">
-            <table className="table">
+          <Table>
               <thead><tr><th>Cours</th><th>Matière</th><th className="num">Leçons</th><th>Statut</th><th /></tr></thead>
               <tbody>
                 {groupBy(list, level, levelRank).map((g) => (
@@ -90,8 +89,7 @@ export default function ManageCourses() {
                   </Fragment>
                 ))}
               </tbody>
-            </table>
-          </div>
+            </Table>
         )}
       </Card>
     </>

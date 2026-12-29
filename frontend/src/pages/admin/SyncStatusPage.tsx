@@ -2,7 +2,7 @@ import { AlertTriangle, CheckCircle2, CloudOff, RefreshCw, Server, UploadCloud }
 import { useState, type ReactNode } from 'react';
 import { api } from '../../api/client';
 import type { SyncStatus } from '../../api/types';
-import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, StatCard } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, StatCard, Table } from '../../components/ui';
 import { fmtDateTime, timeAgo } from '../../utils/format';
 import { useFetch } from '../../utils/useFetch';
 
@@ -51,8 +51,7 @@ export default function SyncStatusPage() {
               Une donnée qui ne peut pas être enregistrée (par exemple un email déjà utilisé par un autre compte) est mise de côté ici,
               sans bloquer les autres. Corrigez-la puis modifiez-la à nouveau pour qu'elle soit renvoyée.
             </p>
-            <div style={{ overflowX: 'auto' }}>
-              <table className="table">
+            <Table>
                 <thead><tr><th>Date</th><th>Sens</th><th>Détail</th></tr></thead>
                 <tbody>
                   {data.conflicts.map((c) => (
@@ -63,8 +62,7 @@ export default function SyncStatusPage() {
                     </tr>
                   ))}
                 </tbody>
-              </table>
-            </div>
+              </Table>
           </>
         )}
       </Card>
@@ -119,9 +117,7 @@ function CloudStatus({ s }: { s: SyncStatus }) {
           demandez à l'équipe NANYA de le créer.
         </Empty>
       ) : (
-        <div style={{ overflowX: 'auto' }}>
-          <NodeTable nodes={s.nodes} />
-        </div>
+        <NodeTable nodes={s.nodes} />
       )}
     </Card>
   );
@@ -129,7 +125,7 @@ function CloudStatus({ s }: { s: SyncStatus }) {
 
 export function NodeTable({ nodes, actions }: { nodes: SyncStatus['nodes']; actions?: (n: SyncStatus['nodes'][number]) => ReactNode }) {
   return (
-    <table className="table">
+    <Table>
       <thead><tr><th>Serveur</th><th>Dernier contact</th><th>Statut</th>{actions && <th />}</tr></thead>
       <tbody>
         {nodes.map((n) => (
@@ -148,7 +144,7 @@ export function NodeTable({ nodes, actions }: { nodes: SyncStatus['nodes']; acti
           </tr>
         ))}
       </tbody>
-    </table>
+    </Table>
   );
 }
 

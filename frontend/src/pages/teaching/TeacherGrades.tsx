@@ -3,7 +3,7 @@ import { useEffect, useState, type FormEvent } from 'react';
 import { Link } from 'react-router-dom';
 import { api, qs } from '../../api/client';
 import type { Grade, Level, ReportCard, Subject, Term, User } from '../../api/types';
-import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, Table } from '../../components/ui';
 import { fmtDate, fmtScore, mention, termLabel } from '../../utils/format';
 
 export default function TeacherGrades() {
@@ -72,7 +72,7 @@ function GradeEntry({ levels, subjects, students }: { levels: Level[]; subjects:
         </div>
       }>
         {!studentId ? <Empty title="Sélectionnez un élève" /> : grades === null ? <Loader /> : grades.length === 0 ? <Empty title="Aucune note cette année" /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>Matière</th><th>Intitulé</th><th>Trimestre</th><th className="num">Coef.</th><th className="num">Note</th><th /></tr></thead>
             <tbody>
               {grades.map((g) => (
@@ -89,7 +89,7 @@ function GradeEntry({ levels, subjects, students }: { levels: Level[]; subjects:
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
 
@@ -166,7 +166,7 @@ function ReportCards({ levels }: { levels: Level[] }) {
             <span className="small muted">{cards.length} bulletin(s) · {cards.filter((c) => c.published).length} publié(s)</span>
             <button className="btn btn-success btn-sm" onClick={publishAll} disabled={cards.every((c) => c.published)}><Send /> Tout publier</button>
           </div>
-          <table className="table">
+          <Table>
             <thead><tr><th>Rang</th><th>Élève</th><th className="num">Moyenne</th><th className="num">Matières</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {cards.map((c) => (
@@ -186,7 +186,7 @@ function ReportCards({ levels }: { levels: Level[] }) {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         </>
       )}
       {editing && <AppreciationModal card={editing} onClose={() => setEditing(null)}

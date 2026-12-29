@@ -145,7 +145,7 @@ function ParentHome({ user }: { user: User }) {
             const m = mention(avg);
             return (
               <Link key={d.student.id} to={`/children/${d.student.id}`} className="card" style={{ display: 'block' }}>
-                <div className="row between">
+                <div className="row between wrap">
                   <div className="row">
                     <Avatar first={d.student.firstName} last={d.student.lastName} size="lg" />
                     <div>
@@ -153,12 +153,12 @@ function ParentHome({ user }: { user: User }) {
                       <div className="muted small">{d.student.levelName ?? 'Niveau non défini'}</div>
                     </div>
                   </div>
-                  <div style={{ textAlign: 'right' }}>
+                  <div className="avg-box">
                     <div className="big-number" style={{ fontSize: 38 }}>{fmtScore(avg)}<small> /20</small></div>
                     <Badge tone={m.tone}>{m.label}</Badge>
                   </div>
                 </div>
-                <div className="grid grid-3 mt-3" style={{ gap: 12 }}>
+                <div className="three mt-3">
                   <div><div className="strong">{d.enrolledCourses}</div><div className="tiny muted">cours suivis</div></div>
                   <div><div className="strong">{d.lessonsCompleted}</div><div className="tiny muted">leçons terminées</div></div>
                   <div><div className="strong">{d.assessmentsTaken}</div><div className="tiny muted">évaluations</div></div>

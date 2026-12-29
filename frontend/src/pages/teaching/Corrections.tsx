@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import { api } from '../../api/client';
 import type { AssessmentSummary, Level, Submission } from '../../api/types';
 import { useUser } from '../../auth/AuthContext';
-import { Badge, Card, Empty, Loader, PageHeader } from '../../components/ui';
+import { Badge, Card, Empty, Loader, PageHeader, Table } from '../../components/ui';
 import { fmtDateTime, fmtScore } from '../../utils/format';
 import { groupBy } from '../../utils/filters';
 import { useFetch } from '../../utils/useFetch';
@@ -28,7 +28,7 @@ export default function Corrections() {
         </Card>
       )}
       <Card title="Copies par évaluation" action={
-        <select className="select" style={{ width: 'auto', minWidth: 260 }} value={assessmentId} onChange={(e) => setAssessmentId(e.target.value)}>
+        <select className="select" style={{ width: 'min(340px, 100%)' }} value={assessmentId} onChange={(e) => setAssessmentId(e.target.value)}>
           <option value="">Choisir une évaluation…</option>
           {groupBy(assessments.data ?? [], (a) => a.levelName, (a) => levels.data?.find((l) => l.name === a.levelName)?.position ?? 0).map((g) => (
             <optgroup key={g.name} label={g.name}>{g.items.map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}</optgroup>
@@ -44,7 +44,7 @@ export default function Corrections() {
 
 function SubmissionTable({ rows }: { rows: Submission[] }) {
   return (
-    <table className="table">
+    <Table>
       <thead><tr><th>Élève</th><th>Évaluation</th><th>Rendue le</th><th>Statut</th><th className="num">Note</th><th /></tr></thead>
       <tbody>
         {rows.map((s) => (
@@ -58,6 +58,6 @@ function SubmissionTable({ rows }: { rows: Submission[] }) {
           </tr>
         ))}
       </tbody>
-    </table>
+    </Table>
   );
 }

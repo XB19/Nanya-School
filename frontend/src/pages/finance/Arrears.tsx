@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { api, qs } from '../../api/client';
 import type { ArrearsRow, SchoolClass } from '../../api/types';
-import { Card, Empty, ErrorBox, Loader } from '../../components/ui';
+import { Card, Empty, ErrorBox, Loader, Table } from '../../components/ui';
 import { fmtDate, fmtMoney } from '../../utils/format';
 import { useFinanceSettings } from '../../utils/useCurrency';
 import { useFetch } from '../../utils/useFetch';
@@ -39,7 +39,7 @@ export default function Arrears() {
       {msg && <div className="alert success mb-3">{msg}</div>}
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? <Empty title="Aucun retard de paiement" icon={<CheckCircle2 />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Élève</th><th>Parents</th><th className="num">Échu non réglé</th><th className="num">Payé</th><th className="num">En attente</th><th className="num">Reste de l'année</th><th>Dernier paiement</th><th /></tr></thead>
             <tbody>
               {data.map((r) => (
@@ -55,7 +55,7 @@ export default function Arrears() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

@@ -1,7 +1,7 @@
 import { CalendarCheck, CalendarX, Clock, ShieldCheck } from 'lucide-react';
 import type { StudentAttendance } from '../api/types';
 import { attendanceLabel, attendanceTone, fmtDate, fmtTime } from '../utils/format';
-import { Badge, Card, Empty, StatCard } from './ui';
+import { Badge, Card, Empty, StatCard, Table } from './ui';
 
 /** Assiduité d'un élève : taux de présence, compteurs et liste des absences / retards. */
 export default function AttendanceSummary({ data }: { data: StudentAttendance }) {
@@ -15,7 +15,7 @@ export default function AttendanceSummary({ data }: { data: StudentAttendance })
       </div>
       <Card title="Absences et retards" className="mt-3">
         {data.incidents.length === 0 ? <Empty title="Aucune absence ni retard" icon={<CalendarCheck />}>Bravo pour l'assiduité !</Empty> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>Cours</th><th>Horaire</th><th>Statut</th><th>Commentaire</th></tr></thead>
             <tbody>
               {data.incidents.map((i) => (
@@ -28,7 +28,7 @@ export default function AttendanceSummary({ data }: { data: StudentAttendance })
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

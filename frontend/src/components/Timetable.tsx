@@ -1,5 +1,5 @@
 import { CalendarDays, MapPin } from 'lucide-react';
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import type { DayOfWeek, ScheduleSlot } from '../api/types';
 import { DAYS, dayLabel, dayOfWeekOf, fmtTime, isoDate } from '../utils/format';
 import { Empty } from './ui';
@@ -24,7 +24,7 @@ export default function Timetable({ slots, show = 'teacher', onSlotClick, slotAc
   const byDay = (d: DayOfWeek) => slots.filter((s) => s.dayOfWeek === d).sort((a, b) => a.startTime.localeCompare(b.startTime));
 
   return (
-    <div className="timetable" style={{ gridTemplateColumns: `repeat(${days.length}, minmax(128px, 1fr))` }}>
+    <div className="timetable" style={{ '--days': `repeat(${days.length}, minmax(128px, 1fr))` } as CSSProperties}>
       {days.map((d) => (
         <div key={d} className={`tt-day ${d === today ? 'today' : ''}`}>
           <div className="tt-head">{dayLabel[d]}{d === today && <span className="tt-today">Aujourd'hui</span>}</div>

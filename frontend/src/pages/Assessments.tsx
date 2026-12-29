@@ -5,7 +5,7 @@ import { api } from '../api/client';
 import type { AssessmentSummary, Level, Submission } from '../api/types';
 import { useUser } from '../auth/AuthContext';
 import { FilterSelect, FilterTabs, SearchBox } from '../components/Filters';
-import { Badge, Card, Empty, ErrorBox, Loader, PageHeader } from '../components/ui';
+import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, Table } from '../components/ui';
 import { assessmentTypeLabel, fmtDateTime, fmtScore, termLabel } from '../utils/format';
 import { groupBy, options, useUrlFilters } from '../utils/filters';
 import { matches } from '../utils/search';
@@ -78,7 +78,7 @@ export default function Assessments() {
 
       <Card>
         {list.length === 0 ? <Empty title={active ? 'Aucune évaluation ne correspond' : 'Aucune évaluation'} icon={<ClipboardList />} /> : (
-          <table className="table">
+          <Table>
             <thead>
               <tr><th>Évaluation</th><th>Matière</th><th>Type</th><th>Échéance</th><th>{staff ? 'Statut' : 'Résultat'}</th><th /></tr>
             </thead>
@@ -113,7 +113,7 @@ export default function Assessments() {
                 </Fragment>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

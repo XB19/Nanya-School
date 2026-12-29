@@ -86,7 +86,7 @@ export default function SubmissionPage() {
           </div>
         </div>
 
-        <div className="stack" style={{ gap: 22, position: 'sticky', top: 20, alignSelf: 'start' }}>
+        <div className="stack aside">
           <Card title="Résultat">
             {s.status === 'GRADED' ? (
               <>

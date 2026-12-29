@@ -5,7 +5,7 @@ import {
   accountLabel, accountTone, fmtDate, fmtMoney, installmentLabel, installmentTone, methodLabel, paymentStatusLabel,
   paymentStatusTone,
 } from '../utils/format';
-import { Badge, Card, Empty, ProgressBar, StatCard } from './ui';
+import { Badge, Card, Empty, ProgressBar, StatCard, Table } from './ui';
 
 /** Situation financière d'un élève : tranches, paiements, reste à payer. */
 export default function AccountView({ a, onDeclare }: { a: StudentAccount; onDeclare?: () => void }) {
@@ -33,7 +33,7 @@ export default function AccountView({ a, onDeclare }: { a: StudentAccount; onDec
         <Card title="Échéancier" action={<Badge tone={accountTone[a.status]}>{accountLabel[a.status]}</Badge>}>
           <div className="row between small mb-2"><span className="muted">{a.schedule?.label}</span><span className="strong">{pct} % réglé</span></div>
           <ProgressBar value={pct} green large />
-          <table className="table mt-3">
+          <Table className="mt-3">
             <thead><tr><th>Tranche</th><th>Date limite</th><th className="num">Montant</th><th className="num">Couvert</th><th>État</th></tr></thead>
             <tbody>
               {a.installments.map((i) => (
@@ -46,7 +46,7 @@ export default function AccountView({ a, onDeclare }: { a: StudentAccount; onDec
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
           {a.schedule?.decisionReference && <p className="tiny muted mt-2">Frais fixés par : {a.schedule.decisionReference}</p>}
         </Card>
 
@@ -63,7 +63,7 @@ export default function AccountView({ a, onDeclare }: { a: StudentAccount; onDec
 
       <Card title="Historique des paiements" className="mt-3">
         {a.payments.length === 0 ? <Empty title="Aucun paiement enregistré" icon={<Receipt />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>Mode</th><th>Référence</th><th className="num">Montant</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {a.payments.map((p) => (
@@ -80,7 +80,7 @@ export default function AccountView({ a, onDeclare }: { a: StudentAccount; onDec
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

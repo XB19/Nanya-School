@@ -2,7 +2,7 @@ import { ArrowLeft, Printer } from 'lucide-react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api/client';
 import type { Payment } from '../api/types';
-import { ErrorBox, Loader } from '../components/ui';
+import { ErrorBox, Loader, Table } from '../components/ui';
 import { fmtDate, fmtDateTime, fmtMoney, methodLabel } from '../utils/format';
 import { useFinanceSettings } from '../utils/useCurrency';
 import { useFetch } from '../utils/useFetch';
@@ -28,7 +28,7 @@ export default function Receipt() {
           <div style={{ textAlign: 'right' }}><div className="eyebrow">Reçu de paiement</div><div className="strong" style={{ fontSize: 18 }}>{p.receiptNumber}</div></div>
         </div>
         <div className="receipt-amount">{fmtMoney(p.amount, currency)}</div>
-        <table className="table">
+        <Table compact>
           <tbody>
             <tr><td className="muted">Élève</td><td className="strong">{p.studentName}</td></tr>
             <tr><td className="muted">Classe</td><td>{p.schoolClassName ?? p.levelName ?? '—'}</td></tr>
@@ -39,7 +39,7 @@ export default function Receipt() {
             {p.payerName && <tr><td className="muted">Payé par</td><td>{p.payerName}</td></tr>}
             <tr><td className="muted">Confirmé le</td><td>{fmtDateTime(p.validatedAt)}{p.validatedByName ? ` par ${p.validatedByName}` : ''}</td></tr>
           </tbody>
-        </table>
+        </Table>
         <p className="tiny muted mt-3">Reçu généré par NANYA SCHOOL. Paiement vérifié par le service financier. <Link to="/fees" className="no-print link">Voir la scolarité</Link></p>
       </div>
     </>

@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, qs } from '../../api/client';
 import type { Payment, PaymentMethod, PaymentStatus, StudentAccount, User } from '../../api/types';
-import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, Table } from '../../components/ui';
 import { daysSince, fmtDate, fmtMoney, isoDate, methodLabel, paymentStatusLabel, paymentStatusTone } from '../../utils/format';
 import { useFinanceSettings } from '../../utils/useCurrency';
 import { useFetch } from '../../utils/useFetch';
@@ -40,14 +40,14 @@ export default function Payments() {
               <button key={s} className={`tab ${status === s ? 'active' : ''}`} onClick={() => setStatus(s)}>{s ? (s === 'EN_ATTENTE' ? 'À vérifier' : s === 'VALIDE' ? 'Confirmés' : 'Rejetés') : 'Tous'}</button>
             ))}
           </div>
-          <div className="search" style={{ minWidth: 260 }}><Search size={16} /><input placeholder="Élève, référence, reçu…" value={q} onChange={(e) => setQ(e.target.value)} /></div>
+          <div className="search"><Search size={16} /><input placeholder="Élève, référence, reçu…" value={q} onChange={(e) => setQ(e.target.value)} /></div>
         </div>
         <button className="btn btn-primary" onClick={() => setCreating(true)}><PlusCircle /> Enregistrer un paiement</button>
       </div>
       {msg && <div className={`alert ${msg.tone} mb-3`}>{msg.text}</div>}
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title="Aucun paiement" icon={<Receipt />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>Élève</th><th className="num">Montant</th><th>Mode · référence</th><th>Origine</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {list.map((p) => {
@@ -77,7 +77,7 @@ export default function Payments() {
                 );
               })}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
       {creating && <RecordPaymentModal onClose={() => setCreating(false)} onSaved={(p) => { setCreating(false); setMsg({ tone: 'success', text: p.status === 'VALIDE' ? `Paiement encaissé, reçu ${p.receiptNumber}.` : 'Paiement enregistré : il sera confirmé au rapprochement bancaire.' }); reload(); }} />}

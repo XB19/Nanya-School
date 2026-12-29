@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { api, qs } from '../../api/client';
 import type { AttendanceEntry, AttendanceStatus, DayOverviewRow, Role, SchoolClass } from '../../api/types';
-import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, StatCard } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Loader, PageHeader, StatCard, Table } from '../../components/ui';
 import { attendanceLabel, attendanceTone, fmtDate, fmtIsoDay, fmtTime, isoDate } from '../../utils/format';
 import { useFetch } from '../../utils/useFetch';
 import { ClassModal } from './ClassDetail';
@@ -60,7 +60,7 @@ function DayTab() {
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : rows.length === 0 ? <Empty title="Aucun cours ce jour-là" icon={<CalendarClock />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Horaire</th><th>Classe</th><th>Cours</th><th>Enseignant</th><th>Appel</th><th /></tr></thead>
             <tbody>
               {rows.map((r) => (
@@ -92,7 +92,7 @@ function DayTab() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>
@@ -151,7 +151,7 @@ function AbsencesTab() {
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !data?.length ? <Empty title="Aucune absence ni retard sur la période" icon={<ShieldCheck />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>{role === 'TEACHER' ? 'Enseignant' : 'Élève'}</th><th>Classe</th><th>Cours</th><th>Statut</th><th>Commentaire</th><th /></tr></thead>
             <tbody>
               {data.map((e) => (
@@ -166,7 +166,7 @@ function AbsencesTab() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

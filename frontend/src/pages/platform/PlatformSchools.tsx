@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { api, HttpError } from '../../api/client';
 import type { NewSyncNode, School, SchoolOverview, SyncNode } from '../../api/types';
 import CurrencySelect from '../../components/CurrencySelect';
-import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, StatCard } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, StatCard, Table } from '../../components/ui';
 import { useFetch } from '../../utils/useFetch';
 import { NodeTable } from '../admin/SyncStatusPage';
 
@@ -58,8 +58,7 @@ export default function PlatformSchools() {
         {data.length === 0 ? (
           <Empty title="Aucune école" icon={<SchoolIcon />}>Créez la première école de la plateforme.</Empty>
         ) : (
-          <div style={{ overflowX: 'auto' }}>
-            <table className="table">
+          <Table>
               <thead>
                 <tr><th>École</th><th>Code</th><th>Effectifs</th><th>Statut</th><th /></tr>
               </thead>
@@ -77,7 +76,7 @@ export default function PlatformSchools() {
                     </td>
                     <td><Badge tone={s.active ? 'success' : 'danger'}>{s.active ? 'Active' : 'Désactivée'}</Badge></td>
                     <td>
-                      <div className="row" style={{ justifyContent: 'flex-end', gap: 6, flexWrap: 'nowrap', whiteSpace: 'nowrap' }}>
+                      <div className="row" style={{ justifyContent: 'flex-end', gap: 6, whiteSpace: 'nowrap' }}>
                         <button className="btn btn-ghost btn-sm" title={`Copier le lien d'inscription : ${publicLink(s.code)}`} onClick={() => copy(s.code)}>
                           <Copy size={15} /> {copied === s.code ? 'Copié !' : 'Lien'}
                         </button>
@@ -91,8 +90,7 @@ export default function PlatformSchools() {
                   </tr>
                 ))}
               </tbody>
-            </table>
-          </div>
+            </Table>
         )}
       </Card>
 

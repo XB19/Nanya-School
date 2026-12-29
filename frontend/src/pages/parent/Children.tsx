@@ -22,16 +22,16 @@ export default function Children() {
             const avg = d.currentTermAverage ?? d.assessmentsAverageOn20;
             const overall = d.courses.length ? d.courses.reduce((s, c) => s + c.percent, 0) / d.courses.length : 0;
             return (
-              <Link key={d.student.id} to={`/children/${d.student.id}`} className="card row" style={{ gap: 20 }}>
+              <Link key={d.student.id} to={`/children/${d.student.id}`} className="card child-card">
                 <Avatar first={d.student.firstName} last={d.student.lastName} size="lg" />
-                <div style={{ flex: 1 }}>
+                <div className="who">
                   <div className="section-title">{d.student.firstName} {d.student.lastName}</div>
                   <div className="small muted">{d.student.levelName ?? 'Niveau non défini'} · {d.enrolledCourses} cours suivis</div>
                   <div className="row mt-2" style={{ maxWidth: 380 }}>
                     <div style={{ flex: 1 }}><ProgressBar value={overall} /></div><span className="tiny strong">{Math.round(overall)}%</span>
                   </div>
                 </div>
-                <div style={{ textAlign: 'right' }}>
+                <div className="avg">
                   <div className="big-number" style={{ fontSize: 34 }}>{fmtScore(avg)}<small> /20</small></div>
                   <Badge tone={mention(avg).tone}>{mention(avg).label}</Badge>
                 </div>

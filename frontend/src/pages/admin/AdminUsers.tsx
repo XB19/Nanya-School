@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 import { api, HttpError, qs } from '../../api/client';
 import type { Level, Role, User } from '../../api/types';
 import { FilterSelect, SearchBox } from '../../components/Filters';
-import { Avatar, Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
+import { Avatar, Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, Table } from '../../components/ui';
 import { roleLabel } from '../../utils/format';
 import { options } from '../../utils/filters';
 import { matches } from '../../utils/search';
@@ -60,7 +60,7 @@ export default function AdminUsers() {
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title={q ? 'Aucun compte ne correspond' : 'Aucun utilisateur'} /> : (
-          <div style={{ overflowX: 'auto' }}><table className="table">
+          <Table>
             <thead><tr><th>Utilisateur</th><th>Rôle</th><th>Niveau · classe</th><th>Statut</th><th /></tr></thead>
             <tbody>
               {list.map((u) => (
@@ -87,7 +87,7 @@ export default function AdminUsers() {
                 </tr>
               ))}
             </tbody>
-          </table></div>
+          </Table>
         )}
       </Card>
       {creating && <CreateUserModal levels={levels} onClose={() => setCreating(false)} onCreated={() => { setCreating(false); reload(); }} />}

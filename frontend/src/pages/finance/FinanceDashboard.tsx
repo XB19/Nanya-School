@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, qs } from '../../api/client';
 import type { FinanceReport, PaymentMethod } from '../../api/types';
-import { Card, Empty, ErrorBox, Loader, ProgressBar, StatCard } from '../../components/ui';
+import { Card, Empty, ErrorBox, Loader, ProgressBar, StatCard, Table } from '../../components/ui';
 import { fmtDate, fmtMoney, isoDate, methodLabel } from '../../utils/format';
 import { useFetch } from '../../utils/useFetch';
 
@@ -21,8 +21,8 @@ export default function FinanceDashboard() {
   return (
     <div className="printable">
       <div className="filters mb-3 no-print">
-        <span className="small muted">Période du</span><input className="input" type="date" value={range.from} onChange={(e) => setRange({ ...range, from: e.target.value })} />
-        <span className="small muted">au</span><input className="input" type="date" value={range.to} onChange={(e) => setRange({ ...range, to: e.target.value })} />
+        <label className="row period"><span className="small muted">Période du</span><input className="input" type="date" value={range.from} onChange={(e) => setRange({ ...range, from: e.target.value })} /></label>
+        <label className="row period"><span className="small muted">au</span><input className="input" type="date" value={range.to} onChange={(e) => setRange({ ...range, to: e.target.value })} /></label>
         <button className="btn btn-outline" onClick={() => window.print()}><Printer /> Imprimer le rapport</button>
       </div>
       <h2 className="section-title print-only mb-2">Rapport financier du {fmtDate(r.from)} au {fmtDate(r.to)}</h2>
@@ -49,33 +49,33 @@ export default function FinanceDashboard() {
           </div>
           <ProgressBar value={r.recoveryRate} green large />
           <div className="row between small mt-2"><span>Encaissé : <span className="strong">{fmtMoney(r.yearCollected, c)}</span></span><span>Attendu : <span className="strong">{fmtMoney(r.yearExpected, c)}</span></span></div>
-          <table className="table mt-3">
+          <Table className="mt-3" compact>
             <thead><tr><th>Par niveau (période)</th><th className="num">Paiements</th><th className="num">Montant</th></tr></thead>
             <tbody>
               {r.byLevel.length === 0 ? <tr><td colSpan={3} className="muted">Aucun encaissement sur la période</td></tr> : r.byLevel.map((l) => (
                 <tr key={l.label}><td className="strong">{l.label}</td><td className="num">{l.count}</td><td className="num">{fmtMoney(l.amount, c)}</td></tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         </Card>
         <Card title="Par mode de paiement">
-          <table className="table">
+          <Table compact>
             <tbody>
               {methods.map(([m, v]) => (
                 <tr key={m}><td>{methodLabel[m]}</td><td className="num strong">{fmtMoney(v, c)}</td><td className="num muted small">{r.collected ? Math.round((100 * v) / r.collected) : 0} %</td></tr>
               ))}
             </tbody>
-          </table>
+          </Table>
           {r.rejectedCount > 0 && <p className="small muted mt-2">{r.rejectedCount} paiement(s) rejeté(s) cette année (références introuvables ou en double).</p>}
         </Card>
       </div>
 
       <Card title="Encaissements par jour" className="mt-3">
         {r.daily.length === 0 ? <Empty title="Aucun encaissement sur la période" /> : (
-          <table className="table">
+          <Table compact>
             <thead><tr><th>Date</th><th className="num">Paiements</th><th className="num">Montant</th></tr></thead>
             <tbody>{r.daily.map((d) => <tr key={d.label}><td>{fmtDate(d.label)}</td><td className="num">{d.count}</td><td className="num strong">{fmtMoney(d.amount, c)}</td></tr>)}</tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </div>

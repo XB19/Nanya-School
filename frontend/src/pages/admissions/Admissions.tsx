@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 import { api, HttpError } from '../../api/client';
 import type { Admission, AdmissionStatus, Level, RequiredDocument } from '../../api/types';
 import { FilterSelect, FilterTabs, SearchBox } from '../../components/Filters';
-import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, PageHeader, Table } from '../../components/ui';
 import { admissionLabel, admissionTone, fmtDate } from '../../utils/format';
 import { options } from '../../utils/filters';
 import { matches } from '../../utils/search';
@@ -47,7 +47,7 @@ export default function Admissions() {
       </div>
       <Card>
         {loading ? <Loader /> : error ? <ErrorBox message={error} onRetry={reload} /> : !list.length ? <Empty title={data?.length ? 'Aucun dossier ne correspond' : 'Aucun dossier'} icon={<FileText />} /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Dossier</th><th>Élève</th><th>Classe demandée</th><th>Responsable</th><th>Pièces</th><th>Statut</th></tr></thead>
             <tbody>
               {list.map((a) => (
@@ -61,7 +61,7 @@ export default function Admissions() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
       {creating && <DeskModal onClose={() => setCreating(false)} onCreated={(a) => navigate(`/admissions/${a.id}`)} />}
@@ -119,7 +119,7 @@ function DocumentsModal({ onClose }: { onClose: () => void }) {
   return (
     <Modal title="Pièces demandées pour l'inscription" onClose={onClose} footer={<button className="btn btn-primary" onClick={onClose}>Terminé</button>}>
       <p className="small muted mb-2">Les nouveaux dossiers reprennent la liste active au moment du dépôt.</p>
-      <table className="table">
+      <Table>
         <thead><tr><th>Pièce</th><th>Obligatoire</th><th>Active</th></tr></thead>
         <tbody>
           {data?.map((d) => (
@@ -130,8 +130,8 @@ function DocumentsModal({ onClose }: { onClose: () => void }) {
             </tr>
           ))}
         </tbody>
-      </table>
-      <div className="row mt-3">
+      </Table>
+      <div className="row add-row mt-3">
         <input className="input" placeholder="Nouvelle pièce (ex. Certificat médical)" value={label} onChange={(e) => setLabel(e.target.value)} />
         <label className="checkbox small"><input type="checkbox" checked={mandatory} onChange={(e) => setMandatory(e.target.checked)} /> Obligatoire</label>
         <button className="btn btn-outline" disabled={!label.trim()} onClick={add}><PlusCircle /> Ajouter</button>

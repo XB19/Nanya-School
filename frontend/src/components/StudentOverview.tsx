@@ -30,10 +30,10 @@ export default function StudentOverview({ d, gradesLink }: { d: StudentDashboard
         {d.subjects.length === 0 ? <Empty title="Pas encore d'évaluation corrigée" /> : (
           <div className="stack">
             {d.subjects.map((s) => (
-              <div key={s.subjectId} className="row" style={{ gap: 16 }}>
-                <div style={{ width: 220 }} className="strong">{s.subjectName}</div>
-                <div style={{ flex: 1 }}><ProgressBar value={((s.averageOn20 ?? 0) / 20) * 100} green={(s.averageOn20 ?? 0) >= 10} /></div>
-                <div style={{ width: 110, textAlign: 'right' }}>
+              <div key={s.subjectId} className="subject-row">
+                <div className="strong">{s.subjectName}</div>
+                <div className="bar"><ProgressBar value={((s.averageOn20 ?? 0) / 20) * 100} green={(s.averageOn20 ?? 0) >= 10} /></div>
+                <div className="score">
                   <strong>{fmtScore(s.averageOn20)}/20</strong>
                   <div className="tiny muted">{s.assessmentsTaken} éval.</div>
                 </div>

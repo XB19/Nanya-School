@@ -28,7 +28,7 @@ export default function Tutor() {
   const current = useFetch<Conversation | null>(
     () => (id ? api.get<Conversation>(`/api/tutor/conversations/${id}`) : Promise.resolve(null)), [id]);
 
-  useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [current.data?.messages?.length, busy]);
+  useEffect(() => { const box = endRef.current?.parentElement; box?.scrollTo({ top: box.scrollHeight, behavior: 'smooth' }); }, [current.data?.messages?.length, busy]);
 
   const send = async (e?: FormEvent, preset?: string) => {
     e?.preventDefault();

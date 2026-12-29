@@ -1,10 +1,10 @@
 import {
   Bell, BookOpen, Bot, Building2, CalendarDays, ChevronDown, ClipboardCheck, ClipboardList, FileSignature,
-  GraduationCap, HelpCircle, Home, Landmark, LogOut, PanelLeftClose, PanelLeftOpen, School, Settings2,
-  RefreshCw, Sparkles, TrendingUp, UserRound, Users, Wallet,
+  GraduationCap, HelpCircle, Home, Landmark, LogOut, Menu, PanelLeftClose, PanelLeftOpen, School, Settings2,
+  RefreshCw, Sparkles, TrendingUp, UserRound, Users, Wallet, X,
 } from 'lucide-react';
-import { useEffect, useState, type ReactNode } from 'react';
-import { NavLink, Outlet, useNavigate } from 'react-router-dom';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { NavLink, Outlet, useLocation, useNavigate, useNavigationType } from 'react-router-dom';
 import { api } from '../api/client';
 import type { Role } from '../api/types';
 import { useUser, useAuth } from '../auth/AuthContext';
@@ -48,6 +48,12 @@ export default function Layout() {
   const navigate = useNavigate();
   const [collapsed, setCollapsed] = useState(false);
   const [unread, setUnread] = useState(0);
+  // Téléphone et tablette : le menu est caché, il glisse depuis la gauche.
+  const [drawer, setDrawer] = useState(false);
+  const menuBtn = useRef<HTMLButtonElement>(null);
+  const closeBtn = useRef<HTMLButtonElement>(null);
+  const { pathname, search } = useLocation();
+  const back = useNavigationType() === 'POP';
   const [openMenu, setOpenMenu] = useState<'user' | null>(null);
 
   const countUnread = () => {
@@ -67,15 +73,46 @@ export default function Layout() {
     return () => { window.clearTimeout(t); window.removeEventListener('click', close); };
   }, [openMenu]);
 
+  // Nouvelle page : on repart du haut. Avec « retour », le navigateur rend la position d'avant.
+  useEffect(() => {
+    setDrawer(false);
+    if (!back) window.scrollTo(0, 0);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [pathname]);
+  // Onglets qui glissent sur téléphone : l'onglet choisi est toujours visible.
+  useEffect(() => {
+    document.querySelectorAll<HTMLElement>('.tabs > .tab.active').forEach((t) => {
+      const bar = t.parentElement!;
+      bar.scrollLeft = t.offsetLeft - bar.offsetLeft - (bar.clientWidth - t.offsetWidth) / 2;
+    });
+  }, [pathname, search]);
+  useEffect(() => {
+    if (!drawer) return;
+    closeBtn.current?.focus();
+    const wide = window.matchMedia('(min-width: 1101px)');
+    const close = () => setDrawer(false);
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') { close(); menuBtn.current?.focus(); } };
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    wide.addEventListener('change', close);
+    return () => {
+      document.body.style.overflow = '';
+      window.removeEventListener('keydown', onKey);
+      wide.removeEventListener('change', close);
+    };
+  }, [drawer]);
+
   const items = NAV.filter((n) => n.roles.includes(user.role));
   const subtitle = user.role === 'STUDENT' ? (user.schoolClassName ?? user.levelName ?? 'Élève') : roleLabel[user.role];
 
   return (
     <div className={`app-shell ${collapsed ? 'collapsed' : ''}`}>
-      <aside className="sidebar">
+      {drawer && <div className="drawer-backdrop" onClick={() => setDrawer(false)} />}
+      <aside id="menu" className={`sidebar ${drawer ? 'open' : ''}`}>
         <div className="brand">
           <img src="/logo.jpeg" alt="NANYA" />
           <div className="brand-name">NANYA SCHOOL<small>NOUS ACCOMPAGNONS</small></div>
+          <button ref={closeBtn} className="icon-btn drawer-close" aria-label="Fermer le menu" onClick={() => setDrawer(false)}><X size={20} /></button>
         </div>
         {(school || user.role === 'SUPER_ADMIN') && (
           <div className="school-chip" title={school ? `${school.name}${school.city ? ` · ${school.city}` : ''}` : 'Plateforme NANYA'}>
@@ -101,7 +138,7 @@ export default function Layout() {
         </nav>
         <div className="sidebar-footer">
           <NavLink to="/help" className="nav-link" title="Centre d'aide"><HelpCircle /><span>Centre d'aide</span></NavLink>
-          <button className="nav-link" style={{ border: 0, background: 'none', cursor: 'pointer' }}
+          <button className="nav-link collapse-btn" style={{ border: 0, background: 'none', cursor: 'pointer' }}
             onClick={() => setCollapsed((c) => !c)} title="Réduire le menu">
             {collapsed ? <PanelLeftOpen /> : <PanelLeftClose />}<span>Réduire le menu</span>
           </button>
@@ -110,20 +147,21 @@ export default function Layout() {
 
       <div className="main">
         <header className="topbar">
+          <button ref={menuBtn} className="icon-btn menu-btn" aria-label="Ouvrir le menu" aria-expanded={drawer} aria-controls="menu" onClick={() => setDrawer(true)}><Menu size={22} /></button>
           {user.role !== 'ACCOUNTANT' && user.role !== 'SUPER_ADMIN' && (
             <CourseSearch />
           )}
           <div className="topbar-spacer" />
           {user.role === 'STUDENT' && (
-            <button className="btn btn-primary" onClick={() => navigate('/tutor')}>
-              <Sparkles /> Demander au tuteur
+            <button className="btn btn-primary tutor-btn" aria-label="Demander au tuteur" onClick={() => navigate('/tutor')}>
+              <Sparkles /> <span>Demander au tuteur</span>
             </button>
           )}
 
           <NotificationBell unread={unread} onOpen={() => setOpenMenu(null)} />
 
           <div className="dropdown-wrap">
-            <button className="user-chip" onClick={(e) => { e.stopPropagation(); setOpenMenu(openMenu === 'user' ? null : 'user'); }}>
+            <button className="user-chip" aria-label="Mon compte" onClick={(e) => { e.stopPropagation(); setOpenMenu(openMenu === 'user' ? null : 'user'); }}>
               <Avatar first={user.firstName} last={user.lastName} />
               <div className="who">
                 <strong>{user.firstName} {user.lastName}</strong>

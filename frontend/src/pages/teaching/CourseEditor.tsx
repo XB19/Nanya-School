@@ -119,15 +119,17 @@ export default function CourseEditor() {
           {detail && (
             <Card title="Leçons" action={<button className="btn btn-primary btn-sm" onClick={() => setLessonModal('new')}><PlusCircle /> Ajouter une leçon</button>}>
               {detail.lessons.length === 0 ? <Empty title="Aucune leçon" /> : detail.lessons.map((l, i) => (
-                <div key={l.id} className="list-item">
+                <div key={l.id} className="list-item with-actions">
                   <span className="lesson-num current">{i + 1}</span>
                   <div style={{ flex: 1 }}>
                     <div className="list-title">{l.title}</div>
                     <div className="list-sub">{l.summary ?? ''}{l.durationMinutes ? ` · ${l.durationMinutes} min` : ''}</div>
                   </div>
-                  <button className="btn btn-ghost btn-sm" onClick={() => setExerciseLesson(l)}><Dumbbell /> Exercices</button>
-                  <button className="btn btn-ghost btn-sm" onClick={() => setLessonModal(l)}><Pencil /></button>
-                  <button className="btn btn-ghost btn-sm" onClick={() => removeLesson(l)}><Trash2 /></button>
+                  <div className="row actions">
+                    <button className="btn btn-ghost btn-sm" onClick={() => setExerciseLesson(l)}><Dumbbell /> Exercices</button>
+                    <button className="btn btn-ghost btn-sm" aria-label="Modifier la leçon" onClick={() => setLessonModal(l)}><Pencil /></button>
+                    <button className="btn btn-ghost btn-sm" aria-label="Supprimer la leçon" onClick={() => removeLesson(l)}><Trash2 /></button>
+                  </div>
                 </div>
               ))}
             </Card>

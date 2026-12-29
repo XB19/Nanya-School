@@ -59,7 +59,7 @@ export default function ParentCourses() {
               <FilterTabs label="Choisir un enfant" value={String(child.id)} onChange={choose}
                 options={children.map((c) => ({ value: String(c.id), label: classOf(c) ? `${c.firstName} (${classOf(c)})` : c.firstName, count: found(c).length }))} />
             )}
-            <div style={{ flex: '1 1 260px' }}>
+            <div style={{ flex: '1 1 260px', minWidth: 0 }}>
               <SearchBox value={search} onChange={setSearch} placeholder="Titre ou matière…" />
             </div>
           </div>

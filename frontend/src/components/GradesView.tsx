@@ -5,7 +5,7 @@ import { api, qs } from '../api/client';
 import type { Grade, ReportCard, Term } from '../api/types';
 import { fmtDate, fmtScore, mention, termLabel } from '../utils/format';
 import { useFetch } from '../utils/useFetch';
-import { Badge, Card, Empty, ErrorBox, Loader } from './ui';
+import { Badge, Card, Empty, ErrorBox, Loader, Table } from './ui';
 
 /** Carnet de notes + bulletins publiés d'un élève (élève ou parent). */
 export default function GradesView({ studentId, gradesPath, reportCardsPath }: {
@@ -40,7 +40,7 @@ export default function GradesView({ studentId, gradesPath, reportCardsPath }: {
                 return <Badge key={name} tone={mention(avg).tone}>{name} : {fmtScore(avg)}</Badge>;
               })}
             </div>
-            <table className="table">
+            <Table>
               <thead><tr><th>Date</th><th>Matière</th><th>Intitulé</th><th className="num">Coef.</th><th className="num">Note</th></tr></thead>
               <tbody>
                 {grades.data.map((g) => (
@@ -53,7 +53,7 @@ export default function GradesView({ studentId, gradesPath, reportCardsPath }: {
                   </tr>
                 ))}
               </tbody>
-            </table>
+            </Table>
           </>
         )}
       </Card>

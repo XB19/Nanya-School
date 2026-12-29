@@ -4,7 +4,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { api } from '../../api/client';
 import type { AttendanceSheet, AttendanceStatus } from '../../api/types';
 import { useUser } from '../../auth/AuthContext';
-import { Avatar, Badge, Card, Empty, ErrorBox, Loader, PageHeader } from '../../components/ui';
+import { Avatar, Badge, Card, Empty, ErrorBox, Loader, PageHeader, Table } from '../../components/ui';
 import { attendanceLabel, attendanceTone, fmtIsoDay, fmtTime, isoDate } from '../../utils/format';
 import { useFetch } from '../../utils/useFetch';
 
@@ -58,7 +58,7 @@ export default function RollCall() {
       <div className="row wrap mb-3">{counts.map(([c, n]) => <Badge key={c} tone={attendanceTone[c]}>{attendanceLabel[c]} : {n}</Badge>)}</div>
       <Card>
         {s.entries.length === 0 ? <Empty title="Aucun élève dans cette classe" /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Élève</th><th>Présence</th><th>Commentaire</th></tr></thead>
             <tbody>
               {s.entries.map((e) => {
@@ -66,7 +66,7 @@ export default function RollCall() {
                 return (
                   <tr key={e.studentId}>
                     <td><div className="row"><Avatar first={e.firstName} last={e.lastName} size="sm" /><span className="strong">{e.lastName} {e.firstName}</span></div></td>
-                    <td>
+                    <td className="stacked">
                       <div className="seg">
                         {CHOICES.map((c) => (
                           <button key={c} className={`seg-btn ${m.status === c ? `on ${attendanceTone[c]}` : ''}`}
@@ -74,13 +74,13 @@ export default function RollCall() {
                         ))}
                       </div>
                     </td>
-                    <td><input className="input" style={{ padding: '7px 10px' }} placeholder="Optionnel" value={m.comment}
+                    <td className="stacked"><input className="input" style={{ padding: '7px 10px' }} placeholder="Optionnel" value={m.comment}
                       onChange={(ev) => setMarks({ ...marks, [e.studentId]: { ...m, comment: ev.target.value } })} /></td>
                   </tr>
                 );
               })}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
     </>

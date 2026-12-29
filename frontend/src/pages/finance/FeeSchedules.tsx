@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { api } from '../../api/client';
 import type { FeeSchedule, Level } from '../../api/types';
 import { useUser } from '../../auth/AuthContext';
-import { Card, ErrorBox, Field, Loader, Modal } from '../../components/ui';
+import { Card, ErrorBox, Field, Loader, Modal, Table } from '../../components/ui';
 import { currentAcademicYear, fmtDate, fmtMoney } from '../../utils/format';
 import { useFinanceSettings } from '../../utils/useCurrency';
 import { useFetch } from '../../utils/useFetch';
@@ -31,7 +31,7 @@ export default function FeeSchedules() {
     <>
       <p className="small muted mb-3">Année {currentAcademicYear()} · les frais sont fixés par décision de la direction. Les paiements couvrent les tranches dans l'ordre ; une tranche dont la date limite est passée et qui n'est pas couverte compte dans les arriérés.</p>
       <Card>
-        <table className="table">
+        <Table>
           <thead><tr><th>Niveau</th><th className="num">Total</th><th>Tranches</th><th>Décision</th><th /></tr></thead>
           <tbody>
             {levels.data?.map((l) => {
@@ -40,7 +40,7 @@ export default function FeeSchedules() {
                 <tr key={l.id}>
                   <td className="strong">{l.name}</td>
                   <td className="num strong">{s ? fmtMoney(s.totalAmount, currency) : <span className="muted">—</span>}</td>
-                  <td className="small">{s ? s.installments.map((i) => <div key={i.id}>{i.label} : <span className="strong">{fmtMoney(i.amount, currency)}</span> <span className="muted">avant le {fmtDate(i.dueDate)}</span></div>) : <span className="muted">Aucun barème</span>}</td>
+                  <td className="small stacked">{s ? s.installments.map((i) => <div key={i.id}>{i.label} : <span className="strong">{fmtMoney(i.amount, currency)}</span> <span className="muted">avant le {fmtDate(i.dueDate)}</span></div>) : <span className="muted">Aucun barème</span>}</td>
                   <td className="small muted">{s?.decisionReference ?? '—'}</td>
                   <td className="num">
                     {canEdit && (s ? (
@@ -54,7 +54,7 @@ export default function FeeSchedules() {
               );
             })}
           </tbody>
-        </table>
+        </Table>
       </Card>
       {editing && <ScheduleModal level={editing.level} schedule={editing.schedule} currency={currency} onClose={() => setEditing(null)} onSaved={() => { setEditing(null); schedules.reload(); }} />}
     </>
@@ -89,19 +89,19 @@ function ScheduleModal({ level, schedule, currency, onClose, onSaved }: { level:
         <Field label="Libellé"><input className="input" value={label} onChange={(e) => setLabel(e.target.value)} /></Field>
         <Field label="Décision fixant les frais"><input className="input" placeholder="Ex. Décision n° 2026-014" value={decision} onChange={(e) => setDecision(e.target.value)} /></Field>
       </div>
-      <table className="table">
+      <Table>
         <thead><tr><th>Tranche</th><th>Montant ({currency})</th><th>Date limite</th><th /></tr></thead>
         <tbody>
           {rows.map((r, i) => (
             <tr key={i}>
-              <td><input className="input" value={r.label} onChange={(e) => set(i, 'label', e.target.value)} /></td>
-              <td><input className="input" type="number" min={1} value={r.amount} onChange={(e) => set(i, 'amount', e.target.value)} /></td>
-              <td><input className="input" type="date" value={r.dueDate} onChange={(e) => set(i, 'dueDate', e.target.value)} /></td>
+              <td className="stacked"><input className="input" value={r.label} onChange={(e) => set(i, 'label', e.target.value)} /></td>
+              <td className="stacked"><input className="input" type="number" min={1} value={r.amount} onChange={(e) => set(i, 'amount', e.target.value)} /></td>
+              <td className="stacked"><input className="input" type="date" value={r.dueDate} onChange={(e) => set(i, 'dueDate', e.target.value)} /></td>
               <td>{rows.length > 1 && <button className="icon-btn" onClick={() => setRows(rows.filter((_, j) => j !== i))}><Trash2 size={15} /></button>}</td>
             </tr>
           ))}
         </tbody>
-      </table>
+      </Table>
       <div className="row between mt-2">
         <button className="btn btn-ghost btn-sm" onClick={() => setRows([...rows, { label: `${rows.length + 1}e tranche`, amount: '', dueDate: rows[rows.length - 1]?.dueDate ?? '' }])}><PlusCircle /> Ajouter une tranche</button>
         <span className="strong"><Wallet size={15} /> Total : {fmtMoney(total, currency)}</span>

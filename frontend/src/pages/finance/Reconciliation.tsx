@@ -2,7 +2,7 @@ import { AlertTriangle, Ban, CheckCircle2, FileUp, Link2, Upload, XCircle } from
 import { useState, type ChangeEvent } from 'react';
 import { api, qs } from '../../api/client';
 import type { BankLine, ImportResult, Payment } from '../../api/types';
-import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal } from '../../components/ui';
+import { Badge, Card, Empty, ErrorBox, Field, Loader, Modal, Table } from '../../components/ui';
 import { daysSince, fmtDate, fmtMoney, methodLabel } from '../../utils/format';
 import { useFinanceSettings } from '../../utils/useCurrency';
 import { useFetch } from '../../utils/useFetch';
@@ -103,7 +103,7 @@ export default function Reconciliation() {
 
       <Card title="Historique du rapprochement" className="mt-3">
         {!done.length ? <Empty title="Aucune ligne traitée" /> : (
-          <table className="table">
+          <Table>
             <thead><tr><th>Date</th><th>Relevé</th><th>Référence</th><th className="num">Montant</th><th>Statut</th><th>Élève · reçu</th></tr></thead>
             <tbody>
               {done.map((l) => (
@@ -117,7 +117,7 @@ export default function Reconciliation() {
                 </tr>
               ))}
             </tbody>
-          </table>
+          </Table>
         )}
       </Card>
 

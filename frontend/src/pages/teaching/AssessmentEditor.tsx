@@ -81,7 +81,7 @@ export default function AssessmentEditor() {
         <div className="stack" style={{ gap: 14 }}>
           {questions.map((q, i) => (
             <div key={i} className="question">
-              <div className="row between">
+              <div className="row between wrap">
                 <strong>Question {i + 1}</strong>
                 <div className="row">
                   <select className="select" style={{ width: 170 }} value={q.type} onChange={(e) => setQ(i, { ...newQuestion(e.target.value as QuestionType), text: q.text, points: q.points, explanation: q.explanation })}>

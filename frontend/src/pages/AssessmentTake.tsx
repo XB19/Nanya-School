@@ -90,7 +90,7 @@ export default function AssessmentTake() {
           </div>
         </div>
 
-        <div className="stack" style={{ gap: 22, position: 'sticky', top: 20, alignSelf: 'start' }}>
+        <div className="stack aside">
           <Card title="Informations">
             <div className="stack small">
               <div className="row between"><span className="muted">Questions</span><strong>{detail.questions.length}</strong></div>
