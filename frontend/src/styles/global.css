@@ -312,7 +312,7 @@ p { margin: 0; }
 .alert.warning { background: var(--warning-50); color: #8f5a05; }
 .alert.success { background: var(--green-50); color: var(--green-600); }
 .empty { text-align: center; padding: 36px 16px; color: var(--muted); }
-.empty svg { width: 38px; height: 38px; color: var(--muted-2); margin-bottom: 10px; }
+.empty > svg { width: 38px; height: 38px; color: var(--muted-2); margin-bottom: 10px; }
 .empty .strong { color: var(--text-2); display: block; margin-bottom: 4px; }
 .loader { display: grid; place-items: center; padding: 48px; color: var(--muted); }
 .spinner { width: 28px; height: 28px; border-radius: 50%; border: 3px solid var(--primary-100); border-top-color: var(--primary); animation: spin .8s linear infinite; }
